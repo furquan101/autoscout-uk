@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light dark;
+  --text: light-dark(#14211b, #edf5f0);
+  --muted: light-dark(#53635a, #a3b3aa);
+  --line: light-dark(#dbe4de, #2c3a32);
+  --surface: light-dark(#fff, #18211c);
+  --page: light-dark(#f4f8f5, #0f1512);
+  --accent: light-dark(#0b6b43, #6fd8a4);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--page);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main, footer { max-width: 48rem; margin: 0 auto; padding: 1.5rem 1rem; }
+footer, small { color: var(--muted); font-size: 0.875rem; }
+a { color: var(--accent); }
+h1 { margin: 0.75rem 0 1rem; line-height: 1.15; }
+h2 { margin: 0 0 0.75rem; font-size: 1.125rem; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+form { display: grid; grid-template-columns: 1fr auto auto; gap: 0.75rem; }
+label { display: grid; gap: 0.3rem; font-weight: 600; }
+input, select { width: 100%; height: 3rem; padding: 0 0.8rem; font: inherit; font-weight: 400; color: inherit; background: var(--surface); border: 1px solid var(--muted); border-radius: 0.5rem; }
+
+.cars, section { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 0.6rem; }
+.cars { padding: 0; list-style: none; overflow: hidden; }
+.cars:empty { display: none; }
+.cars li + li { border-top: 1px solid var(--line); }
+.cars a { display: grid; grid-template-columns: 1fr auto 8rem; gap: 1rem; align-items: baseline; padding: 0.85rem 1rem; color: inherit; text-decoration: none; }
+.cars a:hover { background: var(--page); }
+.cars small { text-align: right; }
+
+section { margin-top: 1rem; padding: 1.25rem; }
+section p { margin: 0 0 0.5rem; }
+section > a { display: inline-block; margin-top: 0.75rem; }
+.price { font-size: 2.25rem; font-weight: 700; line-height: 1.1; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 0.45rem 0; text-align: left; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-size: 0.875rem; font-weight: 600; }
+meter { width: 6rem; vertical-align: middle; }
+
+@media (max-width: 34rem) {
+  form { grid-template-columns: 1fr 1fr; }
+  .search { grid-column: 1 / -1; }
+  .cars a { grid-template-columns: 1fr auto; gap: 0 1rem; }
+  .cars small { grid-column: 1; grid-row: 2; text-align: left; }
+  meter { width: 3.5rem; }
+}
