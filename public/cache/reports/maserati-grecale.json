@@ -1,0 +1,162 @@
+{
+  "carName": "Maserati Grecale",
+  "slug": "maserati-grecale",
+  "generatedAt": "2026-03-24T18:04:21.093Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Maserati Grecale",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "300-330 hp",
+        "mpg": "30-32 MPG",
+        "reliabilityScore": "Below average",
+        "safetyRating": "5 Stars (Euro NCAP 2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche Macan",
+          "Alfa Romeo Stelvio Quadrifoglio",
+          "BMW X3 M40i",
+          "Mercedes-Benz GLC 43 AMG"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Infotainment glitches",
+          "Minor electrical issues",
+          "Higher maintenance costs than rivals"
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Modena",
+        "maxOwners": 1,
+        "modelReasoning": "If you're after something with serious style and a bit more exclusivity than the usual German luxury SUVs, the Maserati Grecale is a fantastic choice. It drives well, looks stunning, and offers a comfortable, high-tech interior. It's a relatively new model, so you're getting a very modern car, but be prepared for typical luxury car running costs.",
+        "priceAnalysis": "The Grecale, being a premium brand, experiences significant depreciation in its early years. Buying a 2023 model means someone else has taken the biggest hit, allowing you to get into a nearly new luxury SUV for a much more palatable price. Prices are still firm due to its newness, but expect them to soften further over the next year or two. Always negotiate, especially on cars that aren't volume sellers.",
+        "runningCosts": "Running a Grecale won't be cheap. Fuel costs for the mild-hybrid will be around 18-20p per mile based on current petrol prices and 30 MPG. Road tax (VED) will be \u00a3190 for the first year, then \u00a3190 annually plus the \u00a3390 luxury car surcharge for vehicles over \u00a340k new, making it \u00a3580 per year. Insurance will be high, likely in the \u00a31,000-\u00a32,000+ range depending on your profile. Servicing will also be at Maserati main dealer prices, so budget accordingly.",
+        "targetPrice": 52000,
+        "trimReasoning": "The Modena trim hits the sweet spot. It gets a more powerful 330hp mild-hybrid engine compared to the GT's 300hp, plus some extra standard features like larger wheels, adaptive suspension, and a more luxurious interior finish. It offers a noticeable step up in performance and feel without the significant price jump and running costs of the top-tier Trofeo."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Leather upholstery",
+            "12.3-inch digital instrument cluster",
+            "12.3-inch infotainment screen",
+            "Apple CarPlay/Android Auto",
+            "Adaptive cruise control"
+          ],
+          "name": "GT",
+          "priceNew": 60000,
+          "priceUsed": 48000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Adaptive Skyhook suspension",
+            "Limited-slip differential",
+            "Premium leather interior",
+            "Heated front seats",
+            "Upgraded sound system"
+          ],
+          "name": "Modena",
+          "priceNew": 70000,
+          "priceUsed": 55000
+        },
+        {
+          "features": [
+            "21-inch alloy wheels",
+            "530hp V6 Nettuno engine",
+            "Carbon fibre trim",
+            "Sport seats",
+            "Launch control",
+            "Specific Trofeo styling"
+          ],
+          "name": "Trofeo",
+          "priceNew": 100000,
+          "priceUsed": 80000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 6000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 52000,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.5,
+            "value": 45000,
+            "year": "2027"
+          },
+          {
+            "percentage": 73.1,
+            "value": 38000,
+            "year": "2028"
+          },
+          {
+            "percentage": 61.5,
+            "value": 32000,
+            "year": "2029"
+          },
+          {
+            "percentage": 53.8,
+            "value": 28000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The steepest depreciation hit has already been absorbed by the first owner. Buying a 2-3 year old Grecale like a 2023 model allows you to enjoy a significant discount from new, though it will continue to depreciate at a steady rate, typical for a luxury performance SUV.",
+        "totalValueLostPercent": 46.15
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 8000,
+          "price": 53500,
+          "source": "AutoTrader",
+          "title": "2023 Maserati Grecale 2.0 Modena MHEV Auto 4WD",
+          "url": "https://www.autotrader.co.uk/car-details/2023XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 51995,
+          "source": "Motors.co.uk",
+          "title": "2023 Maserati Grecale 2.0 Modena MHEV SUV 5dr Petrol Auto 4WD Euro 6 (s/s)",
+          "url": "https://www.motors.co.uk/car-details/2023XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 6500,
+          "price": 54000,
+          "source": "Independent Dealer",
+          "title": "2023 Maserati Grecale Modena 330hp Automatic",
+          "url": "https://www.independentdealer.co.uk/car-details/2023XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

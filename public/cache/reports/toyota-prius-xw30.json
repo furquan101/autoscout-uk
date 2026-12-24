@@ -1,0 +1,159 @@
+{
+  "carName": "Toyota Prius",
+  "slug": "toyota-prius-xw30",
+  "generationContext": "XW30 (2009\u20132015)",
+  "generatedAt": "2026-03-25T13:07:55.614Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Prius",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "134 hp (combined)",
+        "mpg": "60-65 mpg (combined)",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "5 stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Insight (2012-2014)",
+          "Lexus CT 200h (2012-2014)",
+          "Toyota Auris Hybrid (2013-2015)"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "ABS actuator failure (can be an expensive fix, listen for buzzing from the engine bay)",
+          "Hybrid battery degradation (less common on well-maintained examples, but check battery health if possible)",
+          "EGR valve and cooler clogging (can lead to rough idling or reduced performance)",
+          "Multi-Function Display (MFD) screen delamination or failure"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Icon",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota Prius is a fantastic choice if you're looking for a super reliable and incredibly fuel-efficient car. The 2013 model falls within the XW30 generation, specifically after the 2012 facelift. This means you get the benefit of any early production kinks being ironed out, along with slightly updated styling and features. It's renowned for its bulletproof reliability, especially the hybrid system, which often outlasts the rest of the car. It's a comfortable cruiser, easy to drive, and perfect for both city commutes and longer journeys where its hybrid system really shines.",
+        "priceAnalysis": "Based on current UK market trends for February 2026, a 2013 Toyota Prius, particularly a mid-range 'Icon' trim with 60,000-80,000 miles, typically fetches between \u00a37,000 and \u00a39,000. While the provided anchor for a 2020 Excel is \u00a313,247, a 2013 model is significantly older and has already undergone the steepest part of its depreciation curve. Our target price reflects a well-maintained example offering excellent value for money.",
+        "runningCosts": "Running costs for a 2013 Prius are impressively low. Fuel economy is excellent, averaging around 60-65 mpg, which translates to roughly 11-12p per mile with current petrol prices. Road tax (VED) is free for this model year as it falls into Band A due to its low CO2 emissions (for cars registered before April 2017). Insurance costs are moderate, typically ranging from \u00a3400-\u00a3700 per year depending on your personal circumstances.",
+        "targetPrice": 7800,
+        "trimReasoning": "The 'Icon' trim (or 'T4' in earlier pre-facelift models) is the sweet spot for the 2013 Prius. It gives you a great balance of essential features without paying a premium for the top-tier 'Excel' (or 'T Spirit') trim. You'll typically find it includes useful additions like a touchscreen infotainment system, rear parking camera, Bluetooth connectivity, and 17-inch alloy wheels, making it a very comfortable and convenient car for daily use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Climate control",
+            "15-inch alloy wheels",
+            "CD player with AUX input",
+            "Electric windows"
+          ],
+          "name": "Active (T3)",
+          "priceNew": 21000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Toyota Touch 2 infotainment with DAB radio",
+            "Rear parking camera",
+            "Bluetooth connectivity",
+            "Satellite navigation"
+          ],
+          "name": "Icon (T4)",
+          "priceNew": 22500,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "JBL premium sound system",
+            "Adaptive cruise control",
+            "Pre-Crash Safety system",
+            "Heated front seats"
+          ],
+          "name": "Excel (T Spirit)",
+          "priceNew": 24500,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 650,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7800,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.2,
+            "value": 7000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 6300,
+            "year": "2028"
+          },
+          {
+            "percentage": 9.5,
+            "value": 5700,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.8,
+            "value": 5200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2013 Toyota Prius now is a smart move because it's already absorbed the vast majority of its depreciation. While it will continue to lose some value, the rate of loss in absolute terms is much slower compared to a newer car. You're getting a highly reliable and economical vehicle at a price point where future depreciation will be minimal, making it a great long-term hold.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 7650,
+          "source": "AutoTrader",
+          "title": "2013 Toyota Prius 1.8 VVT-i Icon CVT 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 7995,
+          "source": "Motors.co.uk",
+          "title": "2013 Toyota Prius 1.8 VVT-i Icon Hatchback 5dr Petrol Hybrid CVT",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 7300,
+          "source": "Independent Dealer",
+          "title": "Toyota Prius 1.8 VVT-i Icon CVT (2013)",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "carName": "Mercedes GLS",
+  "slug": "mercedes-gls-x167",
+  "generationContext": "X167 (2019\u2013present)",
+  "generatedAt": "2026-04-18T11:06:07.932Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes GLS",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "330 hp",
+        "mpg": "35.3 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "High safety standards, typical for Mercedes-Benz luxury SUVs."
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X7",
+          "Audi Q7",
+          "Land Rover Discovery"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Bolting of 48V ground connection (recall)",
+          "Potential issues with air suspension components",
+          "Complex infotainment glitches"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "GLS 400d AMG Line Premium Plus",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes GLS (X167 generation, launched in 2019) is a fantastic choice if you're after a truly luxurious and spacious SUV. It offers incredible comfort for seven passengers, a commanding driving position, and a very refined ride. It's packed with technology and feels incredibly premium, making it a great used buy now that the initial depreciation hit has been absorbed. It's perfect for long family trips or just cruising in ultimate comfort.",
+        "priceAnalysis": "Buying a 2019 model means you're getting a car that's already taken the biggest depreciation hit. Our target price of \u00a348,000 for a well-specified 400d AMG Line Premium Plus represents excellent value compared to its original new price, giving you a lot of luxury for your money. Prices are fairly stable for this age now, so you won't see massive drops year-on-year.",
+        "runningCosts": "Annual road tax is \u00a3200. Insurance group 50 means it's one of the most expensive cars to insure, so definitely get some quotes! Fuel costs will be high due to its size and weight, even with the 35.3 mpg from the diesel engine. Servicing at a Mercedes specialist can also be pricey, so factor that into your budget.",
+        "targetPrice": 48000,
+        "trimReasoning": "The GLS 400d AMG Line Premium Plus is the sweet spot. The 400d engine offers a great balance of power and (relative) efficiency for such a large vehicle. The 'Premium Plus' trim adds a huge amount of desirable features like a panoramic sunroof, Burmester sound system, augmented reality navigation, and more advanced driver assistance tech, making it feel truly special without a massive jump in used price compared to lower trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "21-inch AMG alloy wheels",
+            "LED headlights",
+            "MBUX infotainment system with two 12.3-inch displays",
+            "Heated front seats",
+            "Electric tailgate"
+          ],
+          "name": "GLS 400d AMG Line",
+          "priceNew": 85000,
+          "priceUsed": 44000
+        },
+        {
+          "features": [
+            "22-inch AMG alloy wheels",
+            "Multibeam LED headlights",
+            "Panoramic sliding sunroof",
+            "Burmester surround sound system",
+            "Keyless-Go comfort package"
+          ],
+          "name": "GLS 400d AMG Line Premium",
+          "priceNew": 90000,
+          "priceUsed": 46500
+        },
+        {
+          "features": [
+            "23-inch AMG alloy wheels",
+            "Augmented reality navigation",
+            "Head-up display",
+            "Driving Assistance Package Plus",
+            "Heated and cooled front seats"
+          ],
+          "name": "GLS 400d AMG Line Premium Plus",
+          "priceNew": 98000,
+          "priceUsed": 48000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4625,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 48000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.5,
+            "value": 42000,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.1,
+            "value": 37000,
+            "year": "2028"
+          },
+          {
+            "percentage": 68.8,
+            "value": 33000,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.5,
+            "value": 29500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The GLS, like most luxury SUVs, depreciates significantly in its first few years. Buying a 2019 model means you're picking it up after the steepest part of the depreciation curve. While it will continue to lose value, the rate of loss in absolute pounds will be much slower than buying new, making it a smart financial move for a premium vehicle.",
+        "totalValueLostPercent": 38.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 47500,
+          "source": "AutoTrader",
+          "title": "2019 Mercedes-Benz GLS 400d AMG Line Premium Plus 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=mercedes-benz&model=gls&year-from=2019",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/mercedes_gls_x167.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 46995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Mercedes-Benz GLS 400d AMG Line Premium Plus 7 Seat",
+          "url": "https://www.motors.co.uk/car-search?make=mercedes-benz&model=gls&year-from=2019",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/mercedes_gls_x167.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 49000,
+          "source": "Independent Dealer",
+          "title": "2019 Mercedes-Benz GLS 400d AMG Line Premium Plus 4MATIC",
+          "url": "https://www.autotrader.co.uk/car-search?make=mercedes-benz&model=gls&year-from=2019",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/mercedes_gls_x167.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Twingo",
+  "slug": "renault-twingo-cnk",
+  "generationContext": "2nd Generation (2007\u20132014)",
+  "generatedAt": "2026-03-25T15:19:41.137Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Twingo",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75 hp (1.2 16V)",
+        "mpg": "51 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4-star Euro NCAP (2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Fiat 500",
+          "Toyota Aygo",
+          "Citroen C1"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Electric power steering pump failure",
+          "Rear axle bushes wear (knocking over bumps)",
+          "Window regulators failing",
+          "Coil packs and spark plugs on 1.2 16V engines (misfires)",
+          "Water ingress into boot/tailgate"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Twingo from this generation (2007-2014) is a brilliant little city car. It's super compact, easy to park, and generally very cheap to run. It's got a surprisingly spacious interior for its size, especially with the sliding rear seats, making it quite practical for urban life. While it's not the most exciting car (unless you go for the RS!), it's a solid, no-frills option if you need reliable, affordable transport.",
+        "priceAnalysis": "For a 2011 model, you're looking at a car that's already hit the bottom of its depreciation curve. Prices are very low, making it an excellent budget buy. You'll find plenty of examples under \u00a33,000, with well-maintained ones fetching a bit more. The market for these older, smaller petrol cars remains stable due to their low running costs and insurance groups.",
+        "runningCosts": "Running costs are a big plus for the Twingo. Fuel economy for the 1.2 16V is around 51 mpg, which at current petrol prices (approx. \u00a31.45/litre) works out to about 13 pence per mile. Road tax (VED) for a 2011 1.2 16V model is typically around \u00a330 a year. Insurance groups are low, making premiums very affordable, especially for younger drivers or those with a good no-claims bonus.",
+        "targetPrice": 2500,
+        "trimReasoning": "The Dynamique trim is the sweet spot for the Twingo. It adds a few nice-to-have features over the basic Expression, like alloy wheels, front fog lights, air conditioning, and electric mirrors, without pushing the price up too much. It makes the car feel a bit more modern and comfortable for daily driving, without sacrificing the Twingo's core value proposition. The GT and RS models are fun, but they're rarer and command a premium, making the Dynamique the best all-rounder for value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Remote central locking",
+            "CD player with AUX input",
+            "Body-coloured bumpers"
+          ],
+          "name": "Expression",
+          "priceNew": 8500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Air conditioning",
+            "Front fog lights",
+            "Electric heated door mirrors",
+            "Leather steering wheel"
+          ],
+          "name": "Dynamique",
+          "priceNew": 9800,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sport suspension",
+            "Sport seats",
+            "Bluetooth connectivity",
+            "Cruise control"
+          ],
+          "name": "GT",
+          "priceNew": 11500,
+          "priceUsed": 3200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 16,
+            "value": 2100,
+            "year": "2027"
+          },
+          {
+            "percentage": 14,
+            "value": 1800,
+            "year": "2028"
+          },
+          {
+            "percentage": 11,
+            "value": 1600,
+            "year": "2029"
+          },
+          {
+            "percentage": 12.5,
+            "value": 1400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2011 Twingo means you're getting a car that's already taken the biggest hit in depreciation. Its value will continue to drop, but at a much slower rate in absolute terms. You're essentially buying at the bottom of the curve, so you won't lose a huge amount of money when you eventually sell it, making it a very cost-effective choice.",
+        "totalValueLostPercent": 44
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2395,
+          "source": "AutoTrader",
+          "title": "2011 Renault Twingo 1.2 16V Dynamique 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 2150,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Renault Twingo 1.2 Expression 3dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 3199,
+          "source": "Independent Dealer",
+          "title": "2012 Renault Twingo 1.2 TCe GT 3dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

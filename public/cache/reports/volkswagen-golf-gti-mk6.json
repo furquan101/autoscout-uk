@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Golf GTI",
+  "slug": "volkswagen-golf-gti-mk6",
+  "generationContext": "Mk6 (2009\u20132012)",
+  "generatedAt": "2026-03-25T16:07:19.801Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Golf GTI",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "207 bhp",
+        "mpg": "37-42 mpg",
+        "reliabilityScore": "Good, but check service history for known issues",
+        "safetyRating": "5-star Euro NCAP (2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus ST (Mk2/Mk3)",
+          "Renault Megane RS (Mk3)",
+          "Audi S3 (8P)"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Timing chain tensioner (critical, ensure updated)",
+          "PCV valve failure",
+          "Water pump leaks",
+          "Carbon buildup on intake valves",
+          "DSG mechatronics unit (if automatic)"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "Standard GTI",
+        "maxOwners": 4,
+        "modelReasoning": "The Mk6 Golf GTI is a fantastic blend of performance, practicality, and everyday usability. It's quick enough to be fun, comfortable for daily driving, and still looks sharp. It's a proper hot hatch icon that holds its value relatively well for its age, especially if well-maintained. Buying one now means you're getting a lot of car for your money, and depreciation has largely flattened out.",
+        "priceAnalysis": "For a 2011 Mk6 Golf GTI in good condition with average mileage (80k-110k), you should expect to pay in the region of \u00a37,500-\u00a38,500. Prices can vary significantly based on service history, condition, and whether it's an Edition 35 model, which can fetch a premium. Be wary of heavily modified examples unless you know what you're looking for.",
+        "runningCosts": "Fuel costs will be around 16-18p per mile. Road tax for a 2011 model will be about \u00a3250-\u00a3300 annually. Insurance can be moderate to high, typically in groups 30-34, so get a quote. Maintenance can be higher than a standard Golf due to performance parts and the known issues, so factor in a good service budget.",
+        "targetPrice": 8000,
+        "trimReasoning": "The standard GTI trim offers all the performance and key features you need. While optional extras like leather seats or sat-nav are nice, they don't significantly impact the driving experience or resale value on a car of this age. The 'Edition 35' offers a bit more power and unique styling, but you'll pay a premium for it, and the standard GTI is already a brilliant package."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Sports seats",
+            "Dual-zone climate control",
+            "17-inch alloy wheels",
+            "GTI specific styling",
+            "Touchscreen infotainment"
+          ],
+          "name": "GTI",
+          "priceNew": 25000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Dynaudio sound system (optional)",
+            "18-inch alloy wheels (optional)"
+          ],
+          "name": "GTI with Leather & Sat Nav",
+          "priceNew": 27000,
+          "priceUsed": 8200
+        },
+        {
+          "features": [
+            "235 bhp engine",
+            "Unique 'Watkins Glen' 18-inch alloy wheels",
+            "Edition 35 specific styling and badging",
+            "LED daytime running lights",
+            "Part-leather 'Jacky' tartan seats"
+          ],
+          "name": "GTI Edition 35",
+          "priceNew": 28500,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8000,
+            "year": "2026"
+          },
+          {
+            "percentage": 6.25,
+            "value": 7500,
+            "year": "2027"
+          },
+          {
+            "percentage": 6.67,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.14,
+            "value": 6500,
+            "year": "2029"
+          },
+          {
+            "percentage": 7.69,
+            "value": 6000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its steepest depreciation curve. Most of its value loss has already happened. From here on, depreciation will be much slower, mainly influenced by mileage, condition, and maintenance history. This means you're likely to lose less money on it year-on-year compared to a newer car.",
+        "totalValueLostPercent": 25
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 95000,
+          "price": 7800,
+          "source": "AutoTrader",
+          "title": "2011 Volkswagen Golf GTI 2.0 TSI 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/2011/volkswagen/golf-gti"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 9200,
+          "source": "Motors.co.uk",
+          "title": "2011 Volkswagen Golf GTI Edition 35 2.0 TSI 5dr",
+          "url": "https://www.motors.co.uk/car-details/2011/volkswagen/golf-gti-edition-35"
+        },
+        {
+          "condition": "Fair",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 7200,
+          "source": "Independent Dealer",
+          "title": "2011 Volkswagen Golf GTI 2.0 TSI 5dr (Leather)",
+          "url": "https://www.independentdealer.co.uk/car-details/2011/volkswagen/golf-gti"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

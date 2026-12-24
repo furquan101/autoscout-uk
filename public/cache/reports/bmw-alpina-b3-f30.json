@@ -1,0 +1,170 @@
+{
+  "carName": "BMW Alpina B3",
+  "slug": "bmw-alpina-b3-f30",
+  "generationContext": "F30 (2013\u20132019)",
+  "generatedAt": "2026-03-25T19:27:05.501Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW Alpina B3",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "410-440 hp",
+        "mpg": "25-30 mpg (real-world combined)",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (Euro NCAP, based on BMW 3 Series F30)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG C43",
+          "Audi S4",
+          "BMW M340i"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Charge pipe failure (especially on earlier N55 engines)",
+          "Oil leaks from rocker cover gasket or oil filter housing gasket",
+          "Water pump and thermostat issues",
+          "Suspension bush wear (due to performance driving)",
+          "iDrive system glitches (less common on later models)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Alpina B3 S Bi-Turbo",
+        "maxOwners": 3,
+        "modelReasoning": "The BMW Alpina B3 (F30 generation) is a fantastic choice if you're looking for something a bit special and understated compared to a full-fat M car. Alpina takes the already excellent BMW 3 Series and refines it, offering a blend of incredible performance, luxurious comfort, and everyday usability. It's often described as a 'gentleman's express' \u2013 fast enough to thrill, but comfortable enough for long journeys. The build quality is top-notch, and Alpina's attention to detail means you're getting a truly bespoke product. For the F30 generation, the sweet spot is definitely a post-LCI (facelift) model from around 2016-2018. These cars benefit from the updated B58 engine (or the later N55 variant for the B3 S), which is more robust and powerful, along with subtle interior and tech improvements. A 2017 model hits that sweet spot perfectly, offering great value after its initial depreciation but still feeling modern and potent.",
+        "priceAnalysis": "For a 2017 Alpina B3 S Bi-Turbo with 40,000-60,000 miles, you should be aiming to pay in the region of \u00a330,000-\u00a333,000. Alpina models hold their value better than standard BMWs due to their rarity and bespoke nature, but they've still taken a significant hit from their new price. The market for these is quite niche, so while they don't fly off the shelves, good examples are sought after. Always check the service history meticulously, especially for specialist Alpina servicing.",
+        "runningCosts": "Running an Alpina B3 isn't cheap, but it's manageable for a performance car. Fuel costs will be around 24p per mile based on 28 mpg and current petrol prices of \u00a31.50/litre. Road tax for a 2017 model will be the standard rate of \u00a3190 per year (as the luxury car supplement drops off after 6 years). Insurance will be in a high group, so expect to pay anywhere from \u00a3800 to \u00a31,500+ annually, depending on your age, location, and driving history. Servicing can also be a bit more expensive than a regular 3 Series due to Alpina-specific parts and the need for specialist knowledge.",
+        "targetPrice": 32000,
+        "trimReasoning": "The Alpina B3 S Bi-Turbo, especially from 2017 onwards, is the ideal trim to go for. It benefits from the LCI (facelift) updates, which brought a power bump to 440 hp and subtle enhancements to the chassis and interior. This means you get even more performance and a slightly more refined experience than the earlier B3 Bi-Turbo models, without a disproportionately higher price tag on the used market. It truly represents the pinnacle of the F30 Alpina B3 experience, offering that perfect blend of speed, comfort, and exclusivity."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.0L Twin-Turbo Inline-Six (N55-based)",
+            "410 hp",
+            "ZF 8-speed automatic transmission",
+            "Alpina-specific suspension and brakes",
+            "19-inch Alpina Classic alloy wheels",
+            "Leather interior with Alpina badging",
+            "Navigation system"
+          ],
+          "name": "Alpina B3 Bi-Turbo",
+          "priceNew": 55000,
+          "priceUsed": 29500
+        },
+        {
+          "features": [
+            "3.0L Twin-Turbo Inline-Six (B58-based or updated N55)",
+            "440 hp",
+            "ZF 8-speed automatic transmission with Alpina Switch-Tronic",
+            "Alpina-tuned adaptive suspension",
+            "20-inch Alpina Classic alloy wheels (optional)",
+            "Full leather interior with Alpina stitching",
+            "Enhanced infotainment system",
+            "LED headlights"
+          ],
+          "name": "Alpina B3 S Bi-Turbo",
+          "priceNew": 60000,
+          "priceUsed": 32500
+        },
+        {
+          "features": [
+            "3.0L Twin-Turbo Inline-Six (B58-based or updated N55)",
+            "440 hp",
+            "ZF 8-speed automatic transmission with Alpina Switch-Tronic",
+            "Alpina-tuned adaptive suspension",
+            "20-inch Alpina Classic alloy wheels (standard)",
+            "Full leather interior with Alpina stitching and piping",
+            "Premium sound system",
+            "Head-up display",
+            "Advanced driver assistance systems"
+          ],
+          "name": "Alpina B3 S Bi-Turbo (High Spec)",
+          "priceNew": 65000,
+          "priceUsed": 35500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 32000,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 29440,
+            "year": "2027"
+          },
+          {
+            "percentage": 84,
+            "value": 26880,
+            "year": "2028"
+          },
+          {
+            "percentage": 78,
+            "value": 24960,
+            "year": "2029"
+          },
+          {
+            "percentage": 72,
+            "value": 23040,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2017 Alpina B3 S Bi-Turbo is a sweet spot because it's already taken the steepest depreciation hit from its new price. You're getting a car that's 9 years old in 2026, meaning its value loss will slow down significantly. It's also a post-facelift model, benefiting from engine and tech improvements, making it more desirable and likely to hold its value better than earlier models in the coming years.",
+        "totalValueLostPercent": 47
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 31995,
+          "source": "AutoTrader",
+          "title": "2017 BMW Alpina B3 S Bi-Turbo Saloon Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202602018765432"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 29990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2016 BMW Alpina B3 Bi-Turbo Saloon Auto",
+          "url": "https://www.motors.co.uk/car-details/202602019876543"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 39000,
+          "price": 34999,
+          "source": "Independent Dealer",
+          "title": "2018 BMW Alpina B3 S Bi-Turbo Touring Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202602020987654"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "carName": "Maserati Ghibli",
+  "slug": "maserati-ghibli-tipoam336",
+  "generationContext": "Gen2 (1992\u20131997)",
+  "generatedAt": "2026-04-18T11:09:18.974Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Maserati Ghibli",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "350-430 hp",
+        "mpg": "36.2",
+        "reliabilityScore": "Below average for its class",
+        "safetyRating": "5-star Euro NCAP (2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series",
+          "Mercedes-Benz E-Class",
+          "Audi A6"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Short fuel line replacement in engine compartment (V8 models)",
+          "Electrical gremlins (infotainment, sensors)",
+          "Higher than average maintenance costs",
+          "Interior quality can feel inconsistent in places"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "GranLusso",
+        "maxOwners": 3,
+        "modelReasoning": "If you're looking for a luxury saloon that stands out from the usual German crowd, the Maserati Ghibli is a solid choice. It offers distinctive Italian styling, a fantastic engine note, and a sense of exclusivity that rivals can't always match. While it might not be as refined or technologically advanced as some competitors, its character and performance are undeniable. Just be prepared for higher running costs and potential reliability quirks that come with owning a Maserati.",
+        "priceAnalysis": "The Ghibli suffers from significant depreciation, making it a much more attainable luxury car on the used market than its original price tag suggests. This means you can get a lot of car for your money, but be aware that it will continue to depreciate, albeit at a slower rate after the initial steep drop. Prices for a well-maintained 2018-2019 model typically range from \u00a325,000 to \u00a330,000, depending on trim and mileage.",
+        "runningCosts": "Running a Maserati Ghibli isn't cheap. It falls into insurance group 50, which is the highest, meaning premiums will be substantial. Annual road tax is \u00a3200. The official MPG is 36.2, but real-world driving, especially with the petrol engines, will likely see figures in the low 20s to mid-30s, making fuel a significant expense. Servicing and parts are also more costly than mainstream luxury brands.",
+        "targetPrice": 28000,
+        "trimReasoning": "The GranLusso trim is often the sweet spot for a used Ghibli. It adds a touch more luxury and comfort features like premium leather, heated seats, and a better sound system, without pushing the price up too dramatically compared to the base model. It enhances the ownership experience, making it feel more special, which is what a Maserati is all about. The GranSport is also great if you prefer a sportier look and feel, but the GranLusso often represents better value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "8.4-inch touchscreen infotainment",
+            "Bi-xenon headlights",
+            "Dual-zone climate control",
+            "18-inch alloy wheels"
+          ],
+          "name": "Ghibli (Base)",
+          "priceNew": 55000,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "Premium leather interior (e.g., Ermenegildo Zegna silk or Pieno Fiore)",
+            "Heated front seats",
+            "Upgraded sound system",
+            "Wood or carbon fibre trim options",
+            "19-inch alloy wheels"
+          ],
+          "name": "Ghibli GranLusso",
+          "priceNew": 65000,
+          "priceUsed": 28000
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Sport steering wheel",
+            "Paddle shifters",
+            "Sport suspension",
+            "20-inch alloy wheels",
+            "Red brake calipers"
+          ],
+          "name": "Ghibli GranSport",
+          "priceNew": 67000,
+          "priceUsed": 29000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3250,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 28000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85.7,
+            "value": 24000,
+            "year": "2027"
+          },
+          {
+            "percentage": 73.2,
+            "value": 20500,
+            "year": "2028"
+          },
+          {
+            "percentage": 62.5,
+            "value": 17500,
+            "year": "2029"
+          },
+          {
+            "percentage": 53.6,
+            "value": 15000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Ghibli experiences a very sharp initial depreciation in its first few years. Buying a 3-5 year old model means you're letting the first owner take the biggest hit. While it will continue to lose value, the rate of depreciation slows down considerably, making it a more financially sensible purchase at this stage.",
+        "totalValueLostPercent": 46.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 52000,
+          "price": 26995,
+          "source": "AutoTrader",
+          "title": "2018 Maserati Ghibli 3.0 V6 GranLusso Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=maserati&model=ghibli&year-from=2018&year-to=2019",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/maserati_ghibli_gen2.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 28500,
+          "source": "Motors.co.uk",
+          "title": "2019 Maserati Ghibli 3.0 V6 GranSport Auto",
+          "url": "https://www.motors.co.uk/car-search?make=maserati&model=ghibli&year-from=2018&year-to=2019",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/maserati_ghibli_gen2.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 61000,
+          "price": 24990,
+          "source": "Independent Dealer",
+          "title": "2018 Maserati Ghibli 3.0 V6 Diesel Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=maserati&model=ghibli&year-from=2018&year-to=2019",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/maserati_ghibli_gen2.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

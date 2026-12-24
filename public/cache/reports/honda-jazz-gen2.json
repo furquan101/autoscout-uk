@@ -1,0 +1,158 @@
+{
+  "carName": "Honda Jazz",
+  "slug": "honda-jazz-gen2",
+  "generationContext": "GE (2008\u20132015)",
+  "generatedAt": "2026-03-25T13:04:49.850Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda Jazz",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "90-100 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Yaris",
+          "Suzuki Swift",
+          "Ford Fiesta"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Coil packs (can cause misfires)",
+          "Rear brake binding",
+          "Suspension bushes (front lower arms)",
+          "Minor rust around wheel arches/sills (check carefully)",
+          "Air conditioning issues (compressor/condenser)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "EX",
+        "maxOwners": 3,
+        "modelReasoning": "The Honda Jazz (GE generation, 2008-2015) is a fantastic choice if you're looking for a super practical, reliable, and economical small car. It's famous for its 'Magic Seats' which offer incredible versatility for carrying passengers or large items, making it surprisingly spacious for its size. It's also known for being incredibly dependable and cheap to run, making it a smart buy for someone on a budget who needs a car that just works. We're focusing on the 2013 model as it benefits from any mid-cycle refinements while having already taken the biggest hit on depreciation.",
+        "priceAnalysis": "For a 2013 Honda Jazz, especially the EX trim with around 60,000-80,000 miles, you should be looking to pay around \u00a35,200. Prices for this generation have stabilised significantly, meaning you're buying into a very flat depreciation curve from here on out. Always compare similar models on AutoTrader and Motors.co.uk to ensure you're getting a fair deal.",
+        "runningCosts": "Fuel costs for a petrol Jazz average around 13p per mile (based on 50 mpg and current petrol prices). Road tax for a 2013 model is about \u00a3150 a year. Insurance is generally low, typically \u00a3400-\u00a3700 annually depending on your personal details and driving history.",
+        "targetPrice": 5200,
+        "trimReasoning": "The EX trim is our top pick because it usually comes with some nice extras like a panoramic glass roof, cruise control, and climate control, which make a big difference to comfort and the overall driving experience without adding much to the used price. It feels a bit more premium than the S or ES models but still keeps those great running costs and reliability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 11500,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Front fog lights",
+            "USB connectivity"
+          ],
+          "name": "ES",
+          "priceNew": 13000,
+          "priceUsed": 4700
+        },
+        {
+          "features": [
+            "Panoramic glass roof",
+            "Climate control",
+            "Cruise control",
+            "Automatic headlights",
+            "Rain-sensing wipers"
+          ],
+          "name": "EX",
+          "priceNew": 14500,
+          "priceUsed": 5200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 550,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5200,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.5,
+            "value": 4500,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 3900,
+            "year": "2028"
+          },
+          {
+            "percentage": 65.4,
+            "value": 3400,
+            "year": "2029"
+          },
+          {
+            "percentage": 57.7,
+            "value": 3000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2013 Honda Jazz now means you're getting a car that has already gone through its steepest depreciation. From here, the value loss will be much slower, making it a very cost-effective car to own for several years. You're essentially buying at the bottom of its depreciation curve.",
+        "totalValueLostPercent": 42.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 65000,
+          "price": 5300,
+          "source": "Independent Dealer",
+          "title": "2013 Honda Jazz 1.4 i-VTEC EX, Panoramic Roof",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 4800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Honda Jazz 1.2 i-VTEC ES, Low Miles for Age",
+          "url": "https://www.motors.co.uk/car-details/202602018765432"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 58000,
+          "price": 5600,
+          "source": "AutoTrader",
+          "title": "2014 Honda Jazz 1.4 i-VTEC EX, Excellent Condition",
+          "url": "https://www.autotrader.co.uk/car-details/202602011122334"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

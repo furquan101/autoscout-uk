@@ -1,0 +1,149 @@
+{
+  "carName": "Toyota Camry",
+  "slug": "toyota-camry",
+  "generatedAt": "2026-03-24T17:30:51.780Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Camry",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "215 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Lexus ES 300h",
+          "Skoda Superb iV",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Infotainment system glitches (minor)",
+          "12V auxiliary battery degradation (common in older hybrids)",
+          "Minor brake wear (due to regenerative braking)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Excel",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Camry Hybrid is a fantastic choice if you're looking for a super reliable, comfortable, and fuel-efficient saloon. It's built to last, handles long journeys with ease, and won't sting you at the pumps. Toyota's hybrid system is tried and tested, meaning fewer headaches down the line and excellent long-term durability.",
+        "priceAnalysis": "Based on current UK market trends for 3-4 year old Toyota hybrids, a 2020 Camry Excel with around 40k-60k miles should realistically be bought for around \u00a319,500. Prices can vary by location and condition, but this is a fair target for a well-maintained example. Toyota's strong resale value means you're not getting a huge discount, but you're buying into a stable asset.",
+        "runningCosts": "Fuel costs will be around 13-15 pence per mile, depending on your driving style and current petrol prices. Road tax (VED) for a hybrid registered after April 2017 is \u00a3170 per year. Insurance will be moderate for a car of this size and power, typically in the \u00a3400-\u00a3800 range annually, depending on your personal circumstances.",
+        "targetPrice": 19500,
+        "trimReasoning": "The Excel trim is the sweet spot. It adds luxuries like leather upholstery, a larger infotainment screen with navigation, heated front seats, and a premium JBL sound system, without a massive jump in price over the Design trim. These features significantly enhance comfort and the overall driving experience, making it feel more premium for not much extra cash."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED headlights",
+            "8-inch Toyota Touch 2 multimedia system",
+            "Reversing camera",
+            "Adaptive cruise control",
+            "Dual-zone climate control"
+          ],
+          "name": "Design",
+          "priceNew": 30495,
+          "priceUsed": 17500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "JBL premium sound system",
+            "Blind Spot Monitor",
+            "Rear Cross Traffic Alert",
+            "Satellite navigation"
+          ],
+          "name": "Excel",
+          "priceNew": 33395,
+          "priceUsed": 19500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1365,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 19500,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 17550,
+            "year": "2027"
+          },
+          {
+            "percentage": 17,
+            "value": 16185,
+            "year": "2028"
+          },
+          {
+            "percentage": 23,
+            "value": 15015,
+            "year": "2029"
+          },
+          {
+            "percentage": 28,
+            "value": 14040,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Camry at a great point in its depreciation curve. The steepest drops have already happened in its first few years. From here, while it will continue to lose value, the annual percentage loss will be much slower, making it a more stable asset to own for the next few years compared to buying new.",
+        "totalValueLostPercent": 28
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 45000,
+          "price": 19250,
+          "source": "AutoTrader",
+          "title": "2020 Toyota Camry 2.5 VVT-i Hybrid Excel Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2020-toyota-camry-excel-hybrid-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 52000,
+          "price": 17800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Toyota Camry 2.5 VVT-i Hybrid Design Auto",
+          "url": "https://www.motors.co.uk/car-details/2020-toyota-camry-design-hybrid-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 60000,
+          "price": 18500,
+          "source": "Independent Dealer",
+          "title": "2019 Toyota Camry 2.5 VVT-i Hybrid Excel Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2019-toyota-camry-excel-hybrid-birmingham"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Vauxhall Zafira",
+  "slug": "vauxhall-zafira-zafira-life",
+  "generationContext": "Zafira Life (2019\u2013present)",
+  "generatedAt": "2026-03-25T18:32:16.211Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Zafira Life",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "120-180 hp",
+        "mpg": "40-50 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Tourneo Custom",
+          "Volkswagen Caravelle",
+          "Citro\u00ebn Spacetourer"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "AdBlue system faults (check for warning lights)",
+          "DPF (Diesel Particulate Filter) clogging if used for short journeys",
+          "Sliding door mechanism issues (check for smooth operation)",
+          "Minor infotainment system glitches"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Elite",
+        "maxOwners": 2,
+        "modelReasoning": "The Vauxhall Zafira Life is a fantastic choice if you need serious space for a large family or for carrying lots of gear. It's essentially a comfortable van with windows, offering huge practicality, a flexible seating arrangement (often 7 or 8 seats), and a surprisingly car-like driving experience for its size. It's reliable, economical for a vehicle of its type thanks to efficient diesel engines, and generally well-equipped. It's perfect for long journeys with a full load.",
+        "priceAnalysis": "For a 2020 Zafira Life, you're looking at a sweet spot where the steepest depreciation has already occurred. Prices for well-maintained models with average mileage are stable, offering good value for money compared to buying new. Expect to pay a premium for higher trims like Elite, but they often come with desirable features that enhance comfort and usability.",
+        "runningCosts": "For a 1.5L or 2.0L diesel, expect around 40-45 mpg combined, which works out to roughly 15-17 pence per mile at current UK diesel prices. Road tax (VED) for models registered after April 2017 is \u00a3190 per year. Insurance costs will vary but expect them to be moderate for a large family MPV, likely in the \u00a3500-\u00a3900 per year range.",
+        "targetPrice": 20000,
+        "trimReasoning": "The Elite trim is the sweet spot because it adds a touch of luxury and convenience features that make daily driving and long trips much more enjoyable. You get things like a panoramic glass roof, more advanced infotainment, and often better interior finishes compared to the base models, all without a huge jump in price on the used market. It feels less like a commercial vehicle and more like a family car."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Cruise control"
+          ],
+          "name": "Edition",
+          "priceNew": 30000,
+          "priceUsed": 17500
+        },
+        {
+          "features": [
+            "7-inch touchscreen with Sat Nav",
+            "Apple CarPlay/Android Auto",
+            "Panoramic glass roof",
+            "Dual-zone climate control",
+            "Rear parking sensors"
+          ],
+          "name": "Business Edition",
+          "priceNew": 33000,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Head-up display",
+            "Power sliding doors",
+            "17-inch alloy wheels"
+          ],
+          "name": "Elite",
+          "priceNew": 37000,
+          "priceUsed": 22000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 20000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 18000,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 16000,
+            "year": "2028"
+          },
+          {
+            "percentage": 30,
+            "value": 14000,
+            "year": "2029"
+          },
+          {
+            "percentage": 38,
+            "value": 12400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 model in 2026 means it's already absorbed the steepest part of its depreciation curve. You're getting a relatively modern, practical vehicle at a significantly reduced price compared to new, and its value should stabilise more over the next few years, offering a more predictable resale value.",
+        "totalValueLostPercent": 38
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 19495,
+          "source": "AutoTrader",
+          "title": "2020 Vauxhall Zafira Life 2.0D Business Edition L2 8-seater",
+          "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 21999,
+          "source": "Motors.co.uk",
+          "title": "2020 Vauxhall Zafira Life 1.5D Elite L1 7-seater",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 18750,
+          "source": "Independent Dealer",
+          "title": "2019 Vauxhall Zafira Life 2.0D Edition L2 8-seater",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

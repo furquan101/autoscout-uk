@@ -1,0 +1,163 @@
+{
+  "carName": "Jaguar I-Pace",
+  "slug": "jaguar-i-pace-gen1",
+  "generationContext": "1st Generation (2018\u2013present)",
+  "generatedAt": "2026-03-25T14:15:09.515Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jaguar I-Pace",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "395 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Average. Early models had some software glitches, but many were resolved with updates. 12V battery issues and charging port faults are known.",
+        "safetyRating": "5-star Euro NCAP (2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi e-tron",
+          "Polestar 2",
+          "Tesla Model Y"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Infotainment system glitches (especially pre-Pivi Pro update)",
+          "12V battery drain",
+          "Charging port issues",
+          "Air suspension faults (less common)",
+          "Door handle mechanism issues"
+        ],
+        "idealMileage": "30,000\n50,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 2,
+        "modelReasoning": "The Jaguar I-Pace is a fantastic choice if you're looking for a stylish, engaging, and practical electric SUV. It drives really well, feeling more like a sports car than an SUV, and the interior is luxurious and well-appointed. While early models had some software quirks, most 2020 cars would have received updates, making them much smoother. It's a premium EV that has seen significant depreciation, making it a great used buy now.",
+        "priceAnalysis": "The I-Pace has experienced substantial depreciation, particularly with the general softening of the used EV market in late 2023 and 2024. This means you can now get a premium electric SUV for a fraction of its original price. A 2020 SE model with average mileage should be around \n18,000, offering excellent value compared to its rivals.",
+        "runningCosts": "As an EV, running costs are generally low. Home charging on a standard tariff (around 28p/kWh) would be about 8-10p per mile. With a smart tariff like Octopus Go/Intelligent Octopus (around 7.5p/kWh overnight), this drops to 2-3p per mile, making yearly costs very low. Road tax is free until April 2025, then \n195 per year. Insurance can be higher due to the premium badge and performance, so get quotes.",
+        "targetPrice": 18000,
+        "trimReasoning": "The SE trim hits the sweet spot for value. It adds desirable features like larger wheels, premium LED headlights, a powered tailgate, and more advanced safety tech over the base S model, without the significant price jump of the top-tier HSE. You get a lot of luxury and tech for your money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "18-inch alloy wheels",
+            "Pivi Pro infotainment (later models)",
+            "Heated front seats",
+            "Meridian Sound System"
+          ],
+          "name": "S",
+          "priceNew": 64495,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "Premium LED headlights with signature DRL",
+            "20-inch alloy wheels",
+            "Powered tailgate",
+            "Memory function for front seats",
+            "Blind Spot Assist",
+            "Adaptive Cruise Control"
+          ],
+          "name": "SE",
+          "priceNew": 69495,
+          "priceUsed": 18000
+        },
+        {
+          "features": [
+            "Matrix LED headlights",
+            "20-inch diamond turned alloy wheels",
+            "Windsor leather seats",
+            "Heated and cooled front seats",
+            "Adaptive Cruise Control with Steering Assist",
+            "360-degree Surround Camera"
+          ],
+          "name": "HSE",
+          "priceNew": 74495,
+          "priceUsed": 20500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1625,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 18000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 16000,
+            "year": "2027"
+          },
+          {
+            "percentage": 19.4,
+            "value": 14500,
+            "year": "2028"
+          },
+          {
+            "percentage": 27.8,
+            "value": 13000,
+            "year": "2029"
+          },
+          {
+            "percentage": 36.1,
+            "value": 11500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The I-Pace has already taken a significant hit in depreciation from new, especially with the general softening of the used EV market. Buying a 2020 model now means you're getting it after the steepest part of its depreciation curve, so future losses should be more gradual. It's a great time to buy if you want a premium EV without paying new car prices.",
+        "totalValueLostPercent": 36.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 41200,
+          "price": 17995,
+          "source": "AutoTrader",
+          "title": "2020 Jaguar I-Pace 294kW EV400 SE 90kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=jaguar&model=i+pace&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 50500,
+          "price": 15990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Jaguar I-Pace 294kW EV400 S 90kWh 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35800,
+          "price": 20450,
+          "source": "Independent Dealer",
+          "title": "2020 Jaguar I-Pace 294kW EV400 HSE 90kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=jaguar&model=i+pace&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

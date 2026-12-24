@@ -1,0 +1,165 @@
+{
+  "carName": "Ford Galaxy",
+  "slug": "ford-galaxy",
+  "generatedAt": "2026-03-24T16:09:09.242Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Galaxy",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-190 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Sharan",
+          "SEAT Alhambra",
+          "Citroen Grand C4 SpaceTourer"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "DPF issues (especially if only driven short distances)",
+          "EGR valve problems",
+          "Electrical glitches (infotainment, sensors)",
+          "Suspension component wear (due to vehicle weight)"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "Titanium",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Galaxy is a fantastic choice if you need serious space and practicality. It's a proper 7-seater, meaning adults can comfortably sit in all three rows, unlike some '5+2' setups. It's known for being comfortable, easy to drive for its size, and offers a huge boot when the rear seats are folded down. It's a solid, dependable family workhorse.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a well-maintained 2020 Ford Galaxy Titanium with around 30,000-50,000 miles should realistically sell for around \u00a318,980. You might find slightly cheaper Zetec models or pay a bit more for a higher-spec Vignale or lower mileage example, but this is a good target price for a balanced deal.",
+        "runningCosts": "For a 2.0 TDCi diesel, expect fuel costs of around 14-16 pence per mile, depending on driving style and current diesel prices. Road tax (VED) for a 2020 model will be in the region of \u00a3180-\u00a3220 per year. Insurance costs are moderate for an MPV, but will vary significantly based on your personal details and no-claims bonus.",
+        "targetPrice": 18980,
+        "trimReasoning": "The Titanium trim hits the sweet spot for the Galaxy. It adds a lot of desirable features over the entry-level Zetec, like better infotainment, parking sensors, automatic lights and wipers, and more comfortable seats, without jumping to the premium price tag of the Vignale. It offers the best balance of comfort, tech, and value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Ford SYNC 3 infotainment with 8-inch touchscreen",
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "Front and rear parking sensors"
+          ],
+          "name": "Zetec",
+          "priceNew": 30000,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "All Zetec features plus:",
+            "17-inch alloy wheels (different design)",
+            "Satellite navigation",
+            "Automatic headlights and wipers",
+            "Keyless entry and start",
+            "Sport seats",
+            "LED daytime running lights"
+          ],
+          "name": "Titanium",
+          "priceNew": 33000,
+          "priceUsed": 18980
+        },
+        {
+          "features": [
+            "All Titanium features plus:",
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Premium audio system",
+            "Rear view camera",
+            "Adaptive LED headlights",
+            "Panoramic sunroof (optional on Titanium)"
+          ],
+          "name": "Vignale",
+          "priceNew": 38000,
+          "priceUsed": 21500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1470,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 18980,
+            "year": "2026"
+          },
+          {
+            "percentage": 11,
+            "value": 16900,
+            "year": "2027"
+          },
+          {
+            "percentage": 9,
+            "value": 15400,
+            "year": "2028"
+          },
+          {
+            "percentage": 8,
+            "value": 14200,
+            "year": "2029"
+          },
+          {
+            "percentage": 8,
+            "value": 13100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Ford Galaxy like a 2020 model means you're past the steepest part of its depreciation curve. The initial big drop in value has already happened, so while it will continue to depreciate, the rate will be much slower, making it a smarter financial move than buying new.",
+        "totalValueLostPercent": 31
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 35400,
+          "price": 18500,
+          "source": "AutoTrader",
+          "title": "2020 Ford Galaxy 2.0 TDCi Titanium 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45100,
+          "price": 16995,
+          "source": "Motors.co.uk",
+          "title": "2020 Ford Galaxy 2.0 TDCi Zetec 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 50800,
+          "price": 19995,
+          "source": "Independent Dealer",
+          "title": "2019 Ford Galaxy 2.0 TDCi Titanium X 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

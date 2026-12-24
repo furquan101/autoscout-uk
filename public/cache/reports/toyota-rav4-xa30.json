@@ -1,0 +1,160 @@
+{
+  "carName": "Toyota RAV4",
+  "slug": "toyota-rav4-xa30",
+  "generationContext": "XA30 (2005\u20132012)",
+  "generatedAt": "2026-03-25T12:36:55.122Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota RAV4",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "158 hp",
+        "mpg": "30-35 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda CR-V (2007-2012)",
+          "Nissan Qashqai (2007-2013)",
+          "Ford Kuga (2008-2012)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Rear differential noise (listen for humming/whining from the back)",
+          "Air conditioning compressor failure (check if it blows cold)",
+          "Rust on subframe or suspension components (inspect underneath, especially if from coastal areas)",
+          "Clutch wear on manual models (check for slipping or high biting point)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "XT4 (or T4 post-facelift)",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota RAV4 from this generation (XA30, 2005-2012) is a fantastic choice if you're looking for a reliable, practical, and capable SUV without breaking the bank. It's known for its bulletproof Toyota reliability, comfortable ride, and decent off-road ability thanks to its intelligent all-wheel-drive system. It's a solid family car that can handle a bit of everything, from school runs to muddy tracks. Plus, parts are readily available and mechanics are familiar with them.",
+        "priceAnalysis": "For a 2009 RAV4, you're looking at a car that's already taken the vast majority of its depreciation hit. Prices are relatively stable now, mainly fluctuating based on condition, mileage, and service history. Expect to pay a fair price, as these are still sought after for their dependability. Don't expect huge discounts, but there's usually a little wiggle room.",
+        "runningCosts": "For a 2.0L petrol 2009 RAV4, fuel will be your biggest running cost. At around 32 mpg (realistic average) and current petrol prices of roughly \u00a31.50/litre, you're looking at about \u00a30.21 per mile. Road tax (VED) for a car of this age and engine size will be in a higher band, likely around \u00a3340 per year. Insurance costs will vary a lot depending on your personal circumstances, but expect to pay between \u00a3400-\u00a3700 annually. Maintenance is generally low thanks to Toyota's reliability, but budget for routine servicing and occasional wear-and-tear items.",
+        "targetPrice": 5500,
+        "trimReasoning": "The XT4 (or T4 if it's a post-facelift model) is the sweet spot for this generation. It adds some really useful features over the base XT3/T3, like alloy wheels, automatic climate control, cruise control, and often a better sound system. It feels a bit more premium without jumping to the top-spec XT5/T Spirit, which might have features you don't necessarily need and could be slightly more expensive to maintain. It's the best balance of comfort, features, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "XT3",
+          "priceNew": 19500,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "17-inch alloy wheels",
+            "Cruise control",
+            "Front fog lights",
+            "Leather steering wheel"
+          ],
+          "name": "XT4",
+          "priceNew": 21500,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Electric driver's seat",
+            "Parking sensors",
+            "Privacy glass",
+            "Keyless entry"
+          ],
+          "name": "XT5",
+          "priceNew": 24000,
+          "priceUsed": 6800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 425,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.1,
+            "value": 5000,
+            "year": "2027"
+          },
+          {
+            "percentage": 7.4,
+            "value": 4600,
+            "year": "2028"
+          },
+          {
+            "percentage": 8.7,
+            "value": 4200,
+            "year": "2029"
+          },
+          {
+            "percentage": 9.5,
+            "value": 3800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the vast majority of its depreciation has already occurred. You're buying it at a point where its value will decline much more slowly, mainly influenced by its condition, mileage, and how well it's maintained. This means you'll lose less money year-on-year compared to buying a newer car, making it a 'sweet spot' for minimal future depreciation.",
+        "totalValueLostPercent": 30.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 5295,
+          "source": "AutoTrader",
+          "title": "2009 Toyota RAV4 2.0 VVT-i XT4 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 4850,
+          "source": "Motors.co.uk",
+          "title": "2008 Toyota RAV4 2.0 VVT-i XT3 5dr Petrol",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 6199,
+          "source": "Independent Dealer",
+          "title": "2010 Toyota RAV4 2.0 VVT-i T4 5dr Petrol",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

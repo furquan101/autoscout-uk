@@ -1,0 +1,169 @@
+{
+  "carName": "BMW 2 Series",
+  "slug": "bmw-2-series-f87",
+  "generationContext": "F87 M2 (2016\u20132021)",
+  "generatedAt": "2026-03-25T13:25:04.489Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M2",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "365 hp",
+        "mpg": "35.8 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "Not rated specifically for M2, 2 Series Coupe received 5 stars in 2014 Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi RS3",
+          "Mercedes-AMG A45",
+          "Porsche 718 Cayman"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Charge pipe failure (can be upgraded)",
+          "Crank hub issues (rare but known on N55/S55 engines)",
+          "Minor electrical glitches",
+          "Worn suspension components on high mileage cars"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Original M2 (N55 engine)",
+        "maxOwners": 3,
+        "modelReasoning": "The F87 BMW M2 is an absolute blast to drive and a future classic. It perfectly blends everyday usability with serious track capability. The N55 engine in the original M2 is a proven performer, delivering thrilling power and a fantastic exhaust note. It's compact, agile, and provides an incredibly engaging driving experience that many modern performance cars struggle to match. For a pure driver's car that holds its value well, it's a solid choice.",
+        "priceAnalysis": "Used M2 prices have stabilised after initial depreciation, and they hold their value remarkably well compared to other performance coupes. The original M2, especially from 2018, offers a sweet spot where the steepest depreciation has passed, but you're still getting a relatively modern car with lower mileage. Expect to pay a premium for well-maintained examples, especially those with desirable options or the more powerful M2 Competition variant.",
+        "runningCosts": "Being a high-performance petrol car, running costs are higher than average. Fuel economy for the 3.0L engine is around 35.8 mpg, which at current UK petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon) works out to roughly 19p per mile. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year, plus a \u00a3390 'premium car' supplement for the first five years if the original list price was over \u00a340,000 (which the M2 was). Insurance will be in a higher group, so expect premiums to be significant, especially for younger drivers. Servicing costs will also be higher than a standard 2 Series.",
+        "targetPrice": 32000,
+        "trimReasoning": "While the M2 Competition offers more power with the S55 engine, the original M2 with the N55 is arguably the better value proposition. It's still incredibly potent, sounds fantastic, and offers a slightly more playful chassis feel to some. You get 95% of the M2 experience for a significantly lower price, making it the sweet spot for enthusiasts on a budget."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.0L N55 TwinPower Turbo engine (365hp)",
+            "M Sport differential",
+            "M Sport brakes",
+            "Adaptive M suspension",
+            "19-inch M light alloy wheels",
+            "Dakota leather upholstery",
+            "BMW iDrive infotainment with navigation",
+            "Xenon headlights"
+          ],
+          "name": "M2 (Original)",
+          "priceNew": 45000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "3.0L S55 TwinPower Turbo engine (405hp)",
+            "M Sport differential",
+            "Larger M Sport brakes",
+            "Stiffer suspension tuning",
+            "New front bumper and kidney grille",
+            "M Sport seats",
+            "BMW iDrive infotainment with navigation",
+            "LED headlights"
+          ],
+          "name": "M2 Competition",
+          "priceNew": 52000,
+          "priceUsed": 40000
+        },
+        {
+          "features": [
+            "3.0L N55 TwinPower Turbo engine (365hp)",
+            "M Sport differential",
+            "M Sport brakes",
+            "Adaptive M suspension",
+            "19-inch M light alloy wheels",
+            "Dakota leather upholstery",
+            "BMW iDrive infotainment with navigation",
+            "Xenon headlights"
+          ],
+          "name": "M2 (Early Model)",
+          "priceNew": 44000,
+          "priceUsed": 29000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 32000,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.75,
+            "value": 30000,
+            "year": "2027"
+          },
+          {
+            "percentage": 87.5,
+            "value": 28000,
+            "year": "2028"
+          },
+          {
+            "percentage": 82.81,
+            "value": 26500,
+            "year": "2029"
+          },
+          {
+            "percentage": 78.13,
+            "value": 25000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2018 M2 is a sweet spot because it's already absorbed the steepest part of its depreciation curve. As a desirable performance car, its value tends to stabilise more than a regular saloon. Buying now means you'll likely experience slower depreciation, making it a better long-term hold, especially if well-maintained.",
+        "totalValueLostPercent": 21.88
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 32500,
+          "source": "AutoTrader",
+          "title": "2018 BMW M2 3.0 DCT Euro 6 (s/s) 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 31000,
+          "source": "Motors.co.uk",
+          "title": "2018 BMW M2 3.0 Manual Coupe",
+          "url": "https://www.motors.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 39500,
+          "source": "AutoTrader",
+          "title": "2019 BMW M2 Competition 3.0 DCT Euro 6 (s/s) 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/201901011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

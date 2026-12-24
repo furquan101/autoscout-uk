@@ -1,0 +1,159 @@
+{
+  "carName": "Hyundai i30",
+  "slug": "hyundai-i30",
+  "generatedAt": "2026-03-24T15:46:06.651Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai i30",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "120 hp",
+        "mpg": "48 mpg",
+        "reliabilityScore": "85%",
+        "safetyRating": "5 stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Kia Ceed",
+          "Vauxhall Astra"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Some owners report minor electrical gremlins, often easily fixed.",
+          "Clutch wear can be a concern on manual models if driven hard, so check for a smooth engagement.",
+          "Early T-GDi engines had occasional turbo issues, but this is less common on 2021 models."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Hyundai i30 is a really solid choice if you're looking for a reliable, practical, and well-equipped family hatchback without breaking the bank. It's known for its decent build quality, comfortable ride, and a good amount of tech, especially in the higher trims. It might not be the most exciting car to drive, but it's dependable and handles everyday life with ease. Plus, Hyundai's reputation for reliability means fewer headaches down the line.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Hyundai i30 Premium with around 30,000-50,000 miles should realistically be bought for around \u00a311,995. This price reflects the car's age, mileage, and the general softening of the used car market since its peak. You might see asking prices slightly higher, but don't be afraid to negotiate, especially if you find a few similar models on the market.",
+        "runningCosts": "Running an i30 1.0 T-GDi is pretty affordable. Fuel costs will be around 14p per mile, assuming current petrol prices and 48 mpg. Road tax (VED) for a 2021 petrol model is typically \u00a3180 per year. Insurance costs can vary a lot based on your personal circumstances, but expect to pay roughly \u00a3400-\u00a3700 annually for a mid-range policy.",
+        "targetPrice": 11995,
+        "trimReasoning": "The 'Premium' trim is definitely the sweet spot for value. It comes packed with features that make daily driving much more enjoyable, like built-in satellite navigation, a reversing camera, heated front seats, keyless entry, and dual-zone climate control. You get a lot of comfort and tech for your money without jumping to the sportier (and often pricier) N Line, which mainly adds cosmetic changes and stiffer suspension that might not be ideal for everyone."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air Conditioning",
+            "DAB Radio",
+            "Apple CarPlay/Android Auto",
+            "Rear Parking Sensors",
+            "Cruise Control"
+          ],
+          "name": "SE Connect",
+          "priceNew": 19000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "Satellite Navigation",
+            "Reversing Camera",
+            "Heated Front Seats",
+            "Keyless Entry",
+            "Dual-zone Climate Control",
+            "LED Headlights"
+          ],
+          "name": "Premium",
+          "priceNew": 22000,
+          "priceUsed": 11995
+        },
+        {
+          "features": [
+            "Sporty Exterior Styling",
+            "Larger Alloy Wheels",
+            "N Line Specific Interior Accents",
+            "Sports Suspension",
+            "LED Headlights"
+          ],
+          "name": "N Line",
+          "priceNew": 24000,
+          "priceUsed": 13500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 900,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 11995,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 10795,
+            "year": "2027"
+          },
+          {
+            "percentage": 19,
+            "value": 9823,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 9037,
+            "year": "2029"
+          },
+          {
+            "percentage": 30,
+            "value": 8404,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this i30 at a great point in its depreciation curve. The steepest drops in value have already happened in its first few years. From 2026 onwards, you can expect a more gradual decline in value, meaning you'll lose less money each year compared to buying new. It should hold its value reasonably well for a mainstream hatchback.",
+        "totalValueLostPercent": 29.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 11850,
+          "source": "AutoTrader",
+          "title": "2021 Hyundai i30 1.0 T-GDi Premium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 12100,
+          "source": "Motors.co.uk Dealer",
+          "title": "Hyundai i30 1.0 T-GDi Premium (Nav) 2021, Petrol, Manual",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 49000,
+          "price": 11500,
+          "source": "Independent Dealer",
+          "title": "2021 Hyundai i30 1.0 T-GDi Premium 5dr Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

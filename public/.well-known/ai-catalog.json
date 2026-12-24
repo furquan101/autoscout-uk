@@ -1,0 +1,47 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "AutoScout",
+    "identifier": "did:web:autoscout.fyi",
+    "documentationUrl": "https://autoscout.fyi/",
+    "logoUrl": "https://autoscout.fyi/logo.png"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:autoscout.fyi:content:used-car-guides",
+      "displayName": "AutoScout used-car guides",
+      "type": "text/plain",
+      "url": "https://autoscout.fyi/llms.txt",
+      "description": "An agent-readable index of AutoScout's UK used-car buying guides and model reports.",
+      "tags": ["used-cars", "uk", "reliability", "pricing"],
+      "representativeQueries": [
+        "Which used Ford Fiesta year is the best buy in the UK?",
+        "What should I check before buying a used electric car?"
+      ]
+    },
+    {
+      "identifier": "urn:air:autoscout.fyi:api:public-api",
+      "displayName": "AutoScout public API",
+      "type": "application/linkset+json",
+      "url": "https://autoscout.fyi/.well-known/api-catalog",
+      "description": "Discovery metadata for AutoScout's public, read-only used-car guide API.",
+      "tags": ["api", "used-cars", "uk"],
+      "representativeQueries": [
+        "Get AutoScout's top used cars",
+        "Retrieve an AutoScout report for a Ford Fiesta"
+      ]
+    },
+    {
+      "identifier": "urn:air:autoscout.fyi:skills:used-car-guides",
+      "displayName": "AutoScout agent skills",
+      "type": "application/json",
+      "url": "https://autoscout.fyi/.well-known/agent-skills/index.json",
+      "description": "Instructions for agents that want to use AutoScout's published used-car guide content.",
+      "tags": ["agent-skills", "used-cars", "guides"],
+      "representativeQueries": [
+        "Find the AutoScout guide for a BMW 3 Series",
+        "Use AutoScout's buying guidance for a family car"
+      ]
+    }
+  ]
+}

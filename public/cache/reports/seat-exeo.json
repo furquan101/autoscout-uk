@@ -1,0 +1,159 @@
+{
+  "carName": "Seat Exeo",
+  "slug": "seat-exeo",
+  "generatedAt": "2026-03-24T18:36:36.958Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Exeo",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140 hp",
+        "mpg": "50 mpg (combined)",
+        "reliabilityScore": "Good for its age, based on robust Audi A4 platform",
+        "safetyRating": "4 stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (2012)",
+          "Vauxhall Insignia (2012)",
+          "Skoda Octavia (2012)"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues if not driven on longer runs regularly",
+          "EGR valve problems (common on diesels of this era)",
+          "Timing belt and water pump replacement is crucial around 80k-100k miles, check service history",
+          "Suspension bushes and arms can wear, leading to knocking noises",
+          "Minor electrical gremlins (e.g., parking sensors, infotainment)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Seat Exeo is a bit of a hidden gem! It's essentially a rebadged Audi A4 (B7 generation) with a Seat badge, meaning you get Audi's solid build quality and driving dynamics for a much lower price. It's comfortable, practical, and generally reliable if well-maintained. For someone looking for a dependable, spacious saloon on a budget, it's a really smart choice.",
+        "priceAnalysis": "As an older model, the Exeo has already taken the brunt of its depreciation, making it incredibly affordable on the used market. Prices are very stable now, so you won't lose much more money on it. You're looking at a budget-friendly car that offers a lot of bang for your buck compared to its original price.",
+        "runningCosts": "Running costs for a 2012 2.0 TDI Exeo are reasonable for a car of its size and age. Fuel will be around 13-14p per mile based on current diesel prices (~\u00a31.50/litre) and 50mpg. Road tax (VED) for a 2012 2.0 TDI will typically be in the \u00a3180-\u00a3200 per year range, depending on the exact CO2 emissions. Insurance is generally moderate, sitting in groups 15-20, so it shouldn't break the bank for most drivers. Servicing costs are also reasonable, especially if you use independent garages familiar with VW Group cars.",
+        "targetPrice": 3500,
+        "trimReasoning": "The 'SE' trim hits the sweet spot for value. It comes with a good level of standard equipment like climate control, alloy wheels, and decent interior finishes, without pushing the price up too much. The 'Sport' trim adds a firmer suspension and sportier seats, which might not be for everyone, while the 'S' trim can feel a bit basic. The SE offers the best balance of comfort, features, and affordability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD/MP3 player",
+            "16-inch steel wheels"
+          ],
+          "name": "S",
+          "priceNew": 17740,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Rear parking sensors",
+            "17-inch alloy wheels"
+          ],
+          "name": "SE",
+          "priceNew": 19490,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Sports seats",
+            "Bi-xenon headlights",
+            "Bluetooth connectivity",
+            "18-inch alloy wheels"
+          ],
+          "name": "Sport",
+          "priceNew": 21240,
+          "priceUsed": 4200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 3200,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2028"
+          },
+          {
+            "percentage": 74,
+            "value": 2600,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 2300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Exeo is well past its main depreciation curve. You're buying it at a point where its value is relatively stable, meaning you'll lose very little money in depreciation over the next few years. This makes it an excellent choice for budget-conscious buyers who plan to keep the car for a while.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 3295,
+          "source": "AutoTrader",
+          "title": "2012 Seat Exeo 2.0 TDI SE 4dr Diesel Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 2999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Seat Exeo 2.0 TDI S 4dr Diesel Manual",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 3990,
+          "source": "Independent Dealer",
+          "title": "2013 Seat Exeo 2.0 TDI Sport 4dr Diesel Saloon",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

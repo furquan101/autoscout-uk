@@ -1,0 +1,160 @@
+{
+  "carName": "Rover 45",
+  "slug": "rover-45-gen1",
+  "generationContext": "1st Generation (2000\u20132005)",
+  "generatedAt": "2026-03-25T17:54:01.652Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rover 45",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "109 hp (1.6L)",
+        "mpg": "Around 38 MPG combined",
+        "reliabilityScore": "Poor (known head gasket issues, electrical gremlins)",
+        "safetyRating": "3/5 stars (Euro NCAP 1999, poor by modern standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk1, 2000-2004)",
+          "Vauxhall Astra (G, 1998-2004)",
+          "Honda Civic (Seventh Gen, 2001-2005)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "K-series head gasket failure (critical, check service history for replacement)",
+          "Electrical faults (windows, central locking, dashboard lights)",
+          "Rust (sills, wheel arches, boot lid)",
+          "Suspension wear (bushes, shock absorbers)",
+          "Brake issues (calipers seizing, discs warping)"
+        ],
+        "idealMileage": "70,000\u2013100,000 miles",
+        "idealTrim": "Connoisseur",
+        "maxOwners": 4,
+        "modelReasoning": "The Rover 45 is a bit of a niche choice these days, mainly appealing to enthusiasts or those looking for a very cheap, simple car with a touch of British heritage. It's incredibly affordable to buy, making it a tempting option if your budget is tight. However, you need to go into it with your eyes wide open about its age and well-known reliability quirks, especially the infamous K-series engine head gasket. If you find one that's been well-maintained and ideally had the head gasket replaced, it can offer surprisingly comfortable ride quality for its class and a decent amount of space. It's not for everyone, but for a specific type of buyer, it could be a charming project or a very basic runaround.",
+        "priceAnalysis": "Given the age of the Rover 45, prices are extremely low. Most examples will be under \u00a31,500, with many falling into the \u00a3500-\u00a31,000 bracket. The 'real price' you should pay is often closer to the lower end of the asking price, especially if there are any immediate issues or a patchy service history. Don't expect to pay much more than \u00a31,200 for even a very good example of a 2004 model. Be prepared to haggle, as demand is low.",
+        "runningCosts": "Running costs for a Rover 45 are generally low for parts and labour, but fuel efficiency isn't great by modern standards. For a 1.6L petrol, expect around 38 MPG, which works out to about 17 pence per mile with current petrol prices. Road tax (VED) for a 2004 1.6L model is around \u00a3295 per year. Insurance can be relatively cheap for experienced drivers, typically in the \u00a3300-\u00a3700 range annually, but will vary significantly based on your age, location, and driving history. Factor in potential repair costs for common issues.",
+        "targetPrice": 950,
+        "trimReasoning": "The Connoisseur trim is the best value because it offers the most features and comfort for very little extra cost compared to lower trims. You'll often find leather seats, air conditioning, and better interior trim, which make a big difference to the driving experience without significantly impacting the purchase price. For a car this old, you might as well get the top-spec if it's available in good condition, as the price difference is negligible."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Electric front windows",
+            "Central locking",
+            "Driver's airbag"
+          ],
+          "name": "Impression",
+          "priceNew": 0,
+          "priceUsed": 600
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric rear windows",
+            "Alloy wheels",
+            "Front fog lights",
+            "Passenger airbag"
+          ],
+          "name": "Club",
+          "priceNew": 0,
+          "priceUsed": 800
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Climate control",
+            "CD player",
+            "Traction control",
+            "Wood trim interior"
+          ],
+          "name": "Connoisseur",
+          "priceNew": 0,
+          "priceUsed": 1000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 950,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 850,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 750,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 650,
+            "year": "2029"
+          },
+          {
+            "percentage": 53,
+            "value": 500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Rover 45 is already at the very bottom of its depreciation curve. You're buying a car that has lost almost all of its initial value. This means your future depreciation will be minimal, likely only losing a few hundred pounds over several years until it reaches scrap value. The sweet spot for buying is now, as it's unlikely to get significantly cheaper unless it's a non-runner.",
+        "totalValueLostPercent": 47
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 895,
+          "source": "Independent Dealer",
+          "title": "2004 Rover 45 1.6 Club 5dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 78000,
+          "price": 1150,
+          "source": "Motors.co.uk Dealer",
+          "title": "2004 Rover 45 1.8 Connoisseur 5dr Auto Petrol",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 112000,
+          "price": 699,
+          "source": "Private Seller",
+          "title": "2003 Rover 45 1.4 Impression 5dr Manual",
+          "url": "https://www.gumtree.com/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

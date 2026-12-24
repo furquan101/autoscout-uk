@@ -1,0 +1,161 @@
+{
+  "carName": "Fiat 500",
+  "slug": "fiat-500",
+  "generatedAt": "2026-03-24T15:45:01.422Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Fiat 500",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "70 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "3/5 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "VW Up!",
+          "Toyota Aygo",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Electrical gremlins (e.g., warning lights, infotainment issues)",
+          "Suspension components (wear on bushes, shock absorbers, especially on poorer roads)",
+          "Water ingress (check for damp carpets or condensation, particularly around the boot seal)",
+          "Clutch wear (manual gearboxes, especially if driven mostly in stop-start city traffic)",
+          "Rust (check sills, wheel arches, and around the boot lid, though less common on newer models)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Dolcevita",
+        "maxOwners": 2,
+        "modelReasoning": "The Fiat 500 is a fantastic choice if you're after a stylish, compact city car with a bit of personality. It's super easy to park and navigate tight UK streets, and the 1.0 Mild Hybrid engine offers decent fuel economy, making it relatively cheap to run. It's not the most practical car if you need lots of space, but for a single person or a couple, it's a charming and affordable option.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Fiat 500 1.0 Mild-Hybrid Dolcevita with around 30,000-50,000 miles should be priced around \u00a38,443. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this figure represents a strong market average for a good example.",
+        "runningCosts": "Expect around 40-45 mpg in real-world mixed driving. At current petrol prices (approx. \u00a31.50/litre), this works out to roughly 15-17 pence per mile. For 10,000 miles a year, that's about \u00a31,500-\u00a31,700 in fuel. For a 2021 1.0 Mild Hybrid model, road tax is currently \u00a3190 per year. Insurance groups for the Fiat 500 1.0 Mild Hybrid typically range from 8-12, so expect moderate insurance costs, especially for younger drivers. Overall, the Fiat 500 is quite affordable to run, especially with its good fuel economy and reasonable road tax.",
+        "targetPrice": 8443,
+        "trimReasoning": "The Dolcevita trim is definitely the sweet spot for the Fiat 500. It adds some lovely touches like the panoramic glass roof, chrome details, and a better infotainment system (7-inch touchscreen with Apple CarPlay/Android Auto) without pushing the price too high. It feels a lot more premium than the entry-level Pop or Connect, giving you that iconic Fiat 500 charm with modern conveniences."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "LED daytime running lights",
+            "Electric front windows",
+            "Remote central locking",
+            "14-inch steel wheels"
+          ],
+          "name": "Pop",
+          "priceNew": 14000,
+          "priceUsed": 7200
+        },
+        {
+          "features": [
+            "7-inch Uconnect touchscreen with Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Air conditioning",
+            "15-inch alloy wheels",
+            "Leather steering wheel"
+          ],
+          "name": "Connect",
+          "priceNew": 16000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "Panoramic glass roof",
+            "Chrome exterior details",
+            "Body-coloured dashboard",
+            "Rear parking sensors",
+            "15-inch alloy wheels",
+            "7-inch Uconnect touchscreen with Apple CarPlay/Android Auto"
+          ],
+          "name": "Dolcevita",
+          "priceNew": 17500,
+          "priceUsed": 8443
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 760,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8443,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.8,
+            "value": 7500,
+            "year": "2027"
+          },
+          {
+            "percentage": 79.4,
+            "value": 6700,
+            "year": "2028"
+          },
+          {
+            "percentage": 71.1,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 64,
+            "value": 5400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Fiat 500 holds its value reasonably well for a city car, especially the more desirable trims like the Dolcevita. You'll see the steepest depreciation in the first few years from new. Buying a 3-4 year old model like the 2021 we're discussing means someone else has taken the biggest hit. Selling it after 2-3 years of ownership (around 2028-2029) should still yield a decent return, as its appeal as a stylish second car or first car remains strong.",
+        "totalValueLostPercent": 36
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 8100,
+          "source": "AutoTrader",
+          "title": "2021 Fiat 500 1.0 Mild Hybrid Dolcevita 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 8450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Fiat 500 1.0 Mild Hybrid Dolcevita",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28000,
+          "price": 8700,
+          "source": "Independent Dealer",
+          "title": "2021 Fiat 500 1.0 Mild Hybrid Dolcevita Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

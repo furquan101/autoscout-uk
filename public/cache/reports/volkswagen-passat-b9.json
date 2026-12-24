@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Passat",
+  "slug": "volkswagen-passat-b9",
+  "generationContext": "B9 (2024\u2013present)",
+  "generatedAt": "2026-03-25T12:04:39.853Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Passat",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150 hp",
+        "mpg": "40-46 mpg",
+        "reliabilityScore": "8/10",
+        "safetyRating": "5 Stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Superb",
+          "Ford Mondeo",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "DSG gearbox mechatronics or clutch pack wear (listen for hesitant shifts or clunking)",
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys",
+          "Water pump leaks (check for coolant loss or puddles)",
+          "Some minor electrical gremlins (check all infotainment and driver assist features)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SE Business",
+        "maxOwners": 2,
+        "modelReasoning": "The 2021 Volkswagen Passat is a really solid choice if you're after a comfortable, practical, and well-built family car that's great for long journeys. It's known for its refined ride, spacious interior, and decent fuel economy, especially with the diesel engines. It's a sensible, reliable workhorse that holds its value reasonably well after the initial depreciation hit.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old model with average mileage, you should aim to pay around \u00a313,890 for a 2021 SE Business trim. Prices can vary by \u00b115% depending on exact mileage, condition, and specific optional extras, but don't go much higher without strong justification.",
+        "runningCosts": "Running costs for a 2021 2.0 TDI Passat are pretty reasonable. Fuel will be around \u00a30.16 per mile (based on 43 mpg and current diesel prices). Road tax (VED) is \u00a3190 annually for cars registered after April 2017. Insurance will vary a lot based on your personal circumstances, but expect to pay roughly \u00a3400-\u00a3800 per year.",
+        "targetPrice": 13890,
+        "trimReasoning": "The SE Business trim is definitely the sweet spot for value. It comes with all the essentials like front and rear parking sensors, adaptive cruise control, and an 8-inch touchscreen, but crucially adds the Discover Navigation system and often heated front seats, making it much more comfortable and practical for daily driving without jumping to the pricier R-Line. You get a lot of car for your money with this trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "LED headlights",
+            "8-inch touchscreen infotainment with Apple CarPlay/Android Auto",
+            "Front and rear parking sensors",
+            "Adaptive Cruise Control"
+          ],
+          "name": "SE",
+          "priceNew": 27500,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "All SE features, plus:",
+            "Discover Navigation system",
+            "Heated front seats",
+            "Electric folding door mirrors",
+            "Driver's seat with electric lumbar adjustment"
+          ],
+          "name": "SE Business",
+          "priceNew": 29500,
+          "priceUsed": 13890
+        },
+        {
+          "features": [
+            "All SE Business features, plus:",
+            "R-Line styling pack (sportier bumpers, side skirts)",
+            "18-inch 'Monterey' alloy wheels",
+            "Sports suspension",
+            "Digital Cockpit Pro (digital instrument cluster)",
+            "Privacy glass"
+          ],
+          "name": "R-Line",
+          "priceNew": 32500,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1390,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 13890,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 12223,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 10756,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 9465,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 8329,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2021 Passat has already gone through its steepest depreciation curve in its first few years. Buying it now means you're getting a car that has already taken the biggest hit, and its value will decline at a slower, more predictable rate over the next few years, offering good value retention.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen Passat 2.0 TDI SE Business 5dr DSG",
+          "url": "https://www.autotrader.co.uk/car-details/2021/passat/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 12750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Volkswagen Passat 2.0 TDI SE 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/2021/passat/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 15200,
+          "source": "Independent Dealer",
+          "title": "2021 Volkswagen Passat 2.0 TDI R-Line 5dr DSG",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/passat/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

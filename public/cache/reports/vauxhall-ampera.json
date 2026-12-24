@@ -1,0 +1,148 @@
+{
+  "carName": "Vauxhall Ampera",
+  "slug": "vauxhall-ampera",
+  "generatedAt": "2026-03-24T18:48:32.031Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Ampera",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "150 hp (combined)",
+        "mpg": "30-40 miles electric range, then 35-40 mpg petrol",
+        "reliabilityScore": "Good for its age, but check battery health",
+        "safetyRating": "5-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Prius Plug-in (2012-2016)",
+          "Mitsubishi Outlander PHEV (2014-2017)",
+          "Nissan Leaf (2015-2017)"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "Battery degradation (reduced electric range)",
+          "12V auxiliary battery issues",
+          "Range extender engine issues (less common if well-maintained)",
+          "Charging port malfunctions"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Electron",
+        "maxOwners": 3,
+        "modelReasoning": "The Vauxhall Ampera was a pioneering plug-in hybrid, essentially a rebadged Chevrolet Volt. It offers a decent electric range for its age (around 30-40 miles in real-world driving) before a petrol engine kicks in to extend the range. This makes it a great choice if you do a lot of shorter journeys and can charge at home, as you'll rarely use petrol. It's comfortable, well-equipped, and for a car of its age, still feels quite modern in its drivetrain concept. Plus, being a pre-2017 car with very low CO2 emissions, it benefits from \u00a30 road tax.",
+        "priceAnalysis": "Used Amperas have already taken their biggest depreciation hit, making them excellent value for money now. Prices are quite stable for well-maintained examples, especially the higher trim levels which don't command a huge premium over the base models. You're looking at a sweet spot where you get a lot of technology and efficiency for a relatively low outlay.",
+        "runningCosts": "Running costs can be very low if you charge regularly. Home charging on a standard tariff (around 34p/kWh) would cost about 17p per mile for electric driving. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), that drops to a fantastic 3.7p per mile! When the petrol engine kicks in, expect around 17p per mile at current fuel prices (\u00a31.50/litre). Road tax is \u00a30 as it's a pre-2017 car with very low CO2 emissions. Insurance is moderate, typically in groups 20-25.",
+        "targetPrice": 7000,
+        "trimReasoning": "The 'Electron' trim is definitely the one to go for. It was the top-spec model and often doesn't cost much more than the 'Positiv' on the used market. You get some lovely extras like full leather upholstery, a built-in sat-nav, a rear-view camera, and front/rear parking sensors, which really enhance the driving experience without breaking the bank. It's the best value for features per pound spent."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Heated front seats",
+            "Climate control",
+            "7-inch touchscreen infotainment system",
+            "DAB radio"
+          ],
+          "name": "Positiv",
+          "priceNew": 33995,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "All Positiv features plus:",
+            "Full leather upholstery",
+            "Satellite navigation",
+            "Rear-view camera",
+            "Front and rear parking sensors",
+            "Bose premium sound system"
+          ],
+          "name": "Electron",
+          "priceNew": 35495,
+          "priceUsed": 7000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7000,
+            "year": "2026"
+          },
+          {
+            "percentage": 14.3,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 13.3,
+            "value": 5200,
+            "year": "2028"
+          },
+          {
+            "percentage": 13.5,
+            "value": 4500,
+            "year": "2029"
+          },
+          {
+            "percentage": 11.1,
+            "value": 4000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Ampera has already gone through its steepest depreciation curve. Buying one now means you're getting it at a point where its value loss will be much slower, making it a smart purchase for long-term ownership. You're essentially buying a lot of car for a relatively small amount, and it should hold its value reasonably well from this point onwards.",
+        "totalValueLostPercent": 42.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78500,
+          "price": 6895,
+          "source": "AutoTrader",
+          "title": "2014 Vauxhall Ampera 1.4 Electron 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 6499,
+          "source": "Motors.co.uk Dealer",
+          "title": "2014 Vauxhall Ampera 1.4 Positiv 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 7250,
+          "source": "Independent Dealer",
+          "title": "2015 Vauxhall Ampera 1.4 Electron 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

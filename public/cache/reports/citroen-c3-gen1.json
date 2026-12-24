@@ -1,0 +1,158 @@
+{
+  "carName": "Citroen C3",
+  "slug": "citroen-c3-gen1",
+  "generationContext": "1st Generation (2002\u20132010)",
+  "generatedAt": "2026-03-25T12:14:44.540Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Citroen C3",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-90 hp",
+        "mpg": "38-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4/5 stars (Euro NCAP 2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (Mk5/Mk6)",
+          "Vauxhall Corsa (C/D)",
+          "Renault Clio (Mk2/Mk3)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Suspension wear (bushes, springs, shock absorbers)",
+          "Exhaust system corrosion",
+          "Manual gearbox issues (difficulty selecting gears, crunching)",
+          "Power steering pump failures (on early models with hydraulic systems)"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Exclusive",
+        "maxOwners": 4,
+        "modelReasoning": "The 1st generation Citroen C3, especially a later model like 2008, makes for a super affordable and comfortable little runabout. It's known for its soft, 'magic carpet' ride, which is great for soaking up UK potholes. It's practical for city driving and surprisingly spacious inside for its size, making it a solid choice if you're on a tight budget and need something reliable enough for daily errands.",
+        "priceAnalysis": "For a 2008 Citroen C3 in good condition with reasonable mileage, you should aim to pay around \u00a32,200. Prices can vary from \u00a31,500 for basic models to \u00a32,500 for top-spec versions, depending on condition and service history. This generation is well past its main depreciation, so you're buying at a very low price point.",
+        "runningCosts": "Running costs for a 1st gen C3 are generally low. Fuel will be around 15-18p per mile for the 1.4 petrol engine, assuming current petrol prices. Road tax (VED) for a 2008 1.4 petrol model will likely be in the \u00a3180-\u00a3220 per year range, depending on its exact CO2 emissions band. Insurance groups are typically low (around 4-8), making premiums quite affordable, especially for experienced drivers. Servicing and parts are also relatively inexpensive.",
+        "targetPrice": 2200,
+        "trimReasoning": "The 'Exclusive' trim is the one to go for if you can find it. For a car of this age and price, the difference in cost between trims is minimal, but the Exclusive offers a lot more creature comforts like automatic climate control, alloy wheels, and better interior finishes. It just makes the car a nicer place to be without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "Desire",
+          "priceNew": 10500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Front fog lights",
+            "Sport seats"
+          ],
+          "name": "VTR+",
+          "priceNew": 11800,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Electric rear windows",
+            "Alloy wheels",
+            "Chrome exterior trim",
+            "Velour upholstery"
+          ],
+          "name": "Exclusive",
+          "priceNew": 12500,
+          "priceUsed": 2200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.6,
+            "value": 1900,
+            "year": "2027"
+          },
+          {
+            "percentage": 27.3,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 40.9,
+            "value": 1300,
+            "year": "2029"
+          },
+          {
+            "percentage": 54.5,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, you're already buying it at the very bottom of its depreciation curve. The monetary value it will lose each year from here on out is relatively small, making it a very cost-effective car to own in terms of depreciation. You're unlikely to lose much more money on it.",
+        "totalValueLostPercent": 54.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 82000,
+          "price": 1995,
+          "source": "AutoTrader",
+          "title": "2008 Citroen C3 1.4i Desire 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 2350,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 Citroen C3 1.4i Exclusive 5dr",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 1700,
+          "source": "Independent Dealer",
+          "title": "2008 Citroen C3 1.1i SX 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

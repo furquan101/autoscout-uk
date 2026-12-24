@@ -1,0 +1,161 @@
+{
+  "carName": "Citroen C3",
+  "slug": "citroen-c3-gen3",
+  "generationContext": "3rd Generation (2016\u2013present)",
+  "generatedAt": "2026-03-25T12:15:28.280Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Citroen C3",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp (1.2 PureTech)",
+        "mpg": "35\u201340 mpg (real-world combined)",
+        "reliabilityScore": "Average",
+        "safetyRating": "4-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "1.2 PureTech timing belt degradation (wet belt system, critical to check service history for proper replacement intervals and oil type)",
+          "Some reports of electrical gremlins (e.g., infotainment glitches)",
+          "Suspension noise or premature wear on rough roads"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Flair",
+        "maxOwners": 2,
+        "modelReasoning": "The 3rd generation Citroen C3 (2016-present) is a really comfortable and stylish supermini, standing out from the crowd with its distinctive 'Airbump' panels and quirky design. It's a solid choice if you're looking for something a bit different that prioritises comfort over sporty handling. The 2021 model year is a sweet spot because it benefits from mid-cycle refinements, including updated infotainment and more comfortable 'Advanced Comfort' seats, while still being old enough to have taken a good chunk of its initial depreciation hit. It's generally cheap to run and insure, making it a great urban companion or small family car.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Citroen C3 Flair 1.2 PureTech with around 30-50k miles typically sells for around \u00a38,923. Prices can vary by about \u00b115% depending on exact mileage, condition, and specific optional extras. Lower trims like 'Feel' will be a bit cheaper, while top-spec 'Shine' models might nudge closer to \u00a310,000.",
+        "runningCosts": "Running costs for a 2021 C3 1.2 PureTech are generally low. Fuel will be your biggest expense; at current petrol prices (around \u00a31.45/litre), you're looking at roughly 18-20 pence per mile based on its real-world 35-40 mpg. Road tax (VED) for this petrol model is \u00a3180 per year. Insurance is usually quite affordable for the C3, falling into lower groups, but always get a personalised quote. Servicing costs are also reasonable for a mainstream brand.",
+        "targetPrice": 8923,
+        "trimReasoning": "The 'Flair' trim is definitely the sweet spot for value. It adds a lot of desirable features over the basic 'Feel' model without jumping to the 'Shine' price tag. You typically get things like the 7-inch touchscreen infotainment system with Apple CarPlay/Android Auto, rear parking sensors, automatic climate control, and those distinctive Airbump panels. It feels much more modern and well-equipped for not a huge increase in price, making it a great all-rounder for daily use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "Lane departure warning",
+            "Manual air conditioning"
+          ],
+          "name": "Feel",
+          "priceNew": 15500,
+          "priceUsed": 7750
+        },
+        {
+          "features": [
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Automatic climate control",
+            "Automatic headlights and wipers",
+            "Airbump panels",
+            "Alloy wheels"
+          ],
+          "name": "Flair",
+          "priceNew": 17500,
+          "priceUsed": 8923
+        },
+        {
+          "features": [
+            "ConnectedCAM (dashcam)",
+            "Satellite navigation",
+            "Reversing camera",
+            "Keyless entry and start",
+            "Advanced Comfort seats",
+            "Larger alloy wheels"
+          ],
+          "name": "Shine",
+          "priceNew": 19000,
+          "priceUsed": 9800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 684.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8923,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 8031,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 7308,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 6723,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 6185,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Citroen C3 like this 2021 model means you've let the first owner take the biggest hit of depreciation. The car has already lost a significant chunk of its value, and from this point, the depreciation curve flattens out considerably. You'll still lose some value each year, but it won't be as steep as buying new or a very young used car, making it a smart financial move for long-term ownership.",
+        "totalValueLostPercent": 30.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42500,
+          "price": 8795,
+          "source": "AutoTrader",
+          "title": "2021 Citroen C3 1.2 PureTech Flair 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 9150,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Citroen C3 1.2 PureTech Flair Plus 5dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 8499,
+          "source": "Independent Dealer",
+          "title": "2021 Citroen C3 1.2 PureTech Feel 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

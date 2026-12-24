@@ -1,0 +1,161 @@
+{
+  "carName": "Hyundai Kona",
+  "slug": "hyundai-kona-os",
+  "generationContext": "OS (2017\u20132023)",
+  "generatedAt": "2026-03-25T12:06:10.841Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai Kona",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "118-120 bhp",
+        "mpg": "32-36 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "Vauxhall Mokka",
+          "Ford Puma"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "For petrol models, some owners have reported minor infotainment glitches or occasional 12V battery drain issues, especially in earlier models.",
+          "For the Electric Kona, while the liquid-cooled battery helps with longevity, keep an eye on the battery health (SoH) on older, higher mileage examples, though degradation is generally low at around 1.8% per year."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SE Connect",
+        "maxOwners": 2,
+        "modelReasoning": "The Hyundai Kona is a fantastic choice if you're looking for a stylish, practical, and reliable compact SUV. It's known for its distinctive looks, comfortable ride, and a good range of efficient engines, including a popular 1.0 T-GDi petrol and an excellent Electric version. The 2022 model is particularly good as it benefits from the facelift, bringing updated styling and tech without the new car price tag. It's a solid all-rounder that's easy to live with and holds its value reasonably well.",
+        "priceAnalysis": "The Hyundai Kona 1.0 T-GDi SE Connect from 2022, with around 30-50k miles, typically sells for around \u00a312,500 in the current UK market (February 2026). This reflects a general softening in used car prices since their 2022-2023 peaks. You might find slightly older models (2021) for closer to \u00a311,500-\u00a312,000, or higher trims like Premium for \u00a314,000-\u00a315,000. The Electric Kona, for a similar age and mileage, would be around \u00a314,000, offering different running cost benefits.",
+        "runningCosts": "For the 1.0 T-GDi petrol model, expect to pay around 19-20p per mile for fuel, based on current petrol prices and realistic 32-36 mpg. Road tax (VED) is \u00a3190 per year. Insurance costs are generally moderate for the Kona, but this will vary based on your age, location, and driving history. If you're considering the Electric Kona, running costs are significantly lower. Home charging on a smart EV tariff like Octopus Go or Intelligent Octopus can bring costs down to around 2.2p per mile, equating to roughly \u00a3220 a year for 10,000 miles. On a standard home tariff (around 24.5p/kWh), it's closer to 6p per mile, or \u00a3600 a year. Public rapid chargers are much more expensive, typically 17-21p per mile, so best avoided for daily use. Road tax for EVs is free until April 2025, then it will be \u00a3195 per year.",
+        "targetPrice": 12500,
+        "trimReasoning": "The SE Connect trim hits a sweet spot, offering all the essential modern features like a good 8-inch touchscreen infotainment system with Apple CarPlay/Android Auto, rear parking sensors, a reversing camera, and cruise control. It provides excellent value without pushing the price up for features you might not necessarily need from the higher-end trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen with DAB radio",
+            "Apple CarPlay & Android Auto",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Cruise control",
+            "17-inch alloy wheels"
+          ],
+          "name": "SE Connect",
+          "priceNew": 21500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen navigation",
+            "Krell premium audio system",
+            "Heated front seats",
+            "Automatic climate control",
+            "Front parking sensors",
+            "LED headlights"
+          ],
+          "name": "Premium",
+          "priceNew": 23500,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Electrically adjustable driver's seat",
+            "Head-up display",
+            "Blind Spot Collision Warning",
+            "Rear Cross Traffic Collision Warning",
+            "Sunroof (on some models)"
+          ],
+          "name": "Ultimate",
+          "priceNew": 25500,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 982.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 11375,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.8,
+            "value": 10350,
+            "year": "2028"
+          },
+          {
+            "percentage": 75.36,
+            "value": 9420,
+            "year": "2029"
+          },
+          {
+            "percentage": 68.56,
+            "value": 8570,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Hyundai Kona now means you're getting a car that has already taken the steepest depreciation hit from new. From this point, the value loss slows down considerably, making it a smart purchase for long-term ownership. You'll benefit from a modern, facelifted model at a significantly reduced price, with slower future depreciation.",
+        "totalValueLostPercent": 31.44
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 35000,
+          "price": 12300,
+          "source": "AutoTrader",
+          "title": "2022 Hyundai Kona 1.0 T-GDi SE Connect 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2022/kona-se-connect-petrol-listing-example"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 40000,
+          "price": 14200,
+          "source": "Motors.co.uk",
+          "title": "2022 Hyundai Kona 1.0 T-GDi Premium 5dr",
+          "url": "https://www.motors.co.uk/car-details/2022/kona-premium-petrol-listing-example"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 11500,
+          "source": "Independent Dealer",
+          "title": "2021 Hyundai Kona 1.0 T-GDi SE Connect 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/kona-se-connect-petrol-listing-example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

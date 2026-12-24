@@ -1,0 +1,162 @@
+{
+  "carName": "Renault Megane",
+  "slug": "renault-megane-x95",
+  "generationContext": "Megane III (2008\u20132016)",
+  "generatedAt": "2026-03-25T15:16:17.200Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Megane",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110-115 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average for its age and class",
+        "safetyRating": "5 stars (Euro NCAP 2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (2013)",
+          "Vauxhall Astra (2013)",
+          "Citro\u00ebn C4 (2013)"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Electrical gremlins (e.g., dashboard warnings, sensor faults)",
+          "Window regulator failures",
+          "Steering column lock issues (can prevent starting)",
+          "Suspension components (bushes, shock absorbers) wearing out due to age and mileage",
+          "Air conditioning system leaks or failures"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 3,
+        "modelReasoning": "The Renault Megane III, particularly models from 2012-2014 after its mid-life facelift, offers a comfortable ride and a decent amount of kit for the money. It's a solid, practical hatchback that's now very affordable on the used market. While not as dynamically sharp as a Focus, it's a good choice for someone looking for a comfortable, well-equipped car without breaking the bank. Parts are readily available, and most independent garages are familiar with them.",
+        "priceAnalysis": "For a 2013 Renault Megane, prices have largely bottomed out, meaning you're buying into a very stable part of the depreciation curve. You'll find a good 2013 model for around \u00a33,500-\u00a34,500, which is excellent value for a car of this size and specification. The market for these older cars is less volatile than newer models, offering good stability for your investment.",
+        "runningCosts": "For a 1.6 Petrol Megane from 2013, you can expect fuel costs of around 16.5p per mile, equating to roughly \u00a31,650 for 10,000 miles a year. Road tax (VED) will be around \u00a3200-\u00a3220 annually, depending on the exact CO2 emissions. Insurance costs will vary greatly based on your personal circumstances, but expect to pay anywhere from \u00a3400 to \u00a3800 per year for a car of this age and engine size.",
+        "targetPrice": 4000,
+        "trimReasoning": "The Dynamique trim offers the best balance of features and value. It typically includes alloy wheels, automatic headlights and wipers, climate control, Bluetooth connectivity, and a more comfortable interior than the basic Expression models. It feels a bit more upmarket without significantly increasing the price, making it the sweet spot for a used purchase."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player with AUX input",
+            "15-inch steel wheels"
+          ],
+          "name": "Expression",
+          "priceNew": 16000,
+          "priceUsed": 3200
+        },
+        {
+          "features": [
+            "Automatic headlights and wipers",
+            "Dual-zone climate control",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "16-inch alloy wheels",
+            "Part-leather upholstery"
+          ],
+          "name": "Dynamique",
+          "priceNew": 18500,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Sportier exterior styling (bumpers, side skirts)",
+            "GT Line badging",
+            "Sport seats",
+            "Rear parking sensors",
+            "17-inch alloy wheels",
+            "Keyless entry and start"
+          ],
+          "name": "GT Line",
+          "priceNew": 20500,
+          "priceUsed": 4700
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 350,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.5,
+            "value": 3500,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 3200,
+            "year": "2028"
+          },
+          {
+            "percentage": 72.5,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 2600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2013 Megane now means you're getting a car that has already taken its biggest depreciation hit. The value loss from this point onwards will be much slower in absolute terms, making it a financially sound purchase if you plan to keep it for a few years. You'll lose less money on depreciation than if you bought a much newer car.",
+        "totalValueLostPercent": 35
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 3850,
+          "source": "AutoTrader",
+          "title": "2013 Renault Megane 1.6 VVT Dynamique TomTom 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 3595,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Renault Megane 1.6 VVT Expression 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 69000,
+          "price": 4499,
+          "source": "Independent Dealer",
+          "title": "2013 Renault Megane 1.6 VVT GT Line 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

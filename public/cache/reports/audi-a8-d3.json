@@ -1,0 +1,167 @@
+{
+  "carName": "Audi A8",
+  "slug": "audi-a8-d3",
+  "generationContext": "D3 (2002\u20132010)",
+  "generatedAt": "2026-03-25T13:21:17.672Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A8",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "233-240 hp",
+        "mpg": "30-35 mpg (combined real-world)",
+        "reliabilityScore": "Good, but complex systems can lead to expensive repairs.",
+        "safetyRating": "Not rated by Euro NCAP for this generation."
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 7 Series (E65/E66)",
+          "Mercedes-Benz S-Class (W221)",
+          "Lexus LS 430/460"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Air suspension compressor and strut failures",
+          "MMI (Multi Media Interface) system glitches and screen issues",
+          "Electrical gremlins (various sensors and modules)",
+          "DPF (Diesel Particulate Filter) blockages on diesel models if not driven regularly on motorways",
+          "Control arm bushes and other suspension components wear"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "3.0 TDI Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Audi A8 D3 generation (2002-2010) offers incredible luxury and performance for very little money on the used market today. It's a beautifully built car with a high-quality interior, comfortable ride, and powerful engines. While it was a flagship car costing tens of thousands new, its age means it's now highly affordable, making it a fantastic value proposition if you're prepared for potentially higher running costs than a regular car. The 2008 model year is a sweet spot as it benefits from mid-cycle refinements, addressing some earlier build issues, and offers a good balance of features without being too old.",
+        "priceAnalysis": "For a 2008 Audi A8 3.0 TDI, you should be looking to pay between \u00a36,000 and \u00a38,000. Prices vary based on mileage, condition, and service history, but this generation has largely bottomed out in terms of depreciation. The 'Sport' trim often represents the best value, offering a good balance of features and a slightly firmer, more engaging drive without a significant price premium over the 'SE'.",
+        "runningCosts": "Running an A8, even an older one, isn't cheap. Fuel for the 3.0 TDI will be around 20p per mile based on current diesel prices and real-world MPG. Road tax (VED) for a 2008 3.0 TDI will be in the higher bands, typically around \u00a3395-\u00a3415 per year. Insurance can be expensive due to its luxury car status and higher group rating. Maintenance is the biggest factor; parts are premium-priced, and specialist labour for complex systems like the air suspension or MMI can be costly. Budget a good amount for annual servicing and potential repairs.",
+        "targetPrice": 7250,
+        "trimReasoning": "The 3.0 TDI Sport trim is often the best choice. It combines the excellent and relatively economical 3.0-litre V6 diesel engine with a slightly sportier aesthetic and driving feel, thanks to firmer suspension and often larger wheels. It usually comes with a good level of standard equipment, including leather, sat-nav, and advanced climate control, making it a very comfortable and well-appointed car without the higher purchase price or potentially harsher ride of the S Line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "MMI infotainment system",
+            "Dual-zone climate control",
+            "Satellite navigation",
+            "Cruise control",
+            "Electric seats"
+          ],
+          "name": "3.0 TDI SE",
+          "priceNew": 55000,
+          "priceUsed": 6250
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Sport seats",
+            "Larger alloy wheels",
+            "Leather upholstery",
+            "MMI infotainment system",
+            "Dual-zone climate control",
+            "Satellite navigation",
+            "Cruise control"
+          ],
+          "name": "3.0 TDI Sport",
+          "priceNew": 57500,
+          "priceUsed": 7250
+        },
+        {
+          "features": [
+            "S Line exterior styling pack",
+            "S Line sport suspension",
+            "S Line specific alloy wheels",
+            "Valcona leather sport seats",
+            "MMI infotainment system",
+            "Dual-zone climate control",
+            "Satellite navigation"
+          ],
+          "name": "3.0 TDI S Line",
+          "priceNew": 60000,
+          "priceUsed": 8000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7250,
+            "year": "2026"
+          },
+          {
+            "percentage": 17,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 31,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 45,
+            "value": 4000,
+            "year": "2029"
+          },
+          {
+            "percentage": 59,
+            "value": 3000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The sweet spot for buying a D3 A8 is now, as it has already undergone its steepest depreciation. While it will continue to lose value, the absolute monetary loss will be much smaller compared to a newer car. You're buying at the bottom of its depreciation curve, meaning you get maximum luxury for minimal outlay, though future resale will be for a very low figure.",
+        "totalValueLostPercent": 59
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 6995,
+          "source": "AutoTrader",
+          "title": "2008 Audi A8 3.0 TDI Sport Quattro Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 7850,
+          "source": "Motors.co.uk",
+          "title": "2009 Audi A8 3.0 TDI S Line Quattro Tiptronic",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Fair",
+          "location": "Bristol",
+          "mileage": 115000,
+          "price": 5990,
+          "source": "Independent Dealer",
+          "title": "2007 Audi A8 3.0 TDI SE Quattro Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

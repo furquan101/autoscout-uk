@@ -1,0 +1,163 @@
+{
+  "carName": "Volkswagen Tiguan",
+  "slug": "volkswagen-tiguan",
+  "generatedAt": "2026-03-24T15:37:29.801Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Tiguan",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150 hp",
+        "mpg": "30-34 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2016 rating, still relevant for this generation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Qashqai",
+          "Skoda Karoq",
+          "Hyundai Tucson"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "DSG gearbox issues (check service history for fluid changes)",
+          "Infotainment glitches (often fixed with software updates)",
+          "Water pump failures (more common on older models, but worth checking service history)",
+          "AdBlue system issues (for diesel models, if applicable)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Life",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Tiguan is a fantastic family SUV, offering a comfortable ride, a spacious and practical interior, and that solid, quality feel you expect from VW. It's a very popular choice in the UK because it's reliable, handles well, and has a good reputation for safety. It's a great all-rounder for daily commutes and longer trips.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Tiguan 1.5 TSI Life with around 30-50k miles should be around \u00a318,740. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate a little, especially if you find a car that's been on the forecourt for a while.",
+        "runningCosts": "Running a 2021 petrol Tiguan will cost you roughly 20-22 pence per mile in fuel, based on current prices and real-world MPG. Road tax is \u00a3190 a year. Insurance will vary, but expect to pay around \u00a3500-\u00a3800 annually for a typical driver. Servicing costs are average for a VW.",
+        "targetPrice": 18740,
+        "trimReasoning": "The 'Life' trim is often the sweet spot for the Tiguan. it comes with a good amount of standard equipment like adaptive cruise control, front and rear parking sensors, and a decent infotainment system, without pushing the price up too much. You get all the essentials and some nice-to-haves without paying for features you might not use in the higher 'R-Line' trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "Satellite navigation",
+            "Adaptive Cruise Control",
+            "Front and rear parking sensors",
+            "Automatic headlights and wipers",
+            "18-inch alloy wheels"
+          ],
+          "name": "SE Nav",
+          "priceNew": 28000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "All SE Nav features plus:",
+            "Digital Cockpit Pro (digital instrument cluster)",
+            "3-zone climate control",
+            "Power-folding door mirrors",
+            "LED headlights",
+            "Wireless App-Connect"
+          ],
+          "name": "Life",
+          "priceNew": 30000,
+          "priceUsed": 18740
+        },
+        {
+          "features": [
+            "All Life features plus:",
+            "Sportier R-Line styling kit",
+            "Larger 19-inch or 20-inch alloy wheels",
+            "Sports suspension",
+            "Heated front seats",
+            "Privacy glass",
+            "Keyless entry and start"
+          ],
+          "name": "R-Line",
+          "priceNew": 34000,
+          "priceUsed": 22000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1124.4,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18740,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 17615.6,
+            "year": "2027"
+          },
+          {
+            "percentage": 88.36,
+            "value": 16558.66,
+            "year": "2028"
+          },
+          {
+            "percentage": 83.05,
+            "value": 15564.14,
+            "year": "2029"
+          },
+          {
+            "percentage": 78.07,
+            "value": 14629.29,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Tiguan in 2026 means you're past the steepest part of its depreciation curve. The car has already lost a significant chunk of its new value, so you'll experience a much slower rate of depreciation compared to buying a newer model. This makes it a smart buy for retaining value over the next few years.",
+        "totalValueLostPercent": 21.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 18995,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen Tiguan 1.5 TSI Life 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 18450,
+          "source": "Motors.co.uk",
+          "title": "VW Tiguan 1.5 TSI Life 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 17200,
+          "source": "Independent Dealer",
+          "title": "2021 Volkswagen Tiguan 1.5 TSI SE Nav 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234568"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

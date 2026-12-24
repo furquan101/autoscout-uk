@@ -1,0 +1,164 @@
+{
+  "carName": "Mini Roadster",
+  "slug": "mini-roadster",
+  "generatedAt": "2026-03-24T18:14:41.058Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mini Roadster",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "122-211 hp (depending on trim)",
+        "mpg": "40-49 mpg",
+        "reliabilityScore": "Average (known issues for this generation)",
+        "safetyRating": "Not directly rated, but based on the R56 Mini Hatch (2007), likely 5 stars Euro NCAP at the time, though standards have evolved."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5",
+          "Audi TT Roadster",
+          "BMW Z4"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "Timing chain tensioner issues (especially on earlier N14 Cooper S engines, less common but still possible on N18)",
+          "High-pressure fuel pump (HPFP) failures (Cooper S/JCW)",
+          "Thermostat housing leaks",
+          "Oil leaks (rocker cover gasket, oil filter housing gasket)",
+          "Water pump failures",
+          "Electrical gremlins (e.g., window motors, sensors)",
+          "Suspension bushes wear"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Cooper S",
+        "maxOwners": 3,
+        "modelReasoning": "The Mini Roadster is a fantastic choice if you're looking for a fun, stylish, and engaging convertible that won't break the bank. It offers that classic 'go-kart' handling Mini is famous for, making it a blast on twisty B-roads. It's a two-seater, so practicality isn't its strong suit, but for weekend drives or as a second car, it's brilliant. It stands out from the crowd and offers a more unique experience than many of its rivals.",
+        "priceAnalysis": "For a 2014 Mini Roadster, you're looking at a sweet spot in its depreciation curve. Prices have stabilised significantly, meaning you can pick up a well-maintained example for a very reasonable sum. The market for these niche convertibles is fairly consistent, so while they won't appreciate, they also won't plummet in value like a new car. The Cooper S trim offers the best balance of performance and value, making it highly desirable.",
+        "runningCosts": "Running costs for a Mini Roadster Cooper S will include petrol, VED (road tax), and insurance. Fuel economy is decent for a sporty car, around 40-47 mpg, so expect petrol costs of roughly 15-18 pence per mile at current prices. VED for a 2014 model will be based on CO2 emissions, typically around \u00a3180-\u00a3240 per year. Insurance can vary widely based on your age, location, and driving history, but expect it to be moderate for a performance-oriented Mini.",
+        "targetPrice": 8500,
+        "trimReasoning": "The Cooper S trim is definitely the one to go for. It strikes the perfect balance between everyday usability and exhilarating performance. The 1.6-litre turbocharged engine provides a healthy 184bhp, making it quick and responsive without being overly aggressive like the JCW. You get a good level of standard equipment, and it holds its value better than the base Cooper, making it the best all-rounder for fun and cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.6L naturally aspirated engine",
+            "Manual air conditioning",
+            "DAB radio",
+            "Electric windows",
+            "Cloth upholstery"
+          ],
+          "name": "Cooper",
+          "priceNew": 18000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "1.6L turbocharged engine (184hp)",
+            "Sport seats",
+            "Sport button",
+            "Chrome line interior",
+            "Bluetooth connectivity",
+            "Automatic air conditioning"
+          ],
+          "name": "Cooper S",
+          "priceNew": 21500,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "1.6L turbocharged engine (211hp)",
+            "JCW aerodynamic kit",
+            "Sport suspension",
+            "Recaro sports seats",
+            "Upgraded brakes",
+            "Exclusive JCW styling"
+          ],
+          "name": "John Cooper Works (JCW)",
+          "priceNew": 25000,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 775,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.2,
+            "value": 7500,
+            "year": "2027"
+          },
+          {
+            "percentage": 78.8,
+            "value": 6700,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.6,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 63.5,
+            "value": 5400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its steepest depreciation curve. The value has largely stabilised, meaning you'll lose less money in percentage terms over the next few years compared to buying a newer vehicle. It's a great time to buy if you plan to keep it for a while, as its value will likely only slowly decline from here, especially for well-maintained examples.",
+        "totalValueLostPercent": 36.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 62000,
+          "price": 8295,
+          "source": "AutoTrader",
+          "title": "2014 Mini Roadster 1.6 Cooper S 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 75000,
+          "price": 6999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Mini Roadster 1.6 Cooper 2dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/example-listing-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 55000,
+          "price": 10450,
+          "source": "Independent Dealer",
+          "title": "2014 Mini Roadster 1.6 John Cooper Works 2dr Petrol Manual",
+          "url": "https://www.cargurus.co.uk/car-details/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

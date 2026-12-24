@@ -1,0 +1,170 @@
+{
+  "carName": "Subaru Levorg",
+  "slug": "subaru-levorg-vm",
+  "generationContext": "VM (2015\u20132020)",
+  "generatedAt": "2026-03-25T18:11:46.676Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Subaru Levorg",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "168 bhp",
+        "mpg": "35-40 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2016)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia Scout",
+          "Volkswagen Golf Alltrack",
+          "Volvo V60 Cross Country"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Infotainment system can be a bit dated",
+          "CVT transmission feel might not suit everyone",
+          "Some owners report higher than average oil consumption on DIT engines (less common in later models)",
+          "Brake wear can be higher due to AWD system and weight."
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 2,
+        "modelReasoning": "The Subaru Levorg is a fantastic choice if you're after something a bit different from the usual family estate. It offers genuine all-wheel drive capability, making it great for tricky weather or light off-roading, and it's built like a tank with Subaru's legendary reliability. It's practical, comfortable, and has a bit of a sporty edge thanks to its Boxer engine. It's a bit of a hidden gem in the UK market.",
+        "priceAnalysis": "The Levorg is a niche car, so while it doesn't have the sheer volume of a Ford Focus or VW Golf, its unique appeal and strong build quality mean it holds its value reasonably well for its class. Prices for a good 2018 model typically sit around \u00a313,000-\u00a315,000, offering a lot of car for the money compared to its more mainstream rivals, especially considering the standard AWD and high specification.",
+        "runningCosts": "Fuel costs will be around 16-18 pence per mile based on current petrol prices (approx. \u00a31.45/litre) and 35-40 mpg. Road tax for a 2018 model is \u00a3200-\u00a3220 per year. Insurance will vary, but expect it to be in line with other mid-sized estates, perhaps slightly higher due to the turbo engine and AWD, so budget around \u00a3500-\u00a3800 annually depending on your personal circumstances.",
+        "targetPrice": 13500,
+        "trimReasoning": "The GT trim is the one to go for because, for most of its life in the UK, it was essentially the only trim available, and it came packed with features as standard. You'll get things like leather seats, a sunroof, EyeSight driver assistance tech, and a good infotainment system, all without having to hunt for specific options. It offers excellent value and comfort."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Symmetrical All-Wheel Drive",
+            "Lineartronic CVT",
+            "EyeSight Driver Assist Technology",
+            "Leather Upholstery",
+            "Heated Front Seats",
+            "Sunroof",
+            "7-inch Infotainment System",
+            "Satellite Navigation",
+            "DAB Radio",
+            "Reverse Camera",
+            "LED Headlights",
+            "18-inch Alloy Wheels"
+          ],
+          "name": "GT Lineartronic",
+          "priceNew": 27495,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "Symmetrical All-Wheel Drive",
+            "Lineartronic CVT",
+            "Cloth Upholstery",
+            "Heated Front Seats",
+            "6.2-inch Infotainment System",
+            "DAB Radio",
+            "Reverse Camera",
+            "17-inch Alloy Wheels"
+          ],
+          "name": "Sport",
+          "priceNew": 25995,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "All GT Lineartronic features",
+            "Advanced Safety Pack",
+            "Premium Audio System",
+            "Specific Interior Trim Accents",
+            "Unique 18-inch Alloy Wheels"
+          ],
+          "name": "GT Premium",
+          "priceNew": 28995,
+          "priceUsed": 14500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 13500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.9,
+            "value": 12000,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.8,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 66.7,
+            "value": 9000,
+            "year": "2029"
+          },
+          {
+            "percentage": 55.6,
+            "value": 7500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2018 model year is a sweet spot because it's already taken the biggest depreciation hit from new, but it's still modern enough to feel fresh and benefit from any mid-cycle refinements. Subaru's tend to hold their value quite well due to their niche appeal and reliability, so while it will continue to depreciate, the steepest drop is behind it, offering a more stable ownership cost.",
+        "totalValueLostPercent": 44.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 45000,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2018 Subaru Levorg 1.6 DIT GT Lineartronic",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 14995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Subaru Levorg 1.6 DIT GT Lineartronic",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 58000,
+          "price": 12495,
+          "source": "Independent Dealer",
+          "title": "2017 Subaru Levorg 1.6 DIT GT Lineartronic",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

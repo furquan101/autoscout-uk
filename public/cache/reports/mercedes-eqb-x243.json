@@ -1,0 +1,163 @@
+{
+  "carName": "Mercedes EQB",
+  "slug": "mercedes-eqb-x243",
+  "generationContext": "X243 (2021\u2013present)",
+  "generatedAt": "2026-03-25T13:18:26.737Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes EQB",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "188-288 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Generally good, benefiting from EV simplicity and Mercedes build quality.",
+        "safetyRating": "5 stars (Euro NCAP 2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Tesla Model Y",
+          "Skoda Enyaq iV",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Range can be impacted by cold weather or high-speed driving, typical for many EVs.",
+          "Early MBUX infotainment systems might have occasional software glitches, usually fixable with updates.",
+          "Check for proper functioning of all driver-assist features, as these can be complex."
+        ],
+        "idealMileage": "25,000\u201340,000 miles",
+        "idealTrim": "EQB 250 AMG Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes EQB is a fantastic choice if you're looking for a premium, practical electric SUV, especially if you need the optional seven seats. It offers a comfortable ride, a high-quality interior, and all the tech you'd expect from a Mercedes. Being electric, it's smooth, quiet, and cheap to run, especially if you can charge at home. The 60kWh usable battery is liquid-cooled, which is great for battery longevity and performance, and with an expected degradation of only about 1.8% per year, you can expect good battery health for years to come. It's a solid family car that combines luxury with eco-friendliness.",
+        "priceAnalysis": "Based on current UK market trends for February 2026, a 3-4 year old Mercedes EQB (like a 2022 model) in a mid-trim like the EQB 250 AMG Line typically sells for around \u00a322,000. The used EV market has seen significant adjustments recently, making premium EVs like the EQB much more accessible than they were a year or two ago. This price reflects a good balance of depreciation already absorbed by the first owner and plenty of life left in the car and its battery.",
+        "runningCosts": "Running an EQB is generally very affordable, especially if you can charge at home. With a real-world efficiency of about 3.4 mi/kWh: If you're on a standard home electricity rate (around 24.5p/kWh), it'll cost you about 7.2p/mile, which is roughly \u00a3724 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 2.7p/mile, or just \u00a3266 per year for 10,000 miles \u2013 saving you around \u00a3458 annually! Just try to avoid relying on public rapid chargers too much, as they're much pricier at 20.6\u201325p/mile. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be in line with other premium electric SUVs.",
+        "targetPrice": 22000,
+        "trimReasoning": "The EQB 250 AMG Line is our top pick for value. It offers a great balance of range (around 260 miles WLTP, or 200-220 real-world), performance, and a fantastic level of standard equipment. You get those sporty AMG Line looks, comfortable seats, and all the essential tech without paying the premium for the more powerful 4MATIC versions (EQB 300/350), which often don't offer a significantly better real-world range for the extra cost. It's the sweet spot for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "MBUX infotainment system with voice control",
+            "18-inch AMG alloy wheels",
+            "Artico man-made leather/Dinamica microfibre upholstery",
+            "Heated front seats",
+            "Reversing camera",
+            "LED high-performance headlamps",
+            "Active Lane Keeping Assist"
+          ],
+          "name": "EQB 250 AMG Line",
+          "priceNew": 55500,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "All features of EQB 250 AMG Line",
+            "20-inch AMG multi-spoke alloy wheels",
+            "4MATIC all-wheel drive",
+            "Increased power output (225 hp)",
+            "Panoramic sliding sunroof (often optional, but common)",
+            "Advanced Sound System"
+          ],
+          "name": "EQB 300 4MATIC AMG Line",
+          "priceNew": 60500,
+          "priceUsed": 24500
+        },
+        {
+          "features": [
+            "All features of EQB 300 4MATIC AMG Line",
+            "Even higher power output (288 hp)",
+            "Adaptive Damping System (often optional)",
+            "Multibeam LED headlamps",
+            "Burmester surround sound system (often optional)",
+            "Head-up display (often optional)"
+          ],
+          "name": "EQB 350 4MATIC AMG Line",
+          "priceNew": 65500,
+          "priceUsed": 27000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2130,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 21993,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 18694,
+            "year": "2027"
+          },
+          {
+            "percentage": 74,
+            "value": 16451,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 14806,
+            "year": "2029"
+          },
+          {
+            "percentage": 61,
+            "value": 13473,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old EQB like a 2022 model means the steepest part of its depreciation curve has already been absorbed by the first owner. While EVs are still seeing market adjustments, you're getting into the car at a much more stable point. You'll still see some value loss, but it's more predictable and less dramatic than buying new, offering a good balance of remaining warranty and value retention.",
+        "totalValueLostPercent": 38.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 21750,
+          "source": "AutoTrader",
+          "title": "2022 Mercedes-Benz EQB 250 AMG Line 66.5kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 20995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Mercedes-Benz EQB 250 AMG Line Premium 66.5kWh Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 28000,
+          "price": 22500,
+          "source": "Independent Dealer",
+          "title": "2022 Mercedes-Benz EQB 300 4MATIC AMG Line 66.5kWh Auto 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2022XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "carName": "BMW 7 Series",
+  "slug": "bmw-7-series-f01",
+  "generationContext": "F01/F02/F03/F04 (2008\u20132015)",
+  "generatedAt": "2026-03-25T13:29:49.042Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 7 Series",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "258 hp",
+        "mpg": "47.9 mpg (combined)",
+        "reliabilityScore": "7/10",
+        "safetyRating": "Not officially rated by Euro NCAP for this generation, but built to high safety standards with robust safety features."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz S-Class (W221/W222)",
+          "Audi A8 (D4)",
+          "Lexus LS"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Air suspension compressor and airbags can fail, leading to costly repairs.",
+          "iDrive system glitches or screen issues are not uncommon.",
+          "Electrical gremlins, such as parking sensor faults or window motor failures.",
+          "N57 diesel engine timing chain issues (less common on LCI models but worth checking service history for preventative maintenance).",
+          "EGR cooler leaks or DPF blockages, especially if the car hasn't been driven on long journeys regularly."
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "730d M Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The F01/F02 generation BMW 7 Series, especially post-2012 LCI (facelift) models like the 2013, offers incredible luxury, comfort, and refinement for a fraction of its original price. It's a proper executive cruiser, perfect for long journeys, and the 730d engine is a fantastic choice. It's smooth, powerful enough for most situations, and surprisingly economical for such a large car. The LCI update brought some nice improvements, including updated iDrive, LED headlights, and subtle styling tweaks, making these models feel a bit more modern.",
+        "priceAnalysis": "While the price anchor provided is for a much newer 2021 7 Series, this F01 generation (2008-2015) has already taken its biggest depreciation hit. You're looking at a car that was \u00a360k+ new, now available for the price of a new family hatchback. Prices for a good 2013 730d M Sport with sensible mileage typically sit in the \u00a310,000-\u00a314,000 range in the current UK used market (Feb 2026). This makes it an absolute bargain for the luxury and performance on offer.",
+        "runningCosts": "Running a 7 Series isn't cheap, but the 730d is the most sensible option. Fuel costs will be around 14-15p per mile, based on current diesel prices of \u00a31.50/litre and achieving around 45-50 mpg. Road tax (VED) for a 2013 730d will be around \u00a3240-\u00a3260 per year. Insurance can be on the higher side, typically \u00a3900-\u00a31,500 annually depending on your personal circumstances. Maintenance can be expensive; BMW parts and specialist labour aren't cheap, so factor in a healthy budget for servicing and potential repairs, especially for complex components like the air suspension.",
+        "targetPrice": 12500,
+        "trimReasoning": "The 730d M Sport is definitely the sweet spot. The 730d engine provides a great balance of power (258hp) and economy, making it a much more sensible daily driver than the larger petrol or even the 740d. The M Sport trim adds a sportier aesthetic with more aggressive bumpers, larger alloy wheels, and usually more supportive sports seats and a nicer steering wheel. It makes the car feel a bit more special and holds its value slightly better than the SE trim, without significantly impacting running costs."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "iDrive infotainment system",
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "Xenon headlights",
+            "Heated front seats"
+          ],
+          "name": "730d SE",
+          "priceNew": 58000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "M Sport body styling",
+            "19-inch M light alloy wheels",
+            "Sports seats",
+            "M Sport steering wheel",
+            "Adaptive suspension (often optional, but common)",
+            "Enhanced interior trim finishes"
+          ],
+          "name": "730d M Sport",
+          "priceNew": 62000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "More powerful 3.0-litre twin-turbo diesel engine",
+            "M Sport body styling",
+            "19-inch M light alloy wheels",
+            "Sports seats",
+            "M Sport steering wheel",
+            "Often includes more optional extras as standard"
+          ],
+          "name": "740d M Sport",
+          "priceNew": 68000,
+          "priceUsed": 14000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1875,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 20,
+            "value": 10000,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 8000,
+            "year": "2028"
+          },
+          {
+            "percentage": 18.75,
+            "value": 6500,
+            "year": "2029"
+          },
+          {
+            "percentage": 23.08,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this 7 Series well past its initial steep depreciation curve. The biggest drops in value have already happened. While it will continue to depreciate, the absolute monetary loss each year will be much less significant than buying a newer car. This means you get to enjoy a luxury car for a relatively low cost of ownership in terms of depreciation.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78500,
+          "price": 11995,
+          "source": "AutoTrader",
+          "title": "2013 BMW 7 Series 3.0 730d M Sport Auto Euro 5 (s/s) 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 69000,
+          "price": 12750,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW 7 Series 3.0 730d M Sport Saloon Auto (s/s) 4dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 10990,
+          "source": "Independent Dealer",
+          "title": "2013 BMW 7 Series 730d M Sport Automatic Diesel",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Opel Insignia",
+  "slug": "opel-insignia-z18",
+  "generationContext": "Insignia B (2017\u20132022)",
+  "generatedAt": "2026-03-25T17:35:14.413Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Opel Insignia",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "168 bhp",
+        "mpg": "48-55 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Skoda Superb",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "DPF issues (especially with short journeys)",
+          "Infotainment glitches",
+          "Suspension component wear",
+          "AdBlue system faults on some diesel models"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "SRi Nav",
+        "maxOwners": 3,
+        "modelReasoning": "The Opel Insignia (known as Vauxhall Insignia in the UK) from the 2017-2022 generation is a fantastic choice if you're looking for a spacious, comfortable, and well-equipped family car or motorway cruiser without breaking the bank. It offers a lot of car for the money, with good fuel economy from the diesel engines and a smooth ride. It's a solid, dependable option that's often overlooked, meaning great value for used buyers.",
+        "priceAnalysis": "Based on current UK market trends for February 2026, a 2019 Opel Insignia 2.0 CDTi SRi Nav with around 50,000-70,000 miles typically sells for between \u00a310,500 and \u00a312,500. The market has seen some softening, making it a buyer's market for these types of cars. Our target price reflects a well-maintained example from a reputable dealer.",
+        "runningCosts": "Running a 2019 2.0 CDTi Insignia is quite reasonable. Fuel costs for diesel are currently around \u00a30.13-\u00a30.15 per mile, depending on your driving style and current pump prices. Road tax (VED) for a 2019 model will be around \u00a3190 per year. Insurance costs are generally mid-range for this class of car, varying significantly based on your personal details and no-claims bonus. Servicing costs are average for a mainstream brand.",
+        "targetPrice": 11500,
+        "trimReasoning": "The SRi Nav trim is the sweet spot for the Insignia. It adds a sportier look with larger alloy wheels, more comfortable sports seats, and crucial tech like satellite navigation, which was a big selling point when new. You get a much more premium feel and better features than the entry-level Design trim, without the higher price tag of the top-spec Elite Nav, which often doesn't add enough extra value on the used market to justify the cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "DAB radio",
+            "Cruise control",
+            "Air conditioning",
+            "7-inch touchscreen infotainment"
+          ],
+          "name": "Design",
+          "priceNew": 20000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Sports seats",
+            "8-inch touchscreen with Sat Nav",
+            "Sporty exterior styling",
+            "Automatic climate control"
+          ],
+          "name": "SRi Nav",
+          "priceNew": 24000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Advanced safety features",
+            "Larger 18-inch or 19-inch alloy wheels",
+            "Keyless entry and start"
+          ],
+          "name": "Elite Nav",
+          "priceNew": 27000,
+          "priceUsed": 13500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1425,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 11500,
+            "year": "2026"
+          },
+          {
+            "percentage": 82.6,
+            "value": 9500,
+            "year": "2027"
+          },
+          {
+            "percentage": 69.6,
+            "value": 8000,
+            "year": "2028"
+          },
+          {
+            "percentage": 59.1,
+            "value": 6800,
+            "year": "2029"
+          },
+          {
+            "percentage": 50.4,
+            "value": 5800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Insignia means you're getting a car that's already taken the biggest hit in depreciation. It's old enough to be significantly cheaper than a new model, but new enough to still feel modern and have plenty of life left. You'll benefit from a lower purchase price and a slower rate of depreciation going forward compared to buying a newer model.",
+        "totalValueLostPercent": 49.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 11250,
+          "source": "AutoTrader",
+          "title": "2019 Opel Insignia 2.0 CDTi SRi Nav Grand Sport",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 11995,
+          "source": "Motors.co.uk",
+          "title": "2019 Opel Insignia 2.0 CDTi 170 SRi Nav Hatchback",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 10750,
+          "source": "Independent Dealer",
+          "title": "2019 Opel Insignia 2.0 CDTi SRi Nav Auto",
+          "url": "https://www.cardealerwebsite.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

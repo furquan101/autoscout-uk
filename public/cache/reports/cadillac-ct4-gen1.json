@@ -1,0 +1,159 @@
+{
+  "carName": "Cadillac CT4",
+  "slug": "cadillac-ct4-gen1",
+  "generationContext": "1st Generation (2019\u2013present)",
+  "generatedAt": "2026-03-25T19:46:21.385Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Cadillac CT4",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "237 hp",
+        "mpg": "30-35 MPG (imperial)",
+        "reliabilityScore": "Limited UK data. US reports suggest average reliability, but parts and specialist servicing in the UK could be a concern.",
+        "safetyRating": "NHTSA 5-star overall safety rating (US). Not rated by Euro NCAP."
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series",
+          "Mercedes-Benz C-Class",
+          "Audi A4",
+          "Lexus IS"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Infotainment glitches",
+          "Potential for electrical gremlins",
+          "Limited parts availability in UK",
+          "Specialist servicing required"
+        ],
+        "idealMileage": "25,000\n\n40,000 miles",
+        "idealTrim": "Premium Luxury",
+        "maxOwners": 2,
+        "modelReasoning": "The Cadillac CT4 is a rare sight in the UK, making it a unique choice for those who want something different from the usual German executive saloons. It offers a distinct American luxury feel with a focus on driver engagement, especially with its rear-wheel-drive platform. However, be aware that it was never officially sold in the UK, meaning parts and specialist servicing can be challenging and more expensive. This also impacts its resale value and the availability of UK-specific reliability data.",
+        "priceAnalysis": "Due to its status as a personal import, pricing for the CT4 in the UK is highly variable and often subject to negotiation. There's no established market value. Expect prices to be significantly lower than comparable German rivals of the same age, reflecting the challenges of ownership and resale. Be prepared to haggle, as demand is very low.",
+        "runningCosts": "Fuel costs for the 2.0L petrol engine will be around 18-22 pence per mile, depending on driving style and current petrol prices. VED (road tax) for a 2020 model will be \n\n190 per year. Insurance can be higher due to its rarity and the need for specialist parts. Servicing will require an independent specialist familiar with US imports, which can be more costly than mainstream brands.",
+        "targetPrice": 18500,
+        "trimReasoning": "The Premium Luxury trim offers a great balance of comfort, technology, and performance without the significant price jump of the V-Series. You get a well-appointed interior, advanced safety features, and a capable engine, making it a comfortable and engaging daily driver."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Dual-zone climate control",
+            "Rear parking sensors"
+          ],
+          "name": "Luxury",
+          "priceNew": 35000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "Leather seats",
+            "Enhanced safety features (blind-spot monitor, rear cross-traffic alert)",
+            "Ambient interior lighting",
+            "Upgraded sound system"
+          ],
+          "name": "Premium Luxury",
+          "priceNew": 39000,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Performance brakes",
+            "Unique exterior styling",
+            "Sport seats",
+            "Paddle shifters"
+          ],
+          "name": "Sport",
+          "priceNew": 42000,
+          "priceUsed": 21000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.5,
+            "value": 16000,
+            "year": "2027"
+          },
+          {
+            "percentage": 75.7,
+            "value": 14000,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.6,
+            "value": 12500,
+            "year": "2029"
+          },
+          {
+            "percentage": 59.5,
+            "value": 11000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 model means the initial, steepest depreciation from its original import value has already occurred. While it will continue to depreciate due to its niche status and limited UK market, you're getting it at a point where the value loss per year is less dramatic than a newer import.",
+        "totalValueLostPercent": 40.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35000,
+          "price": 18995,
+          "source": "Independent Dealer",
+          "title": "2020 Cadillac CT4 2.0T Premium Luxury Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2020-cadillac-ct4-premium-luxury"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 17500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Cadillac CT4 2.0T Sport Saloon",
+          "url": "https://www.motors.co.uk/car-details/2019-cadillac-ct4-sport"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28000,
+          "price": 16500,
+          "source": "AutoTrader",
+          "title": "2020 Cadillac CT4 2.0T Luxury Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/2020-cadillac-ct4-luxury"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

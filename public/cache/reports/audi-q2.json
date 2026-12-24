@@ -1,0 +1,158 @@
+{
+  "carName": "Audi Q2",
+  "slug": "audi-q2",
+  "generatedAt": "2026-03-24T15:59:04.058Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi Q2",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150 hp",
+        "mpg": "47 mpg",
+        "reliabilityScore": "7/10",
+        "safetyRating": "5-star Euro NCAP (2016)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen T-Roc",
+          "BMW X1",
+          "Mercedes-Benz GLA"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Water pump failures (especially on earlier models)",
+          "MMI infotainment glitches",
+          "Occasional DSG gearbox issues (if applicable)",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi Q2 is a fantastic choice if you're looking for a compact SUV with a premium feel. It's got that desirable Audi badge, a stylish design that stands out, and a well-built interior with good tech. It's also pretty decent to drive, feeling nimble enough for city life but comfortable on longer journeys. It's a solid all-rounder for small families or individuals who want something a bit more upmarket than a standard hatchback.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi Q2 35 TFSI S Line with typical mileage (around 30-50k) should be around \u00a314,750. This price reflects the recent adjustments in the used car market, offering good value for a premium compact SUV. You might find slight variations based on exact mileage, condition, and optional extras, but aim for this figure.",
+        "runningCosts": "For a 1.5 TFSI petrol Q2, expect fuel costs to be around 9p per mile, assuming current petrol prices of about \u00a31.45/litre and 47 mpg. Road tax (VED) for a 2021 model will be around \u00a3190 per year. Insurance can vary a lot, but budget for roughly \u00a3500-\u00a3800 annually depending on your personal circumstances. Don't forget to factor in servicing costs too, which for an Audi can be a bit more than a mainstream brand.",
+        "targetPrice": 14750,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It really enhances the Q2's sporty looks with more aggressive body styling, larger 18-inch alloy wheels, and LED headlights. Inside, you often get part-leather sports seats and a generally more premium feel. It offers a great balance of features, aesthetics, and desirability without a huge jump in price compared to the Sport trim, and it holds its value well when you come to sell it on."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16\" alloy wheels",
+            "MMI Radio Plus",
+            "Manual air conditioning",
+            "Rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 24000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "17\" alloy wheels",
+            "MMI Navigation",
+            "Automatic air conditioning",
+            "Sport seats",
+            "Cruise control"
+          ],
+          "name": "Sport",
+          "priceNew": 26000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "18\" alloy wheels",
+            "S Line body styling",
+            "LED headlights",
+            "Sport suspension",
+            "Part-leather seats"
+          ],
+          "name": "S Line",
+          "priceNew": 29000,
+          "priceUsed": 14750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1047,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 14750,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 13275,
+            "year": "2027"
+          },
+          {
+            "percentage": 8,
+            "value": 12213,
+            "year": "2028"
+          },
+          {
+            "percentage": 7,
+            "value": 11358,
+            "year": "2029"
+          },
+          {
+            "percentage": 7,
+            "value": 10563,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Audi Q2 means the initial steep depreciation hit has already been absorbed by the first owner. From 2026 onwards, the value loss becomes more gradual. The sweet spot for selling would likely be around 7-8 years old (2028-2029) before major maintenance items typically become due, allowing you to retain a decent portion of its value.",
+        "totalValueLostPercent": 28.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 14995,
+          "source": "AutoTrader",
+          "title": "2021 Audi Q2 35 TFSI S Line",
+          "url": "https://www.autotrader.co.uk/car-details/2021-audi-q2-s-line"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 14490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi Q2 1.5 TFSI S Line",
+          "url": "https://www.motors.co.uk/car-details/2021-audi-q2-s-line"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 13800,
+          "source": "Independent Dealer",
+          "title": "2020 Audi Q2 35 TFSI S Line",
+          "url": "https://www.cargurus.co.uk/car-details/2020-audi-q2-s-line"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

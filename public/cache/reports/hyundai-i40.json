@@ -1,0 +1,161 @@
+{
+  "carName": "Hyundai i40",
+  "slug": "hyundai-i40",
+  "generatedAt": "2026-03-24T17:54:26.445Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai i40",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "115-136 hp",
+        "mpg": "55-65 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Vauxhall Insignia",
+          "Skoda Octavia"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Diesel Particulate Filter (DPF) issues (especially with short journeys)",
+          "Clutch wear on manual models",
+          "Suspension bushes and linkages",
+          "Some reports of minor electrical glitches"
+        ],
+        "idealMileage": "60,000\n\n80,000 miles",
+        "idealTrim": "SE Nav",
+        "maxOwners": 3,
+        "modelReasoning": "The Hyundai i40 is a fantastic choice if you're looking for a spacious, comfortable, and well-equipped family car without breaking the bank. It offers great value on the used market, especially the diesel models which are known for their decent fuel economy on longer runs. It's a solid, dependable workhorse that's often overlooked, meaning you can snag a bargain.",
+        "priceAnalysis": "The i40 has depreciated quite a bit since new, which is great news for used buyers. You'll find that models from around 2017-2018 offer the best balance of age, mileage, and features for your money. Prices are stable now, so you won't see huge drops in value after you buy it, making it a smart purchase.",
+        "runningCosts": "For a 2017 1.7 CRDi diesel, you can expect fuel costs of around 12-14 pence per mile, assuming diesel at \u00a31.50/litre and 55 mpg. Road tax (VED) will be around \u00a3150-\u00a3190 per year, depending on the specific CO2 emissions. Insurance will vary based on your personal details, but it's generally in a reasonable group for a family car.",
+        "targetPrice": 7800,
+        "trimReasoning": "The SE Nav trim is definitely the sweet spot for the i40. It comes packed with features like satellite navigation, a reversing camera, cruise control, and parking sensors, which make daily driving much more pleasant. You get a lot of car for your money without having to stretch to the top-tier Premium trim, which often doesn't add enough extra value to justify the price jump on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Bluetooth connectivity",
+            "USB/AUX input",
+            "Electric windows",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 20000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Reversing camera",
+            "Cruise control",
+            "Parking sensors",
+            "Dual-zone climate control",
+            "Automatic headlights and wipers"
+          ],
+          "name": "SE Nav",
+          "priceNew": 23000,
+          "priceUsed": 7800
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Keyless entry and start",
+            "Panoramic sunroof (on some models)",
+            "Electric driver's seat",
+            "Upgraded sound system"
+          ],
+          "name": "Premium",
+          "priceNew": 26000,
+          "priceUsed": 8800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 950,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7800,
+            "year": "2026"
+          },
+          {
+            "percentage": 16.7,
+            "value": 6500,
+            "year": "2027"
+          },
+          {
+            "percentage": 15.4,
+            "value": 5500,
+            "year": "2028"
+          },
+          {
+            "percentage": 14.5,
+            "value": 4700,
+            "year": "2029"
+          },
+          {
+            "percentage": 14.9,
+            "value": 4000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the i40 at a point where its steepest depreciation has already happened. While it will continue to lose value, the annual monetary loss will be much smaller than if you bought it new or a few years old. This means you'll likely retain a good portion of your investment over the next few years.",
+        "totalValueLostPercent": 48.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 7695,
+          "source": "AutoTrader",
+          "title": "2017 Hyundai i40 1.7 CRDi SE Nav Blue Drive (s/s) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 7990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Hyundai i40 1.7 CRDi SE Nav Tourer Blue Drive (s/s) 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 7250,
+          "source": "Independent Dealer",
+          "title": "2017 Hyundai i40 1.7 CRDi SE Nav Saloon Blue Drive (s/s) 4dr",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

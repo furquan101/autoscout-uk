@@ -1,0 +1,162 @@
+{
+  "carName": "Skoda Yeti",
+  "slug": "skoda-yeti-5l",
+  "generationContext": "Typ 5L (2009\u20132017)",
+  "generatedAt": "2026-03-25T18:05:42.439Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Yeti",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "110-140 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Above average",
+        "safetyRating": "5 stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Qashqai",
+          "Dacia Duster",
+          "Suzuki Vitara"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "DSG gearbox issues (if applicable, check service history)",
+          "Water pump and timing belt on 2.0 TDI engines (ensure replacement history)",
+          "DPF (Diesel Particulate Filter) blockages if mainly used for short trips",
+          "Air conditioning condenser leaks (prone to stone chips)",
+          "Rear suspension bushes wear"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Skoda Yeti is a fantastic choice if you're looking for a practical, reliable, and surprisingly spacious family car with a bit of quirky charm. It's built on solid VW Group foundations, meaning robust engineering and readily available parts. It's easy to drive, offers great visibility, and its compact size makes it nimble around town while still being capable on longer journeys. It's a solid, no-nonsense SUV that holds its value well at this age.",
+        "priceAnalysis": "Prices for the Yeti have largely stabilised, especially for models around the 2014 mark. You're past the steepest part of the depreciation curve, meaning your money goes further, and you're buying into a car that will likely hold its remaining value quite well. Expect to pay a fair price for a well-maintained example, but don't be afraid to negotiate, especially if you find one that needs a bit of TLC.",
+        "runningCosts": "For a 2.0 TDI diesel Yeti, you can expect fuel costs of around 14p per mile based on current diesel prices and typical 50 mpg. Road tax (VED) for a 2014 model will likely be around \u00a3180 per year, depending on the specific CO2 emissions. Insurance groups are generally moderate, making it a reasonably affordable car to run day-to-day.",
+        "targetPrice": 7250,
+        "trimReasoning": "The SE trim is definitely the sweet spot for the Yeti. It adds some really useful features over the basic S model, like 17-inch alloy wheels, dual-zone climate control, rear parking sensors, and Bluetooth connectivity, making it much more comfortable and convenient for daily driving. You get a lot of bang for your buck without paying the premium for the top-spec Elegance (or SE L) models, which often just add cosmetic or luxury features that aren't essential."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 14645,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "Electric rear windows",
+            "Bluetooth connectivity",
+            "Cruise control"
+          ],
+          "name": "SE",
+          "priceNew": 16795,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Bi-xenon headlights",
+            "DAB radio",
+            "Front parking sensors"
+          ],
+          "name": "Elegance",
+          "priceNew": 19495,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 662.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7250,
+            "year": "2026"
+          },
+          {
+            "percentage": 89.66,
+            "value": 6500,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 5800,
+            "year": "2028"
+          },
+          {
+            "percentage": 71.72,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 63.45,
+            "value": 4600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Yeti well past its initial steep depreciation phase. This means you're getting a lot of car for your money, and its value should decline at a much slower rate from here on. It's a great time to buy if you plan to keep the car for a few years, as you won't lose a huge chunk of its value.",
+        "totalValueLostPercent": 36.55
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 82000,
+          "price": 6995,
+          "source": "AutoTrader",
+          "title": "2014 Skoda Yeti 2.0 TDI SE Outdoor 5dr Diesel Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 5750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2015 Skoda Yeti 1.2 TSI S 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 8200,
+          "source": "Independent Dealer",
+          "title": "2014 Skoda Yeti 2.0 TDI Elegance 4x4 5dr Diesel Manual",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

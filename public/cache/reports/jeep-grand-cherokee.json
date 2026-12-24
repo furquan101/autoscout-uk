@@ -1,0 +1,162 @@
+{
+  "carName": "Jeep Grand Cherokee",
+  "slug": "jeep-grand-cherokee",
+  "generatedAt": "2026-03-24T17:57:27.771Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Grand Cherokee",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "375 hp (combined)",
+        "mpg": "Up to 56 MPGe (20-25 mpg petrol only)",
+        "reliabilityScore": "Average",
+        "safetyRating": "Not yet rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Discovery Sport",
+          "Volvo XC90",
+          "BMW X5"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Software glitches",
+          "Complex hybrid system diagnostics",
+          "Potential electrical gremlins",
+          "Air suspension issues (if fitted)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Overland",
+        "maxOwners": 2,
+        "modelReasoning": "The Jeep Grand Cherokee 4xe offers a unique blend of rugged American styling, genuine off-road capability, and surprising efficiency thanks to its plug-in hybrid powertrain. It's a large, comfortable SUV perfect for families needing space and versatility, with the added benefit of lower running costs for shorter journeys when using electric power. It stands out from the crowd of European SUVs, offering a distinct character.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Grand Cherokee Overland 4xe with around 30-50k miles is typically selling for around \u00a342,000. This represents a significant saving from new, making it a strong value proposition for a relatively new, well-equipped premium SUV with hybrid technology.",
+        "runningCosts": "Running costs can vary significantly. For short daily commutes, home charging on a smart tariff like Octopus Go/Intelligent Octopus can be very cheap (3-5p per mile). For longer trips, expect petrol costs of 27-34p per mile. Road tax for a 2022 model is \u00a3560 annually (due to the premium car tax). Insurance will be on the higher side, likely \u00a3800-\u00a31500+ per year, and maintenance costs for a complex PHEV can be higher than a standard petrol SUV.",
+        "targetPrice": 42000,
+        "trimReasoning": "The Overland trim strikes an excellent balance between luxury, features, and value. It typically includes premium leather upholstery, advanced infotainment, a panoramic sunroof, and often the Quadra-Lift air suspension, enhancing both comfort and off-road capability without going to the top-tier Summit Reserve's higher price tag. It feels genuinely premium inside and offers a great driving experience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Uconnect 5 with 10.1-inch touchscreen",
+            "Heated front and rear seats",
+            "Heated steering wheel",
+            "Leather-trimmed seats",
+            "Adaptive Cruise Control",
+            "Blind Spot Monitoring"
+          ],
+          "name": "Limited 4xe",
+          "priceNew": 69000,
+          "priceUsed": 38000
+        },
+        {
+          "features": [
+            "Quadra-Lift Air Suspension",
+            "Panoramic sunroof",
+            "Nappa leather seats",
+            "Ventilated front seats",
+            "20-inch alloy wheels",
+            "Premium audio system"
+          ],
+          "name": "Overland 4xe",
+          "priceNew": 75000,
+          "priceUsed": 42000
+        },
+        {
+          "features": [
+            "Palermo leather seats",
+            "Massaging front seats",
+            "21-inch polished wheels",
+            "McIntosh premium audio system",
+            "Digital rearview mirror",
+            "Active Driving Assist System"
+          ],
+          "name": "Summit Reserve 4xe",
+          "priceNew": 85000,
+          "priceUsed": 48000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4075,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 42000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 37800,
+            "year": "2027"
+          },
+          {
+            "percentage": 21,
+            "value": 33300,
+            "year": "2028"
+          },
+          {
+            "percentage": 30,
+            "value": 29300,
+            "year": "2029"
+          },
+          {
+            "percentage": 39,
+            "value": 25700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 model in 2026 means you're picking it up after the steepest part of its depreciation curve. The original owner has absorbed the biggest drop in value, allowing you to enjoy a relatively new, high-spec vehicle at a much more palatable price. While it will continue to depreciate, the rate should be more gradual from this point.",
+        "totalValueLostPercent": 39
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 42500,
+          "source": "AutoTrader",
+          "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Overland Auto 4WD",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 40000,
+          "price": 38995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Limited Auto 4WD",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28000,
+          "price": 47995,
+          "source": "Independent Dealer",
+          "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Summit Reserve Auto 4WD",
+          "url": "https://www.cargurus.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

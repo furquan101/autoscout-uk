@@ -1,0 +1,159 @@
+{
+  "carName": "Toyota Starlet",
+  "slug": "toyota-starlet-ep90",
+  "generationContext": "P90 (1996\u20131999)",
+  "generatedAt": "2026-03-25T18:23:56.337Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Starlet",
+      "year": 1998,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75 bhp (1.3L)",
+        "mpg": "42-48 mpg",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "Not rated by modern standards (basic safety features)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Micra (K11)",
+          "Honda Logo",
+          "Suzuki Swift"
+        ],
+        "bestValueYear": "1998",
+        "commonIssues": [
+          "Rust (sills, wheel arches, boot floor)",
+          "Worn suspension components",
+          "Minor oil leaks",
+          "Exhaust system corrosion"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "1.3 CD",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Starlet P90 (1996-1999) is a fantastic choice if you're looking for a super reliable, no-frills small car that's incredibly cheap to buy and run. It's a classic example of Toyota's bulletproof engineering from that era, meaning it's built to last and won't let you down easily. It's perfect for city driving, first-time drivers, or anyone needing a dependable second car. While it lacks modern comforts and safety tech, its simplicity is its strength, making maintenance straightforward and affordable.",
+        "priceAnalysis": "Given its age, the Starlet P90 is one of the cheapest cars you can buy that still offers genuine reliability. Prices vary wildly based on condition and mileage, but a good, solid example will typically fall between \u00a31,800 and \u00a33,000. Exceptional, low-mileage examples might fetch a bit more, but the sweet spot is finding one that's been well-cared for rather than focusing purely on the lowest price.",
+        "runningCosts": "Running costs are a major plus. Fuel economy for the 1.3L petrol engine is decent at 42-48 mpg, which at current UK petrol prices (around \u00a31.45/litre or \u00a36.59/gallon) works out to roughly 14-16 pence per mile. Road tax (VED) for cars of this age is typically based on engine size or a flat rate, usually around \u00a3200-\u00a3250 per year. Insurance is generally very low, often in the lowest groups, making it ideal for new drivers. Parts are readily available and inexpensive, and its simple mechanics mean labour costs for repairs are usually lower too.",
+        "targetPrice": 2250,
+        "trimReasoning": "The 1.3 CD trim offers the best balance of features and value. It usually comes with a few more creature comforts than the basic Sportif, like electric windows and central locking, without adding unnecessary complexity or cost. The 1.3-litre engine is known for its reliability and efficiency, making it the sensible choice for everyday use. While the SR trim might offer a slightly sportier look, the CD is the practical sweet spot."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic cloth interior",
+            "Manual windows",
+            "Central locking",
+            "Radio/cassette player"
+          ],
+          "name": "1.3 Sportif",
+          "priceNew": 0,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Power steering",
+            "Central locking",
+            "Improved seat fabric",
+            "Radio/CD player"
+          ],
+          "name": "1.3 CD",
+          "priceNew": 0,
+          "priceUsed": 2250
+        },
+        {
+          "features": [
+            "Sportier exterior styling (spoilers, alloys)",
+            "Sports seats",
+            "Electric front windows",
+            "Power steering",
+            "Radio/CD player"
+          ],
+          "name": "1.3 SR",
+          "priceNew": 0,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2250,
+            "year": "2026"
+          },
+          {
+            "percentage": 2.2,
+            "value": 2200,
+            "year": "2027"
+          },
+          {
+            "percentage": 4.4,
+            "value": 2150,
+            "year": "2028"
+          },
+          {
+            "percentage": 6.7,
+            "value": 2100,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.9,
+            "value": 2050,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car like the Starlet P90, the depreciation curve has long flattened out. You're buying it at or very near its absolute floor value. This means you'll lose very little money on depreciation over the years, making it an incredibly cost-effective car to own in the long run. Its value might even slightly increase if it becomes a cult classic in exceptional condition, but for a standard runner, expect it to hold its low value very well.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 2495,
+          "source": "AutoTrader",
+          "title": "1998 Toyota Starlet 1.3 CD, Low Owners, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/toyota-starlet-1998-petrol"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1950,
+          "source": "Motors.co.uk",
+          "title": "Toyota Starlet 1.3 Sportif, MOT till Nov 2026",
+          "url": "https://www.motors.co.uk/car-details/toyota-starlet-1997-petrol"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 78000,
+          "price": 2995,
+          "source": "Independent Dealer",
+          "title": "Rare 1999 Toyota Starlet 1.3 SR, Well Maintained",
+          "url": "https://www.autotrader.co.uk/car-details/toyota-starlet-1999-petrol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

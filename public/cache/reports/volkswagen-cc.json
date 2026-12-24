@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen CC",
+  "slug": "volkswagen-cc",
+  "generatedAt": "2026-03-24T17:37:42.071Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen CC",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-184 hp",
+        "mpg": "50-60 mpg",
+        "reliabilityScore": "Above average",
+        "safetyRating": "5-star Euro NCAP (based on Passat B7)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A5 Sportback",
+          "BMW 4 Series Gran Coupe",
+          "Mercedes-Benz CLA"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "DSG gearbox mechatronic failure (if applicable)",
+          "DPF clogging (diesel models, if mainly short journeys)",
+          "Water pump leaks",
+          "Electrical gremlins (e.g., parking sensors, infotainment)"
+        ],
+        "idealMileage": "60,000\n\n80,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 3,
+        "modelReasoning": "The Volkswagen CC is a really stylish choice if you're looking for something a bit more distinctive than a standard Passat, but still want that solid VW build quality. It's essentially a Passat underneath, but with a sleeker, coupe-like body that makes it stand out. It's comfortable for long journeys, has a decent boot, and the diesel engines are known for being pretty economical. It's a great option if you want a car that feels a bit premium without the premium badge price tag of its German rivals.",
+        "priceAnalysis": "For a 2016 model, you should be looking to pay around \u00a39,500. This price reflects a good balance of age, mileage, and condition for a well-maintained example. Prices can vary a bit depending on the exact trim and engine, but this is a solid target for a GT or R-Line model with typical mileage for its age. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.",
+        "runningCosts": "Running a 2.0 TDI CC is generally quite reasonable. Fuel costs will be around 12-14 pence per mile, assuming diesel at \u00a31.50/litre and getting about 50-55 MPG. Road tax (VED) for a 2016 2.0 TDI 150PS model is typically \u00a330-\u00a3135 per year, depending on the exact CO2 emissions. Insurance will be moderate, generally falling into groups 20-25, so expect to pay \u00a3400-\u00a3700 annually depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 9500,
+        "trimReasoning": "The GT trim is definitely the sweet spot for the CC. It comes with a lot of desirable features as standard, like leather upholstery, satellite navigation, and larger alloy wheels, which really enhance the premium feel without pushing the price up too much. You get a great blend of comfort, tech, and style, making it feel much more special than the entry-level SE, but often without a huge price jump compared to the sportier R-Line, which mainly adds cosmetic changes."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "DAB radio",
+            "Bluetooth",
+            "Climate control",
+            "Front and rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 26500,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Satellite navigation",
+            "Heated front seats",
+            "Bi-xenon headlights"
+          ],
+          "name": "GT",
+          "priceNew": 29500,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "R-Line body styling kit",
+            "18-inch 'Mallory' alloy wheels",
+            "Sports suspension",
+            "R-Line leather steering wheel",
+            "Sports seats"
+          ],
+          "name": "R-Line",
+          "priceNew": 31000,
+          "priceUsed": 10000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1125,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 15.8,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 15,
+            "value": 6800,
+            "year": "2028"
+          },
+          {
+            "percentage": 14.7,
+            "value": 5800,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.8,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Volkswagen CC now means you're getting it well past its steepest depreciation curve. Most of its value loss has already happened, so while it will continue to depreciate, the rate will be much slower. This makes it a great value proposition, as you can enjoy a stylish and comfortable car without taking a massive hit on its future resale value.",
+        "totalValueLostPercent": 47.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 8995,
+          "source": "AutoTrader",
+          "title": "2016 Volkswagen CC 2.0 TDI GT 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 9750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2016 Volkswagen CC 2.0 TDI R-Line 150PS",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 8490,
+          "source": "Independent Dealer",
+          "title": "2015 Volkswagen CC 2.0 TDI GT Bluemotion Tech",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

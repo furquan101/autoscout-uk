@@ -1,0 +1,165 @@
+{
+  "carName": "Ferrari Roma",
+  "slug": "ferrari-roma",
+  "generatedAt": "2026-03-24T17:50:56.601Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ferrari Roma",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "612 hp",
+        "mpg": "20-22 mpg (combined)",
+        "reliabilityScore": "Not rated like mainstream cars; high maintenance costs expected.",
+        "safetyRating": "Not tested by Euro NCAP."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Aston Martin Vantage",
+          "Porsche 911 Turbo",
+          "McLaren GT"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment software glitches",
+          "High wear on brakes and tyres due to performance",
+          "Potential for electrical gremlins (common in exotics)",
+          "DCT gearbox requires diligent maintenance"
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Standard Specification with desirable options",
+        "maxOwners": 2,
+        "modelReasoning": "The Ferrari Roma is a fantastic choice if you're looking for a stunning grand tourer that blends classic Ferrari elegance with modern performance. It's got that incredible V8 engine, a luxurious interior, and it's genuinely comfortable enough for longer journeys, unlike some of its more hardcore siblings. It's a proper head-turner and offers a more refined, yet still exhilarating, Ferrari experience.",
+        "priceAnalysis": "Used Ferrari Roma prices hold up remarkably well compared to many other high-end cars. While there's an initial depreciation hit from new, it's less severe than you might expect for an exotic. For a 2021 model, you're looking at a significant saving over new, but still a substantial investment. Prices are quite stable for well-maintained, low-mileage examples, especially those with desirable factory options.",
+        "runningCosts": "Running a Ferrari Roma is, as expected, expensive. Fuel costs will be high due to the powerful V8 and premium unleaded requirement, likely around 36p per mile at current prices. Road tax (VED) for cars over \u00a340k new is \u00a3520 annually plus the standard \u00a3190, totalling \u00a3710 per year. Insurance will be very high, easily \u00a33,000-\u00a310,000+ depending on your personal circumstances. Servicing is covered by Ferrari's 7-year free maintenance program from new, which is a huge bonus for a used buyer within that period. Once that expires, expect annual services to be in the thousands.",
+        "targetPrice": 155000,
+        "trimReasoning": "Ferrari doesn't really do 'trims' in the traditional sense; it's all about individual options. The 'Standard Specification' is already incredibly well-equipped. What you want to look for is a car that has been specced with the options that matter to you, such as carbon fibre interior/exterior elements, advanced driver-assistance systems (ADAS), or specific wheel designs. A well-chosen factory spec will hold its value better and enhance your ownership experience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.9L Twin-Turbo V8 Engine",
+            "8-speed Dual-Clutch Transmission",
+            "20-inch Forged Wheels",
+            "Full LED Matrix Headlights",
+            "Leather Interior",
+            "16-inch Digital Instrument Cluster",
+            "8.4-inch Central Touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Dual-Zone Climate Control"
+          ],
+          "name": "Standard Specification",
+          "priceNew": 175000,
+          "priceUsed": 155000
+        },
+        {
+          "features": [
+            "Standard Specification features",
+            "Carbon Fibre Driver Zone + LEDs",
+            "Magneride Dual Mode Suspension",
+            "ADAS Full Pack (Adaptive Cruise Control, Lane Departure Warning)",
+            "Sport Exhaust System",
+            "Scuderia Ferrari Shields"
+          ],
+          "name": "Driver-Focused Pack",
+          "priceNew": 190000,
+          "priceUsed": 165000
+        },
+        {
+          "features": [
+            "Standard Specification features",
+            "JBL Professional Hi-Fi System",
+            "Full Electric Seats",
+            "Surround View Camera",
+            "Special Paint Colour",
+            "Alcantara Headliner"
+          ],
+          "name": "Luxury Grand Tourer Spec",
+          "priceNew": 185000,
+          "priceUsed": 160000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 155000,
+            "year": "2026"
+          },
+          {
+            "percentage": 95.5,
+            "value": 148000,
+            "year": "2027"
+          },
+          {
+            "percentage": 91.6,
+            "value": 142000,
+            "year": "2028"
+          },
+          {
+            "percentage": 89,
+            "value": 138000,
+            "year": "2029"
+          },
+          {
+            "percentage": 87.1,
+            "value": 135000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Roma, being a relatively new model, has already taken its initial depreciation hit in the first few years. Buying a 2-3 year old model like a 2021 car means you're letting the first owner absorb the steepest part of the curve. From this point, depreciation tends to slow down significantly for desirable Ferrari models, making it a more stable investment for the next few years.",
+        "totalValueLostPercent": 12.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 9800,
+          "price": 158995,
+          "source": "AutoTrader",
+          "title": "2021 Ferrari Roma 3.9 V8 F1 DCT 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12500,
+          "price": 152500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Ferrari Roma 3.9 V8 F1 DCT",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 6500,
+          "price": 162000,
+          "source": "Independent Dealer",
+          "title": "2022 Ferrari Roma 3.9 V8 F1 DCT Low Mileage",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "carName": "Lamborghini Urus",
+  "slug": "lamborghini-urus-gen1",
+  "generationContext": "1st Generation (2018\u2013present)",
+  "generatedAt": "2026-03-25T16:47:37.359Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Lamborghini Urus",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "650 hp",
+        "mpg": "18-20 mpg (combined)",
+        "reliabilityScore": "Average (for a high-performance SUV)",
+        "safetyRating": "No official rating"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Aston Martin DBX",
+          "Bentley Bentayga W12",
+          "Porsche Cayenne Turbo GT",
+          "Ferrari Purosangue"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Air suspension problems (can be costly to repair)",
+          "Infotainment system glitches (software updates often help)",
+          "Rapid brake wear (especially with spirited driving, carbon ceramics are expensive to replace)",
+          "Electrical gremlins (check all functions thoroughly)",
+          "High tyre wear (due to weight and power)"
+        ],
+        "idealMileage": "15,000\u201330,000 miles",
+        "idealTrim": "Urus (High Specification)",
+        "maxOwners": 2,
+        "modelReasoning": "The Lamborghini Urus is a fantastic choice if you're looking for supercar performance combined with SUV practicality. It's a true head-turner, offering blistering acceleration, a glorious V8 soundtrack, and surprisingly good daily usability for a car of its calibre. As a first-generation model (2018-present), buying a slightly older one like a 2019 model means you let the first owner take the biggest hit on depreciation, making it a much more 'sensible' (relatively speaking!) purchase. It's still a very modern car with all the tech and performance you'd expect.",
+        "priceAnalysis": "The Urus, being a Lamborghini, commands a premium price even on the used market. While new prices were well over \u00a3170,000, a 2019 model has already seen significant depreciation. You'll find prices for good examples ranging from \u00a3130,000 to \u00a3160,000 depending on mileage, condition, and original specification. The market for these cars is less volatile than mainstream vehicles, but prices have softened slightly from their peak. Aim for a well-optioned car that's been meticulously maintained.",
+        "runningCosts": "Running a Lamborghini Urus is not for the faint of heart, budget-wise. Fuel costs will be substantial; with its V8 engine and low MPG, expect to pay around 30-35 pence per mile for petrol at current UK prices. VED (road tax) will be \u00a3195 for the first year (from April 2025 for cars registered after 2017) and then \u00a3195 annually, plus an additional 'luxury car' supplement of \u00a3390 for five years, making it \u00a3585 per year for the first five years after the first year. Insurance will be extremely high, easily \u00a33,000-\u00a38,000+ per year depending on your age, location, and no-claims bonus. Servicing is specialist and expensive, with major services potentially running into thousands of pounds. Factor in high tyre and brake replacement costs too.",
+        "targetPrice": 145000,
+        "trimReasoning": "For the Urus, 'trims' aren't like a standard car; it's more about the original options. The 'High Specification' version is the sweet spot because it typically includes desirable features like the advanced driver assistance systems, a premium sound system, and often a panoramic roof, without pushing the price into the territory of the more extreme carbon-fibre laden or limited-edition models. These options significantly enhance the ownership experience and resale value without being excessively costly to maintain compared to the base model."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "21-inch alloy wheels",
+            "Adaptive air suspension",
+            "LED headlights",
+            "Leather interior",
+            "8.6-inch infotainment screen",
+            "Apple CarPlay/Android Auto",
+            "Parking sensors and camera"
+          ],
+          "name": "Standard Urus",
+          "priceNew": 170000,
+          "priceUsed": 138000
+        },
+        {
+          "features": [
+            "22-inch alloy wheels",
+            "Advanced Driver Assistance Systems (ADAS) pack",
+            "Bang & Olufsen 3D Advanced Sound System",
+            "Panoramic sunroof",
+            "Heated and ventilated seats",
+            "Q-Citura leather upholstery"
+          ],
+          "name": "Urus (High Specification)",
+          "priceNew": 190000,
+          "priceUsed": 155000
+        },
+        {
+          "features": [
+            "23-inch alloy wheels",
+            "Full exterior carbon fibre package",
+            "Interior carbon fibre trim",
+            "Akrapovi\u010d sports exhaust system",
+            "Carbon ceramic brakes",
+            "Advanced connectivity package"
+          ],
+          "name": "Urus (Full Carbon Pack & Advanced Options)",
+          "priceNew": 220000,
+          "priceUsed": 175000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 14500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 145000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 127600,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 114840,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 105650,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 97200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Urus depreciates significantly in its first few years. By buying a 2019 model in 2026, you're acquiring a car that's already taken the steepest depreciation hit. While it will continue to lose value, the rate of loss will be slower than if you bought it new. This allows you to enjoy the car for a few years and potentially sell it for a more predictable percentage of what you paid, rather than facing the massive initial drop.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28500,
+          "price": 139995,
+          "source": "AutoTrader",
+          "title": "2019 Lamborghini Urus 4.0 V8 Auto 4WD Euro 6 (s/s) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 19800,
+          "price": 154950,
+          "source": "Motors.co.uk",
+          "title": "2020 Lamborghini Urus 4.0 V8 (650ps) SUV Auto",
+          "url": "https://www.motors.co.uk/search/?make=lamborghini&model=urus"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 134990,
+          "source": "Independent Dealer",
+          "title": "2019 Lamborghini Urus 4.0 V8 Auto 5dr - Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/201901011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

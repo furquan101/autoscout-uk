@@ -1,0 +1,161 @@
+{
+  "carName": "Toyota bZ4X",
+  "slug": "toyota-bz4x",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:58:32.146Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota bZ4X",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201 hp (FWD) / 215 hp (AWD)",
+        "mpg": "3.5 mi/kWh",
+        "reliabilityScore": "Excellent (Toyota's reputation)",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai IONIQ 5",
+          "Kia EV6",
+          "Skoda Enyaq iV"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Early 2022 models had a recall for wheel bolts that could loosen \u2013 ensure this has been addressed by checking service history or with a Toyota dealer.",
+          "Check for software updates, as early models had some charging speed inconsistencies that were later improved.",
+          "As with any EV, check battery health (SoH) if possible, though Toyota's 8yr/100k mile battery warranty is very reassuring."
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Motion",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota bZ4X is a solid choice if you're looking for a reliable, practical electric SUV. Toyota's reputation for dependability translates well to their EVs, and the bZ4X offers a comfortable ride and decent real-world range (around 250 miles) for most daily driving. It's a good family car with a spacious interior and a strong focus on safety. The 71.4kWh liquid-cooled battery offers a good balance of range and charging speed, and Toyota's excellent 8yr/100k mile battery warranty provides excellent peace of mind, protecting against significant battery degradation (expected to be only ~1.8% per year).",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the bZ4X much more accessible. Our target price of around \u00a320,689 for a 2022 Motion trim reflects the current market softening. While new prices were much higher, depreciation has made these nearly new models a great second-hand buy. This price point is competitive with other established EV rivals, especially considering Toyota's strong brand appeal and reliability.",
+        "runningCosts": "Running an electric car like the bZ4X can be very cheap, especially if you charge at home. Based on its real-world efficiency of around 3.5 mi/kWh: Standard home rate (Ofgem cap 24.5p/kWh): Expect to pay about 7p/mile, which is roughly \u00a3700 per year for 10,000 miles. Smart EV tariff (e.g., Octopus Go/Intelligent Octopus at 9p/kWh overnight): This drops to around 2.6p/mile, costing only about \u00a3257 per year for 10,000 miles. That's a saving of \u00a3443 annually! (Requires a smart meter and compatible charger). Charging at public rapid chargers (70-85p/kWh) costs significantly more, around 20\u201324.3p/mile, so avoid relying on these for daily use. Road Tax (VED): EVs are currently exempt until April 2025. From April 2025, they will pay \u00a3195 per year. Insurance: Expect insurance costs to be moderate for an EV SUV, typically in the \u00a3600-\u00a31000 range depending on your personal circumstances and no-claims bonus. Maintenance: Generally lower than petrol/diesel cars, with fewer moving parts. The liquid-cooled battery helps maintain its health over time, with an expected degradation of only ~1.8% per year.",
+        "targetPrice": 20689,
+        "trimReasoning": "The Motion trim hits a sweet spot, offering a good balance of desirable features without the premium price tag of the top-spec Vision. You'll typically get larger 20-inch alloy wheels, a more advanced 12.3-inch multimedia display, heated front seats, and a powered tailgate compared to the entry-level Pure. This makes it feel more premium and comfortable for daily use, but still offers excellent value on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "8-inch multimedia display",
+            "Reversing camera",
+            "Adaptive Cruise Control",
+            "LED headlights"
+          ],
+          "name": "Pure",
+          "priceNew": 42000,
+          "priceUsed": 19000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "12.3-inch multimedia display",
+            "Heated front seats",
+            "Powered tailgate",
+            "Blind Spot Monitor",
+            "Panoramic roof (optional)"
+          ],
+          "name": "Motion",
+          "priceNew": 45000,
+          "priceUsed": 20689
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "12.3-inch multimedia display",
+            "Heated and ventilated front seats",
+            "360-degree camera",
+            "Remote parking assist",
+            "Premium JBL sound system"
+          ],
+          "name": "Vision",
+          "priceNew": 48000,
+          "priceUsed": 22500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1548,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 20689,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 18620,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 16944,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 15588,
+            "year": "2029"
+          },
+          {
+            "percentage": 70,
+            "value": 14497,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The bZ4X has already taken a significant hit in depreciation from its new price, making a 2022 model a smart buy now. The steepest part of the depreciation curve is behind it. While EVs will continue to depreciate, buying a 3-4 year old model means you're getting it at a much more stable point, reducing your future losses compared to buying new or nearly new.",
+        "totalValueLostPercent": 30
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 20995,
+          "source": "AutoTrader",
+          "title": "2022 Toyota bZ4X Motion 71.4kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2022/toyota-bz4x-motion-electric"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 40100,
+          "price": 20490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Toyota bZ4X Motion 71.4kWh Electric SUV",
+          "url": "https://www.motors.co.uk/car-details/2022/toyota-bz4x-motion-electric-suv"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 38000,
+          "price": 19250,
+          "source": "Independent Dealer",
+          "title": "2022 Toyota bZ4X Pure 71.4kWh Auto 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2022/toyota-bz4x-pure-electric"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

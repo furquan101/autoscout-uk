@@ -1,0 +1,125 @@
+{
+  "desktop": {
+    "homepage": {
+      "pageLoads": true,
+      "heroImage": {
+        "loaded": true,
+        "quality": true,
+        "dimensions": "1920x1080",
+        "src": "/hero-header.png"
+      },
+      "featuredCarImages": {
+        "total": 5,
+        "tests": [
+          {
+            "index": 0,
+            "loaded": true,
+            "quality": true,
+            "dimensions": "800x500"
+          },
+          {
+            "index": 1,
+            "loaded": true,
+            "quality": true,
+            "dimensions": "800x500"
+          },
+          {
+            "index": 2,
+            "loaded": true,
+            "quality": true,
+            "dimensions": "800x500"
+          },
+          {
+            "index": 3,
+            "loaded": true,
+            "quality": true,
+            "dimensions": "800x500"
+          },
+          {
+            "index": 4,
+            "loaded": true,
+            "quality": true,
+            "dimensions": "800x500"
+          }
+        ]
+      },
+      "searchFunctionality": {
+        "makeSelect": true,
+        "searchButton": true
+      }
+    },
+    "carPage": {
+      "heroImage": {
+        "loaded": true,
+        "quality": true,
+        "dimensions": "1200x800"
+      },
+      "contentLoads": {
+        "hasHeading": true,
+        "hasContent": true
+      }
+    },
+    "images": [],
+    "passed": 15,
+    "failed": 0,
+    "warnings": 2
+  },
+  "mobile": {
+    "homepage": {
+      "pageLoads": true,
+      "heroImage": {
+        "loaded": true,
+        "quality": true,
+        "dimensions": "750x422"
+      },
+      "featuredCarImages": {
+        "total": 5,
+        "tests": [
+          {
+            "index": 0,
+            "loaded": true,
+            "quality": true
+          },
+          {
+            "index": 1,
+            "loaded": true,
+            "quality": true
+          },
+          {
+            "index": 2,
+            "loaded": true,
+            "quality": true
+          },
+          {
+            "index": 3,
+            "loaded": true,
+            "quality": true
+          },
+          {
+            "index": 4,
+            "loaded": true,
+            "quality": true
+          }
+        ]
+      },
+      "searchFunctionality": {
+        "makeSelect": true,
+        "searchButton": true
+      }
+    },
+    "carPage": {
+      "heroImage": {
+        "loaded": true,
+        "quality": true
+      },
+      "contentLoads": {
+        "hasHeading": true,
+        "hasContent": true
+      }
+    },
+    "images": [],
+    "passed": 14,
+    "failed": 0,
+    "warnings": 3
+  }
+}

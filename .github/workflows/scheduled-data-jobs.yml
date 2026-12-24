@@ -1,0 +1,170 @@
+name: Scheduled Data Jobs
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_id:
+        description: Optional job id to run immediately
+        required: false
+      catch_up_hours:
+        description: Catch-up window for scheduled mode
+        required: false
+        default: '24'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autoscout-scheduled-jobs
+  cancel-in-progress: false
+
+jobs:
+  run-scheduled-jobs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.VITE_OPENROUTER_API_KEY }}
+      VITE_OPENROUTER_API_KEY: ${{ secrets.VITE_OPENROUTER_API_KEY || secrets.OPENROUTER_API_KEY }}
+      OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'x-ai/grok-4-fast' }}
+      UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+      UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+      DVSA_CLIENT_ID: ${{ secrets.DVSA_CLIENT_ID }}
+      DVSA_CLIENT_SECRET: ${{ secrets.DVSA_CLIENT_SECRET }}
+      DVSA_API_KEY: ${{ secrets.DVSA_API_KEY }}
+      DVSA_TENANT_ID: ${{ secrets.DVSA_TENANT_ID }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            backend/package-lock.json
+
+      - name: Resolve Chrome path
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          for candidate in \
+            "$(command -v google-chrome-stable || true)" \
+            "$(command -v google-chrome || true)" \
+            "$(command -v chromium || true)" \
+            "$(command -v chromium-browser || true)"
+          do
+            if [ -n "$candidate" ] && [ -x "$candidate" ]; then
+              echo "CHROME_PATH=$candidate" >> "$GITHUB_ENV"
+              "$candidate" --version || true
+              exit 0
+            fi
+          done
+
+          echo "Chrome/Chromium not found; installing Chromium..."
+          sudo apt-get update -qq
+          sudo apt-get install -y chromium
+          CHROME="$(command -v chromium || command -v chromium-browser)"
+          echo "CHROME_PATH=$CHROME" >> "$GITHUB_ENV"
+          "$CHROME" --version || true
+
+      - name: Install root dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Install backend dependencies
+        run: npm ci --ignore-scripts
+        working-directory: backend
+
+      - name: Preflight required secrets
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          JOB_ID="${{ github.event_name == 'workflow_dispatch' && github.event.inputs.job_id || '' }}"
+          CATCH_UP_HOURS="${{ github.event_name == 'workflow_dispatch' && github.event.inputs.catch_up_hours || '' }}"
+
+          if [ -n "$JOB_ID" ]; then
+            node backend/scripts/checkScheduledJobPreflight.mjs --job "$JOB_ID"
+          else
+            if [ -z "$CATCH_UP_HOURS" ]; then
+              CATCH_UP_HOURS="24"
+            fi
+            node backend/scripts/checkScheduledJobPreflight.mjs --due --target github-actions --catch-up-hours "$CATCH_UP_HOURS"
+          fi
+
+      - name: Run scheduled jobs
+        id: scheduled_jobs
+        shell: bash
+        run: |
+          set +e
+
+          JOB_ID="${{ github.event_name == 'workflow_dispatch' && github.event.inputs.job_id || '' }}"
+          CATCH_UP_HOURS="${{ github.event_name == 'workflow_dispatch' && github.event.inputs.catch_up_hours || '' }}"
+
+          if [ -n "$JOB_ID" ]; then
+            node backend/scripts/runScheduledJobs.mjs --job "$JOB_ID"
+          else
+            if [ -z "$CATCH_UP_HOURS" ]; then
+              CATCH_UP_HOURS="24"
+            fi
+            node backend/scripts/runScheduledJobs.mjs --due --target github-actions --catch-up-hours "$CATCH_UP_HOURS"
+          fi
+
+          exit_code=$?
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Commit tracked outputs
+        if: steps.scheduled_jobs.outputs.exit_code == '0'
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          paths=(
+            ".github/scheduled-jobs-state.json"
+            "backend/data/fuelPrices.json"
+            "backend/data/precomputed/monthly-recommendations.json"
+            "backend/data/motPassRates.json"
+            "backend/data/dvsa-processed.json"
+            "data/monthly-recommendations.json"
+            "data/priceAnchors.ts"
+            "data/evData.ts"
+            "data/priceHistory.json"
+            "data/depreciationData.json"
+            "public/cache/manifest.json"
+            "public/cache/reports"
+          )
+
+          for path in "${paths[@]}"; do
+            if [ -e "$path" ]; then
+              git add -A -- "$path"
+            fi
+          done
+
+          if git diff --cached --quiet; then
+            echo "No tracked output changes to commit."
+            exit 0
+          fi
+
+          JOB_ID="${{ github.event_name == 'workflow_dispatch' && github.event.inputs.job_id || '' }}"
+          if [ -n "$JOB_ID" ]; then
+            COMMIT_MESSAGE="chore: manual scheduled job refresh ($JOB_ID) [skip ci]"
+          else
+            COMMIT_MESSAGE="chore: scheduled data refresh [skip ci]"
+          fi
+
+          git commit -m "$COMMIT_MESSAGE"
+          git push origin "HEAD:${{ github.ref_name }}"
+
+      - name: Fail if any scheduled job failed
+        if: steps.scheduled_jobs.outputs.exit_code != '0'
+        run: exit 1

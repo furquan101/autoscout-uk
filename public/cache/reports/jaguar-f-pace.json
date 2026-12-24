@@ -1,0 +1,159 @@
+{
+  "carName": "Jaguar F-Pace",
+  "slug": "jaguar-f-pace",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T20:13:23.836Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jaguar F-Pace",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "163 hp",
+        "mpg": "42-45 mpg",
+        "reliabilityScore": "Average to below average",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X3",
+          "Mercedes-Benz GLC",
+          "Audi Q5"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (Pivi Pro)",
+          "General electrical gremlins",
+          "DPF (Diesel Particulate Filter) issues if not driven on longer journeys regularly",
+          "Suspension bush wear"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "R-Dynamic SE D165",
+        "maxOwners": 2,
+        "modelReasoning": "The Jaguar F-Pace is a fantastic choice if you're looking for a stylish, sporty SUV that stands out from the German crowd. It offers a great balance of luxury, engaging driving dynamics, and practicality. The D165 diesel engine, especially with the mild-hybrid tech, offers a good blend of performance and decent fuel economy for its size, making it a solid all-rounder for UK roads.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 F-Pace R-Dynamic SE D165 with around 30-50k miles should be around \u00a322,245. Prices can vary a bit depending on specific condition, optional extras, and dealer, but this is a strong benchmark. Always be prepared to negotiate a little, especially if you find minor imperfections.",
+        "runningCosts": "For a 2021 D165 Diesel F-Pace, you're looking at fuel costs of roughly 17-18 pence per mile. Road tax (VED) will be \u00a3580 per year for years 2-6 (as it likely cost over \u00a340k new), then \u00a3190 per year afterwards. Insurance costs can vary wildly, but expect to pay in the region of \u00a3700-\u00a31200 annually depending on your age, location, and driving history.",
+        "targetPrice": 22245,
+        "trimReasoning": "The R-Dynamic SE D165 trim hits a real sweet spot for value. It comes with a great level of standard equipment, including the larger Pivi Pro infotainment screen, Meridian sound system, electric memory seats, and stylish 20-inch alloy wheels, without pushing the price too high. The D165 engine is efficient enough for most, and the R-Dynamic styling gives it that desirable sporty look."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "LED headlights",
+            "19-inch alloy wheels",
+            "Pivi Pro infotainment system (11.4-inch touchscreen)"
+          ],
+          "name": "D165 R-Dynamic S",
+          "priceNew": 42000,
+          "priceUsed": 20000
+        },
+        {
+          "features": [
+            "Meridian sound system",
+            "Electric memory front seats",
+            "20-inch alloy wheels",
+            "Power-operated tailgate",
+            "Keyless entry"
+          ],
+          "name": "D165 R-Dynamic SE",
+          "priceNew": 45000,
+          "priceUsed": 22245
+        },
+        {
+          "features": [
+            "Adaptive cruise control",
+            "Head-up display",
+            "Windsor leather upholstery",
+            "21-inch alloy wheels",
+            "Configurable dynamics"
+          ],
+          "name": "D200 R-Dynamic HSE",
+          "priceNew": 50000,
+          "priceUsed": 26000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 22245,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.6,
+            "value": 19500,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.4,
+            "value": 17000,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.4,
+            "value": 15000,
+            "year": "2029"
+          },
+          {
+            "percentage": 60.7,
+            "value": 13500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Jaguar F-Pace at 3-5 years old (like a 2021 model in 2026) is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're getting a significant discount from new prices, but the car is still modern, has plenty of life left, and should be relatively free from major age-related issues. You'll lose less money on depreciation compared to buying a newer model.",
+        "totalValueLostPercent": 39.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 21995,
+          "source": "AutoTrader",
+          "title": "2021 Jaguar F-Pace 2.0 D165 R-Dynamic SE Auto AWD",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 22500,
+          "source": "Motors.co.uk Dealer",
+          "title": "Jaguar F-Pace 2.0 D165 MHEV R-Dynamic SE 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 21500,
+          "source": "Independent Dealer",
+          "title": "2021 Jaguar F-Pace D165 R-Dynamic SE Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

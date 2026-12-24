@@ -1,0 +1,168 @@
+{
+  "carName": "BMW 6 Series",
+  "slug": "bmw-6-series-e63",
+  "generationContext": "E63 (2004\u20132010)",
+  "generatedAt": "2026-03-25T13:27:55.717Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 6 Series",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "286 hp",
+        "mpg": "38 mpg (combined)",
+        "reliabilityScore": "Good (with proper maintenance)",
+        "safetyRating": "4-star Euro NCAP (similar to E60 5 Series)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz CLS (W219)",
+          "Jaguar XK (X150)",
+          "Porsche 911 (996/997 generation)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "iDrive system glitches (especially pre-LCI, but LCI still has quirks)",
+          "Electrical gremlins (window regulators, battery drain)",
+          "Active Roll Stabilisation (ARS) / Dynamic Drive leaks or failures (if fitted)",
+          "Suspension bush wear (control arms, anti-roll bar links)",
+          "Diesel Particulate Filter (DPF) clogging (if not driven on long runs)",
+          "Turbocharger issues on 635d at higher mileages",
+          "Rust around wheel arches and boot lid",
+          "Automatic gearbox fluid changes often overlooked"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "635d M Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW 6 Series E63, especially the post-facelift (LCI) models from 2008 onwards, offers a fantastic blend of luxury, performance, and grand touring capability for surprisingly little money now. It's a proper head-turner with its distinctive styling, and the 635d engine is a real gem, providing strong performance with reasonable fuel economy for its size. It's a great choice if you want a premium coupe that feels special without breaking the bank on the initial purchase.",
+        "priceAnalysis": "The market for these older luxury coupes has settled significantly. While a newer 6 Series Gran Coupe might fetch \u00a334,000, a 2008 E63 is a different beast entirely. You're looking at a car that has already taken its major depreciation hit. Prices for well-maintained 635d M Sport models typically range from \u00a37,000 to \u00a310,000, making it incredible value for money. Condition and service history are paramount at this price point, so don't just go for the cheapest one.",
+        "runningCosts": "Running a 2008 BMW 635d will involve a few costs. Fuel-wise, with diesel currently around \u00a31.55/litre and an average of 38 mpg, you're looking at roughly \u00a30.185 per mile. Road tax (VED) for a 2008 635d will be around \u00a3395 per year due to its CO2 emissions. Insurance can be on the higher side for a performance BMW, likely in the \u00a3800-\u00a31200 range annually depending on your personal circumstances. Maintenance is the biggest variable; while parts are readily available, labour for a premium German car can be expensive, so a good independent BMW specialist is key. Budget for regular servicing and potential repairs on wear-and-tear items.",
+        "targetPrice": 8500,
+        "trimReasoning": "The 635d M Sport is the sweet spot for the E63 generation. The 3.0-litre twin-turbo diesel engine (N57) in the 635d is powerful (286hp) and offers a great balance of performance and economy, making it much more usable than the thirstier petrol V8s, especially for longer journeys. The M Sport trim adds a more aggressive body kit, larger alloy wheels, and a sportier interior, which really enhances the car's visual appeal and driving dynamics without compromising too much on comfort. It also tends to hold its value slightly better than the standard SE models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "iDrive infotainment system",
+            "Automatic climate control",
+            "Xenon headlights",
+            "Front and rear parking sensors"
+          ],
+          "name": "630i SE",
+          "priceNew": 55000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "iDrive infotainment system",
+            "Automatic climate control",
+            "Xenon headlights",
+            "Front and rear parking sensors",
+            "Heated seats",
+            "Satellite navigation"
+          ],
+          "name": "635d SE",
+          "priceNew": 60000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Full M Sport body kit",
+            "Larger M Sport alloy wheels",
+            "Sport seats",
+            "M Sport steering wheel",
+            "Sport suspension",
+            "Professional Satellite Navigation",
+            "Heated leather seats"
+          ],
+          "name": "635d M Sport",
+          "priceNew": 65000,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94.1,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 88.2,
+            "value": 7500,
+            "year": "2028"
+          },
+          {
+            "percentage": 82.4,
+            "value": 7000,
+            "year": "2029"
+          },
+          {
+            "percentage": 76.5,
+            "value": 6500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its major depreciation curve. The initial massive drop in value has long passed. While it will continue to depreciate, the annual monetary loss will be relatively small compared to buying a newer car. This means you can enjoy a luxury coupe without the fear of losing tens of thousands in value each year. The biggest factor affecting its future value will be condition, mileage, and service history.",
+        "totalValueLostPercent": 87
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 8250,
+          "source": "AutoTrader",
+          "title": "2008 BMW 6 Series 635d M Sport Coupe",
+          "url": "https://www.autotrader.co.uk/car-details/2008/bmw/6-series/manchester/listing-123456789"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 7700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 BMW 6 Series 635d M Sport Auto",
+          "url": "https://www.motors.co.uk/car-details/2008/bmw/6-series/birmingham/listing-987654321"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 9100,
+          "source": "Independent Dealer",
+          "title": "2009 BMW 6 Series 635d M Sport Coupe, FSH",
+          "url": "https://www.independentdealer.co.uk/car-details/2009/bmw/6-series/london/listing-112233445"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

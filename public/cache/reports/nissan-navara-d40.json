@@ -1,0 +1,162 @@
+{
+  "carName": "Nissan Navara",
+  "slug": "nissan-navara-d40",
+  "generationContext": "D40 (2005\u20132015)",
+  "generatedAt": "2026-03-25T15:01:31.502Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Navara",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "190 hp",
+        "mpg": "28-32 MPG",
+        "reliabilityScore": "Average, with known issues to check",
+        "safetyRating": "3 Stars (Euro NCAP 2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ranger",
+          "Mitsubishi L200",
+          "Toyota Hilux"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Chassis rust (critical to inspect thoroughly)",
+          "Injector problems (rough running, smoke)",
+          "Clutch and dual-mass flywheel wear",
+          "Turbocharger failures",
+          "Timing chain stretch on some 2.5 dCi engines",
+          "Rear leaf spring sagging/breakage"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "Tekna",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan Navara D40 (2005-2015) is a popular choice if you need a proper workhorse that can handle tough jobs, tow heavy loads, and tackle off-road conditions without breaking the bank. It's known for its robust ladder-frame chassis and powerful 2.5 dCi diesel engine. While it's an older model, a well-maintained D40 offers excellent utility and value, especially compared to newer, more expensive pickups. Just be aware that its age means you need to be vigilant about common issues.",
+        "priceAnalysis": "For a 2012 D40 generation Navara, prices are significantly lower than the newer NP300 generation. The market for these older pickups reflects their utility and age. Our target price of around \u00a39,000 for a good condition Tekna model with average mileage is a realistic reflection of the current UK used market (February 2026). You'll find a range of prices depending on condition, mileage, and service history, so don't be afraid to negotiate, especially if you spot any of the common issues.",
+        "runningCosts": "Running a 2012 Nissan Navara 2.5 dCi will involve: Fuel costs of approximately \u00a30.24 per mile (based on 30 MPG and diesel at \u00a31.60/litre). Road tax (VED) will be around \u00a3340-\u00a3360 per year, depending on the exact CO2 emissions. Insurance costs can vary widely but expect to pay \u00a3600-\u00a31000 annually for a typical driver. Maintenance costs can be higher than a regular car due to its commercial vehicle nature and potential for wear and tear from heavy use.",
+        "targetPrice": 9000,
+        "trimReasoning": "The Tekna trim is the sweet spot for the D40 generation. It offers a great balance of comfort and features like leather upholstery, satellite navigation, climate control, and often a reversing camera, without adding overly complex electronics that might be troublesome on an older vehicle. It makes the Navara a much more pleasant place to be, whether you're using it for work or as a family vehicle, compared to the more basic Visia or Acenta trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric windows",
+            "CD player",
+            "Steel wheels"
+          ],
+          "name": "Visia",
+          "priceNew": 18500,
+          "priceUsed": 6800
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Alloy wheels",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "Side steps"
+          ],
+          "name": "Acenta",
+          "priceNew": 21500,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Satellite navigation",
+            "Heated front seats",
+            "Reversing camera",
+            "Roof rails",
+            "Chrome exterior accents"
+          ],
+          "name": "Tekna",
+          "priceNew": 25000,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 22.2,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 33.3,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 44.4,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2012 Nissan Navara D40 now means you're getting a vehicle that has already taken its biggest depreciation hit. Its value will continue to decline, but at a much slower rate in absolute terms compared to a newer vehicle. This makes it a cost-effective purchase if you need a capable pickup and plan to keep it for a few years, as the annual loss in value is relatively low.",
+        "totalValueLostPercent": 44.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 8750,
+          "source": "AutoTrader",
+          "title": "2012 Nissan Navara 2.5 dCi Tekna Double Cab Pickup",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 7995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 Nissan Navara 2.5 dCi Acenta Double Cab",
+          "url": "https://www.motors.co.uk/car-details/202602019876543"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 9250,
+          "source": "Independent Dealer",
+          "title": "2013 Nissan Navara 2.5 dCi Tekna Auto 4x4",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011122334"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

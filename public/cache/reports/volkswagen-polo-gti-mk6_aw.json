@@ -1,0 +1,164 @@
+{
+  "carName": "Volkswagen Polo GTI",
+  "slug": "volkswagen-polo-gti-mk6_aw",
+  "generationContext": "Mk6 (AW) (2018\u2013present)",
+  "generatedAt": "2026-03-25T20:24:19.045Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Polo GTI",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "200 hp",
+        "mpg": "37\u201342 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta ST",
+          "MINI Cooper S",
+          "Audi A1 40 TFSI"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "DSG gearbox mechatronics (less common on newer models)",
+          "Water pump failures",
+          "Coil packs and spark plugs (due to performance demands)",
+          "Infotainment system glitches",
+          "Accelerated brake and tyre wear"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GTI",
+        "maxOwners": 2,
+        "modelReasoning": "The Polo GTI is a fantastic choice if you're looking for a 'hot hatch' that balances thrilling performance with everyday usability. It's got a punchy 2.0-litre engine, a slick DSG gearbox, and a surprisingly refined interior for a small car. It's quick, handles well, and still feels premium, making it a great all-rounder for UK roads. Plus, it's a Volkswagen, so parts are readily available and it generally holds its value well.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Polo GTI with 30-50k miles typically fetches around \u00a319,000. However, for the best value, we're targeting a 2019 model. These are now 7 years old, meaning they've taken the brunt of the initial depreciation but still feel modern and have plenty of life left. You should aim to pay around \u00a317,000 for a good condition 2019 GTI with ideal mileage.",
+        "runningCosts": "Running a Polo GTI involves a few costs. Fuel will be your biggest expense, expect around 17p per mile based on current petrol prices and real-world MPG. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance can be a bit higher for a hot hatch, typically ranging from \u00a3600 to \u00a31000 annually depending on your age, location, and driving history. Servicing costs are reasonable for a VW, but performance parts like brakes and tyres might be a bit more expensive to replace.",
+        "targetPrice": 17000,
+        "trimReasoning": "For the Polo GTI, the 'GTI' trim is essentially the only one you need to consider \u2013 it's the performance model itself! While there were sometimes 'GTI+' variants or optional packs like 'Sport Select Suspension', the standard GTI offers all the core performance and features you'd want. Focusing on a well-maintained standard GTI will give you the best balance of performance and value without paying extra for features you might not need."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "2.0 TSI 200hp engine",
+            "DSG automatic gearbox",
+            "Sports suspension",
+            "GTI styling (bumpers, grille, badging)",
+            "17-inch alloy wheels",
+            "LED headlights",
+            "8-inch touchscreen infotainment with Apple CarPlay/Android Auto",
+            "Sports seats"
+          ],
+          "name": "GTI",
+          "priceNew": 22500,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "All GTI features",
+            "18-inch 'Brescia' alloy wheels",
+            "Keyless entry and start",
+            "Digital Cockpit Pro (digital instrument cluster)",
+            "Rear-view camera",
+            "Heated front seats"
+          ],
+          "name": "GTI+",
+          "priceNew": 24000,
+          "priceUsed": 17800
+        },
+        {
+          "features": [
+            "All GTI features",
+            "Sport Select Suspension (adjustable dampers)",
+            "Larger brakes",
+            "Dynamic Chassis Control (DCC)"
+          ],
+          "name": "GTI with Sport Select Suspension",
+          "priceNew": 23500,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1625,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 17000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.2,
+            "value": 15000,
+            "year": "2027"
+          },
+          {
+            "percentage": 79.4,
+            "value": 13500,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.6,
+            "value": 12000,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.8,
+            "value": 10500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Polo GTI means you're getting a car that's already gone through its steepest depreciation curve. From this point, the value loss will be more gradual, making it a smart purchase if you plan to keep it for a few years. You'll lose less money year-on-year compared to buying a newer model.",
+        "totalValueLostPercent": 38.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 16850,
+          "source": "AutoTrader",
+          "title": "2019 Volkswagen Polo 2.0 TSI GTI DSG 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example-polo-gti-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 17200,
+          "source": "Motors.co.uk",
+          "title": "VW Polo 2.0 TSI GTI DSG (200ps) Hatchback",
+          "url": "https://www.motors.co.uk/car-details/example-polo-gti-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 16500,
+          "source": "Independent Dealer",
+          "title": "2019 Volkswagen Polo GTI 2.0 TSI DSG 5dr Petrol Hatchback",
+          "url": "https://www.independentdealer.co.uk/car-details/example-polo-gti-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

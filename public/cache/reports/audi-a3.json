@@ -1,0 +1,162 @@
+{
+  "carName": "Audi A3",
+  "slug": "audi-a3",
+  "generatedAt": "2026-03-24T21:43:13.301Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A3",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "148-150 bhp",
+        "mpg": "32\u201336 mpg",
+        "reliabilityScore": "Good, but some common electrical issues reported.",
+        "safetyRating": "5 stars (Euro NCAP 2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 1 Series",
+          "Volkswagen Golf",
+          "Mercedes-Benz A-Class"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "MMI (infotainment) glitches",
+          "DSG gearbox mechatronics (older models, less common on newer)",
+          "Water pump failures",
+          "Suspension bushes wear"
+        ],
+        "idealMileage": "40,000\u201350,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi A3 is a fantastic choice if you're looking for a premium hatchback without breaking the bank. It offers a really refined driving experience, a high-quality interior that feels a step above many rivals, and it's generally quite practical for everyday use. It holds its value well and has a strong image, making it a solid all-rounder.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi A3 S Line 35 TFSI with around 30-50k miles should realistically be around \u00a315,641. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate, especially if a car has been sitting on a forecourt for a while.",
+        "runningCosts": "For a petrol 35 TFSI, you can expect around 19-20p per mile in fuel costs based on current petrol prices and realistic MPG. Road tax (VED) for a 2021 model is a flat rate of \u00a3190 per year. Insurance will be moderate, but this can vary significantly based on your age, location, and driving history.",
+        "targetPrice": 15641,
+        "trimReasoning": "The S Line trim is definitely the sweet spot for the A3. It gives you those sporty looks with more aggressive bumpers, larger alloy wheels, and a lowered suspension, which really enhances the car's appeal. Inside, you get sport seats and S Line badging, making it feel more special than the lower trims, but without the significantly higher running costs of the performance 'S' models. It's the best balance of style, features, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "LED headlights",
+            "MMI Navigation Plus with 10.1-inch touchscreen",
+            "DAB radio",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "Technik",
+          "priceNew": 24000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sport suspension",
+            "Sport seats",
+            "Dual-zone climate control",
+            "Audi Drive Select",
+            "Front sport seats"
+          ],
+          "name": "Sport",
+          "priceNew": 26000,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "18-inch '5-arm dynamic' design alloy wheels",
+            "S Line body styling",
+            "LED headlights with dynamic rear indicators",
+            "Sport suspension",
+            "Part-leather sport seats",
+            "Flat-bottomed steering wheel"
+          ],
+          "name": "S Line",
+          "priceNew": 28000,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1050,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15641,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 14546,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.5,
+            "value": 13528,
+            "year": "2028"
+          },
+          {
+            "percentage": 79.6,
+            "value": 12446,
+            "year": "2029"
+          },
+          {
+            "percentage": 73.2,
+            "value": 11450,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Audi A3 generally holds its value well for a premium car, but the steepest depreciation happens in the first few years. Buying a 3-5 year old model like a 2021 car means you've let someone else take the biggest hit. From 2026 onwards, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying new or nearly new. This makes it a smart buy for long-term ownership.",
+        "totalValueLostPercent": 27
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42500,
+          "price": 15495,
+          "source": "AutoTrader",
+          "title": "2021 Audi A3 1.5 TFSI 35 S Line S Tronic (Nav)",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 14990,
+          "source": "Motors.co.uk",
+          "title": "2021 Audi A3 1.5 TFSI 35 Sport Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 16100,
+          "source": "Independent Dealer",
+          "title": "2021 Audi A3 1.5 TFSI 35 S Line Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

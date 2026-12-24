@@ -1,0 +1,162 @@
+{
+  "carName": "Lexus GS",
+  "slug": "lexus-gs-s190",
+  "generationContext": "S190 (2005\u20132011)",
+  "generatedAt": "2026-03-25T16:49:06.815Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Lexus GS",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "340 hp",
+        "mpg": "32 MPG combined",
+        "reliabilityScore": "Exceptional (9.5/10)",
+        "safetyRating": "Good, generally considered safe for its era"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series (E60/F10)",
+          "Mercedes-Benz E-Class (W211/W212)",
+          "Audi A6 (C6/C7)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Dashboard cracking (rare in the UK but possible)",
+          "Hybrid battery health (check on very high mileage examples, though Lexus batteries are robust)",
+          "Ensure all complex electronics (Mark Levinson, adaptive cruise) are fully functional",
+          "Check for smooth operation of electric power steering"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SE-L",
+        "maxOwners": 4,
+        "modelReasoning": "The Lexus GS (S190 generation, 2005-2011) is a fantastic used luxury saloon, especially the GS 450h hybrid. It offers incredible reliability, a super smooth and powerful powertrain, and a truly luxurious interior for a fraction of its original price. Lexus builds cars to last, so don't be put off by higher mileage; these cars are known to keep going strong well past 150,000 miles. The 2009 model year is a sweet spot as it benefits from any early production refinements and is now incredibly affordable.",
+        "priceAnalysis": "These cars have taken a massive hit on depreciation, which is great news for you! You're getting a premium, reliable luxury car for the price of a much smaller, less equipped new supermini. The market for older luxury hybrids is stable, so you won't see huge drops in value once you buy it, assuming you keep it for a few years.",
+        "runningCosts": "Fuel: Expect around 30-35 MPG, costing roughly \u00a30.21 per mile at current petrol prices. VED (Road Tax): For a 2009 GS 450h, it'll be around \u00a3340 per year. Insurance: Expect mid-range insurance costs for a luxury saloon, typically \u00a3500-\u00a3900 annually depending on your profile. Maintenance: Servicing at a Lexus main dealer can be pricey, but independent Japanese car specialists offer excellent value. Parts are durable but can be expensive if a major component is needed. Hybrid battery health is generally excellent, but a check is wise on very high mileage examples.",
+        "targetPrice": 8500,
+        "trimReasoning": "The SE-L trim is the one to go for if you want the full luxury experience. It comes packed with features like adaptive cruise control, ventilated leather seats, a premium Mark Levinson sound system, and adaptive suspension. For the price you'll pay now, it's an absolute bargain compared to its German rivals, offering a level of comfort and tech that still feels modern."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather seats",
+            "Climate control",
+            "Cruise control",
+            "17-inch alloy wheels"
+          ],
+          "name": "GS 300 SE",
+          "priceNew": 32000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "V8 engine",
+            "Mark Levinson audio system",
+            "Adaptive cruise control",
+            "Ventilated leather seats",
+            "Satellite navigation",
+            "18-inch alloy wheels"
+          ],
+          "name": "GS 430 SE-L",
+          "priceNew": 45000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "Hybrid powertrain",
+            "Mark Levinson audio system",
+            "Adaptive cruise control",
+            "Ventilated leather seats",
+            "Satellite navigation",
+            "Adaptive suspension",
+            "18-inch alloy wheels"
+          ],
+          "name": "GS 450h SE-L",
+          "priceNew": 47000,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1125,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 15.29,
+            "value": 7200,
+            "year": "2027"
+          },
+          {
+            "percentage": 16.67,
+            "value": 6000,
+            "year": "2028"
+          },
+          {
+            "percentage": 16.67,
+            "value": 5000,
+            "year": "2029"
+          },
+          {
+            "percentage": 20,
+            "value": 4000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this Lexus GS at a point where its steepest depreciation has already occurred. From here on, the value loss will be much slower in absolute terms, making it a smart buy if you plan to keep it for a few years. It's already hit its 'value floor' for a reliable luxury car.",
+        "totalValueLostPercent": 52.94
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 7995,
+          "source": "AutoTrader",
+          "title": "2009 Lexus GS 450h 3.5 SE-L CVT 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2009XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 8850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Lexus GS 450h 3.5 SE-L CVT 4dr",
+          "url": "https://www.motors.co.uk/car-details/2010XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 9495,
+          "source": "Independent Dealer",
+          "title": "2009 Lexus GS 450h 3.5 SE-L",
+          "url": "https://www.cargurus.co.uk/car-details/2009XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Smart Fortwo",
+  "slug": "smart-fortwo",
+  "generatedAt": "2026-03-24T17:24:08.873Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Smart Fortwo",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "71hp",
+        "mpg": "55-60 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 Stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Aygo",
+          "Volkswagen Up!",
+          "Kia Picanto"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Jerky automated manual gearbox (though improved by 2019 models)",
+          "Suspension components (wear and tear)",
+          "Minor electrical gremlins",
+          "Potential for rust on older models (less common on 2019)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Passion",
+        "maxOwners": 2,
+        "modelReasoning": "The Smart Fortwo is a fantastic choice if you spend most of your time in the city. It's incredibly easy to park, super nimble, and surprisingly spacious for two people and a bit of shopping. It's also pretty economical to run, making it a solid choice for urban living.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2019 Smart Fortwo Passion 1.0T with around 30-50k miles typically sells for about \u00a38,645. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.",
+        "runningCosts": "For a petrol 2019 Smart Fortwo, you're looking at roughly \u00a30.12 per mile for fuel, assuming current petrol prices and 55mpg. Road tax (VED) will be around \u00a3180 per year. Insurance is generally quite cheap, falling into lower groups (typically 3-7), so expect to pay \u00a3300-\u00a3600 annually depending on your personal circumstances.",
+        "targetPrice": 8645,
+        "trimReasoning": "The 'Passion' trim hits the sweet spot for value. It comes with essentials like automatic climate control and often includes a 7-inch touchscreen infotainment system, which is great for city navigation and entertainment. You get enough creature comforts without paying extra for features you might not need in a city car, making it the most sensible and cost-effective choice."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Automatic climate control",
+            "Electric windows",
+            "Bluetooth connectivity",
+            "Optional 7-inch touchscreen infotainment"
+          ],
+          "name": "Passion",
+          "priceNew": 12500,
+          "priceUsed": 8645
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated seats",
+            "Rear parking sensors",
+            "15-inch black alloy wheels",
+            "Ambient lighting"
+          ],
+          "name": "Prime",
+          "priceNew": 14000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sports suspension",
+            "Leather and fabric interior",
+            "Sports steering wheel",
+            "Chrome exhaust finisher"
+          ],
+          "name": "Proxy",
+          "priceNew": 15000,
+          "priceUsed": 10000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 525,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8645,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 7607,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 6846,
+            "year": "2028"
+          },
+          {
+            "percentage": 71,
+            "value": 6161,
+            "year": "2029"
+          },
+          {
+            "percentage": 64,
+            "value": 5545,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Smart Fortwo has already taken its biggest depreciation hit by 2026. Buying a 2019 model now means you're getting it at a point where its value loss will be much slower year-on-year. You'll likely retain a good chunk of its value if you sell it in 2-3 years, making it a smart buy for short to medium-term ownership.",
+        "totalValueLostPercent": 36
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 32000,
+          "price": 8895,
+          "source": "AutoTrader",
+          "title": "2019 Smart Fortwo 1.0 Passion 2dr Auto",
+          "url": "https://www.autotrader.co.uk/used-cars/smart/fortwo"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 41000,
+          "price": 8495,
+          "source": "Motors.co.uk Dealer",
+          "title": "Smart Fortwo 1.0 Passion 2dr Petrol Automatic",
+          "url": "https://www.motors.co.uk/used-cars/smart/fortwo"
+        },
+        {
+          "condition": "Very Good",
+          "location": "London",
+          "mileage": 38000,
+          "price": 9695,
+          "source": "Independent Dealer",
+          "title": "2019 Smart Fortwo 1.0 Prime 2dr Auto",
+          "url": "https://www.autotrader.co.uk/used-cars/smart/fortwo"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

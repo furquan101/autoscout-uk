@@ -1,0 +1,167 @@
+{
+  "carName": "Tesla Model Y",
+  "slug": "tesla-model-y-gen1",
+  "generationContext": "1st Generation (2020\u2013present)",
+  "generatedAt": "2026-03-25T12:47:15.580Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Tesla Model Y",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "280-450 hp (depending on trim)",
+        "mpg": "N/A (Electric - approx. 3.9 mi/kWh)",
+        "reliabilityScore": "Good (rated above average by owners, but some minor issues reported)",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai IONIQ 5",
+          "Kia EV6",
+          "Skoda Enyaq"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Panel gaps and minor build quality inconsistencies (especially on early models)",
+          "Suspension noises (creaks or rattles)",
+          "12V battery failure (less common in newer models but worth checking service history)",
+          "Software glitches (usually resolved with over-the-air updates)",
+          "Rapid tyre wear (due to weight and instant torque)",
+          "Thin paintwork prone to chipping"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "RWD",
+        "maxOwners": 2,
+        "modelReasoning": "The Tesla Model Y, especially a 2022 model, is a fantastic choice if you're looking for a practical, spacious, and tech-filled electric SUV. It's essentially a Model 3 on stilts, offering more boot space and a higher driving position, which many families love. The 2022 models have already absorbed the steepest part of the depreciation curve thanks to Tesla's aggressive price cuts in 2023-24, making them excellent value on the used market now. It benefits from Tesla's extensive Supercharger network, which is a huge plus for longer journeys, and the liquid-cooled battery (75kWh usable in LR, ~57kWh in RWD) is designed for longevity with an expected degradation of only about 1.8% per year. This generation has also had a few years to iron out some of the very early build quality quirks.",
+        "priceAnalysis": "The used Tesla Model Y market has seen significant shifts. Tesla's new car price cuts in 2023 and 2024 had a ripple effect, pushing down used values considerably. This means a 2022 Model Y, which would have been much more expensive a year or two ago, now represents excellent value. We're seeing 2022 RWD models typically around \u00a320,500, while the Long Range AWD models from the same year are in the \u00a323,000-\u00a326,000 range. This is a fantastic opportunity to get into a relatively new, high-tech EV at a much more affordable price point than ever before. The market is still softening slightly (average used EV down 9.3% YoY in Q4 2025), so prices are competitive.",
+        "runningCosts": "Running a Tesla Model Y is generally very cost-effective, especially if you can charge at home. Based on a real-world efficiency of about 3.9 mi/kWh (291 real-world miles from 75kWh): Home Charging (Standard Rate - Ofgem cap 24.5p/kWh): Expect to pay around 6.3p per mile, which works out to about \u00a3631 per year if you drive 10,000 miles. Home Charging (Smart EV Tariff like Octopus Go/Intelligent Octopus - ~9p/kWh overnight): This drops significantly to about 2.3p per mile, costing only around \u00a3232 per year for 10,000 miles. This is a massive saving of nearly \u00a3400 a year, so a smart meter and compatible charger are highly recommended! Public Rapid Chargers: These are much more expensive, typically 70-85p/kWh, meaning 17.9-21.8p per mile. Best to use these only when absolutely necessary on longer journeys. Road Tax (VED): EVs are currently exempt from VED until April 2025. From April 2025, they will pay \u00a3195 for the first year and \u00a3195 annually thereafter. Insurance: Can be on the higher side for Teslas due to their performance and repair costs. Get several quotes before buying.",
+        "targetPrice": 20500,
+        "trimReasoning": "For the best balance of range, performance, and value, the Rear-Wheel Drive (RWD) Model Y from 2022 is the sweet spot. While it has a slightly smaller battery (around 57kWh usable) compared to the Long Range, it still offers a very respectable real-world range for most daily driving and even longer trips with Supercharger access. The performance is still brisk, and you get all the core Tesla tech and practicality without paying the premium for the Long Range or Performance models. The price difference is significant, making the RWD a much more accessible entry point into Model Y ownership."
+      },
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 75kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch Gemini wheels",
+            "Premium interior (heated front and rear seats, heated steering wheel)",
+            "15-inch touchscreen",
+            "Autopilot",
+            "Panoramic glass roof",
+            "Power tailgate"
+          ],
+          "name": "RWD",
+          "priceNew": 44990,
+          "priceUsed": 20500
+        },
+        {
+          "features": [
+            "Dual motor all-wheel drive",
+            "Longer range",
+            "Premium audio system",
+            "LED fog lamps",
+            "All RWD features"
+          ],
+          "name": "Long Range AWD",
+          "priceNew": 52990,
+          "priceUsed": 24500
+        },
+        {
+          "features": [
+            "21-inch \u00dcberturbine wheels",
+            "Performance brakes",
+            "Lowered suspension",
+            "Increased top speed",
+            "Track mode",
+            "Carbon fibre spoiler",
+            "All Long Range features"
+          ],
+          "name": "Performance",
+          "priceNew": 59990,
+          "priceUsed": 29000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1726.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 20500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 18040,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 16236,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 14775,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 13593,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Model Y now means you're letting the previous owner absorb the steepest part of the depreciation curve. The significant price adjustments by Tesla in 2023-24 have reset the used market, making these cars much more affordable. While EVs will continue to depreciate, the initial rapid drop has already occurred, offering a more stable ownership proposition from this point forward.",
+        "totalValueLostPercent": 33.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 41000,
+          "price": 20450,
+          "source": "AutoTrader",
+          "title": "2022 Tesla Model Y RWD 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 46000,
+          "price": 23995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Tesla Model Y Long Range AWD 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 21990,
+          "source": "Independent Dealer",
+          "title": "2023 Tesla Model Y RWD 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202301011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 75kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    }
+  }
+}

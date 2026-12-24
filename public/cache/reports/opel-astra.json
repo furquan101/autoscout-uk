@@ -1,0 +1,161 @@
+{
+  "carName": "Opel Astra",
+  "slug": "opel-astra",
+  "generatedAt": "2026-03-24T18:20:53.807Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Astra",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110-145 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Volkswagen Golf",
+          "Kia Ceed"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (freezes, slow response)",
+          "Rear suspension noise (bushes or top mounts)",
+          "Some reports of timing chain wear on higher mileage 1.4T/1.6T engines",
+          "Brake judder (check discs and pads)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "SRi Nav",
+        "maxOwners": 2,
+        "modelReasoning": "The Vauxhall Astra is a solid choice if you're looking for a practical, comfortable, and good-value hatchback. It's often overlooked compared to the Golf or Focus, which means you can usually snag a better deal. It's got a decent boot, handles well enough for everyday driving, and the petrol engines are generally efficient and reliable. It's a sensible, no-nonsense car that won't break the bank to buy or run.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Vauxhall Astra in a popular mid-range trim like SRi Nav, with around 30,000-45,000 miles, should realistically be priced around \u00a312,500-\u00a313,500. Prices have softened slightly for mainstream petrol cars, making it a good time to buy. Always compare prices across AutoTrader and Motors.co.uk to ensure you're getting a fair deal.",
+        "runningCosts": "Running a 2021 petrol Astra is pretty affordable. Fuel costs for a 1.2 or 1.4 turbo engine will be around 14-16 pence per mile, assuming 45-50 mpg and petrol at \u00a31.50/litre. Road tax (VED) for a 2021 model is typically around \u00a3180-\u00a3190 per year, depending on the specific CO2 emissions. Insurance will vary based on your age, location, and driving history, but it's generally in a reasonable group for a family hatchback.",
+        "targetPrice": 13000,
+        "trimReasoning": "The SRi Nav trim is often the sweet spot for the Astra. It adds a sportier look with bigger wheels and body styling, plus you get essential features like sat-nav, front and rear parking sensors, and automatic lights and wipers. It feels a bit more special than the entry-level models without pushing the price too high, offering a great balance of features, comfort, and value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "DAB radio with Bluetooth",
+            "Cruise control",
+            "7-inch touchscreen infotainment system"
+          ],
+          "name": "Design",
+          "priceNew": 20500,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports seats",
+            "LED daytime running lights",
+            "Front fog lights",
+            "8-inch touchscreen with Sat Nav",
+            "Front and rear parking sensors"
+          ],
+          "name": "SRi Nav",
+          "priceNew": 23000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "17-inch multi-spoke alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Dual-zone climate control",
+            "Keyless entry and start",
+            "Ergonomic active front seats"
+          ],
+          "name": "Elite Nav",
+          "priceNew": 25500,
+          "priceUsed": 14500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 13000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 11050,
+            "year": "2027"
+          },
+          {
+            "percentage": 73,
+            "value": 9490,
+            "year": "2028"
+          },
+          {
+            "percentage": 64,
+            "value": 8320,
+            "year": "2029"
+          },
+          {
+            "percentage": 57,
+            "value": 7410,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Astra now means you're picking it up after the steepest part of its depreciation curve has passed. It's still modern enough to feel current but old enough to offer significant savings over a new model. You'll likely see a slower rate of value loss over the next few years compared to buying a newer car.",
+        "totalValueLostPercent": 43
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 12795,
+          "source": "AutoTrader",
+          "title": "2021 Vauxhall Astra 1.2 Turbo SRi Nav 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42100,
+          "price": 12450,
+          "source": "Motors.co.uk",
+          "title": "2021 Vauxhall Astra 1.2 Turbo 130 SRi Nav 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 35000,
+          "price": 13200,
+          "source": "Independent Dealer",
+          "title": "2021 Vauxhall Astra 1.4T 145 SRi Nav 5dr Auto",
+          "url": "https://www.localdealer.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

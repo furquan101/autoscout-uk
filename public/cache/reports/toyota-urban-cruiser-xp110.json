@@ -1,0 +1,159 @@
+{
+  "carName": "Toyota Urban Cruiser",
+  "slug": "toyota-urban-cruiser-xp110",
+  "generationContext": "1st Generation (2009\u20132014)",
+  "generatedAt": "2026-03-25T18:24:17.058Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Urban Cruiser",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100 hp",
+        "mpg": "Around 47-50 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "3-star Euro NCAP (2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke (2010-2014)",
+          "Suzuki SX4 (2006-2014)",
+          "Skoda Yeti (2009-2017)"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Clutch wear (especially on manual models if driven hard)",
+          "DPF issues on diesel models if not regularly driven on longer journeys",
+          "General age-related wear on suspension components (bushes, shock absorbers)",
+          "Minor electrical gremlins (e.g., central locking, window switches)"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "TR",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota Urban Cruiser (1st Gen, 2009-2014) is a solid choice if you're looking for a compact, reliable, and economical car that's easy to drive in town. It's essentially a slightly raised Yaris, so you get Toyota's legendary reliability in a small SUV-like package. It's not the most exciting car, and the interior can feel a bit basic, but it's practical for city life and won't break the bank to run. The 3-star Euro NCAP rating from 2009 is something to be aware of, as safety standards have advanced significantly since then.",
+        "priceAnalysis": "The Urban Cruiser is an older model that wasn't a huge seller, so prices are very low now. You're buying it well past its major depreciation curve. Prices for a good condition 2012-2014 model typically range from \u00a33,000 to \u00a36,500. We're targeting the middle of that range for a well-maintained example.",
+        "runningCosts": "Running costs for the 1.33L petrol model are generally low. Fuel will be around 13p per mile (based on 48 mpg and petrol at \u00a31.45/litre). Road tax (VED) for a 2012 model with 129 g/km CO2 will be around \u00a3150-\u00a3180 per year. Insurance is typically cheap, falling into groups 10-12. Maintenance costs are usually low thanks to Toyota's reliability and readily available parts.",
+        "targetPrice": 4500,
+        "trimReasoning": "The 'TR' trim offers the best balance of features and value. It usually includes air conditioning, alloy wheels, and a decent stereo, which are nice-to-have comforts without pushing the price up significantly for features you might not need in a car of this age. Higher trims like 'Spirit' or 'Icon' might add things like climate control or keyless entry, but the price difference isn't always justified for an older car."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player with AUX input",
+            "Steel wheels"
+          ],
+          "name": "Active",
+          "priceNew": 14500,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Automatic air conditioning",
+            "16-inch alloy wheels",
+            "Front fog lights",
+            "Leather steering wheel",
+            "Electric rear windows"
+          ],
+          "name": "TR",
+          "priceNew": 15900,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Keyless entry and start",
+            "Rear parking sensors",
+            "Privacy glass",
+            "Bluetooth connectivity",
+            "Automatic headlights"
+          ],
+          "name": "Spirit",
+          "priceNew": 17200,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 4000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 3500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 3000,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 2500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Urban Cruiser at the very bottom of its depreciation curve. Most of its significant value loss has already occurred. While it will continue to depreciate, the monetary loss each year will be relatively small, making it a very cost-effective car to own in terms of capital depreciation.",
+        "totalValueLostPercent": 44.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 4250,
+          "source": "AutoTrader",
+          "title": "2012 Toyota Urban Cruiser 1.33 VVT-i TR 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 3995,
+          "source": "Motors.co.uk",
+          "title": "2013 Toyota Urban Cruiser 1.33 VVT-i Active 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 69000,
+          "price": 4799,
+          "source": "Independent Dealer",
+          "title": "2012 Toyota Urban Cruiser 1.33 VVT-i Spirit 5dr",
+          "url": "https://www.cardealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

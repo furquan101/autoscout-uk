@@ -1,0 +1,157 @@
+{
+  "carName": "Fiat Tipo",
+  "slug": "fiat-tipo",
+  "generatedAt": "2026-03-24T16:08:35.792Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Fiat Tipo",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100 hp",
+        "mpg": "48 mpg",
+        "reliabilityScore": "Average (around 88%)",
+        "safetyRating": "3 stars (Euro NCAP 2016, 4 stars with optional safety pack)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia",
+          "Ford Focus",
+          "Kia Ceed"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Electrical glitches (especially infotainment system)",
+          "Interior trim rattles or squeaks",
+          "Premature wear of suspension components (bushes) on older, higher mileage examples"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Life",
+        "maxOwners": 2,
+        "modelReasoning": "The Fiat Tipo is a fantastic choice if you're after a no-nonsense, practical, and incredibly spacious family car without breaking the bank. It offers a huge boot and plenty of room for passengers, making it great for families or anyone who needs to carry a lot of gear. While it might not be the most exciting car to drive, its comfortable ride and straightforward nature make it a solid, dependable option for everyday use. It's a real value-for-money champion in the used market.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Fiat Tipo 1.0 Life Hatchback with around 30,000-50,000 miles typically sells for around \u00a39,198. This price reflects excellent value for a car of its age and practicality, especially considering its generous interior space. It's a competitive price point for a family hatchback, often undercutting rivals with similar features.",
+        "runningCosts": "Running costs for a 2021 Fiat Tipo 1.0 Petrol are quite reasonable. Fuel will be around 14p per mile, based on an average of 48 mpg and current petrol prices. Road tax (VED) for a 2021 petrol model is typically \u00a3180 per year. Insurance costs are generally moderate, falling into groups 10-15, making it an affordable car to cover.",
+        "targetPrice": 9198,
+        "trimReasoning": "The 'Life' trim hits the sweet spot for value and features. It comes with essentials like a 7-inch touchscreen infotainment system with Apple CarPlay and Android Auto, rear parking sensors, cruise control, and 16-inch alloy wheels. You get all the creature comforts that make daily driving pleasant without paying extra for the more luxurious (and less common) 'Lounge' or 'Cross' trims, which don't add significant practical benefits for the price jump."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "DAB radio with Bluetooth",
+            "Electric front windows",
+            "15-inch steel wheels"
+          ],
+          "name": "Street",
+          "priceNew": 15000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Cruise control",
+            "16-inch alloy wheels",
+            "LED daytime running lights"
+          ],
+          "name": "Life",
+          "priceNew": 17000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Satellite navigation",
+            "Reversing camera",
+            "Keyless entry and start",
+            "17-inch alloy wheels"
+          ],
+          "name": "Lounge / Cross",
+          "priceNew": 19000,
+          "priceUsed": 10000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 791,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9198,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 8278,
+            "year": "2027"
+          },
+          {
+            "percentage": 19,
+            "value": 7450,
+            "year": "2028"
+          },
+          {
+            "percentage": 27,
+            "value": 6705,
+            "year": "2029"
+          },
+          {
+            "percentage": 34,
+            "value": 6035,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Fiat Tipo now means you're getting it after the steepest part of its depreciation curve. The initial drop in value from new has already happened, so you'll lose less money each year compared to buying a brand new car. It's a smart move for getting good value.",
+        "totalValueLostPercent": 34
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 9250,
+          "source": "AutoTrader",
+          "title": "2021 Fiat Tipo 1.0 Life Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/fiat-tipo-life-hatchback-2021-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 8995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Fiat Tipo 1.0 Life Hatchback",
+          "url": "https://www.motors.co.uk/car-details/fiat-tipo-life-hatchback-2021-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 32000,
+          "price": 9700,
+          "source": "Independent Dealer",
+          "title": "2021 Fiat Tipo 1.0 Lounge Hatchback",
+          "url": "https://www.independentdealer.co.uk/car-details/fiat-tipo-lounge-hatchback-2021-manchester"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

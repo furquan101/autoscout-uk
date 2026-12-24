@@ -1,0 +1,165 @@
+{
+  "carName": "Toyota MR2",
+  "slug": "toyota-mr2-w30",
+  "generationContext": "Mk3 (2000\u20132007)",
+  "generatedAt": "2026-03-25T18:19:29.978Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota MR2",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "138 bhp",
+        "mpg": "36 MPG",
+        "reliabilityScore": "4/5 (Excellent, but check pre-cat history)",
+        "safetyRating": "Older design, not rated by modern standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5 (Mk2.5 or Mk3)",
+          "MG TF",
+          "Honda S2000 (higher budget)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Pre-catalytic converter failure (can lead to engine damage, especially on pre-2003 models; many will have been removed or replaced)",
+          "Oil consumption (check levels regularly)",
+          "Rust on rear subframes and sills",
+          "Soft-top leaks (check seals and condition)",
+          "Suspension bush wear"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "1.8 VVTi (Manual)",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota MR2 Mk3 is a fantastic little mid-engined roadster that offers a pure, engaging driving experience without breaking the bank. It's often called a 'poor man's Boxster' for its handling prowess. Being a Toyota, it's generally very reliable, especially if you get a post-facelift model (2003 onwards) where the infamous pre-cat issue was largely addressed. It's light, nimble, and surprisingly practical for a two-seater, making it a brilliant weekend toy or even a fun daily driver if you don't need much luggage space.",
+        "priceAnalysis": "For a good, well-maintained post-facelift (2003-2005) manual MR2, you should expect to pay between \u00a33,800 and \u00a35,500. Prices can vary quite a bit depending on condition, mileage, and service history. Early models (2000-2002) are generally cheaper but carry a higher risk of the pre-cat issue if not already sorted. Exceptional, low-mileage examples can fetch more, but stick to the middle of the range for the best value.",
+        "runningCosts": "Running costs are pretty reasonable for a sports car. Fuel economy is around 36 MPG, so at current petrol prices (approx. \u00a31.50/litre), you're looking at about 19p per mile. Road tax (VED) for a 2004 model will be around \u00a3320 per year. Insurance will vary greatly depending on your age and driving history, but expect to pay anywhere from \u00a3400-\u00a3800 annually. Parts are generally affordable and readily available due to Toyota's widespread network.",
+        "targetPrice": 4500,
+        "trimReasoning": "The standard 1.8 VVTi manual is definitely the sweet spot. It offers the full MR2 experience with its eager 138bhp engine and precise manual gearbox. The Sequential Manual Transmission (SMT) models are less desirable due to their sometimes clunky operation and potential for expensive actuator issues, so we'd recommend avoiding them unless you're getting a significant discount and are aware of the potential maintenance. Special editions like the 'Red Collection' or 'Blue Collection' are mostly cosmetic and don't add much to the driving experience or resale value, so save your money and go for a well-cared-for standard car."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.8L VVTi engine",
+            "5-speed manual gearbox",
+            "Alloy wheels",
+            "Electric windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "1.8 VVTi (Manual)",
+          "priceNew": 18000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "1.8L VVTi engine",
+            "6-speed Sequential Manual Transmission (SMT)",
+            "Alloy wheels",
+            "Electric windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "1.8 VVTi SMT",
+          "priceNew": 19000,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "1.8L VVTi engine",
+            "5-speed manual gearbox",
+            "Unique alloy wheels",
+            "Leather interior (often red/black)",
+            "Electric windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "1.8 VVTi Red Collection",
+          "priceNew": 19500,
+          "priceUsed": 4800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 98,
+            "value": 4400,
+            "year": "2027"
+          },
+          {
+            "percentage": 96,
+            "value": 4300,
+            "year": "2028"
+          },
+          {
+            "percentage": 93,
+            "value": 4200,
+            "year": "2029"
+          },
+          {
+            "percentage": 91,
+            "value": 4100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MR2 Mk3 has already passed its major depreciation curve. Its value is now largely dictated by condition, mileage, and service history, rather than age. Well-maintained examples, especially post-facelift manuals, are likely to hold their value very well, and could even see slight appreciation in the coming years as they become more sought-after modern classics. Buying now means you're unlikely to lose much money, provided you look after it.",
+        "totalValueLostPercent": 75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 4395,
+          "source": "AutoTrader",
+          "title": "2004 Toyota MR2 1.8 VVTi Roadster Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 4850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2003 Toyota MR2 1.8 VVTi Convertible (Facelift)",
+          "url": "https://www.motors.co.uk/car-details/202402011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 92000,
+          "price": 3999,
+          "source": "Independent Dealer",
+          "title": "2005 Toyota MR2 1.8 VVTi Roadster Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202403011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "carName": "Vauxhall Agila",
+  "slug": "vauxhall-agila",
+  "generatedAt": "2026-03-24T18:48:09.222Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Agila",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "68-94 hp",
+        "mpg": "55 mpg",
+        "reliabilityScore": "Good for its class",
+        "safetyRating": "4-star Euro NCAP (2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Suzuki Splash",
+          "Hyundai i10",
+          "Kia Picanto",
+          "Toyota Aygo"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Timing chain wear (especially on 1.0L engines, listen for rattles)",
+          "Coil pack failures (can cause misfires)",
+          "Exhaust system corrosion",
+          "Rear spring corrosion",
+          "General wear and tear on suspension components (bushes, shock absorbers)",
+          "Minor electrical gremlins (e.g., central locking, window switches)"
+        ],
+        "idealMileage": "60,000\n\n\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Agila is a fantastic little city car if you're looking for something super affordable, easy to drive, and cheap to run. It's basically a rebadged Suzuki Splash, which means it benefits from Suzuki's reputation for reliability. It's surprisingly spacious inside for its size, making it practical for shopping trips or short commutes. It's not going to win any races, but it's perfectly capable for urban driving and will happily potter along motorways too.",
+        "priceAnalysis": "For a 2012 Vauxhall Agila, you're looking at a very budget-friendly price point. Most good examples will fall between \u00a32,500 and \u00a33,500. Prices are quite stable now as it's already at the bottom of its depreciation curve, so you won't lose much money on it in the short term. Condition and mileage are key here, as a well-maintained example is worth paying a little extra for.",
+        "runningCosts": "Running costs for the Agila are one of its biggest selling points. Fuel economy is excellent, with the 1.0L engine often achieving close to 60 mpg, and the 1.2L around 55 mpg. At current petrol prices (around \u00a31.45/litre), that's roughly 12 pence per mile. Road tax (VED) is very low, typically \u00a320-\u00a330 per year for a 2012 model. Insurance groups are also very low (typically 2-5), making it one of the cheapest cars to insure, especially for new or younger drivers. Servicing and parts are generally inexpensive.",
+        "targetPrice": 3000,
+        "trimReasoning": "The SE trim is usually the sweet spot for the Agila. It adds some nice-to-have features like air conditioning, electric front windows, and sometimes alloy wheels, without significantly increasing the price. The entry-level Expression can feel a bit basic, and the Club is a decent mid-range, but the SE offers the best balance of comfort and value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Radio/CD player",
+            "Power steering",
+            "Driver and passenger airbags"
+          ],
+          "name": "Expression",
+          "priceNew": 8000,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "Body-coloured bumpers"
+          ],
+          "name": "Club",
+          "priceNew": 9000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Heated electric door mirrors",
+            "Leather-trimmed steering wheel (sometimes)"
+          ],
+          "name": "SE",
+          "priceNew": 10000,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 3000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 2700,
+            "year": "2027"
+          },
+          {
+            "percentage": 18.3,
+            "value": 2450,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 2250,
+            "year": "2029"
+          },
+          {
+            "percentage": 33.3,
+            "value": 2000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Agila is already well past its main depreciation curve. The 'sweet spot' for buying was years ago. Now, you're buying a car that has already lost most of its value, meaning your future depreciation will be minimal in absolute terms. It's a great choice if you want to minimise future financial loss on a budget car.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2850,
+          "source": "AutoTrader",
+          "title": "2012 Vauxhall Agila 1.2 SE 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 3200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Vauxhall Agila 1.0 Club 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 92000,
+          "price": 2495,
+          "source": "Independent Dealer",
+          "title": "2011 Vauxhall Agila 1.2 SE Automatic",
+          "url": "https://www.carwow.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

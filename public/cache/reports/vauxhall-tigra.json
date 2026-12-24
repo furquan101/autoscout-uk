@@ -1,0 +1,159 @@
+{
+  "carName": "Vauxhall Tigra",
+  "slug": "vauxhall-tigra",
+  "generatedAt": "2026-03-24T18:50:20.809Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Tigra TwinTop",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "90-125 hp",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Average for its age, watch for roof mechanism issues.",
+        "safetyRating": "4 stars (Euro NCAP 2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot 206 CC",
+          "Mazda MX-5",
+          "Ford StreetKa"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Electric folding roof mechanism faults (motors, sensors, leaks)",
+          "Water ingress into the boot or cabin",
+          "Rust, especially around wheel arches and sills",
+          "Suspension bush wear",
+          "Electrical gremlins (windows, central locking)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Tigra TwinTop is a fun, affordable little convertible that's perfect for sunny days without breaking the bank. It's compact, easy to park, and offers a bit of open-top motoring flair for not a lot of cash. Just remember it's an older car, so condition and maintenance history are key.",
+        "priceAnalysis": "Prices for the Tigra TwinTop have largely bottomed out, meaning you're buying at the lowest point of its depreciation curve. The price will depend heavily on condition, mileage, and service history rather than year. Expect to pay a bit more for a well-maintained example with a fully functioning roof.",
+        "runningCosts": "Running costs are generally low for an older petrol car. Fuel will be around 17p per mile (based on 40 mpg and \u00a31.50/litre petrol). Road tax for a 2007 1.4L is about \u00a3220 per year, and for a 1.8L, it's around \u00a3290 per year. Insurance should be relatively affordable, especially for experienced drivers, due to its low value and modest performance.",
+        "targetPrice": 2500,
+        "trimReasoning": "The 'Sport' trim is a great choice because it often comes with a slightly more powerful 1.8L engine (though the 1.4L is fine too), sportier suspension, and nicer alloy wheels, giving it a bit more character without a significant price jump. It offers a good balance of features and driving enjoyment for the money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric folding hardtop roof",
+            "CD player",
+            "Electric windows",
+            "Remote central locking"
+          ],
+          "name": "Exclusiv",
+          "priceNew": 14500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "1.8L engine option (or 1.4L)",
+            "Sport suspension",
+            "17-inch alloy wheels",
+            "Front fog lights",
+            "Sports seats"
+          ],
+          "name": "Sport",
+          "priceNew": 16000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Leather steering wheel",
+            "Air conditioning",
+            "Heated seats (optional)",
+            "Upgraded stereo system",
+            "Unique interior trim"
+          ],
+          "name": "Design",
+          "priceNew": 17000,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 8,
+            "value": 2300,
+            "year": "2027"
+          },
+          {
+            "percentage": 16,
+            "value": 2100,
+            "year": "2028"
+          },
+          {
+            "percentage": 24,
+            "value": 1900,
+            "year": "2029"
+          },
+          {
+            "percentage": 32,
+            "value": 1700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For the Tigra TwinTop, the sweet spot is right now. Depreciation has largely flattened out, so you're buying at or near the bottom of its value curve. The key is finding a well-maintained example, as future value will depend more on condition than age.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2495,
+          "source": "AutoTrader",
+          "title": "2007 Vauxhall Tigra TwinTop 1.4 Exclusiv Convertible",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 1999,
+          "source": "Motors.co.uk",
+          "title": "2006 Vauxhall Tigra TwinTop 1.8 Sport - Roof needs attention",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 3250,
+          "source": "Independent Dealer",
+          "title": "2008 Vauxhall Tigra TwinTop 1.4 Design - Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

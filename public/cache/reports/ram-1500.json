@@ -1,0 +1,163 @@
+{
+  "carName": "Ram 1500",
+  "slug": "ram-1500",
+  "generatedAt": "2026-03-24T18:28:33.475Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ram 1500",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "395 hp",
+        "mpg": "15-20 MPG (combined, real-world)",
+        "reliabilityScore": "Generally robust, but UK-specific data is limited. US reports suggest good reliability for the powertrain, with some common issues on specific components.",
+        "safetyRating": "Not rated by Euro NCAP. Achieved 'Good' ratings in most IIHS crash tests and 5-star overall NHTSA safety rating in the US."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford F-150 (import)",
+          "Toyota Tundra (import)",
+          "Mercedes-Benz X-Class (used, if you want a premium UK-spec pickup)",
+          "Ford Ranger Raptor (UK-spec, high performance pickup)"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Exhaust manifold bolts can break, leading to ticking noises (especially on Hemi V8s)",
+          "Uconnect infotainment system can sometimes glitch or freeze",
+          "Air suspension problems (if equipped) - check for uneven ride height or compressor noise",
+          "Rust on chassis components, especially if imported from colder US states with road salt",
+          "Electrical gremlins, particularly with accessories or sensors"
+        ],
+        "idealMileage": "40,000\u201370,000 miles",
+        "idealTrim": "Laramie",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 The Ram 1500 is primarily an import vehicle in the UK, meaning we have fewer MOT tests and less resale history than established UK-market brands. The Ram 1500 is an absolute beast of a truck, offering immense power, a comfortable ride, and unparalleled road presence. It's fantastic if you need serious towing capability, a huge bed, or just want something truly unique on UK roads. The Hemi V8 engine is a powerhouse, and modern Rams are surprisingly refined inside. However, its sheer size can be a challenge on narrow UK roads, and running costs are very high.",
+        "priceAnalysis": "Given its niche status and import nature, Ram 1500 prices in the UK are less predictable than mainstream vehicles. They tend to hold a premium due to scarcity and import costs. Expect a wide range depending on specification, condition, and the importer. A well-maintained 2019-2021 model will likely sit in the \u00a335,000 to \u00a355,000 bracket, with higher trims and lower mileage commanding the top end. Always factor in potential import duties and VAT if buying directly from a non-UK source.",
+        "runningCosts": "Running a Ram 1500 in the UK is expensive. Fuel costs will be significant due to its low MPG (15-20 MPG) and the large V8 engine; expect 20-25p per mile at current petrol prices. Road tax (VED) for imported vehicles can be high, often \u00a3325-\u00a3600+ annually depending on its original registration and emissions. Insurance will also be considerably higher than a typical UK pickup due to its power, size, and the specialist nature of parts and repairs. Budget for around \u00a31,500-\u00a32,500+ annually for insurance.",
+        "targetPrice": 42500,
+        "trimReasoning": "The Laramie trim strikes an excellent balance between luxury, features, and value. It offers a much more premium interior than the base models, with leather seats, a larger Uconnect screen, and more creature comforts, without jumping to the top-tier Limited's price tag. You get a lot of truck for your money, making it comfortable for daily driving while still being incredibly capable."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth seats",
+            "5-inch Uconnect touchscreen",
+            "Keyless entry",
+            "18-inch steel wheels",
+            "Rearview camera"
+          ],
+          "name": "Tradesman",
+          "priceNew": 45000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "Leather-trimmed seats",
+            "8.4-inch Uconnect touchscreen with navigation",
+            "Heated and ventilated front seats",
+            "20-inch alloy wheels",
+            "Premium audio system",
+            "Power-adjustable pedals"
+          ],
+          "name": "Laramie",
+          "priceNew": 60000,
+          "priceUsed": 43000
+        },
+        {
+          "features": [
+            "Premium leather bucket seats",
+            "12-inch Uconnect touchscreen",
+            "Harman Kardon premium sound system",
+            "Air suspension",
+            "Power-deployable running boards",
+            "Advanced safety features (adaptive cruise, lane keep assist)"
+          ],
+          "name": "Limited",
+          "priceNew": 75000,
+          "priceUsed": 55000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 42500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 40000,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 37500,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 35000,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 32500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The sweet spot for buying a used Ram 1500 is typically when it's 3-5 years old, as the initial significant depreciation from new (especially import costs) has already occurred. For selling, due to its niche market, holding onto it for longer might not result in a huge percentage drop year-on-year after the initial dip, but finding the right buyer can take time. The market for these is driven by specific demand rather than general trends.",
+        "totalValueLostPercent": 24
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 39995,
+          "source": "AutoTrader",
+          "title": "2019 Ram 1500 Laramie Crew Cab 5.7 V8 Hemi",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 46500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Ram 1500 Limited Crew Cab 5.7 V8 Hemi",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 35990,
+          "source": "Independent Dealer",
+          "title": "2019 Ram 1500 Rebel Crew Cab 5.7 V8 Hemi",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

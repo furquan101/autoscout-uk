@@ -1,0 +1,511 @@
+{
+  "metadata": {
+    "source": "Spritmonitor.de community averages + ICCT 2022 real-world consumption analysis + UK automotive press tests",
+    "notes": "Negative = real-world MPG is lower than WLTP certified. Positive = real-world beats WLTP (Toyota hybrids in city). Keys match wltpData.json model names and are normalised at load time.",
+    "lastUpdated": "2025-01-01"
+  },
+  "engineTypeGaps": {
+    "hybrid": 0.02,
+    "mild hybrid": -0.15,
+    "mhev": -0.15,
+    "phev": -0.15,
+    "diesel": -0.11,
+    "petrol turbo": -0.21,
+    "petrol": -0.17
+  },
+  "modelGaps": {
+    "Ford Fiesta": {
+      "default": -0.21,
+      "diesel": -0.12,
+      "1.5 tdci": -0.12,
+      "1.5 ecoblue": -0.12
+    },
+    "Ford Focus": {
+      "default": -0.19,
+      "diesel": -0.11,
+      "1.5 ecoblue": -0.11,
+      "1.0 ecoboost": -0.19
+    },
+    "Ford Puma": {
+      "default": -0.17,
+      "1.0 ecoboost": -0.17
+    },
+    "Ford Kuga": {
+      "default": -0.22,
+      "diesel": -0.11,
+      "1.5 ecoblue": -0.11,
+      "phev": -0.15
+    },
+    "Ford Ranger": {
+      "default": -0.16,
+      "diesel": -0.16
+    },
+    "Ford Mustang Mach-E": {
+      "default": 0.0
+    },
+    "Vauxhall Corsa": {
+      "default": -0.21,
+      "diesel": -0.11,
+      "1.5 diesel": -0.11
+    },
+    "Vauxhall Astra": {
+      "default": -0.21,
+      "diesel": -0.11,
+      "1.5 diesel": -0.11,
+      "phev": -0.15
+    },
+    "Vauxhall Mokka": {
+      "default": -0.22,
+      "diesel": -0.11
+    },
+    "Volkswagen Golf": {
+      "default": -0.20,
+      "1.0 tsi": -0.22,
+      "1.5 tsi": -0.20,
+      "diesel": -0.11,
+      "2.0 tdi": -0.11,
+      "hybrid": -0.15,
+      "phev": -0.15
+    },
+    "Volkswagen Polo": {
+      "default": -0.23,
+      "1.0 mpi": -0.19,
+      "1.0 tsi": -0.23
+    },
+    "Volkswagen Tiguan": {
+      "default": -0.22,
+      "1.5 tsi": -0.22,
+      "diesel": -0.11,
+      "2.0 tdi": -0.11,
+      "phev": -0.15
+    },
+    "Volkswagen T-Roc": {
+      "default": -0.22,
+      "1.0 tsi": -0.23,
+      "1.5 tsi": -0.21,
+      "diesel": -0.11
+    },
+    "Volkswagen T-Cross": {
+      "default": -0.23,
+      "1.0 tsi": -0.23
+    },
+    "Volkswagen Passat": {
+      "default": -0.20,
+      "1.5 tsi": -0.20,
+      "diesel": -0.10,
+      "2.0 tdi": -0.10
+    },
+    "Volkswagen ID.3": {
+      "default": 0.0
+    },
+    "Volkswagen ID.4": {
+      "default": 0.0
+    },
+    "Toyota Yaris": {
+      "default": 0.02,
+      "hybrid": 0.02,
+      "petrol": -0.18
+    },
+    "Toyota Yaris Cross": {
+      "default": -0.04,
+      "hybrid": -0.04
+    },
+    "Toyota Corolla": {
+      "default": -0.07,
+      "hybrid": -0.07,
+      "1.8": -0.05,
+      "2.0": -0.09
+    },
+    "Toyota RAV4": {
+      "default": -0.09,
+      "hybrid": -0.09,
+      "phev": -0.12
+    },
+    "Toyota C-HR": {
+      "default": -0.08,
+      "hybrid": -0.08
+    },
+    "Toyota Camry": {
+      "default": -0.10,
+      "hybrid": -0.10
+    },
+    "Toyota Aygo": {
+      "default": -0.15
+    },
+    "Toyota Aygo X": {
+      "default": -0.15
+    },
+    "Nissan Juke": {
+      "default": -0.24,
+      "hybrid": -0.10
+    },
+    "Nissan Qashqai": {
+      "default": -0.22,
+      "1.3 dig-t": -0.22,
+      "e-power": -0.10,
+      "hybrid": -0.10
+    },
+    "Nissan Micra": {
+      "default": -0.18
+    },
+    "Nissan Leaf": {
+      "default": 0.0
+    },
+    "Hyundai Tucson": {
+      "default": -0.23,
+      "1.6 t-gdi": -0.23,
+      "diesel": -0.12,
+      "1.6 crdi": -0.12,
+      "hybrid": -0.10,
+      "phev": -0.15
+    },
+    "Hyundai i10": {
+      "default": -0.17,
+      "1.0 mpi": -0.15,
+      "1.2 mpi": -0.17
+    },
+    "Hyundai i20": {
+      "default": -0.21,
+      "1.0 t-gdi": -0.21,
+      "1.2 mpi": -0.17,
+      "mild hybrid": -0.17
+    },
+    "Hyundai Kona": {
+      "default": -0.24,
+      "1.0 t-gdi": -0.24,
+      "diesel": -0.12,
+      "hybrid": -0.09
+    },
+    "Hyundai Ioniq 5": {
+      "default": 0.0
+    },
+    "Hyundai Ioniq": {
+      "default": -0.08,
+      "hybrid": -0.08
+    },
+    "Kia Sportage": {
+      "default": -0.24,
+      "1.6 t-gdi": -0.24,
+      "diesel": -0.12,
+      "1.6 crdi": -0.12,
+      "hybrid": -0.10,
+      "phev": -0.15
+    },
+    "Kia Niro": {
+      "default": -0.08,
+      "hybrid": -0.08,
+      "phev": -0.12
+    },
+    "Kia Ceed": {
+      "default": -0.21,
+      "1.0 t-gdi": -0.21,
+      "1.4 t-gdi": -0.20,
+      "diesel": -0.11,
+      "1.6 crdi": -0.11
+    },
+    "Kia Stonic": {
+      "default": -0.19,
+      "mild hybrid": -0.17,
+      "1.0 t-gdi mhev": -0.17
+    },
+    "Kia EV6": {
+      "default": 0.0
+    },
+    "BMW 1 Series": {
+      "default": -0.19,
+      "diesel": -0.10,
+      "118d": -0.10,
+      "116i": -0.21,
+      "118i": -0.19,
+      "120i": -0.18
+    },
+    "BMW 3 Series": {
+      "default": -0.20,
+      "diesel": -0.10,
+      "320d": -0.10,
+      "318i": -0.22,
+      "320i": -0.20,
+      "phev": -0.15
+    },
+    "BMW 5 Series": {
+      "default": -0.19,
+      "diesel": -0.10,
+      "520d": -0.10,
+      "520i": -0.19,
+      "phev": -0.15
+    },
+    "BMW X1": {
+      "default": -0.21,
+      "diesel": -0.11,
+      "phev": -0.15
+    },
+    "BMW X3": {
+      "default": -0.22,
+      "diesel": -0.12,
+      "phev": -0.15
+    },
+    "MINI Hatch": {
+      "default": -0.20,
+      "cooper": -0.20,
+      "cooper s": -0.18,
+      "diesel": -0.10
+    },
+    "Audi A3": {
+      "default": -0.20,
+      "30 tfsi": -0.21,
+      "35 tfsi": -0.20,
+      "diesel": -0.10,
+      "30 tdi": -0.10,
+      "phev": -0.15
+    },
+    "Audi A4": {
+      "default": -0.20,
+      "35 tfsi": -0.20,
+      "diesel": -0.10,
+      "35 tdi": -0.10,
+      "phev": -0.15
+    },
+    "Audi Q3": {
+      "default": -0.21,
+      "35 tfsi": -0.21,
+      "diesel": -0.11,
+      "35 tdi": -0.11
+    },
+    "Audi Q5": {
+      "default": -0.21,
+      "diesel": -0.12,
+      "40 tdi": -0.12,
+      "phev": -0.15
+    },
+    "Mercedes-Benz A-Class": {
+      "default": -0.22,
+      "a180": -0.22,
+      "a200": -0.21,
+      "diesel": -0.10,
+      "a220d": -0.10,
+      "phev": -0.15
+    },
+    "Mercedes-Benz C-Class": {
+      "default": -0.23,
+      "diesel": -0.10,
+      "c220d": -0.10,
+      "phev": -0.15
+    },
+    "Mercedes-Benz E-Class": {
+      "default": -0.10,
+      "diesel": -0.10,
+      "e220d": -0.10,
+      "petrol": -0.20,
+      "phev": -0.15
+    },
+    "Seat Ibiza": {
+      "default": -0.22,
+      "1.0 mpi": -0.18,
+      "1.0 tsi": -0.22
+    },
+    "Seat Arona": {
+      "default": -0.23,
+      "1.0 tsi": -0.23
+    },
+    "Seat Leon": {
+      "default": -0.20,
+      "1.0 tsi": -0.22,
+      "1.5 tsi": -0.20,
+      "diesel": -0.11,
+      "2.0 tdi": -0.11,
+      "phev": -0.14
+    },
+    "Skoda Fabia": {
+      "default": -0.21,
+      "1.0 mpi": -0.18,
+      "1.0 tsi": -0.21,
+      "1.5 tsi": -0.19
+    },
+    "Skoda Octavia": {
+      "default": -0.19,
+      "1.0 tsi": -0.22,
+      "1.5 tsi": -0.19,
+      "diesel": -0.10,
+      "2.0 tdi": -0.10,
+      "phev": -0.14
+    },
+    "Skoda Karoq": {
+      "default": -0.22,
+      "1.0 tsi": -0.23,
+      "1.5 tsi": -0.21,
+      "diesel": -0.11
+    },
+    "Skoda Superb": {
+      "default": -0.19,
+      "1.5 tsi": -0.19,
+      "diesel": -0.10,
+      "2.0 tdi": -0.10
+    },
+    "Peugeot 208": {
+      "default": -0.23,
+      "1.2 puretech": -0.23,
+      "diesel": -0.11,
+      "1.5 bluehdi": -0.11
+    },
+    "Peugeot 2008": {
+      "default": -0.24,
+      "1.2 puretech": -0.24,
+      "diesel": -0.11,
+      "1.5 bluehdi": -0.11
+    },
+    "Peugeot 308": {
+      "default": -0.23,
+      "1.2 puretech": -0.23,
+      "diesel": -0.10,
+      "1.5 bluehdi": -0.10,
+      "phev": -0.14
+    },
+    "Peugeot 3008": {
+      "default": -0.23,
+      "1.2 puretech": -0.23,
+      "diesel": -0.11,
+      "1.5 bluehdi": -0.11,
+      "phev": -0.14
+    },
+    "Renault Clio": {
+      "default": -0.22,
+      "1.0 tce": -0.22,
+      "hybrid": -0.08,
+      "e-tech": -0.08
+    },
+    "Renault Captur": {
+      "default": -0.23,
+      "1.0 tce": -0.23,
+      "1.3 tce": -0.21,
+      "hybrid": -0.09,
+      "e-tech": -0.09
+    },
+    "Citroen C3": {
+      "default": -0.22,
+      "1.2 puretech": -0.22,
+      "diesel": -0.11,
+      "1.5 bluehdi": -0.11
+    },
+    "Citroen C5 Aircross": {
+      "default": -0.22,
+      "1.2 puretech": -0.22,
+      "diesel": -0.11,
+      "1.5 bluehdi": -0.11,
+      "phev": -0.14
+    },
+    "Honda Civic": {
+      "default": -0.08,
+      "hybrid": -0.08,
+      "i-mmd": -0.08,
+      "petrol": -0.20
+    },
+    "Honda Jazz": {
+      "default": -0.05,
+      "hybrid": -0.05,
+      "i-mmd": -0.05
+    },
+    "Honda HR-V": {
+      "default": -0.07,
+      "hybrid": -0.07
+    },
+    "Mazda CX-5": {
+      "default": -0.19,
+      "2.0": -0.19,
+      "diesel": -0.12,
+      "2.2": -0.12
+    },
+    "Dacia Sandero": {
+      "default": -0.21,
+      "1.0 sce": -0.18,
+      "1.0 tce": -0.21
+    },
+    "Dacia Duster": {
+      "default": -0.24,
+      "1.0 tce": -0.24,
+      "1.3 tce": -0.22,
+      "diesel": -0.13,
+      "1.5 blue dci": -0.13
+    },
+    "Volvo XC40": {
+      "default": -0.19,
+      "b3": -0.19,
+      "b4": -0.19,
+      "diesel": -0.12,
+      "phev": -0.15
+    },
+    "Volvo XC60": {
+      "default": -0.21,
+      "b4": -0.21,
+      "diesel": -0.12,
+      "phev": -0.15
+    },
+    "Suzuki Swift": {
+      "default": -0.15,
+      "1.2 dualjet": -0.15,
+      "shvs": -0.15,
+      "1.4 boosterjet": -0.20
+    },
+    "Suzuki Vitara": {
+      "default": -0.19,
+      "1.4 boosterjet": -0.19,
+      "mhev": -0.16,
+      "1.5 mhev": -0.16
+    },
+    "MG ZS": {
+      "default": -0.22
+    },
+    "MG4": {
+      "default": 0.0
+    },
+    "Tesla Model 3": {
+      "default": 0.0
+    },
+    "Tesla Model Y": {
+      "default": 0.0
+    },
+    "Land Rover Discovery Sport": {
+      "default": -0.16,
+      "diesel": -0.15,
+      "d150": -0.15,
+      "d200": -0.15,
+      "petrol": -0.22,
+      "phev": -0.15
+    },
+    "Range Rover Evoque": {
+      "default": -0.22,
+      "p200": -0.22,
+      "diesel": -0.13,
+      "d165": -0.13,
+      "phev": -0.15
+    },
+    "Jaguar F-Pace": {
+      "default": -0.22,
+      "diesel": -0.13,
+      "phev": -0.15
+    },
+    "Alfa Romeo Giulia": {
+      "default": -0.21,
+      "diesel": -0.11,
+      "2.2": -0.11
+    },
+    "Fiat 500": {
+      "default": -0.17,
+      "mild hybrid": -0.17,
+      "1.0": -0.17,
+      "1.2": -0.19
+    },
+    "Lexus UX": {
+      "default": -0.06,
+      "hybrid": -0.06
+    },
+    "Lexus RX": {
+      "default": -0.11,
+      "hybrid": -0.11
+    },
+    "Jeep Compass": {
+      "default": -0.22,
+      "1.3 t4": -0.22,
+      "phev": -0.15
+    }
+  }
+}

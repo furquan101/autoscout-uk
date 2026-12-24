@@ -1,0 +1,159 @@
+{
+  "carName": "Honda Jazz",
+  "slug": "honda-jazz-gen4",
+  "generationContext": "GR/GS (2020\u2013present)",
+  "generatedAt": "2026-03-25T13:05:36.501Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda Jazz",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "107 hp",
+        "mpg": "55-60 mpg (realistic mixed driving)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Yaris Hybrid",
+          "Skoda Fabia",
+          "Suzuki Swift Hybrid"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Check for any minor infotainment glitches (rare but reported on early models)",
+          "Ensure all hybrid system warning lights are off and the battery charges/discharges smoothly",
+          "Inspect for typical wear and tear on brakes and tyres, especially on higher mileage examples"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Advance",
+        "maxOwners": 2,
+        "modelReasoning": "The Honda Jazz is a fantastic choice if you're looking for a super practical, incredibly reliable, and very fuel-efficient small car. It's famous for its 'Magic Seats' which offer unmatched interior flexibility, making it feel much bigger than it is. The hybrid powertrain is smooth, quiet, and delivers excellent real-world MPG, perfect for city driving and longer journeys alike. It's a solid, sensible buy that won't let you down.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Honda Jazz e:HEV Elegance with around 30-50k miles typically sells for about \u00a314,150. This is a great price for a car that's only 3-4 years old, offering modern features and Honda's renowned reliability. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "runningCosts": "Running costs for the Jazz e:HEV are impressively low. Fuel will be your biggest expense, but with realistic mixed driving MPG of 55-60, you're looking at around 11-12 pence per mile with petrol at \u00a31.50/litre. Road tax (VED) for this hybrid model is \u00a3180 per year. Insurance is generally affordable, typically falling into groups 19-25, making it a budget-friendly option overall.",
+        "targetPrice": 14150,
+        "trimReasoning": "The 'Advance' trim is our top pick for value. It builds on the already well-equipped 'Elegance' by adding some really nice-to-have features like keyless entry, a heated steering wheel, and more advanced safety tech. You get a significant uplift in comfort and convenience without paying the premium for the top-spec 'Executive' or 'Crosstar' models, making it the sweet spot for features versus price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "LED headlights",
+            "Automatic air conditioning"
+          ],
+          "name": "Elegance",
+          "priceNew": 20500,
+          "priceUsed": 14150
+        },
+        {
+          "features": [
+            "Keyless entry and start",
+            "Heated steering wheel",
+            "Front and rear parking sensors",
+            "Rear-view camera",
+            "Blind spot information"
+          ],
+          "name": "Advance",
+          "priceNew": 22000,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "Roof rails",
+            "Water-resistant upholstery",
+            "Unique exterior styling",
+            "Heated front seats",
+            "Honda CONNECT with navigation"
+          ],
+          "name": "Crosstar EX",
+          "priceNew": 23500,
+          "priceUsed": 16500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1217.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14150,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 12735,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 11460,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 10315,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 9280,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Honda Jazz in 2026 means you're getting a car that's already taken the steepest hit of its depreciation. Honda Jazz models are known for holding their value well compared to many rivals, especially the efficient hybrid versions. You'll lose less money over the next few years than if you bought a brand new car, making this a smart financial move.",
+        "totalValueLostPercent": 34.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2021 Honda Jazz 1.5 i-MMD Hybrid Elegance 5dr eCVT",
+          "url": "https://www.autotrader.co.uk/car-details/2021/honda-jazz-elegance-hybrid"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 15250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Honda Jazz 1.5 i-MMD Hybrid Advance 5dr eCVT",
+          "url": "https://www.motors.co.uk/car-details/2021/honda-jazz-advance-hybrid"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 13500,
+          "source": "Independent Dealer",
+          "title": "2021 Honda Jazz 1.5 i-MMD Hybrid Elegance 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021/honda-jazz-elegance-hybrid-low-mileage"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

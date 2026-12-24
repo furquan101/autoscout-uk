@@ -1,0 +1,165 @@
+{
+  "carName": "Volvo V40",
+  "slug": "volvo-v40-gen2",
+  "generationContext": "Second Generation (2012\u20132019)",
+  "generatedAt": "2026-03-25T16:19:11.318Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo V40",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "120 hp",
+        "mpg": "65-70 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Audi A3",
+          "BMW 1 Series"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "DPF issues on diesel models if mainly used for short journeys",
+          "Infotainment system glitches (Sensus Connect)",
+          "Wear in front suspension components (bushes, drop links)",
+          "EGR valve issues on some diesel engines"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Momentum",
+        "maxOwners": 3,
+        "modelReasoning": "The Volvo V40, especially from the 2012-2019 generation, is a fantastic choice if you're looking for a safe, comfortable, and well-built premium hatchback. It feels more upmarket than many rivals, and the D2 diesel engine is incredibly economical, making it cheap to run on longer journeys. The 2017 model year is a sweet spot because it benefits from the mid-cycle refresh (often called the 'Thor's Hammer' headlight update) which brought a fresher look and some tech improvements, but it's already taken a big chunk of its depreciation hit, offering excellent value.",
+        "priceAnalysis": "Based on current UK market data for 2017 Volvo V40 D2 Momentum models with 50,000-70,000 miles, you should aim to pay between \u00a38,500 and \u00a39,500. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this range represents a fair deal.",
+        "runningCosts": "For a D2 diesel, fuel costs are excellent, averaging around 10-11 pence per mile at current diesel prices (\u00a31.50/litre). Road tax (VED) for a 2017 D2 is typically \u00a320-\u00a330 per year due to its low CO2 emissions. Insurance costs will vary based on your personal details but are generally reasonable for a car in this class. Servicing costs are moderate for a premium brand.",
+        "targetPrice": 9000,
+        "trimReasoning": "The Momentum trim offers a brilliant balance of features and value. It comes with essentials like satellite navigation, cruise control, rear parking sensors, and a good infotainment system, without pushing the price up too much like the R-Design. You get that premium feel and all the practical tech you need without paying for sporty aesthetics you might not want."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Satellite Navigation",
+            "Cruise Control",
+            "DAB Radio",
+            "Bluetooth",
+            "City Safety auto-braking"
+          ],
+          "name": "SE Nav",
+          "priceNew": 22000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Satellite Navigation",
+            "LED Headlights (Thor's Hammer)",
+            "Rear Parking Sensors",
+            "Climate Control",
+            "Cruise Control",
+            "DAB Radio",
+            "Bluetooth"
+          ],
+          "name": "Momentum",
+          "priceNew": 24000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "Sportier Body Kit",
+            "Sports Seats",
+            "17-inch Alloy Wheels",
+            "LED Headlights",
+            "Satellite Navigation",
+            "Rear Parking Sensors",
+            "DAB Radio",
+            "Bluetooth"
+          ],
+          "name": "R-Design",
+          "priceNew": 26000,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 22.2,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 33.3,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 44.4,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the V40 at a great point in its depreciation curve. The steepest drops have already happened in its first few years. From here, the value loss will be much slower in absolute terms, meaning you'll lose less money per year compared to buying a newer car. It's a smart buy if you plan to keep it for a few years.",
+        "totalValueLostPercent": 44.4
+      },
+      "listings": [
+        {
+          "condition": "Very Good",
+          "location": "Birmingham",
+          "mileage": 60000,
+          "price": 8995,
+          "source": "AutoTrader",
+          "title": "2017 Volvo V40 2.0 D2 Momentum 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 9250,
+          "source": "Motors.co.uk",
+          "title": "2017 Volvo V40 2.0 D2 Momentum Nav Plus 5dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Good",
+          "location": "Bristol",
+          "mileage": 68000,
+          "price": 9799,
+          "source": "Independent Dealer",
+          "title": "2017 Volvo V40 2.0 D2 R-Design 5dr",
+          "url": "https://www.cardealer.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

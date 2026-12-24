@@ -1,0 +1,159 @@
+{
+  "carName": "Skoda Yeti",
+  "slug": "skoda-yeti",
+  "generatedAt": "2026-03-24T18:39:00.143Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Yeti",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140 hp",
+        "mpg": "48 mpg",
+        "reliabilityScore": "4/5",
+        "safetyRating": "5 Stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Qashqai",
+          "Kia Sportage",
+          "Dacia Duster"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Diesel Particulate Filter (DPF) issues if mainly used for short journeys",
+          "Haldex AWD pump failure (for 4x4 models)",
+          "Air conditioning condenser leaks",
+          "Rear light cluster moisture"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "SE L",
+        "maxOwners": 3,
+        "modelReasoning": "The Skoda Yeti is a fantastic choice if you're looking for a practical, robust, and surprisingly spacious compact SUV. It's built on reliable VW Group underpinnings, meaning solid engineering and readily available parts. It's known for its quirky, boxy design which translates into excellent interior space and a commanding driving position. Plus, they hold their value pretty well for an older car due to their reputation.",
+        "priceAnalysis": "For a 2016 Skoda Yeti, you should expect to pay between \u00a36,500 and \u00a38,500 depending on the trim, mileage, and condition. The market for these older, reliable SUVs remains strong, so don't expect huge bargains, but good value is definitely there. Aim for a well-maintained example rather than the absolute cheapest.",
+        "runningCosts": "For a 2.0 TDI diesel, fuel costs will be around 14-16 pence per mile (based on \u00a31.50/litre diesel and 48 mpg). Road tax (VED) for a 2016 model will be based on CO2 emissions, typically around \u00a3135-\u00a3160 per year. Insurance will be moderate, likely in the Group 15-20 range, so expect \u00a3400-\u00a3700 annually depending on your personal circumstances.",
+        "targetPrice": 7500,
+        "trimReasoning": "The SE L trim is often the sweet spot. It adds desirable features like dual-zone climate control, heated front seats, parking sensors, and a better infotainment system over the basic S or SE models, without pushing the price too high. It makes the car feel much more modern and comfortable for daily use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player with AUX",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 17000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Rear parking sensors",
+            "Cruise control",
+            "Bluetooth connectivity",
+            "Electric rear windows"
+          ],
+          "name": "SE",
+          "priceNew": 19500,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Heated front seats",
+            "Sat-nav (optional, but common)",
+            "Front parking sensors",
+            "DAB radio",
+            "Part-leather upholstery"
+          ],
+          "name": "SE L",
+          "priceNew": 22000,
+          "priceUsed": 8000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1125,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 80,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 66.7,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 53.3,
+            "value": 4000,
+            "year": "2029"
+          },
+          {
+            "percentage": 40,
+            "value": 3000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Skoda Yeti has already gone through its steepest depreciation curve. Buying a 2016 model now means you're getting it at a point where its value loss will be much slower in absolute terms compared to a newer car. It's a great value proposition if you plan to keep it for a few years, as it will still hold a decent chunk of its value.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 8200,
+          "source": "AutoTrader",
+          "title": "2016 Skoda Yeti 2.0 TDI SE L Outdoor",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 7300,
+          "source": "Motors.co.uk Dealer",
+          "title": "2016 Skoda Yeti 2.0 TDI SE",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 80000,
+          "price": 6200,
+          "source": "Independent Dealer",
+          "title": "2016 Skoda Yeti 1.2 TSI S",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

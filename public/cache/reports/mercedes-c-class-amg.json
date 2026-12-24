@@ -1,0 +1,162 @@
+{
+  "carName": "Mercedes C-Class AMG",
+  "slug": "mercedes-c-class-amg",
+  "generatedAt": "2026-03-24T18:08:17.747Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes C-Class AMG Line",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "194 hp",
+        "mpg": "55-60 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series M Sport",
+          "Audi A4 S Line",
+          "Jaguar XE R-Sport"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment glitches (especially early MBUX versions)",
+          "AdBlue system sensor failures (on some diesel models)",
+          "Rear coil spring fractures (less common on newer models)",
+          "Wear on brake discs and pads due to performance-oriented driving"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "AMG Line Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes C-Class AMG Line is a fantastic choice if you're looking for a car that blends luxury, comfort, and a sporty feel without going for the full-fat AMG performance models. It looks sharp, feels premium inside, and even the C220d diesel engine offers a good balance of power and impressive fuel economy, making it a solid daily driver. It's a very desirable car on the used market, holding its value reasonably well for a premium saloon.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old C220d AMG Line from 2021 with around 30-50k miles, you should be aiming to pay around \u00a325,000. Prices can vary a bit depending on the exact trim (Premium or Premium Plus will be a bit more) and condition, but this is a strong benchmark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "runningCosts": "Running a C220d AMG Line is pretty reasonable for a premium car. Fuel costs for the diesel engine will be around \u00a30.13 per mile, assuming current diesel prices and 55 mpg. Road tax (VED) for a 2021 model is typically around \u00a3180 per year. Insurance can be a bit higher due to the 'AMG Line' branding and desirability, so expect to pay anywhere from \u00a3700-\u00a31200+ annually depending on your personal circumstances.",
+        "targetPrice": 25000,
+        "trimReasoning": "The AMG Line Premium trim hits the sweet spot for value. It gives you all the sporty looks of the AMG Line, but crucially adds some really nice-to-have features like the larger digital instrument display, a bigger media screen, ambient lighting, and a reversing camera. These features significantly enhance the driving experience and cabin feel, making it feel much more modern and luxurious than the standard AMG Line, without the higher price tag of the Premium Plus."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "AMG body styling",
+            "18-inch AMG alloy wheels",
+            "Artico leather upholstery",
+            "LED High Performance headlights",
+            "MBUX infotainment system with 7-inch digital display",
+            "Heated front seats"
+          ],
+          "name": "AMG Line",
+          "priceNew": 38000,
+          "priceUsed": 23500
+        },
+        {
+          "features": [
+            "All AMG Line features plus:",
+            "12.3-inch digital instrument display",
+            "10.25-inch media display",
+            "Ambient lighting",
+            "Parking package with reversing camera",
+            "Electrically folding mirrors"
+          ],
+          "name": "AMG Line Premium",
+          "priceNew": 40000,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "All AMG Line Premium features plus:",
+            "Burmester surround sound system",
+            "Panoramic sliding sunroof",
+            "Multibeam LED headlights",
+            "Keyless-Go comfort package",
+            "Wireless charging"
+          ],
+          "name": "AMG Line Premium Plus",
+          "priceNew": 43000,
+          "priceUsed": 27000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 25000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 22000,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 19800,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 18018,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 16576,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Mercedes C-Class at 3-4 years old (like a 2021 model today) is often the sweet spot for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new or nearly new.",
+        "totalValueLostPercent": 34
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 24895,
+          "source": "AutoTrader",
+          "title": "2021 Mercedes-Benz C-Class C220d AMG Line Premium 4dr 9G-Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 25490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Mercedes-Benz C-Class C220d AMG Line Premium Plus 4dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 23999,
+          "source": "Independent Dealer",
+          "title": "2021 Mercedes-Benz C-Class C220d AMG Line 4dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

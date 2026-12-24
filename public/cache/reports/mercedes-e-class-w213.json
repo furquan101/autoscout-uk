@@ -1,0 +1,160 @@
+{
+  "carName": "Mercedes E-Class",
+  "slug": "mercedes-e-class-w213",
+  "generationContext": "W213 (2016\u20132023)",
+  "generatedAt": "2026-03-25T12:51:23.924Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes E-Class",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "306 hp",
+        "mpg": "Up to 217 mpg (WLTP combined, with charging)",
+        "reliabilityScore": "7/10 (Average)",
+        "safetyRating": "5-star Euro NCAP (2016)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series",
+          "Audi A6",
+          "Volvo S90/V90"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Air suspension faults (if fitted)",
+          "Infotainment glitches (early W213 models)",
+          "DPF issues on diesel models if not driven long distances",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "AMG Line E300de",
+        "maxOwners": 2,
+        "modelReasoning": "The W213 generation Mercedes E-Class (2016-2023) is a fantastic executive car, known for its superb comfort, refined ride, and advanced technology. Choosing a 2020 model is a smart move because it benefits from mid-cycle improvements and fixes to any early build issues, while having already taken the steepest hit on depreciation. The E300de plug-in hybrid variant is particularly appealing as it offers impressive fuel economy if you can charge it regularly, making it a versatile choice for both daily commutes and longer journeys.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Mercedes E-Class E300de AMG Line with around 30,000-50,000 miles typically sells for about \u00a328,000. This price point offers excellent value for a premium executive car that was significantly more expensive new. You might find slight variations based on specific optional extras, condition, and exact mileage, but this is a solid target.",
+        "runningCosts": "Running costs for the E300de can be surprisingly low if you make the most of its plug-in hybrid capabilities. For electric driving, home charging on an off-peak tariff like Octopus Go or Intelligent Octopus could cost as little as 3-4p per mile. If you're relying on diesel for longer trips, expect around 15p per mile, assuming roughly 45-50mpg at current fuel prices. Road tax (VED) for this model was very low or free when new due to its low CO2 emissions, but from April 2025, it will be \u00a3195 per year. Insurance will be moderate to high, typically ranging from \u00a3600 to \u00a31200 annually, depending on your personal circumstances. Servicing at a Mercedes specialist can be around \u00a3300-\u00a3600 per year.",
+        "targetPrice": 28000,
+        "trimReasoning": "The AMG Line trim is definitely the sweet spot for the E-Class. It gives you that sporty, aggressive look with the AMG body styling and larger alloy wheels, which really enhances the car's presence. Inside, you get comfortable Artico leather sports seats and ambient lighting, making it feel more luxurious than the entry-level SE. The E300de powertrain in this trim offers a great blend of performance and efficiency, making it highly desirable on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "Heated front seats",
+            "17-inch alloy wheels",
+            "MBUX infotainment system",
+            "Reversing camera"
+          ],
+          "name": "E 220 d SE",
+          "priceNew": 38000,
+          "priceUsed": 24000
+        },
+        {
+          "features": [
+            "AMG body styling",
+            "19-inch AMG alloy wheels",
+            "Artico leather sports seats",
+            "Ambient lighting",
+            "Larger infotainment screen with sat-nav"
+          ],
+          "name": "E 300 de AMG Line",
+          "priceNew": 48000,
+          "priceUsed": 28000
+        },
+        {
+          "features": [
+            "Multibeam LED headlights",
+            "Burmester surround sound system",
+            "Wireless charging",
+            "360-degree camera",
+            "Keyless-Go"
+          ],
+          "name": "E 300 de AMG Line Premium",
+          "priceNew": 52000,
+          "priceUsed": 31500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 28000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.7,
+            "value": 25000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 22500,
+            "year": "2028"
+          },
+          {
+            "percentage": 8.9,
+            "value": 20500,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.3,
+            "value": 18800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 E-Class in 2026 means you're getting it after the steepest part of its depreciation curve. Executive cars tend to lose a lot of value in their first few years, so by picking one that's already 6 years old, you're buying into a much more gradual depreciation rate. This means you'll lose less money on it over the next few years compared to buying a newer model.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 27500,
+          "source": "AutoTrader",
+          "title": "2020 Mercedes-Benz E-Class E300de AMG Line 4dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2020-mercedes-eclass-e300de-amg-line"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 26995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Mercedes-Benz E-Class E300de AMG Line Premium 4dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2019-mercedes-eclass-e300de-amg-line-premium"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 29000,
+          "source": "Independent Dealer",
+          "title": "2020 Mercedes-Benz E-Class E300de AMG Line Saloon",
+          "url": "https://www.exampleindependentdealer.co.uk/mercedes-eclass-2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "carName": "Jeep Gladiator",
+  "slug": "jeep-gladiator-jt",
+  "generationContext": "JT (2020\u2013present)",
+  "generatedAt": "2026-03-25T16:40:44.551Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Gladiator",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "260 hp",
+        "mpg": "28-30 mpg (combined)",
+        "reliabilityScore": "Average (based on owner reports, not top-tier)",
+        "safetyRating": "Not Euro NCAP tested (Wrangler, its base, scored 1-star in 2018 due to lack of modern safety tech)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ranger Wildtrak",
+          "Toyota Hilux Invincible X",
+          "Isuzu D-Max V-Cross"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Infotainment system glitches (Uconnect)",
+          "Electrical gremlins (minor sensor issues)",
+          "Some owners report 'death wobble' at higher speeds (less common on Gladiator than older Wranglers, but still a possibility with solid front axle)",
+          "Water leaks around removable roof panels/doors (check seals)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Rubicon",
+        "maxOwners": 2,
+        "modelReasoning": "The Jeep Gladiator is a truly unique beast in the UK market \u2013 it's essentially a Jeep Wrangler with a pickup bed! If you're after serious off-road capability combined with the practicality of a truck, there's really nothing else quite like it. It stands out from the crowd, offers a fantastic open-air driving experience with its removable roof and doors, and has a strong community following. It's a niche vehicle, so it won't be for everyone, but for those who want something rugged, distinctive, and highly capable off the beaten path, it's a solid choice.",
+        "priceAnalysis": "The Gladiator was quite expensive new, often starting around \u00a347,000-\u00a350,000+. Like many niche vehicles, it takes a significant hit in its early years of depreciation. By 2026, a 2020 model will have absorbed the steepest part of that curve, making it a much more palatable purchase. Prices will vary significantly based on condition, mileage, and trim, with the Rubicon generally commanding a premium due to its enhanced off-road features and desirability.",
+        "runningCosts": "Running a Gladiator isn't cheap, but it's manageable for a vehicle of its size and capability. Fuel costs for the 3.0L EcoDiesel will be around 25p per mile (based on 28 mpg and diesel at \u00a31.55/litre). Road tax (VED) for a 2020 model will be the standard \u00a3190 per year from April 2026, as the 'over \u00a340k new' supplement will have expired. Insurance can be on the higher side, typically ranging from \u00a3700-\u00a31200+ annually depending on your personal circumstances and postcode. Servicing costs are comparable to other large 4x4s.",
+        "targetPrice": 37000,
+        "trimReasoning": "The Rubicon trim is the one to go for if you want the full Gladiator experience. It comes with enhanced off-road features like heavier-duty axles, locking differentials, a disconnecting front sway bar, and larger all-terrain tyres. While the Overland is more comfortable for daily driving, the Rubicon's legendary capability and iconic styling mean it holds its value better and is more sought after by enthusiasts. You're buying a Jeep for its off-road prowess, and the Rubicon delivers that in spades."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Uconnect 8.4-inch touchscreen with Apple CarPlay/Android Auto",
+            "Cloth seats",
+            "Command-Trac 4x4 system",
+            "Heavy-duty suspension"
+          ],
+          "name": "Sport S",
+          "priceNew": 47000,
+          "priceUsed": 29500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather-trimmed seats",
+            "Body-colour hardtop",
+            "Alpine premium audio system",
+            "Blind-spot monitoring",
+            "Rear cross-path detection"
+          ],
+          "name": "Overland",
+          "priceNew": 50000,
+          "priceUsed": 33500
+        },
+        {
+          "features": [
+            "17-inch polished black alloy wheels with 33-inch all-terrain tyres",
+            "Rock-Trac 4x4 system with 4:1 low range",
+            "Electronic locking front and rear differentials",
+            "Electronic disconnecting front sway bar",
+            "Fox performance shocks",
+            "Steel rock rails"
+          ],
+          "name": "Rubicon",
+          "priceNew": 53000,
+          "priceUsed": 37000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 37000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.8,
+            "value": 33000,
+            "year": "2027"
+          },
+          {
+            "percentage": 20.3,
+            "value": 29500,
+            "year": "2028"
+          },
+          {
+            "percentage": 28.3,
+            "value": 26500,
+            "year": "2029"
+          },
+          {
+            "percentage": 35.1,
+            "value": 24000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 Gladiator in 2026 means you're letting the first owner take the biggest hit on depreciation. The car is still relatively new, with modern features, but its value has stabilised significantly. It's old enough to be much cheaper than new, but new enough to have plenty of life left and benefit from any early production kinks being ironed out.",
+        "totalValueLostPercent": 35.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 36500,
+          "source": "AutoTrader",
+          "title": "2020 Jeep Gladiator 3.0 V6 EcoDiesel Rubicon Auto 4x4",
+          "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 32995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Jeep Gladiator 3.0 V6 EcoDiesel Overland Auto",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 35000,
+          "source": "Independent Dealer",
+          "title": "2020 Jeep Gladiator 3.0 V6 EcoDiesel Rubicon with Hardtop",
+          "url": "https://www.cargurus.co.uk/car-details/2020XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

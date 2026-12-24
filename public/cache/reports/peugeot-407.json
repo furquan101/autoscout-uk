@@ -1,0 +1,159 @@
+{
+  "carName": "Peugeot 407",
+  "slug": "peugeot-407",
+  "generatedAt": "2026-03-24T18:24:05.598Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 407",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "136 hp (2.0 HDi)",
+        "mpg": "47 mpg",
+        "reliabilityScore": "Average for its age, with some known electrical and DPF issues.",
+        "safetyRating": "5 stars (Euro NCAP 2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (2009)",
+          "Vauxhall Insignia (2009)",
+          "Citroen C5 (2009)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking, sensors)",
+          "Diesel Particulate Filter (DPF) issues, especially on cars used for short journeys",
+          "Suspension wear (bushes, ball joints)",
+          "Power steering pump leaks",
+          "Turbocharger issues on higher mileage diesels"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Peugeot 407, especially a 2009 model, is a bit of a hidden gem if you're looking for a comfortable, spacious car on a tight budget. It was known for its smooth ride and decent handling back in the day, making it a pleasant cruiser. While it's an older car now, it offers a lot of metal for your money and can be a solid choice if you find one that's been well-maintained. Just be aware that parts might be a bit harder to source than for a Ford or Vauxhall, and some common issues can crop up.",
+        "priceAnalysis": "Given its age, the 407 has largely bottomed out in terms of depreciation. You're looking at a car that's now in the 'bargain basement' category, meaning you can pick one up for a very low price. The key is finding one that's been looked after, as repair costs can quickly outweigh the purchase price if you buy a lemon. Prices are very stable at this level, so you won't lose much more money on it.",
+        "runningCosts": "For a 2.0 HDi diesel, you can expect fuel costs of around 15-18 pence per mile, assuming diesel at \u00a31.35/litre and 45mpg. Road tax (VED) for a 2009 2.0 HDi will likely be in the range of \u00a3180-\u00a3250 per year, depending on its specific CO2 emissions band. Insurance will vary wildly based on your personal circumstances, but generally, older, less powerful cars like this are on the cheaper side to insure. Maintenance costs can be a factor, so budget for potential repairs.",
+        "targetPrice": 2000,
+        "trimReasoning": "The SE trim is usually the sweet spot for the 407. It came with a good level of standard equipment without being overly complex or expensive to maintain like some of the higher-end GT models. You'll typically get things like climate control, alloy wheels, and better interior finishes than the basic 'S' trim, offering a much more comfortable and pleasant driving experience for not much more money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 17500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Alloy wheels",
+            "Automatic headlights and wipers",
+            "Electric rear windows",
+            "Cruise control"
+          ],
+          "name": "SE",
+          "priceNew": 19500,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Larger alloy wheels",
+            "Xenon headlights",
+            "Parking sensors",
+            "Electric seats"
+          ],
+          "name": "GT",
+          "priceNew": 23000,
+          "priceUsed": 2300
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 1800,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 1400,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 1200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It has already lost almost all of its value from new, so any further losses will be minimal in absolute terms. This means you won't lose much money on it if you decide to sell it in a few years, assuming it remains in reasonable condition.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 1895,
+          "source": "AutoTrader",
+          "title": "2009 Peugeot 407 2.0 HDi SE Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 2150,
+          "source": "Motors.co.uk",
+          "title": "2008 Peugeot 407 2.0 HDi Sport Estate",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 118000,
+          "price": 1699,
+          "source": "Independent Dealer",
+          "title": "2009 Peugeot 407 1.6 HDi S Saloon",
+          "url": "https://www.localdealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

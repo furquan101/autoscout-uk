@@ -1,0 +1,164 @@
+{
+  "carName": "Volvo XC60",
+  "slug": "volvo-xc60",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T20:15:01.124Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo XC60",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "197-250 hp",
+        "mpg": "28-35 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X3",
+          "Audi Q5",
+          "Mercedes-Benz GLC"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (Sensus)",
+          "12V battery issues in mild-hybrid models",
+          "Some reports of suspension noise or wear",
+          "Brake wear due to vehicle weight"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Momentum Pro",
+        "maxOwners": 2,
+        "modelReasoning": "The Volvo XC60 is a fantastic choice if you're looking for a premium, safe, and comfortable family SUV. It's known for its Scandinavian design, high-quality interior, and a strong emphasis on safety features. It offers a smooth ride and is practical for daily family life, making it a solid all-rounder in the competitive SUV market.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volvo XC60 Momentum Pro B4 with around 30-50k miles typically sells for around \u00a323,000. The used car market has softened a bit since its peak, so you might find some good deals. Aim for a price close to this anchor, adjusting for specific mileage, condition, and optional extras.",
+        "runningCosts": "For a 2021 Mild Hybrid (petrol) XC60, expect fuel costs of around 22p per mile based on current petrol prices and real-world MPG. Road tax (VED) for a 2021 model would be \u00a3580 for the 2026/27 tax year (due to the premium car tax for vehicles over \u00a340k new), then it drops to the standard flat rate of \u00a3190 per year from April 2027 onwards. Insurance costs will be moderate to high, typically ranging from \u00a3600-\u00a31,200 annually depending on your personal circumstances and location.",
+        "targetPrice": 23000,
+        "trimReasoning": "The Momentum Pro trim offers the best balance of features and value. It builds on the already well-equipped Momentum trim by adding things like a powered tailgate, heated front seats, a heated steering wheel, and a larger driver display. These extras significantly enhance comfort and convenience without pushing the price too high, making it feel much more premium than the entry-level model."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "9-inch Sensus touchscreen",
+            "DAB radio",
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "18-inch alloy wheels"
+          ],
+          "name": "Momentum",
+          "priceNew": 40000,
+          "priceUsed": 21000
+        },
+        {
+          "features": [
+            "All Momentum features plus:",
+            "Powered tailgate",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Larger driver's display",
+            "Front parking sensors",
+            "Reversing camera"
+          ],
+          "name": "Momentum Pro",
+          "priceNew": 44000,
+          "priceUsed": 23500
+        },
+        {
+          "features": [
+            "All Momentum Pro features plus:",
+            "Sportier exterior styling",
+            "R-Design specific grille and bumpers",
+            "Sports seats",
+            "Firmer sports suspension",
+            "19-inch alloy wheels"
+          ],
+          "name": "R-Design",
+          "priceNew": 46000,
+          "priceUsed": 26000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2050,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 20700,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 18500,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 16500,
+            "year": "2029"
+          },
+          {
+            "percentage": 64,
+            "value": 14800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Volvo XC60 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a smart purchase for long-term ownership. You'll still get a relatively modern car with good tech, but at a much more affordable price.",
+        "totalValueLostPercent": 35.65
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 22895,
+          "source": "AutoTrader",
+          "title": "2021 Volvo XC60 2.0 B4P Momentum Pro Auto (Mild Hybrid)",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 21990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Volvo XC60 2.0 B4 Momentum Automatic (Mild Hybrid)",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 24999,
+          "source": "Independent Dealer",
+          "title": "2021 Volvo XC60 2.0 B4P R-Design Auto (Mild Hybrid)",
+          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "carName": "BMW M5",
+  "slug": "bmw-m5-e60",
+  "generationContext": "E60 (2005\u20132010)",
+  "generatedAt": "2026-03-25T19:33:24.918Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M5",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "507 hp",
+        "mpg": "19.6 mpg (combined)",
+        "reliabilityScore": "Low (due to complex S85 V10 engine)",
+        "safetyRating": "4/5 Stars (Euro NCAP, 2004 for 5 Series)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz E63 AMG (W211)",
+          "Audi RS6 (C6 generation)",
+          "Porsche Panamera Turbo (970 generation)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rod bearing wear (critical, often requires preventative replacement)",
+          "SMG pump failure (expensive repair, can leave you stranded)",
+          "Throttle actuator failure",
+          "VANOS system issues (solenoids, high-pressure pump)",
+          "High oil consumption (normal for this engine, but needs monitoring)",
+          "Differential leaks",
+          "Electrical gremlins (iDrive, sensors)"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "BMW M5 (Standard)",
+        "maxOwners": 4,
+        "modelReasoning": "If you're looking for a raw, naturally aspirated V10 experience, the E60 BMW M5 is an absolute legend and a future classic. It's got incredible performance, a fantastic engine note, and a surprisingly practical saloon body. However, it's not for the faint of heart or light of wallet. This car demands respect and significant ongoing maintenance. It's a solid choice for an enthusiast who understands the commitment required.",
+        "priceAnalysis": "Prices for the E60 M5 have largely bottomed out and are now starting to stabilise, with good, well-maintained examples even seeing slight appreciation as they become more sought after by collectors. The market for these cars is driven by condition and service history, particularly evidence of critical preventative maintenance like rod bearing replacement.",
+        "runningCosts": "Running an E60 M5 is expensive. Fuel economy is poor, typically around 15-20 mpg. Road tax (VED) for a car of this age and engine size will be high, likely around \u00a3695 per year. Insurance will also be significant due to its performance and value. The biggest cost, however, will be maintenance. Expect high servicing costs, specialist parts, and labour. Budget several thousand pounds a year for preventative maintenance and potential repairs, especially if critical items like rod bearings or the SMG pump haven't been addressed.",
+        "targetPrice": 22500,
+        "trimReasoning": "The E60 M5 didn't really have 'trims' in the traditional sense; it was a standalone performance model. The 'Standard' M5 offers the full V10 experience. What matters more than a specific trim is the car's overall condition, service history, and whether crucial preventative maintenance (like rod bearings) has been carried out. Look for cars with a comprehensive history and evidence of specialist care. Optional extras like Head-Up Display or Logic7 audio are nice bonuses but shouldn't be prioritised over mechanical health."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "5.0L V10 Engine",
+            "7-speed SMG Drivelogic transmission",
+            "M Sport suspension",
+            "M differential",
+            "Full leather interior",
+            "iDrive infotainment system",
+            "Bi-Xenon headlights",
+            "Front and rear parking sensors"
+          ],
+          "name": "BMW M5 (Standard)",
+          "priceNew": 61750,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "5.0L V10 Engine",
+            "7-speed SMG Drivelogic transmission",
+            "M Sport suspension",
+            "M differential",
+            "Full Merino leather interior",
+            "Professional Navigation system",
+            "Head-Up Display (HUD)",
+            "Logic7 Surround Sound System"
+          ],
+          "name": "BMW M5 (with Professional Nav & HUD)",
+          "priceNew": 65000,
+          "priceUsed": 23000
+        },
+        {
+          "features": [
+            "5.0L V10 Engine",
+            "7-speed SMG Drivelogic transmission",
+            "M Sport suspension",
+            "M differential",
+            "Extended Merino leather interior",
+            "Comfort Access",
+            "Heated front and rear seats",
+            "Sunroof"
+          ],
+          "name": "BMW M5 (with Extended Leather & Comfort Access)",
+          "priceNew": 66500,
+          "priceUsed": 26500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 22500,
+            "year": "2026"
+          },
+          {
+            "percentage": 98,
+            "value": 22000,
+            "year": "2027"
+          },
+          {
+            "percentage": 96,
+            "value": 21500,
+            "year": "2028"
+          },
+          {
+            "percentage": 95,
+            "value": 21300,
+            "year": "2029"
+          },
+          {
+            "percentage": 94,
+            "value": 21000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The E60 M5 has already passed its steepest depreciation phase. It's now considered a modern classic, and well-maintained examples are likely to hold their value very well, with potential for slight appreciation in the long term, especially for cars with documented preventative maintenance.",
+        "totalValueLostPercent": 65
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 21995,
+          "source": "AutoTrader",
+          "title": "2008 BMW M5 5.0 V10 SMG 4dr Saloon, Full Service History",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 75000,
+          "price": 18950,
+          "source": "Motors.co.uk Dealer",
+          "title": "2009 BMW M5 5.0 V10 SMG, Rod Bearings Done, Great Condition",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 59000,
+          "price": 24990,
+          "source": "Independent Dealer",
+          "title": "2008 BMW M5 5.0 V10 SMG, Low Mileage, Extensive History",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

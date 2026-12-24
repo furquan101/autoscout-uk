@@ -1,0 +1,164 @@
+{
+  "carName": "Honda NSX",
+  "slug": "honda-nsx-nc1",
+  "generationContext": "2nd Generation (NC1) (2016\u20132022)",
+  "generatedAt": "2026-03-25T16:36:27.880Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda NSX",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "573 hp",
+        "mpg": "26 mpg (combined)",
+        "reliabilityScore": "Good for a supercar, but complex hybrid system requires specialist care.",
+        "safetyRating": "Not rated by Euro NCAP (supercar, low volume)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi R8 V10",
+          "Porsche 911 Turbo (991.2)",
+          "McLaren 570S"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Battery degradation (minor, but watch for it on older models)",
+          "Software glitches (early models, often fixed by updates)",
+          "High cost of consumables (tyres, brakes, especially carbon ceramics)",
+          "Complex hybrid system requires specialist servicing",
+          "Potential for minor electrical gremlins"
+        ],
+        "idealMileage": "10,000\n\n\u201325,000 miles",
+        "idealTrim": "Standard",
+        "maxOwners": 2,
+        "modelReasoning": "The Honda NSX (2nd Gen, NC1) is a truly unique supercar. It blends incredible performance from its twin-turbo V6 and three electric motors with Honda's renowned engineering. It's an all-wheel-drive hybrid that offers a surprisingly refined daily driving experience for a car of its calibre, yet can transform into a track weapon. It's a solid choice if you want something that stands out from the usual European supercar crowd, offering a blend of cutting-edge tech and relative reliability for its class.",
+        "priceAnalysis": "For a 2018 model with around 15,000-20,000 miles, you should aim to pay between \u00a395,000 and \u00a3105,000. Prices vary significantly based on mileage, condition, and optional extras like carbon ceramic brakes or the Technology Package. While new, these cars were well over \u00a3130,000, so the initial depreciation hit has been absorbed, making it a more accessible supercar purchase now.",
+        "runningCosts": "Running an NSX isn't cheap! Fuel costs will be around 26.2 pence per mile based on 26 MPG and current petrol prices of \u00a31.50/litre. Vehicle Excise Duty (VED) for a 2018 model will be \u00a3190 per year, as it's now past its initial 5-year premium rate period. Insurance will be very high, easily \u00a32,000-\u00a35,000+ annually depending on your personal circumstances and no-claims bonus. Factor in specialist servicing, which can be costly, and expensive consumables like tyres and brakes.",
+        "targetPrice": 98000,
+        "trimReasoning": "The 'Standard' model of the NSX already comes incredibly well-equipped with all the core performance and luxury features you'd expect. While options like carbon ceramic brakes are fantastic for track use, they add significant cost both upfront and for replacement parts. The Technology Package adds nice-to-haves like an upgraded audio system and navigation, but doesn't fundamentally change the car's character or value proposition significantly enough to be considered 'best value' over the standard car."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.5L Twin-Turbo V6 Hybrid Engine",
+            "9-Speed Dual-Clutch Transmission",
+            "Sport Hybrid SH-AWD",
+            "Active Damper System",
+            "LED Headlights",
+            "Leather/Alcantara Interior",
+            "Heated Seats",
+            "Dual-Zone Climate Control",
+            "7-inch Touchscreen Display",
+            "Apple CarPlay/Android Auto"
+          ],
+          "name": "Standard",
+          "priceNew": 130000,
+          "priceUsed": 98000
+        },
+        {
+          "features": [
+            "All Standard Features",
+            "ELS Studio Premium Audio System",
+            "Navigation System",
+            "Front and Rear Parking Sensors",
+            "SiriusXM Satellite Radio"
+          ],
+          "name": "Standard with Technology Package",
+          "priceNew": 135000,
+          "priceUsed": 102000
+        },
+        {
+          "features": [
+            "All Standard Features",
+            "Carbon Ceramic Brake Rotors",
+            "Silver Brake Calipers"
+          ],
+          "name": "Standard with Carbon Ceramic Brakes",
+          "priceNew": 145000,
+          "priceUsed": 110000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 6000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 98000,
+            "year": "2026"
+          },
+          {
+            "percentage": 8.16,
+            "value": 90000,
+            "year": "2027"
+          },
+          {
+            "percentage": 7.78,
+            "value": 83000,
+            "year": "2028"
+          },
+          {
+            "percentage": 6.02,
+            "value": 78000,
+            "year": "2029"
+          },
+          {
+            "percentage": 5.13,
+            "value": 74000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The NSX has already taken its biggest depreciation hit from new, making a 2018 model a sweet spot. While it will continue to depreciate, the rate slows down significantly. You're getting a relatively modern supercar with advanced hybrid tech at a much more palatable price than new, and its rarity might help it hold value better than some mass-produced performance cars in the long run.",
+        "totalValueLostPercent": 24.49
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 18500,
+          "price": 99995,
+          "source": "AutoTrader",
+          "title": "2018 Honda NSX 3.5 V6 Auto 4WD Euro 6 (s/s) 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 22000,
+          "price": 96500,
+          "source": "Motors.co.uk",
+          "title": "2018 Honda NSX 3.5 V6 Hybrid SH-AWD",
+          "url": "https://www.motors.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 15000,
+          "price": 103000,
+          "source": "Independent Dealer",
+          "title": "2019 Honda NSX 3.5 V6 Auto with Technology Pack",
+          "url": "https://www.independentdealer.co.uk/car-details/201901011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

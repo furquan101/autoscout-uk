@@ -1,0 +1,159 @@
+{
+  "carName": "Vauxhall Meriva",
+  "slug": "vauxhall-meriva-gen1",
+  "generationContext": "Meriva A (2003\u20132010)",
+  "generatedAt": "2026-03-25T18:27:52.606Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Meriva",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100-125 hp",
+        "mpg": "35-45 mpg",
+        "reliabilityScore": "Average (for its age)",
+        "safetyRating": "4 Stars (Euro NCAP 2003)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fusion",
+          "Renault Modus",
+          "Honda Jazz"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Power steering pump failure (very common, listen for whining or heavy steering)",
+          "Manual gearbox bearing issues (M32 gearbox, listen for whining in 1st, 2nd, 5th, 6th gears)",
+          "Electrical gremlins (check all electric windows, central locking, and dashboard warning lights)",
+          "EGR valve clogging (more common on diesel models, can cause rough running or loss of power)",
+          "Rust on wheel arches, sills, and tailgate (check thoroughly, especially around seams)"
+        ],
+        "idealMileage": "70,000\u201385,000 miles",
+        "idealTrim": "Design",
+        "maxOwners": 3,
+        "modelReasoning": "The Vauxhall Meriva A (2003-2010) is a super practical and affordable small MPV, perfect if you need a bit more space than a regular hatchback but don't want a huge car. It's got those clever 'FlexSpace' rear seats that slide and fold in loads of ways, making it really versatile for families or carrying bulky stuff. It's cheap to buy now, and parts are generally easy to find and not too expensive. However, it is an older car, so don't expect modern refinements or cutting-edge tech. It's a solid, no-frills workhorse. We're looking at the post-facelift models (2006 onwards) as they often had some minor improvements and look a bit fresher.",
+        "priceAnalysis": "For a 2007-2008 Meriva A in decent condition, you're looking at a sweet spot between \u00a31,800 and \u00a32,500. Prices have largely bottomed out for these older models, so you're buying at the lowest point of its depreciation curve. Be wary of anything significantly cheaper unless you're prepared for immediate repairs, and don't pay much more unless it's an exceptionally low mileage, pristine example with full service history.",
+        "runningCosts": "Running costs for a petrol Meriva are generally low. Fuel will be around 15-18 pence per mile (based on 40mpg and \u00a31.50/litre petrol). Road tax for a 2007 1.6 petrol model would be around \u00a3200-\u00a3240 per year, depending on CO2 emissions. Insurance is typically in a low group, making it affordable for most drivers. Maintenance costs can be a bit higher if you encounter common issues like the power steering pump or gearbox, so factor in a contingency fund.",
+        "targetPrice": 2200,
+        "trimReasoning": "The 'Design' trim is the one to go for. It usually comes with a few nice-to-haves like alloy wheels, air conditioning, electric windows all round, and sometimes front fog lights. These extras make it a bit more comfortable and pleasant to live with without adding much to the price on the used market. The 'Club' is also a good mid-range option, but 'Design' often offers the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Electric front windows",
+            "Remote central locking",
+            "Steel wheels"
+          ],
+          "name": "Life",
+          "priceNew": 11995,
+          "priceUsed": 1700
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric rear windows",
+            "Body-coloured door mirrors",
+            "Front fog lights"
+          ],
+          "name": "Club",
+          "priceNew": 13495,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "Electric front and rear windows",
+            "CD player with MP3 compatibility",
+            "Leather steering wheel"
+          ],
+          "name": "Design",
+          "priceNew": 14795,
+          "priceUsed": 2300
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 1900,
+            "year": "2027"
+          },
+          {
+            "percentage": 73,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 59,
+            "value": 1300,
+            "year": "2029"
+          },
+          {
+            "percentage": 45,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Meriva A well past its main depreciation curve. It's already at a very low price point, meaning future value loss in absolute terms will be minimal. While the percentage loss might still look significant over several years, you're unlikely to lose much actual cash. It's a great car to buy if you plan to run it into the ground, as its resale value won't drop much further.",
+        "totalValueLostPercent": 54.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 82000,
+          "price": 2150,
+          "source": "AutoTrader",
+          "title": "2007 Vauxhall Meriva 1.6i 16V Design 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 2395,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 Vauxhall Meriva 1.4i 16V Club 5dr",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 95000,
+          "price": 1899,
+          "source": "Independent Dealer",
+          "title": "2006 Vauxhall Meriva 1.6i 16V Life 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen ID.3",
+  "slug": "volkswagen-id3",
+  "generatedAt": "2026-03-24T15:55:55.818Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen ID.3",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201 hp",
+        "mpg": "3.6 mi/kWh",
+        "reliabilityScore": "Good, especially post-software updates",
+        "safetyRating": "5-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG4",
+          "Cupra Born",
+          "Nissan Leaf (59kWh/62kWh)"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Early models (pre-2021) had software glitches, ensure updates have been applied",
+          "Some owners report minor interior trim rattles",
+          "Infotainment system can be slow or buggy at times (improved with updates)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Pro",
+        "maxOwners": 2,
+        "modelReasoning": "The VW ID.3 is a solid choice if you're looking for a practical, well-built electric hatchback. It offers a good balance of range, comfort, and a familiar driving experience, making the switch to EV easy. Early models had some software quirks, but these have largely been ironed out with updates. The liquid-cooled battery is a big plus for longevity and consistent performance, with expected degradation around 1.8% per year, meaning a 2021 model should still have around 91% State of Health (SoH) by 2026, or about 52.78kWh usable capacity.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making the ID.3 a much more affordable option than it was a year or two ago. A 2021 ID.3 Pro with around 30-50k miles is currently sitting around \u00a315,000. This reflects the broader market softening, particularly after Tesla's price cuts, offering great value for buyers. You're getting a lot of car for your money, especially considering its original new price.",
+        "runningCosts": "Electric cars are generally cheap to run, and the ID.3 is no exception. With a real-world efficiency of about 3.6 mi/kWh, at home with a standard electricity rate (around 24.5p/kWh), you're looking at about 6.9p per mile, which works out to roughly \u00a3686 a year if you drive 10,000 miles. If you can get on a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops significantly to about 2.5p per mile, or just \u00a3252 a year for 10,000 miles \u2013 a saving of over \u00a3400! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be comparable to other family hatchbacks.",
+        "targetPrice": 15000,
+        "trimReasoning": "The 'Pro' trim (with the 58kWh usable battery) hits the sweet spot for most buyers. It offers a very usable real-world range of around 200-220 miles (from its 266 miles WLTP), which is plenty for daily commutes and most longer journeys, without the higher cost of the larger 'Pro S' battery. You get a good level of standard equipment, including decent infotainment and driver assistance features, making it comfortable and convenient without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "45kWh usable battery",
+            "150 hp",
+            "Basic infotainment system",
+            "Cloth seats",
+            "Standard alloy wheels"
+          ],
+          "name": "Pure Performance",
+          "priceNew": 30000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "58kWh usable battery",
+            "201 hp",
+            "Discover Pro infotainment with navigation",
+            "Adaptive Cruise Control",
+            "Heated seats (often optional)",
+            "Larger alloy wheels"
+          ],
+          "name": "Pro",
+          "priceNew": 35000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "77kWh usable battery",
+            "201 hp",
+            "Longer range (up to 330 miles WLTP)",
+            "Premium sound system (often optional)",
+            "Panoramic sunroof (often optional)",
+            "Advanced driver assistance features"
+          ],
+          "name": "Pro S",
+          "priceNew": 40000,
+          "priceUsed": 18000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1263.52,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 13200,
+            "year": "2027"
+          },
+          {
+            "percentage": 79.2,
+            "value": 11880,
+            "year": "2028"
+          },
+          {
+            "percentage": 72.07,
+            "value": 10811,
+            "year": "2029"
+          },
+          {
+            "percentage": 66.31,
+            "value": 9946,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a used ID.3, especially a 2021 model in 2026, means you're letting the first owner take the biggest hit of depreciation. EVs, particularly early models, have seen significant value drops, but this means they're now reaching a more stable point. You're getting a relatively new car with modern tech at a much more accessible price, and the depreciation curve should be less steep for you moving forward compared to buying new.",
+        "totalValueLostPercent": 33.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 14750,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen ID.3 Pro 58kWh Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 15200,
+          "source": "Motors.co.uk",
+          "title": "VW ID.3 58kWh Pro Hatchback 5dr Electric Auto",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 14500,
+          "source": "Independent Dealer",
+          "title": "2021 Volkswagen ID.3 Pro 58kWh 204PS",
+          "url": "https://www.cardealer.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

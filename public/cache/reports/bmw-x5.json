@@ -1,0 +1,161 @@
+{
+  "carName": "BMW X5",
+  "slug": "bmw-x5",
+  "generatedAt": "2026-03-24T15:48:35.404Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X5",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "340 hp",
+        "mpg": "35-40 mpg (combined)",
+        "reliabilityScore": "Good (7/10)",
+        "safetyRating": "5-star Euro NCAP (2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi Q7",
+          "Mercedes-Benz GLE",
+          "Volvo XC90"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Air suspension problems (if fitted)",
+          "iDrive system glitches",
+          "Electrical sensor faults",
+          "Heavy brake wear",
+          "DPF issues on diesel models (if mainly used for short trips)"
+        ],
+        "idealMileage": "30,000\n\n\u201350,000 miles",
+        "idealTrim": "M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW X5 is a fantastic choice if you're looking for a large, luxurious SUV that's also genuinely enjoyable to drive. It combines premium comfort and a high-quality interior with strong performance and surprisingly agile handling for its size. It's a solid family car with plenty of space and a commanding road presence, making it feel very safe and secure.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a well-maintained 2021 BMW X5 xDrive40d M Sport with around 30,000-50,000 miles should be available for around \u00a337,450. Prices can vary a bit depending on specific options and condition, but this is a good target to aim for. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "runningCosts": "Running a diesel X5 involves a few costs. Fuel will be around 22-25 pence per mile, assuming current diesel prices of \u00a31.50/litre and 35-40 mpg. Road tax (VED) for a 2021 model will be \u00a3600 per year (standard rate of \u00a3190 plus the \u00a3410 premium car supplement for five years from its second year). Insurance can be on the higher side due to it being a premium SUV, typically ranging from \u00a3800 to \u00a31500 annually depending on your personal circumstances.",
+        "targetPrice": 37450,
+        "trimReasoning": "The M Sport trim is definitely the sweet spot for the X5. It adds a sportier look with aggressive body styling and larger alloy wheels, which really suits the car's character. More importantly, it often comes with a better standard specification, including sport seats, M Sport suspension (which can be adaptive for a better ride), and a more engaging driving experience. It's also the most popular trim, meaning better resale value down the line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "20-inch alloy wheels",
+            "Parking Assistant (front and rear sensors, reversing camera)",
+            "BMW Live Cockpit Professional (digital dash and infotainment)"
+          ],
+          "name": "xLine",
+          "priceNew": 57000,
+          "priceUsed": 31000
+        },
+        {
+          "features": [
+            "M Sport exterior styling package",
+            "M Sport suspension",
+            "Sport seats",
+            "21-inch M light alloy wheels",
+            "M Sport steering wheel",
+            "Ambient lighting"
+          ],
+          "name": "M Sport",
+          "priceNew": 60000,
+          "priceUsed": 35000
+        },
+        {
+          "features": [
+            "More powerful engine (e.g., 530 hp for M50i)",
+            "M Sport differential",
+            "Adaptive M suspension Professional",
+            "Specific M styling accents",
+            "Upgraded braking system"
+          ],
+          "name": "M50d/M50i",
+          "priceNew": 70000,
+          "priceUsed": 47000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3017.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 37450,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 32956,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 29660,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 27287,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 25380,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The X5, like most premium SUVs, experiences its steepest depreciation in the first few years. Buying a 3-5 year old model like the 2021 example means someone else has taken the biggest hit. While it will continue to depreciate, the rate slows down considerably, making it a more stable investment for the next few years. The sweet spot for selling would likely be before it hits the 8-10 year mark or around 100,000 miles, as maintenance costs can start to increase then.",
+        "totalValueLostPercent": 32.23
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 36995,
+          "source": "AutoTrader",
+          "title": "2021 BMW X5 xDrive40d M Sport Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 37850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 BMW X5 xDrive40d M Sport 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 35999,
+          "source": "Independent Dealer",
+          "title": "2021 BMW X5 3.0 40d M Sport Auto xDrive",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

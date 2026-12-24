@@ -1,0 +1,163 @@
+{
+  "carName": "Opel Corsa",
+  "slug": "opel-corsa",
+  "generatedAt": "2026-03-24T18:21:19.339Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Corsa",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-100hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "4 Stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Peugeot 208",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment glitches (minor software bugs)",
+          "Occasional reports of suspension noise",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SRi Nav",
+        "maxOwners": 2,
+        "modelReasoning": "The Vauxhall Corsa is a fantastic choice for a used car in the UK, especially if you're looking for something reliable, affordable to run, and easy to drive. It's consistently one of the best-selling cars here for a reason! It's compact enough for city driving and parking, but comfortable enough for longer journeys. Parts are readily available and servicing is straightforward, which helps keep running costs down. It's a solid all-rounder.",
+        "priceAnalysis": "Based on current market data (Feb 2026), a 2021 Vauxhall Corsa 1.2L petrol in a mid-range trim like SRi Nav with around 30,000-50,000 miles should be around \u00a39,500-\u00a310,500. This is a great price point for a relatively modern supermini that still has plenty of life left, offering excellent value compared to its new price.",
+        "runningCosts": "Running a 2021 Vauxhall Corsa 1.2L petrol is generally very affordable. Fuel costs will be around 14-16 pence per mile, assuming petrol at \u00a31.45/litre and 45-50 MPG. Road tax (VED) for models registered after April 2017 is \u00a3190 per year. Insurance will vary based on your age, location, and driving history, but Corsas are generally in lower insurance groups, making them cheaper to insure than many alternatives.",
+        "targetPrice": 10000,
+        "trimReasoning": "The SRi Nav trim is our top pick because it strikes a perfect balance between features and cost. You get a sportier look with alloy wheels and a rear spoiler, plus essential tech like a touchscreen infotainment system with sat-nav, Apple CarPlay/Android Auto, and often rear parking sensors. It feels a bit more special than the entry-level SE without pushing the price up too much like the Ultimate or Elite trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "DAB radio",
+            "Cruise control",
+            "LED headlights",
+            "16-inch alloy wheels"
+          ],
+          "name": "SE",
+          "priceNew": 17000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "Sporty styling",
+            "17-inch alloy wheels",
+            "Sports seats",
+            "Rear parking sensors",
+            "Sat-nav",
+            "LED front fog lights",
+            "Dark-tinted rear windows"
+          ],
+          "name": "SRi Nav",
+          "priceNew": 19000,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "Leather-effect upholstery",
+            "Heated front seats and steering wheel",
+            "Keyless entry and start",
+            "Matrix LED headlights",
+            "Advanced park assist",
+            "Blind spot alert",
+            "10-inch touchscreen with sat-nav"
+          ],
+          "name": "Ultimate Nav",
+          "priceNew": 22000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 10000,
+            "year": "2026"
+          },
+          {
+            "percentage": 15,
+            "value": 8500,
+            "year": "2027"
+          },
+          {
+            "percentage": 17.6,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 17.1,
+            "value": 5800,
+            "year": "2029"
+          },
+          {
+            "percentage": 17.2,
+            "value": 4800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The sweet spot for buying a used Vauxhall Corsa is typically when it's around 3-4 years old, as the initial steep depreciation has already occurred. This means a 2021 model bought in 2026 offers excellent value. Selling it after another 3-4 years (around 2029-2030) will still yield a decent return, as small, economical cars tend to hold their value relatively well in the long term compared to larger, more expensive vehicles.",
+        "totalValueLostPercent": 52
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 9895,
+          "source": "AutoTrader",
+          "title": "2021 Vauxhall Corsa 1.2 SRi Nav 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 9450,
+          "source": "Motors.co.uk Dealer",
+          "title": "Vauxhall Corsa 1.2 SRi Nav (s/s) 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 10200,
+          "source": "Independent Dealer",
+          "title": "2021 Vauxhall Corsa 1.2 SRi Nav Premium 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

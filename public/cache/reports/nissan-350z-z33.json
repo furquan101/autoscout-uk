@@ -1,0 +1,167 @@
+{
+  "carName": "Nissan 350Z",
+  "slug": "nissan-350z-z33",
+  "generationContext": "Z33 (2002\u20132009)",
+  "generatedAt": "2026-03-25T17:26:02.749Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan 350Z",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "300 hp",
+        "mpg": "23 MPG (combined)",
+        "reliabilityScore": "Good, but check for known engine and gearbox issues",
+        "safetyRating": "Not rated by Euro NCAP, but comes with standard airbags and ABS"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda RX-8",
+          "BMW Z4 (E85)",
+          "Porsche Boxster (986/987)"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "Oil consumption (especially on the 300hp 'RevUp' engine)",
+          "Concentric Slave Cylinder (CSC) failure on manual gearboxes",
+          "Rust on rear arches, sills, and subframe",
+          "Worn suspension bushes",
+          "Window motor issues"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "GT Coupe",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan 350Z is a fantastic choice if you're looking for a proper rear-wheel-drive sports car without breaking the bank. It's got a powerful, characterful 3.5-litre V6 engine, sharp handling, and looks that still turn heads. It's a robust car overall, and with a strong enthusiast following, parts and knowledge are readily available. It's becoming a modern classic, so good examples hold their value well.",
+        "priceAnalysis": "Prices for the 350Z have largely stabilised, and for well-maintained examples, they might even start to appreciate slightly. A 2006 GT Coupe in good condition with reasonable mileage should sit comfortably in the \u00a38,000-\u00a311,000 range. Be wary of very cheap examples, as they often hide significant issues or have been poorly modified. Factor in a budget for potential maintenance, especially for the known issues.",
+        "runningCosts": "Running a 350Z isn't cheap, but it's manageable for a performance car. Fuel costs will be significant, expect around 23 MPG, which at current petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon) works out to about 30p per mile. Road tax (VED) for a 2006 model is based on CO2 emissions, so expect around \u00a3395-\u00a3415 per year. Insurance will vary greatly depending on your age, location, and driving history, but expect it to be in a higher group. Servicing costs are reasonable for a Nissan, but specialist parts can be pricier.",
+        "targetPrice": 9500,
+        "trimReasoning": "The GT Coupe trim is the one to go for. It usually comes with desirable upgrades like Brembo brakes for better stopping power, Rays lightweight alloy wheels, and heated leather seats, which make it a much more enjoyable and capable car. The Coupe also offers a stiffer chassis than the Roadster, making it slightly better for spirited driving, and avoids the potential roof mechanism issues of the convertible."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "300hp V6 engine",
+            "6-speed manual gearbox",
+            "Brembo brakes",
+            "Rays lightweight 18-inch alloy wheels",
+            "Heated leather seats",
+            "Bose sound system",
+            "Climate control"
+          ],
+          "name": "GT Coupe",
+          "priceNew": 27000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "300hp V6 engine",
+            "6-speed manual gearbox",
+            "18-inch alloy wheels",
+            "Cloth seats",
+            "Climate control",
+            "CD player"
+          ],
+          "name": "Standard Coupe",
+          "priceNew": 25000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "300hp V6 engine",
+            "6-speed manual gearbox",
+            "Electric folding roof",
+            "Brembo brakes",
+            "Rays lightweight 18-inch alloy wheels",
+            "Heated leather seats",
+            "Bose sound system",
+            "Climate control"
+          ],
+          "name": "GT Roadster",
+          "priceNew": 29000,
+          "priceUsed": 8800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 97.9,
+            "value": 9300,
+            "year": "2027"
+          },
+          {
+            "percentage": 95.8,
+            "value": 9100,
+            "year": "2028"
+          },
+          {
+            "percentage": 93.7,
+            "value": 8900,
+            "year": "2029"
+          },
+          {
+            "percentage": 91.6,
+            "value": 8700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 350Z has largely passed its steepest depreciation curve. You're buying it at a point where its value is relatively stable, and well-maintained examples, especially GT models, are becoming sought after by enthusiasts. While a slight depreciation is projected, it's minimal compared to newer cars, and could even see appreciation if kept in pristine condition.",
+        "totalValueLostPercent": 8.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 9250,
+          "source": "AutoTrader",
+          "title": "2006 Nissan 350Z 3.5 V6 GT Coupe 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 10500,
+          "source": "Motors.co.uk",
+          "title": "Nissan 350Z 3.5 V6 GT Coupe Manual, Low Miles, FSH",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 8500,
+          "source": "Independent Dealer",
+          "title": "2006 Nissan 350Z 3.5 V6 Coupe, Recent Service",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "carName": "Nissan Note",
+  "slug": "nissan-note",
+  "generatedAt": "2026-03-24T17:14:08.309Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Note",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "114 hp",
+        "mpg": "65-70 MPG",
+        "reliabilityScore": "Good",
+        "safetyRating": "Not rated by Euro NCAP (E13 generation); previous E12 generation received 4 stars in 2013."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Jazz Hybrid",
+          "Toyota Yaris Hybrid",
+          "Suzuki Swift Hybrid"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment system may be in Japanese on grey imports (can often be changed or upgraded)",
+          "12V battery health (common for hybrids, ensure it's been maintained)",
+          "Suspension components (bushes, shock absorbers) on older models, though less common on newer e-Power"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Acenta",
+        "maxOwners": 2,
+        "modelReasoning": "The Nissan Note e-Power is a fantastic choice if you're looking for a super economical and practical small family car. It drives like an EV thanks to its unique hybrid system (the petrol engine only generates electricity, the electric motor drives the wheels), giving you smooth, quiet acceleration and excellent fuel efficiency. It's surprisingly spacious for its size, making it a comfortable ride for passengers and practical for everyday errands. Plus, Nissan generally has a good reputation for reliability, so you should get a dependable car.",
+        "priceAnalysis": "Based on current UK market trends for February 2026, a 2022 Nissan Note Acenta e-Power with around 30,000-50,000 miles typically sells for around \u00a315,500. Prices can vary a bit depending on exact mileage, condition, and specific features, but this is a solid target price to aim for.",
+        "runningCosts": "Running costs for the e-Power are a real strong point. You can expect to achieve 65-70 MPG, which at current petrol prices (around \u00a31.50/litre) works out to roughly 10.5 pence per mile. Road tax (VED) for a 2022 hybrid will be the standard rate, currently \u00a3190 per year from April 2026. Insurance groups are generally low for the Note, so premiums should be quite reasonable, but always get a quote for yourself.",
+        "targetPrice": 15500,
+        "trimReasoning": "The Acenta trim hits the sweet spot for value. It comes with a good range of features like climate control, alloy wheels, and a decent infotainment system, without pushing the price up too much for features you might not really need. It offers a great balance of comfort, tech, and affordability, making it the best bang for your buck in the e-Power range."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "DAB radio",
+            "Electric front windows",
+            "Steel wheels"
+          ],
+          "name": "Visia e-Power",
+          "priceNew": 18500,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "15-inch alloy wheels",
+            "Cruise control",
+            "Rear parking sensors",
+            "7-inch touchscreen infotainment"
+          ],
+          "name": "Acenta e-Power",
+          "priceNew": 20500,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "NissanConnect navigation",
+            "Intelligent Around View Monitor (360 camera)",
+            "Part-leather upholstery",
+            "LED headlights"
+          ],
+          "name": "Tekna e-Power",
+          "priceNew": 23000,
+          "priceUsed": 17000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1249.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 13640,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 12276,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 11293,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 10502,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Nissan Note e-Power in 2026 means you're letting the initial steep depreciation hit the first owner. While it will continue to lose value, the rate slows down significantly after the first few years. This sweet spot allows you to get a relatively modern, efficient car at a much more affordable price, with a more predictable depreciation curve going forward.",
+        "totalValueLostPercent": 32.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 15250,
+          "source": "AutoTrader",
+          "title": "2022 Nissan Note 1.2 Acenta e-Power Hatchback 5dr Hybrid Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022-nissan-note-acenta-epower-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 15995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Nissan Note 1.2 Tekna e-Power Hybrid Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2022-nissan-note-tekna-epower-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 14500,
+          "source": "Independent Dealer",
+          "title": "2022 Nissan Note 1.2 Visia e-Power Hatchback Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2022-nissan-note-visia-epower-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

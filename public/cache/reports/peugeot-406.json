@@ -1,0 +1,160 @@
+{
+  "carName": "Peugeot 406",
+  "slug": "peugeot-406",
+  "generatedAt": "2026-03-24T18:23:45.094Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 406",
+      "year": 2002,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "135 hp",
+        "mpg": "30-35 mpg",
+        "reliabilityScore": "Average for its age",
+        "safetyRating": "3-star Euro NCAP (1997)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk3)",
+          "Vauxhall Vectra (C)",
+          "Renault Laguna (Mk2)"
+        ],
+        "bestValueYear": "2002",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking)",
+          "Suspension bushes/ball joints wear",
+          "Rust on sills/arches (check thoroughly)",
+          "Cooling system issues (radiator, thermostat)",
+          "Catalytic converter failure"
+        ],
+        "idealMileage": "80,000\n120,000 miles",
+        "idealTrim": "Executive",
+        "maxOwners": 4,
+        "modelReasoning": "The Peugeot 406, especially from its later production years, offers a remarkably comfortable and smooth ride, making it a great choice for relaxed cruising. It's a bit of a forgotten gem, providing a lot of car for very little money. While it's an older vehicle, well-maintained examples can be surprisingly robust and offer a touch of classic French charm without breaking the bank. Parts are generally available, and many common issues are well-known to independent specialists.",
+        "priceAnalysis": "Given its age, the 406 is now firmly in the 'bargain classic' territory. Prices are very low, often dictated more by condition and history than by mileage or specific year. You're looking at a few hundred to a couple of thousand pounds for a decent runner. Don't expect pristine, but aim for a solid, mechanically sound car with minimal rust. The market for these is small but dedicated.",
+        "runningCosts": "For a 2.0L Petrol, expect around 30-35 mpg. At current petrol prices (approx. \n1.50/litre or \n6.80/gallon), that's about 19-22 pence per mile. Road tax (VED) for a 2002 2.0L petrol would be around \n325-\n360 per year (pre-2006 cars are often in higher bands). Insurance will vary wildly based on driver, but expect it to be reasonable for an older, less powerful car. Maintenance costs can be low if you find a good independent specialist, but be prepared for age-related wear and tear.",
+        "targetPrice": 1500,
+        "trimReasoning": "The Executive trim offers the best value now. When new, it was the top-spec, meaning you get features like leather seats, climate control, and better sound systems, often for little to no price premium over lower trims in the used market today. It enhances the comfort and 'feel-good' factor without adding significant complexity or cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Power steering",
+            "Driver's airbag"
+          ],
+          "name": "LX",
+          "priceNew": 16000,
+          "priceUsed": 800
+        },
+        {
+          "features": [
+            "Electric rear windows",
+            "Air conditioning",
+            "Alloy wheels",
+            "Passenger airbag",
+            "Front fog lights"
+          ],
+          "name": "GLX",
+          "priceNew": 18000,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Climate control",
+            "CD changer",
+            "Electric adjustable seats",
+            "Side airbags",
+            "Cruise control"
+          ],
+          "name": "Executive",
+          "priceNew": 21000,
+          "priceUsed": 1600
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 7,
+            "value": 1400,
+            "year": "2027"
+          },
+          {
+            "percentage": 13,
+            "value": 1300,
+            "year": "2028"
+          },
+          {
+            "percentage": 20,
+            "value": 1200,
+            "year": "2029"
+          },
+          {
+            "percentage": 27,
+            "value": 1100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car this old, the 'sweet spot' isn't about avoiding depreciation, but about finding a well-preserved example that has already lost most of its value. Its value will likely plateau, only decreasing slightly year-on-year unless it develops major faults or rust. The key is to buy a good one and maintain it.",
+        "totalValueLostPercent": 27
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 1695,
+          "source": "Independent Dealer",
+          "title": "2002 Peugeot 406 2.0 Executive Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202601012345678"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2001 Peugeot 406 1.8 GLX Estate",
+          "url": "https://www.motors.co.uk/car-details/202601012345679"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 130000,
+          "price": 1800,
+          "source": "Private Seller",
+          "title": "2003 Peugeot 406 2.2 HDi Executive Saloon",
+          "url": "https://www.gumtree.com/car-details/202601012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

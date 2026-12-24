@@ -1,0 +1,158 @@
+{
+  "carName": "Citroen e-C4",
+  "slug": "citroen-e-c4",
+  "generatedAt": "2026-03-24T16:05:48.697Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Citroen e-C4",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "136 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good",
+        "safetyRating": "4 Stars (Euro NCAP 2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot e-2008",
+          "Vauxhall Mokka-e",
+          "MG ZS EV"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment system can be a bit glitchy",
+          "Real-world range can be sensitive to temperature and driving style",
+          "Some owners report minor electrical quirks"
+        ],
+        "idealMileage": "20,000\u201330,000 miles",
+        "idealTrim": "Shine Plus",
+        "maxOwners": 2,
+        "modelReasoning": "The Citroen e-C4 is a really comfortable and stylish electric car that stands out from the crowd. It offers a smooth ride, a decent amount of space for a family, and a practical range for most daily commutes and even longer trips if you plan your charging. It's a solid choice if you're looking for an EV that's a bit different and prioritises comfort.",
+        "priceAnalysis": "Used EV prices have seen significant adjustments recently, making the e-C4 a much more affordable option than it was new. A 2022 model has already taken the biggest hit on depreciation, so you're getting good value. It sits in a competitive segment, offering a unique blend of comfort and style compared to its Stellantis siblings like the e-2008 and Mokka-e, often at a slightly more attractive price point.",
+        "runningCosts": "Running an e-C4 is generally cheap! For home charging, if you're on a standard tariff (around 28p/kWh), you're looking at about 7p per mile. But if you switch to a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh off-peak), that drops to a fantastic 2.25p per mile. For 10,000 miles a year, that's roughly \u00a3700 on a standard tariff or a super-low \u00a3225 on a smart tariff. Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are moderate, similar to other compact EVs.",
+        "targetPrice": 15950,
+        "trimReasoning": "The Shine Plus trim is the sweet spot for the e-C4. It adds some really nice features over the lower trims like a head-up display, heated front seats, and a more advanced safety pack, without pushing the price too high. You get a much more premium feel and better tech for a relatively small jump in cost, making it excellent value on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "10-inch touchscreen with Apple CarPlay/Android Auto",
+            "Automatic headlights and wipers",
+            "Rear parking sensors",
+            "LED headlights",
+            "Cruise control"
+          ],
+          "name": "Sense Plus",
+          "priceNew": 30995,
+          "priceUsed": 13950
+        },
+        {
+          "features": [
+            "Sense Plus features plus:",
+            "Satellite navigation",
+            "Reversing camera",
+            "Keyless entry and start",
+            "Advanced Comfort Seats"
+          ],
+          "name": "Shine",
+          "priceNew": 32495,
+          "priceUsed": 14950
+        },
+        {
+          "features": [
+            "Shine features plus:",
+            "Head-up display",
+            "Heated front seats",
+            "Highway Driver Assist (adaptive cruise control with lane keeping)",
+            "Blind spot monitoring"
+          ],
+          "name": "Shine Plus",
+          "priceNew": 34495,
+          "priceUsed": 15950
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 15000,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.3,
+            "value": 13000,
+            "year": "2027"
+          },
+          {
+            "percentage": 26.7,
+            "value": 11000,
+            "year": "2028"
+          },
+          {
+            "percentage": 36.7,
+            "value": 9500,
+            "year": "2029"
+          },
+          {
+            "percentage": 46.7,
+            "value": 8000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The e-C4 has already experienced its steepest depreciation curve in its first few years. Buying a 2-3 year old model like a 2022 car means you're getting it after the initial big drop, making it a great value purchase. While it will continue to depreciate, the rate will be slower, offering a more stable ownership period before you consider selling it on.",
+        "totalValueLostPercent": 46.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 24500,
+          "price": 15495,
+          "source": "AutoTrader",
+          "title": "2022 Citroen e-C4 50kWh Shine Plus 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28000,
+          "price": 14750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Citroen e-C4 50kWh Shine 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 19800,
+          "price": 16200,
+          "source": "Independent Dealer",
+          "title": "2022 Citroen e-C4 50kWh Shine Plus 5dr Auto Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

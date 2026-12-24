@@ -1,0 +1,157 @@
+{
+  "carName": "Rover 25",
+  "slug": "rover-25-mk1",
+  "generationContext": "Mk1 (1999\u20132005)",
+  "generatedAt": "2026-03-25T20:23:15.179Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rover 25",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "84-107 bhp",
+        "mpg": "35-40 mpg",
+        "reliabilityScore": "Poor",
+        "safetyRating": "Low by modern standards (2-star Euro NCAP for 2001 model)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (Mk5)",
+          "Vauxhall Corsa (C)",
+          "Renault Clio (Mk2)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Head gasket failure (K-series engine is notorious for this)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Rust (especially around wheel arches, sills, and boot lid)",
+          "Coolant leaks",
+          "Power steering pump failures"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "Impression 1.4",
+        "maxOwners": 4,
+        "modelReasoning": "The Rover 25, specifically the Mk1 (1999-2005), is a car you'd consider if your budget is extremely tight and you need basic, no-frills transport. It's incredibly cheap to buy now, often costing less than a month's rent. While it's not known for its reliability, a well-maintained example can still serve a purpose for short journeys. The 2004 model is a good sweet spot as it's one of the later builds in the Mk1 generation, potentially benefiting from any minor production refinements before Rover's demise, while still being at the absolute bottom of its depreciation curve.",
+        "priceAnalysis": "These cars are now at the very bottom of the market. Prices are dictated almost entirely by condition, service history, and MOT status, rather than mileage or specific year within the Mk1 range. Expect to pay very little, but be prepared for potential repair costs. A good service history is paramount.",
+        "runningCosts": "Running costs are a mixed bag. Fuel economy for the 1.4L petrol is around 35-40 mpg, which at current petrol prices (approx. \u00a31.45/litre) works out to about 8.4 pence per mile. Road tax (VED) for a 2004 1.4L model will likely be around \u00a3200-\u00a3250 per year. Insurance can be surprisingly reasonable for experienced drivers due to its low value and modest performance, but could be higher for younger drivers. The biggest variable will be maintenance and repairs, particularly the infamous head gasket issue.",
+        "targetPrice": 1200,
+        "trimReasoning": "The 'Impression' trim offers a decent balance of basic features without adding unnecessary complexity or cost. You'll typically get electric front windows, central locking, and a CD player. The 1.4-litre engine is the most common and generally the most economical for everyday use, though it's the one most associated with the head gasket issues. Avoid the sportier 'GSi' or 'GTi' unless you're specifically looking for a project, as they often command slightly higher prices without significant reliability improvements for a car of this age."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver's airbag",
+            "Cassette player"
+          ],
+          "name": "Base",
+          "priceNew": 0,
+          "priceUsed": 500
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "CD player",
+            "Body-coloured bumpers"
+          ],
+          "name": "Impression",
+          "priceNew": 0,
+          "priceUsed": 900
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Sport seats",
+            "Electric mirrors"
+          ],
+          "name": "GSi",
+          "priceNew": 0,
+          "priceUsed": 1200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 1100,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 1000,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 900,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Rover 25 has already lost virtually all of its original value. You're buying it at its depreciation floor. Any further value loss will be minimal, and a well-maintained, low-mileage (for its age) example might even hold its value or slightly appreciate if it becomes a classic in the distant future. The sweet spot for buying is now, as it's as cheap as it's ever going to be.",
+        "totalValueLostPercent": 98
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 995,
+          "source": "AutoTrader",
+          "title": "2004 Rover 25 1.4 Impression 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 750,
+          "source": "Motors.co.uk",
+          "title": "2003 Rover 25 1.4 iE 3dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1250,
+          "source": "Independent Dealer",
+          "title": "2005 Rover 25 1.6 GSi 5dr (FSH)",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

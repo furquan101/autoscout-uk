@@ -1,0 +1,159 @@
+{
+  "carName": "Seat Toledo",
+  "slug": "seat-toledo",
+  "generatedAt": "2026-03-24T18:37:31.991Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Toledo",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp",
+        "mpg": "58 mpg",
+        "reliabilityScore": "Good (7/10)",
+        "safetyRating": "5 stars (Euro NCAP 2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Rapid",
+          "Dacia Logan",
+          "Volkswagen Jetta"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Check service history for timing chain maintenance on 1.2 TSI engines (earlier models were more prone, but good to be aware)",
+          "If automatic (DSG), listen for any jerky shifts or hesitation, especially at low speeds",
+          "Look for signs of water pump leaks (coolant stains)",
+          "Test all electricals, including infotainment and parking sensors, for any minor gremlins",
+          "Listen for suspension noises over bumps, indicating worn bushes or shock absorbers"
+        ],
+        "idealMileage": "45,000\u201360,000 miles",
+        "idealTrim": "SE Technology",
+        "maxOwners": 2,
+        "modelReasoning": "The Seat Toledo is a fantastic choice if you're looking for a no-nonsense, practical, and incredibly spacious car on a budget. It shares its underpinnings with the reliable Skoda Rapid and Volkswagen Jetta, meaning you get proven VW Group engineering without the premium price tag. It's known for being dependable and cheap to run, making it a smart buy for someone who needs space and economy.",
+        "priceAnalysis": "For a 2017 Seat Toledo SE Technology with around 50,000 miles, you should be aiming to pay in the region of \u00a36,750-\u00a37,750. Prices have stabilised for these older, budget-friendly models, offering great value. Don't be afraid to negotiate, especially if you find one that's been on the market for a little while.",
+        "runningCosts": "Running costs for the 1.2 TSI petrol engine are very reasonable. You can expect around 55-60 mpg, which at current petrol prices (around \u00a31.45/litre) works out to roughly 12p per mile. Road tax for a 2017 model will likely be around \u00a3150 per year, depending on the exact CO2 emissions. Insurance groups are generally low (around 10-15), making it affordable to insure for most drivers.",
+        "targetPrice": 7250,
+        "trimReasoning": "The 'SE Technology' trim is our top pick because it hits the sweet spot between value and features. It typically adds useful tech like satellite navigation, rear parking sensors, and a better infotainment system over the basic 'S' or 'SE' models, without pushing the price up too much. It makes daily driving much more comfortable and convenient, especially for longer journeys."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "Electric front windows",
+            "Remote central locking",
+            "DAB radio with Bluetooth"
+          ],
+          "name": "S",
+          "priceNew": 16000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "Electric rear windows",
+            "Front fog lights",
+            "Leather steering wheel"
+          ],
+          "name": "SE",
+          "priceNew": 17500,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Satellite navigation",
+            "Rear parking sensors",
+            "Climate control",
+            "Cruise control"
+          ],
+          "name": "SE Technology",
+          "priceNew": 19000,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7250,
+            "year": "2026"
+          },
+          {
+            "percentage": 80,
+            "value": 5800,
+            "year": "2027"
+          },
+          {
+            "percentage": 63,
+            "value": 4600,
+            "year": "2028"
+          },
+          {
+            "percentage": 49,
+            "value": 3600,
+            "year": "2029"
+          },
+          {
+            "percentage": 38,
+            "value": 2800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Seat Toledo has already taken its biggest depreciation hit, so buying a 2017 model now means you're getting it at a very attractive price point. While it will continue to lose value, the absolute monetary loss year-on-year will be much less significant than a newer, more expensive car. It's a great car to buy and run for several years without worrying about massive depreciation.",
+        "totalValueLostPercent": 62
+      },
+      "listings": [
+        {
+          "condition": "Very Good",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 7495,
+          "source": "AutoTrader",
+          "title": "2017 SEAT TOLEDO 1.2 TSI SE Technology 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 58000,
+          "price": 6990,
+          "source": "Motors.co.uk",
+          "title": "2017 SEAT TOLEDO 1.2 TSI SE 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 7650,
+          "source": "Independent Dealer",
+          "title": "2017 SEAT TOLEDO 1.2 TSI Style 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

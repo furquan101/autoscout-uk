@@ -1,0 +1,159 @@
+{
+  "carName": "Peugeot e-2008",
+  "slug": "peugeot-e-2008",
+  "generatedAt": "2026-03-24T17:17:09.782Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot e-2008",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "136 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Vauxhall Mokka-e",
+          "MG ZS EV",
+          "Hyundai Kona Electric"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Software glitches (infotainment)",
+          "12V battery failure (can strand the car)",
+          "Charging port issues (sometimes moisture ingress)",
+          "Minor trim rattles"
+        ],
+        "idealMileage": "20,000\n\n\u201330,000 miles",
+        "idealTrim": "Allure Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Peugeot e-2008 is a stylish and practical electric SUV that's a solid choice for a used EV. It offers a comfortable ride, a decent real-world range of around 150-180 miles, and a distinctive interior. It's a great option if you want an EV that doesn't scream 'electric car' and offers a more premium feel than some rivals. Running costs are super low, especially if you can charge at home.",
+        "priceAnalysis": "Used EV prices have seen significant adjustments recently, making cars like the e-2008 much more affordable. A 2021 model with average mileage is now past its steepest depreciation curve, offering good value. Expect to pay around \u00a316,000-\u00a317,000 for a well-maintained Allure Premium trim.",
+        "runningCosts": "Running an e-2008 is very cheap, especially if you charge at home. At a standard UK electricity rate (around 34p/kWh), you're looking at about 8-10p per mile. If you switch to a smart tariff like Octopus Go or Intelligent Octopus, you could pay as little as 7.5p/kWh overnight, bringing your cost down to 2-3p per mile. For 10,000 miles a year, that's roughly \u00a3800-\u00a31000 on a standard tariff or just \u00a3200-\u00a3300 on a smart tariff. Road tax is free until April 2025, then it's \u00a3195 per year. Insurance costs are generally comparable to petrol SUVs of a similar size, varying based on your personal circumstances.",
+        "targetPrice": 16500,
+        "trimReasoning": "The Allure Premium trim hits the sweet spot for value. It comes with a great balance of features like a 10-inch infotainment screen, sat-nav, rear parking sensors, and a reversing camera, without pushing the price up too much for features you might not need from the top-tier GT Line. It feels modern and well-equipped for daily driving."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "LED headlights"
+          ],
+          "name": "Active Premium",
+          "priceNew": 33000,
+          "priceUsed": 14750
+        },
+        {
+          "features": [
+            "10-inch touchscreen",
+            "Connected 3D Navigation",
+            "Reversing camera",
+            "Automatic climate control",
+            "LED front fog lights"
+          ],
+          "name": "Allure Premium",
+          "priceNew": 34500,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "Full LED headlights",
+            "GT Line styling (black roof, specific grille)",
+            "Front parking sensors",
+            "Blind spot monitoring",
+            "Ambient lighting"
+          ],
+          "name": "GT Line",
+          "priceNew": 36500,
+          "priceUsed": 18250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1875,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 16500,
+            "year": "2026"
+          },
+          {
+            "percentage": 15.15,
+            "value": 14000,
+            "year": "2027"
+          },
+          {
+            "percentage": 27.27,
+            "value": 12000,
+            "year": "2028"
+          },
+          {
+            "percentage": 36.36,
+            "value": 10500,
+            "year": "2029"
+          },
+          {
+            "percentage": 45.45,
+            "value": 9000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2021 e-2008 has already absorbed a significant portion of its initial depreciation, especially given the broader EV market adjustments. Buying now means you're getting it after the steepest drop, so your future depreciation should be more gradual and predictable, offering better long-term value retention.",
+        "totalValueLostPercent": 45.45
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28500,
+          "price": 16295,
+          "source": "AutoTrader",
+          "title": "2021 Peugeot e-2008 50kWh Allure Premium 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021/peugeot-e-2008/allure-premium/example"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 22000,
+          "price": 16750,
+          "source": "Motors.co.uk",
+          "title": "2021 Peugeot e-2008 50kWh Allure Premium 5dr Electric",
+          "url": "https://www.motors.co.uk/car-details/2021/peugeot-e-2008/allure-premium/example"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 31000,
+          "price": 15999,
+          "source": "Independent Dealer",
+          "title": "2021 Peugeot e-2008 50kWh Active Premium 5dr Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/peugeot-e-2008/active-premium/example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

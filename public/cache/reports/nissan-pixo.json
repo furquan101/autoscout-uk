@@ -1,0 +1,146 @@
+{
+  "carName": "Nissan Pixo",
+  "slug": "nissan-pixo",
+  "generatedAt": "2026-03-24T18:18:47.690Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Pixo",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "68 hp",
+        "mpg": "62.8 mpg (combined)",
+        "reliabilityScore": "Good for its class, generally robust",
+        "safetyRating": "4-star Euro NCAP (2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Picanto",
+          "Hyundai i10",
+          "Suzuki Alto"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Rear suspension bushes wear",
+          "Minor rust on sills/arches (check carefully)",
+          "Exhaust system corrosion",
+          "Occasional electrical gremlins (windows, central locking)",
+          "Clutch wear on higher mileage examples"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Acenta",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan Pixo is a fantastic little city car if you're on a tight budget and need something super cheap to run and easy to park. It's essentially a rebadged Suzuki Alto, so it benefits from Suzuki's reputation for simple, reliable mechanics. It's not going to win any races or turn heads, but it's honest, practical, and incredibly frugal on fuel, making it a solid choice for urban driving or as a second car.",
+        "priceAnalysis": "These cars are now at the very bottom of their depreciation curve, meaning you're buying into a segment where prices are unlikely to drop much further in absolute terms. You'll find plenty of examples under \u00a33,500, with well-maintained ones fetching a bit more. Prices are stable for this age and type of car, so you're getting a lot of car for very little money.",
+        "runningCosts": "Running costs are a major strong point for the Pixo. Fuel economy is excellent, typically around 60-65 mpg, which at current petrol prices (approx. \u00a31.45/litre or \u00a36.59/gallon) works out to about 10-11 pence per mile. Road tax (VED) for models registered before April 2017 is very low, often \u00a320 or \u00a330 per year due to low CO2 emissions. Insurance is in the lowest groups, making it very cheap for new drivers or those looking to save money. Servicing and parts are also generally inexpensive.",
+        "targetPrice": 2800,
+        "trimReasoning": "The Acenta trim is definitely the one to go for. It adds a few creature comforts like air conditioning, electric front windows, and remote central locking, which make a big difference to daily usability without significantly increasing the price. The entry-level Visia is very basic, and the Acenta offers much better value for money for the small price difference."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Power steering",
+            "Driver and passenger airbags"
+          ],
+          "name": "Visia",
+          "priceNew": 7000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "Front fog lights",
+            "Body-coloured bumpers"
+          ],
+          "name": "Acenta",
+          "priceNew": 8000,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2800,
+            "year": "2026"
+          },
+          {
+            "percentage": 95,
+            "value": 2650,
+            "year": "2027"
+          },
+          {
+            "percentage": 90,
+            "value": 2500,
+            "year": "2028"
+          },
+          {
+            "percentage": 85,
+            "value": 2350,
+            "year": "2029"
+          },
+          {
+            "percentage": 80,
+            "value": 2200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're already well past the steepest part of the depreciation curve with a Pixo. It's effectively in its 'sweet spot' for minimal further value loss. You're buying it for its utility and low running costs, not as an investment. Any further depreciation will be very slow in monetary terms.",
+        "totalValueLostPercent": 65
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 65000,
+          "price": 2995,
+          "source": "AutoTrader",
+          "title": "2012 Nissan Pixo 1.0 Acenta 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 78000,
+          "price": 2350,
+          "source": "Motors.co.uk",
+          "title": "2011 Nissan Pixo 1.0 Visia 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 55000,
+          "price": 2700,
+          "source": "Independent Dealer",
+          "title": "2010 Nissan Pixo 1.0 Acenta 5dr",
+          "url": "https://www.localdealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

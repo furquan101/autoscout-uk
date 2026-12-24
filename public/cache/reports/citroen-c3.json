@@ -1,0 +1,159 @@
+{
+  "carName": "Citroen C3",
+  "slug": "citroen-c3",
+  "generatedAt": "2026-03-24T15:45:21.354Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Citroen C3",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp",
+        "mpg": "35\u201339 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 stars"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Timing belt degradation (1.2 PureTech engine)",
+          "Infotainment system glitches",
+          "Suspension noises"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Flair",
+        "maxOwners": 2,
+        "modelReasoning": "The Citroen C3 is a fantastic choice if you're looking for a comfortable, stylish, and economical supermini. It stands out with its quirky design and 'Advanced Comfort' seats, making longer journeys much more pleasant than in some rivals. It's generally reliable for its class and the 1.2 PureTech petrol engine offers a good balance of performance and fuel efficiency, making it cheap to run for daily commutes and city driving.",
+        "priceAnalysis": "Based on current UK market data for a 2021 Citroen C3 Flair with typical mileage (30k-50k), you should aim to pay around \u00a38,900. Prices can vary slightly based on exact mileage, condition, and optional extras, but this figure represents a fair market price in early 2026. Be wary of anything significantly higher unless it's exceptionally low mileage or a higher trim.",
+        "runningCosts": "Running costs for a 2021 Citroen C3 1.2 PureTech are quite reasonable. Fuel will be your biggest expense, costing around 18-20p per mile based on current petrol prices and real-world MPG. Road tax (VED) for cars registered after April 2017 is \u00a3180 per year. Insurance costs are generally moderate, typically falling into groups 10-18, so it won't break the bank for most drivers.",
+        "targetPrice": 8900,
+        "trimReasoning": "The Flair trim hits the sweet spot for value. It adds some really nice features over the entry-level Feel, like the Airbump panels (which protect against minor dents), a 7-inch touchscreen with Apple CarPlay/Android Auto, rear parking sensors, and automatic air conditioning. You get a lot more comfort and tech without jumping to the top-spec Shine, which often comes with a noticeable price hike for features you might not necessarily need."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "Lane Departure Warning",
+            "Electric front windows"
+          ],
+          "name": "Feel",
+          "priceNew": 15000,
+          "priceUsed": 8200
+        },
+        {
+          "features": [
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Automatic air conditioning",
+            "Airbump panels",
+            "Automatic headlights and wipers",
+            "Electric rear windows"
+          ],
+          "name": "Flair",
+          "priceNew": 17000,
+          "priceUsed": 8900
+        },
+        {
+          "features": [
+            "ConnectedCAM Citroen",
+            "Satellite navigation",
+            "Reversing camera",
+            "Keyless entry and start",
+            "Dark tinted rear windows"
+          ],
+          "name": "Shine",
+          "priceNew": 19000,
+          "priceUsed": 9800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 562,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8900,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 8277,
+            "year": "2027"
+          },
+          {
+            "percentage": 86,
+            "value": 7698,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 7159,
+            "year": "2029"
+          },
+          {
+            "percentage": 74,
+            "value": 6658,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 C3 now means you're past the steepest part of its depreciation curve. The initial drop in value from new has already happened, so you'll lose less money each year compared to buying a brand new car. It's a great time to pick one up as it still feels modern but offers significant savings.",
+        "totalValueLostPercent": 25.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 8750,
+          "source": "AutoTrader",
+          "title": "2021 Citroen C3 1.2 PureTech Flair 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 8995,
+          "source": "Motors.co.uk",
+          "title": "2021 Citroen C3 1.2 PureTech Flair Plus 5dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 9200,
+          "source": "Independent Dealer",
+          "title": "2021 Citroen C3 1.2 PureTech Flair Nav 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

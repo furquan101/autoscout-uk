@@ -1,0 +1,161 @@
+{
+  "carName": "Polestar 2",
+  "slug": "polestar-2",
+  "generatedAt": "2026-03-24T15:57:04.427Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Polestar 2",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "231 hp (Single Motor)",
+        "mpg": "N/A (3.2 mi/kWh equivalent)",
+        "reliabilityScore": "Good, with some reported software and 12V battery issues.",
+        "safetyRating": "5-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Tesla Model 3",
+          "Hyundai IONIQ 5",
+          "Kia EV6"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment software glitches (can often be resolved with updates)",
+          "12V battery drain or failure (can immobilise the car, often a simple fix or replacement)",
+          "Some reports of suspension noise or minor interior trim rattles",
+          "Higher tyre wear due to vehicle weight and instant torque"
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Long Range Single Motor",
+        "maxOwners": 2,
+        "modelReasoning": "The Polestar 2 is a fantastic choice if you're looking for a stylish, performance-oriented electric car with a premium feel. It blends Scandinavian design with strong performance and a practical hatchback body. Being an EV, it's cheap to run, especially if you can charge at home. It also benefits from Volvo's safety heritage and a liquid-cooled battery, which helps maintain battery health and charging speeds over time. The 67kWh usable battery offers a decent real-world range for most journeys.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the Polestar 2 excellent value. A 2022 Long Range Single Motor, which would have been around \u00a345,000-\u00a347,000 new, can now be found for around \u00a320,000. This price reflects the general softening of the used EV market, particularly after Tesla's price cuts. This means you're getting a lot of car for your money, with much of the initial depreciation already absorbed by the first owner. Always check the battery's State of Health (SoH) if possible, though Polestar's liquid-cooled system generally performs well, with expected degradation around 1.8% per year.",
+        "runningCosts": "Running a Polestar 2 is very cost-effective, especially with home charging. Based on a real-world efficiency of 3.2 mi/kWh: If you're on a standard home electricity rate (around 24.5p/kWh), it'll cost you about 7.7p/mile, or roughly \u00a3771 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.8p/mile, or just \u00a3283 per year for 10,000 miles \u2013 a saving of \u00a3488 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary but expect to pay between \u00a3600-\u00a31000 annually, depending on your personal circumstances.",
+        "targetPrice": 20000,
+        "trimReasoning": "The Long Range Single Motor trim offers the best balance of range, performance, and value. While the Dual Motor is quicker, the Single Motor is still plenty fast for UK roads and provides a better real-world range and efficiency, making it cheaper to run. It also tends to be more affordable on the used market than the Dual Motor, giving you more bang for your buck without sacrificing much in terms of features or daily usability. The 67kWh usable battery provides a good balance for daily commutes and longer trips."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "67kWh usable battery",
+            "231 hp",
+            "273 miles WLTP range",
+            "19-inch alloy wheels",
+            "Android Automotive OS infotainment",
+            "Heated front seats"
+          ],
+          "name": "Standard Range Single Motor",
+          "priceNew": 40900,
+          "priceUsed": 18000
+        },
+        {
+          "features": [
+            "67kWh usable battery (as per prompt data)",
+            "231 hp",
+            "273 miles WLTP range",
+            "20-inch alloy wheels (optional)",
+            "Pilot Pack (adaptive cruise, Pixel LED headlights)",
+            "Plus Pack (panoramic roof, Harman Kardon sound, heat pump)"
+          ],
+          "name": "Long Range Single Motor",
+          "priceNew": 45900,
+          "priceUsed": 20000
+        },
+        {
+          "features": [
+            "78kWh usable battery (actual for LRDM)",
+            "408 hp",
+            "292 miles WLTP range",
+            "Dual motor all-wheel drive",
+            "Performance Pack (Brembo brakes, \u00d6hlins dampers, gold accents)"
+          ],
+          "name": "Long Range Dual Motor",
+          "priceNew": 49900,
+          "priceUsed": 23000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1903.25,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 20000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 17000,
+            "year": "2027"
+          },
+          {
+            "percentage": 74.8,
+            "value": 14960,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.32,
+            "value": 13464,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.93,
+            "value": 12387,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Polestar 2 like a 2022 model means you're entering the market at a sweet spot. The steepest part of the depreciation curve has already been absorbed by the first owner, and the car still benefits from modern tech, good battery health (thanks to liquid cooling), and potentially remaining manufacturer warranty. While EVs are still seeing some market adjustments, the rate of depreciation should slow down compared to its initial years.",
+        "totalValueLostPercent": 38.07
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 19800,
+          "source": "AutoTrader",
+          "title": "2022 Polestar 2 Long Range Single Motor 67kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 19500,
+          "source": "Motors.co.uk",
+          "title": "Polestar 2 67kWh Long Range Single Motor Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 29000,
+          "price": 20250,
+          "source": "Independent Dealer",
+          "title": "2022 Polestar 2 Long Range Single Motor 231hp",
+          "url": "https://www.dealerwebsite.co.uk/car-details/2022XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

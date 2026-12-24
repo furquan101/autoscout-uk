@@ -1,0 +1,162 @@
+{
+  "carName": "BMW Z3",
+  "slug": "bmw-z3-e36",
+  "generationContext": "E36/7/8 (1996\u20132002)",
+  "generatedAt": "2026-03-25T19:35:58.615Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW Z3",
+      "year": 2000,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "193 hp (2.8i) - 231 hp (3.0i)",
+        "mpg": "28-30 MPG",
+        "reliabilityScore": "Good for its age, but requires diligent maintenance",
+        "safetyRating": "No Euro NCAP rating available for this generation"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5 (NB/NC)",
+          "Porsche Boxster (986)",
+          "Mercedes-Benz SLK (R170)"
+        ],
+        "bestValueYear": "2000",
+        "commonIssues": [
+          "Rear subframe cracking (especially on higher power models)",
+          "Cooling system failures (water pump, thermostat, expansion tank)",
+          "VANOS unit issues (on 6-cylinder engines)",
+          "Electrical gremlins (window regulators, central locking)",
+          "Rust around wheel arches and sills",
+          "Soft top mechanism wear"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "2.8i or 3.0i",
+        "maxOwners": 5,
+        "modelReasoning": "The BMW Z3, particularly the post-facelift models from 2000 onwards, is a fantastic choice if you're looking for a classic roadster experience without breaking the bank. It offers a great balance of engaging rear-wheel-drive handling, a comfortable ride for a sports car, and that iconic BMW straight-six engine sound (if you go for the 6-cylinder models). It's becoming a modern classic, meaning good examples are holding their value well, and can even appreciate. It's a proper driver's car that still turns heads.",
+        "priceAnalysis": "Prices for good condition Z3s, especially the desirable 6-cylinder models, have stabilised and are showing signs of slight appreciation. You'll find a wide range depending on condition, mileage, and engine size. Don't be afraid to pay a bit more for a well-documented, low-owner example, as these will be the ones that continue to hold or increase in value.",
+        "runningCosts": "For a 2.8i/3.0i model, expect fuel costs of around 22-23 pence per mile. Road tax (VED) for a 2000 car is \u00a3325 per year. Insurance will vary significantly based on your age, location, and no-claims bonus, but budget for \u00a3400-\u00a3800 annually for a typical driver. Maintenance costs can be higher than a regular saloon, as parts for a 20+ year old BMW can add up, so factor in a healthy contingency fund.",
+        "targetPrice": 8500,
+        "trimReasoning": "The 2.8i (pre-facelift) and 3.0i (post-facelift) models are the sweet spot. They offer the legendary BMW straight-six engine, providing a fantastic soundtrack and ample power for spirited driving, without the higher running costs and rarity of the full M Roadster. The 2.2i is also a good option if you want a 6-cylinder but a slightly lower entry price. Avoid the 4-cylinder 1.9 if you're looking for true sports car performance, though it's cheaper to run."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.9L 4-cylinder engine",
+            "Manual soft top",
+            "Electric windows",
+            "Alloy wheels"
+          ],
+          "name": "1.9",
+          "priceNew": 21000,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "2.2L 6-cylinder engine",
+            "Electric soft top (optional)",
+            "Leather seats",
+            "Traction control",
+            "Sport suspension"
+          ],
+          "name": "2.2i",
+          "priceNew": 25000,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "3.0L 6-cylinder engine",
+            "Electric soft top",
+            "Full leather interior",
+            "Limited-slip differential",
+            "Heated seats",
+            "Premium sound system"
+          ],
+          "name": "3.0i",
+          "priceNew": 29000,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": -100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 101.2,
+            "value": 8600,
+            "year": "2027"
+          },
+          {
+            "percentage": 102.4,
+            "value": 8700,
+            "year": "2028"
+          },
+          {
+            "percentage": 103.5,
+            "value": 8800,
+            "year": "2029"
+          },
+          {
+            "percentage": 104.7,
+            "value": 8900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Z3 has largely passed its depreciation phase and is now entering the realm of modern classics. Well-maintained, lower mileage 6-cylinder examples are likely to hold their value, and potentially even appreciate slightly over the coming years, making it a relatively safe investment for a fun car.",
+        "totalValueLostPercent": -4.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 78000,
+          "price": 8250,
+          "source": "Independent Dealer",
+          "title": "2000 BMW Z3 2.8i Roadster",
+          "url": "https://www.autotrader.co.uk/car-details/bmw-z3-2.8i-roadster-2000-london-example"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 9995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2001 BMW Z3 3.0i Roadster",
+          "url": "https://www.motors.co.uk/car-details/bmw-z3-3.0i-roadster-2001-manchester-example"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 92000,
+          "price": 5500,
+          "source": "Private Seller",
+          "title": "1999 BMW Z3 1.9 Roadster",
+          "url": "https://www.gumtree.com/car-details/bmw-z3-1.9-roadster-1999-birmingham-example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

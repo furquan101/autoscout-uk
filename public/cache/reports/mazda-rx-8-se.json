@@ -1,0 +1,162 @@
+{
+  "carName": "Mazda RX-8",
+  "slug": "mazda-rx-8-se",
+  "generationContext": "SE (2003\u20132012)",
+  "generatedAt": "2026-03-25T17:02:29.446Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mazda RX-8",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "231 PS (High Power)",
+        "mpg": "18-22 MPG (real-world)",
+        "reliabilityScore": "Below Average (due to rotary engine specific issues)",
+        "safetyRating": "4 Stars (Euro NCAP 2003)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan 350Z",
+          "Honda S2000",
+          "BMW Z4"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Apex seal wear (low compression, hot start issues)",
+          "High oil consumption (normal for rotary, but needs constant monitoring)",
+          "Ignition coil failure",
+          "Catalytic converter failure",
+          "Rust on subframes and suspension components"
+        ],
+        "idealMileage": "50,000\n\u201370,000 miles",
+        "idealTrim": "R3",
+        "maxOwners": 3,
+        "modelReasoning": "The Mazda RX-8 is a truly unique sports car, primarily thanks to its high-revving Wankel rotary engine and distinctive 'freestyle' suicide doors. It offers fantastic handling, a balanced chassis, and a driving experience unlike almost anything else on the road. The 2009 model year, especially the R3 trim, benefits from the facelift which brought subtle styling tweaks, a stiffer chassis, and improved suspension, making it the most refined version of the RX-8. While it's a brilliant driver's car, it comes with significant caveats, mainly concerning the rotary engine's specific maintenance needs and longevity.",
+        "priceAnalysis": "Used RX-8 prices vary wildly based on engine health and overall condition. A well-maintained example with a strong engine (or a recent rebuild) will command a premium. The market for these cars is niche, so finding a good one might take time. Prices have largely bottomed out, meaning a good example should hold its value reasonably well going forward, especially the desirable R3 trim.",
+        "runningCosts": "Running an RX-8 is not cheap. Fuel economy is poor, typically 18-22 mpg in real-world driving. At current UK petrol prices (~\u00a31.50/litre), this equates to around 33p per mile. It also consumes engine oil by design, so you'll need to regularly check and top up with specific low-ash oil. Road tax (VED) for a 2009 model is high, falling into Band M at \u00a3695 per year due to its high CO2 emissions. Insurance can also be expensive, especially for younger drivers, as it's a high-performance sports car. Maintenance often requires specialist rotary mechanics, and a potential engine rebuild (a common occurrence for these cars) can cost \u00a32,000-\u00a34,000+.",
+        "targetPrice": 7000,
+        "trimReasoning": "The R3 trim, introduced with the facelift, is the most sought-after version of the RX-8. It features a sportier suspension setup with Bilstein dampers, Recaro bucket seats, larger alloy wheels, and a more aggressive body kit. These enhancements significantly improve the driving experience and make it feel more special. While all RX-8s share the same engine characteristics, the R3 offers the best overall package for enthusiasts and is likely to hold its value better than other trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "CD player",
+            "Standard suspension"
+          ],
+          "name": "Standard (192 PS)",
+          "priceNew": 20995,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Bose sound system",
+            "Xenon headlights",
+            "Limited Slip Differential (LSD)"
+          ],
+          "name": "231 PS (High Power)",
+          "priceNew": 23995,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Recaro sports seats",
+            "Bilstein dampers",
+            "Stiffer chassis",
+            "Bose sound system",
+            "Xenon headlights"
+          ],
+          "name": "R3 (231 PS)",
+          "priceNew": 26995,
+          "priceUsed": 7500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7000,
+            "year": "2026"
+          },
+          {
+            "percentage": 2.8,
+            "value": 6800,
+            "year": "2027"
+          },
+          {
+            "percentage": 2.9,
+            "value": 6600,
+            "year": "2028"
+          },
+          {
+            "percentage": 3,
+            "value": 6400,
+            "year": "2029"
+          },
+          {
+            "percentage": 3.1,
+            "value": 6200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Mazda RX-8 has already undergone its steepest depreciation curve. Buying one now means you're getting it at or near its lowest value point. While it won't appreciate significantly (unless it's a pristine, low-mileage example), a well-maintained car should hold its value relatively well over the next few years, especially the desirable R3 trim, making it a good time to buy if you're prepared for the running costs.",
+        "totalValueLostPercent": 75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 65000,
+          "price": 6800,
+          "source": "AutoTrader",
+          "title": "2009 Mazda RX-8 1.3 R3 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 5995,
+          "source": "Motors.co.uk",
+          "title": "2008 Mazda RX-8 1.3 231ps High Power Coupe",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 58000,
+          "price": 7495,
+          "source": "Independent Dealer",
+          "title": "2010 Mazda RX-8 1.3 R3 Special Edition",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

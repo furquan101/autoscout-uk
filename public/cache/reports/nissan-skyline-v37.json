@@ -1,0 +1,167 @@
+{
+  "carName": "Nissan Skyline",
+  "slug": "nissan-skyline-v37",
+  "generationContext": "V37 (2014\u2013present)",
+  "generatedAt": "2026-03-25T17:31:40.533Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Skyline (Infiniti Q50)",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "360hp",
+        "mpg": "36 MPG",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (F30/G20)",
+          "Audi A4 (B9)",
+          "Mercedes-Benz C-Class (W205)",
+          "Lexus IS 300h"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Infotainment system can be a bit clunky or slow",
+          "Direct Adaptive Steering (DAS) can feel numb to some drivers (if equipped)",
+          "Minor electrical gremlins reported in some early models"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 3,
+        "modelReasoning": "While the name 'Nissan Skyline' might bring to mind legendary JDM sports cars, the V37 generation (2014-present) was sold in the UK as the Infiniti Q50. It's a sophisticated executive saloon that offers a fantastic blend of performance, luxury, and Japanese reliability, often at a much more accessible price than its German rivals. It's a bit of a 'sleeper' car, offering a lot of bang for your buck and a distinctive alternative to the usual premium choices.",
+        "priceAnalysis": "The Infiniti Q50, as the UK equivalent of the V37 Skyline, has already taken its biggest depreciation hit. You're looking at a fantastic value proposition compared to its original new price. Prices for a 2019 Hybrid Sport model typically range from \u00a317,000 to \u00a320,000, offering premium features and performance for less than a comparable German saloon.",
+        "runningCosts": "For the 3.5 Hybrid model, you can expect decent fuel economy for its performance, around 36 MPG. At current petrol prices (approx. \u00a31.50/litre), that's about 19p per mile. Road tax (VED) for a 2019 hybrid is currently \u00a3190 per year. Insurance can be a bit higher due to its performance nature, likely in the \u00a3600-\u00a31200 range depending on your personal circumstances. Servicing costs are generally reasonable for a Nissan/Infiniti.",
+        "targetPrice": 17500,
+        "trimReasoning": "The 'Sport' trim hits the sweet spot for the Infiniti Q50. It adds desirable features like sportier suspension, larger 19-inch alloy wheels, and a more aggressive styling package, along with improved interior touches, without pushing the price into the top-tier 'Red Sport' territory. You get a great balance of comfort, performance, and aesthetics for your money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Dual-zone climate control",
+            "17-inch alloy wheels",
+            "Rear-view camera",
+            "Front and rear parking sensors",
+            "Infiniti InTouch dual-screen infotainment system"
+          ],
+          "name": "Premium 3.5 Hybrid",
+          "priceNew": 35000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "All Premium features plus:",
+            "19-inch sport alloy wheels",
+            "Sport suspension",
+            "Sport front bumper",
+            "Aluminium pedals",
+            "Paddle shifters",
+            "Sport seats",
+            "Upgraded brakes"
+          ],
+          "name": "Sport 3.5 Hybrid",
+          "priceNew": 38000,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "All Sport features plus:",
+            "400hp 3.0L Twin-Turbo V6 engine",
+            "Unique Red Sport styling elements",
+            "Semi-aniline leather interior",
+            "Specific sport exhaust system",
+            "Adaptive Digital Suspension",
+            "Advanced driver assistance systems"
+          ],
+          "name": "Red Sport 400 3.0T",
+          "priceNew": 45000,
+          "priceUsed": 25000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 17500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 15750,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 14200,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 12800,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 11500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Nissan Skyline (Infiniti Q50) means you're getting a car that has already absorbed the steepest part of its depreciation curve. From this point, the value loss will be much slower in percentage terms, making it a smart purchase for long-term ownership. You're essentially getting a luxury performance car for a fraction of its original price, with relatively stable future value.",
+        "totalValueLostPercent": 34.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 17995,
+          "source": "AutoTrader",
+          "title": "2019 Infiniti Q50 3.5 V6 Hybrid Sport Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 16500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Infiniti Q50 3.5 V6 Hybrid Premium Saloon",
+          "url": "https://www.motors.co.uk/car-details/2019XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 24500,
+          "source": "Independent Dealer",
+          "title": "2019 Infiniti Q50 3.0T V6 Red Sport 400 Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2019XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

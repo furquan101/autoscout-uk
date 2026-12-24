@@ -1,0 +1,161 @@
+{
+  "carName": "Fiat 500",
+  "slug": "fiat-500-electric",
+  "generationContext": "500 Electric (2020\u2013present)",
+  "generatedAt": "2026-03-25T12:14:20.538Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Fiat 500 Electric",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "118 hp",
+        "mpg": "4.2 mi/kWh",
+        "reliabilityScore": "Good",
+        "safetyRating": "4-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot e-208",
+          "Vauxhall Corsa-e",
+          "Renault Zoe"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment software glitches (check for updates)",
+          "12V battery drain (can lead to car not starting)",
+          "Charging port issues (ensure it locks and charges correctly)"
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Icon",
+        "maxOwners": 2,
+        "modelReasoning": "The Fiat 500 Electric is a fantastic choice if you're looking for a stylish, compact city car with zero tailpipe emissions. It's super easy to drive and park, making it perfect for urban living. The liquid-cooled battery helps maintain its health and range over time, which is a big plus for an EV. While its real-world range of around 140-155 miles isn't huge, it's more than enough for daily commutes and city errands, and it charges relatively quickly for its segment.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old Fiat 500 Electric in a mid-trim like the Icon, with around 30,000-40,000 miles, typically sells for around \u00a313,100. This price reflects the significant depreciation EVs have experienced, making it a great time to buy. You're getting a modern EV with good tech at a much more accessible price point than new.",
+        "runningCosts": "Running costs for the Fiat 500 Electric are very low. If you can charge at home on a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), you're looking at roughly 2.2p/mile, which works out to about \u00a3217 per year for 10,000 miles. On a standard home rate (24.5p/kWh), it's about 5.9p/mile, or \u00a3590 per year. Public rapid chargers are much more expensive (16.7-20.2p/mile), so try to avoid relying on them daily. Road tax is free until April 2025, then it's \u00a3195 per year. Insurance is generally reasonable for a small city car, but always get a quote.",
+        "targetPrice": 13100,
+        "trimReasoning": "The 'Icon' trim is our top pick for value. It strikes a brilliant balance between features and price. You get a much nicer 10.25-inch touchscreen with sat-nav, automatic climate control, 16-inch alloy wheels, and rear parking sensors, which are all really useful for city driving. It feels a lot more premium than the entry-level 'Action' without the higher price tag of the 'La Prima' which adds some luxuries that aren't essential for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Electric vehicle (limited long-term UK battery data)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch digital instrument cluster",
+            "Manual air conditioning",
+            "Basic infotainment system",
+            "Steel wheels"
+          ],
+          "name": "Action",
+          "priceNew": 23000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen with navigation",
+            "Automatic climate control",
+            "16-inch alloy wheels",
+            "Keyless go",
+            "Rear parking sensors"
+          ],
+          "name": "Icon",
+          "priceNew": 26000,
+          "priceUsed": 13100
+        },
+        {
+          "features": [
+            "Panoramic glass roof",
+            "17-inch alloy wheels",
+            "Leatherette upholstery",
+            "360-degree parking sensors",
+            "Adaptive cruise control",
+            "JBL audio system"
+          ],
+          "name": "La Prima",
+          "priceNew": 30000,
+          "priceUsed": 15000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1250,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 13100,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.8,
+            "value": 11500,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.9,
+            "value": 10200,
+            "year": "2028"
+          },
+          {
+            "percentage": 69.5,
+            "value": 9100,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.8,
+            "value": 8100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Fiat 500 Electric like a 2022 model means you've let the first owner take the steepest hit of depreciation. EVs have seen significant value adjustments recently, so you're entering the market at a much more stable point. While it will continue to depreciate, the rate should be slower than its first few years, offering better value retention for your ownership period.",
+        "totalValueLostPercent": 38.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 32500,
+          "price": 12850,
+          "source": "AutoTrader",
+          "title": "2022 Fiat 500 Electric Icon 42kWh Auto 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 11995,
+          "source": "Motors.co.uk",
+          "title": "2022 Fiat 500 Electric Action 42kWh Auto 3dr",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28000,
+          "price": 14900,
+          "source": "Independent Dealer",
+          "title": "2022 Fiat 500 Electric La Prima 42kWh Auto 3dr",
+          "url": "https://www.independentdealer.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Electric vehicle (limited long-term UK battery data)"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "carName": "Toyota Previa",
+  "slug": "toyota-previa",
+  "generatedAt": "2026-03-24T18:45:50.431Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Previa",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "156 hp",
+        "mpg": "26-30 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "3/5 stars (Euro NCAP 2000)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Stream",
+          "Mazda MPV",
+          "Vauxhall Zafira"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Rear suspension bushes wear",
+          "Exhaust system corrosion",
+          "Power steering pump leaks",
+          "Catalytic converter failure",
+          "Rust on sills and wheel arches"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "CDX",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Previa is a fantastic choice if you're looking for a super reliable, spacious, and practical MPV on a tight budget. It's a bit of an older model now, but Toyotas from this era are renowned for their bulletproof engines and build quality. It offers huge interior space, making it perfect for larger families or those who need to carry a lot of gear. While it won't win any races, it's comfortable and easy to drive, making it a solid workhorse.",
+        "priceAnalysis": "Given its age, the Previa is incredibly affordable. You're looking at prices well under \u00a33,000 for a decent, well-maintained example. The market for these older, larger MPVs is small, which keeps prices low, offering excellent value for money. Don't expect it to hold much value, but you're buying at the bottom of the depreciation curve.",
+        "runningCosts": "Fuel will be your biggest running cost, as the 2.4L petrol engine isn't the most economical, averaging around 26-30 mpg. At current petrol prices (around \u00a31.45/litre), that's roughly 22-25 pence per mile. Road tax (VED) for a 2004 2.4L petrol model will be around \u00a3340-\u00a3395 per year. Insurance will vary greatly depending on your age and driving history, but generally, older, less powerful cars can be cheaper to insure. Maintenance costs are typically low due to Toyota's reliability and readily available parts, though some age-related wear and tear items will need attention.",
+        "targetPrice": 2500,
+        "trimReasoning": "The CDX trim was the top-spec model for the Previa and offers the best comfort and features without a significant price premium on the used market. You'll often find it with air conditioning, alloy wheels, electric windows, and sometimes even leather seats, making it a much nicer place to be for very little extra cost compared to the more basic GS or GLS trims. For a car of this age, getting the most features for your money is a smart move."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Steel wheels"
+          ],
+          "name": "GS",
+          "priceNew": 19000,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Automatic air conditioning",
+            "Alloy wheels",
+            "Electric rear windows",
+            "Remote central locking"
+          ],
+          "name": "GLS",
+          "priceNew": 21500,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Leather upholstery (optional)",
+            "Cruise control",
+            "Electric sunroof",
+            "Premium sound system",
+            "Front fog lights"
+          ],
+          "name": "CDX",
+          "priceNew": 24000,
+          "priceUsed": 2500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 96,
+            "value": 2400,
+            "year": "2027"
+          },
+          {
+            "percentage": 92,
+            "value": 2300,
+            "year": "2028"
+          },
+          {
+            "percentage": 88,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 84,
+            "value": 2100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying a car that has already gone through its major depreciation. The value loss from here on will be minimal, mostly influenced by condition, mileage, and maintenance rather than age alone. It's a 'sweet spot' because you're getting a lot of car for very little money, and you won't lose much more if you keep it for a few years.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 2395,
+          "source": "AutoTrader",
+          "title": "2004 Toyota Previa 2.4 CDX MPV 5dr Petrol Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 1999,
+          "source": "Motors.co.uk",
+          "title": "2003 Toyota Previa 2.4 GLS MPV 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 88000,
+          "price": 2750,
+          "source": "Independent Dealer",
+          "title": "2005 Toyota Previa 2.4 CDX Automatic, Low Miles for Age",
+          "url": "https://www.cardealer.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

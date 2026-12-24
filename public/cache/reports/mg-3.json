@@ -1,0 +1,157 @@
+{
+  "carName": "MG 3",
+  "slug": "mg-3",
+  "generatedAt": "2026-03-24T18:11:51.647Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG 3",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "105 hp",
+        "mpg": "42.3 mpg",
+        "reliabilityScore": "Good for its class, generally robust",
+        "safetyRating": "3 stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Dacia Sandero",
+          "Kia Picanto",
+          "Suzuki Swift"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Infotainment system can be a bit slow or glitchy",
+          "Interior plastics feel basic, some rattles might develop over time",
+          "Minor electrical gremlins reported by some owners"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Excite",
+        "maxOwners": 2,
+        "modelReasoning": "The MG 3 is a fantastic choice if you're looking for a supermini that's incredibly affordable to buy and run. It offers a surprising amount of space for its size, especially in the back, and comes with a decent level of standard equipment, particularly on the mid-range trims. It's not the most refined car on the road, but it's honest, practical, and has a good warranty from new, which speaks to its underlying reliability. It's a solid, no-frills option that gets the job done without breaking the bank.",
+        "priceAnalysis": "For a 2020 MG 3 Excite with around 30,000-50,000 miles, you should be aiming to pay around \u00a37,500. Prices for these cars have stabilised after their initial depreciation, making them excellent value on the used market. Newer models (2021-2022) might fetch a bit more, closer to \u00a38,500-\u00a39,500, but the 2020 model hits a sweet spot for value.",
+        "runningCosts": "Running an MG 3 is one of its biggest strengths. Fuel costs for the 1.5L petrol engine average around 15.6 pence per mile (based on 42.3 MPG and petrol at \u00a31.45/litre). For 10,000 miles a year, that's about \u00a31,560 in fuel. Road tax (VED) is \u00a3190 per year for models registered after April 2017. Insurance is generally very cheap, typically falling into groups 7-10, so expect to pay between \u00a3400-\u00a3700 annually depending on your personal circumstances. Servicing costs are also very reasonable, making it a genuinely cheap car to keep on the road.",
+        "targetPrice": 7500,
+        "trimReasoning": "The 'Excite' trim is definitely the one to go for. It adds essential modern features like an 8-inch touchscreen with Apple CarPlay and Android Auto, rear parking sensors, and alloy wheels, which significantly improve the driving experience and resale appeal compared to the basic 'Explore' model. The 'Exclusive Nav' adds a few more luxuries like a reverse camera and built-in sat-nav, but the price jump isn't always worth it, as you can just use your phone's navigation through CarPlay/Android Auto on the Excite."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "DAB radio",
+            "Bluetooth",
+            "Electric front windows"
+          ],
+          "name": "Explore",
+          "priceNew": 12495,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "8-inch colour touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Air conditioning"
+          ],
+          "name": "Excite",
+          "priceNew": 13495,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "16-inch two-tone alloy wheels",
+            "Satellite navigation",
+            "Reverse parking camera",
+            "Cruise control",
+            "Faux leather upholstery"
+          ],
+          "name": "Exclusive Nav",
+          "priceNew": 14495,
+          "priceUsed": 8000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.7,
+            "value": 6500,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.3,
+            "value": 5800,
+            "year": "2028"
+          },
+          {
+            "percentage": 69.3,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 62.7,
+            "value": 4700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG 3 has already taken its biggest depreciation hit in its first few years. Buying a 3-5 year old model means you're getting a car that has lost around 50% of its new value, and its future depreciation will be much slower in absolute terms. It's a great car to buy used and hold onto for a few years without losing a huge amount more.",
+        "totalValueLostPercent": 37.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 7295,
+          "source": "AutoTrader",
+          "title": "2020 MG 3 1.5 VTi-TECH Excite 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2020MG3Excite"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 6999,
+          "source": "Motors.co.uk",
+          "title": "2019 MG 3 1.5 VTi-TECH Excite Hatchback 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/2019MG3Excite"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 7850,
+          "source": "Independent Dealer",
+          "title": "2020 MG 3 1.5 VTi-TECH Exclusive Nav 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2020MG3ExclusiveNav"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

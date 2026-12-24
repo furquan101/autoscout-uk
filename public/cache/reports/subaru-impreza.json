@@ -1,0 +1,158 @@
+{
+  "carName": "Subaru Impreza",
+  "slug": "subaru-impreza",
+  "generatedAt": "2026-03-24T17:25:33.522Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Subaru Impreza",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "114 hp",
+        "mpg": "42-48 mpg (combined)",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda 3",
+          "Honda Civic",
+          "Toyota Corolla"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Infotainment system glitches (minor)",
+          "Occasional reports of higher oil consumption on some older Boxer engines (less common on this generation)",
+          "Minor interior rattles"
+        ],
+        "idealMileage": "40,000\n\u201360,000 miles",
+        "idealTrim": "1.6i SE",
+        "maxOwners": 2,
+        "modelReasoning": "The Subaru Impreza is a fantastic choice if you're looking for a reliable, practical, and safe hatchback with the added benefit of permanent Symmetrical All-Wheel Drive. It's not the flashiest car, but it's built to last, handles well in all weather conditions, and offers a comfortable ride. Subaru's Boxer engine is known for its durability, and the Impreza generally scores very well for reliability.",
+        "priceAnalysis": "For a 2018 model with around 40,000-60,000 miles, you should be looking to pay in the region of \u00a312,000-\u00a313,000 for a well-maintained 1.6i SE trim. Prices can vary slightly based on condition, exact mileage, and optional extras, but this range represents a fair market value in early 2026.",
+        "runningCosts": "Running costs for the 1.6i Impreza are reasonable. Fuel economy is decent for an AWD car, averaging around 45 mpg. At current petrol prices (approx. \u00a31.45/litre), that works out to about 14 pence per mile. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year (from April 2025). Insurance group ratings are generally moderate, making it an affordable car to insure for most drivers.",
+        "targetPrice": 12500,
+        "trimReasoning": "The 1.6i SE trim offers the best balance of features, economy, and value. It comes with essentials like climate control, a decent infotainment system with Apple CarPlay/Android Auto, heated front seats, and Subaru's EyeSight driver assist technology, without pushing the price up too much for the less common 2.0i Sport models. The 1.6-litre engine is perfectly adequate for daily driving and offers better fuel economy than the 2.0-litre, making it a more sensible choice for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Climate control",
+            "7-inch infotainment with Apple CarPlay/Android Auto",
+            "Heated front seats",
+            "EyeSight Driver Assist Technology"
+          ],
+          "name": "1.6i SE",
+          "priceNew": 20495,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "All 1.6i SE features",
+            "Satellite navigation",
+            "Rear parking sensors",
+            "LED headlights"
+          ],
+          "name": "1.6i SE Nav",
+          "priceNew": 21495,
+          "priceUsed": 13200
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Leather upholstery",
+            "Electric driver's seat",
+            "Sunroof",
+            "8-inch infotainment",
+            "2.0-litre engine (156 hp)"
+          ],
+          "name": "2.0i Sport",
+          "priceNew": 24995,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 900,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 11250,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 10250,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 9400,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 8600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2018 Impreza means you're getting a car that has already taken the biggest hit in depreciation. From this point, the value loss slows down considerably, offering a good balance between initial purchase price and future resale value. It's old enough to be affordable but new enough to have modern features and good reliability.",
+        "totalValueLostPercent": 31
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 12495,
+          "source": "AutoTrader",
+          "title": "2018 Subaru Impreza 1.6i SE 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 11999,
+          "source": "Motors.co.uk",
+          "title": "2018 Subaru Impreza 1.6i SE Nav AWD Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 12990,
+          "source": "Independent Dealer",
+          "title": "2018 Subaru Impreza 1.6i SE Low Mileage",
+          "url": "https://www.cardealerwebsite.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

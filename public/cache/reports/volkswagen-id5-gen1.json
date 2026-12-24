@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen ID.5",
+  "slug": "volkswagen-id5-gen1",
+  "generationContext": "1st Generation (2022\u2013present)",
+  "generatedAt": "2026-03-25T16:10:38.151Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen ID.5",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "204-299 PS",
+        "mpg": "3 mi/kWh",
+        "reliabilityScore": "Good, with some software quirks reported",
+        "safetyRating": "5-star Euro NCAP (2021) - based on ID.4, which shares platform"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Enyaq iV",
+          "Volkswagen ID.4",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Minor software glitches, especially with the infotainment system (can be slow or require restart)",
+          "Occasional 12V battery drain issues (often resolved with software update or replacement)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Pro Performance",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen ID.5 is a stylish electric coupe-SUV that offers a great blend of practicality, range, and modern tech. It's essentially a sleeker, more aerodynamic version of the popular ID.4, sharing its reliable MEB platform and 77kWh liquid-cooled battery. It's a solid choice for families or individuals looking for a comfortable, quiet, and efficient electric car with a bit more flair than a traditional SUV. VW's build quality is generally good, and the ID.5 provides a premium feel without being overly expensive to run.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, making cars like the ID.5 much more accessible. For a 2023 ID.5 Pro Performance with 30,000-45,000 miles, you should aim to pay around \u00a323,500. This reflects the general softening of the used EV market, where a 3-year-old mid-trim EV typically sits around the \u00a319,912 mark, but the ID.5, being a slightly more premium and newer model than some of the benchmark EVs, commands a bit more. The 77kWh liquid-cooled battery is a key selling point, offering good range and expected degradation of only ~1.8% per year, meaning a 3-year-old model should still have excellent battery health (around 94.6% SoH).",
+        "runningCosts": "Running an ID.5 is very cost-effective, especially if you can charge at home on a smart EV tariff. At a standard home rate (Ofgem cap 24.5p/kWh), you're looking at about 8.1p/mile, or around \u00a3813 a year for 10,000 miles. However, with a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a fantastic 3p/mile, costing only about \u00a3299 a year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be moderate for a family SUV, typically \u00a3500-\u00a3900 annually depending on your personal circumstances.",
+        "targetPrice": 23500,
+        "trimReasoning": "The 'Pro Performance' trim is the sweet spot. It comes with the larger 77kWh usable battery, giving you a real-world range of around 230 miles, which is plenty for most journeys. It also offers a good balance of features, comfort, and performance without jumping to the higher price point of the GTX, which adds more power but often isn't necessary for daily driving and comes with a higher premium."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "LED headlights",
+            "12-inch infotainment system",
+            "Heated front seats",
+            "Adaptive cruise control",
+            "Front and rear parking sensors"
+          ],
+          "name": "Style Pro Performance (77kWh)",
+          "priceNew": 50000,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Augmented reality head-up display",
+            "Panoramic glass roof",
+            "'Travel Assist' semi-autonomous driving",
+            "Keyless entry"
+          ],
+          "name": "Tech Pro Performance (77kWh)",
+          "priceNew": 53000,
+          "priceUsed": 24500
+        },
+        {
+          "features": [
+            "Dual-motor AWD (299 PS)",
+            "Sport suspension",
+            "21-inch alloy wheels",
+            "Sports seats",
+            "Matrix LED headlights",
+            "Dynamic chassis control"
+          ],
+          "name": "GTX Max (77kWh)",
+          "priceNew": 60000,
+          "priceUsed": 28000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2175,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.9,
+            "value": 20900,
+            "year": "2027"
+          },
+          {
+            "percentage": 78.7,
+            "value": 18500,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.2,
+            "value": 16500,
+            "year": "2029"
+          },
+          {
+            "percentage": 63,
+            "value": 14800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2-3 year old ID.5 like a 2023 model means you've let the first owner take the biggest depreciation hit. EVs, especially newer models, tend to lose a significant chunk of their value in the first couple of years. From 2026 onwards, the depreciation curve should flatten out, offering better value retention for you as the second owner. The liquid-cooled battery also helps maintain value as it's less prone to rapid degradation.",
+        "totalValueLostPercent": 37
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 23995,
+          "source": "AutoTrader",
+          "title": "2023 Volkswagen ID.5 77kWh Pro Performance Style 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 40000,
+          "price": 22750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2023 VW ID.5 Pro Performance Tech 77kWh Electric 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 35000,
+          "price": 23499,
+          "source": "Independent Dealer",
+          "title": "2023 Volkswagen ID.5 77kWh Pro Performance Style",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

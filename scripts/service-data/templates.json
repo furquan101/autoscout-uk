@@ -1,0 +1,642 @@
+{
+  "templates": {
+    "petrol_chain_10k": {
+      "description": "Modern petrol, timing chain, 10k/12mo interval",
+      "interval_miles": 10000,
+      "interval_months": 12,
+      "timing_system": "chain",
+      "milestones": [
+        {
+          "mileage": 10000,
+          "label": "Minor Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Use manufacturer-specified fully synthetic oil grade" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up (coolant, brake, washer, power steering)", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "Visual brake inspection", "category": "brakes" },
+            { "item": "Battery condition check", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 20000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Brake pads & discs inspection (measure depth)", "category": "brakes" },
+            { "item": "Tyre tread depth & wear pattern check", "category": "tyres" },
+            { "item": "OBD diagnostic scan", "category": "general" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Suspension & steering visual check", "category": "general" },
+            { "item": "Exhaust system visual check", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 30000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plug inspection (replace if worn)", "category": "ignition" },
+            { "item": "Fuel filter check / replacement", "category": "filters" },
+            { "item": "Brake fluid condition test", "category": "fluids", "note": "Replace if moisture content above 3.5%" },
+            { "item": "Full brake inspection (pads, discs, calipers)", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" },
+            { "item": "All fluid levels topped up", "category": "fluids" }
+          ]
+        },
+        {
+          "mileage": 40000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement (standard)", "category": "ignition", "note": "Iridium plugs can last 60,000 miles" },
+            { "item": "Coolant condition check", "category": "fluids" },
+            { "item": "Drive belts & hoses visual inspection", "category": "general" },
+            { "item": "Brake pads & discs inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 60000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids", "note": "Check manufacturer spec — some require OAT or HOAT coolant" },
+            { "item": "Serpentine / auxiliary drive belt replacement", "category": "general" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 80000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin air filter replacement", "category": "filters" },
+            { "item": "Brake fluid replacement", "category": "fluids", "note": "Safety-critical — replace regardless of condition at this mileage" },
+            { "item": "Brake pads & discs full inspection", "category": "brakes" },
+            { "item": "Coolant condition recheck", "category": "fluids" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Gearbox / transmission fluid inspection", "category": "fluids", "note": "Replace if discoloured or degraded" },
+            { "item": "Full brake system overhaul check", "category": "brakes" },
+            { "item": "Suspension components full inspection", "category": "general" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical regardless of mileage — moisture absorption degrades braking performance" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Even with low mileage — coolant degrades over time and loses corrosion-inhibiting properties" },
+        { "interval": "Every 12 months", "item": "Tyre rotation", "note": "Front tyres typically wear faster — rotating extends tyre life" }
+      ]
+    },
+
+    "petrol_chain_12k": {
+      "description": "Ford, Honda, Mazda, Volvo — 12-12.5k/12mo, chain",
+      "interval_miles": 12500,
+      "interval_months": 12,
+      "timing_system": "chain",
+      "milestones": [
+        {
+          "mileage": 12500,
+          "label": "Minor Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Use manufacturer-specified fully synthetic oil" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "Visual brake inspection", "category": "brakes" }
+          ]
+        },
+        {
+          "mileage": 25000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Brake pads & discs inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" },
+            { "item": "Tyre tread depth & rotation check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" }
+          ]
+        },
+        {
+          "mileage": 37500,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs inspection", "category": "ignition" },
+            { "item": "Brake fluid condition test", "category": "fluids" },
+            { "item": "Full brake inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 62500,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Serpentine belt replacement", "category": "general" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Gearbox fluid inspection", "category": "fluids" },
+            { "item": "Full brake overhaul check", "category": "brakes" },
+            { "item": "Suspension full inspection", "category": "general" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical — replace regardless of mileage" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Degrades over time even with low mileage" },
+        { "interval": "Every 12 months", "item": "Tyre rotation", "note": "Extends tyre life and maintains even wear" }
+      ]
+    },
+
+    "petrol_chain_20k": {
+      "description": "Vauxhall, Hyundai, Kia — 20k/12mo, chain",
+      "interval_miles": 20000,
+      "interval_months": 12,
+      "timing_system": "chain",
+      "milestones": [
+        {
+          "mileage": 20000,
+          "label": "First Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Use manufacturer-specified fully synthetic oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Visual brake inspection", "category": "brakes" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 40000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs inspection (replace if worn)", "category": "ignition" },
+            { "item": "Fuel filter check", "category": "filters" },
+            { "item": "Brake fluid condition test", "category": "fluids" },
+            { "item": "Full brake inspection (pads, discs, calipers)", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 60000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Serpentine belt replacement", "category": "general" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Gearbox fluid inspection", "category": "fluids" },
+            { "item": "Full brake overhaul check", "category": "brakes" },
+            { "item": "Suspension full inspection", "category": "general" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical — replace regardless of mileage" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Degrades over time even with low mileage" },
+        { "interval": "Every 12 months", "item": "Tyre rotation", "note": "Especially important with 20k mile intervals — check at annual MOT" }
+      ]
+    },
+
+    "petrol_belt_10k": {
+      "description": "VW 1.0/1.4 TSI, Audi 1.4 TFSI, Renault — 10k/12mo, timing belt",
+      "interval_miles": 10000,
+      "interval_months": 12,
+      "timing_system": "belt",
+      "milestones": [
+        {
+          "mileage": 10000,
+          "label": "Minor Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Use manufacturer-specified fully synthetic oil" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "Visual brake inspection", "category": "brakes" }
+          ]
+        },
+        {
+          "mileage": 20000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Brake pads & discs inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" },
+            { "item": "All fluid levels topped up", "category": "fluids" }
+          ]
+        },
+        {
+          "mileage": 30000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs inspection", "category": "ignition" },
+            { "item": "Brake fluid condition test", "category": "fluids" },
+            { "item": "Full brake inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 40000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement (standard)", "category": "ignition" },
+            { "item": "Drive belts visual inspection", "category": "general" },
+            { "item": "Brake pads & discs inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 60000,
+          "label": "Major Service + Timing Belt",
+          "items": [
+            { "item": "Timing belt & tensioner replacement", "category": "timing", "note": "CRITICAL — failure causes catastrophic engine damage. Replace belt, tensioner, and water pump together" },
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Serpentine belt replacement", "category": "general" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Timing belt replacement (2nd change)", "category": "timing", "note": "Due again if not replaced at 60k — do not delay" },
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Gearbox fluid inspection", "category": "fluids" },
+            { "item": "Full brake overhaul check", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical regardless of mileage" },
+        { "interval": "Every 5 years", "item": "Timing belt replacement (time-based)", "note": "Replace by mileage OR 5 years — whichever comes first. Rubber degrades with age even at low mileage" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Degrades over time" },
+        { "interval": "Every 12 months", "item": "Tyre rotation", "note": "Extends tyre life" }
+      ]
+    },
+
+    "petrol_belt_12k": {
+      "description": "Ford 1.0 EcoBoost wet belt, Peugeot 1.2 PureTech — 12k/12mo, wet timing belt",
+      "interval_miles": 12500,
+      "interval_months": 12,
+      "timing_system": "belt",
+      "milestones": [
+        {
+          "mileage": 12500,
+          "label": "Minor Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Critical on wet-belt engines — oil condition directly affects belt life. Use correct spec oil only" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "Visual brake inspection", "category": "brakes" }
+          ]
+        },
+        {
+          "mileage": 25000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Wet belt runs in engine oil — never skip or delay oil changes" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Brake pads & discs inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" },
+            { "item": "All fluid levels topped up", "category": "fluids" }
+          ]
+        },
+        {
+          "mileage": 37500,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Spark plugs inspection", "category": "ignition" },
+            { "item": "Brake fluid condition test", "category": "fluids" },
+            { "item": "Full brake inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 75000,
+          "label": "Timing Belt Service",
+          "items": [
+            { "item": "Wet timing belt & tensioner replacement", "category": "timing", "note": "CRITICAL — Ford officially rates this belt to 150,000 miles but independent garages strongly recommend replacing by 75,000-80,000 miles. Labour-intensive job (8-12 hours). Do not delay" },
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Always replace oil immediately after wet belt change" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Spark plugs replacement", "category": "ignition" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Gearbox fluid inspection", "category": "fluids" },
+            { "item": "Full brake overhaul check", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical regardless of mileage" },
+        { "interval": "Every 7 years", "item": "Wet timing belt replacement (time-based)", "note": "Replace by age OR mileage — whichever first. Rubber degrades with age" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Degrades over time" }
+      ]
+    },
+
+    "diesel_chain": {
+      "description": "BMW, Nissan, Hyundai/Kia diesel — varies, timing chain",
+      "interval_miles": 10000,
+      "interval_months": 12,
+      "timing_system": "chain",
+      "milestones": [
+        {
+          "mileage": 10000,
+          "label": "Minor Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Diesel engines require higher-spec oil — check manufacturer spec (e.g. DPF-compatible low-SAPS oil)" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "Visual brake inspection", "category": "brakes" },
+            { "item": "DPF (diesel particulate filter) status check", "category": "filters", "note": "Warning: short urban journeys prevent DPF regeneration and cause blockages" }
+          ]
+        },
+        {
+          "mileage": 20000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "DPF condition & regeneration check", "category": "filters", "note": "Force regen if partially blocked" },
+            { "item": "Brake pads & discs inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan (check for diesel-specific faults)", "category": "general" },
+            { "item": "All fluid levels topped up", "category": "fluids" }
+          ]
+        },
+        {
+          "mileage": 30000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Fuel filter replacement", "category": "filters", "note": "Diesel fuel filters trap water and contamination — replace every 30k" },
+            { "item": "DPF full inspection", "category": "filters" },
+            { "item": "Brake fluid condition test", "category": "fluids" },
+            { "item": "Full brake inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 60000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Fuel filter replacement", "category": "filters" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Serpentine belt replacement", "category": "general" },
+            { "item": "DPF cleaning or replacement assessment", "category": "filters", "note": "At high mileage DPF may need professional cleaning (£100-150) or replacement (£500-1500)" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Fuel filter replacement", "category": "filters" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Gearbox fluid inspection", "category": "fluids" },
+            { "item": "Injector condition check", "category": "general", "note": "Diesel injectors can fail at high mileage — listen for rough running or excess smoke" },
+            { "item": "Full brake overhaul check", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical regardless of mileage" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Degrades over time" },
+        { "interval": "Every 30,000 miles", "item": "Fuel filter replacement", "note": "Diesel fuel filters critical — contamination causes injector damage" }
+      ]
+    },
+
+    "diesel_belt": {
+      "description": "VW TDI, Audi TDI — 10k/12mo, timing belt",
+      "interval_miles": 10000,
+      "interval_months": 12,
+      "timing_system": "belt",
+      "milestones": [
+        {
+          "mileage": 10000,
+          "label": "Minor Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil", "note": "Use VW/Audi approved oil spec (e.g. 507.00 for DPF-equipped models)" },
+            { "item": "Tyre pressures & condition check", "category": "tyres" },
+            { "item": "All fluid levels topped up", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "DPF status check", "category": "filters" }
+          ]
+        },
+        {
+          "mileage": 20000,
+          "label": "Full Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "DPF condition check", "category": "filters" },
+            { "item": "Brake inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 40000,
+          "label": "Major Service",
+          "items": [
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Fuel filter replacement", "category": "filters" },
+            { "item": "DSG / dual-clutch gearbox fluid replacement (if DSG)", "category": "fluids", "note": "VAG DSG gearboxes require fluid change every 40,000 miles — commonly skipped but critical" },
+            { "item": "Brake fluid condition test", "category": "fluids" },
+            { "item": "Full brake inspection", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 60000,
+          "label": "Timing Belt Service",
+          "items": [
+            { "item": "Timing belt, tensioner & water pump replacement", "category": "timing", "note": "CRITICAL — replace belt, tensioner pulley and water pump as a set. Belt failure destroys the engine. Typical cost £500-900 at independent garage" },
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Engine air filter replacement", "category": "filters" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Serpentine belt replacement", "category": "general" },
+            { "item": "Full brake system service", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "100k Major Service",
+          "items": [
+            { "item": "Timing belt 2nd replacement (if not done)", "category": "timing", "note": "Second belt change due — do not skip" },
+            { "item": "Engine oil & filter replacement", "category": "oil" },
+            { "item": "Fuel filter replacement", "category": "filters" },
+            { "item": "Coolant flush & refill", "category": "fluids" },
+            { "item": "Injector condition check", "category": "general" },
+            { "item": "Full brake overhaul check", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "Safety-critical regardless of mileage" },
+        { "interval": "Every 5 years", "item": "Timing belt replacement (time-based)", "note": "Replace by 5 years OR mileage — whichever first" },
+        { "interval": "Every 40,000 miles", "item": "DSG gearbox fluid", "note": "Specific to VAG DSG/S-Tronic — commonly missed, causes premature gearbox wear" },
+        { "interval": "Every 3–5 years", "item": "Coolant flush", "note": "Degrades over time" }
+      ]
+    },
+
+    "ev": {
+      "description": "Battery electric vehicles — condition-based, no engine service",
+      "interval_miles": 0,
+      "interval_months": 12,
+      "timing_system": "none",
+      "milestones": [
+        {
+          "mileage": 12000,
+          "label": "Annual Check (Year 1)",
+          "items": [
+            { "item": "Tyre pressures & condition check", "category": "tyres", "note": "EVs are heavier than equivalent ICE cars — tyres wear faster" },
+            { "item": "Brake fluid condition test", "category": "fluids", "note": "EVs use regenerative braking so brake pads last longer — but brake fluid still absorbs moisture over time" },
+            { "item": "Cabin / pollen air filter inspection", "category": "filters" },
+            { "item": "Washer fluid top-up", "category": "fluids" },
+            { "item": "Lights & electrics check", "category": "general" },
+            { "item": "Battery state of health check", "category": "general", "note": "Record battery capacity % — flag if degradation exceeds 2% per year" },
+            { "item": "Software updates check", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 24000,
+          "label": "Annual Check (Year 2) + Filter",
+          "items": [
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Tyre pressures & rotation", "category": "tyres" },
+            { "item": "Brake fluid replacement", "category": "fluids", "note": "Replace at 2 years regardless of mileage" },
+            { "item": "Brake pads & discs inspection (likely minimal wear)", "category": "brakes" },
+            { "item": "Battery state of health check", "category": "general" },
+            { "item": "Coolant condition check (drive unit)", "category": "fluids" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 48000,
+          "label": "4-Year Service",
+          "items": [
+            { "item": "Cabin / pollen air filter replacement", "category": "filters" },
+            { "item": "Brake fluid replacement", "category": "fluids" },
+            { "item": "Drive unit coolant flush & refill", "category": "fluids", "note": "Check manufacturer spec — Tesla recommends every 4 years" },
+            { "item": "Battery coolant check", "category": "fluids" },
+            { "item": "Tyre replacement assessment", "category": "tyres", "note": "EV tyres typically need replacing every 25,000-35,000 miles due to higher weight & torque" },
+            { "item": "Full brake system inspection", "category": "brakes" },
+            { "item": "Battery state of health check", "category": "general" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        },
+        {
+          "mileage": 100000,
+          "label": "High-Mileage Check",
+          "items": [
+            { "item": "Battery state of health full assessment", "category": "general", "note": "At 100k miles battery should retain 80%+ capacity — below this investigate warranty or replacement options" },
+            { "item": "Brake fluid replacement", "category": "fluids" },
+            { "item": "Drive unit coolant flush", "category": "fluids" },
+            { "item": "Tyre condition & replacement", "category": "tyres" },
+            { "item": "Full brake system overhaul", "category": "brakes" },
+            { "item": "OBD diagnostic scan", "category": "general" }
+          ]
+        }
+      ],
+      "time_based": [
+        { "interval": "Every 2 years", "item": "Brake fluid replacement", "note": "EVs use less braking but fluid still absorbs moisture — safety-critical" },
+        { "interval": "Every 2 years", "item": "Cabin air filter replacement", "note": "Important for air quality especially in city driving" },
+        { "interval": "Every 4 years", "item": "Drive unit & battery coolant flush", "note": "Coolant protects battery thermal management system" },
+        { "interval": "Every 10,000–12,000 miles", "item": "Tyre rotation", "note": "EVs wear tyres faster due to weight and instant torque — rotate more frequently than ICE cars" },
+        { "interval": "Every 6 years", "item": "AC desiccant bag replacement", "note": "Applicable to Tesla Model 3/Y — maintains air conditioning efficiency" }
+      ]
+    }
+  }
+}

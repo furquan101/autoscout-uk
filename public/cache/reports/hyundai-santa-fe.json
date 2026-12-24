@@ -1,0 +1,160 @@
+{
+  "carName": "Hyundai Santa Fe",
+  "slug": "hyundai-santa-fe",
+  "generatedAt": "2026-03-24T16:12:05.927Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai Santa Fe",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "227 bhp",
+        "mpg": "40-44 mpg (combined)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Sorento",
+          "Skoda Kodiaq",
+          "Toyota RAV4 Hybrid"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (minor)",
+          "Potential for DPF issues on diesel models if not driven regularly on long journeys (less relevant for hybrid)",
+          "Brake wear due to vehicle weight"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Premium 1.6 T-GDi HEV",
+        "maxOwners": 2,
+        "modelReasoning": "The Hyundai Santa Fe is a fantastic choice if you need a spacious, reliable, and well-equipped family SUV. It offers seven seats, a comfortable ride, and a high-quality interior. The hybrid powertrain provides a good balance of performance and fuel efficiency, making it a sensible long-term buy. Hyundai's reputation for reliability means you should have fewer unexpected bills.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Hyundai Santa Fe Premium 1.6 T-GDi HEV with around 30,000-50,000 miles typically sells for around \u00a326,300. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid target. Be prepared to negotiate slightly, especially if a car has higher mileage or minor cosmetic imperfections.",
+        "runningCosts": "For the 1.6 T-GDi HEV model, you're looking at decent running costs for a large SUV. Fuel will be around 16.5p per mile, assuming 40 mpg and petrol at \u00a31.45/litre. Road tax (VED) for a hybrid registered after April 2017 is \u00a3190 per year. Insurance costs vary wildly, but budget for \u00a3600-\u00a3900 annually depending on your age, location, and driving history.",
+        "targetPrice": 26300,
+        "trimReasoning": "The 'Premium' trim hits the sweet spot for value. It comes packed with features like a larger infotainment screen, heated seats, a reversing camera, and advanced safety tech, without pushing the price up to the 'Ultimate' level. You get all the essentials and plenty of luxuries for a comfortable family experience, making it the best bang for your buck on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Cruise control",
+            "LED headlights"
+          ],
+          "name": "SE Connect",
+          "priceNew": 34500,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen infotainment with navigation",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Reversing camera",
+            "Keyless entry and start",
+            "Blind Spot Collision Avoidance Assist"
+          ],
+          "name": "Premium",
+          "priceNew": 37500,
+          "priceUsed": 22500
+        },
+        {
+          "features": [
+            "Panoramic sunroof",
+            "Ventilated front seats",
+            "Head-up display",
+            "360-degree camera",
+            "Remote Smart Parking Assist",
+            "Nappa leather upholstery"
+          ],
+          "name": "Ultimate",
+          "priceNew": 40500,
+          "priceUsed": 25500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1970,
+        "curve": [
+          {
+            "percentage": 30.8,
+            "value": 26300,
+            "year": "2026"
+          },
+          {
+            "percentage": 37.7,
+            "value": 23670,
+            "year": "2027"
+          },
+          {
+            "percentage": 43.3,
+            "value": 21539,
+            "year": "2028"
+          },
+          {
+            "percentage": 47.9,
+            "value": 19816,
+            "year": "2029"
+          },
+          {
+            "percentage": 51.5,
+            "value": 18420,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Santa Fe like the 2021 model is the sweet spot. The steepest depreciation has already occurred, so you're getting a significant saving over new, but the car is still modern, reliable, and has plenty of life left. You'll lose less money on depreciation compared to buying a brand-new one.",
+        "totalValueLostPercent": 51.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 25995,
+          "source": "AutoTrader",
+          "title": "2021 Hyundai Santa Fe 1.6 T-GDi Hybrid Premium 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 24850,
+          "source": "Motors.co.uk",
+          "title": "Hyundai Santa Fe 1.6 T-GDi Hybrid Premium 7 Seat",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 27100,
+          "source": "Independent Dealer",
+          "title": "2021 Hyundai Santa Fe 1.6 T-GDi HEV Premium Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

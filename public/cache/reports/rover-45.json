@@ -1,0 +1,157 @@
+{
+  "carName": "Rover 45",
+  "slug": "rover-45",
+  "generatedAt": "2026-03-24T18:34:12.072Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rover 45",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "107 hp (1.6L)",
+        "mpg": "38 mpg",
+        "reliabilityScore": "Poor (known head gasket issues)",
+        "safetyRating": "3-star Euro NCAP (2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk1)",
+          "Vauxhall Astra (G)",
+          "Honda Civic (7th Gen)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Head gasket failure (K-series engine)",
+          "Electrical gremlins (windows, central locking)",
+          "Rust on sills and wheel arches",
+          "Suspension bush wear"
+        ],
+        "idealMileage": "80,000\n\n100,000 miles",
+        "idealTrim": "Connoisseur",
+        "maxOwners": 5,
+        "modelReasoning": "The Rover 45 is a true budget classic now. It's incredibly cheap to buy, offering basic, no-frills transport. It's comfortable for its age and has a bit of British charm. However, it's an old car, so expect maintenance to be a factor, and don't expect modern safety or tech. It's really for someone who needs a very cheap runaround or enjoys classic British cars.",
+        "priceAnalysis": "Prices for a Rover 45 are extremely low, typically ranging from a few hundred pounds for a runner to around \u00a31,500 for a very tidy, low-mileage example. The market is driven by condition and history rather than age or mileage in the traditional sense. Don't expect to pay much, but be prepared for potential repair costs.",
+        "runningCosts": "Fuel: Around 15-18 pence per mile (based on 38 mpg and \u00a31.45/litre petrol). VED (Road Tax): Approximately \u00a3240-\u00a3290 per year for a 1.6L 2004 model. Insurance: Generally low for the car itself, but depends heavily on the driver. Maintenance: This is where costs can add up. Budget for potential head gasket work and general age-related repairs.",
+        "targetPrice": 900,
+        "trimReasoning": "The Connoisseur trim offers a bit more comfort and a few extra features like air conditioning, alloy wheels, and better interior trim, often for very little extra cost compared to the basic models. It makes the car a bit more pleasant to live with without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic cloth interior",
+            "Manual windows",
+            "Cassette player",
+            "Steel wheels"
+          ],
+          "name": "Impression",
+          "priceNew": 12000,
+          "priceUsed": 500
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "CD player",
+            "Body-coloured bumpers"
+          ],
+          "name": "Club",
+          "priceNew": 14000,
+          "priceUsed": 750
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Leather trim options",
+            "Electric rear windows",
+            "Front fog lights"
+          ],
+          "name": "Connoisseur",
+          "priceNew": 16000,
+          "priceUsed": 1000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 900,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.56,
+            "value": 850,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.11,
+            "value": 800,
+            "year": "2028"
+          },
+          {
+            "percentage": 16.67,
+            "value": 750,
+            "year": "2029"
+          },
+          {
+            "percentage": 22.22,
+            "value": 700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Rover 45 has long passed its depreciation 'sweet spot'. It's now in the 'banger' territory where its value is primarily determined by its immediate running condition and MOT status, rather than a typical depreciation curve. You're buying it at its absolute lowest point, so further significant depreciation is unlikely.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 795,
+          "source": "AutoTrader",
+          "title": "2004 Rover 45 1.6 Impression, 98k miles, MOT",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 650,
+          "source": "Motors.co.uk Dealer",
+          "title": "Rover 45 1.8 Club, 115k miles, good runner",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1200,
+          "source": "Independent Dealer",
+          "title": "2004 Rover 45 1.6 Connoisseur, Low Miles for Age!",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

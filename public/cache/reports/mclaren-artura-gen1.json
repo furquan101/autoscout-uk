@@ -1,0 +1,161 @@
+{
+  "carName": "McLaren Artura",
+  "slug": "mclaren-artura-gen1",
+  "generationContext": "1st Generation (2022\u2013present)",
+  "generatedAt": "2026-03-25T17:03:21.917Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "McLaren Artura",
+      "year": 2026,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "671 hp (combined)",
+        "mpg": "50.0+ mpg (WLTP combined)",
+        "reliabilityScore": "Limited data, early models had software glitches",
+        "safetyRating": "Not rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ferrari 296 GTB",
+          "Porsche 911 Turbo S E-Hybrid",
+          "Mercedes-AMG GT 63 S E Performance"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Early software glitches (mostly resolved with updates)",
+          "Some initial production delays and quality control concerns on very early cars"
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Standard",
+        "maxOwners": 2,
+        "modelReasoning": "The McLaren Artura is a groundbreaking supercar, being McLaren's first series-production hybrid. It's a fantastic choice if you're looking for cutting-edge performance combined with impressive efficiency for a car in this class. It's incredibly fast, handles like a dream, and offers a surprisingly comfortable ride for a supercar. The hybrid powertrain gives you a short electric-only range, which is a nice bonus for quiet urban driving or sneaking out of your neighbourhood without waking everyone up. It's a true driver's car that also showcases McLaren's engineering prowess.",
+        "priceAnalysis": "The Artura is still a very new model, so used prices haven't dropped dramatically yet. Expect to pay a significant sum, but buying a 2-3 year old model will save you a good chunk compared to a brand new one, as the steepest initial depreciation has already occurred. Prices are relatively stable for now due to limited supply and high demand for such an exclusive car. Always ensure any software updates have been applied, especially on earlier 2022 models.",
+        "runningCosts": "Running an Artura is expensive, as you'd expect from a supercar. Fuel costs will be high, even with the hybrid system \u2013 expect around 20-25 mpg in real-world petrol-only driving. At current premium unleaded prices (around \u00a31.60/litre), that's roughly \u00a30.30-\u00a30.36 per mile. Road tax (VED) for a car with a new list price over \u00a340,000 is \u00a3560 per year (\u00a3170 standard + \u00a3390 premium car tax) for years 2-6. Insurance will be extremely high, likely in the range of \u00a35,000-\u00a315,000+ annually, depending on your personal circumstances. Servicing is specialist and very costly, so factor in significant annual maintenance budgets. The electric range is small, but if you charge at home on a cheap overnight tariff like Octopus Go or Intelligent Octopus, you can do short journeys for pennies.",
+        "targetPrice": 165000,
+        "trimReasoning": "The Artura generally comes in a single high specification, with most 'trims' being optional interior/exterior 'themes' or individual options. The 'Standard' car is already incredibly well-equipped, offering all the performance and luxury you'd expect. Focusing on a well-maintained 'Standard' model from 2023 ensures you get the core Artura experience, potentially with some desirable options, without paying a premium for specific aesthetic packages that might not add much to the resale value. Ensure any car you consider has had its software updates completed."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Carbon fibre monocoque chassis",
+            "3.0L Twin-Turbo V6 PHEV powertrain",
+            "8-speed SSG transmission",
+            "Adaptive damping suspension",
+            "McLaren Infotainment System II (MIS II)",
+            "LED headlights",
+            "Carbon ceramic brakes"
+          ],
+          "name": "Standard",
+          "priceNew": 190000,
+          "priceUsed": 165000
+        },
+        {
+          "features": [
+            "All Standard features",
+            "Sports exhaust system",
+            "Carbon fibre interior components",
+            "Specific lightweight alloy wheels",
+            "Alcantara interior trim"
+          ],
+          "name": "Performance Pack (Optional Theme)",
+          "priceNew": 205000,
+          "priceUsed": 175000
+        },
+        {
+          "features": [
+            "All Standard features",
+            "Bowers & Wilkins audio system",
+            "Heated electric memory seats",
+            "Power-folding heated door mirrors",
+            "Specific luxury leather interior trim",
+            "Homelink garage door opener"
+          ],
+          "name": "Luxury Pack (Optional Theme)",
+          "priceNew": 208000,
+          "priceUsed": 178000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 11250,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 165000,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 150000,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.6,
+            "value": 138000,
+            "year": "2028"
+          },
+          {
+            "percentage": 77.6,
+            "value": 128000,
+            "year": "2029"
+          },
+          {
+            "percentage": 72.7,
+            "value": 120000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a McLaren Artura from 2023 in 2026 allows you to avoid the steepest initial depreciation that hits new supercars hardest. While it's still a significant investment, you're getting a nearly new car that has already taken the biggest hit in value. The depreciation curve then flattens out, meaning your projected annual loss in value will be less severe compared to buying brand new.",
+        "totalValueLostPercent": 27.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 8500,
+          "price": 168995,
+          "source": "AutoTrader",
+          "title": "2023 McLaren Artura 3.0 V6 680hp Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2023xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 162500,
+          "source": "Motors.co.uk",
+          "title": "2022 McLaren Artura 3.0 V6 PHEV Auto",
+          "url": "https://www.motors.co.uk/car-details/2022xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 6000,
+          "price": 174950,
+          "source": "Independent Dealer",
+          "title": "2023 McLaren Artura with Performance Pack",
+          "url": "https://www.independentdealer.co.uk/car-details/2023xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# AutoScout - Robots.txt
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+Content-Signal: ai-train=no, search=yes, ai-input=no
+
+# Block API routes — not useful pages in search results
+Disallow: /api/
+
+# Block the ?avoid=true query param — it's a view modifier on /cars/<slug>,
+# not a separate page. Prevents duplicate-content signal in SERPs.
+Disallow: /cars/*?avoid=*
+
+# Sitemap location
+Sitemap: https://autoscout.fyi/sitemap.xml
+Sitemap: https://autoscout.fyi/sitemap-markdown.xml
+Agentmap: https://autoscout.fyi/.well-known/ai-catalog.json
+
+# LLM-friendly index (see https://llmstxt.org)
+# Points AI crawlers and code assistants at a structured markdown
+# version of the site. Every /cars/<slug>, /guides/<slug>, and /faq
+# route is also available as <path>.md.
+
+# Crawl-delay (optional, uncomment if needed)
+# Crawl-delay: 1

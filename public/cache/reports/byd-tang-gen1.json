@@ -1,0 +1,165 @@
+{
+  "carName": "BYD Tang",
+  "slug": "byd-tang-gen1",
+  "generationContext": "1st Generation (2021\u2013present)",
+  "generatedAt": "2026-03-25T19:40:25.548Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BYD Tang",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "509 hp",
+        "mpg": "Equivalent to 2.9 mi/kWh",
+        "reliabilityScore": "Good (based on European market feedback and 6yr/150k mile warranty)",
+        "safetyRating": "5-star Euro NCAP (expected, based on other BYD models)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Tesla Model Y",
+          "Kia EV6",
+          "Skoda Enyaq iV"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Software glitches: As a newer brand, some early software quirks might be present, check infotainment and driver assistance systems thoroughly.",
+          "Charging port issues: Ensure the charging port cover operates smoothly and that the car charges reliably on both AC and DC.",
+          "Tyre wear: High-performance EVs can be heavy, leading to faster tyre wear, especially on the powerful AWD Tang. Check tyre condition and alignment.",
+          "Limited service network: While growing, BYD's UK service network is still developing. Check local dealer support."
+        ],
+        "idealMileage": "20,000\u201330,000 miles",
+        "idealTrim": "Excellence",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 BYD only arrived in the UK in 2023, so we have fewer MOT tests and less resale history than established brands. The BYD Tang is a fantastic choice if you're looking for a spacious, powerful, and well-equipped 7-seater electric SUV. It offers a huge 83.5 kWh liquid-cooled battery, providing a decent real-world range, and its dual-motor setup delivers impressive acceleration. BYD's 6yr/150k mile warranty is excellent, showing confidence in their product, and their global scale as China's #1 EV brand means good long-term support. It's a lot of car for the money, especially on the used market, offering premium features without the premium badge price.",
+        "priceAnalysis": "For a 2023 BYD Tang, you should aim to pay around \u00a336,000. Given BYD is a newer brand in the UK, there's a wider price range due to limited market data, so expect prices to fluctuate between \u00a328,800 and \u00a343,200 (applying a \u00b120% uncertainty to the typical 3-4yr old EV price anchor). The market for large electric SUVs is still finding its footing, so there's room for negotiation, especially on models from newer entrants like BYD.",
+        "runningCosts": "Running an electric BYD Tang can be very cost-effective. Home charging on a standard rate (24.5p/kWh) will cost you around 8.4p/mile, equating to about \u00a3842 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 3.1p/mile, or roughly \u00a3309 per year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance for a powerful, large EV from a newer brand might be on the higher side, so budget around \u00a3800-\u00a31200 per year depending on your circumstances.",
+        "targetPrice": 36000,
+        "trimReasoning": "The BYD Tang is generally offered in a single, very high-specification trim, often called 'Excellence' in European markets. This means you get a comprehensive suite of features as standard, including advanced driver assistance systems, a large rotating infotainment screen, premium interior materials, and the powerful dual-motor AWD setup. There's less need to hunt for specific options as most desirable features are already included, making any 'Excellence' model a great value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "83.5 kWh battery",
+            "Dual-motor AWD (509 hp)",
+            "7-seater configuration",
+            "12.8-inch rotating infotainment screen",
+            "Panoramic sunroof",
+            "Leatherette upholstery",
+            "Adaptive cruise control",
+            "360-degree camera"
+          ],
+          "name": "Excellence",
+          "priceNew": 60000,
+          "priceUsed": 36000
+        },
+        {
+          "features": [
+            "All 'Excellence' features",
+            "Upgraded sound system",
+            "Heated and ventilated front seats",
+            "Head-up display",
+            "Wireless phone charging"
+          ],
+          "name": "Excellence Plus",
+          "priceNew": 62500,
+          "priceUsed": 37500
+        },
+        {
+          "features": [
+            "All 'Excellence Plus' features",
+            "Nappa leather interior",
+            "Massage function for front seats",
+            "Advanced parking assist",
+            "Larger alloy wheels"
+          ],
+          "name": "Excellence Premium",
+          "priceNew": 65000,
+          "priceUsed": 39000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3860,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 36000,
+            "year": "2026"
+          },
+          {
+            "percentage": 18,
+            "value": 29520,
+            "year": "2027"
+          },
+          {
+            "percentage": 30,
+            "value": 25387,
+            "year": "2028"
+          },
+          {
+            "percentage": 37,
+            "value": 22594,
+            "year": "2029"
+          },
+          {
+            "percentage": 43,
+            "value": 20560,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2023 model year represents a sweet spot for the BYD Tang. It's new enough to benefit from the latest technology and the full manufacturer's warranty (6yr/150k miles), but old enough to have taken the initial, steepest depreciation hit. As a relatively new entrant to the UK market, buying a slightly used model allows you to get a significant discount off the new price while still enjoying a nearly-new car experience.",
+        "totalValueLostPercent": 42.89
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 22500,
+          "price": 35500,
+          "source": "AutoTrader",
+          "title": "2023 BYD Tang Excellence AWD 83.5kWh 7-Seater",
+          "url": "https://www.autotrader.co.uk/car-details/2023/byd-tang-excellence-awd-83.5kwh"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28000,
+          "price": 34995,
+          "source": "Motors.co.uk Dealer",
+          "title": "BYD Tang 83.5kWh Excellence Auto 4WD 5dr Electric SUV",
+          "url": "https://www.motors.co.uk/car-details/2023/byd-tang-excellence-auto-4wd"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 19000,
+          "price": 37250,
+          "source": "Independent Dealer",
+          "title": "2023 BYD Tang Excellence Premium 7-Seat EV",
+          "url": "https://www.independentdealer.co.uk/byd-tang-2023-premium"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

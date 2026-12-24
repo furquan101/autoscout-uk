@@ -1,0 +1,162 @@
+{
+  "carName": "Nissan 370Z",
+  "slug": "nissan-370z-z34",
+  "generationContext": "Z34 (2009\u20132020)",
+  "generatedAt": "2026-03-25T17:26:25.082Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan 370Z",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "328 bhp",
+        "mpg": "25-27 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "Not rated by modern Euro NCAP standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche Cayman",
+          "Audi TT",
+          "BMW Z4",
+          "Toyota GT86"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Concentric Slave Cylinder (CSC) failure (manual models, especially pre-2012)",
+          "Steering lock failure (early models)",
+          "Rear tyre wear",
+          "Interior trim wear"
+        ],
+        "idealMileage": "40,000\n\n\u201360,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 3,
+        "modelReasoning": "The Nissan 370Z, specifically the Z34 generation (2009\n\n\u20132020), is a fantastic choice if you're after a proper, old-school sports car experience without breaking the bank. It's got a naturally aspirated 3.7-litre V6 engine, rear-wheel drive, and a raw, engaging feel that's hard to find in modern cars. It's generally reliable for a performance car, and the V6 engine is known for its durability. The 2017 model year is a sweet spot because it's late enough in the Z34's production run to have benefited from any minor tweaks and fixes, but it's already taken the biggest hit on depreciation, making it great value.",
+        "priceAnalysis": "Used 370Z prices have largely stabilised, especially for well-maintained examples. The market for these cars is driven by enthusiasts, so good condition and service history are key. Expect to pay a fair price for a clean example, as they're becoming more sought after as modern classics. Prices can vary significantly based on mileage, condition, and trim, but our target price reflects a solid, well-cared-for GT model.",
+        "runningCosts": "Running a 370Z isn't cheap, but it's manageable for a performance car. Fuel costs will be significant; at current UK petrol prices (~\u00a31.50/litre) and an average of 25 mpg, you're looking at around \u00a30.27 per mile. Road tax (VED) for a 2017 model is \u00a3190 per year. Insurance will be in a high group (typically 40-45), so expect premiums to be substantial, especially for younger drivers. Servicing costs are reasonable for a Nissan, but performance tyres and brake components will be more expensive than a regular hatchback.",
+        "targetPrice": 19500,
+        "trimReasoning": "The GT trim is definitely the best value for the 370Z. It comes with desirable upgrades like heated leather seats, 19-inch Rays forged alloy wheels, a Bose sound system, and cruise control, which make it a much more comfortable and premium place to be than the standard model. The Nismo is great for track enthusiasts, but its stiffer ride and higher price tag don't always justify the extra cost for road use. The GT gives you all the performance and most of the luxuries you'd want without the Nismo premium."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Cloth sports seats",
+            "Bi-xenon headlights",
+            "Climate control",
+            "CD player with AUX input"
+          ],
+          "name": "Standard",
+          "priceNew": 29995,
+          "priceUsed": 21000
+        },
+        {
+          "features": [
+            "19-inch Rays forged alloy wheels",
+            "Heated leather/suede seats",
+            "Bose audio system",
+            "Satellite navigation",
+            "Cruise control",
+            "Bluetooth connectivity"
+          ],
+          "name": "GT",
+          "priceNew": 33995,
+          "priceUsed": 24500
+        },
+        {
+          "features": [
+            "Nismo aerodynamic body kit",
+            "Nismo tuned suspension",
+            "Recaro sports seats",
+            "Uprated brakes",
+            "Increased horsepower (344bhp from 2015)"
+          ],
+          "name": "Nismo",
+          "priceNew": 38995,
+          "priceUsed": 29000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1125,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 19500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92.3,
+            "value": 18000,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.2,
+            "value": 16800,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 15800,
+            "year": "2029"
+          },
+          {
+            "percentage": 76.9,
+            "value": 15000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 370Z has already gone through its steepest depreciation curve. Buying a 2017 model now means you're getting it at a point where its value is stabilising. While it will continue to depreciate, the rate will be much slower than a newer car, and its enthusiast appeal means it should hold its value relatively well compared to more common vehicles.",
+        "totalValueLostPercent": 23.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 19250,
+          "source": "AutoTrader",
+          "title": "2017 Nissan 370Z 3.7 V6 GT Coupe 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202401012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 19995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Nissan 370Z 3.7 V6 GT Coupe Auto",
+          "url": "https://www.motors.co.uk/car-details/202401012345679"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 18750,
+          "source": "Independent Dealer",
+          "title": "2017 Nissan 370Z 3.7 V6 Coupe GT Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/202401012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

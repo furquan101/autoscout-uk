@@ -1,0 +1,27 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://your-backend.example.com/api",
+      "link": [
+        {
+          "href": "https://autoscout.fyi/.well-known/openapi.json",
+          "rel": "service-desc",
+          "type": "application/vnd.oai.openapi+json;version=3.1",
+          "title": "AutoScout public API description"
+        },
+        {
+          "href": "https://autoscout.fyi/docs/api",
+          "rel": "service-doc",
+          "type": "text/html",
+          "title": "AutoScout API documentation"
+        },
+        {
+          "href": "https://your-backend.example.com/api/health",
+          "rel": "status",
+          "type": "application/json",
+          "title": "AutoScout API health"
+        }
+      ]
+    }
+  ]
+}

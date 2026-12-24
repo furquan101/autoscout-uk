@@ -1,20 +1,51 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
     "module": "ESNext",
-    "moduleResolution": "Bundler",
-    "jsx": "react-jsx",
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
-    "allowImportingTsExtensions": true,
-    "rewriteRelativeImportExtensions": true,
-    "resolveJsonModule": true,
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "skipLibCheck": true,
-    "noEmit": true,
-    "types": ["node", "vite/client"]
+    "types": [
+      "node",
+      "vite/client"
+    ],
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
   },
-  "include": ["src", "test", "vite.config.ts"]
+  "include": [
+    "index.tsx",
+    "components/**/*",
+    "data/**/*.ts",
+    "pages/**/*",
+    "services/**/*.ts",
+    "types.ts",
+    "utils/**/*.ts",
+    "vite.config.ts"
+  ],
+  "exclude": [
+    "backend",
+    "dist",
+    "docs",
+    "node_modules",
+    "playwright-report",
+    "scripts",
+    "supabase",
+    "test-results",
+    "tests"
+  ]
 }

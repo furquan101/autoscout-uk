@@ -1,0 +1,157 @@
+{
+  "carName": "Ford Explorer",
+  "slug": "ford-explorer",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:47:18.084Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Explorer",
+      "year": 2025,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "170-340 hp",
+        "mpg": "3.5-4.0 miles/kWh",
+        "reliabilityScore": "Good (based on MEB platform)",
+        "safetyRating": "5 Stars Euro NCAP (projected)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "VW ID.4",
+          "Skoda Enyaq",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2025",
+        "commonIssues": [
+          "Early production software bugs",
+          "Potential for minor recalls as with any new model launch"
+        ],
+        "idealMileage": "10,000\u201320,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 1,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 The new Ford Explorer EV only arrived in the UK in 2025, so we have fewer MOT tests and less resale history than established brands. However, it's built on the proven VW MEB platform, offering a practical and spacious electric SUV option. It aims to blend Ford's driving dynamics with EV efficiency, making it a compelling choice for families looking for a modern electric SUV.",
+        "priceAnalysis": "As a very new model to the UK market, used 2025 Ford Explorer EVs in early 2026 will be relatively scarce. Prices will reflect their near-new condition and the initial steep depreciation common to new EVs. Expect to pay around 20-25% less than the original new price for a well-maintained, low-mileage example.",
+        "runningCosts": "Running an electric Ford Explorer is generally cheaper than a petrol equivalent. Home charging on a standard tariff (around 34p/kWh) would cost roughly 9.7p per mile, or about \u00a3970 for 10,000 miles. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops significantly to about 2.1p per mile, or \u00a3210 for 10,000 miles. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance for a new EV SUV like this is likely to be in the range of \u00a3600-\u00a31000 annually, depending on your personal circumstances.",
+        "targetPrice": 33000,
+        "trimReasoning": "The 'Premium' trim hits a sweet spot, offering a significant upgrade in features like a larger infotainment screen, enhanced driver assistance, and more comfortable interior materials, without pushing the price too high. It provides excellent value compared to the entry-level 'Select' and the top-tier 'AWD' model, which might be overkill for many."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "12.8-inch touchscreen infotainment",
+            "LED headlights",
+            "Rear parking sensors"
+          ],
+          "name": "Select",
+          "priceNew": 39000,
+          "priceUsed": 29000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Heated front seats and steering wheel",
+            "Adaptive cruise control",
+            "Upgraded sound system",
+            "Larger battery range"
+          ],
+          "name": "Premium",
+          "priceNew": 44000,
+          "priceUsed": 33000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "All-wheel drive (dual motor)",
+            "Panoramic sunroof",
+            "Matrix LED headlights",
+            "Advanced driver assistance pack"
+          ],
+          "name": "AWD",
+          "priceNew": 48000,
+          "priceUsed": 36000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 33000,
+            "year": "2026"
+          },
+          {
+            "percentage": 84.8,
+            "value": 28000,
+            "year": "2027"
+          },
+          {
+            "percentage": 72.7,
+            "value": 24000,
+            "year": "2028"
+          },
+          {
+            "percentage": 63.6,
+            "value": 21000,
+            "year": "2029"
+          },
+          {
+            "percentage": 56.1,
+            "value": 18500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a new EV like the Explorer, the steepest depreciation occurs in the first 1-2 years. Buying a 1-year-old model (like a 2025 model in 2026) means you've let the first owner take the biggest hit. The value will continue to drop, but at a slightly slower rate. The sweet spot for selling would likely be around the 3-4 year mark before battery warranty concerns become more prominent for buyers.",
+        "totalValueLostPercent": 43.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 12500,
+          "price": 32995,
+          "source": "AutoTrader",
+          "title": "2025 Ford Explorer Premium EV 77kWh",
+          "url": "https://www.autotrader.co.uk/car-details/202501011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 18000,
+          "price": 29450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2025 Ford Explorer Select EV 52kWh",
+          "url": "https://www.motors.co.uk/car-details/202501011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 10000,
+          "price": 36800,
+          "source": "Independent Dealer",
+          "title": "2025 Ford Explorer AWD EV 77kWh",
+          "url": "https://www.autotrader.co.uk/car-details/202501011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

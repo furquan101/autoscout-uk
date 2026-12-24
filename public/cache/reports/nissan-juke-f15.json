@@ -1,0 +1,159 @@
+{
+  "carName": "Nissan Juke",
+  "slug": "nissan-juke-f15",
+  "generationContext": "F15 (2010\u20132019)",
+  "generatedAt": "2026-03-25T12:34:50.464Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Juke",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "114 hp",
+        "mpg": "35-40 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Puma",
+          "Renault Captur",
+          "Vauxhall Mokka"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "CVT automatic gearbox condition on 1.6 petrols",
+          "Timing-chain noise and turbo oil leaks on DIG-T models",
+          "Suspension bushes, brake pipes, and age-related corrosion advisories"
+        ],
+        "idealMileage": "55,000\u201375,000 miles",
+        "idealTrim": "N-Connecta",
+        "maxOwners": 2,
+        "modelReasoning": "The Nissan Juke F15 is now an older, value-led small SUV. A 2016 car is the right anchor for late first-generation examples: old enough that depreciation has mostly flattened, but new enough to avoid the earliest ageing issues if it has a clean MOT trail and regular servicing.",
+        "priceAnalysis": "A 2016 Nissan Juke F15 with around 55,000-75,000 miles should sit around \u00a35,500 in the current UK used market. Cheaper cars are usually basic trim, higher mileage, or patchy history; low-mileage Tekna examples can ask closer to \u00a36,500, but a clean mid-trim car should not be priced like the newer F16 generation.",
+        "runningCosts": "Running costs for a 2016 petrol Juke are moderate rather than cheap. Expect real-world economy in the high-30s to mid-40s mpg depending on engine and gearbox, with road tax and insurance varying noticeably by powertrain. Check for proof of timely oil changes, especially on DIG-T petrols and CVT automatics.",
+        "targetPrice": 5500,
+        "trimReasoning": "N-Connecta is the sensible value trim on the late F15. It normally brings the touchscreen, camera, alloys, and useful comfort kit without the Tekna premium, while avoiding the sparse feel of entry-level Visia cars."
+      },
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 68,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u2705 Corrected to first-generation F15 market range",
+          "\u26a0\ufe0f Public-market benchmark, not a paid valuation book"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch steel wheels",
+            "Manual air conditioning",
+            "DAB radio",
+            "Cruise control"
+          ],
+          "name": "Visia",
+          "priceNew": 19500,
+          "priceUsed": 4300
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear view camera",
+            "Automatic headlights"
+          ],
+          "name": "Acenta",
+          "priceNew": 21500,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Bose Personal Plus audio system",
+            "Heated front seats",
+            "360-degree camera",
+            "ProPILOT Assist (DCT models)"
+          ],
+          "name": "Tekna",
+          "priceNew": 24000,
+          "priceUsed": 6500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 350,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 5150,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 4850,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 4500,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 4200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "A 2016 F15 Juke is already in the flatter part of the depreciation curve. Condition, MOT history, gearbox, and trim matter more than age from here, so a clean example should lose value slowly if bought at the right price.",
+        "totalValueLostPercent": 76
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 5295,
+          "source": "AutoTrader",
+          "title": "2016 Nissan Juke 1.2 DIG-T N-Connecta 5dr",
+          "url": "https://www.autotrader.co.uk/cars/used/nissan/juke/2016"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 58000,
+          "price": 5795,
+          "source": "Motors.co.uk Dealer",
+          "title": "2016 Nissan Juke 1.6 Tekna 5dr",
+          "url": "https://www.motors.co.uk/used-cars/nissan/juke/year/2016/"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 4995,
+          "source": "Independent Dealer",
+          "title": "2016 Nissan Juke 1.5 dCi Acenta Premium 5dr",
+          "url": "https://www.cargurus.co.uk/Cars/l-Used-2016-Nissan-Juke-c25722"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 68,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u2705 Corrected to first-generation F15 market range",
+          "\u26a0\ufe0f Public-market benchmark, not a paid valuation book"
+        ]
+      }
+    }
+  }
+}

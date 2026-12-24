@@ -1,0 +1,163 @@
+{
+  "carName": "Nissan Leaf",
+  "slug": "nissan-leaf-ze0",
+  "generationContext": "Gen 1 (2010\u20132017)",
+  "generatedAt": "2026-03-25T13:16:19.062Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Leaf",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "107 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good (excluding battery degradation)",
+        "safetyRating": "5 stars (Euro NCAP 2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Renault Zoe",
+          "Vauxhall Corsa-e",
+          "MG4"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Battery Degradation: The Gen 1 Leaf (pre-2018) uses an air-cooled battery, which is prone to significant degradation over time. Always insist on a battery State of Health (SoH) check from a specialist (like a Nissan dealer or EV garage). Reject any car with less than 75% SoH. Factor in potential battery replacement costs (\u00a33,000-\u00a38,000) if buying one with lower SoH.",
+          "Rapidgate: Repeated rapid charging, especially on hot days, can cause the battery to overheat and significantly slow down subsequent rapid charging speeds.",
+          "12V Battery Failure: Like any car, the 12V auxiliary battery can fail, preventing the car from starting even if the main traction battery is charged.",
+          "Suspension Wear: Check for worn suspension components, especially on older models, which can lead to knocking noises or a less comfortable ride."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Acenta",
+        "maxOwners": 3,
+        "modelReasoning": "The Nissan Leaf Gen 1 (2010-2017) is a pioneering electric car that offers a practical, comfortable, and quiet driving experience, especially for city and suburban use. It's a solid choice if you're looking for an affordable entry into EV ownership. The 2016 model is a good sweet spot within the Gen 1 range, having benefited from some earlier refinements but still being significantly cheaper than the newer 40kWh models. However, the crucial thing to remember is its air-cooled battery, which means battery health is paramount. If you find one with good SoH, it can be incredibly cheap to run and very reliable for its electric components.",
+        "priceAnalysis": "For a 2016 Nissan Leaf 24kWh Acenta with decent battery health (75%+ SoH) and around 30,000-50,000 miles, you should aim to pay around \u00a36,800. Prices can vary significantly based on battery condition, so a lower price might indicate a more degraded battery. Be prepared to walk away if the seller can't provide an SoH report or if the health is poor.",
+        "runningCosts": "Running a Nissan Leaf can be incredibly cheap, especially if you charge at home. Real-world efficiency is around 3.6 miles per kWh. At a standard home electricity rate (24.5p/kWh), it costs about 6.8p/mile, or roughly \u00a3684 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to about 2.5p/mile, costing only \u00a3251 per year for 10,000 miles \u2013 a saving of \u00a3433 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally moderate for a Leaf, but will depend on your personal circumstances. Avoid relying on public rapid chargers for daily use, as they can cost 19.4-23.6p/mile.",
+        "targetPrice": 6800,
+        "trimReasoning": "The Acenta trim offers the best balance of features and value for the Gen 1 Leaf. It typically includes essentials like a touchscreen infotainment system, satellite navigation, a reversing camera, and alloy wheels, which significantly enhance the driving experience compared to the basic Visia. Stepping up to the Tekna adds features like leather seats and LED headlights, but the price jump often isn't worth it for the additional cost on a used model, especially when battery health is the primary concern."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch steel wheels",
+            "Manual air conditioning",
+            "CD player with Bluetooth",
+            "Front and rear electric windows"
+          ],
+          "name": "Visia",
+          "priceNew": 21000,
+          "priceUsed": 5800
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "NissanConnect EV infotainment with navigation",
+            "Reversing camera",
+            "Automatic climate control",
+            "Cruise control"
+          ],
+          "name": "Acenta",
+          "priceNew": 23000,
+          "priceUsed": 6800
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Leather seats",
+            "LED headlights",
+            "Bose audio system",
+            "360-degree Around View Monitor"
+          ],
+          "name": "Tekna",
+          "priceNew": 25000,
+          "priceUsed": 7800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 900,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6800,
+            "year": "2026"
+          },
+          {
+            "percentage": 80.9,
+            "value": 5500,
+            "year": "2027"
+          },
+          {
+            "percentage": 66.2,
+            "value": 4500,
+            "year": "2028"
+          },
+          {
+            "percentage": 55.9,
+            "value": 3800,
+            "year": "2029"
+          },
+          {
+            "percentage": 47.1,
+            "value": 3200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Nissan Leaf Gen 1 has already experienced its steepest depreciation curve. By 2026, a 2016 model will be 10 years old, and its value will be largely dictated by its battery health rather than age alone. The 'sweet spot' for buying is now, as you're getting it after the major value drops. However, future depreciation will continue, albeit at a slower rate, as battery technology advances and newer EVs become more affordable. The main risk to future value is significant battery degradation.",
+        "totalValueLostPercent": 52.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 6995,
+          "source": "AutoTrader",
+          "title": "2016 Nissan Leaf 24kWh Acenta 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 7250,
+          "source": "Motors.co.uk Dealer",
+          "title": "Nissan Leaf 24kWh Acenta (SOH 80%)",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 6490,
+          "source": "Independent Dealer",
+          "title": "2016 Nissan Leaf 24kWh Acenta - Low Miles",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    }
+  }
+}

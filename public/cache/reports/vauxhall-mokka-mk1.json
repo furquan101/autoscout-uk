@@ -1,0 +1,130 @@
+{
+  "carName": "Vauxhall Mokka (Mk1)",
+  "slug": "vauxhall-mokka-mk1",
+  "generatedAt": "2026-03-30T10:42:32.873Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Mokka (Mk1)",
+      "year": "2012-2019",
+      "keyStats": {
+        "fuelType": "Petrol/Diesel",
+        "targetPrice": "\u00a34,000 - \u00a38,000",
+        "priceAnalysis": "Prices have softened significantly, making early models very cheap. However, this reflects their underlying issues and high running costs for what they offer. Later models (2016+) are better but still not great value.",
+        "runningCosts": "Higher than average for its class, especially petrol models which can be thirsty. Diesel models are better on fuel but often come with DPF issues. Servicing can be moderate, but unexpected repairs are common.",
+        "insurance": "Group 8-15, so generally affordable, but can creep up for higher trims or younger drivers.",
+        "reliability": "Poor. Known for numerous electrical faults, suspension issues, and engine problems, particularly with the 1.7 CDTi and early 1.4T petrol units."
+      },
+      "recommendation": {
+        "bestValueYear": "Avoid",
+        "idealTrim": "Avoid",
+        "targetPrice": "Avoid",
+        "idealMileage": "Avoid",
+        "maxOwners": "Avoid",
+        "modelReasoning": "The Vauxhall Mokka Mk1 is a problematic car to own. It suffers from a range of known faults including widespread electrical gremlins (e.g., infotainment failures, sensor malfunctions, wiring loom issues), premature suspension component wear (e.g., springs, shock absorbers, anti-roll bar links), and engine problems. The 1.7 CDTi diesel engine is particularly prone to DPF issues, turbocharger failures, and injector problems. Early 1.4T petrol engines can suffer from timing chain issues and coolant leaks. The interior quality is poor, with many reports of rattles and squeaks developing early. Furthermore, the driving experience is unrefined, and the car offers little in terms of practicality or comfort compared to rivals. Given the high likelihood of expensive repairs and a generally unsatisfactory ownership experience, it is strongly recommended to avoid the Vauxhall Mokka Mk1 entirely.",
+        "trimReasoning": "Given the fundamental issues with the Mokka Mk1 platform, no specific trim offers a significantly better experience or avoids the common pitfalls. Investing in any trim is likely to lead to frustration and unexpected costs.",
+        "runningCosts": "High due to poor fuel economy in petrol models, potential DPF issues in diesels, and frequent need for repairs.",
+        "alternatives": [
+          "Nissan Qashqai (Mk2)",
+          "Skoda Yeti",
+          "Suzuki Vitara"
+        ],
+        "commonIssues": [
+          "Electrical faults (infotainment, sensors, wiring)",
+          "Suspension component wear (springs, shocks, links)",
+          "Engine issues (DPF, turbo, timing chain, coolant leaks)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "Exclusiv",
+          "price": "\u00a34,000 - \u00a36,000",
+          "features": [
+            "18-inch alloy wheels",
+            "Dual-zone climate control",
+            "Front and rear parking sensors",
+            "DAB radio with Bluetooth"
+          ]
+        },
+        {
+          "name": "Tech Line",
+          "price": "\u00a34,500 - \u00a36,500",
+          "features": [
+            "Integrated satellite navigation",
+            "OnStar personal assistant (if active)",
+            "Ergonomic sports seats",
+            "Automatic lighting and wipers"
+          ]
+        },
+        {
+          "name": "Elite",
+          "price": "\u00a35,000 - \u00a38,000",
+          "features": [
+            "Leather upholstery",
+            "Heated front seats and steering wheel",
+            "Rear-view camera",
+            "Dark-tinted rear windows"
+          ]
+        }
+      ],
+      "depreciationAnalysis": {
+        "curve": [
+          {
+            "year": 1,
+            "value": 0.8
+          },
+          {
+            "year": 2,
+            "value": 0.65
+          },
+          {
+            "year": 3,
+            "value": 0.5
+          },
+          {
+            "year": 4,
+            "value": 0.4
+          },
+          {
+            "year": 5,
+            "value": 0.3
+          }
+        ],
+        "percentLost": "70% over 5 years (from new)",
+        "annualLoss": "Rapid initial depreciation, then slows but remains high due to poor reputation."
+      },
+      "listings": [
+        {
+          "title": "Vauxhall Mokka 1.6 Exclusiv 5dr",
+          "price": "\u00a34,200",
+          "mileage": "85,000",
+          "year": 2014,
+          "location": "Birmingham",
+          "source": "AutoTrader",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "title": "Vauxhall Mokka 1.7 CDTi Tech Line 5dr",
+          "price": "\u00a34,800",
+          "mileage": "92,000",
+          "year": 2013,
+          "location": "Manchester",
+          "source": "Gumtree",
+          "url": "https://www.gumtree.com/p/vauxhall/mokka-1.7-cdti-tech-line/1234567890"
+        },
+        {
+          "title": "Vauxhall Mokka 1.4T Elite 5dr",
+          "price": "\u00a36,500",
+          "mileage": "60,000",
+          "year": 2016,
+          "location": "London",
+          "source": "Motors.co.uk",
+          "url": "https://www.motors.co.uk/car-details/202401011234567"
+        }
+      ]
+    }
+  }
+}

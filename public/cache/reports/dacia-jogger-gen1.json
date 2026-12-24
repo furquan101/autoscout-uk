@@ -1,0 +1,164 @@
+{
+  "carName": "Dacia Jogger",
+  "slug": "dacia-jogger-gen1",
+  "generationContext": "1st Generation (2022\u2013present)",
+  "generatedAt": "2026-04-18T11:04:02.088Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Dacia Jogger",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp",
+        "mpg": "61 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "1-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen Berlingo/Peugeot Rifter",
+          "Used Skoda Kodiaq",
+          "Used Kia Carens"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Rear stub axle carrier mounting bolts (recall for 2024 models, worth checking if relevant to earlier cars via VIN)",
+          "Basic interior materials",
+          "Limited safety tech on lower trims"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Comfort TCe 110",
+        "maxOwners": 2,
+        "modelReasoning": "Dacia, owned by Renault, is Europe's go-to brand for budget-friendly cars, and the Jogger perfectly embodies that. It's an incredibly practical and spacious 7-seater that offers amazing value for money. It's comfortable and easy to drive, making it a solid choice for families who need space without breaking the bank. However, it's important to note its 1-star Euro NCAP safety rating, which is a significant consideration, and the interior materials are quite basic to keep costs down.",
+        "priceAnalysis": "The Dacia Jogger offers exceptional value, especially as a used car. At around \u00a313,148 for a 2022 Comfort TCe 110, you're getting a nearly new 7-seater for the price of a much smaller or older car. Prices have softened slightly in the used market, making it an even better deal now. It's hard to find this much practicality for your money elsewhere.",
+        "runningCosts": "The Jogger TCe 110 is cheap to run for a 7-seater. With an official 61 mpg, you can expect real-world figures in the high 40s to mid-50s depending on driving style. Annual road tax is \u00a3200. Insurance groups range from 13-20, which is relatively low, making premiums affordable for most drivers.",
+        "targetPrice": 13148,
+        "trimReasoning": "The Comfort trim hits the sweet spot for the Jogger. It adds essential features like air conditioning, an 8-inch touchscreen with smartphone mirroring (Apple CarPlay/Android Auto), rear parking sensors, and cruise control. These features significantly improve the daily driving experience and comfort without pushing the price too high. The Essential is a bit too basic, and the Extreme trims add mostly cosmetic upgrades that don't justify the extra cost for value-focused buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "Dacia Media Control (smartphone dock)",
+            "Manual air conditioning",
+            "Electric front windows",
+            "Modular roof bars"
+          ],
+          "name": "Essential TCe 110",
+          "priceNew": 14995,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "8-inch Media Display touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Cruise control",
+            "Electric rear windows",
+            "Automatic wipers",
+            "Body-coloured door handles"
+          ],
+          "name": "Comfort TCe 110",
+          "priceNew": 16595,
+          "priceUsed": 13148
+        },
+        {
+          "features": [
+            "Keyless entry",
+            "Heated front seats",
+            "Reversing camera",
+            "Specific exterior styling elements",
+            "Extended Grip function",
+            "Automatic climate control"
+          ],
+          "name": "Extreme TCe 110",
+          "priceNew": 17595,
+          "priceUsed": 14500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1037,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 13148,
+            "year": "2026"
+          },
+          {
+            "percentage": 8.7,
+            "value": 12000,
+            "year": "2027"
+          },
+          {
+            "percentage": 17.1,
+            "value": 10900,
+            "year": "2028"
+          },
+          {
+            "percentage": 24.7,
+            "value": 9900,
+            "year": "2029"
+          },
+          {
+            "percentage": 31.5,
+            "value": 9000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Dacia cars, due to their low initial purchase price, tend to depreciate slower in absolute monetary terms compared to more expensive vehicles. While you'll still lose value, the percentage drop might seem less severe than on a premium car. The sweet spot for buying is typically after the initial steep drop, which for the Jogger, means a 2-3 year old model like the 2022 cars currently on the market. It will continue to lose value steadily, but the biggest hit has already been taken.",
+        "totalValueLostPercent": 31.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 32000,
+          "price": 13495,
+          "source": "AutoTrader",
+          "title": "2022 Dacia Jogger 1.0 TCe 110 Comfort 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-search?make=dacia&model=jogger&year-from=2022&trim=comfort",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/dacia_jogger_1st_generation.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 12750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Dacia Jogger 1.0 TCe 110 Comfort 5dr Petrol",
+          "url": "https://www.motors.co.uk/car-search?make=dacia&model=jogger&year-from=2022&trim=comfort",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/dacia_jogger_1st_generation.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 13199,
+          "source": "Independent Dealer",
+          "title": "2022 Dacia Jogger 1.0 TCe 110 Comfort 5dr Petrol 7 Seats",
+          "url": "https://www.autotrader.co.uk/car-search?make=dacia&model=jogger&year-from=2022&trim=comfort",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/dacia_jogger_1st_generation.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

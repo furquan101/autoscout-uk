@@ -1,0 +1,159 @@
+{
+  "carName": "BMW i4",
+  "slug": "bmw-i4-g26",
+  "generationContext": "G26 (2021\u2013present)",
+  "generatedAt": "2026-03-25T20:18:05.678Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW i4",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "335 hp (eDrive40)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good, with solid BMW build quality and modern EV tech. Early software glitches are usually fixed via updates.",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Tesla Model 3 Long Range",
+          "Polestar 2 Long Range Single Motor",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Minor software glitches or infotainment quirks (often fixed with updates)",
+          "Faster tyre wear due to vehicle weight and instant torque",
+          "Public charging infrastructure can be inconsistent, plan long trips",
+          "Check for any unusual noises from suspension or brakes during test drive"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "eDrive40",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW i4 is a fantastic choice if you're looking for a premium electric car that still feels like a BMW. It combines sleek looks, a high-quality interior, and genuinely engaging driving dynamics with the benefits of electric power. The eDrive40 model offers a great balance of range and performance, making it a very practical daily driver and capable long-distance cruiser. It's a relatively new model, so you're getting modern EV technology and a car that still feels fresh.",
+        "priceAnalysis": "The used EV market has softened significantly, making a 2022 BMW i4 eDrive40 a much more accessible premium EV than it was a year ago. Our target price of around \u00a323,000 reflects this market adjustment. The i4's 67.1kWh usable battery is liquid-cooled, which is great for battery longevity and performance, and expected degradation is only around 1.8% per year. This means a 2022 model should still have excellent battery health, likely around 95% State of Health (SoH) or better, giving you confidence in its range and lifespan.",
+        "runningCosts": "Running an i4 can be very cost-effective, especially if you charge at home. At a standard home electricity rate (24.5p/kWh), you're looking at about 7p/mile, which works out to roughly \u00a3703 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 2.6p/mile, or just \u00a3258 per year for 10,000 miles \u2013 a massive saving of \u00a3445 annually! Road tax (VED) is free until April 2025, after which it will be \u00a3195 per year. Insurance can be higher for premium EVs, so always get a few quotes. Servicing costs are generally lower than petrol cars due to fewer moving parts.",
+        "targetPrice": 23000,
+        "trimReasoning": "The eDrive40 trim is definitely the sweet spot for the i4. It offers a fantastic real-world range of around 230-250 miles from its 67.1kWh usable battery, and its 335hp provides more than enough punch for any UK road. It's significantly more affordable than the high-performance M50, while still delivering a premium experience and strong performance. The eDrive35, while cheaper, has a smaller battery and less power, which might feel like a compromise for some."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "67kWh gross battery (smaller usable capacity)",
+            "282 hp",
+            "Rear-wheel drive",
+            "Standard BMW infotainment and safety features"
+          ],
+          "name": "eDrive35",
+          "priceNew": 52000,
+          "priceUsed": 20000
+        },
+        {
+          "features": [
+            "83.9kWh gross battery (67.1kWh usable)",
+            "335 hp",
+            "Rear-wheel drive",
+            "Longer range (up to 300 miles WLTP)",
+            "Premium interior finishes"
+          ],
+          "name": "eDrive40",
+          "priceNew": 58000,
+          "priceUsed": 23000
+        },
+        {
+          "features": [
+            "83.9kWh gross battery (67.1kWh usable)",
+            "536 hp (dual motors)",
+            "All-wheel drive",
+            "Sport-tuned suspension and brakes",
+            "Aggressive M styling and interior accents"
+          ],
+          "name": "M50",
+          "priceNew": 68000,
+          "priceUsed": 32000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 20000,
+            "year": "2027"
+          },
+          {
+            "percentage": 76,
+            "value": 17500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 15500,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 13800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 i4 in 2026 means you're picking it up after the steepest part of its depreciation curve. EVs have seen significant value adjustments recently, so a 3-4 year old model has already shed a large chunk of its initial value. From this point, the depreciation should slow down, making it a more financially sound purchase for long-term ownership.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 22750,
+          "source": "AutoTrader",
+          "title": "2022 BMW i4 eDrive40 Sport Gran Coupe 5dr Electric Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 23200,
+          "source": "Motors.co.uk",
+          "title": "BMW i4 eDrive40 M Sport 2022, Electric, Automatic",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 35000,
+          "price": 23500,
+          "source": "Independent Dealer",
+          "title": "2022 BMW i4 eDrive40 Gran Coupe Auto 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2022XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

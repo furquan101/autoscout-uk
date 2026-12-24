@@ -1,0 +1,160 @@
+{
+  "carName": "MG GS",
+  "slug": "mg-gs-gen1",
+  "generationContext": "1st Generation (2016\u20132020)",
+  "generatedAt": "2026-03-25T17:15:28.217Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG GS",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "166 hp",
+        "mpg": "41-46 MPG",
+        "reliabilityScore": "Good (for its price point)",
+        "safetyRating": "4-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Dacia Duster",
+          "SsangYong Korando",
+          "Suzuki Vitara",
+          "Nissan Qashqai (older generation)"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Infotainment system can be a bit clunky or glitchy",
+          "Some reports of minor electrical gremlins",
+          "Interior trim quality isn't always the best, check for wear and rattles",
+          "Potential for rust spots on older models if not well maintained"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Excite",
+        "maxOwners": 2,
+        "modelReasoning": "The MG GS offers a lot of car for the money. It's a practical, spacious SUV that's often overlooked, meaning you can find some really good value on the used market. While it might not feel as refined or premium as some European rivals, it's generally reliable and comes with a decent amount of kit, especially in mid-range trims. It's a solid choice for someone needing space and SUV practicality on a tighter budget.",
+        "priceAnalysis": "The MG GS has depreciated significantly from new, making it a very affordable used SUV. Prices for a 2018 model in good condition with average mileage should hover around \u00a37,500-\u00a38,500. Be wary of anything significantly cheaper without a clear reason, as it might indicate underlying issues or a very high mileage.",
+        "runningCosts": "Fuel costs for the 1.5 TGI engine will be around 15-16p per mile, based on current petrol prices and its average MPG. Road tax for a 2018 petrol car is typically \u00a3190 per year. Insurance is generally moderate for the GS, but always get a few quotes based on your postcode and driving history.",
+        "targetPrice": 8000,
+        "trimReasoning": "The Excite trim hits the sweet spot for value. It adds useful features like an 8-inch touchscreen (often with Apple CarPlay/Android Auto, but check for the specific year), rear parking sensors, and cruise control over the basic Explore. You get a good balance of modern conveniences without jumping to the pricier Exclusive, which might not offer enough extra value for the additional cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "Bluetooth connectivity",
+            "DAB radio"
+          ],
+          "name": "Explore",
+          "priceNew": 15000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "8-inch touchscreen infotainment system",
+            "Apple CarPlay/Android Auto (check specific year)",
+            "Rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "Excite",
+          "priceNew": 17000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather-style upholstery",
+            "Satellite navigation",
+            "Reversing camera",
+            "Heated front seats"
+          ],
+          "name": "Exclusive",
+          "priceNew": 19000,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 875,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 7000,
+            "year": "2027"
+          },
+          {
+            "percentage": 25,
+            "value": 6000,
+            "year": "2028"
+          },
+          {
+            "percentage": 35,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 43.75,
+            "value": 4500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2018 MG GS now means you're well past the steepest part of its depreciation curve. While it will continue to lose value as it ages, the initial big drops have already happened, making it a more stable purchase in terms of future value retention compared to buying a much newer car.",
+        "totalValueLostPercent": 43.75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 7995,
+          "source": "AutoTrader",
+          "title": "2018 MG GS 1.5 TGI Excite 5dr Petrol SUV",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 9250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 MG GS 1.5 TGI Exclusive 5dr Auto Petrol SUV",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 6499,
+          "source": "Independent Dealer",
+          "title": "2017 MG GS 1.5 TGI Explore 5dr Petrol SUV",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

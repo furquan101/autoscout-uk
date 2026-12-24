@@ -1,0 +1,165 @@
+{
+  "carName": "Vauxhall VXR8",
+  "slug": "vauxhall-vxr8-gen1",
+  "generationContext": "Vauxhall VXR8 (2007\u20132013)",
+  "generatedAt": "2026-03-25T20:23:56.986Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall VXR8",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "431 bhp",
+        "mpg": "18-20 mpg (combined)",
+        "reliabilityScore": "Good for a performance V8, but specific VXR8 parts can be rarer.",
+        "safetyRating": "Not officially rated by Euro NCAP, but based on the Holden Commodore platform, it offered decent safety for its era."
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW M5 (E60)",
+          "Mercedes-Benz E63 AMG (W211)",
+          "Audi RS6 (C6)"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Rust, especially around wheel arches and sills, due to age and UK weather",
+          "Suspension components (bushes, dampers) wear, especially with enthusiastic driving",
+          "Brake wear (discs and pads) due to performance nature",
+          "Electrical gremlins (minor issues common with older cars)",
+          "Differential noise/wear if abused",
+          "Check for quality of aftermarket exhaust systems, as many are modified"
+        ],
+        "idealMileage": "50,000\u201380,000 miles",
+        "idealTrim": "VXR8 (LS3 engine)",
+        "maxOwners": 4,
+        "modelReasoning": "If you're after a proper V8 muscle car experience with a Vauxhall badge, the VXR8 is a fantastic, rare beast. It's essentially a rebadged Holden Commodore from Australia, meaning you get a big, naturally aspirated V8 engine, rear-wheel drive, and a surprisingly practical saloon body. It's a cult classic now, offering huge performance and a glorious soundtrack for the money. It's not for everyone, but for enthusiasts, it's a solid choice that holds its value well.",
+        "priceAnalysis": "The VXR8 market is quite niche, so prices are less about typical depreciation curves and more about condition, mileage, and service history. Good examples have held their value remarkably well, and some are even appreciating due to their rarity and the end of large V8 production. Expect to pay a premium for well-maintained, lower-mileage cars. The sweet spot is finding a post-2009 model with the LS3 engine, as these offer improved performance and refinement over the earlier LS2 cars, without the significant price jump of the later supercharged GTS.",
+        "runningCosts": "Running a VXR8 isn't cheap! Fuel economy is poor, typically 18-20 mpg on a good run, dropping to single digits if you enjoy the V8's power. At current UK petrol prices (around \u00a31.50/litre), that's easily 35-40 pence per mile. Road tax (VED) for cars registered before April 2017 with large engines is high, currently \u00a3325-\u00a3395 per year. Insurance will also be substantial due to its performance and rarity, so get quotes. Servicing can be more expensive than a regular Vauxhall, as some parts are specific to the Holden platform and may need to be imported.",
+        "targetPrice": 28500,
+        "trimReasoning": "The VXR8 with the LS3 engine (introduced around 2009) is the best value. It offers a significant power bump over the earlier LS2 models (431bhp vs 400bhp) and often comes with subtle interior and exterior updates. It's more refined and powerful than the early cars but doesn't command the much higher price tag of the supercharged GTS models that arrived later in the generation. It's the perfect balance of performance, usability, and value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "6.0L LS2 V8 engine (400 bhp)",
+            "6-speed manual or automatic transmission",
+            "Sports suspension",
+            "Performance brakes",
+            "Leather sports seats",
+            "Dual-zone climate control"
+          ],
+          "name": "VXR8 (LS2)",
+          "priceNew": 34995,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "6.2L LS3 V8 engine (431 bhp)",
+            "Improved 6-speed manual or automatic transmission",
+            "Enhanced sports suspension",
+            "Larger brake package",
+            "Updated infotainment system",
+            "Revised exterior styling"
+          ],
+          "name": "VXR8 (LS3)",
+          "priceNew": 44995,
+          "priceUsed": 29500
+        },
+        {
+          "features": [
+            "6.2L LSA Supercharged V8 engine (576 bhp)",
+            "Magnetic Ride Control (MRC) suspension",
+            "Larger AP Racing brakes",
+            "Unique GTS styling",
+            "Driver Preference Dial",
+            "Launch control"
+          ],
+          "name": "VXR8 GTS (LSA)",
+          "priceNew": 54995,
+          "priceUsed": 45000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 28500,
+            "year": "2026"
+          },
+          {
+            "percentage": 98.2,
+            "value": 28000,
+            "year": "2027"
+          },
+          {
+            "percentage": 96.5,
+            "value": 27500,
+            "year": "2028"
+          },
+          {
+            "percentage": 94.7,
+            "value": 27000,
+            "year": "2029"
+          },
+          {
+            "percentage": 93,
+            "value": 26500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a niche performance car like the VXR8, significant depreciation has already occurred. Well-maintained examples, especially those with the desirable LS3 engine, are now holding their value very well and may even see slight appreciation in the long term due to their rarity and enthusiast appeal. The depreciation curve is relatively flat from here on, making it a good time to buy if you find a solid example.",
+        "totalValueLostPercent": 50
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 68000,
+          "price": 27995,
+          "source": "AutoTrader",
+          "title": "2010 Vauxhall VXR8 6.2 V8 LS3 Saloon Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/2010/vauxhall/vxr8/example-listing-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 29500,
+          "source": "Motors.co.uk",
+          "title": "2011 Vauxhall VXR8 6.2 V8 LS3 Auto Saloon",
+          "url": "https://www.motors.co.uk/car-details/2011/vauxhall/vxr8/example-listing-2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 82000,
+          "price": 25990,
+          "source": "Independent Dealer",
+          "title": "2009 Vauxhall VXR8 6.2 V8 LS3 Manual - Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/2009/vauxhall/vxr8/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Toyota MR2",
+  "slug": "toyota-mr2",
+  "generatedAt": "2026-03-24T18:45:49.779Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota MR2",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "138 bhp",
+        "mpg": "38 mpg (combined)",
+        "reliabilityScore": "Good (for its age, with proper maintenance)",
+        "safetyRating": "Not rated by modern Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5 (NB/NC)",
+          "Honda S2000",
+          "Porsche Boxster (986)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Pre-catalytic converter failure (especially pre-2003 models, can lead to engine damage)",
+          "Rust (sills, subframes, rear arches)",
+          "Oil consumption (common on 1ZZ-FE engine, check levels regularly)",
+          "Worn suspension bushes",
+          "Soft top condition (leaks, tears)"
+        ],
+        "idealMileage": "50,000\u201380,000 miles",
+        "idealTrim": "Standard Roadster (post-facelift)",
+        "maxOwners": 5,
+        "modelReasoning": "The Toyota MR2 Roadster (Mk3) is a fantastic choice if you're looking for an affordable, mid-engined sports car that's a blast to drive. It's known for its sharp handling, lightweight design, and surprisingly practical boot space for a two-seater. Toyota's reputation for reliability generally holds true, though like any older sports car, it needs regular care. It's a proper driver's car that offers a pure, engaging experience without breaking the bank.",
+        "priceAnalysis": "Prices for good examples of the MR2 Roadster have been stable or even appreciating slightly in recent years, as it gains modern classic status. You're buying into a car that's already past its main depreciation curve. Expect to pay a premium for well-maintained, low-mileage examples with comprehensive service history.",
+        "runningCosts": "Fuel will be your main ongoing cost, with around 38 mpg meaning roughly 18p per mile at current petrol prices. Road tax (VED) for a 2003-2005 model will be around \u00a3290-\u00a3340 per year, depending on CO2 emissions. Insurance can vary widely but budget \u00a3400-\u00a3800 annually. Maintenance for an older sports car can be higher than a regular hatchback; budget \u00a3300-\u00a3600 a year for routine servicing and potential age-related repairs.",
+        "targetPrice": 6000,
+        "trimReasoning": "For the MR2 Roadster, the 'Standard Roadster' trim is generally the best value. Post-facelift models (from late 2002/early 2003 onwards) are particularly desirable as they addressed some of the earlier engine issues (pre-cat failure) and often came with minor styling tweaks and improved suspension. Look for a well-cared-for example regardless of specific trim, as condition and service history are paramount."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.8L VVT-i engine",
+            "5-speed manual gearbox",
+            "Alloy wheels",
+            "Electric windows",
+            "Soft-top convertible roof"
+          ],
+          "name": "Standard Roadster",
+          "priceNew": 18000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "All Standard Roadster features",
+            "Leather seats",
+            "Heated seats",
+            "Front fog lights",
+            "Upgraded audio system"
+          ],
+          "name": "Red Collection (Special Edition)",
+          "priceNew": 19500,
+          "priceUsed": 6800
+        },
+        {
+          "features": [
+            "All Standard Roadster features",
+            "6-speed manual gearbox (optional SMT)",
+            "Revised suspension",
+            "Minor exterior styling updates",
+            "Improved engine internals (post-2003)"
+          ],
+          "name": "Facelift Model (2003-2007)",
+          "priceNew": 18500,
+          "priceUsed": 6200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 6000,
+            "year": "2026"
+          },
+          {
+            "percentage": -1.67,
+            "value": 6100,
+            "year": "2027"
+          },
+          {
+            "percentage": -3.33,
+            "value": 6200,
+            "year": "2028"
+          },
+          {
+            "percentage": -5,
+            "value": 6300,
+            "year": "2029"
+          },
+          {
+            "percentage": -6.67,
+            "value": 6400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Toyota MR2 Roadster has largely passed its depreciation phase and is now considered a modern classic. Well-maintained examples are holding their value very well, and some are even appreciating. The 'sweet spot' for buying is now, as you're unlikely to lose significant money if you keep it in good condition.",
+        "totalValueLostPercent": 0
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 5895,
+          "source": "AutoTrader",
+          "title": "2003 Toyota MR2 1.8 VVT-i Roadster",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 61000,
+          "price": 6490,
+          "source": "Motors.co.uk",
+          "title": "2005 Toyota MR2 1.8 VVT-i Roadster Facelift",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 88000,
+          "price": 4995,
+          "source": "Independent Dealer",
+          "title": "2002 Toyota MR2 1.8 VVT-i Roadster (Good Service History)",
+          "url": "https://www.cardealer.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

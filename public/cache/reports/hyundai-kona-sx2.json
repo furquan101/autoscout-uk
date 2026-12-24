@@ -1,0 +1,160 @@
+{
+  "carName": "Hyundai Kona",
+  "slug": "hyundai-kona-sx2",
+  "generationContext": "SX2 (2023\u2013present)",
+  "generatedAt": "2026-03-25T12:06:39.172Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai Kona Electric",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "136 hp (39kWh)",
+        "mpg": "4.1 mi/kWh (electric)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG ZS EV",
+          "Kia Niro EV",
+          "Peugeot e-2008"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Some owners report issues with the 12V auxiliary battery draining, leading to the car not starting.",
+          "Early models had a recall for potential battery cell issues, ensure any affected car has had the fix.",
+          "Check the charging port for any damage or signs of wear, as this can be a point of failure.",
+          "Infotainment system glitches or slow response can occur, test thoroughly."
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Hyundai Kona Electric (previous generation, OS) from around 2022 is a fantastic used EV choice right now. While Hyundai has released the newer SX2 generation, the previous model has taken a significant depreciation hit, making it incredible value. It's a solid, practical compact SUV that's easy to drive and surprisingly spacious for its footprint. The liquid-cooled battery (39kWh or 64kWh options) is a big plus for longevity and consistent charging performance, especially compared to some air-cooled rivals. It offers a decent real-world range for daily commuting and even longer trips if you plan your charging stops. Hyundai's reputation for reliability also means you're getting a dependable car.",
+        "priceAnalysis": "Based on February 2026 UK market data, you should aim to pay around \u00a314,000 for a 2022 Hyundai Kona Electric in a mid-range 'Premium' trim with 30,000-50,000 miles. The used EV market has softened considerably, making these excellent value compared to a year or two ago. Prices can vary by battery size (39kWh vs 64kWh) and condition, but this target price represents a good deal for a well-maintained example.",
+        "runningCosts": "Running an electric Kona is generally very cheap. Real-world efficiency is around 4.1 mi/kWh. If you charge at home on a standard rate (Ofgem cap 24.5p/kWh), it'll cost you about 6p/mile, or roughly \u00a3600 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super-low 2.2p/mile, costing only about \u00a3220 a year for 10,000 miles \u2013 a saving of \u00a3380! Just avoid relying on expensive public rapid chargers (17.1\u201320.7p/mile) for daily use. Road tax is free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary based on your personal circumstances, but the Kona Electric is generally competitive.",
+        "targetPrice": 14000,
+        "trimReasoning": "The 'Premium' trim offers the best balance of features and value. It typically includes a larger touchscreen infotainment system, heated seats, a heated steering wheel, rear parking sensors, and a rearview camera, which are all really useful for daily driving and comfort. You get a significant upgrade over the entry-level 'SE Connect' without paying the premium for the 'Ultimate' trim's more luxurious, but not essential, extras like leather seats or a sunroof. It's the sweet spot for a well-equipped used EV."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "10.25-inch digital instrument cluster",
+            "8-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Reversing camera"
+          ],
+          "name": "SE Connect",
+          "priceNew": 30500,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen navigation",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Krell premium audio system",
+            "Front parking sensors"
+          ],
+          "name": "Premium",
+          "priceNew": 32500,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Electric driver's seat",
+            "Ventilated front seats",
+            "Head-up display",
+            "Sunroof (optional)"
+          ],
+          "name": "Ultimate",
+          "priceNew": 34500,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1375,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85.7,
+            "value": 12000,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.9,
+            "value": 9500,
+            "year": "2029"
+          },
+          {
+            "percentage": 60.7,
+            "value": 8500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2022 model year (previous generation OS) is currently in its sweet spot for used buyers. It has already absorbed the steepest part of its depreciation curve, especially with the arrival of the new SX2 generation and the general softening of the used EV market. Buying now means you're getting a significant discount off its original price, and while it will continue to depreciate, the rate should slow down compared to its first few years. This makes it a great balance between initial cost and future resale value.",
+        "totalValueLostPercent": 39.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 36500,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2022 Hyundai Kona Electric 39kWh Premium 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 44000,
+          "price": 12750,
+          "source": "Motors.co.uk",
+          "title": "2022 Hyundai Kona Electric 39kWh SE Connect 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 31000,
+          "price": 15999,
+          "source": "Independent Dealer",
+          "title": "2022 Hyundai Kona Electric 64kWh Ultimate 5dr Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

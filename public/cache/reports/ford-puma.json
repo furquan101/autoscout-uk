@@ -1,0 +1,158 @@
+{
+  "carName": "Ford Puma",
+  "slug": "ford-puma",
+  "generatedAt": "2026-03-24T15:34:54.749Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Puma",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "125 PS",
+        "mpg": "41\u201346 mpg",
+        "reliabilityScore": "8/10",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "VW T-Roc",
+          "Peugeot 2008"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (minor software bugs)",
+          "Some owners report minor rattles from interior trim",
+          "Early models had a recall for a potential brake light issue (check service history)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "ST-Line X",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Puma is a fantastic choice if you're looking for a compact SUV that's genuinely fun to drive, practical for everyday life, and pretty economical. It handles really well, feels zippy with its mild-hybrid engine, and has a surprisingly big boot thanks to the 'MegaBox' under the floor. It's a solid all-rounder for UK roads.",
+        "priceAnalysis": "Based on the current UK used market (February 2026), a 2021 Ford Puma 1.0T EcoBoost MHEV in ST-Line X trim with around 30-50k miles typically sells for about \u00a312,400-\u00a312,800. Prices have softened a bit from their peak, so it's a good time to buy. Always try to negotiate a little, especially if you spot any minor imperfections.",
+        "runningCosts": "Running costs are pretty reasonable. You can expect around 41-46 mpg in real-world mixed driving, which works out to about 16p per mile for petrol at current prices. Road tax (VED) is \u00a3190 per year for cars registered after April 2017. Insurance is generally moderate for a car of this size and performance, but it always depends on your personal circumstances and no-claims bonus.",
+        "targetPrice": 12500,
+        "trimReasoning": "The ST-Line X trim is definitely the sweet spot for the Puma. It looks sportier than the basic models with its body kit and larger alloy wheels, and you get a lot more kit inside. Think things like a digital instrument cluster, navigation, rear parking sensors, and often heated seats. It feels a bit more premium without a huge jump in price compared to the standard ST-Line, and it holds its value better too."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Manual air conditioning",
+            "Ford SYNC 3 with 8-inch touchscreen",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "Titanium",
+          "priceNew": 22000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "17-inch ST-Line alloy wheels",
+            "Sport suspension",
+            "Flat-bottomed steering wheel",
+            "Projector headlights",
+            "Wireless charging pad"
+          ],
+          "name": "ST-Line",
+          "priceNew": 23500,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "18-inch ST-Line X alloy wheels",
+            "B&O premium sound system",
+            "Digital instrument cluster",
+            "Privacy glass",
+            "Heated front seats (often optional, but common)"
+          ],
+          "name": "ST-Line X",
+          "priceNew": 25000,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1050,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 10750,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 9675,
+            "year": "2028"
+          },
+          {
+            "percentage": 71,
+            "value": 8900,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 8277,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Ford Puma like the 2021 model is a smart move. The steepest depreciation has already happened, so you're getting a car that's still modern and reliable but at a much more affordable price. From here, the value loss slows down considerably, meaning you won't take as big a hit when you eventually sell it.",
+        "totalValueLostPercent": 34
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 12495,
+          "source": "AutoTrader",
+          "title": "2021 Ford Puma 1.0 EcoBoost Hybrid ST-Line X 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38500,
+          "price": 12750,
+          "source": "Motors.co.uk",
+          "title": "Ford Puma 1.0T EcoBoost mHEV ST-Line X 2021",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 11999,
+          "source": "Independent Dealer",
+          "title": "2021 Ford Puma 1.0 EcoBoost ST-Line X MHEV",
+          "url": "https://www.cardealer.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

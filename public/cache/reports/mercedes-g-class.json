@@ -1,0 +1,160 @@
+{
+  "carName": "Mercedes G-Class",
+  "slug": "mercedes-g-class",
+  "generatedAt": "2026-03-24T16:24:48.777Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes G-Class",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "286 hp",
+        "mpg": "28-30 mpg (combined)",
+        "reliabilityScore": "Good, known for robust build but complex electronics can be costly to fix.",
+        "safetyRating": "Excellent, though not specifically Euro NCAP rated for this generation, it's built like a tank with advanced safety features."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Defender 110",
+          "Porsche Cayenne",
+          "Bentley Bentayga"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Potential for rust on older models (less so on W463 generation from 2018 onwards, but worth checking), complex electronics can develop glitches, air suspension issues (if fitted), high maintenance costs for parts and labour.",
+          "Check for uneven tyre wear, which can indicate alignment issues or suspension problems.",
+          "Listen for any unusual noises from the drivetrain, especially on test drive."
+        ],
+        "idealMileage": "40,000\n\u201360,000 miles",
+        "idealTrim": "G350d",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes G-Class is an absolute icon, offering unparalleled road presence, serious off-road capability, and a surprisingly luxurious interior. It holds its value incredibly well, making it a solid long-term investment. It's a statement car that combines ruggedness with high-end comfort, perfect if you want something truly distinctive and capable.",
+        "priceAnalysis": "For a 2019 G350d with around 40,000-60,000 miles, you should aim to pay around \u00a390,000. Prices can vary significantly based on specification, condition, and mileage, but this is a realistic target for a well-maintained example. Be prepared for strong negotiation as these cars are highly sought after.",
+        "runningCosts": "Running a G-Class isn't cheap! Fuel for the G350d will be around 20-25 pence per mile at current diesel prices (assuming 28-30 mpg and \u00a31.50/litre). Road tax (VED) for cars registered after April 2017 with a new list price over \u00a340,000 is \u00a3520 per year for the first five years after the first year, then \u00a3190 per year. Insurance will be very high due to the car's value and desirability, likely in the thousands per year. Servicing and parts are also premium-priced.",
+        "targetPrice": 90000,
+        "trimReasoning": "The G350d offers the best balance of performance, running costs, and initial purchase price within the G-Class range. Its diesel engine provides strong torque for effortless cruising and off-roading, while being more fuel-efficient than the petrol G500 or the mighty G63 AMG. You still get all the luxury and presence without the extreme running costs of the higher-performance models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "LED high-performance headlights",
+            "Leather upholstery",
+            "COMAND Online infotainment system",
+            "Burmester surround sound system",
+            "Parking package with 360-degree camera"
+          ],
+          "name": "G350d",
+          "priceNew": 94000,
+          "priceUsed": 90000
+        },
+        {
+          "features": [
+            "More powerful 3.0-litre inline-six diesel engine",
+            "Multibeam LED headlights",
+            "Wider range of interior trim options",
+            "Optional Driving Assistance Package",
+            "Larger brake calipers"
+          ],
+          "name": "G400d",
+          "priceNew": 105000,
+          "priceUsed": 100000
+        },
+        {
+          "features": [
+            "AMG-specific body styling",
+            "4.0-litre V8 biturbo petrol engine (577 hp)",
+            "AMG Ride Control suspension",
+            "AMG Performance exhaust system",
+            "22-inch AMG forged wheels",
+            "Exclusive Nappa leather interior"
+          ],
+          "name": "G63 AMG",
+          "priceNew": 147000,
+          "priceUsed": 135000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 7500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 90000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 80000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 72000,
+            "year": "2028"
+          },
+          {
+            "percentage": 8.3,
+            "value": 66000,
+            "year": "2029"
+          },
+          {
+            "percentage": 9.1,
+            "value": 60000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The G-Class holds its value exceptionally well, making any year a relatively safe bet. However, buying a 3-5 year old model like a 2019 G350d means the steepest part of the depreciation curve has already been absorbed by the first owner. While it will still depreciate, the rate is much slower than most luxury SUVs, offering excellent long-term retention.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 92500,
+          "source": "AutoTrader",
+          "title": "2019 Mercedes-Benz G-Class G350d 9G-Tronic 4MATIC",
+          "url": "https://www.autotrader.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 88995,
+          "source": "Motors.co.uk",
+          "title": "2019 Mercedes-Benz G-Class G350d AMG Line Premium Plus",
+          "url": "https://www.motors.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 94990,
+          "source": "Independent Dealer",
+          "title": "2019 Mercedes-Benz G-Class G350d Auto 4MATIC",
+          "url": "https://www.cardealer.co.uk/car-details/201901011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

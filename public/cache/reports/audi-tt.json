@@ -1,0 +1,160 @@
+{
+  "carName": "Audi TT",
+  "slug": "audi-tt",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:39:32.145Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi TT",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "197 hp",
+        "mpg": "40 mpg",
+        "reliabilityScore": "7/10 (Above Average)",
+        "safetyRating": "4/5 Stars (Euro NCAP 2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW Z4",
+          "Porsche Boxster (older models)",
+          "Mazda MX-5"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "DSG (S tronic) gearbox mechatronics unit issues (can be costly)",
+          "Water pump failures (common VAG issue)",
+          "Coil packs/spark plugs (routine but can cause misfires)",
+          "Magnetic Ride suspension issues (if fitted)"
+        ],
+        "idealMileage": "30,000\n\n\u201350,000 miles",
+        "idealTrim": "S Line 40 TFSI Coupe",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi TT is a fantastic choice if you're after a stylish, sporty coupe that's still practical enough for daily use. It looks great, has a high-quality interior, and the 2.0 TFSI engine offers a good blend of performance and reasonable running costs. It's a proper driver's car without being overly harsh, and it holds its value fairly well for a coupe.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi TT S Line 40 TFSI Coupe with around 30-50k miles typically sells for around \n\n\u00a322,295. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Expect to pay slightly less for a 2019 model, perhaps in the \n\n\u00a319,000\n\n\u2013\n\n\u00a321,000 range.",
+        "runningCosts": "Fuel costs around 17p per mile. Road tax is around \n\n\u00a3180\n\n\u2013\n\n\u00a3200 per year. Insurance will depend on your age and location, but expect it to be in the mid-to-high range for a sporty car.",
+        "targetPrice": 22295,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It gives you those sportier looks with bigger wheels, a more aggressive body kit, and a nicer interior with sports seats, without pushing the price up too much like the TTS or RS models. The 40 TFSI engine (2.0-litre petrol) is powerful enough for most, offering a great balance of performance and efficiency."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Alcantara/leather sports seats",
+            "Audi Virtual Cockpit",
+            "LED headlights",
+            "DAB radio",
+            "Bluetooth"
+          ],
+          "name": "Sport 40 TFSI",
+          "priceNew": 30000,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "19-inch '5-arm star' alloy wheels",
+            "S Line body styling",
+            "Lowered sports suspension",
+            "Perforated leather/Alcantara S Line seats",
+            "LED interior lighting pack"
+          ],
+          "name": "S Line 40 TFSI",
+          "priceNew": 33000,
+          "priceUsed": 20500
+        },
+        {
+          "features": [
+            "20-inch '5-arm rotor' alloy wheels in gloss black",
+            "Black styling pack (grille, window surrounds, door mirrors)",
+            "Privacy glass",
+            "Bang & Olufsen sound system"
+          ],
+          "name": "Black Edition 40 TFSI",
+          "priceNew": 35000,
+          "priceUsed": 22000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1700,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 22295,
+            "year": "2026"
+          },
+          {
+            "percentage": 11,
+            "value": 19842,
+            "year": "2027"
+          },
+          {
+            "percentage": 19,
+            "value": 18056,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 16612,
+            "year": "2029"
+          },
+          {
+            "percentage": 31,
+            "value": 15449,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Audi TT has already taken its biggest depreciation hit in its first few years. Buying a 3-5 year old model like a 2019 or 2021 means you're getting it at a much more stable point in its value curve. While it will continue to depreciate, the percentage loss each year will be much lower than buying new, making it a smarter long-term buy.",
+        "totalValueLostPercent": 30.7
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 28500,
+          "price": 23995,
+          "source": "AutoTrader",
+          "title": "2021 Audi TT 40 TFSI S Line Coupe S Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 22295,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi TT 2.0 TFSI S Line S Tronic",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 55000,
+          "price": 21500,
+          "source": "Independent Dealer",
+          "title": "2020 Audi TT 40 TFSI S Line Black Edition",
+          "url": "https://www.autotrader.co.uk/car-search?make=audi&model=tt&year-from=2021"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

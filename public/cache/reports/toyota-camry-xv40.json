@@ -1,0 +1,161 @@
+{
+  "carName": "Toyota Camry",
+  "slug": "toyota-camry-xv40",
+  "generationContext": "XV40 (2006\u20132011)",
+  "generatedAt": "2026-03-25T15:48:47.885Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Camry",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "158-167 hp",
+        "mpg": "30-38 mpg (real-world, 2.4L petrol)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "Not officially rated by Euro NCAP for the UK market. US ratings for the XV40 indicated good crash protection for its time."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Avensis (2009-2011)",
+          "Honda Accord (2008-2012)",
+          "Mazda 6 (2008-2012)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Difficulty sourcing specific parts due to import status",
+          "Potential for rust if imported from a region with harsh winters/salty roads",
+          "Minor electrical gremlins (common with older cars)",
+          "Wear and tear on suspension components"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "N/A - Trims vary widely for imports, focus on condition and features",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Camry XV40 (2006-2011) was *not* officially sold in the UK, having been replaced by the Avensis in the European market. Any Camry XV40s you find in the UK will be private imports. This means that while the Camry itself is globally renowned for its legendary Toyota reliability and comfortable ride, buying one in the UK comes with significant caveats. Parts might be harder to source, and specialist knowledge for servicing could be limited. However, if you're set on a Camry and find a well-maintained import, its core engineering is solid. The 2009 model year is a good sweet spot as it benefits from any early production refinements, but it's still an older car now.",
+        "priceAnalysis": "Due to its status as a grey import, pricing for the Camry XV40 in the UK is highly variable and depends entirely on the specific car's condition, mileage, and how it was imported. There isn't a 'market' in the traditional sense. Expect prices to be low due to the challenges associated with imports, but a pristine example might fetch a bit more from a dedicated enthusiast. Be prepared to negotiate significantly.",
+        "runningCosts": "For a 2.4L petrol engine, expect fuel costs around 15-18 pence per mile based on current petrol prices and the estimated 30-38 mpg. Road tax (VED) for a 2009 car will be based on its CO2 emissions or engine size, likely in the \u00a3250-\u00a3350 per year range. Insurance can be higher for imports due to parts availability and valuation complexities, so get quotes before buying. Servicing might also be more expensive due to specialist parts or labour.",
+        "targetPrice": 3500,
+        "trimReasoning": "As the Camry XV40 was not officially sold in the UK, there are no standard UK trim levels. Imported vehicles will come with specifications from their original market (e.g., US, Middle East, Japan). Therefore, it's best to focus on the individual car's features and overall condition rather than a specific 'trim' name. Look for features that are important to you, like leather seats, climate control, or a sunroof, and ensure all electronics are working correctly."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Power windows",
+            "CD player",
+            "Cruise control",
+            "Basic cloth interior"
+          ],
+          "name": "Import Standard (e.g., LE equivalent)",
+          "priceNew": 20000,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Upgraded audio system",
+            "Alloy wheels",
+            "Power driver's seat",
+            "Fog lights"
+          ],
+          "name": "Import Executive (e.g., SE equivalent)",
+          "priceNew": 23000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "JBL premium sound system",
+            "Sunroof",
+            "Wood-grain interior trim",
+            "Advanced safety features (for its era)"
+          ],
+          "name": "Import Premium (e.g., XLE equivalent)",
+          "priceNew": 26000,
+          "priceUsed": 4200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2027"
+          },
+          {
+            "percentage": 89,
+            "value": 3100,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 77,
+            "value": 2700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Camry XV40 is already at the very bottom of its depreciation curve due to its age and import status. You're buying it at a point where it's lost almost all its initial value, meaning future depreciation in monetary terms will be minimal. The sweet spot is now, as long as you find a well-maintained example.",
+        "totalValueLostPercent": 23
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 3200,
+          "source": "Independent Dealer",
+          "title": "2009 Toyota Camry 2.4 Petrol Automatic - Import",
+          "url": "https://www.autotrader.co.uk/car-details/example-camry-import-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 82000,
+          "price": 3800,
+          "source": "Motors.co.uk Dealer",
+          "title": "Rare 2009 Toyota Camry 2.4 Executive Spec - UK Registered",
+          "url": "https://www.motors.co.uk/car-details/example-camry-import-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 110000,
+          "price": 2950,
+          "source": "Private Seller",
+          "title": "Toyota Camry 2.4 (Import) - Good Runner, Long MOT",
+          "url": "https://www.gumtree.com/car-details/example-camry-import-london"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "carName": "Toyota iQ",
+  "slug": "toyota-iq",
+  "generatedAt": "2026-03-24T18:45:14.160Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota iQ",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "67-98 bhp",
+        "mpg": "58-65 mpg",
+        "reliabilityScore": "Excellent (4.5/5)",
+        "safetyRating": "5-star Euro NCAP (2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Smart ForTwo",
+          "Fiat 500",
+          "Volkswagen Up!"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "CVT gearbox can be problematic on automatic models (listen for whining or jerky acceleration)",
+          "Water pump leaks (check for coolant leaks or overheating signs)",
+          "Suspension components (bushes, shock absorbers) can wear out, especially on older models \u2013 listen for knocks over bumps",
+          "Minor electrical gremlins (check all lights, windows, and infotainment)"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "iQ2",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota iQ is a fantastic choice if you're looking for a super compact city car that's incredibly easy to park and navigate tight streets. It's got Toyota's legendary reliability, so it should be a dependable little runner, and it's surprisingly spacious inside for its size. Plus, it's very fuel-efficient, making it cheap to run.",
+        "priceAnalysis": "For a 2013 Toyota iQ, you're looking at a sweet spot in its depreciation curve. Most of the value loss has already happened, so you're buying into a stable price range. Expect to pay around \u00a34,000-\u00a35,000 for a well-maintained iQ2 with average mileage. Prices can vary a bit based on condition and exact mileage, but anything significantly above \u00a35,500 for this age would be too much.",
+        "runningCosts": "Running costs for the iQ are very low. For a 1.0L model, you can expect around 60 mpg, which at current petrol prices (approx. \u00a31.45/litre) works out to about \u00a30.11 per mile. Road tax (VED) for a 2013 1.0L iQ is typically very low, often \u00a30-\u00a320 per year due to its low CO2 emissions. Insurance is also cheap, usually falling into groups 3-6, so expect annual premiums in the \u00a3300-\u00a3600 range depending on your circumstances.",
+        "targetPrice": 4500,
+        "trimReasoning": "The iQ2 trim offers the best balance of features and value. It usually comes with alloy wheels, climate control, and keyless entry, which make it feel a bit more modern and comfortable than the basic iQ. The iQ3 adds a few more luxuries like leather, but the price jump isn't always worth it for a car of this age, and the iQ2 is perfectly equipped for daily use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "Manual air conditioning",
+            "Electric front windows",
+            "Radio/CD player with aux input"
+          ],
+          "name": "iQ",
+          "priceNew": 10250,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Automatic climate control",
+            "Keyless entry and start",
+            "Leather steering wheel",
+            "Bluetooth connectivity"
+          ],
+          "name": "iQ2",
+          "priceNew": 11750,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Leather upholstery",
+            "Automatic headlights and wipers",
+            "Satellite navigation (optional on some models)"
+          ],
+          "name": "iQ3",
+          "priceNew": 13250,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 4000,
+            "year": "2027"
+          },
+          {
+            "percentage": 22.2,
+            "value": 3500,
+            "year": "2028"
+          },
+          {
+            "percentage": 33.3,
+            "value": 3000,
+            "year": "2029"
+          },
+          {
+            "percentage": 44.4,
+            "value": 2500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Toyota iQ has already gone through its steepest depreciation curve. Buying a 2013 model now means you're getting it at a point where its value loss will be much slower in absolute terms. While it will continue to depreciate, the percentage loss year-on-year will be less significant than a newer car, making it a relatively stable purchase for short-to-medium term ownership.",
+        "totalValueLostPercent": 70
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 4395,
+          "source": "AutoTrader",
+          "title": "2013 Toyota iQ 1.0 VVT-i iQ2 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202310263434343"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 58000,
+          "price": 4650,
+          "source": "Motors.co.uk Dealer",
+          "title": "Toyota iQ 1.0 VVT-i iQ2 Hatchback 3dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202311011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 3999,
+          "source": "Independent Dealer",
+          "title": "2012 Toyota iQ 1.0 VVT-i iQ2 3dr Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202312019876543"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

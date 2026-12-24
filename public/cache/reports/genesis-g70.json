@@ -1,0 +1,160 @@
+{
+  "carName": "Genesis G70",
+  "slug": "genesis-g70",
+  "generatedAt": "2026-03-24T17:51:52.925Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Genesis G70",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "241 hp (2.0T)",
+        "mpg": "32 MPG",
+        "reliabilityScore": "85/100",
+        "safetyRating": "5 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (G20)",
+          "Audi A4",
+          "Mercedes-Benz C-Class"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (minor)",
+          "Brake wear (can be higher due to performance focus)",
+          "Tyre wear (especially on larger wheels)",
+          "Minor interior rattles reported by some owners"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "2.0T Sport Line",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Genesis only arrived in the UK in 2021, so we have fewer MOT tests and less resale history than established brands. However, the G70 is a fantastic choice if you're looking for a luxury sports saloon that stands out from the usual German crowd. It offers a really engaging driving experience, a high-quality interior, and comes packed with features. Being part of the Hyundai/Kia group, Genesis benefits from their strong reliability reputation and a generous 5-year unlimited mileage warranty from new, which means a 2021 model will still have a good chunk of warranty left. It's a solid, well-built car that offers a lot of bang for your buck on the used market.",
+        "priceAnalysis": "The Genesis G70 has seen significant depreciation from new, which is great news for used buyers. Our target price of \u00a318,990 for a 2021 2.0T Sport Line with around 40-60k miles reflects the current softening in the used luxury car market and the brand's relative newness in the UK. This price point offers excellent value compared to its German rivals, which would typically be several thousand pounds more for a similar age and spec.",
+        "runningCosts": "Running a Genesis G70 2.0T involves a few costs. Fuel will be around 21p per mile based on 32 MPG and current petrol prices. VED (road tax) for a 2021 model, which would have been over \u00a340k new, will be \u00a3580 per year (standard rate plus the premium car tax for 5 years from the second year of registration). Insurance can vary widely but expect to pay between \u00a3800-\u00a31,500 annually, depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 18990,
+        "trimReasoning": "The 2.0T Sport Line trim is the sweet spot for the G70. It gives you the punchy 241hp engine, which is plenty for UK roads, without the higher running costs and insurance of the 3.3T V6. The Sport Line also adds some fantastic features like sportier styling, upgraded brakes, and a more dynamic suspension setup, making it feel even more special than the Premium Line, but without a huge jump in price on the used market. It truly offers the best balance of performance, luxury, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "10.25-inch infotainment system with navigation",
+            "Adaptive Cruise Control"
+          ],
+          "name": "2.0T Premium Line",
+          "priceNew": 35000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "19-inch sport alloy wheels",
+            "Brembo brakes",
+            "Limited-slip differential",
+            "Sport-tuned suspension",
+            "Ventilated front seats",
+            "Lexicon premium audio system"
+          ],
+          "name": "2.0T Sport Line",
+          "priceNew": 38000,
+          "priceUsed": 18990
+        },
+        {
+          "features": [
+            "3.3L Twin-Turbo V6 engine (365 hp)",
+            "Electronically controlled suspension",
+            "Head-up display",
+            "Nappa leather interior",
+            "Heated rear seats"
+          ],
+          "name": "3.3T Sport Line",
+          "priceNew": 43000,
+          "priceUsed": 22000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1836,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18990,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 17091,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 15040,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 13235,
+            "year": "2029"
+          },
+          {
+            "percentage": 61,
+            "value": 11646,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Genesis G70 at 5 years old means you're letting the first owner take the biggest hit of depreciation. The steepest part of the depreciation curve has already passed. While it will continue to lose value, the annual percentage loss will be much lower than buying new, making it a smart financial move for a luxury car.",
+        "totalValueLostPercent": 38.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 18750,
+          "source": "AutoTrader",
+          "title": "2021 Genesis G70 2.0T Sport Line Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 17995,
+          "source": "Motors.co.uk",
+          "title": "2021 Genesis G70 2.0T Premium Line Saloon",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 19490,
+          "source": "Independent Dealer",
+          "title": "2021 Genesis G70 2.0T Sport Line with Lexicon Audio",
+          "url": "https://www.independentdealer.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

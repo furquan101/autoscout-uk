@@ -1,0 +1,162 @@
+{
+  "carName": "BMW 6 Series",
+  "slug": "bmw-6-series-f12",
+  "generationContext": "F12 (2011\u20132018)",
+  "generatedAt": "2026-03-25T13:28:27.532Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 6 Series",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "313 hp (640d)",
+        "mpg": "45-50 mpg (combined)",
+        "reliabilityScore": "Good, but maintenance can be costly",
+        "safetyRating": "5 stars (Euro NCAP, based on similar 5 Series platform)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz CLS (W218)",
+          "Audi A7 (C7)",
+          "Porsche Panamera (970)"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "N57 diesel engine timing chain wear (listen for rattles)",
+          "EGR cooler issues on diesel models",
+          "Electrical gremlins (iDrive, sensors)",
+          "Suspension components wear (bushes, control arms)",
+          "Panoramic sunroof drain blockages (can lead to water ingress)"
+        ],
+        "idealMileage": "60,000\u201375,000 miles",
+        "idealTrim": "M Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The BMW 6 Series (F12 generation, which includes the F06 Gran Coupe) is a fantastic choice if you're after a stylish, comfortable, and powerful grand tourer without breaking the bank. It offers a luxurious cabin, smooth ride, and strong performance, especially with the 640d diesel engine which is surprisingly economical for such a large car. It's a proper head-turner and feels special, perfect for long journeys and making an impression. The 2015 model is ideal as it benefits from the mid-cycle facelift, which brought subtle styling tweaks, updated iDrive software, and any early production kinks would have been ironed out.",
+        "priceAnalysis": "Okay, so the price anchor provided was for a much newer 2020 6 Series (G32 generation), which is a different beast entirely. For the F12 generation (2011-2018) we're looking at, a well-maintained 2015-2016 640d M Sport Gran Coupe with around 60,000-75,000 miles should realistically be in the \u00a318,000 - \u00a322,000 range. This is a sweet spot where the initial depreciation has hit hard, but there's still plenty of life left and you get a lot of car for your money.",
+        "runningCosts": "Running costs for a 640d will be reasonable for a luxury car of this size. You're looking at around 15-16p per mile for diesel (based on current UK prices and 45mpg). Road tax for a 2015 model will be around \u00a3240-\u00a3290 annually, depending on specific CO2 emissions. Insurance will vary a lot based on your personal circumstances, but budget \u00a3800-\u00a31500 annually. Be prepared for potentially higher maintenance costs than a regular car, as parts and labour for premium brands are pricier, so a good independent BMW specialist is key.",
+        "targetPrice": 19500,
+        "trimReasoning": "The M Sport trim is definitely the one to go for. It gives the car a much more aggressive and sporty look with its unique body kit, larger alloy wheels, and M Sport interior touches like the steering wheel and sports seats. It holds its value better than the SE or Luxury trims and is what most buyers are looking for in a 6 Series, enhancing its curb appeal and driving dynamics."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Professional Sat-Nav",
+            "Front and rear parking sensors",
+            "Xenon headlights"
+          ],
+          "name": "SE",
+          "priceNew": 60000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "Nappa leather upholstery",
+            "Comfort seats",
+            "Specific alloy wheel designs",
+            "Fine-wood interior trim options",
+            "Ambient lighting"
+          ],
+          "name": "Luxury",
+          "priceNew": 63000,
+          "priceUsed": 17500
+        },
+        {
+          "features": [
+            "M Sport aerodynamic body styling",
+            "19-inch M Sport alloy wheels",
+            "M Sport steering wheel",
+            "Sports seats",
+            "M Sport suspension",
+            "High-gloss Shadowline exterior trim"
+          ],
+          "name": "M Sport",
+          "priceNew": 65000,
+          "priceUsed": 19500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2075,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 19500,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.8,
+            "value": 17000,
+            "year": "2027"
+          },
+          {
+            "percentage": 12.9,
+            "value": 14800,
+            "year": "2028"
+          },
+          {
+            "percentage": 12.8,
+            "value": 12900,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.2,
+            "value": 11200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its steepest depreciation curve. The biggest drops in value have already happened in its early years, so while it will continue to lose value, it won't be as dramatic in percentage terms as buying a 3-year-old model. This makes a 2015 model a great value proposition for long-term ownership.",
+        "totalValueLostPercent": 42.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 18995,
+          "source": "AutoTrader",
+          "title": "2015 BMW 640d Gran Coupe M Sport Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2015/bmw/640d-gran-coupe-m-sport"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 19750,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW 6 Series 3.0 640d M Sport Gran Coupe Auto (s/s) 4dr",
+          "url": "https://www.motors.co.uk/car-details/2015/bmw/6-series/640d-m-sport-gran-coupe"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 78000,
+          "price": 17990,
+          "source": "Independent Dealer",
+          "title": "2015 BMW 640d M Sport Gran Coupe Diesel Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/2015/bmw/640d-m-sport-gran-coupe"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

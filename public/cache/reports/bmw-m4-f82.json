@@ -1,0 +1,161 @@
+{
+  "carName": "BMW M4",
+  "slug": "bmw-m4-f82",
+  "generationContext": "F82 (2014\u20132020)",
+  "generatedAt": "2026-03-25T19:32:37.022Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M4",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "425-444 hp",
+        "mpg": "25-30 MPG (real-world)",
+        "reliabilityScore": "Good for a performance car, but requires diligent maintenance.",
+        "safetyRating": "5 stars (based on BMW 4 Series Euro NCAP 2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG C63",
+          "Audi RS5",
+          "Porsche Cayman S"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Crank hub (less common than E9x, but still a concern for high-power builds)",
+          "Charge pipes (can crack under high boost)",
+          "Differential mounts (can wear over time, especially with hard driving)",
+          "Oil leaks (e.g., valve cover gasket)",
+          "Rod bearings (less common on F8x S55 engine than E9x S65, but worth checking service history for preventative maintenance on high-mileage examples)"
+        ],
+        "idealMileage": "40,000\u201350,000 miles",
+        "idealTrim": "Competition",
+        "maxOwners": 3,
+        "modelReasoning": "The F82 generation BMW M4 (2014-2020) is a fantastic choice if you're looking for a high-performance coupe that blends track capability with everyday usability. It's powered by a brilliant twin-turbo straight-six engine that delivers immense power and a thrilling driving experience. The 2018 model, being post-LCI (facelift) and having had a few years to depreciate, offers a great balance of modern features, refined dynamics, and value. It's a proper M car that still feels special and looks aggressive without being overly ostentatious.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2018 BMW M4 Competition with around 40,000-50,000 miles typically sits in the \u00a338,000 range. While a 2021 M4 Competition might be around \u00a346,879, opting for an F82 from 2018 means you're getting a very similar experience for significantly less, as the steepest part of its depreciation curve is well behind it. Prices can vary by a few thousand pounds depending on specific options, condition, and service history, so be prepared to negotiate.",
+        "runningCosts": "Running an M4 isn't cheap, but it's part of the performance car experience. Fuel costs will be significant; expect around \u00a30.26 per mile based on a realistic 25 MPG and current petrol prices of ~\u00a31.45/litre. Vehicle Excise Duty (road tax) for a 2018 model will be \u00a3190 per year, as the premium car tax supplement for cars over \u00a340k new would have expired after the first five years. Insurance will be high, likely in the range of \u00a31,000-\u00a32,500+ annually, depending on your age, location, and driving history. Servicing can also be more expensive than a regular BMW, so factor in specialist maintenance costs.",
+        "targetPrice": 38000,
+        "trimReasoning": "For the F82 M4, the Competition trim is definitely the sweet spot for value and performance. It adds an extra 19 horsepower (bringing it to 444hp), a revised adaptive M suspension for even sharper handling, lighter M Sport seats, and distinctive black exterior trim and 20-inch wheels. These upgrades make an already great car even better, without pushing the price into the much higher, more track-focused CS or GTS territory. You get a noticeable performance boost and enhanced aesthetics for a relatively small premium on the used market, making it the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Adaptive M Suspension",
+            "M Differential",
+            "Leather Upholstery",
+            "iDrive Infotainment System",
+            "19-inch Alloy Wheels"
+          ],
+          "name": "M4 (Standard)",
+          "priceNew": 57000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "444 hp Engine Output",
+            "Revised Adaptive M Suspension",
+            "Lighter M Sport Seats",
+            "Black Exterior Trim (Shadow Line)",
+            "20-inch Star-spoke Alloy Wheels"
+          ],
+          "name": "M4 Competition",
+          "priceNew": 61000,
+          "priceUsed": 39000
+        },
+        {
+          "features": [
+            "454 hp Engine Output",
+            "Carbon Fibre Bonnet and Roof",
+            "Alcantara Interior Accents",
+            "Forged Lightweight Wheels",
+            "Track-focused Suspension Tuning"
+          ],
+          "name": "M4 CS",
+          "priceNew": 89000,
+          "priceUsed": 55000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 38000,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 35000,
+            "year": "2027"
+          },
+          {
+            "percentage": 85,
+            "value": 32200,
+            "year": "2028"
+          },
+          {
+            "percentage": 78,
+            "value": 29600,
+            "year": "2029"
+          },
+          {
+            "percentage": 72,
+            "value": 27200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The F82 M4 has already taken its biggest depreciation hit. Buying a 2018 model in 2026 means you're past the steepest part of the curve. While it will continue to depreciate, the rate will be much slower, making it a relatively stable investment for a performance car. You're buying into a generation that's highly regarded and likely to hold its value better than newer, more complex models.",
+        "totalValueLostPercent": 28.42
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45500,
+          "price": 38500,
+          "source": "AutoTrader",
+          "title": "2018 BMW M4 3.0 BiTurbo Competition DCT Euro 6 (s/s) 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52100,
+          "price": 33000,
+          "source": "Motors.co.uk",
+          "title": "2019 BMW M4 3.0 BiTurbo DCT Euro 6 (s/s) 2dr",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 60200,
+          "price": 36000,
+          "source": "Independent Dealer",
+          "title": "2017 BMW M4 3.0 BiTurbo Competition DCT Euro 6 (s/s) 2dr",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

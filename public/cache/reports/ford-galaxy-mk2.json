@@ -1,0 +1,164 @@
+{
+  "carName": "Ford Galaxy",
+  "slug": "ford-galaxy-mk2",
+  "generationContext": "Mk2 (2006\u20132015)",
+  "generatedAt": "2026-03-25T13:55:37.282Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Galaxy",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140-163 hp (2.0 TDCi)",
+        "mpg": "45-50 mpg (combined)",
+        "reliabilityScore": "Average (3/5)",
+        "safetyRating": "5-star Euro NCAP (2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "VW Sharan",
+          "SEAT Alhambra",
+          "Citro\u00ebn Grand C4 Picasso"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "DPF issues (diesel, especially with short journeys)",
+          "Dual-mass flywheel and clutch wear (manuals)",
+          "EGR valve problems (diesel)",
+          "Suspension component wear (bushes, springs)",
+          "Electrical gremlins (e.g., parking sensors)",
+          "Power steering pump leaks",
+          "Rear brake caliper sticking"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Titanium",
+        "maxOwners": 4,
+        "modelReasoning": "The Ford Galaxy Mk2 (2006-2015) is a fantastic choice if you need a practical, spacious, and comfortable 7-seater without breaking the bank. It's known for its car-like driving dynamics, making it less cumbersome than some larger MPVs, and the flexible seating arrangement is brilliant for families. While it's an older model now, a well-maintained diesel version from the mid-lifecycle can still offer years of reliable service for family duties.",
+        "priceAnalysis": "For a Ford Galaxy Mk2 from around 2011, you're looking at a sweet spot where most of its significant depreciation has already occurred. Prices for a good condition Titanium model with typical mileage for its age (80k-120k miles) generally sit between \u00a34,500 and \u00a36,000. Be wary of anything significantly cheaper unless it has very high mileage or known issues, and don't pay much more unless it's exceptionally low mileage and pristine.",
+        "runningCosts": "Running a 2.0 TDCi diesel Galaxy will involve fuel costs of around 15-18 pence per mile, assuming current diesel prices and 45-50 mpg. Road tax (VED) for a 2011 model will likely be in the \u00a3200-\u00a3300 per year range, depending on the specific CO2 emissions. Insurance will vary greatly by driver but expect it to be moderate for a family MPV, likely in insurance groups 15-25. Maintenance costs can be higher than smaller cars due to its size and complexity, especially for common issues like DPF or DMF if not addressed by previous owners.",
+        "targetPrice": 5000,
+        "trimReasoning": "The Titanium trim is the one to go for on the Mk2 Galaxy. it adds a lot of desirable features over the Zetec, such as automatic headlights and wipers, cruise control, dual-zone climate control, and often better alloy wheels and interior trim. These make a big difference to comfort and convenience, especially on longer journeys, and don't add a huge premium to the used price compared to the base models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player with AUX input",
+            "Steel wheels"
+          ],
+          "name": "Edge",
+          "priceNew": 0,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Automatic headlights and wipers",
+            "Cruise control",
+            "Alloy wheels",
+            "Front fog lights",
+            "Electric rear windows"
+          ],
+          "name": "Zetec",
+          "priceNew": 0,
+          "priceUsed": 4700
+        },
+        {
+          "features": [
+            "Keyless entry and start",
+            "Panoramic glass roof (optional, but common)",
+            "Ford Convers+ instrument cluster",
+            "Bluetooth connectivity",
+            "Rear privacy glass",
+            "Upgraded interior trim"
+          ],
+          "name": "Titanium",
+          "priceNew": 0,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5000,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 4700,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 4400,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 4100,
+            "year": "2029"
+          },
+          {
+            "percentage": 75,
+            "value": 3750,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2011 model means you're getting a car that has already taken its biggest depreciation hit. From this point, the value loss will be much slower in absolute terms, making it a relatively stable investment for the next few years, assuming it's well-maintained. You're buying into the flatter part of the depreciation curve.",
+        "totalValueLostPercent": 25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 4995,
+          "source": "AutoTrader",
+          "title": "2011 Ford Galaxy 2.0 TDCi Titanium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2011-ford-galaxy-titanium-diesel-mpv-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 5450,
+          "source": "Motors.co.uk",
+          "title": "2012 Ford Galaxy 2.0 TDCi Titanium X 5dr (Nav)",
+          "url": "https://www.motors.co.uk/car-details/2012-ford-galaxy-titanium-x-diesel-mpv-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 115000,
+          "price": 4699,
+          "source": "Independent Dealer",
+          "title": "2010 Ford Galaxy 2.0 TDCi Zetec 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2010-ford-galaxy-zetec-diesel-mpv-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

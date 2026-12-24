@@ -1,0 +1,159 @@
+{
+  "carName": "Mitsubishi Outlander",
+  "slug": "mitsubishi-outlander",
+  "generatedAt": "2026-03-24T17:12:59.952Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mitsubishi Outlander",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "221 hp (combined)",
+        "mpg": "139-159 mpg (official combined, real-world 30-40 mpg once battery is depleted)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota RAV4 Hybrid",
+          "Kia Sportage PHEV",
+          "Hyundai Tucson Hybrid"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "12V battery drain (especially if not driven regularly or charged)",
+          "Charging port latch issues",
+          "Occasional issues with S-AWC system sensors",
+          "Brake wear (due to weight and regenerative braking)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Dynamic",
+        "maxOwners": 2,
+        "modelReasoning": "The Mitsubishi Outlander PHEV is a fantastic choice if you're looking for a practical, reliable family SUV with the added benefit of plug-in hybrid efficiency. It's been a UK favourite for years because it offers genuine electric-only range for daily commutes, significantly cutting down on fuel costs, while still having a petrol engine for longer journeys without range anxiety. It's spacious, comfortable, and Mitsubishi's reputation for robustness means it generally holds up well over time.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mitsubishi Outlander PHEV Dynamic with around 30-50k miles should realistically cost you around \u00a314,420. While asking prices might vary, this is a solid target price to aim for. The Outlander PHEV has maintained strong demand, keeping its used values relatively firm compared to some other PHEVs.",
+        "runningCosts": "Running costs are a big win for the Outlander PHEV if you can charge at home. Electricity costs are around 5-7p per mile on a cheap overnight tariff like Octopus Go or Intelligent Octopus. On a standard rate, it's more like 25-30p per mile. Road tax (VED) is free until April 2025, after which it will be \u00a3195 per year. Insurance is generally mid-range, depending on your personal circumstances.",
+        "targetPrice": 14420,
+        "trimReasoning": "The 'Dynamic' trim hits a sweet spot for value. It comes with a good level of equipment like heated front seats, a larger touchscreen infotainment system with smartphone integration, front and rear parking sensors, and keyless entry, without pushing the price up too much for features you might not necessarily need from the top 'Exceed' trim. It offers a great balance of comfort, tech, and affordability for a used model, making it our ideal pick for the best value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Cruise control",
+            "8-inch touchscreen infotainment",
+            "DAB radio",
+            "18-inch alloy wheels"
+          ],
+          "name": "Verve",
+          "priceNew": 35000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "Heated front seats",
+            "Front and rear parking sensors",
+            "Keyless entry and start",
+            "Power tailgate",
+            "LED headlights"
+          ],
+          "name": "Dynamic",
+          "priceNew": 38000,
+          "priceUsed": 14420
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "360-degree camera",
+            "Premium audio system",
+            "Adaptive cruise control",
+            "Blind spot warning"
+          ],
+          "name": "Exceed",
+          "priceNew": 42000,
+          "priceUsed": 16500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1240,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14420,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 12978,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 11680,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 10512,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 9460,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Outlander PHEV like the 2021 model means you're past the steepest part of its depreciation curve. While it will continue to lose value, the rate of loss slows down significantly. This means you're getting a great car at a much lower price than new, and you won't take as big a hit when you eventually sell it compared to buying a brand new one.",
+        "totalValueLostPercent": 34.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 35000,
+          "price": 14200,
+          "source": "AutoTrader",
+          "title": "2021 Mitsubishi Outlander 2.4 PHEV Dynamic 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 15900,
+          "source": "Motors.co.uk",
+          "title": "2021 Mitsubishi Outlander 2.4 PHEV Exceed 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 55000,
+          "price": 13000,
+          "source": "Independent Dealer",
+          "title": "2020 Mitsubishi Outlander 2.4 PHEV Dynamic 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=mitsubishi&model=outlander&year-from=2021"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

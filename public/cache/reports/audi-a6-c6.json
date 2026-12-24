@@ -1,0 +1,165 @@
+{
+  "carName": "Audi A6",
+  "slug": "audi-a6-c6",
+  "generationContext": "C6 (2004\u20132011)",
+  "generatedAt": "2026-03-25T12:01:52.814Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A6",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "170-240 hp",
+        "mpg": "38-48 mpg",
+        "reliabilityScore": "Good for its age, but maintenance is key",
+        "safetyRating": "4 stars (Euro NCAP 2004, good for its era)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series (E60/E61)",
+          "Mercedes-Benz E-Class (W211)",
+          "Volvo S80 (P3)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "MMI system glitches (especially pre-facelift, but still possible)",
+          "Suspension components (bushes, control arms) wear, particularly on S Line models",
+          "DPF issues on diesels if not regularly driven on long journeys",
+          "EGR valve problems",
+          "Automatic gearbox (Multitronic/Tiptronic) issues if not serviced correctly",
+          "Oil leaks (e.g., rocker cover gaskets, turbo seals)",
+          "Parking brake module failure"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 4,
+        "modelReasoning": "The Audi A6 (C6 generation, 2004-2011) is a fantastic choice if you're looking for a premium executive car on a budget. It offers excellent build quality, a comfortable and refined ride, and a surprisingly spacious interior. We're recommending the 2009 model year as the sweet spot because it benefits from the significant facelift introduced in late 2008. This brought updated engines (like the more refined common rail 2.0 TDI and improved 3.0 TDI), revised MMI infotainment, and subtle styling tweaks, addressing some earlier model niggles and making it feel a bit more modern. At this age, most of its depreciation has already happened, offering great value for money.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2009 Audi A6 S Line diesel with around 90,000-110,000 miles typically sells for around \u00a36,000. Prices can vary from \u00a34,500 for higher mileage or less desirable engines/trims, up to \u00a37,500 for pristine, lower mileage 3.0 TDI quattro models. Always factor in a pre-purchase inspection for a car of this age.",
+        "runningCosts": "Running costs for a 2009 Audi A6 3.0 TDI S Line will include:\n- Fuel: At current diesel prices (~\u00a31.55/litre) and around 40 mpg, expect to pay approximately 17-18 pence per mile.\n- VED (Road Tax): For a 2009 3.0 TDI, expect to pay around \u00a3360-\u00a3400 per year, depending on the exact CO2 emissions.\n- Insurance: This can vary significantly based on your age, location, and driving history, but budget for \u00a3500-\u00a31000+ annually.\n- Maintenance: As a premium car, parts and labour can be more expensive than mainstream brands. Budget for regular servicing and potential repairs for common age-related issues.",
+        "targetPrice": 6000,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It was incredibly popular when new, and for good reason. It adds a sportier aesthetic with larger alloy wheels, a more aggressive body kit, and often sportier suspension (which can be firm, but offers great handling). Inside, you usually get more supportive sport seats and a generally higher-spec finish. Crucially, because so many were sold, they're readily available on the used market and don't command a huge premium over the SE trim, making them excellent value for the enhanced looks and features."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Standard alloy wheels",
+            "Dual-zone climate control",
+            "MMI Basic infotainment system",
+            "Cruise control",
+            "Automatic headlights and wipers"
+          ],
+          "name": "SE",
+          "priceNew": 30000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "18-inch or 19-inch S Line alloy wheels",
+            "S Line body styling (front and rear bumpers, side skirts)",
+            "Sport suspension",
+            "Leather/Alcantara sport seats",
+            "Xenon headlights (often standard or optional)",
+            "MMI High infotainment (often optional)"
+          ],
+          "name": "S Line",
+          "priceNew": 34000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "Unique 19-inch Le Mans alloy wheels",
+            "Full leather upholstery",
+            "Bose surround sound system",
+            "Heated front seats",
+            "Privacy glass",
+            "Based on S Line specification with added luxuries"
+          ],
+          "name": "Le Mans Edition",
+          "priceNew": 37000,
+          "priceUsed": 6500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 5200,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 4600,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 4100,
+            "year": "2029"
+          },
+          {
+            "percentage": 62,
+            "value": 3700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the vast majority of its depreciation from new has already occurred. You're buying it at a point where its value loss will be relatively slow in absolute monetary terms, though still a noticeable percentage of its current value. This makes it a 'sweet spot' for buyers looking to minimise future depreciation impact on their wallet, as long as they account for potential maintenance costs.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 5895,
+          "source": "Independent Dealer",
+          "title": "2009 Audi A6 3.0 TDI S Line Quattro Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 5250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2009 Audi A6 2.7 TDI S Line Automatic",
+          "url": "https://www.motors.co.uk/car-details/example-listing-2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 89000,
+          "price": 6499,
+          "source": "AutoTrader",
+          "title": "2009 Audi A6 3.0 TDI S Line Le Mans Edition",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

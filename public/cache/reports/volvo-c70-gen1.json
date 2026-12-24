@@ -1,0 +1,163 @@
+{
+  "carName": "Volvo C70",
+  "slug": "volvo-c70-gen1",
+  "generationContext": "First Generation (1996\u20132005)",
+  "generatedAt": "2026-03-25T19:14:47.705Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo C70",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "163-240 hp",
+        "mpg": "25-30 mpg",
+        "reliabilityScore": "Good for its age, but expect age-related wear and tear.",
+        "safetyRating": "Excellent for its era, a hallmark of Volvo design."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Saab 9-3 Convertible",
+          "Audi A4 Cabriolet (B6 generation)",
+          "BMW 3 Series Convertible (E46 generation)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Convertible roof mechanism (check for smooth operation and leaks)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Suspension components (bushes, shock absorbers due to age)",
+          "Turbocharger issues on T5 models (oil leaks, worn bearings)",
+          "Rust on older examples, especially around wheel arches and sills"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "2.4T",
+        "maxOwners": 4,
+        "modelReasoning": "The first-generation Volvo C70 (1996-2005) is a stylish and comfortable coupe or convertible that offers a touch of Scandinavian luxury without breaking the bank. It's a solid choice if you're looking for a distinctive car that's generally well-built and safe for its time. We're focusing on the later models within this generation, specifically the 2003 facelift, as it ironed out some early build issues and offers a slightly more refined experience. These cars are now at the bottom of their depreciation curve, making them incredible value for money.",
+        "priceAnalysis": "Prices for the C70 Mk1 are very attractive right now, having largely bottomed out. You're looking at a car that was once quite premium for the price of a cheap city car. The key is finding a well-maintained example with a good service history, as repair costs can quickly outweigh the purchase price if neglected. Don't be afraid to haggle, but be realistic about the condition of a car this age.",
+        "runningCosts": "Running an older C70 will involve typical costs for a petrol car of its size and age. Fuel will be around 19p per mile (based on 28mpg and \u00a31.45/litre petrol). Road tax (VED) for a 2003 2.4L engine will be in the region of \u00a3300-\u00a3350 per year. Insurance can vary widely depending on your age and postcode, but for an older, less powerful model, it should be moderate. Factor in potential maintenance costs for age-related wear and tear.",
+        "targetPrice": 3200,
+        "trimReasoning": "The 2.4T trim strikes the best balance for the C70. It offers a healthy 200 horsepower, providing plenty of smooth, effortless performance for cruising, without the higher running costs or potential turbo complexities of the more powerful T5. It's also generally easier to find a well-maintained 2.4T than a T5 that hasn't been driven hard. The standard equipment levels are usually good, offering a comfortable and enjoyable driving experience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "163 hp 2.0L Turbo engine",
+            "Manual or Automatic gearbox",
+            "Climate control",
+            "CD player",
+            "Electric windows and mirrors"
+          ],
+          "name": "2.0T",
+          "priceNew": 25000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "200 hp 2.4L Turbo engine",
+            "Manual or Automatic gearbox",
+            "Leather upholstery",
+            "Premium sound system (Dolby Pro Logic)",
+            "Cruise control",
+            "Alloy wheels"
+          ],
+          "name": "2.4T",
+          "priceNew": 28000,
+          "priceUsed": 3200
+        },
+        {
+          "features": [
+            "240 hp 2.3L T5 Turbo engine",
+            "Sport suspension",
+            "Full leather sport seats",
+            "Larger alloy wheels",
+            "Performance brakes",
+            "All features from 2.4T"
+          ],
+          "name": "T5",
+          "priceNew": 32000,
+          "priceUsed": 4000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 3200,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 2800,
+            "year": "2027"
+          },
+          {
+            "percentage": 10.7,
+            "value": 2500,
+            "year": "2028"
+          },
+          {
+            "percentage": 12,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.6,
+            "value": 1900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at a point where most of its value has already been lost. Future depreciation will be minimal in absolute terms, meaning you won't lose much money if you decide to sell it in a few years, assuming you keep it in good condition. The biggest risk is unexpected repair costs rather than depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 92000,
+          "price": 3150,
+          "source": "AutoTrader",
+          "title": "2003 Volvo C70 2.4T Convertible, Full Leather, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 2895,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Volvo C70 2.4T Coupe, Automatic, Recent MOT",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 88000,
+          "price": 3995,
+          "source": "Independent Dealer",
+          "title": "2004 Volvo C70 T5 Convertible, Low Miles for Age, Rare",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

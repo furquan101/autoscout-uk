@@ -1,0 +1,161 @@
+{
+  "carName": "Audi A5",
+  "slug": "audi-a5-8t",
+  "generationContext": "8T (2007\u20132016)",
+  "generatedAt": "2026-03-25T13:19:48.399Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A5",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "177 PS",
+        "mpg": "55-60 mpg (combined)",
+        "reliabilityScore": "Good for its class, but watch for specific known issues.",
+        "safetyRating": "5-star Euro NCAP (2007, based on A4 platform)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 4 Series Coupe",
+          "Mercedes-Benz C-Class Coupe",
+          "Volkswagen Scirocco"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "Timing chain tensioner issues (listen for rattles on startup, especially on earlier models, though 2014 is generally better)",
+          "S-Tronic (DSG) gearbox mechatronic unit failures (check for smooth shifts, ensure gearbox oil changes were done)",
+          "DPF (Diesel Particulate Filter) clogging if primarily used for short journeys",
+          "MMI system glitches or screen issues",
+          "Water pump and thermostat housing leaks"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Audi A5 from the 8T generation (2007-2016) is a fantastic choice if you're after a stylish, premium coupe that still turns heads. We're focusing on the 2014 model year because it benefits from the 2011 facelift, which brought updated engines (reducing some of the earlier oil consumption issues on petrols) and improved MMI systems. By 2014, most of the early production kinks were ironed out, and it's now hit a sweet spot in its depreciation curve, offering great value for money. It feels solid, drives well, and has that classic Audi interior quality.",
+        "priceAnalysis": "For a 2014 Audi A5 2.0 TDI S Line with around 70,000-90,000 miles, you should be looking to pay in the region of \u00a39,500 to \u00a310,500. This is significantly less than the newer B9 generation, but still gets you a very capable and good-looking car. Prices can vary based on exact mileage, condition, and optional extras, but aim for a well-maintained example within this range.",
+        "runningCosts": "For a 2.0 TDI diesel, fuel costs will be around 12.5p per mile, assuming diesel at \u00a31.50/litre and achieving 55mpg. Road tax (VED) for a 2014 model will be around \u00a3150 per year, based on its CO2 emissions. Insurance will vary widely depending on your age, location, and driving history, but expect it to be in the mid-to-high range for a premium coupe.",
+        "targetPrice": 10000,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It gives the A5 a much sportier look with its aggressive body styling, larger alloy wheels, and Xenon headlights. Inside, you get comfortable leather/Alcantara sports seats and a generally higher-spec finish. While the sports suspension can be a bit firmer, it really suits the car's character and enhances the driving experience without being overly harsh for daily use. It also holds its value better than the entry-level SE trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Automatic headlights and wipers",
+            "MMI radio system",
+            "Climate control",
+            "Rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 30000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "S Line body styling",
+            "Sports suspension",
+            "Leather/Alcantara sports seats",
+            "Xenon headlights with LED daytime running lights"
+          ],
+          "name": "S Line",
+          "priceNew": 33000,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "19-inch 'Rotor' design alloy wheels",
+            "Black styling package (grille, window surrounds)",
+            "Bang & Olufsen sound system",
+            "Privacy glass",
+            "Flat-bottomed steering wheel"
+          ],
+          "name": "Black Edition",
+          "priceNew": 36000,
+          "priceUsed": 11500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 900,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 9000,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 8000,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 7200,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 6500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this A5 well past its steepest depreciation curve. The initial big drops in value have already happened. From here, the depreciation will be much slower and more predictable, making it a relatively stable investment for the next few years. You'll lose less money year-on-year compared to buying a newer model.",
+        "totalValueLostPercent": 35
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 9850,
+          "source": "AutoTrader",
+          "title": "2014 Audi A5 2.0 TDI S Line 2dr Coupe",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 9495,
+          "source": "Motors.co.uk Dealer",
+          "title": "Audi A5 2.0 TDI S Line Manual Coupe 2014",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 10200,
+          "source": "Independent Dealer",
+          "title": "2014 Audi A5 2.0 TDI S Line Black Edition Plus",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

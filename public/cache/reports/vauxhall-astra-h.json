@@ -1,0 +1,160 @@
+{
+  "carName": "Vauxhall Astra",
+  "slug": "vauxhall-astra-h",
+  "generationContext": "Astra H (2004\u20132010)",
+  "generatedAt": "2026-03-25T20:11:18.949Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Astra",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "105-115 hp (1.6L)",
+        "mpg": "35-42 mpg (real-world)",
+        "reliabilityScore": "Average for its age, some common electrical and suspension issues.",
+        "safetyRating": "5 stars (Euro NCAP 2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk2)",
+          "Volkswagen Golf (Mk5)",
+          "Honda Civic (8th Gen)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rear suspension bushes can wear out, leading to knocking noises.",
+          "Electrical gremlins (e.g., central locking, dashboard lights).",
+          "EGR valve issues on diesel models (less relevant for petrol).",
+          "Steering rack issues (power steering pump failure).",
+          "Water pump failure (especially on 1.6/1.8 petrol engines)."
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SRi",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Astra H (2004-2010) is a really solid choice if you're after a super affordable, practical, and dependable hatchback. It's been around for ages, so parts are cheap and easy to find, and most mechanics know them inside out. It's not going to set your world on fire with performance, but it's comfortable enough for daily driving and surprisingly spacious for a family car. It's well past its major depreciation, so you're buying at the bottom of the curve.",
+        "priceAnalysis": "For an Astra H, you're looking at a car that's already seen its biggest depreciation. Prices are very low, making it an excellent budget option. The key is finding one that's been well-maintained rather than focusing too much on minor price differences. Expect prices to vary based on condition, mileage, and service history, but generally, they're in the low thousands.",
+        "runningCosts": "Running costs for a 1.6L petrol Astra H are generally low. Fuel will be around 15-18 pence per mile at current petrol prices (assuming 38mpg and \u00a31.45/litre). Road tax (VED) will depend on the exact CO2 emissions but typically falls into the \u00a3180-\u00a3250 per year bracket for models of this age. Insurance is usually quite affordable as it's a common car with readily available parts. Servicing is also inexpensive.",
+        "targetPrice": 2500,
+        "trimReasoning": "The SRi trim is the sweet spot for the Astra H. It gives you a sportier look with alloy wheels, a slightly firmer suspension (which still rides well), and usually comes with a few more creature comforts like air conditioning and electric windows as standard. It feels a bit more special than the basic models without adding much to the purchase price or running costs, making it great value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Electric front windows",
+            "Remote central locking",
+            "Steel wheels"
+          ],
+          "name": "Life",
+          "priceNew": 13000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sports seats",
+            "Front fog lights",
+            "Air conditioning",
+            "Electric heated door mirrors"
+          ],
+          "name": "SXi",
+          "priceNew": 14500,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "Cruise control",
+            "Half-leather seats (optional)",
+            "Onboard computer"
+          ],
+          "name": "SRi",
+          "priceNew": 16000,
+          "priceUsed": 2700
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 6,
+            "value": 2350,
+            "year": "2027"
+          },
+          {
+            "percentage": 12,
+            "value": 2200,
+            "year": "2028"
+          },
+          {
+            "percentage": 18,
+            "value": 2050,
+            "year": "2029"
+          },
+          {
+            "percentage": 24,
+            "value": 1900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It's already lost almost all of its value, so you won't see significant drops from here. Any further depreciation will be minimal, making it a very cost-effective car to own in terms of value retention from your purchase price.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 2495,
+          "source": "AutoTrader",
+          "title": "2008 Vauxhall Astra 1.6 SRi 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Vauxhall Astra 1.6 SXi 5dr",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 2850,
+          "source": "Independent Dealer",
+          "title": "2009 Vauxhall Astra 1.8 SRi XP Pack 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "carName": "Mercedes R-Class",
+  "slug": "mercedes-r-class",
+  "generatedAt": "2026-03-24T18:10:44.606Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes R-Class",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "224-265 hp",
+        "mpg": "28-32 mpg (combined)",
+        "reliabilityScore": "Average for its age, but expect higher maintenance costs for a luxury brand.",
+        "safetyRating": "Not officially rated by Euro NCAP in its final form, but generally considered safe for its era."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi Q7 (first generation)",
+          "Volvo XC90 (first generation)",
+          "Volkswagen Sharan"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Air suspension failures (expensive to fix)",
+          "Electrical gremlins (e.g., infotainment, sensors)",
+          "Transmission issues (especially on higher mileage examples)",
+          "Rust on older body panels and subframes",
+          "Diesel Particulate Filter (DPF) issues if not driven on long runs"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "R350 CDI Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Mercedes R-Class is a bit of a niche choice, but if you need serious space and luxury on a budget, it's worth a look. It offers a huge cabin, comfortable ride, and that classic Mercedes feel. It's essentially a luxury MPV with SUV styling, making it great for families who need seven proper seats. Because it wasn't a huge seller and it's an older luxury car, prices have fallen dramatically, offering a lot of car for the money. Just be prepared for potentially higher running costs and maintenance than a mainstream MPV.",
+        "priceAnalysis": "As an older, large luxury vehicle, the R-Class has already taken a massive depreciation hit. Prices are now very low, making it an attractive proposition if you're looking for maximum space and comfort for minimal outlay. Expect to pay significantly less than for a comparable newer SUV. The market for these is small, so good deals can be found, but also be wary of examples that have been neglected.",
+        "runningCosts": "Running an R-Class, especially the diesel, can be a bit pricey. Fuel costs for the R350 CDI will be around 22-25 pence per mile, assuming current diesel prices and 30 mpg. Road tax (VED) for a 2010 model will be in the higher bands, likely \u00a3395-\u00a3600 per year. Insurance will also be on the higher side due to it being a large, older Mercedes, potentially \u00a3700-\u00a31200+ annually depending on your circumstances. Maintenance can be expensive, particularly if the air suspension needs attention, so factor in a healthy contingency fund.",
+        "targetPrice": 7500,
+        "trimReasoning": "The R350 CDI Sport trim offers a great balance of power, comfort, and features. The 3.0-litre V6 diesel engine provides plenty of torque for a large vehicle, making it feel effortless on motorways. The 'Sport' trim usually adds a slightly more dynamic look with larger wheels and some interior enhancements, without compromising too much on the R-Class's renowned ride comfort. It's also one of the more common and desirable trims on the used market, making it easier to find a well-maintained example."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Automatic climate control",
+            "Cruise control",
+            "Parking sensors",
+            "Electric front seats",
+            "Alloy wheels"
+          ],
+          "name": "R300 CDI SE",
+          "priceNew": 39000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "Sport styling package",
+            "Larger alloy wheels",
+            "Sports seats",
+            "Satellite navigation",
+            "Bi-xenon headlights",
+            "Air suspension"
+          ],
+          "name": "R350 CDI Sport",
+          "priceNew": 45000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Premium leather interior",
+            "Rear-seat entertainment system",
+            "Panoramic sunroof",
+            "Heated and ventilated seats",
+            "Keyless entry and start",
+            "Upgraded sound system"
+          ],
+          "name": "R350 CDI Grand Edition",
+          "priceNew": 52000,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.3,
+            "value": 6500,
+            "year": "2027"
+          },
+          {
+            "percentage": 15.4,
+            "value": 5500,
+            "year": "2028"
+          },
+          {
+            "percentage": 18.2,
+            "value": 4500,
+            "year": "2029"
+          },
+          {
+            "percentage": 22.2,
+            "value": 3500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The R-Class has already suffered its most significant depreciation. Buying a 2010 model now means you're getting it at or near its depreciation floor. While it will continue to lose value, the monetary loss year-on-year will be relatively small compared to its original price or even a newer used car. This makes it a 'sweet spot' for value retention in absolute terms, though percentage-wise, it will still decline.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 6995,
+          "source": "AutoTrader",
+          "title": "2010 Mercedes-Benz R-Class R350 CDI Sport 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 118000,
+          "price": 5990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2009 Mercedes-Benz R-Class R320 CDI SE 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 92000,
+          "price": 8499,
+          "source": "Independent Dealer",
+          "title": "2011 Mercedes-Benz R-Class R350 CDI Grand Edition 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

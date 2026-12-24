@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Scirocco",
+  "slug": "volkswagen-scirocco",
+  "generatedAt": "2026-03-24T17:40:09.386Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Scirocco",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "180-220 hp",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (2009, based on Golf VI platform)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi TT",
+          "BMW 1 Series Coupe",
+          "Renault Megane Coupe"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "DSG gearbox issues (mechatronics unit, clutch wear)",
+          "Timing chain tensioner problems on some TSI engines (check service history)",
+          "Water pump leaks",
+          "Rear suspension bush wear",
+          "Electrical gremlins (e.g., window regulators)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "R-Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Scirocco is a fantastic choice if you're after a stylish, sporty coupe that's still practical enough for daily driving. It's based on the solid VW Golf platform, so it handles well and feels well-built. It stands out from the crowd with its distinctive looks, and you get that premium VW feel without the premium price tag of an Audi TT. It's a fun car to drive, whether you're on a motorway cruise or tackling some twisty B-roads.",
+        "priceAnalysis": "For a 2016 Scirocco R-Line with typical mileage (60k-80k), you should be looking to pay around \u00a39,000-\u00a310,500 in the current UK market (Feb 2026). Prices can vary a bit depending on the engine, specific options, and condition, but this range gives you a good benchmark. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.",
+        "runningCosts": "Running a 2.0 TSI petrol Scirocco will cost you roughly 17p per mile in fuel, assuming petrol at \u00a31.50/litre and 40mpg. Road tax (VED) for a 2016 model will be around \u00a3220-\u00a3250 per year, depending on the exact CO2 emissions. Insurance will likely be in groups 25-35, so expect moderate costs, especially for younger drivers. Servicing costs are reasonable for a VW, but watch out for potential DSG gearbox maintenance if it hasn't been done.",
+        "targetPrice": 9500,
+        "trimReasoning": "The R-Line trim is definitely the one to go for if you want the full Scirocco experience. It gets you a much sportier look with the R-Line body kit, bigger 19-inch alloy wheels, and often a more premium interior with leather seats and upgraded infotainment. It really enhances the car's already striking appearance and makes it feel a bit more special without jumping to the much more expensive 'R' performance model. You get the best blend of style, features, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Air conditioning",
+            "DAB radio with CD player",
+            "Sports seats",
+            "Electric windows"
+          ],
+          "name": "Scirocco (Base)",
+          "priceNew": 21500,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "18-inch 'Interlagos' alloy wheels",
+            "Satellite navigation",
+            "Dual-zone climate control",
+            "Alcantara/cloth sports seats",
+            "Automatic headlights and wipers"
+          ],
+          "name": "Scirocco GT",
+          "priceNew": 25000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "R-Line body styling kit",
+            "19-inch 'Lugano' alloy wheels",
+            "Full leather interior",
+            "Heated front seats",
+            "Upgraded infotainment system",
+            "Front and rear parking sensors"
+          ],
+          "name": "Scirocco R-Line",
+          "priceNew": 27500,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 8500,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 7600,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 6800,
+            "year": "2029"
+          },
+          {
+            "percentage": 63,
+            "value": 6000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Scirocco has already taken its biggest depreciation hit, especially being a car that ceased production in 2017. Buying a 2016 model now means you're getting it at a point where its value loss will be much slower in percentage terms compared to a newer car. You're essentially buying into its 'sweet spot' where the initial steep drop is over, and it should hold its value relatively well for its age over the next few years.",
+        "totalValueLostPercent": 37
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 8995,
+          "source": "AutoTrader",
+          "title": "2016 Volkswagen Scirocco 2.0 TSI GT 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 10450,
+          "source": "Motors.co.uk",
+          "title": "2016 Volkswagen Scirocco 2.0 TSI R-Line 3dr DSG",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 78000,
+          "price": 9199,
+          "source": "Independent Dealer",
+          "title": "2016 Volkswagen Scirocco 1.4 TSI R-Line 3dr",
+          "url": "https://www.exampledealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

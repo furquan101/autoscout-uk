@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen T-Roc",
+  "slug": "volkswagen-t-roc",
+  "generatedAt": "2026-03-24T15:46:54.171Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen T-Roc",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150hp",
+        "mpg": "47 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Qashqai",
+          "Skoda Karoq",
+          "SEAT Ateca"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (software updates often fix these)",
+          "Occasional DSG gearbox hesitation (if automatic)",
+          "Some reports of water pump issues on the 1.5 TSI engine"
+        ],
+        "idealMileage": "30,000\n\n\u201350,000 miles",
+        "idealTrim": "SEL",
+        "maxOwners": 2,
+        "modelReasoning": "The T-Roc is a really solid choice if you're looking for a compact SUV. It blends the practicality and higher driving position of an SUV with the agile feel of a hatchback. It's stylish, well-built with that typical VW quality, and generally good to drive. It's a popular car in the UK for a reason!",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 T-Roc 1.5 TSI SE with 30,000-50,000 miles should be around \u00a316,180. Our target price reflects a good deal for a mid-range trim like the SEL, accounting for slight variations in mileage and condition. Don't be afraid to negotiate a little!",
+        "runningCosts": "Fuel: Expect around 14p per mile based on current UK petrol prices and 47 MPG. VED (Road Tax): This will be \u00a3180 per year, which is the standard rate for cars registered after April 2017. Insurance: This varies a lot, but budget for \u00a3500-\u00a3800 annually, depending on your age, location, and driving history.",
+        "targetPrice": 16180,
+        "trimReasoning": "The SEL trim is our top pick for value. It adds some really nice features over the base SE, like the digital cockpit (which looks great!), built-in sat nav, LED headlights, and dual-zone climate control, making it feel much more premium. You get a lot more tech and comfort without jumping to the significantly higher price tag of the R-Line, making it a smart buy on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17\" alloy wheels",
+            "8\" touchscreen infotainment system",
+            "Apple CarPlay/Android Auto",
+            "Adaptive Cruise Control",
+            "Front Assist with City Emergency Braking"
+          ],
+          "name": "SE",
+          "priceNew": 21000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "Digital Cockpit Pro",
+            "Discover Media Navigation system",
+            "LED headlights",
+            "Dual-zone climate control",
+            "Front and rear parking sensors",
+            "18\" alloy wheels"
+          ],
+          "name": "SEL",
+          "priceNew": 24000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "R-Line styling pack (sportier bumpers, side skirts)",
+            "Sports suspension",
+            "19\" 'Suzuka' alloy wheels",
+            "Sports comfort seats",
+            "Progressive steering"
+          ],
+          "name": "R-Line",
+          "priceNew": 27000,
+          "priceUsed": 17000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1084.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 16180,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 14723,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.7,
+            "value": 13545,
+            "year": "2028"
+          },
+          {
+            "percentage": 77.8,
+            "value": 12597,
+            "year": "2029"
+          },
+          {
+            "percentage": 73.2,
+            "value": 11841,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old T-Roc means you're letting the first owner take the biggest hit on depreciation. This car has already lost a significant chunk of its value, so you'll benefit from a much slower depreciation curve going forward. It's a great time to buy and enjoy it without worrying about huge losses when you eventually sell.",
+        "totalValueLostPercent": 26.8
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 16495,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen T-Roc 1.5 TSI EVO SEL 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 15990,
+          "source": "Motors.co.uk",
+          "title": "2021 Volkswagen T-Roc 1.5 TSI EVO SE 5dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 32000,
+          "price": 17250,
+          "source": "Independent Dealer",
+          "title": "2021 Volkswagen T-Roc 1.5 TSI EVO R-Line 5dr DSG",
+          "url": "https://www.independentdealer.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

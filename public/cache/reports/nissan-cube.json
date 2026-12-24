@@ -1,0 +1,157 @@
+{
+  "carName": "Nissan Cube",
+  "slug": "nissan-cube",
+  "generatedAt": "2026-03-24T18:17:50.070Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Cube",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "108bhp",
+        "mpg": "44.1 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "Not officially rated by Euro NCAP for the UK market, but expected to be 3-4 stars based on similar era Nissans."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Jazz",
+          "Toyota Yaris",
+          "Suzuki Ignis"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Keep an eye out for rust, especially around the wheel arches and sills, as it's an older car.",
+          "If it's an automatic (CVT), make sure the gearbox feels smooth with no jerking or slipping \u2013 Nissan CVTs from this era can sometimes be problematic if not maintained.",
+          "Also, check all the electrics like windows and central locking, as minor gremlins can appear with age."
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "1.6 Kaizen",
+        "maxOwners": 3,
+        "modelReasoning": "The Nissan Cube is a super quirky and practical choice if you want something different! It's got a surprisingly spacious interior for its size, great visibility, and it's generally a reliable little runner thanks to its proven Nissan engine. It's perfect for city driving and stands out from the crowd.",
+        "priceAnalysis": "Because of its unique looks, the Cube isn't for everyone, which means used prices are quite low. You can get a lot of character and practicality for your money. Prices have largely bottomed out due to its age, so you're buying into a stable value point.",
+        "runningCosts": "For the 1.6L petrol manual, you're looking at around 44.1 mpg. With petrol at roughly \u00a31.45/litre (approx \u00a36.59/gallon), that's about 15 pence per mile. Road tax for a 2010 1.6L Cube would be around \u00a3200-\u00a3240 per year (Band J/K depending on exact CO2). Insurance groups are generally low, making it affordable to insure for most drivers.",
+        "targetPrice": 4500,
+        "trimReasoning": "The Kaizen trim is definitely the one to go for. It adds some really nice-to-have features like sat-nav, rear parking sensors, and keyless entry, which make daily life a bit easier without adding much to the price on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Climate control",
+            "16-inch alloy wheels",
+            "Bluetooth connectivity",
+            "CD player",
+            "Electric windows"
+          ],
+          "name": "1.6 Acenta",
+          "priceNew": 0,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "All Acenta features",
+            "Nissan Connect satellite navigation",
+            "Rear parking sensors",
+            "Keyless entry and start",
+            "Privacy glass"
+          ],
+          "name": "1.6 Kaizen",
+          "priceNew": 0,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Manual air conditioning",
+            "Steel wheels",
+            "Electric front windows",
+            "CD player"
+          ],
+          "name": "1.6 S",
+          "priceNew": 0,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 425,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 4000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 3600,
+            "year": "2028"
+          },
+          {
+            "percentage": 11.1,
+            "value": 3200,
+            "year": "2029"
+          },
+          {
+            "percentage": 12.5,
+            "value": 2800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is already well past its steepest depreciation curve. You're buying it at a point where it's lost most of its value, so future depreciation will be much slower in absolute terms, though still a percentage of its remaining value.",
+        "totalValueLostPercent": 37.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 72000,
+          "price": 4795,
+          "source": "Independent Dealer",
+          "title": "2010 Nissan Cube 1.6 Kaizen - Unique & Spacious",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 3499,
+          "source": "Motors.co.uk Dealer",
+          "title": "2009 Nissan Cube 1.6 Acenta - Great City Car",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 65000,
+          "price": 5250,
+          "source": "AutoTrader",
+          "title": "2011 Nissan Cube 1.6 Kaizen - Low Mileage Example",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

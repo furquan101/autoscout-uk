@@ -1,0 +1,161 @@
+{
+  "carName": "Mercedes EQC",
+  "slug": "mercedes-eqc",
+  "generatedAt": "2026-03-24T16:23:33.714Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes EQC",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "402 hp",
+        "mpg": "2.5 mi/kWh (real-world efficiency)",
+        "reliabilityScore": "Good, but watch for early software quirks",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi e-tron",
+          "Jaguar I-Pace",
+          "BMW iX3"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Software glitches (infotainment, app connectivity)",
+          "12V battery drain (can leave the car immobilised)",
+          "Faster tyre wear due to vehicle weight and instant torque",
+          "Potential charging port issues (less common, but reported)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "AMG Line Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes EQC is a fantastic choice if you're looking for a luxurious, comfortable, and powerful electric SUV. It offers that classic Mercedes quality feel inside, with a smooth and quiet ride that makes longer journeys a breeze. The 80kWh usable battery, which is liquid-cooled for better longevity, provides a decent real-world range, making it practical for most daily driving and even longer trips with a bit of planning. It's a premium EV that has seen significant depreciation, making it much more affordable on the used market now.",
+        "priceAnalysis": "Used EQC prices have fallen quite a bit since new, especially with the wider EV market adjustments. For a 2020 model with around 30,000-50,000 miles, you should be looking to pay in the range of \u00a322,000-\u00a326,000. This is a significant drop from its original price, offering great value for a premium electric SUV. Compared to a 2020 Audi e-tron at around \u00a326,000, the EQC often offers similar luxury for a slightly lower price point, making it a compelling option.",
+        "runningCosts": "Running an EQC can be very cost-effective, especially if you charge at home. Based on real-world efficiency of about 2.5 mi/kWh: at a standard home rate (24.5p/kWh), it's about 9.7p/mile, costing around \u00a3970 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 3.6p/mile, or roughly \u00a3356 a year for 10,000 miles \u2013 saving you over \u00a3600 annually! Road tax for EVs is free until April 2025, then it's \u00a3195 per year. Insurance will be on the higher side due to it being a premium EV, likely ranging from \u00a3800-\u00a31,500+ depending on your personal circumstances.",
+        "targetPrice": 24000,
+        "trimReasoning": "The AMG Line Premium trim hits a sweet spot for value. It builds on the already well-equipped AMG Line by adding desirable features like a larger media display, a premium sound system, augmented reality navigation, and a 360-degree camera. These extras significantly enhance the driving experience and comfort without pushing the price up as much as the top-tier Premium Plus, which often adds features you might not use daily. It feels luxurious and modern without breaking the bank on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "MBUX infotainment system with voice control",
+            "19-inch AMG alloy wheels",
+            "LED headlights",
+            "Heated front seats",
+            "Parking package with reversing camera"
+          ],
+          "name": "AMG Line",
+          "priceNew": 65000,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "All AMG Line features plus:",
+            "Larger 10.25-inch media display",
+            "Burmester surround sound system",
+            "Augmented reality navigation",
+            "360-degree camera",
+            "Wireless phone charging"
+          ],
+          "name": "AMG Line Premium",
+          "priceNew": 70000,
+          "priceUsed": 24000
+        },
+        {
+          "features": [
+            "All AMG Line Premium features plus:",
+            "Electric sliding sunroof",
+            "Multibeam LED headlights",
+            "Head-up display",
+            "Driving Assistance Package",
+            "Energizing Comfort control"
+          ],
+          "name": "AMG Line Premium Plus",
+          "priceNew": 75000,
+          "priceUsed": 26500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2275,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 24000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 20400,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 18000,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.5,
+            "value": 16200,
+            "year": "2029"
+          },
+          {
+            "percentage": 62.1,
+            "value": 14900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 EQC in 2026 means you're getting a car that has already taken a significant hit in depreciation from its new price. The steepest part of the depreciation curve has passed, so while it will continue to lose value, the rate of loss should be slower than in its first few years. This makes it a 'sweet spot' for a used buyer, as you get a luxury EV at a much more accessible price point.",
+        "totalValueLostPercent": 37.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42500,
+          "price": 23750,
+          "source": "AutoTrader",
+          "title": "2020 Mercedes-Benz EQC 400 4MATIC AMG Line Premium 80kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 24995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Mercedes EQC 400 4MATIC AMG Line Premium Plus 80kWh 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 51000,
+          "price": 22500,
+          "source": "Independent Dealer",
+          "title": "2019 Mercedes-Benz EQC 400 4MATIC AMG Line 80kWh 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2019XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

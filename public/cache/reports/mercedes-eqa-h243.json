@@ -1,0 +1,162 @@
+{
+  "carName": "Mercedes EQA",
+  "slug": "mercedes-eqa-h243",
+  "generationContext": "H243 (2021\u2013present)",
+  "generatedAt": "2026-03-25T13:18:02.686Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes EQA",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "190-292 hp",
+        "mpg": "3.5 mi/kWh",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai IONIQ 5",
+          "Kia EV6",
+          "VW ID.4"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Check for any software glitches, especially with the MBUX infotainment system, though most should be resolved by now.",
+          "While capable of 100kW DC charging, real-world speeds can vary, so ensure it charges consistently.",
+          "As with all heavier EVs, check tyre wear, especially on the inner edges, as they can go through tyres quicker.",
+          "Always ask for a battery health report if available, though the EQA's liquid-cooled battery system is robust and degradation is typically low (around 1.8% per year)."
+        ],
+        "idealMileage": "40,000\u201350,000 miles",
+        "idealTrim": "EQA 250 AMG Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes EQA is a fantastic choice if you're looking for a premium compact electric SUV. It offers that classic Mercedes comfort and build quality, but with the added benefits of electric driving \u2013 smooth, quiet, and instant torque. It's a stylish car that feels a bit more special than some of its rivals, and the 2022 models have had a couple of years to iron out any very early production kinks, making them a solid used buy.",
+        "priceAnalysis": "The used EV market has seen some big shifts recently, especially with Tesla's price cuts impacting everything. The EQA, being a premium brand, has depreciated from new, making a 2022 model a much more accessible option now. Our target price of around \u00a317,720 for a 3-4 year old model reflects this market adjustment. When buying, always check the battery's State of Health (SoH) if possible, though with liquid cooling and expected degradation of only about 1.8% per year, a 2022 model should still have excellent battery capacity, likely around 91-93% SoH (54.6-55.8 kWh usable).",
+        "runningCosts": "Running an EQA can be incredibly cheap, especially if you charge at home. On a standard home rate (Ofgem cap 24.5p/kWh), you're looking at about 7.1p/mile, which is roughly \u00a3710 a year for 10,000 miles. But the real savings come with a smart EV tariff like Octopus Go or Intelligent Octopus, dropping to around 2.6p/mile, or just \u00a3261 a year for 10,000 miles \u2013 that's a huge saving of \u00a3449 annually! Road tax is free until April 2025, then it's \u00a3195 per year. Insurance will vary, but expect it to be moderate for a premium EV.",
+        "targetPrice": 17720,
+        "trimReasoning": "The EQA 250 AMG Line is our pick for the best value. It gives you the sporty looks and upgraded interior features of the AMG Line (like the nicer seats and body kit) without the higher price tag and slightly reduced range of the more powerful 300 or 350 models. The 250's 190hp is plenty for everyday driving, and its range is very practical."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED high-performance headlamps",
+            "MBUX infotainment system",
+            "Reversing camera",
+            "Heated front seats"
+          ],
+          "name": "EQA 250 Progressive Line",
+          "priceNew": 44000,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "19-inch AMG alloy wheels",
+            "AMG body styling",
+            "Artico/Dinamica microfibre upholstery",
+            "Sport seats",
+            "Privacy glass",
+            "Multifunction sports steering wheel"
+          ],
+          "name": "EQA 250 AMG Line",
+          "priceNew": 46500,
+          "priceUsed": 17720
+        },
+        {
+          "features": [
+            "All-wheel drive (4MATIC)",
+            "More powerful 228hp motor",
+            "19-inch AMG alloy wheels",
+            "AMG body styling",
+            "Artico/Dinamica microfibre upholstery",
+            "Sport seats"
+          ],
+          "name": "EQA 300 4MATIC AMG Line",
+          "priceNew": 50000,
+          "priceUsed": 20000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1730,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 17720,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.4,
+            "value": 15500,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.2,
+            "value": 13500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.7,
+            "value": 12000,
+            "year": "2029"
+          },
+          {
+            "percentage": 60.9,
+            "value": 10800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 EQA in 2026 means you're letting the first few years of steep depreciation hit the original owner. EVs tend to lose a lot of their value in the first 2-3 years, so by picking a 3-4 year old model, you're entering the market at a much more stable point in its value curve. The price should continue to drop, but at a slower rate, making it a good balance between initial cost and future resale.",
+        "totalValueLostPercent": 39.05
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 17995,
+          "source": "AutoTrader",
+          "title": "2022 Mercedes-Benz EQA 250 AMG Line 66.5kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 16750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Mercedes-Benz EQA 250 Progressive Line 66.5kWh Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 20500,
+          "source": "Independent Dealer",
+          "title": "2022 Mercedes-Benz EQA 300 4MATIC AMG Line 66.5kWh Auto 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2022XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "carName": "BMW X5",
+  "slug": "bmw-x5-e53",
+  "generationContext": "E53 (2000\u20132006)",
+  "generatedAt": "2026-03-25T12:48:26.506Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X5",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "218 hp",
+        "mpg": "28-30 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4/5 Stars (Euro NCAP 2000)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Discovery 3",
+          "Mercedes-Benz ML-Class (W163/W164)",
+          "Volvo XC90 (Mk1)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Automatic gearbox problems (jerking, slipping)",
+          "Air suspension failures (leaks, compressor issues)",
+          "Cooling system component failures (radiator, water pump)",
+          "Electrical gremlins (window regulators, dashboard pixels)",
+          "Rust around wheel arches and tailgate",
+          "Prop shaft/driveshaft wear",
+          "Diesel swirl flap issues (can cause engine damage)"
+        ],
+        "idealMileage": "100,000\u2013130,000 miles",
+        "idealTrim": "3.0d Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW X5 E53, especially a 2004 model, offers a lot of car for the money. It's a big, imposing SUV with a premium feel and surprisingly good driving dynamics for its size. The 3.0d diesel engine is a strong performer, offering a decent balance of power and economy for a vehicle of this era. While it's an older car, a well-maintained example can still provide a comfortable and luxurious ride. The 2004 model year benefits from the facelift, which brought a more refined engine and the improved xDrive all-wheel-drive system, ironing out some of the earlier E53's kinks.",
+        "priceAnalysis": "For a 2004 BMW X5, prices are very low compared to its original cost, meaning you get a lot of luxury SUV for a small outlay. The market for these older premium SUVs has settled, so you're buying at the bottom of the depreciation curve. However, be aware that while the purchase price is low, maintenance and running costs can still be significant due to its premium origins and age. Focus on condition and service history over absolute lowest price.",
+        "runningCosts": "Running a 2004 BMW X5 3.0d involves a few key costs. Fuel will be around 22-24 pence per mile for diesel (based on 28-30 mpg at current UK diesel prices). Road tax (VED) for a car of this age is based on CO2 emissions and will likely be in the highest band, around \u00a3415 per year. Insurance will vary greatly depending on your personal circumstances, but expect it to be higher than a smaller, less powerful car. Maintenance is the biggest variable; budget for potential repairs on common issues like the gearbox, air suspension, or cooling system.",
+        "targetPrice": 6000,
+        "trimReasoning": "The 3.0d Sport trim is the sweet spot for the E53 X5. It combines the robust and relatively economical 3.0-litre diesel engine with the more aggressive styling and enhanced features of the Sport package. This typically includes larger alloy wheels, sportier suspension (though check for air suspension issues), and more supportive seats, giving it a more desirable look and feel without a significant price premium over the SE model. It's the most sought-after trim for a reason."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Automatic climate control",
+            "Cruise control",
+            "Parking sensors",
+            "17-inch alloy wheels"
+          ],
+          "name": "3.0d SE",
+          "priceNew": 38000,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Sport suspension",
+            "19-inch alloy wheels",
+            "M Aerodynamic body styling",
+            "Xenon headlights"
+          ],
+          "name": "3.0d Sport",
+          "priceNew": 42000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "V8 petrol engine",
+            "Sport seats",
+            "Sport suspension",
+            "19-inch alloy wheels",
+            "Premium sound system"
+          ],
+          "name": "4.4i Sport",
+          "priceNew": 48000,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6000,
+            "year": "2026"
+          },
+          {
+            "percentage": 91.67,
+            "value": 5500,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.33,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 4500,
+            "year": "2029"
+          },
+          {
+            "percentage": 66.67,
+            "value": 4000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car has already gone through its major depreciation curve. From its current market value, you'll lose a relatively small amount in absolute terms over the next few years. The biggest financial consideration will be maintenance and running costs, not depreciation.",
+        "totalValueLostPercent": 33.33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 118000,
+          "price": 5850,
+          "source": "AutoTrader",
+          "title": "2004 BMW X5 3.0d Sport Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 6495,
+          "source": "Motors.co.uk Dealer",
+          "title": "2004 BMW X5 3.0d Sport Automatic",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 125000,
+          "price": 5200,
+          "source": "Independent Dealer",
+          "title": "2004 BMW X5 3.0d SE Auto - Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

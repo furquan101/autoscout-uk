@@ -1,0 +1,165 @@
+{
+  "carName": "Abarth Punto",
+  "slug": "abarth-punto-gen1",
+  "generationContext": "Punto Abarth (2007-2009) (2007\u20132009)",
+  "generatedAt": "2026-03-25T19:19:18.953Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Abarth Punto",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "155-180 hp",
+        "mpg": "30-35 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (based on Grande Punto)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta ST (Mk6/Mk7)",
+          "Mini Cooper S (R56)",
+          "Renault Clio 197/200"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking, warning lights)",
+          "Suspension component wear (bushes, dampers)",
+          "Turbocharger issues (wastegate, oil leaks) if not maintained",
+          "M32 gearbox bearing issues",
+          "Rust, especially around wheel arches and sills",
+          "High brake wear"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "Abarth Grande Punto (standard)",
+        "maxOwners": 4,
+        "modelReasoning": "The Abarth Punto is a fantastic little hot hatch for those who want something a bit different from the usual Fiestas and Minis. It offers a lively turbocharged engine, sharp handling, and that distinctive Italian flair and sound. It's a proper driver's car that's now incredibly affordable, making it a great option for a fun second car or a budget-friendly performance machine. Just be prepared for typical older Fiat quirks and ensure it has a good service history.",
+        "priceAnalysis": "These cars are now at the very bottom of their depreciation curve, meaning you're getting a lot of performance and character for your money. Prices are heavily influenced by condition, mileage, and whether it has the desirable Esseesse kit. Expect to pay more for well-maintained, lower mileage examples, especially those with the Esseesse upgrade.",
+        "runningCosts": "Fuel costs will be around 21p per mile based on 32 mpg and current petrol prices (\u00a31.50/litre). Road tax (VED) for a 2008 model will likely be in the \u00a3250-\u00a3300 per year range, depending on its specific CO2 emissions. Insurance can be a bit higher due to its hot hatch status, typically \u00a3500-\u00a31000+ annually, depending on your age and no-claims bonus. Maintenance can be a bit more involved than a standard Punto, especially if you encounter any of the common issues.",
+        "targetPrice": 5000,
+        "trimReasoning": "The standard Abarth Grande Punto offers a great balance of performance and value. It's got the 155hp turbo engine, sporty suspension, and distinctive Abarth styling without the higher price tag or potentially harder-to-find parts of the Esseesse kit. While the Esseesse is tempting for the extra power and upgrades, the standard model is still a blast to drive and often represents better value for money on the used market. Look for one that hasn't been heavily modified or thrashed."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.4 T-Jet 155hp engine",
+            "Abarth specific body kit",
+            "17-inch alloy wheels",
+            "Sport seats",
+            "Climate control",
+            "Interscope sound system"
+          ],
+          "name": "Abarth Grande Punto",
+          "priceNew": 13600,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "1.4 T-Jet 180hp engine (Esseesse kit)",
+            "Upgraded Koni FSD suspension",
+            "Larger Brembo brakes",
+            "18-inch Esseesse alloy wheels",
+            "Esseesse badging",
+            "Sport exhaust"
+          ],
+          "name": "Abarth Grande Punto Esseesse",
+          "priceNew": 17000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "1.4 T-Jet 155hp engine",
+            "Abarth specific body kit",
+            "17-inch alloy wheels",
+            "Sport seats",
+            "Manual air conditioning",
+            "Standard audio system"
+          ],
+          "name": "Abarth Grande Punto (Base)",
+          "priceNew": 13600,
+          "priceUsed": 4500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5000,
+            "year": "2026"
+          },
+          {
+            "percentage": 95,
+            "value": 4750,
+            "year": "2027"
+          },
+          {
+            "percentage": 90,
+            "value": 4500,
+            "year": "2028"
+          },
+          {
+            "percentage": 85,
+            "value": 4250,
+            "year": "2029"
+          },
+          {
+            "percentage": 80,
+            "value": 4000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is already well past its major depreciation phase. You're buying it at a point where it's unlikely to lose a significant amount of its value in absolute terms. Any further depreciation will be slow and steady, primarily influenced by condition, mileage, and the overall market for classic/enthusiast hot hatches.",
+        "totalValueLostPercent": 20
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 4800,
+          "source": "AutoTrader",
+          "title": "2008 Abarth Grande Punto 1.4 T-Jet",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 4250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Abarth Grande Punto 1.4 T-Jet",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 78000,
+          "price": 6200,
+          "source": "Independent Dealer",
+          "title": "2009 Abarth Grande Punto Esseesse 1.4 T-Jet",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

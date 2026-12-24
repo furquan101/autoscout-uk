@@ -1,0 +1,12 @@
+backend/
+node_modules/
+.git/
+*.log
+.env
+.env.local
+scraped_images/
+python-scrapers/
+docs/
+tests/
+*.md
+!README.md

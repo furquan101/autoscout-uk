@@ -1,0 +1,160 @@
+{
+  "carName": "Jeep Grand Cherokee",
+  "slug": "jeep-grand-cherokee-wj",
+  "generationContext": "WJ (1999\u20132004)",
+  "generatedAt": "2026-03-25T16:41:13.997Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Grand Cherokee WJ",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "161 hp (2.7 CRD)",
+        "mpg": "25-30 MPG (2.7 CRD)",
+        "reliabilityScore": "Average for its age, but specific known issues",
+        "safetyRating": "3 stars (Euro NCAP, 2001 - for similar era models, actual WJ not tested)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Discovery 2",
+          "Toyota Land Cruiser Colorado",
+          "Mitsubishi Shogun"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Blend door actuators (heating/AC issues)",
+          "Rust on chassis, sills, and bodywork",
+          "Electrical gremlins (windows, central locking)",
+          "Cooling system component failures",
+          "Suspension wear (bushings, ball joints)"
+        ],
+        "idealMileage": "100,000\u2013130,000 miles",
+        "idealTrim": "Limited 2.7 CRD",
+        "maxOwners": 5,
+        "modelReasoning": "The Jeep Grand Cherokee WJ (1999-2004) is a rugged and capable 4x4, offering genuine off-road prowess and a comfortable ride for its era. It's a proper old-school SUV with a solid chassis and a commanding presence. While older, a well-maintained example can be a fun and practical workhorse, especially if you need to tow or venture off the beaten path. The 2.7 CRD diesel engine, borrowed from Mercedes-Benz, is generally considered the pick of the bunch for its balance of power and (relative) economy compared to the petrol V8s, and it's more reliable than the earlier 3.1 TD.",
+        "priceAnalysis": "For a 20+ year old vehicle, prices are very low, making it an affordable entry into a capable 4x4. Expect to pay in the low thousands. The price reflects its age, higher running costs compared to modern cars, and the potential for maintenance. However, a good example will likely hold its low value quite well, as it's already at the bottom of its depreciation curve.",
+        "runningCosts": "Running costs can be significant. For the 2.7 CRD diesel, expect around 25-30 MPG, meaning fuel costs of roughly 20-24 pence per mile at current UK diesel prices. VED (road tax) for a 2003 model will be in the higher bracket, around \u00a3395 per year. Insurance will vary but can be moderate for an older, less desirable vehicle to thieves. Maintenance is the biggest variable; parts can be found, but specialist labour for older American cars can add up. Factor in potential repairs for common issues.",
+        "targetPrice": 4500,
+        "trimReasoning": "The Limited trim offers a great balance of features without going overboard. You'll typically get leather seats, climate control, cruise control, and a decent sound system, making it a comfortable place to be. Paired with the 2.7 CRD engine, it provides the best blend of usability, economy, and reliability within the WJ range for the UK market. The Overland trim adds a few more luxuries but often comes with the thirstier V8, making the Limited 2.7 CRD the sweet spot for value and running costs."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "Electric windows",
+            "CD player"
+          ],
+          "name": "Laredo 2.7 CRD",
+          "priceNew": 27000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Automatic climate control",
+            "Cruise control",
+            "Infinity sound system",
+            "Heated front seats"
+          ],
+          "name": "Limited 2.7 CRD",
+          "priceNew": 32000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Premium leather upholstery",
+            "Wood trim accents",
+            "Memory seats",
+            "Sunroof",
+            "Upgraded sound system"
+          ],
+          "name": "Overland 4.7 V8",
+          "priceNew": 38000,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 95,
+            "value": 4275,
+            "year": "2027"
+          },
+          {
+            "percentage": 90,
+            "value": 4050,
+            "year": "2028"
+          },
+          {
+            "percentage": 85,
+            "value": 3825,
+            "year": "2029"
+          },
+          {
+            "percentage": 80,
+            "value": 3600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a vehicle of this age, it's already at the very bottom of its depreciation curve. You're buying it for a relatively small amount, and as long as you maintain it, it's unlikely to lose a significant percentage of its value year-on-year. Any further depreciation will be slow and steady, primarily linked to condition and mileage rather than age alone. A well-kept example might even see its value stabilise or slightly increase if it becomes a classic.",
+        "totalValueLostPercent": 20
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 4200,
+          "source": "AutoTrader",
+          "title": "2003 Jeep Grand Cherokee 2.7 CRD Limited Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/example-jeep-grand-cherokee-2003-limited"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 135000,
+          "price": 3800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Jeep Grand Cherokee 2.7 CRD Limited 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example-jeep-grand-cherokee-2002-limited"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 5000,
+          "source": "Independent Dealer",
+          "title": "2004 Jeep Grand Cherokee 4.7 V8 Overland Automatic",
+          "url": "https://www.ebay.co.uk/car-details/example-jeep-grand-cherokee-2004-overland"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "carName": "Toyota GT86",
+  "slug": "toyota-gt86-zn6",
+  "generationContext": "Mk1 (2012\u20132020)",
+  "generatedAt": "2026-03-25T15:50:20.656Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota GT86",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "197 bhp",
+        "mpg": "36.2 mpg (combined)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5 Stars (Euro NCAP 2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Subaru BRZ",
+          "Mazda MX-5 (ND)",
+          "BMW 1 Series Coupe (E82)"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Valve spring recall (early 2012-2013 models - ensure fixed with service history)",
+          "\"Cricket\" noise from high-pressure fuel pump (harmless but can be annoying)",
+          "Potential for oil starvation on track if not properly baffled (less common for road use)",
+          "Minor interior rattles"
+        ],
+        "idealMileage": "40,000\u201370,000 miles",
+        "idealTrim": "GT86 Pro",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota GT86 (and its twin, the Subaru BRZ) is a fantastic choice if you're after a pure, driver-focused sports car that won't break the bank. It's not about raw power, but rather incredible balance, sharp steering, and a chassis that loves to be driven. It's reliable because it's a Toyota, and it's relatively cheap to run for a sports car. It's a proper analogue experience in a world of increasingly digital cars, making it a future classic.",
+        "priceAnalysis": "For a 2017 facelift model with around 40,000-70,000 miles, you should be looking to pay between \u00a314,500 and \u00a317,000. Prices have held up well for these cars due to their cult following and the lack of direct modern equivalents. Be prepared to haggle, but don't expect huge discounts on well-maintained examples.",
+        "runningCosts": "Fuel costs for the GT86 will be around 18-20 pence per mile, assuming current petrol prices of ~\u00a31.50/litre and an average of 36 mpg. This means about \u00a31,800-\u00a32,000 for 10,000 miles a year. Road tax (VED) for a 2017 model registered after April 2017 will be \u00a3190 per year. Insurance can be a bit higher due to its sports car nature, typically ranging from \u00a3500 to \u00a31,000+ annually depending on your age, location, and driving history.",
+        "targetPrice": 15500,
+        "trimReasoning": "The 'Pro' trim is the sweet spot. It adds some desirable creature comforts like heated leather and Alcantara seats, a rear spoiler, and often comes with better brakes (Brembo) and dampers (Sachs) on later facelift models, which really enhance the driving experience without adding too much to the price. The standard GT86 is still great, but the Pro just rounds out the package nicely."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Limited-slip differential",
+            "Keyless entry and start",
+            "Dual-zone climate control",
+            "Toyota Touch 2 infotainment system"
+          ],
+          "name": "GT86 (Standard)",
+          "priceNew": 28000,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Limited-slip differential",
+            "Keyless entry and start",
+            "Dual-zone climate control",
+            "Toyota Touch 2 infotainment system",
+            "Heated leather and Alcantara seats",
+            "Rear spoiler",
+            "Performance Pack (Brembo brakes, Sachs dampers - on later models)"
+          ],
+          "name": "GT86 Pro",
+          "priceNew": 30000,
+          "priceUsed": 20500
+        },
+        {
+          "features": [
+            "Unique 'Solar Orange' paint",
+            "Black exterior accents",
+            "Heated leather and Alcantara seats",
+            "Performance Pack (Brembo brakes, Sachs dampers)",
+            "Limited-slip differential",
+            "Keyless entry and start"
+          ],
+          "name": "GT86 Orange Edition",
+          "priceNew": 31000,
+          "priceUsed": 22000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.5,
+            "value": 14500,
+            "year": "2027"
+          },
+          {
+            "percentage": 87.1,
+            "value": 13500,
+            "year": "2028"
+          },
+          {
+            "percentage": 81.9,
+            "value": 12700,
+            "year": "2029"
+          },
+          {
+            "percentage": 77.4,
+            "value": 12000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The GT86 has already taken its biggest depreciation hit. As a niche, driver-focused car with a strong enthusiast following and no direct modern replacement, its value tends to stabilise more than a typical family car. You're buying it well past its steepest depreciation curve, so future losses should be relatively modest, especially for well-maintained examples.",
+        "totalValueLostPercent": 22.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 16250,
+          "source": "AutoTrader",
+          "title": "2017 Toyota GT86 2.0 D-4S Pro 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/201701011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 14995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Toyota GT86 2.0 D-4S 2dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/201701011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 62000,
+          "price": 15800,
+          "source": "Independent Dealer",
+          "title": "2017 Toyota GT86 2.0 D-4S Pro 2dr Petrol Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/201701011234568"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

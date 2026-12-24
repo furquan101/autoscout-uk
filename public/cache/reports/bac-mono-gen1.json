@@ -1,0 +1,160 @@
+{
+  "carName": "BAC Mono",
+  "slug": "bac-mono-gen1",
+  "generationContext": "BAC Mono (First Generation) (2011\u20132020)",
+  "generatedAt": "2026-03-25T19:24:59.283Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BAC Mono",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "305 bhp",
+        "mpg": "Around 18-22 MPG (combined, but highly variable with driving style)",
+        "reliabilityScore": "N/A (Specialist vehicle, reliability depends heavily on meticulous maintenance and track use. Not rated like a mainstream car.)",
+        "safetyRating": "N/A (Not tested by Euro NCAP. Designed with a strong carbon fibre safety cell for track use, but lacks conventional safety features like airbags or ABS in early models.)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ariel Atom 3.5R",
+          "KTM X-Bow R",
+          "Radical SR3"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Wear on track-focused consumables (brakes, tyres, suspension components) due to intended use.",
+          "Potential for carbon fibre bodywork damage, which is expensive to repair.",
+          "Specialist maintenance required; engine and gearbox issues are rare but costly if not serviced correctly.",
+          "Electrical gremlins can occur with bespoke systems, though generally well-built."
+        ],
+        "idealMileage": "5,000\u201310,000 miles",
+        "idealTrim": "2.5L Mountune Engine (Post-2016 update)",
+        "maxOwners": 3,
+        "modelReasoning": "If you're looking for the ultimate road-legal track toy, the BAC Mono is an incredible machine. It's a single-seater, open-wheel experience that delivers unparalleled driving purity and performance. It's not a car for daily commutes or practicality; it's for those who crave an unadulterated connection to the road and track. The build quality is exceptional, and its rarity means it holds its value surprisingly well for such an extreme vehicle. It's a true driver's car, offering a unique blend of supercar performance with race car dynamics.",
+        "priceAnalysis": "The BAC Mono is a niche, hand-built vehicle, so its pricing doesn't follow typical depreciation curves. Prices remain strong due to limited production and high demand among enthusiasts. While new models are very expensive, a well-maintained used example from the mid-generation offers significant savings without compromising on the core experience. Expect to pay a premium for cars with desirable options or low mileage. The market for these cars is small but dedicated, so finding the right example might take time.",
+        "runningCosts": "Running a BAC Mono is not cheap. Fuel costs will be high due to its performance nature and likely spirited driving. Insurance is extremely expensive, requiring specialist policies, easily running into several thousands per year. VED (road tax) will also be high, as it's based on CO2 emissions and the original list price. Maintenance is the biggest factor: it requires specialist servicing, and parts are bespoke and costly. Consumables like tyres and brakes will wear quickly with track use, and replacements are premium-priced. Budget for significant annual running costs beyond the purchase price.",
+        "targetPrice": 115000,
+        "trimReasoning": "For the first-generation BAC Mono, the sweet spot is a model from 2016-2017 onwards, which features the updated 2.5-litre Mountune engine. This engine boosts horsepower to 305 bhp from the earlier 280 bhp 2.3-litre Cosworth unit, offering a noticeable improvement in performance and a slightly more refined power delivery. These later first-gen models benefit from any minor refinements made during the production run, providing a more mature and potent package without the higher price tag of the very last first-gen cars or the newer Mono R. It offers the best balance of performance, development, and value within the first generation."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "2.3L Cosworth engine (280 bhp)",
+            "Hewland FTR 6-speed sequential gearbox",
+            "Carbon fibre chassis",
+            "Adjustable pushrod suspension",
+            "AP Racing brakes"
+          ],
+          "name": "Original 2.3L (2011-2015)",
+          "priceNew": 125000,
+          "priceUsed": 95000
+        },
+        {
+          "features": [
+            "2.5L Mountune engine (305 bhp)",
+            "Improved throttle response",
+            "Revised suspension geometry (from some later models)",
+            "Optional carbon ceramic brakes",
+            "Optional bespoke interior customisation"
+          ],
+          "name": "2.5L Mountune (2016-2020)",
+          "priceNew": 165000,
+          "priceUsed": 115000
+        },
+        {
+          "features": [
+            "2.5L Mountune engine (305 bhp)",
+            "Latest production refinements",
+            "Often includes desirable factory options (e.g., carbon ceramic brakes, custom paint)",
+            "Very low mileage examples",
+            "Potentially more advanced infotainment/telemetry options if specified"
+          ],
+          "name": "Late Production 2.5L (2019-2020)",
+          "priceNew": 180000,
+          "priceUsed": 135000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 115000,
+            "year": "2026"
+          },
+          {
+            "percentage": 97.4,
+            "value": 112000,
+            "year": "2027"
+          },
+          {
+            "percentage": 94.8,
+            "value": 109000,
+            "year": "2028"
+          },
+          {
+            "percentage": 92.2,
+            "value": 106000,
+            "year": "2029"
+          },
+          {
+            "percentage": 89.6,
+            "value": 103000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The BAC Mono, being a rare and highly desirable specialist vehicle, depreciates much slower than a typical car. The 2017 model, with its improved 2.5L Mountune engine, has already absorbed a significant portion of its initial depreciation from new. From this point, its value tends to stabilise, especially for well-maintained, low-mileage examples. While it will still see some gradual decline, it's less about a steep drop and more about market demand for a unique collector's item. Buying a 2017 model means you get the enhanced performance and refinements without paying the premium for the very newest first-gen cars, offering a good balance of initial cost and future value retention.",
+        "totalValueLostPercent": 10.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 6500,
+          "price": 118995,
+          "source": "AutoTrader",
+          "title": "2018 BAC Mono 2.5L Mountune, Carbon Pack, Low Miles",
+          "url": "https://www.autotrader.co.uk/car-details/BAC-Mono-2018-London-example"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 8200,
+          "price": 109950,
+          "source": "Motors.co.uk",
+          "title": "2016 BAC Mono 2.5L Mountune, Full Service History",
+          "url": "https://www.motors.co.uk/car-details/BAC-Mono-2016-Birmingham-example"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 4900,
+          "price": 124999,
+          "source": "Independent Dealer",
+          "title": "2019 BAC Mono 2.5L, Immaculate Condition, Track Ready",
+          "url": "https://www.independentdealer.co.uk/car-details/BAC-Mono-2019-Manchester-example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

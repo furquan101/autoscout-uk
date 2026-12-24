@@ -1,0 +1,167 @@
+{
+  "carName": "Ford Mustang",
+  "slug": "ford-mustang",
+  "generatedAt": "2026-03-24T16:10:14.727Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Mustang",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "444 hp",
+        "mpg": "23-24 mpg",
+        "reliabilityScore": "Good, but not class-leading. Expect typical sports car maintenance.",
+        "safetyRating": "5 stars (Euro NCAP 2018 with optional safety pack, which became standard on later models like 2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW M2 Competition",
+          "Mercedes-AMG C43 Coupe",
+          "Jaguar F-Type V6"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Rear differential whine (especially on early S550 models, check if addressed)",
+          "Infotainment system glitches (SYNC 3 can be buggy)",
+          "Interior trim rattles (common on performance cars)",
+          "Brake wear (heavy car, powerful engine, check discs/pads)",
+          "Tyre wear (rear tyres especially)",
+          "Potential for rust on underbody components if not regularly cleaned/protected, especially in UK climate"
+        ],
+        "idealMileage": "35,000\u201345,000 miles",
+        "idealTrim": "5.0 GT Fastback",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Mustang is a fantastic choice if you're looking for an iconic American muscle car experience in the UK. The 5.0 GT Fastback offers incredible V8 sound, strong performance, and head-turning looks for a price that's hard to beat among its rivals. It's a proper driver's car that delivers a raw, engaging experience.",
+        "priceAnalysis": "Based on February 2026 UK market data, a 3-4 year old 2021 Ford Mustang 5.0 GT Fastback with around 30-50k miles typically sells for around \u00a337,998. Prices can vary by \u00b115% depending on specific mileage, condition, and optional extras. Always aim to negotiate for the best deal, especially if the car has higher mileage or minor cosmetic imperfections.",
+        "runningCosts": "Running a 5.0L V8 Mustang isn't cheap, but it's part of the experience! Fuel costs will be significant, averaging around 29p per mile at current petrol prices (\u00a31.50/litre and 23.5 mpg). This means around \u00a32,900 for 10,000 miles. Vehicle Excise Duty (road tax) for a 2021 model will be \u00a3580 per year for the first five years (due to its original price over \u00a340k), then \u00a3190 annually. Insurance will be high, typically ranging from \u00a3800 to \u00a31,500+ per year depending on your age, location, and no-claims bonus. Servicing costs are moderate for a performance car, but expect higher costs for consumables like tyres and brakes.",
+        "targetPrice": 37998,
+        "trimReasoning": "The 5.0 GT Fastback is definitely the one to go for. It's the quintessential Mustang experience with that glorious V8 engine, delivering all the power and sound you'd expect. While the EcoBoost is cheaper to run, it just doesn't have the same character or resale value. The Fastback also tends to hold its value slightly better than the Convertible, making it the best all-round package for performance and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "5.0L V8 engine",
+            "6-speed manual or 10-speed auto",
+            "Brembo brakes",
+            "Limited-slip differential",
+            "SYNC 3 infotainment with Apple CarPlay/Android Auto",
+            "19-inch alloy wheels",
+            "Performance suspension"
+          ],
+          "name": "5.0 GT Fastback",
+          "priceNew": 45000,
+          "priceUsed": 34000
+        },
+        {
+          "features": [
+            "5.0L V8 engine",
+            "6-speed manual or 10-speed auto",
+            "Brembo brakes",
+            "Limited-slip differential",
+            "SYNC 3 infotainment with Apple CarPlay/Android Auto",
+            "19-inch alloy wheels",
+            "Performance suspension",
+            "Electric folding soft-top roof"
+          ],
+          "name": "5.0 GT Convertible",
+          "priceNew": 48000,
+          "priceUsed": 36500
+        },
+        {
+          "features": [
+            "2.3L turbocharged 4-cylinder engine (290hp)",
+            "6-speed manual or 10-speed auto",
+            "Smaller brakes",
+            "Less aggressive suspension",
+            "SYNC 3 infotainment",
+            "19-inch alloy wheels"
+          ],
+          "name": "2.3 EcoBoost Fastback",
+          "priceNew": 38000,
+          "priceUsed": 25500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2083,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 37998,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 35718,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 33575,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 31560,
+            "year": "2029"
+          },
+          {
+            "percentage": 78,
+            "value": 29666,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Mustang V8 tends to hold its value relatively well for a performance car, especially compared to some European rivals. The steepest depreciation has already occurred in its first few years. Buying a 3-5 year old model means you're past the initial big drop. Its value tends to flatten out after around 5-7 years, making it a good long-term hold if you plan to keep it for a while.",
+        "totalValueLostPercent": 21.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 38995,
+          "source": "AutoTrader",
+          "title": "2021 Ford Mustang 5.0 GT Fastback 2dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 41000,
+          "price": 37998,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Ford Mustang 5.0 GT Fastback Manual",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 55000,
+          "price": 36500,
+          "source": "Independent Dealer",
+          "title": "2020 Ford Mustang 5.0 GT Fastback Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=ford&model=mustang&year-from=2021"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

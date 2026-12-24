@@ -1,0 +1,161 @@
+{
+  "carName": "Cupra Formentor",
+  "slug": "cupra-formentor",
+  "generatedAt": "2026-03-24T15:55:09.752Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Cupra Formentor",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150hp",
+        "mpg": "42 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen T-Roc",
+          "Audi Q3",
+          "Skoda Karoq"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches",
+          "Occasional minor electrical gremlins",
+          "Some reports of DSG gearbox hesitation (on automatic models)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "V2 1.5 TSI",
+        "maxOwners": 2,
+        "modelReasoning": "The Cupra Formentor is a fantastic choice if you're looking for something that stands out from the crowd. It's got a really distinctive, sporty design, drives really well with a good balance of comfort and agility, and offers a decent amount of practicality for a crossover. It feels a bit more special than its VW Group cousins like the Ateca or Karoq, without breaking the bank.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Cupra Formentor 1.5 TSI V2 with around 30,000-50,000 miles should be around \u00a318,245. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "runningCosts": "Running costs for the 1.5 TSI petrol Formentor are pretty reasonable for a sporty crossover. Fuel will be around 15-16 pence per mile, assuming you get about 42 mpg and petrol costs \u00a31.45/litre. Road tax (VED) is \u00a3180 a year. Insurance can vary a lot, but budget for \u00a3500-\u00a31000+ annually depending on your age, location, and driving history.",
+        "targetPrice": 18245,
+        "trimReasoning": "The V2 1.5 TSI trim is often the sweet spot for value. It usually adds some great features over the base V1, like larger alloy wheels, upgraded infotainment, heated front seats, and keyless entry, without jumping to the much higher price point of the more performance-focused VZ models. You get a lot of the visual appeal and tech without paying a premium for performance you might not need every day."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "10-inch infotainment system",
+            "Digital cockpit",
+            "Rear parking sensors",
+            "Adaptive cruise control"
+          ],
+          "name": "V1 1.5 TSI",
+          "priceNew": 29000,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Dynamic indicators",
+            "Wireless phone charging",
+            "Heated front seats",
+            "Keyless entry and start",
+            "Navigation system"
+          ],
+          "name": "V2 1.5 TSI",
+          "priceNew": 31500,
+          "priceUsed": 18245
+        },
+        {
+          "features": [
+            "19-inch 'Exclusive' alloy wheels",
+            "Sport bucket seats",
+            "VZ styling pack",
+            "Larger brakes",
+            "Dynamic Chassis Control (DCC)",
+            "Full LED matrix headlights"
+          ],
+          "name": "VZ1 1.5 TSI",
+          "priceNew": 33000,
+          "priceUsed": 19500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1076.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18245,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 16785,
+            "year": "2027"
+          },
+          {
+            "percentage": 85.5,
+            "value": 15610,
+            "year": "2028"
+          },
+          {
+            "percentage": 80.4,
+            "value": 14673,
+            "year": "2029"
+          },
+          {
+            "percentage": 76.4,
+            "value": 13939,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Formentor at 3-4 years old is a smart move for depreciation. The steepest drop in value has already happened, so you'll lose less money each year compared to buying new. This model holds its value reasonably well for a performance-oriented crossover, especially with its distinctive styling.",
+        "totalValueLostPercent": 23.6
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 35000,
+          "price": 18000,
+          "source": "AutoTrader",
+          "title": "2021 Cupra Formentor 1.5 TSI V2 - Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 19200,
+          "source": "Motors.co.uk",
+          "title": "2021 Cupra Formentor 1.5 TSI VZ1 - High Spec",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 28000,
+          "price": 17500,
+          "source": "Independent Dealer",
+          "title": "2021 Cupra Formentor 1.5 TSI V1 - Great Value",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

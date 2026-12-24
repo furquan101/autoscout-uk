@@ -1,0 +1,162 @@
+{
+  "carName": "Nissan 370Z",
+  "slug": "nissan-370z",
+  "generatedAt": "2026-03-24T18:17:31.434Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan 370Z",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "328 hp",
+        "mpg": "26.6 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "Not rated by Euro NCAP (older model)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi TT (2.0 TFSI)",
+          "BMW Z4 (3.0i/35i)",
+          "Porsche Cayman (2.7/3.4)"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Concentric Slave Cylinder (CSC) failure on manual gearboxes (can be an expensive fix)",
+          "Oil cooler gasket leaks (more common on earlier models, but worth checking)",
+          "Rust on older cars, especially around wheel arches and sills",
+          "Differential bushing wear leading to clunking noises",
+          "Interior rattles and wear on trim pieces"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan 370Z is a fantastic choice if you're looking for a proper, old-school sports car experience without breaking the bank. It's got a naturally aspirated 3.7-litre V6 engine that sounds incredible and delivers strong, linear power. It's a rear-wheel-drive coupe with a manual gearbox option, making it super engaging to drive. Plus, it looks fantastic and stands out from the crowd. It's generally reliable, but like any performance car, maintenance is key.",
+        "priceAnalysis": "For a 2019 Nissan 370Z GT with around 40,000 miles, you're looking at a sweet spot in the market. The initial steep depreciation has already happened, and these cars tend to hold their value reasonably well now, especially as they're out of production and the naturally aspirated V6 is becoming a rarity. Prices have stabilised, so you're buying into a car that shouldn't lose a huge amount more value in the short to medium term.",
+        "runningCosts": "Fuel will be your biggest running cost. At around 26.6 mpg and current petrol prices (approx. \u00a31.50/litre), you're looking at roughly 25-28 pence per mile. Road tax (VED) for a 2019 model is \u00a3190 per year. Insurance can be quite high, typically falling into groups 40-45, so get a few quotes before you commit. Servicing costs are reasonable for a performance car, but specialist parts can be pricier.",
+        "targetPrice": 20000,
+        "trimReasoning": "The GT trim is definitely the one to go for. It adds some really nice creature comforts over the standard model, like heated leather and suede seats, a Bose sound system, cruise control, and larger 19-inch alloy wheels. You get a much more premium feel without the significantly higher price tag and stiffer ride of the Nismo version, making it the best all-rounder for daily enjoyment and weekend blasts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.7L V6 engine",
+            "18-inch alloy wheels",
+            "Xenon headlights",
+            "Climate control",
+            "Keyless entry and start"
+          ],
+          "name": "Standard",
+          "priceNew": 30000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "All Standard features plus:",
+            "19-inch RAYS forged alloy wheels",
+            "Heated leather and suede seats",
+            "Bose audio system",
+            "Cruise control",
+            "Satellite navigation"
+          ],
+          "name": "GT",
+          "priceNew": 34000,
+          "priceUsed": 20000
+        },
+        {
+          "features": [
+            "All GT features plus:",
+            "Nismo tuned engine (344 hp)",
+            "Nismo aerodynamic body kit",
+            "Nismo sports suspension",
+            "Recaro sports seats",
+            "Nismo exhaust system"
+          ],
+          "name": "Nismo",
+          "priceNew": 38000,
+          "priceUsed": 24000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 20000,
+            "year": "2026"
+          },
+          {
+            "percentage": 95,
+            "value": 19000,
+            "year": "2027"
+          },
+          {
+            "percentage": 90,
+            "value": 18000,
+            "year": "2028"
+          },
+          {
+            "percentage": 87.5,
+            "value": 17500,
+            "year": "2029"
+          },
+          {
+            "percentage": 85,
+            "value": 17000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 370Z has already taken its biggest depreciation hit. As a desirable, out-of-production sports car with a large naturally aspirated engine, its value is likely to stabilise and potentially even see slight increases for well-maintained examples in the long term. Buying a 2019 model in 2026 means you're getting it after the steepest drops, making it a good 'sweet spot' for retaining value.",
+        "totalValueLostPercent": 15
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 19800,
+          "source": "AutoTrader",
+          "title": "2019 Nissan 370Z 3.7 V6 GT 2dr Manual",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 20500,
+          "source": "Motors.co.uk Dealer",
+          "title": "Nissan 370Z 3.7 V6 GT Coupe 2dr Petrol Manual Euro 6 (328 ps)",
+          "url": "https://www.motors.co.uk/car-details/2019XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 19250,
+          "source": "Independent Dealer",
+          "title": "2019 Nissan 370Z 3.7 V6 GT Manual, Full Service History",
+          "url": "https://www.cargurus.co.uk/car-details/2019XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

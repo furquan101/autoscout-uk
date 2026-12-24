@@ -1,0 +1,163 @@
+{
+  "carName": "Saab 9-3",
+  "slug": "saab-9-3",
+  "generatedAt": "2026-03-24T18:35:04.991Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Saab 9-3",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "175-210 hp",
+        "mpg": "30-38 mpg",
+        "reliabilityScore": "7/10",
+        "safetyRating": "5-star Euro NCAP (2002 rating)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volvo S60 (P2 generation)",
+          "BMW 3 Series (E90 generation)",
+          "Audi A4 (B7/B8 generation)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Ignition coil packs failing",
+          "SID (Saab Information Display) pixel failure",
+          "Suspension bushes (especially front lower wishbone) wearing out",
+          "Turbocharger issues (on higher mileage 2.0T/2.8T engines)",
+          "Power steering pump leaks",
+          "Rust on rear wheel arches"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Vector Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Saab 9-3, especially the second generation, offers a unique blend of comfort, safety, and quirky Swedish charm that you don't find in many other cars. It's a solid choice if you're looking for something a bit different from the usual German executive saloons, and they're surprisingly good value now. They're built to last, often feeling more robust than their price suggests, and with a strong enthusiast community, parts and advice are usually available, though some specific components can be harder to source.",
+        "priceAnalysis": "Prices for the Saab 9-3 have largely bottomed out, meaning you can pick up a lot of car for your money. Good examples, especially the more desirable Aero or Vector Sport trims, tend to hold their value quite well now, as they're becoming appreciated by enthusiasts. Expect to pay more for well-maintained cars with comprehensive service history, but even then, they represent excellent value compared to their original price.",
+        "runningCosts": "For a 2.0T petrol, expect fuel costs around 18-22 pence per mile (based on 35mpg and \u00a31.45/litre petrol). VED (road tax) for a 2009 model will likely be in the \u00a3290-\u00a3340 range per year, depending on CO2 emissions. Insurance will vary greatly by driver, but it's generally reasonable for a car of this age and performance. Maintenance can be a bit higher than average due to specialist parts or labour, but many common service items are still readily available.",
+        "targetPrice": 3500,
+        "trimReasoning": "The Vector Sport trim hits a sweet spot, giving you a sportier look and feel than the basic Linear, with nicer alloys, improved suspension, and usually better interior finishes, without the higher running costs or potentially more complex engines of the top-tier Aero models. It offers a great balance of comfort, style, and performance for everyday driving."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "16-inch alloy wheels",
+            "CD player",
+            "Electric front windows"
+          ],
+          "name": "Linear",
+          "priceNew": 20000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Part-leather sports seats",
+            "Dual-zone climate control",
+            "17-inch alloy wheels",
+            "Sports chassis",
+            "Cruise control",
+            "Front fog lights"
+          ],
+          "name": "Vector Sport",
+          "priceNew": 24000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Full leather sports seats",
+            "18-inch alloy wheels",
+            "Uprated brakes",
+            "More powerful engine options (e.g., 2.8 V6 Turbo)",
+            "Xenon headlights",
+            "Premium sound system"
+          ],
+          "name": "Aero",
+          "priceNew": 28000,
+          "priceUsed": 4500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 6,
+            "value": 3300,
+            "year": "2027"
+          },
+          {
+            "percentage": 11,
+            "value": 3100,
+            "year": "2028"
+          },
+          {
+            "percentage": 17,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 23,
+            "value": 2700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Saab 9-3 has already gone through its major depreciation phase. Buying one now means you're getting it at or near its lowest value point. Future depreciation will be very slow, mainly influenced by condition, mileage, and service history. Well-maintained examples might even see a slight appreciation among enthusiasts in the long term.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 95000,
+          "price": 3295,
+          "source": "Independent Dealer",
+          "title": "2009 Saab 9-3 2.0T Vector Sport Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 2499,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Saab 9-3 1.9 TiD Linear Sportwagon",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 80000,
+          "price": 4995,
+          "source": "AutoTrader",
+          "title": "2008 Saab 9-3 2.8 V6 Turbo Aero Convertible",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

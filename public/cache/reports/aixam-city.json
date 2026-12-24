@@ -1,0 +1,155 @@
+{
+  "carName": "Aixam City",
+  "slug": "aixam-city",
+  "generatedAt": "2026-03-24T18:58:49.760Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Aixam City",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "8-15 hp",
+        "mpg": "Up to 90 MPG",
+        "reliabilityScore": "Moderate (simple mechanics aid repairability)",
+        "safetyRating": "Very low (quadricycle, not tested to full car standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen Ami",
+          "Smart Fortwo (older petrol models)",
+          "Toyota Aygo (first generation)"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Check for wear in the CVT transmission (jerky acceleration, odd noises)",
+          "Minor electrical issues (lights, dashboard)",
+          "Body panel alignment and fitment",
+          "General suspension component wear due to light build"
+        ],
+        "idealMileage": "20,000\u201340,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 3,
+        "modelReasoning": "The Aixam City is a microcar, not a traditional car, which makes it a very niche choice. It's fantastic for navigating super tight city streets and parking in tiny spots where no other vehicle would fit. Running costs are incredibly low, especially on fuel. However, it's crucial to understand its limitations: top speed is restricted (often around 28 mph), and safety standards are significantly lower than regular cars. It's best suited for very specific urban use cases where speed and long distances aren't a factor.",
+        "priceAnalysis": "The market for microcars like the Aixam City is quite specific. They depreciate heavily from new but then tend to hold a low base value for a long time due to their unique appeal and utility. Buying a 5-8 year old model means you're past the steepest depreciation curve, getting good value for its remaining lifespan.",
+        "runningCosts": "Running costs are a major plus. Fuel economy is excellent, typically around 6-8p per mile for diesel. Road tax (VED) is usually very low, often \u00a330 a year for models registered after April 2017, with older ones potentially being free. Insurance can be variable and might require specialist quotes, but expect it to be in the \u00a3300-\u00a3800 range depending on your driver profile. Overall, it's one of the cheapest vehicles to run.",
+        "targetPrice": 5500,
+        "trimReasoning": "The 'Premium' trim usually offers a few welcome creature comforts over the basic 'Pack' model, like alloy wheels, improved interior trim, and sometimes a touchscreen radio or electric windows. These small upgrades make a big difference in daily usability without significantly increasing the price, making it the best value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic interior",
+            "Steel wheels",
+            "Radio"
+          ],
+          "name": "City Pack",
+          "priceNew": 10000,
+          "priceUsed": 4800
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Improved interior trim",
+            "Touchscreen radio",
+            "Electric windows"
+          ],
+          "name": "City Premium",
+          "priceNew": 12000,
+          "priceUsed": 5800
+        },
+        {
+          "features": [
+            "Sporty styling kit",
+            "Specific alloy wheels",
+            "Leatherette seats",
+            "Parking sensors"
+          ],
+          "name": "City Sport",
+          "priceNew": 13500,
+          "priceUsed": 6500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 4950,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 4400,
+            "year": "2028"
+          },
+          {
+            "percentage": 71,
+            "value": 3900,
+            "year": "2029"
+          },
+          {
+            "percentage": 64,
+            "value": 3500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying an Aixam City that's already 5-8 years old means you're getting it after the initial steep depreciation has occurred. These vehicles tend to hold a relatively stable, low base value for many years due to their niche market, so you won't lose a huge percentage of your purchase price over time.",
+        "totalValueLostPercent": 36
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 5495,
+          "source": "AutoTrader",
+          "title": "2018 Aixam City Premium Diesel Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 4750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Aixam City Pack Diesel Microcar",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 25000,
+          "price": 6200,
+          "source": "Independent Dealer",
+          "title": "2019 Aixam City Sport Diesel Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "carName": "Peugeot 107",
+  "slug": "peugeot-107-gen1",
+  "generationContext": "1st Generation (2005\u20132014)",
+  "generatedAt": "2026-03-25T17:35:37.341Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 107",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "68 hp",
+        "mpg": "55-65 mpg (combined)",
+        "reliabilityScore": "Above Average for its class",
+        "safetyRating": "4 Stars (Euro NCAP 2005 standard)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Aygo",
+          "Citroen C1",
+          "Kia Picanto"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Water ingress in the boot (check seals around rear lights)",
+          "Clutch wear (especially if driven hard in city traffic)",
+          "Exhaust system corrosion",
+          "Rear wheel bearings can become noisy",
+          "Power steering pump issues (more common on earlier models, but worth checking)"
+        ],
+        "idealMileage": "60,000\u201375,000 miles",
+        "idealTrim": "Active",
+        "maxOwners": 4,
+        "modelReasoning": "The Peugeot 107, along with its siblings the Toyota Aygo and Citroen C1, is a fantastic choice if you're looking for a super-economical and easy-to-drive city car. It's known for being incredibly cheap to run, reliable for its class, and surprisingly spacious inside for such a small footprint. It's perfect for navigating tight city streets and parking in small spaces. We're focusing on the 1st generation (2005-2014) here, and a 2012 model hits a sweet spot. By this point, any early production kinks were ironed out, and you get a slightly refreshed look and feel compared to the very first models, all while benefiting from significant depreciation.",
+        "priceAnalysis": "For a 2012 Peugeot 107, you're looking at a very affordable entry into car ownership. Prices are stable at the lower end of the market now, meaning you won't lose much more money to depreciation. Expect to pay around \u00a32,800-\u00a33,500 for a well-maintained mid-range trim with reasonable mileage. This is excellent value compared to newer, slightly larger small cars like a 2021 Kia Picanto (\u00a38,500) or Hyundai i10 (\u00a38,500), offering similar running costs for a fraction of the price.",
+        "runningCosts": "Running costs are a major strong point for the 107. Fuel economy is excellent, typically around 55-65 mpg in real-world driving, which works out to about 12 pence per mile at current petrol prices. Road tax (VED) for a 2012 1.0L model is usually just \u00a320 per year due to its low CO2 emissions. Insurance is generally very cheap, often in the lowest groups, so you could expect to pay anywhere from \u00a3300-\u00a3600 annually depending on your personal circumstances.",
+        "targetPrice": 3000,
+        "trimReasoning": "The 'Active' trim is our top pick for the 107. It strikes the perfect balance between affordability and essential features. While the 'Access' is very basic, the 'Active' adds things like air conditioning, electric front windows, and remote central locking, which make a big difference to daily comfort without significantly increasing the price. The 'Allure' trim adds a few more luxuries, but for a car of this age and purpose, the 'Active' offers the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Auxiliary input",
+            "Driver and passenger airbags",
+            "ABS",
+            "Steel wheels"
+          ],
+          "name": "Access",
+          "priceNew": 7995,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "Body-coloured bumpers",
+            "CD player with MP3 compatibility"
+          ],
+          "name": "Active",
+          "priceNew": 9295,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Bluetooth connectivity",
+            "Leather steering wheel",
+            "Tinted rear windows"
+          ],
+          "name": "Allure",
+          "priceNew": 10495,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 3000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 2700,
+            "year": "2027"
+          },
+          {
+            "percentage": 18,
+            "value": 2450,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 2250,
+            "year": "2029"
+          },
+          {
+            "percentage": 33,
+            "value": 2000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the 107 well past its major depreciation curve. Most of its value loss has already happened, making it a very stable purchase in terms of future depreciation. While it will continue to lose a small amount of value each year, the percentage loss on its current low price is minimal. This means you're buying at a sweet spot where running costs are low, and you won't take a huge hit when you eventually sell it.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 68500,
+          "price": 2995,
+          "source": "AutoTrader",
+          "title": "2012 Peugeot 107 1.0 Active 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 2750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Peugeot 107 1.0 Access 3dr",
+          "url": "https://www.motors.co.uk/car-details/example-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 3300,
+          "source": "Independent Dealer",
+          "title": "2012 Peugeot 107 1.0 Allure 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

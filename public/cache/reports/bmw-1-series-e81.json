@@ -1,0 +1,162 @@
+{
+  "carName": "BMW 1 Series",
+  "slug": "bmw-1-series-e81",
+  "generationContext": "E81/E82/E87/E88 (2004\u20132013)",
+  "generatedAt": "2026-03-25T12:19:51.237Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 1 Series",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "143 hp (118i)",
+        "mpg": "31-36 mpg (real-world combined)",
+        "reliabilityScore": "Good, but check service history for known issues.",
+        "safetyRating": "5 stars (Euro NCAP, 2004 E87)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf (Mk6)",
+          "Audi A3 (8P)",
+          "Mercedes-Benz C-Class Sport Coupe (CL203)"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "N47 diesel engine timing chain issues (pre-2011 particularly)",
+          "N43/N46 petrol engine issues (coil packs, injectors, HPFP)",
+          "Electric power steering pump failure",
+          "Suspension bush wear",
+          "Water pump and thermostat failures",
+          "Rust on earlier models (wheel arches, sills)"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW 1 Series (E8x generation, 2004-2013) is a fantastic choice if you're looking for a premium hatchback with a sporty, rear-wheel-drive feel. It's known for its engaging driving dynamics, solid build quality, and a more upmarket interior than many rivals of its era. While it's an older model now, a well-maintained E8x still offers a great driving experience and a touch of BMW prestige without the hefty price tag of newer models. It's a proper driver's car, perfect for those who enjoy a bit more involvement behind the wheel.",
+        "priceAnalysis": "The price anchor provided (\u00a316,478 for a 2021 model) refers to the much newer F40 generation. For the E8x generation (2004-2013) we're focusing on, prices are significantly lower. A 2011 118i Sport with around 80,000-100,000 miles should realistically sit in the \u00a35,000-\u00a37,000 range in the current UK used market (Feb 2026). Prices will vary based on condition, exact mileage, and service history, but this generation offers excellent value for money.",
+        "runningCosts": "For a 2011 118i petrol, expect fuel costs around 20p per mile based on current petrol prices and real-world MPG. Road tax (VED) will be around \u00a3220-\u00a3255 per year, depending on the exact CO2 emissions of the specific variant. Insurance costs vary widely based on your age, location, and driving history, but generally, the 1 Series is in a moderate insurance group. Servicing can be a bit pricier than a Ford or Vauxhall, but independent BMW specialists can help keep costs down.",
+        "targetPrice": 6000,
+        "trimReasoning": "The 'Sport' trim is often the sweet spot for the E8x 1 Series. It gives you a firmer, more engaging suspension setup, sport seats for better support, and some nice styling tweaks without going as firm or expensive as the 'M Sport'. It strikes a great balance between comfort for daily driving and that classic BMW sporty feel. You get a good level of equipment without paying a premium for features you might not need."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "BMW Business radio/CD",
+            "16-inch alloy wheels",
+            "Rear-wheel drive"
+          ],
+          "name": "SE",
+          "priceNew": 0,
+          "priceUsed": 5200
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Sport suspension",
+            "17-inch alloy wheels",
+            "Sport steering wheel",
+            "Body-coloured bumpers"
+          ],
+          "name": "Sport",
+          "priceNew": 0,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "M Sport body styling",
+            "M Sport suspension",
+            "18-inch M alloy wheels",
+            "Alcantara/cloth M Sport seats",
+            "M Sport steering wheel"
+          ],
+          "name": "M Sport",
+          "priceNew": 0,
+          "priceUsed": 6800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 650,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 6000,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.3,
+            "value": 5200,
+            "year": "2027"
+          },
+          {
+            "percentage": 25,
+            "value": 4500,
+            "year": "2028"
+          },
+          {
+            "percentage": 35,
+            "value": 3900,
+            "year": "2029"
+          },
+          {
+            "percentage": 43.3,
+            "value": 3400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying an E8x 1 Series now means you're getting it well past its steepest depreciation curve. Most of its value loss has already happened. While it will continue to depreciate, the absolute monetary loss each year will be much smaller compared to a newer car. This makes it a great 'sweet spot' for buyers looking for a premium badge and driving experience on a budget, as you won't lose a huge amount of money if you decide to sell it in a few years.",
+        "totalValueLostPercent": 43.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 5895,
+          "source": "AutoTrader",
+          "title": "2011 BMW 1 Series 1.6 118i Sport 3dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 5450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 BMW 1 Series 2.0 118d SE 5dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 78000,
+          "price": 6799,
+          "source": "Independent Dealer",
+          "title": "2011 BMW 1 Series 2.0 120d M Sport 3dr Diesel",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

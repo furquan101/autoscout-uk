@@ -1,0 +1,164 @@
+{
+  "carName": "Jeep Cherokee",
+  "slug": "jeep-cherokee-kl",
+  "generationContext": "KL (2014\u20132022)",
+  "generatedAt": "2026-03-25T16:40:19.638Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Cherokee",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "195 hp",
+        "mpg": "42-45 MPG",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Discovery Sport",
+          "Kia Sorento",
+          "Hyundai Santa Fe"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Clunky or hesitant 9-speed automatic transmission",
+          "Uconnect infotainment system bugs or freezing",
+          "Various electrical gremlins (check all functions)",
+          "Premature wear of front suspension components (listen for knocking)",
+          "Diesel Particulate Filter (DPF) issues if not driven on long runs",
+          "Potential water leaks around sunroof or door seals"
+        ],
+        "idealMileage": "45,000\u201355,000 miles",
+        "idealTrim": "Limited",
+        "maxOwners": 2,
+        "modelReasoning": "The Jeep Cherokee (KL generation, 2014-2022) offers a unique blend of rugged off-road capability and on-road comfort, standing out from typical family SUVs with its distinctive styling. While the prompt's price anchor of \u00a342,000 seems to refer to the larger, newer Grand Cherokee 4xe, a used KL Cherokee is a much more affordable proposition. The sweet spot for buying is a 2018-2020 model, as these benefit from the 2018 facelift which brought improved styling and a more modern infotainment system, while having already taken a significant depreciation hit. It's a solid choice if you want something a bit different that can handle light off-roading and provide a comfortable ride on the motorway.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2019 Jeep Cherokee 2.2 MultiJet II Limited with around 50,000 miles should realistically be priced between \u00a314,500 and \u00a317,500. The \u00a342,000 anchor provided appears to be for a different model, likely the newer Grand Cherokee 4xe. For the KL Cherokee, prices have stabilised after initial depreciation, making a 2018-2020 model a good value buy. Always aim to negotiate slightly below the asking price, especially if you find any minor faults during inspection.",
+        "runningCosts": "For a 2.2 MultiJet II Diesel, fuel costs will be around \u00a30.17 per mile, meaning roughly \u00a31,700 for 10,000 miles annually (based on current diesel prices of ~\u00a31.55/litre and 42 MPG). Road tax (VED) for a 2019 model is \u00a3190 per year. Insurance will typically fall into groups 20-25, so expect to pay \u00a3600-\u00a3900 annually depending on your personal details. Servicing at an independent specialist will likely be \u00a3250-\u00a3400 per year.",
+        "targetPrice": 16000,
+        "trimReasoning": "The 'Limited' trim offers the best balance of features, comfort, and value for money. It typically includes leather upholstery, a larger Uconnect infotainment screen with navigation, heated seats, and more advanced safety features than the entry-level 'Longitude'. While the 'Trailhawk' is fantastic for serious off-road enthusiasts with its enhanced suspension and all-terrain tyres, the 'Limited' is more practical and comfortable for everyday driving and occasional adventures, without the higher price tag or potentially harsher ride of the Trailhawk."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "5-inch Uconnect touchscreen",
+            "DAB radio",
+            "17-inch alloy wheels",
+            "Rear parking sensors"
+          ],
+          "name": "Longitude",
+          "priceNew": 30000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "8.4-inch Uconnect touchscreen with navigation",
+            "Heated front seats",
+            "18-inch alloy wheels",
+            "Bi-xenon headlights",
+            "Power tailgate"
+          ],
+          "name": "Limited",
+          "priceNew": 35000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "Off-road suspension",
+            "Skid plates",
+            "Active Drive Lock 4x4 system",
+            "All-terrain tyres",
+            "Unique exterior styling",
+            "Leather/cloth seats"
+          ],
+          "name": "Trailhawk",
+          "priceNew": 38000,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1625,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 16000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 14000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10.7,
+            "value": 12500,
+            "year": "2028"
+          },
+          {
+            "percentage": 12,
+            "value": 11000,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.6,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Jeep Cherokee KL has already experienced its steepest depreciation curve by 2026. Buying a 2018-2020 model now means you're getting a car that has lost most of its initial value, and its future depreciation will be slower in percentage terms, making it a more stable investment for the next few years.",
+        "totalValueLostPercent": 40.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 15750,
+          "source": "AutoTrader",
+          "title": "2019 Jeep Cherokee 2.2 MultiJet II Limited 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/jeep-cherokee-2019-limited-diesel-auto-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 16200,
+          "source": "Motors.co.uk",
+          "title": "2019 Jeep Cherokee 2.2 MultiJet II Limited Plus 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/jeep-cherokee-2019-limited-plus-diesel-auto-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 58000,
+          "price": 14995,
+          "source": "Independent Dealer",
+          "title": "2019 Jeep Cherokee 2.2 MultiJet II Longitude 5dr Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/jeep-cherokee-2019-longitude-diesel-manual-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

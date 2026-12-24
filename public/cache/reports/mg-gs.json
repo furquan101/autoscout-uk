@@ -1,0 +1,159 @@
+{
+  "carName": "MG GS",
+  "slug": "mg-gs",
+  "generatedAt": "2026-03-24T18:12:34.982Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG GS",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "166 hp",
+        "mpg": "38-46 mpg",
+        "reliabilityScore": "Good for the price point, backed by MG's original 7-year warranty.",
+        "safetyRating": "4-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Dacia Duster",
+          "SsangYong Tivoli",
+          "Suzuki Vitara"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Infotainment system can be a bit glitchy or slow to respond",
+          "Some reports of interior trim quality not holding up perfectly over time",
+          "Check for rust, especially around sills and wheel arches on older models",
+          "Manual gearbox clutch wear can be an issue if driven hard"
+        ],
+        "idealMileage": "40,000\u201370,000 miles",
+        "idealTrim": "Excite",
+        "maxOwners": 3,
+        "modelReasoning": "The MG GS is a great choice if you're looking for a practical, spacious, and budget-friendly compact SUV. It offers a lot of car for the money, with decent standard equipment and a surprisingly punchy 1.5-litre turbo petrol engine. It's not the most refined or luxurious SUV out there, but it's honest, reliable enough for everyday use, and generally cheap to buy and run. It's a solid option for families or anyone needing extra space without breaking the bank.",
+        "priceAnalysis": "The MG GS has already taken its biggest depreciation hit, so buying a 2018-2019 model now means you're getting it at a very attractive price point. Prices are stable for its age, making it a smart buy for those on a tighter budget. Expect to pay around \u00a36,000-\u00a37,000 for a well-maintained 2018 Excite model with average mileage in February 2026.",
+        "runningCosts": "Running costs for the MG GS are pretty reasonable. Fuel economy from the 1.5T engine is around 38-46 mpg, which works out to about 16.5 pence per mile with petrol at \u00a31.45/litre. Road tax (VED) for a 2018 model will be around \u00a3190-\u00a3210 per year, depending on the exact CO2 emissions. Insurance groups are generally low to moderate (around group 15-20), so premiums should be affordable for most drivers.",
+        "targetPrice": 6750,
+        "trimReasoning": "The 'Excite' trim hits the sweet spot for value. It adds some really useful features over the basic 'Explore' model, like an 8-inch touchscreen with Apple CarPlay/Android Auto, rear parking sensors, and cruise control, without jumping up to the 'Exclusive' trim's higher price tag. You get a good balance of modern tech and comfort for a very sensible price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED daytime running lights",
+            "Bluetooth connectivity",
+            "Air conditioning",
+            "Electric windows"
+          ],
+          "name": "Explore",
+          "priceNew": 15000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Cruise control",
+            "DAB radio",
+            "Leather steering wheel"
+          ],
+          "name": "Excite",
+          "priceNew": 17000,
+          "priceUsed": 6750
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Reversing camera"
+          ],
+          "name": "Exclusive",
+          "priceNew": 19500,
+          "priceUsed": 7250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 575,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6750,
+            "year": "2026"
+          },
+          {
+            "percentage": 89.3,
+            "value": 6030,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 5400,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 4860,
+            "year": "2029"
+          },
+          {
+            "percentage": 64.8,
+            "value": 4370,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG GS has already depreciated significantly, so buying a 2018 model in 2026 means you're getting it past its steepest depreciation curve. It will continue to lose value, but at a much slower rate, making it a good long-term budget option where you won't see massive drops in value year-on-year.",
+        "totalValueLostPercent": 35.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 58000,
+          "price": 6495,
+          "source": "AutoTrader",
+          "title": "2018 MG GS 1.5 TGI Excite 5dr Petrol SUV",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 5990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2018 MG GS 1.5 TGI Explore 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 49000,
+          "price": 7150,
+          "source": "Independent Dealer",
+          "title": "2019 MG GS 1.5 TGI Exclusive 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "carName": "Nissan 350Z",
+  "slug": "nissan-350z",
+  "generatedAt": "2026-03-24T18:17:03.481Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan 350Z",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "313 hp",
+        "mpg": "24-26 mpg (combined)",
+        "reliabilityScore": "Good (especially HR engine models)",
+        "safetyRating": "Not rated (older model, limited Euro NCAP data)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda RX-8",
+          "BMW Z4 (E85)",
+          "Audi TT (Mk2)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Rust on rear arches",
+          "Oil consumption (earlier 'RevUp' engines, less common on 'HR')",
+          "Clutch slave cylinder failure",
+          "Worn suspension bushes",
+          "Differential noise"
+        ],
+        "idealMileage": "60,000\n\u201380,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan 350Z is a fantastic choice if you're looking for a proper rear-wheel-drive sports car without breaking the bank. It's got that iconic V6 engine sound, a timeless design, and offers a really engaging driving experience. It's becoming a bit of a modern classic, so good examples are holding their value well, and the later 'HR' engine models (from 2007 onwards) are generally more robust and powerful.",
+        "priceAnalysis": "Prices for the 350Z vary quite a bit depending on condition, mileage, and service history. A well-maintained 2007-2008 GT model with reasonable mileage will typically sit in the \u00a39,000-\u00a312,000 range. Exceptional, low-mileage examples can go higher, while those needing work will be less. The market is fairly stable for these now, with good ones becoming more sought after.",
+        "runningCosts": "Running a 350Z isn't cheap, but it's manageable for a performance car. Fuel will be your biggest expense, averaging around 26p per mile at current petrol prices (based on 25 mpg). Road tax (VED) for a 2007 3.5L engine is in the higher bands, typically \u00a3395-\u00a3675 per year. Insurance will depend heavily on your age and driving history, but expect it to be higher than a standard car, likely \u00a3800-\u00a31500+ annually. Maintenance can also be a factor, especially if you need to replace performance-specific parts.",
+        "targetPrice": 9500,
+        "trimReasoning": "The GT trim is definitely the one to go for. It adds some great features like Brembo brakes, leather seats, and a Bose sound system, which really enhance the driving and ownership experience. These extras make it feel more premium and are highly desirable on the used market, meaning it holds its value better too. The later 'HR' engine in 2007+ models is also a significant upgrade in terms of power and reliability over earlier versions."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Climate control",
+            "CD player",
+            "Electric windows"
+          ],
+          "name": "Coupe",
+          "priceNew": 26995,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "Brembo brakes",
+            "Leather seats",
+            "Bose sound system",
+            "Heated seats",
+            "Cruise control"
+          ],
+          "name": "GT",
+          "priceNew": 29995,
+          "priceUsed": 9800
+        },
+        {
+          "features": [
+            "Electric folding roof",
+            "Leather seats",
+            "Bose sound system",
+            "Heated seats"
+          ],
+          "name": "Roadster",
+          "priceNew": 31995,
+          "priceUsed": 9200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 98.4,
+            "value": 9350,
+            "year": "2027"
+          },
+          {
+            "percentage": 96.8,
+            "value": 9200,
+            "year": "2028"
+          },
+          {
+            "percentage": 95.3,
+            "value": 9050,
+            "year": "2029"
+          },
+          {
+            "percentage": 93.7,
+            "value": 8900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car like the 350Z, which is now considered a modern classic, the steepest depreciation has already occurred. From 2026 onwards, well-maintained examples will likely see very slow depreciation, or even slight appreciation if they are in exceptional condition and mileage. The market for these cars is driven more by enthusiast demand than typical depreciation curves.",
+        "totalValueLostPercent": 6.3
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 10995,
+          "source": "AutoTrader",
+          "title": "2007 Nissan 350Z 3.5 V6 GT Coupe 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 9495,
+          "source": "Motors.co.uk",
+          "title": "2007 Nissan 350Z 3.5 V6 Coupe Manual",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Very Good",
+          "location": "London",
+          "mileage": 68000,
+          "price": 11500,
+          "source": "Independent Dealer",
+          "title": "2008 Nissan 350Z 3.5 V6 GT Roadster Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

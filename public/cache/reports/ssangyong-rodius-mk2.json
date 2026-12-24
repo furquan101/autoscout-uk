@@ -1,0 +1,161 @@
+{
+  "carName": "Ssangyong Rodius",
+  "slug": "ssangyong-rodius-mk2",
+  "generationContext": "Mk2 (2013\u2013present)",
+  "generatedAt": "2026-03-25T18:09:17.113Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ssangyong Rodius",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "178 hp",
+        "mpg": "36-39 MPG",
+        "reliabilityScore": "Below average",
+        "safetyRating": "Not rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Galaxy",
+          "Volkswagen Sharan",
+          "Kia Sedona (Carnival)"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues, especially with short journeys",
+          "Rust on chassis and bodywork, particularly around wheel arches and sills",
+          "Suspension components (bushes, springs) can wear prematurely",
+          "Electrical gremlins (e.g., sensors, infotainment)",
+          "Interior trim quality can be poor, leading to rattles and wear"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "ELX",
+        "maxOwners": 3,
+        "modelReasoning": "The Ssangyong Rodius is a bit of a Marmite car \u2013 you either love its sheer practicality or you can't get past its looks. If you need a huge amount of space for a very low price, it's genuinely hard to beat. It offers seven seats with proper luggage room, or even more flexible seating arrangements. It's not the most refined or stylish, but for families on a tight budget who prioritise space above all else, it's a solid, if quirky, choice. The 2.2L diesel engine (introduced around 2015) is a definite improvement over the earlier 2.0L, offering more power and better refinement.",
+        "priceAnalysis": "The Rodius has already taken its biggest depreciation hit, so you're buying at the very bottom of the market. Prices are incredibly low for the amount of car you get. Don't be afraid to haggle; there isn't a huge demand for these, so dealers will often be flexible. Aim for a well-maintained example, as repair costs can quickly outweigh the low purchase price if you buy a neglected one.",
+        "runningCosts": "Running costs for a 2016 2.2L diesel Rodius include: Fuel: Expect around 19p per mile based on current diesel prices and real-world MPG. VED (Road Tax): For a 2016 model, you'll likely pay between \u00a3240-\u00a3290 per year. Insurance: This will be moderate, typically in insurance groups 20-25, so expect to pay \u00a3500-\u00a3900 annually depending on your driver profile and postcode. Servicing and parts can be a bit hit-and-miss; some parts are readily available, others might require specialist Ssangyong knowledge.",
+        "targetPrice": 5500,
+        "trimReasoning": "The ELX trim is the one to go for if you can find it. It was the top-spec model and often came with features like leather upholstery, climate control, and a better infotainment system. Given how little extra you'll pay for an ELX over an SE or EX on the used market, it offers significantly more comfort and convenience for your money without much impact on the purchase price. The 2.2L engine is also more common in ELX models, which is a bonus."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Basic audio system",
+            "Cloth upholstery",
+            "16-inch steel wheels"
+          ],
+          "name": "SE",
+          "priceNew": 19000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Bluetooth connectivity",
+            "Rear parking sensors",
+            "16-inch alloy wheels",
+            "Cruise control"
+          ],
+          "name": "EX",
+          "priceNew": 22000,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Touchscreen infotainment with sat-nav",
+            "Reversing camera",
+            "17-inch alloy wheels",
+            "Optional AWD"
+          ],
+          "name": "ELX",
+          "priceNew": 24000,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 675,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 82,
+            "value": 4500,
+            "year": "2027"
+          },
+          {
+            "percentage": 69,
+            "value": 3800,
+            "year": "2028"
+          },
+          {
+            "percentage": 58,
+            "value": 3200,
+            "year": "2029"
+          },
+          {
+            "percentage": 51,
+            "value": 2800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Rodius has already suffered its most significant depreciation, so buying a 2016 model means you're getting a car that has lost most of its value. While it will continue to depreciate, the percentage loss year-on-year will be much smaller compared to a newer car. You're essentially buying at the bottom of its value curve, meaning you won't lose a huge amount more in cash terms over the next few years, making it a very cheap car to own in terms of capital depreciation.",
+        "totalValueLostPercent": 49
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 82000,
+          "price": 5200,
+          "source": "AutoTrader",
+          "title": "2016 Ssangyong Rodius 2.2 ELX MPV Diesel 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 4995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Ssangyong Rodius 2.2 EX MPV Diesel 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 4500,
+          "source": "Independent Dealer",
+          "title": "2015 Ssangyong Rodius 2.2 ELX MPV Diesel 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

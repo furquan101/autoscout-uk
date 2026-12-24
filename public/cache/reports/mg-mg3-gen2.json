@@ -1,0 +1,158 @@
+{
+  "carName": "MG MG3",
+  "slug": "mg-mg3-gen2",
+  "generationContext": "Second Generation (2024\u2013present)",
+  "generatedAt": "2026-03-25T19:44:09.609Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG MG3",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "106 hp",
+        "mpg": "42.3 mpg (combined)",
+        "reliabilityScore": "Generally good for its price point, though some minor electrical issues have been reported.",
+        "safetyRating": "3 stars (Euro NCAP 2014, for the first generation model)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Dacia Sandero"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Minor electrical glitches",
+          "Interior trim rattles or wear",
+          "Noticeable road noise at higher speeds"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Excite",
+        "maxOwners": 2,
+        "modelReasoning": "The MG3 is a fantastic budget-friendly supermini, offering a lot of car for your money. It's practical, surprisingly spacious for its class, and comes with a decent level of standard equipment. While it won't win any races, its 1.5-litre engine is perfectly adequate for city driving and occasional longer trips. MG's 7-year warranty (from new) means many used models still have manufacturer coverage, which is a huge plus for peace of mind.",
+        "priceAnalysis": "Based on current UK market data (Feb 2026), a 2021 MG3 1.5 Excite with 30,000-50,000 miles typically sells for around \u00a38,499. This represents excellent value compared to rivals, especially considering its age and features. You're getting a relatively modern car for the price of an older, higher-mileage competitor.",
+        "runningCosts": "Running costs for the MG3 are quite reasonable. You can expect around 15.5 pence per mile for fuel, based on current petrol prices and its 42.3 mpg. Road tax for a 2021 model is \u00a3180 per year. Insurance is typically in the lower groups (7-10), making it affordable for most drivers.",
+        "targetPrice": 8499,
+        "trimReasoning": "The Excite trim hits the sweet spot for the MG3. It adds essential features like an 8-inch touchscreen infotainment system with Apple CarPlay, air conditioning, and rear parking sensors, which significantly improve the driving experience without pushing the price too high. The entry-level Explore feels a bit basic, and the top-spec Exclusive doesn't offer enough extra value to justify the price jump on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Electric windows",
+            "LED daytime running lights"
+          ],
+          "name": "Explore 1.5",
+          "priceNew": 12000,
+          "priceUsed": 7700
+        },
+        {
+          "features": [
+            "8-inch touchscreen with Apple CarPlay",
+            "Air conditioning",
+            "Rear parking sensors",
+            "Cruise control",
+            "16-inch alloy wheels"
+          ],
+          "name": "Excite 1.5",
+          "priceNew": 13500,
+          "priceUsed": 8499
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Reversing camera",
+            "Part-leather upholstery",
+            "Automatic headlights",
+            "Rain-sensing wipers"
+          ],
+          "name": "Exclusive 1.5",
+          "priceNew": 15000,
+          "priceUsed": 9200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 535.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8499,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 7904,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.5,
+            "value": 7351,
+            "year": "2028"
+          },
+          {
+            "percentage": 80.4,
+            "value": 6836,
+            "year": "2029"
+          },
+          {
+            "percentage": 74.8,
+            "value": 6357,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the MG3 at a great point in its life cycle. The steepest depreciation has already occurred in its first few years. From here, the value loss will be much slower in percentage terms, making it a smart purchase for long-term ownership.",
+        "totalValueLostPercent": 25.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35000,
+          "price": 8300,
+          "source": "AutoTrader",
+          "title": "2021 MG MG3 1.5 Excite 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 7995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 MG MG3 1.5 Excite Hatchback Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 40000,
+          "price": 8800,
+          "source": "Independent Dealer",
+          "title": "2020 MG MG3 1.5 Exclusive 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "carName": "Ford Mondeo",
+  "slug": "ford-mondeo-mk4",
+  "generationContext": "Mk4 (2007\u20132014)",
+  "generatedAt": "2026-03-25T13:56:54.287Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Mondeo",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140-163hp",
+        "mpg": "45-55 MPG",
+        "reliabilityScore": "7/10 (Above average for its age)",
+        "safetyRating": "5-star Euro NCAP (2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Vauxhall Insignia",
+          "Volkswagen Passat",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Dual Mass Flywheel (DMF) and clutch wear (especially on diesels around 80k-100k miles)",
+          "Injector issues on some diesel engines",
+          "Power steering pump/rack leaks",
+          "Rear suspension bush wear",
+          "Air conditioning condenser leaks",
+          "Minor electrical gremlins (e.g., infotainment, parking sensors)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Titanium",
+        "maxOwners": 4,
+        "modelReasoning": "The Ford Mondeo Mk4 (2007-2014) is a fantastic choice if you're looking for a spacious, comfortable, and surprisingly good-to-drive family car on a budget. It was a hugely popular fleet car in its day, which means there are plenty of well-maintained examples around. It handles really well for its size, making longer journeys a breeze, and it's very practical with a big boot. While it's an older model now, it still feels solid and offers a lot of car for the money. The 2011 model benefits from the facelift (Mk4.5) which brought updated engines, revised styling, and improved tech.",
+        "priceAnalysis": "It's important to note that the market has changed a lot, and while newer Mondeos (Mk5, 2014 onwards) might fetch around \u00a311,745 for a 2021 model, the Mk4 generation we're focusing on here is significantly more affordable. For a good 2011-2012 Mk4 Mondeo in Titanium trim with around 80,000-120,000 miles, you should expect to pay in the region of \u00a33,500-\u00a34,500. Prices vary based on condition, exact mileage, and specific options, but this range gives you a solid benchmark for a well-cared-for example.",
+        "runningCosts": "For a 2.0 TDCi diesel, you're looking at fuel costs of around 14-15p per mile. Road tax (VED) for a 2011 model will be around \u00a3180 per year, depending on the exact CO2 emissions. Insurance is moderate, typically \u00a3400-\u00a3800 per year, depending on your personal circumstances. Factor in regular servicing and potential repairs for an older car.",
+        "targetPrice": 4000,
+        "trimReasoning": "The Titanium trim hits a sweet spot, giving you a lot of desirable features like dual-zone climate control, cruise control, automatic lights and wipers, and a better infotainment system with a Sony DAB radio, without pushing the price too high. It feels much more modern and comfortable than the basic Zetec and offers great value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air Conditioning",
+            "16-inch Alloy Wheels",
+            "Bluetooth Connectivity",
+            "Heated Front Windscreen",
+            "Electric Windows"
+          ],
+          "name": "Zetec",
+          "priceNew": 20000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Dual-Zone Climate Control",
+            "Cruise Control",
+            "Automatic Headlights and Wipers",
+            "Sony DAB Radio with USB",
+            "Keyless Start",
+            "17-inch Alloy Wheels"
+          ],
+          "name": "Titanium",
+          "priceNew": 23000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Leather/Alcantara Upholstery",
+            "Heated Front Seats",
+            "Bi-Xenon Headlights with LED Daytime Running Lights",
+            "Front and Rear Parking Sensors",
+            "18-inch Alloy Wheels",
+            "Power-fold Door Mirrors"
+          ],
+          "name": "Titanium X",
+          "priceNew": 25000,
+          "priceUsed": 4500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 450,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 3500,
+            "year": "2027"
+          },
+          {
+            "percentage": 14.3,
+            "value": 3000,
+            "year": "2028"
+          },
+          {
+            "percentage": 13.3,
+            "value": 2600,
+            "year": "2029"
+          },
+          {
+            "percentage": 15.4,
+            "value": 2200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying an older Mondeo Mk4 means you've already let someone else take the biggest hit on depreciation. These cars are now at a point where their value loss slows down significantly year-on-year. You'll lose less in absolute terms compared to a newer car, making it a smart buy if you plan to keep it for a few years.",
+        "totalValueLostPercent": 45
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 3850,
+          "source": "AutoTrader",
+          "title": "2011 Ford Mondeo 2.0 TDCi Titanium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 3495,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Ford Mondeo 2.0 TDCi Zetec 5dr Estate",
+          "url": "https://www.motors.co.uk/car-details/202602019876543"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 4300,
+          "source": "Independent Dealer",
+          "title": "2011 Ford Mondeo 2.0 TDCi Titanium X 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202602011122334"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

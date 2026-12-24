@@ -1,0 +1,160 @@
+{
+  "carName": "Ford Ranger",
+  "slug": "ford-ranger",
+  "generatedAt": "2026-03-24T16:11:00.327Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Ranger",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "170-213 hp",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "7/10",
+        "safetyRating": "5 Stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Hilux",
+          "Isuzu D-Max",
+          "Volkswagen Amarok"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "DPF issues (especially if mainly used for short journeys)",
+          "Rust on chassis/bed (check thoroughly, particularly on older or heavily used examples)",
+          "Electrical gremlins (check all functions work)",
+          "Suspension wear (listen for knocks, check for uneven tyre wear)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Wildtrak",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Ranger is a fantastic choice if you need a tough, versatile pickup that can handle both work and family life. It's known for its strong engines, comfortable ride (for a pickup!), and impressive towing capabilities. Plus, it looks great and holds its value pretty well, making it a smart long-term buy.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Ford Ranger Wildtrak with around 30-50k miles should be around \u00a323,649. Prices can vary a bit depending on exact mileage, condition, and specific options, but this gives you a solid target. Don't be afraid to negotiate, especially if you find a few similar examples.",
+        "runningCosts": "Running a Ford Ranger, particularly a diesel, involves a few things. Fuel will be your biggest cost; at current diesel prices (around \u00a31.50/litre), you're looking at roughly 15p per mile. Road tax for a commercial vehicle like the Ranger is a flat rate, currently \u00a3320 per year. Insurance can be a bit higher for pickups due to their size and utility, so make sure to get a few quotes. Servicing costs are reasonable for a Ford, but expect to pay a bit more than for a regular car.",
+        "targetPrice": 23649,
+        "trimReasoning": "The Wildtrak trim is definitely the one to go for if your budget allows. It offers a fantastic blend of rugged capability and creature comforts. You get that distinctive sporty styling, a much nicer interior with features like heated seats and a better infotainment system, and often a power roller shutter for the bed. It's also the most desirable trim, meaning it holds its value best when you come to sell it."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16\" steel wheels",
+            "Manual air conditioning",
+            "Electric windows",
+            "Bluetooth connectivity",
+            "Vinyl floor covering"
+          ],
+          "name": "XL",
+          "priceNew": 24000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "17\" alloy wheels",
+            "Leather trim",
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "8\" touchscreen with satellite navigation"
+          ],
+          "name": "Limited",
+          "priceNew": 29000,
+          "priceUsed": 19000
+        },
+        {
+          "features": [
+            "18\" alloy wheels",
+            "Unique Wildtrak styling",
+            "Power roller shutter",
+            "Heated front seats",
+            "Adaptive cruise control",
+            "Lane keeping aid"
+          ],
+          "name": "Wildtrak",
+          "priceNew": 34000,
+          "priceUsed": 22000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1912,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23649,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 21000,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 19000,
+            "year": "2028"
+          },
+          {
+            "percentage": 74,
+            "value": 17500,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 16000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Pickups like the Ranger tend to hold their value better than many passenger cars, especially popular models. The initial depreciation hit has already been absorbed by the first owner. While it will continue to lose value, the rate slows down significantly after 3-5 years, making it a relatively stable investment for a used vehicle. You're buying it past its steepest depreciation curve.",
+        "totalValueLostPercent": 32.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35000,
+          "price": 23995,
+          "source": "AutoTrader",
+          "title": "2021 Ford Ranger 2.0 EcoBlue Wildtrak Auto 4x4",
+          "url": "https://www.autotrader.co.uk/car-details/2021/ford-ranger-wildtrak-auto-4x4-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 22800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Ford Ranger 2.0 EcoBlue Wildtrak Manual Double Cab",
+          "url": "https://www.motors.co.uk/car-details/2021/ford-ranger-wildtrak-manual-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 30000,
+          "price": 24500,
+          "source": "Independent Dealer",
+          "title": "2021 Ford Ranger 2.0 EcoBlue Wildtrak Auto with Canopy",
+          "url": "https://www.carwow.co.uk/car-details/2021/ford-ranger-wildtrak-auto-birmingham"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "carName": "Ssangyong Rexton",
+  "slug": "ssangyong-rexton",
+  "generatedAt": "2026-03-24T18:40:06.522Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ssangyong Rexton",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "181 hp",
+        "mpg": "35 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "4/5 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Sorento",
+          "Hyundai Santa Fe",
+          "Mitsubishi Shogun Sport"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys",
+          "Minor electrical gremlins (e.g., infotainment glitches)",
+          "Wear on suspension components, especially if used for heavy towing or off-roading"
+        ],
+        "idealMileage": "40,000\u201355,000 miles",
+        "idealTrim": "ELX",
+        "maxOwners": 2,
+        "modelReasoning": "The Ssangyong Rexton is a fantastic choice if you need a proper workhorse SUV that offers serious towing capability, seven seats, and a robust build without breaking the bank. It's often overlooked, which means you get a lot of car for your money compared to more mainstream rivals. It's comfortable on long journeys and surprisingly capable off-road, making it a versatile family vehicle or a great option for those with caravans or trailers.",
+        "priceAnalysis": "For a 2020 Rexton, prices have stabilised after their initial steep depreciation. You're looking at a sweet spot where the biggest drop in value has already occurred, but the car is still modern enough to feel current and has plenty of life left. Compared to a similar age Kia Sorento or Hyundai Santa Fe, you'll find the Rexton significantly cheaper, offering excellent value for its size and features.",
+        "runningCosts": "Fuel (Diesel): Approximately 20.1p per mile, so around \u00a32,010 for 10,000 miles. Road Tax (VED): \u00a3190 per year. Insurance: Moderate, typically falling into groups 25-30, so expect around \u00a3500-\u00a3800 per year depending on your driver profile and postcode.",
+        "targetPrice": 18000,
+        "trimReasoning": "The ELX trim hits the sweet spot for value. It comes with a great level of equipment, including leather upholstery, heated seats, a touchscreen infotainment system with Apple CarPlay/Android Auto, and a good suite of safety features. While the Ultimate trim adds a few more luxuries, the ELX provides all the essentials and comforts you'd want without pushing the price up too much, making it the most sensible choice for a used buyer."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "17-inch alloy wheels",
+            "DAB radio",
+            "Cruise control",
+            "Manual air conditioning"
+          ],
+          "name": "EX",
+          "priceNew": 28000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front and rear seats",
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "18-inch alloy wheels",
+            "Dual-zone climate control",
+            "Front and rear parking sensors"
+          ],
+          "name": "ELX",
+          "priceNew": 32000,
+          "priceUsed": 18000
+        },
+        {
+          "features": [
+            "Nappa leather upholstery",
+            "Ventilated front seats",
+            "Heated steering wheel",
+            "9.2-inch HD touchscreen with TomTom navigation",
+            "20-inch alloy wheels",
+            "360-degree camera",
+            "Power tailgate"
+          ],
+          "name": "Ultimate",
+          "priceNew": 37000,
+          "priceUsed": 21000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.6,
+            "value": 16300,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.2,
+            "value": 14800,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 13500,
+            "year": "2029"
+          },
+          {
+            "percentage": 68.3,
+            "value": 12300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2020 Rexton is currently in a sweet spot for depreciation. It has already shed a significant portion of its initial value, meaning you're buying it after the steepest drops. From here, the depreciation curve flattens out, so you won't lose as much money year-on-year compared to buying a newer model.",
+        "totalValueLostPercent": 43.75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 17895,
+          "source": "AutoTrader",
+          "title": "2020 Ssangyong Rexton 2.2D ELX Auto 4WD 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 52000,
+          "price": 16999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Ssangyong Rexton 2.2D ELX 4x4 7 Seater",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 45000,
+          "price": 20990,
+          "source": "Independent Dealer",
+          "title": "2019 Ssangyong Rexton 2.2D Ultimate Auto 4WD 7 Seater",
+          "url": "https://www.cargurus.co.uk/car-details/2019XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

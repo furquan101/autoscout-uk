@@ -1,0 +1,161 @@
+{
+  "carName": "Mitsubishi Pajero",
+  "slug": "mitsubishi-pajero",
+  "generatedAt": "2026-03-24T18:16:24.773Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mitsubishi Pajero",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "197 hp",
+        "mpg": "28-32 mpg (combined)",
+        "reliabilityScore": "Good (for a rugged 4x4, dependent on maintenance)",
+        "safetyRating": "4-star Euro NCAP (2006 rating, dated by modern standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Land Cruiser",
+          "Land Rover Discovery 4",
+          "Nissan Patrol"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Rust on chassis and bodywork (especially older models)",
+          "Automatic gearbox issues (check for smooth shifts)",
+          "DPF (Diesel Particulate Filter) problems if mainly used for short journeys",
+          "Injector seals and fuel pump issues on high mileage examples",
+          "Suspension bushes and components wear"
+        ],
+        "idealMileage": "70,000\u2013100,000 miles",
+        "idealTrim": "SG3",
+        "maxOwners": 4,
+        "modelReasoning": "The Mitsubishi Pajero (often sold as Shogun in the UK) is a fantastic choice if you need a seriously capable, no-nonsense 4x4. It's built like a tank, incredibly reliable if looked after, and brilliant for towing or serious off-roading. While it might lack the modern tech and refinement of newer SUVs, its rugged durability and spacious interior make it a practical workhorse. It's also a bit of a cult classic, so well-maintained examples hold their value reasonably well at this age.",
+        "priceAnalysis": "Prices for the Pajero/Shogun vary quite a bit depending on condition, mileage, and service history. For a 2012-2015 model, you're looking at a range of \u00a38,000 to \u00a315,000. The market is quite stable for these older, robust 4x4s, as they fill a niche that modern SUVs often can't. Be prepared to pay a premium for lower mileage or a full service history.",
+        "runningCosts": "Running a Pajero means embracing its rugged nature. Fuel costs for the 3.2 Di-D diesel engine will be around 26-29 pence per mile, based on current diesel prices and real-world MPG. Road tax (VED) for a 2013 model will be high, typically \u00a3360-\u00a3675 per year depending on the exact CO2 band. Insurance will be moderate to high, likely in groups 30-35. Maintenance costs can be reasonable if you find a good independent specialist, but parts for a 4x4 can be pricier than a standard car.",
+        "targetPrice": 11500,
+        "trimReasoning": "The SG3 trim hits the sweet spot for the Pajero. It adds desirable features like leather upholstery, heated front seats, satellite navigation, and a reversing camera over the base SG2, without jumping to the top-tier SG4's higher price tag. You get a much more comfortable and convenient experience for not a huge amount more money, making it the best value for daily driving and longer trips."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Climate control",
+            "Electric windows",
+            "CD player with MP3 compatibility",
+            "Rear privacy glass"
+          ],
+          "name": "SG2",
+          "priceNew": 30000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Reversing camera",
+            "Bluetooth connectivity"
+          ],
+          "name": "SG3",
+          "priceNew": 34000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels (unique design)",
+            "Premium Rockford Fosgate sound system",
+            "Electric sunroof",
+            "Chrome exterior accents",
+            "Advanced safety features (for its time)"
+          ],
+          "name": "SG4",
+          "priceNew": 38000,
+          "priceUsed": 13500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 11500,
+            "year": "2026"
+          },
+          {
+            "percentage": 4.3,
+            "value": 11000,
+            "year": "2027"
+          },
+          {
+            "percentage": 4.5,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 4.8,
+            "value": 10000,
+            "year": "2029"
+          },
+          {
+            "percentage": 5,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Pajero has already gone through its steepest depreciation curve. Buying a 2013 model now means you're getting it at a point where its value loss will be much slower in the coming years. You're essentially buying into a stable, niche market for capable 4x4s, so your future depreciation will be minimal in absolute terms.",
+        "totalValueLostPercent": 70
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 10995,
+          "source": "AutoTrader",
+          "title": "2013 Mitsubishi Shogun 3.2 DI-D SG3 Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2023xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 9850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Mitsubishi Shogun 3.2 DI-D SG2 Manual 5dr",
+          "url": "https://www.motors.co.uk/car-details/2023xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 12999,
+          "source": "Independent Dealer",
+          "title": "2014 Mitsubishi Shogun 3.2 DI-D SG4 Auto 5dr (Full Service History)",
+          "url": "https://www.cargurus.co.uk/car-details/2023xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "carName": "Ford Focus",
+  "slug": "ford-focus-mk3",
+  "generationContext": "Mk3 (2011\u20132018)",
+  "generatedAt": "2026-03-25T07:44:43.873Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Focus",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "125 hp",
+        "mpg": "39-44 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Vauxhall Astra",
+          "Kia Ceed"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Power steering faults (can be expensive to fix)",
+          "Clutch wear on manual 1.0 EcoBoost (especially if driven hard)",
+          "Powershift automatic gearbox issues (jerking, hesitation, expensive repairs - avoid if possible)",
+          "Rear suspension bushes wear",
+          "Minor rust on rear wheel arches (check carefully)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "ST-Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Focus Mk3, especially the post-facelift models from 2014 onwards, is a fantastic all-rounder. It's known for its engaging driving dynamics, making even mundane journeys enjoyable. It's practical enough for small families, generally reliable, and parts are readily available and affordable. The 1.0 EcoBoost engine is surprisingly punchy and economical for its size. The 2017 model is a sweet spot as it benefits from the facelift improvements (nicer interior, updated tech) and has already taken a significant depreciation hit, offering great value.",
+        "priceAnalysis": "Based on current UK market trends (Feb 2026), a 2017 Ford Focus ST-Line with around 40,000-60,000 miles should be available for around \u00a37,500-\u00a39,000. This is a significant drop from its new price and offers excellent value compared to newer models. Be prepared to haggle, especially if the car has higher mileage or minor cosmetic imperfections.",
+        "runningCosts": "For a 1.0 EcoBoost petrol, you can expect real-world fuel economy of 39-44 mpg. At current petrol prices (approx. \u00a31.50/litre), this works out to about 17-19 pence per mile. Road tax (VED) for a 2017 model registered after April 2017 will be \u00a3180 per year. Insurance is generally affordable for the Focus, sitting in lower-to-mid groups, but always get a quote based on your personal details. Servicing costs are reasonable, and parts are widely available.",
+        "targetPrice": 8250,
+        "trimReasoning": "The ST-Line trim is our top pick for value. It gives you all the sporty looks of the ST model (body kit, larger wheels, sportier suspension) without the higher running costs and insurance of the actual ST. You also get a decent level of standard equipment, including Ford's SYNC infotainment system, sport seats, and usually parking sensors. It feels a bit more special than the Zetec but isn't as pricey as the Titanium."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen with SYNC 3",
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "16-inch alloy wheels",
+            "Quickclear heated windscreen"
+          ],
+          "name": "Zetec",
+          "priceNew": 19000,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "ST-Line body styling kit",
+            "Sport suspension",
+            "17-inch alloy wheels",
+            "Sports seats",
+            "Leather-trimmed steering wheel",
+            "Keyless start"
+          ],
+          "name": "ST-Line",
+          "priceNew": 21000,
+          "priceUsed": 8250
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Automatic headlights and wipers",
+            "Rear parking sensors",
+            "Power-folding door mirrors",
+            "Cruise control",
+            "Ambient lighting"
+          ],
+          "name": "Titanium",
+          "priceNew": 22500,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 937.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8250,
+            "year": "2026"
+          },
+          {
+            "percentage": 84.8,
+            "value": 7000,
+            "year": "2027"
+          },
+          {
+            "percentage": 72.7,
+            "value": 6000,
+            "year": "2028"
+          },
+          {
+            "percentage": 63,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 54.5,
+            "value": 4500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2017 Ford Focus Mk3 is already past its steepest depreciation curve. You're buying a car that has lost most of its initial value, meaning you'll experience a slower rate of depreciation over the next few years compared to buying a newer model. This makes it a smart buy for long-term ownership, as the value loss will be more gradual.",
+        "totalValueLostPercent": 45.45
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 42000,
+          "price": 8495,
+          "source": "AutoTrader",
+          "title": "2017 Ford Focus 1.0 EcoBoost ST-Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/201701011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 7299,
+          "source": "Motors.co.uk",
+          "title": "2017 Ford Focus 1.0 EcoBoost Zetec 5dr",
+          "url": "https://www.motors.co.uk/car-details/201701011234568"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Birmingham",
+          "mileage": 68000,
+          "price": 8990,
+          "source": "Independent Dealer",
+          "title": "2017 Ford Focus 1.5 TDCi Titanium 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/201701011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

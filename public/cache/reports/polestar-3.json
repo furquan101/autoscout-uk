@@ -1,0 +1,157 @@
+{
+  "carName": "Polestar 3",
+  "slug": "polestar-3",
+  "generatedAt": "2026-03-24T18:25:55.667Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Polestar 3",
+      "year": 2024,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "489-517 hp",
+        "mpg": "N/A",
+        "reliabilityScore": "Good, but too new for extensive long-term data",
+        "safetyRating": "5-star Euro NCAP (expected)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW iX",
+          "Audi Q8 e-tron",
+          "Mercedes-Benz EQE SUV"
+        ],
+        "bestValueYear": "2024",
+        "commonIssues": [
+          "Software glitches (infotainment, app connectivity)",
+          "Early production quality control niggles (panel gaps, trim alignment)",
+          "Rapid tyre wear due to vehicle weight and torque",
+          "Brake caliper seizing if not regularly used (due to regenerative braking)"
+        ],
+        "idealMileage": "15,000\u201325,000 miles",
+        "idealTrim": "Long Range Dual Motor",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 The Polestar 3 only started deliveries in the UK in 2024, so we have fewer MOT tests and less resale history than established models. This means prices and depreciation are estimates with a wider uncertainty band (\u00b120%). The Polestar 3 is a fantastic choice if you're looking for a premium, high-performance electric SUV with a strong focus on design and safety. It shares its platform and safety DNA with Volvo, so you get that peace of mind. It's got a huge battery for excellent range and rapid charging capabilities, making it great for longer journeys. Plus, it stands out from the crowd with its sleek, minimalist Scandinavian design.",
+        "priceAnalysis": "The Polestar 3 is a very new model, with deliveries only starting in late 2024. This means in February 2026, the oldest models available will be 2024 cars, making them only 1-2 years old. As such, the general 'typical 3-4yr old EV' price anchor of \u00a345,000 doesn't apply here. New, a Polestar 3 Long Range Dual Motor starts around \u00a375,900. After 1-2 years, premium EVs typically lose 20-30% of their value. We're estimating a 2024 model to be around \u00a358,000-\u00a360,000, reflecting this initial depreciation. Prices will be higher than average used EVs due to its premium positioning and recent market entry.",
+        "runningCosts": "Running an electric Polestar 3 can be very cost-effective, especially if you charge at home. With a real-world efficiency of about 2.8 mi/kWh, charging on a standard home rate (24.5p/kWh) will cost you around 8.9p/mile, or about \u00a3886 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 3.3p/mile, or just \u00a3325 per year for 10,000 miles \u2013 a saving of over \u00a3560! Road tax for EVs is free until April 2025, after which it will be \u00a3195 for the first year and then \u00a3195 annually. Insurance will be on the higher side for a premium, high-performance EV, likely in the range of \u00a3800-\u00a31,500 per year depending on your personal circumstances and location. Public rapid charging (70-85p/kWh) should be avoided for daily use as it's much more expensive, costing 25-30.4p/mile.",
+        "targetPrice": 58000,
+        "trimReasoning": "The 'Long Range Dual Motor' trim is the sweet spot. It comes with 489 horsepower and a large 107kWh battery, giving you excellent performance and a real-world range of around 290-300 miles. It's already very well-equipped as standard, so you get all the premium features without needing to step up to the more expensive Performance Pack, which offers only a marginal power increase for a significant price jump. It's the best balance of value, performance, and range."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "107kWh battery",
+            "489 hp Dual Motor AWD",
+            "379 miles WLTP range",
+            "Adaptive cruise control",
+            "Panoramic sunroof",
+            "Harman Kardon audio system",
+            "20-inch alloy wheels"
+          ],
+          "name": "Long Range Dual Motor",
+          "priceNew": 75900,
+          "priceUsed": 58000
+        },
+        {
+          "features": [
+            "All Long Range Dual Motor features",
+            "Plus Pack (includes Bowers & Wilkins audio, soft-closing doors, heated rear seats, heated steering wheel)",
+            "21-inch alloy wheels"
+          ],
+          "name": "Long Range Dual Motor with Plus Pack",
+          "priceNew": 80000,
+          "priceUsed": 62000
+        },
+        {
+          "features": [
+            "All Long Range Dual Motor with Plus Pack features",
+            "Performance Pack (517 hp, Polestar Engineered chassis tuning, 22-inch forged alloy wheels, gold brake calipers)",
+            "Performance software upgrade"
+          ],
+          "name": "Long Range Dual Motor with Performance Pack",
+          "priceNew": 81500,
+          "priceUsed": 63000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 6193,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 58000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 50460,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 43900,
+            "year": "2028"
+          },
+          {
+            "percentage": 66,
+            "value": 38193,
+            "year": "2029"
+          },
+          {
+            "percentage": 57,
+            "value": 33228,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Given the Polestar 3 is so new, buying a 2024 model in 2026 means you've already let the first owner take the biggest hit of depreciation. While it will continue to lose value, the steepest drop is typically in the first year. The sweet spot for maximum value retention relative to purchase price is likely around the 3-4 year mark, but for a car this new, buying it at 2 years old is already a good move.",
+        "totalValueLostPercent": 56.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 21000,
+          "price": 57500,
+          "source": "AutoTrader",
+          "title": "2024 Polestar 3 Long Range Dual Motor, Plus Pack, Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/2024/polestar3/longrangedualmotor"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 24500,
+          "price": 56995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2024 Polestar 3 Long Range Dual Motor, AWD, Excellent Condition",
+          "url": "https://www.motors.co.uk/car-details/2024/polestar3/longrangedualmotor"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 18000,
+          "price": 59500,
+          "source": "Independent Dealer",
+          "title": "2024 Polestar 3 Long Range Dual Motor, Performance Pack, Full Service History",
+          "url": "https://www.cargurus.co.uk/car-details/2024/polestar3/longrangedualmotorperformance"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

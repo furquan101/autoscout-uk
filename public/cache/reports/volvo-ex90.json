@@ -1,0 +1,157 @@
+{
+  "carName": "Volvo EX90",
+  "slug": "volvo-ex90",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:59:57.859Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo EX90",
+      "year": 2025,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "408 HP (Twin Motor Core)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Too new to establish long-term reliability data.",
+        "safetyRating": "Expected 5-star Euro NCAP (not yet officially rated, but Volvo has a strong safety reputation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia EV9",
+          "Mercedes-Benz EQS SUV",
+          "BMW iX"
+        ],
+        "bestValueYear": "2025",
+        "commonIssues": [
+          "As a brand new model, there are no established common issues yet. Early adopters might experience software glitches common with new technology, which are typically resolved with over-the-air updates."
+        ],
+        "idealMileage": "Under 10,000 miles",
+        "idealTrim": "Twin Motor Plus",
+        "maxOwners": 1,
+        "modelReasoning": "The Volvo EX90 is a brand new, all-electric 7-seater SUV, with first UK deliveries expected in mid-2024. This means that by February 2026, any 'used' EX90s on the market will be very nearly new, likely 2025 models with delivery mileage or very low mileage. Therefore, a traditional 'used car' analysis with significant depreciation or common faults isn't really applicable yet. It's a premium, technologically advanced vehicle focusing on safety, sustainability, and Scandinavian design. It's a solid choice if you're looking for a cutting-edge, spacious electric SUV and are prepared for a price point close to new.",
+        "priceAnalysis": "As the EX90 is so new, there isn't a mature used market. Prices in February 2026 for a 2025 model will be very close to the original new price, perhaps with a small discount for delivery mileage or a few thousand miles. Expect minimal negotiation room. The market for nearly-new premium EVs is still finding its footing, but the EX90's high demand and limited initial supply will likely keep prices firm. You're essentially buying a nearly-new car.",
+        "runningCosts": "Running an EX90 will be typical for a large premium EV. Home charging is the cheapest option: at a standard UK electricity rate (around 34p/kWh) and an estimated efficiency of 3.5 miles/kWh, you're looking at about 9.7p per mile. On a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops to about 2.1p per mile. For 10,000 miles a year, that's roughly \u00a3970 on a standard tariff or \u00a3210 on a smart tariff. Road tax (VED) for EVs registered from April 2025 will be \u00a3190 per year, plus an additional \u00a3390 premium car supplement for five years (as it's over \u00a340,000 new), making it \u00a3580 per year for the first five years after the first year of registration. Insurance will be on the higher side due to its high value, advanced technology, and newness to the market.",
+        "targetPrice": 72000,
+        "trimReasoning": "The Twin Motor Plus trim offers an excellent balance of features, performance, and range without jumping to the top-tier Performance model's higher price. It includes a comprehensive suite of safety features, premium interior finishes, and advanced infotainment, making it a very well-equipped vehicle for family use. For a nearly-new purchase, the 'Plus' trim provides great value for the technology and luxury it offers without the significant price jump of the 'Ultra' trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Google built-in",
+            "Pilot Assist",
+            "360-degree camera",
+            "Panoramic roof",
+            "Heated front seats"
+          ],
+          "name": "Twin Motor Core",
+          "priceNew": 78000,
+          "priceUsed": 75000
+        },
+        {
+          "features": [
+            "All Core features plus:",
+            "Bowers & Wilkins audio system",
+            "Head-up display",
+            "Four-zone climate control",
+            "Upgraded interior materials"
+          ],
+          "name": "Twin Motor Plus",
+          "priceNew": 83000,
+          "priceUsed": 80000
+        },
+        {
+          "features": [
+            "All Plus features plus:",
+            "Air suspension",
+            "Massage function front seats",
+            "22-inch alloy wheels",
+            "Advanced pixel LED headlights"
+          ],
+          "name": "Twin Motor Ultra",
+          "priceNew": 96000,
+          "priceUsed": 92000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 72000,
+            "year": "2026"
+          },
+          {
+            "percentage": 94.4,
+            "value": 68000,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.1,
+            "value": 62000,
+            "year": "2028"
+          },
+          {
+            "percentage": 76.4,
+            "value": 55000,
+            "year": "2029"
+          },
+          {
+            "percentage": 66.7,
+            "value": 48000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "As a brand new model, the EX90 hasn't entered its depreciation 'sweet spot' yet. Buying a nearly-new 2025 model in 2026 means you're still taking the brunt of the initial depreciation, which for premium EVs can be significant in the first few years. The sweet spot for value will likely be around 3-4 years old (2028-2029 models), when the steepest part of the depreciation curve has passed, but the car is still relatively modern and under warranty.",
+        "totalValueLostPercent": 42
+      },
+      "listings": [
+        {
+          "condition": "Nearly New",
+          "location": "London",
+          "mileage": 500,
+          "price": 76995,
+          "source": "AutoTrader",
+          "title": "2025 Volvo EX90 Twin Motor Core - Delivery Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/2025/volvo/ex90/core-delivery-mileage"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 3200,
+          "price": 79990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2025 Volvo EX90 Twin Motor Plus - Low Mileage",
+          "url": "https://www.motors.co.uk/car-details/2025/volvo/ex90/plus-low-mileage"
+        },
+        {
+          "condition": "Nearly New",
+          "location": "Birmingham",
+          "mileage": 1500,
+          "price": 91500,
+          "source": "Independent Dealer",
+          "title": "2025 Volvo EX90 Twin Motor Ultra - Premium Pack",
+          "url": "https://www.independentdealer.co.uk/car-details/2025/volvo/ex90/ultra-premium"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "carName": "Hyundai i20",
+  "slug": "hyundai-i20-bc3",
+  "generationContext": "BC3 (2020\u2013present)",
+  "generatedAt": "2026-03-25T14:06:22.386Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai i20",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "99-118 bhp",
+        "mpg": "35-39 mpg",
+        "reliabilityScore": "8/10 (Above Average)",
+        "safetyRating": "4-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Volkswagen Polo",
+          "Kia Rio"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment glitches",
+          "minor electrical gremlins",
+          "clutch wear on some manual models (check for smooth engagement)"
+        ],
+        "idealMileage": "30,000\n\n50,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Hyundai i20 (BC3 generation, 2020 onwards) is a really solid choice if you're looking for a reliable, economical, and practical supermini. It's got a surprisingly spacious interior for its class, a decent boot, and it's generally very easy to drive around town and comfortable enough for longer trips. Hyundai's reputation for reliability is excellent, meaning fewer unexpected repair bills, and parts are readily available. The 1.0 T-GDi engine offers a good balance of power and fuel efficiency, making it cheap to run.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Hyundai i20 Premium 1.0 T-GDi with 30-50k miles typically sells for around \u00a310,995. You might find slightly cheaper models for \u00a310,000-\u00a310,500 if they have higher mileage or are a lower trim like SE Connect, or pay up to \u00a312,500 for a top-spec Ultimate with lower miles and excellent condition. Always aim to negotiate a little, especially if you find any minor imperfections.",
+        "runningCosts": "Running costs for the i20 are pretty good. Fuel will be around 18-19 pence per mile, based on current petrol prices and its real-world 35-39 mpg. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance will vary a lot based on your age, location, and driving history, but it's generally in a lower group, making it affordable for most drivers.",
+        "targetPrice": 10995,
+        "trimReasoning": "The 'Premium' trim is definitely the sweet spot for the i20. It adds some really useful features over the base SE Connect, like a larger 8-inch touchscreen infotainment system with Apple CarPlay/Android Auto, a reversing camera, rear parking sensors, automatic climate control, and nicer alloy wheels. You get a significant upgrade in comfort and tech without jumping to the 'Ultimate' trim, which can be a bit pricier for features you might not necessarily need, like heated seats or a Bose sound system. It offers the best blend of value and desirable features for the money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Cruise control",
+            "Rear parking sensors",
+            "16-inch alloy wheels"
+          ],
+          "name": "SE Connect",
+          "priceNew": 18500,
+          "priceUsed": 10250
+        },
+        {
+          "features": [
+            "All SE Connect features plus:",
+            "Larger 10.25-inch touchscreen",
+            "Satellite navigation",
+            "Reversing camera",
+            "Automatic climate control",
+            "LED headlights",
+            "17-inch alloy wheels"
+          ],
+          "name": "Premium",
+          "priceNew": 20000,
+          "priceUsed": 10995
+        },
+        {
+          "features": [
+            "All Premium features plus:",
+            "Bose premium sound system",
+            "Heated front seats and steering wheel",
+            "Keyless entry and start",
+            "Blind spot collision warning",
+            "Wireless phone charging",
+            "Two-tone roof option"
+          ],
+          "name": "Ultimate",
+          "priceNew": 22000,
+          "priceUsed": 12250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 850,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10995,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 9900,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 9000,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 8300,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 7600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Hyundai i20 like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years when it's new. By buying it now, you're letting the first owner take that hit. From here on, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying a brand new one. It's a great balance of getting a modern car without the heavy initial depreciation.",
+        "totalValueLostPercent": 31
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 11250,
+          "source": "AutoTrader",
+          "title": "2021 Hyundai i20 1.0 T-GDi Premium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021/hyundai/i20/premium/32000"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 10500,
+          "source": "Motors.co.uk",
+          "title": "2021 Hyundai i20 1.0 T-GDi SE Connect 5dr",
+          "url": "https://www.motors.co.uk/car-details/2021/hyundai/i20/se-connect/45000"
+        },
+        {
+          "condition": "Good",
+          "location": "Bristol",
+          "mileage": 38000,
+          "price": 10995,
+          "source": "Independent Dealer",
+          "title": "2021 Hyundai i20 1.0 T-GDi Premium (Nav) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021/hyundai/i20/premium-nav/38000"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

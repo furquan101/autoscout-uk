@@ -1,0 +1,162 @@
+{
+  "carName": "Toyota MR2",
+  "slug": "toyota-mr2-w20",
+  "generationContext": "Mk2 (1989\u20131999)",
+  "generatedAt": "2026-03-25T18:19:07.508Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota MR2",
+      "year": 1996,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "173 hp (2.0L NA)",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "Not rated by modern standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5 (NA/NB)",
+          "Honda CRX",
+          "Porsche Boxster (986)"
+        ],
+        "bestValueYear": "1996",
+        "commonIssues": [
+          "Rust (sills, rear arches, boot floor)",
+          "Leaky T-tops (if T-bar model)",
+          "Oil consumption (some 3S-GE engines)",
+          "Worn suspension bushes",
+          "Age-related electrical gremlins"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 6,
+        "modelReasoning": "The Toyota MR2 Mk2 is a fantastic choice if you're looking for a fun, mid-engined sports car that's surprisingly reliable for its age. It offers a proper analogue driving experience with great balance and handling. We're focusing on the 1996 model year because it benefits from the Rev3 improvements (like increased power for the NA engine and revised suspension that addressed the 'snap oversteer' of earlier models) without being the very last, potentially more expensive, examples. It's becoming a modern classic, so good examples are holding their value well.",
+        "priceAnalysis": "Prices for good condition MR2 Mk2s have been steadily climbing as they gain modern classic status. Expect to pay a premium for well-maintained, low-rust examples, especially the more powerful Turbo models. The market is strong for these, so don't expect huge bargains, but a solid investment if you look after it.",
+        "runningCosts": "For a 1996 2.0L petrol engine, fuel costs will be around 18-20 pence per mile based on current petrol prices and 28-32 mpg. Road tax (VED) for cars registered before March 2001 is based on engine size, so expect around \u00a3295 per year. Insurance can be moderate for a classic sports car, but will depend heavily on your age, location, and no-claims bonus. Budget around \u00a3400-\u00a3800 annually for a typical policy, but get quotes!",
+        "targetPrice": 8500,
+        "trimReasoning": "The GT trim, with its 2.0L naturally aspirated engine, offers the best balance of performance, reliability, and running costs. It's still plenty quick and incredibly engaging to drive, but without the higher insurance, fuel consumption, and potential maintenance costs associated with the Turbo models. It's also more common in the UK market, making it easier to find a good example."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "2.0L 3S-GE NA engine (173hp)",
+            "Power steering",
+            "Electric windows",
+            "Alloy wheels",
+            "T-bar roof (optional)"
+          ],
+          "name": "GT",
+          "priceNew": 18000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "2.0L 3S-GTE Turbo engine (241hp)",
+            "Larger brakes",
+            "Revised suspension",
+            "Limited-slip differential (optional)",
+            "Sport seats",
+            "T-bar roof (optional)"
+          ],
+          "name": "GT-T (Turbo)",
+          "priceNew": 22000,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "2.0L 3S-GE NA engine (173hp)",
+            "Air conditioning",
+            "Electric folding mirrors",
+            "Basic audio system",
+            "Cloth seats"
+          ],
+          "name": "G-Limited (JDM)",
+          "priceNew": 17000,
+          "priceUsed": 7500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 102,
+            "value": 8700,
+            "year": "2027"
+          },
+          {
+            "percentage": 105,
+            "value": 8900,
+            "year": "2028"
+          },
+          {
+            "percentage": 107,
+            "value": 9100,
+            "year": "2029"
+          },
+          {
+            "percentage": 109,
+            "value": 9300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Unlike many modern cars, a well-maintained Toyota MR2 Mk2 is likely to hold its value, and good examples are even appreciating. Its status as a fun, reliable, and increasingly rare modern classic means demand remains strong. The sweet spot is now, as prices are on an upward trend for cars in excellent condition, making it a potentially sound investment rather than a depreciating asset.",
+        "totalValueLostPercent": 0
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 8200,
+          "source": "AutoTrader",
+          "title": "1996 Toyota MR2 2.0 GT T-Bar, FSH, Low Owners",
+          "url": "https://www.autotrader.co.uk/car-details/1996/toyota/mr2/gt-tbar"
+        },
+        {
+          "condition": "Fair",
+          "location": "Leeds",
+          "mileage": 115000,
+          "price": 6900,
+          "source": "Motors.co.uk",
+          "title": "1995 Toyota MR2 2.0 GT, Recent Service, Some Rust",
+          "url": "https://www.motors.co.uk/car-details/1995/toyota/mr2/gt-coupe"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 85000,
+          "price": 14500,
+          "source": "Independent Dealer",
+          "title": "1997 Toyota MR2 2.0 GT-T Turbo, JDM Import, Pristine",
+          "url": "https://www.independentdealer.co.uk/car-details/1997/toyota/mr2/gt-turbo"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

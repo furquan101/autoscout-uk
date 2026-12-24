@@ -1,0 +1,156 @@
+{
+  "carName": "Audi A1",
+  "slug": "audi-a1-gen2",
+  "generationContext": "GB (2018\u2013present)",
+  "generatedAt": "2026-03-25T13:19:25.533Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A1",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-116 hp",
+        "mpg": "50-55 mpg",
+        "reliabilityScore": "Above average",
+        "safetyRating": "5 stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Polo",
+          "Ford Fiesta",
+          "MINI Cooper"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches",
+          "Minor electrical gremlins",
+          "Water pump issues (less common on newer models)",
+          "Uneven tyre wear on larger wheels"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi A1 is a fantastic choice if you're looking for a premium supermini that feels a bit more special than its rivals. It's built on the same solid platform as the VW Polo, so it's reliable and efficient, but with a much nicer interior and a more upmarket badge. It's great to drive, nimble around town, and comfortable enough for longer journeys. Plus, it holds its value pretty well for a small car.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Audi A1 Sport 1.0 TFSI with around 30-50k miles typically sells for around \u00a314,199. Prices can vary a bit depending on exact mileage, condition, and specific options, but this is a solid benchmark. You might find slightly cheaper SE models or pay a bit more for an S Line.",
+        "runningCosts": "For a 1.0 TFSI petrol engine, you can expect around 50-55 mpg, which works out to about 13p per mile in fuel costs at current petrol prices. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance costs will vary, but expect to pay between \u00a3500-\u00a3900 annually depending on your age, location, and driving history.",
+        "targetPrice": 14199,
+        "trimReasoning": "The 'Sport' trim hits the sweet spot for the A1. It adds some nice touches over the entry-level SE, like more comfortable sport seats, 16-inch alloy wheels, and the Audi Smartphone Interface (Apple CarPlay/Android Auto), without jumping to the higher price tag and potentially stiffer ride of the S Line. It gives you that premium feel and essential tech without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "MMI Radio Plus with 8.8-inch touchscreen",
+            "Manual air conditioning"
+          ],
+          "name": "SE",
+          "priceNew": 19000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sport seats",
+            "Audi Smartphone Interface",
+            "Rear parking sensors"
+          ],
+          "name": "Sport",
+          "priceNew": 21000,
+          "priceUsed": 14199
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "S Line body styling",
+            "LED headlights",
+            "Sport suspension"
+          ],
+          "name": "S Line",
+          "priceNew": 23500,
+          "priceUsed": 16500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 840,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14199,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 13063,
+            "year": "2027"
+          },
+          {
+            "percentage": 85,
+            "value": 12148,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 11419,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 10848,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Audi A1 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying it now, you're letting the first owner take that hit. From here on, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new.",
+        "totalValueLostPercent": 23.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2021 Audi A1 1.0 TFSI Sport 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 14250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi A1 25 TFSI Sport Hatchback 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 14799,
+          "source": "Independent Dealer",
+          "title": "2021 Audi A1 1.0 TFSI Sport S Tronic (Auto)",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

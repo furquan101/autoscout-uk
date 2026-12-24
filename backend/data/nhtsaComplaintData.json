@@ -1,0 +1,4116 @@
+{
+  "version": "2.0",
+  "generated": "2026-04-13T10:36:36.634Z",
+  "source": "NHTSA Complaints + Recalls API (api.nhtsa.gov), 2018–2024",
+  "methodology": "Severity-weighted: crash×5, fire×8, injury×3, death×20. Non-crash filtered to mechanical components only.",
+  "data": {
+    "alfa romeo giulia": {
+      "complaints": 92,
+      "recalls": 17,
+      "crashComplaints": 11,
+      "fireComplaints": 1,
+      "totalInjuries": 7,
+      "totalDeaths": 0,
+      "severityScore": 1.7,
+      "topComponents": [
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "Heat damage to the engine compartment wiring or components can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",
+        "The vehicle may be operated without enough fuel in the tank causing a stall, increasing the risk of a crash.",
+        "Brake fluid leaking onto the exhaust can increase the risk of a fire.",
+        "The driver's inability to deactivate the ACC can increase the risk of crash.",
+        "A reduction in braking performance can increase the risk of a crash."
+      ],
+      "penalty": -1.7,
+      "yearsQueried": 7,
+      "make": "ALFA ROMEO",
+      "model": "GIULIA",
+      "fetchedAt": "2026-04-13T10:20:57.443Z"
+    },
+    "alfa romeo stelvio": {
+      "complaints": 113,
+      "recalls": 18,
+      "crashComplaints": 5,
+      "fireComplaints": 4,
+      "totalInjuries": 3,
+      "totalDeaths": 0,
+      "severityScore": 1.8,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "A loss of coolant can cause the engine to overheat and the vehicle to stall, increasing the risk of a crash.",
+        "Heat damage to the engine compartment wiring or components can increase the risk of a fire or it can cause an engine stall, increasing the risk of a crash.",
+        "The vehicle may be operated without enough fuel in the tank causing a stall, increasing the risk of a crash.",
+        "The driver's inability to deactivate the ACC can increase the risk of crash.",
+        "A reduction in braking performance can increase the risk of a crash."
+      ],
+      "penalty": -1.8,
+      "yearsQueried": 7,
+      "make": "ALFA ROMEO",
+      "model": "STELVIO",
+      "fetchedAt": "2026-04-13T10:21:03.156Z"
+    },
+    "alfa romeo tonale": {
+      "complaints": 8,
+      "recalls": 6,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.6,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "FORWARD COLLISION AVOIDANCE",
+        "SEAT BELTS"
+      ],
+      "recallConsequences": [
+        "A fire while parked or driving can increase the risk of injury.",
+        "Failure to alert pedestrians when backing up increases the risk of injury.",
+        "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.",
+        "A rearview image that does not display reduces the driver's view of what is behind the vehicle, increasing the risk of a crash.",
+        "Missing rim and tire size information could lead to an incorrect wheel being installed, increasing the risk of a crash."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "ALFA ROMEO",
+      "model": "TONALE",
+      "fetchedAt": "2026-04-13T10:21:08.273Z"
+    },
+    "audi a3": {
+      "complaints": 57,
+      "recalls": 11,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [
+        "AIR BAGS",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "A deactivated passenger air bag increases the risk of injury during a crash.",
+        "A fuel leak in the presence of an ignition source increases the risk of a fire.",
+        "An undetected sudden loss of pressure in all four tires increases the risk of a crash.",
+        "A rear-view camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
+        "An incorrectly marked child restraint anchorage may cause confusion during child seat installation, resulting in a child seat being improperly secured and increasing the risk of injury during a crash."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "A3",
+      "fetchedAt": "2026-04-13T10:21:13.338Z"
+    },
+    "audi a4": {
+      "complaints": 125,
+      "recalls": 8,
+      "crashComplaints": 5,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0.8,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "AIR BAGS",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [
+        "A disabled passenger air bag increases the risk of injury in the event of a crash.",
+        "Rear axle misalignment may cause premature or uneven tire wear, increasing the risk of a crash.",
+        "A broken lock nut may misalign the rear axle, causing a loss of control and increasing the risk of a crash.",
+        "An unsecured child restraint system can increase the risk of injury during a crash.",
+        "A blank rearview camera display can reduce the driver's rear visibility, increasing the risk of a crash."
+      ],
+      "penalty": -0.8,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "A4",
+      "fetchedAt": "2026-04-13T10:21:18.852Z"
+    },
+    "audi a5": {
+      "complaints": 63,
+      "recalls": 13,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 1,
+      "severityScore": 1.6,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "AIR BAGS",
+        "STEERING",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "A disabled passenger air bag increases the risk of injury in the event of a crash.",
+        "If the air bag does not deploy correctly in the event of a crash, it can increase the risk of an injury.",
+        "A loose front wheel may increasing the risk of a crash.",
+        "In the event of a crash necessitating deployment of the head curtain air bag, if the air bag does not deploy properly, the vehicle occupants have an increased risk of injury.",
+        "The sharp edges of the speaker trim increase the risk of injury to vehicle occupants."
+      ],
+      "penalty": -2.59,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "A5",
+      "fetchedAt": "2026-04-13T10:21:24.239Z"
+    },
+    "audi a6": {
+      "complaints": 128,
+      "recalls": 18,
+      "crashComplaints": 2,
+      "fireComplaints": 2,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1.8,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "STEERING",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A fuel leak in the presence of an ignition source can increase risk of a fire.",
+        "If the PODS module malfunctions, the front passenger air bag may not deploy properly in the event of a crash, increasing the risk of injury.",
+        "An incorrectly manufactured air bag may not deploy properly, and could also eject plastic debris into the passenger compartment, increasing the risk of injury during a crash.",
+        "A short circuit in the starter generator increases the risk of a fire.",
+        "An inaccurate fuel reading may cause an engine stall due to lack of fuel, increasing the risk of a crash."
+      ],
+      "penalty": -1.8,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "A6",
+      "fetchedAt": "2026-04-13T10:21:29.793Z"
+    },
+    "audi a7": {
+      "complaints": 42,
+      "recalls": 17,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 1.7,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "A fuel leak in the presence of an ignition source can increase risk of a fire.",
+        "If the PODS module malfunctions, the front passenger air bag may not deploy properly in the event of a crash, increasing the risk of injury.",
+        "An incorrectly manufactured air bag may not deploy properly, and could also eject plastic debris into the passenger compartment, increasing the risk of injury during a crash.",
+        "An inaccurate fuel reading may cause an engine stall due to lack of fuel, increasing the risk of a crash.",
+        "A gateway control module shutdown will suddenly reduce engine power, increasing the risk of a crash."
+      ],
+      "penalty": -1.7,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "A7",
+      "fetchedAt": "2026-04-13T10:21:34.976Z"
+    },
+    "audi a8": {
+      "complaints": 8,
+      "recalls": 15,
+      "crashComplaints": 0,
+      "fireComplaints": 1,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "If the seal contacts hot engine components, there could be an increased risk of a fire.",
+        "A fuel leak in the presence of an ignition source can increase risk of a fire.",
+        "An engine control module malfunction may cause the engine to stall, increasing the risk of a crash.",
+        "A failure of the seat track rivet increases the risk of injury during a crash.",
+        "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -1.5,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "A8",
+      "fetchedAt": "2026-04-13T10:21:39.855Z"
+    },
+    "audi q3": {
+      "complaints": 97,
+      "recalls": 14,
+      "crashComplaints": 5,
+      "fireComplaints": 0,
+      "totalInjuries": 3,
+      "totalDeaths": 0,
+      "severityScore": 1.4,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "STEERING",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "Without an indicator informing the driver of an inoperable turn signal, the driver may turn or change lanes without a signal, increasing the risk of crash.",
+        "The circlip can detach and catch on surrounding components, causing the steering system to lock and increasing the risk of a crash.",
+        "In the event of a crash, the passenger air bag may not properly deploy and inflate, and small plastic parts may enter the cabin, increasing the risk of injury.",
+        "An undetected sudden loss of pressure in all four tires increases the risk of a crash.",
+        "A bent or detached brake pedal plate decreases the contact area for the driver's foot and increases the risk of a crash."
+      ],
+      "penalty": -1.4,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "Q3",
+      "fetchedAt": "2026-04-13T10:21:45.525Z"
+    },
+    "audi q5": {
+      "complaints": 269,
+      "recalls": 18,
+      "crashComplaints": 22,
+      "fireComplaints": 1,
+      "totalInjuries": 18,
+      "totalDeaths": 0,
+      "severityScore": 1.8,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "STRUCTURE",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "A reduction of braking performance can increase the risk of a crash.",
+        "The detached trim may become a road hazard, increasing the risk of crash.",
+        "A short casting can cause a sudden loss of brakes, increasing the risk of crash.  The electronic parking brake and its emergency brake function are not affected and will still function.",
+        "In the event of a crash, if the air bags and/or the seat belt pretensioners do not inflate or function properly, the vehicle occupants have an increased risk of injury.",
+        "A gateway control module shutdown will suddenly reduce engine power, increasing the risk of a crash."
+      ],
+      "penalty": -1.8,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "Q5",
+      "fetchedAt": "2026-04-13T10:21:51.904Z"
+    },
+    "audi q7": {
+      "complaints": 211,
+      "recalls": 19,
+      "crashComplaints": 11,
+      "fireComplaints": 1,
+      "totalInjuries": 9,
+      "totalDeaths": 0,
+      "severityScore": 1.9,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SUSPENSION",
+        "SERVICE BRAKES",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "A fuel leak in the presence of an ignition source can increase risk of a fire.",
+        "In the event of a crash, an unbelted occupant's head may impact the vehicle's C-pillar padding, increasing the risk of injury.",
+        "A sudden loss of loss of steering control may increase the risk of a crash.",
+        "Loose shock absorbers may impair vehicle steering, increasing the risk of crash.",
+        "An air bag that does not properly inflate in the event of a crash can increase the risk of injury."
+      ],
+      "penalty": -1.9,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "Q7",
+      "fetchedAt": "2026-04-13T10:21:58.219Z"
+    },
+    "audi q8": {
+      "complaints": 147,
+      "recalls": 15,
+      "crashComplaints": 3,
+      "fireComplaints": 1,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "STEERING",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A sudden loss of loss of steering control may increase the risk of a crash.",
+        "Loose shock absorbers may impair vehicle steering, increasing the risk of crash.",
+        "Fuel pump failure can cause an engine stall, increasing the risk of a crash.",
+        "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+        "The driver may be unaware that the lane departure warning system is deactivated and rely on a system that is not functional, increasing the risk of a crash."
+      ],
+      "penalty": -1.5,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "Q8",
+      "fetchedAt": "2026-04-13T10:22:03.660Z"
+    },
+    "audi e-tron": {
+      "complaints": 85,
+      "recalls": 13,
+      "crashComplaints": 4,
+      "fireComplaints": 4,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 1.3,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Moisture in the high-voltage system can cause a short-circuit, increasing the risk of fire. If warning lights appear along with the message \"Electrical system: fault,\" immediately stop driving the veh",
+        "An overheated outlet or charging cable can increase the risk of a fire.",
+        "A high-voltage battery that overheats increases the risk of a fire.",
+        "Brake pedal detachment can cause a loss of brake function and increase the risk of a crash.",
+        "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -1.3,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "E-TRON",
+      "fetchedAt": "2026-04-13T10:22:08.954Z"
+    },
+    "audi e-tron gt": {
+      "complaints": 0,
+      "recalls": 13,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.3,
+      "topComponents": [],
+      "recallConsequences": [
+        "A loose retaining ring may allow air to escape, compromising vehicle handling and increasing the risk of a crash.",
+        "An improperly secured child seat increases the risk of injury during a crash.",
+        "Incorrect tire pressure information could result in improperly inflated tires, increasing the risk of a crash.",
+        "A blank rearview camera display can reduce the driver's rear visibility, increasing the risk of a crash.",
+        "An inoperative rearview camera display reduces the driver's rear visibility, increasing the risk of a crash."
+      ],
+      "penalty": -1.3,
+      "yearsQueried": 7,
+      "make": "AUDI",
+      "model": "E-TRON GT",
+      "fetchedAt": "2026-04-13T10:22:13.667Z"
+    },
+    "bmw 2 series": {
+      "complaints": 9,
+      "recalls": 0,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "2 SERIES",
+      "fetchedAt": "2026-04-13T10:22:18.886Z"
+    },
+    "bmw 3 series": {
+      "complaints": 135,
+      "recalls": 1,
+      "crashComplaints": 13,
+      "fireComplaints": 12,
+      "totalInjuries": 14,
+      "totalDeaths": 0,
+      "severityScore": 0.1,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "AIR BAGS",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "Transmission oil that leaks into the control unit can lead to a seizure of the transmission gears, causing a sudden loss of drive power and increasing the risk of a crash."
+      ],
+      "penalty": -0.1,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "3 SERIES",
+      "fetchedAt": "2026-04-13T10:22:24.488Z"
+    },
+    "bmw 4 series": {
+      "complaints": 63,
+      "recalls": 1,
+      "crashComplaints": 8,
+      "fireComplaints": 2,
+      "totalInjuries": 13,
+      "totalDeaths": 0,
+      "severityScore": 0.1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "ENGINE AND ENGINE COOLING",
+        "SEAT BELTS",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "Transmission oil that leaks into the control unit can lead to a seizure of the transmission gears, causing a sudden loss of drive power and increasing the risk of a crash."
+      ],
+      "penalty": -0.1,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "4 SERIES",
+      "fetchedAt": "2026-04-13T10:22:29.989Z"
+    },
+    "bmw 5 series": {
+      "complaints": 132,
+      "recalls": 1,
+      "crashComplaints": 18,
+      "fireComplaints": 3,
+      "totalInjuries": 21,
+      "totalDeaths": 0,
+      "severityScore": 0.1,
+      "topComponents": [
+        "AIR BAGS",
+        "ELECTRICAL SYSTEM",
+        "SEAT BELTS",
+        "ENGINE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Transmission oil that leaks into the control unit can lead to a seizure of the transmission gears, causing a sudden loss of drive power and increasing the risk of a crash."
+      ],
+      "penalty": -0.1,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "5 SERIES",
+      "fetchedAt": "2026-04-13T10:22:35.471Z"
+    },
+    "bmw 7 series": {
+      "complaints": 16,
+      "recalls": 0,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 5,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SUSPENSION",
+        "ENGINE AND ENGINE COOLING",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "7 SERIES",
+      "fetchedAt": "2026-04-13T10:22:40.479Z"
+    },
+    "bmw x1": {
+      "complaints": 156,
+      "recalls": 12,
+      "crashComplaints": 15,
+      "fireComplaints": 3,
+      "totalInjuries": 16,
+      "totalDeaths": 0,
+      "severityScore": 1.2,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ELECTRONIC STABILITY CONTROL (ESC)",
+        "STRUCTURE",
+        "ELECTRICAL SYSTEM",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "A vehicle stall can increase the risk of a crash.",
+        "A broken steering tie rod would lead to a loss of vehicle control, increasing the risk of a crash.",
+        "If a taillight detaches from the vehicle, it would no longer provide the required lighting to following traffic, or it may become a road hazard, increasing the risk of a crash.",
+        "In the event of a crash, the insufficient impact absorption can increase the risk of injury.",
+        "If the safety systems do not deploy as intended in a roll over crash, it may increase the risk of injury."
+      ],
+      "penalty": -1.2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "X1",
+      "fetchedAt": "2026-04-13T10:22:46.572Z"
+    },
+    "bmw x3": {
+      "complaints": 373,
+      "recalls": 31,
+      "crashComplaints": 20,
+      "fireComplaints": 11,
+      "totalInjuries": 14,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "STRUCTURE",
+        "POWER TRAIN",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "If the sensors do not properly detect the driver's hands are off the wheel, the driver may not be alerted by one or more warning signals, increasing the risk of a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "In the event of a crash necessitating air bag deployment, the air bag could damage the instrument panel and cause small pieces of the panel to strike the driver or other occupants, increasing the risk",
+        "In the event of a crash, there is an increased risk of injury if the seatback folds forward or rearward.",
+        "Turn signals that flash multiple colors may confuse other drivers, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "X3",
+      "fetchedAt": "2026-04-13T10:22:53.743Z"
+    },
+    "bmw x4": {
+      "complaints": 42,
+      "recalls": 23,
+      "crashComplaints": 6,
+      "fireComplaints": 2,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "ENGINE AND ENGINE COOLING",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "An electrical short increases the risk of a fire.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "If the driver relies on only the rearview camera image, the missing or reduced rearview image view can increase the risk of a crash or injury.",
+        "In the event of a crash necessitating air bag deployment, the air bag could damage the instrument panel and cause small pieces of the panel to strike the driver or other occupants, increasing the risk",
+        "In the event of a crash, there is an increased risk of injury if the seatback folds forward or rearward."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "X4",
+      "fetchedAt": "2026-04-13T10:22:58.636Z"
+    },
+    "bmw x5": {
+      "complaints": 515,
+      "recalls": 40,
+      "crashComplaints": 35,
+      "fireComplaints": 13,
+      "totalInjuries": 16,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "ENGINE",
+        "POWER TRAIN",
+        "ELECTRONIC STABILITY CONTROL (ESC)"
+      ],
+      "recallConsequences": [
+        "An electrical shock or a fire can increase the risk of injury or death.",
+        "If the lower control arm breaks, vehicle handling and control can be affected, increasing the risk of a crash.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "Loose bolts can affect the performance of the suspension, thereby increasing the risk of a crash.",
+        "An electrical short increases the risk of a fire."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "X5",
+      "fetchedAt": "2026-04-13T10:23:06.207Z"
+    },
+    "bmw x6": {
+      "complaints": 30,
+      "recalls": 23,
+      "crashComplaints": 2,
+      "fireComplaints": 2,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "ELECTRONIC STABILITY CONTROL (ESC)",
+        "ENGINE AND ENGINE COOLING",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "The improperly tightened wheel bolts may loosen and break, affecting vehicle handling and control and increasing the risk of a crash.",
+        "If the lower control arm breaks, vehicle handling and control can be affected, increasing the risk of a crash.",
+        "Damaged lower anchor bars may increase the child's risk of injury in the event of a crash.",
+        "Loose bolts can affect the performance of the suspension, thereby increasing the risk of a crash.",
+        "If a rear upper control arm breaks, it can affect vehicle handling and control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "X6",
+      "fetchedAt": "2026-04-13T10:23:11.018Z"
+    },
+    "bmw x7": {
+      "complaints": 176,
+      "recalls": 29,
+      "crashComplaints": 6,
+      "fireComplaints": 6,
+      "totalInjuries": 4,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "ELECTRONIC STABILITY CONTROL (ESC)",
+        "ENGINE",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "The head air bags may be impaired during deployment, increasing the risk of injury.",
+        "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+        "If the driver relies on only the rearview camera image, the missing or reduced rearview image view can increase the risk of a crash or injury.",
+        "Loose bolts may allow a wheel to detach from the vehicle, increasing the risk of a crash.",
+        "If the bolts were not properly tightened, in the event of a crash, the occupants may have an increased risk of injury."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "X7",
+      "fetchedAt": "2026-04-13T10:23:16.743Z"
+    },
+    "bmw i3": {
+      "complaints": 0,
+      "recalls": 4,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [],
+      "recallConsequences": [
+        "An electrical shock or a fire can increase the risk of injury or death.",
+        "A shut down of high-voltage electrical power would result in a loss of propulsion, increasing the risk of a crash.",
+        "During a frontal impact, unbelted, small adult, drivers could be at a higher risk of neck injury."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "I3",
+      "fetchedAt": "2026-04-13T10:23:21.772Z"
+    },
+    "bmw i4": {
+      "complaints": 4,
+      "recalls": 11,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "STEERING",
+        "UNKNOWN OR OTHER",
+        "POWER TRAIN",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "A display that does not show critical information, such as warning messages and/or warning lights, can increase the risk of a crash.",
+        "A short-circuit in a high voltage battery increases the risk of a fire.",
+        "An interruption of electrical power may result in a sudden loss of drive power, increasing the risk of a crash.",
+        "Without external warning sounds, pedestrians may be unaware of an approaching vehicle, increasing the risk of injury.",
+        "Doors that do not lock as intended while the vehicle is in motion may open during a crash, increasing the risk of injury."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "I4",
+      "fetchedAt": "2026-04-13T10:23:26.712Z"
+    },
+    "bmw ix": {
+      "complaints": 76,
+      "recalls": 12,
+      "crashComplaints": 27,
+      "fireComplaints": 2,
+      "totalInjuries": 16,
+      "totalDeaths": 0,
+      "severityScore": 1.2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FORWARD COLLISION AVOIDANCE",
+        "AIR BAGS",
+        "VEHICLE SPEED CONTROL",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "An air bag malfunction indicator light that fails to warn the driver of a problem increases the risk of injury in a crash.",
+        "A display that does not show critical information, such as warning messages and/or warning lights, can increase the risk of a crash.",
+        "A short-circuit in a high voltage battery increases the risk of a fire.",
+        "An interruption of electrical power may result in a sudden loss of drive power, increasing the risk of a crash.",
+        "Without external warning sounds, pedestrians may be unaware of an approaching vehicle, increasing the risk of injury."
+      ],
+      "penalty": -1.2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "IX",
+      "fetchedAt": "2026-04-13T10:23:32.028Z"
+    },
+    "bmw z4": {
+      "complaints": 10,
+      "recalls": 12,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "STEERING",
+        "ENGINE",
+        "STRUCTURE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "If the counterbalance shaft loosens, severe engine damage could occur, increasing the risk of a crash.",
+        "A damaged or fractured tie rod may affect vehicle handling and control, increasing the risk of a crash.",
+        "Loss of braking assist can increase the risk of a crash.",
+        "Should the headlamps be adjusted horizontally, there could be increased glare and reduced visibility for oncoming drivers, or reduced visibility for the vehicle operator, thereby increasing the risk o"
+      ],
+      "penalty": -1.2,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "Z4",
+      "fetchedAt": "2026-04-13T10:23:37.395Z"
+    },
+    "fiat 500": {
+      "complaints": 1,
+      "recalls": 2,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "If the shifter breaks while the vehicle is in motion, it can increase the risk of a crash.",
+        "A TPMS warning light that fails to illuminate can result in the vehicle being driven with improperly inflated tires, increasing the risk of a crash."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "FIAT",
+      "model": "500",
+      "fetchedAt": "2026-04-13T10:23:42.500Z"
+    },
+    "fiat 500x": {
+      "complaints": 17,
+      "recalls": 4,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "A vehicle stall can increase the risk of a crash.",
+        "Deactivated passive safety features can increase the risk of injury in the event of a crash.",
+        "A front seat air bag that does not deploy as intended can increase the risk of injury in a crash.",
+        "A cracked right rear brake caliper can fail, reducing braking performance and increasing the risk of a crash."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "FIAT",
+      "model": "500X",
+      "fetchedAt": "2026-04-13T10:23:47.559Z"
+    },
+    "ford fiesta": {
+      "complaints": 83,
+      "recalls": 3,
+      "crashComplaints": 16,
+      "fireComplaints": 1,
+      "totalInjuries": 9,
+      "totalDeaths": 1,
+      "severityScore": 0.6,
+      "topComponents": [
+        "POWER TRAIN",
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "AIR BAGS",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "The swollen seals can cause the brakes to drag, potentially overheating the brakes and increasing the risk of a crash.",
+        "A rearview camera that displays a blank or distorted image can reduce the drivers view of what is behind the vehicle, increasing the risk of a crash.",
+        "A rearview camera that fails to properly display an image can reduce the driver’s view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -1.59,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "FIESTA",
+      "fetchedAt": "2026-04-13T10:23:52.684Z"
+    },
+    "ford focus": {
+      "complaints": 707,
+      "recalls": 5,
+      "crashComplaints": 15,
+      "fireComplaints": 3,
+      "totalInjuries": 11,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "POWER TRAIN",
+        "ENGINE",
+        "ENGINE AND ENGINE COOLING",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "The excessive vaccuum may result in an engine stall while driving, without warning and without the ability to restart the vehicle, increasing the risk of a crash.",
+        "A transmission fluid leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "A loss of oil pressure can result in an engine stall and a loss of power braking assist, increasing the risk of a crash.",
+        "An electrical short circuit can increase the risk of a fire."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "FOCUS",
+      "fetchedAt": "2026-04-13T10:24:00.037Z"
+    },
+    "ford explorer": {
+      "complaints": 1984,
+      "recalls": 49,
+      "crashComplaints": 83,
+      "fireComplaints": 24,
+      "totalInjuries": 94,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "POWER TRAIN",
+        "STRUCTURE",
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "A seat back with an improperly assembled recliner mechanism may have reduced strength and may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+        "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+        "A detached roof rail cover can create a road hazard, increasing the risk of a crash.",
+        "A detached trim piece can fall off the vehicle, becoming a road hazard and increasing the risk of a crash.",
+        "An electrical short circuit can increase the risk of a fire."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "EXPLORER",
+      "fetchedAt": "2026-04-13T10:24:11.312Z"
+    },
+    "ford mustang mach-e": {
+      "complaints": 323,
+      "recalls": 0,
+      "crashComplaints": 24,
+      "fireComplaints": 1,
+      "totalInjuries": 12,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "MUSTANG MACH-E",
+      "fetchedAt": "2026-04-13T10:24:17.546Z"
+    },
+    "ford mustang": {
+      "complaints": 450,
+      "recalls": 31,
+      "crashComplaints": 36,
+      "fireComplaints": 7,
+      "totalInjuries": 22,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A fuel leak can increase the risk of a fire.",
+        "Without a visual or audible warning to the driver that the vehicle is in PARK, the vehicle may roll away after it has been exited if the parking brake has not been applied, increasing the risk of inju",
+        "Despite the transmission shift lever being placed in 'Park' and the instrument panel display indicating 'Park,' the vehicle may roll away after it has been exited if the parking brake has not been app",
+        "A rearview camera that displays an inverted, distorted, or blank image can reduce the driver’s view behind the vehicle, increasing the risk of a crash.",
+        "If the driver exits the vehicle without the transmission being shifted into park, unintended vehicle movement may result, increasing the risk of injury or crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "MUSTANG",
+      "fetchedAt": "2026-04-13T10:24:24.823Z"
+    },
+    "ford ranger": {
+      "complaints": 275,
+      "recalls": 28,
+      "crashComplaints": 19,
+      "fireComplaints": 3,
+      "totalInjuries": 12,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "Intermittent or inoperative tail lamps can result in loss of stop, turn, rear position, and reverse lamp functions, which reduces the vehicle's visibility and may not fully alert other drivers that th",
+        "A resistive electrical short increases the risk of a fire.",
+        "A misrouted seat belt may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+        "If the vehicle can be shifted out of Park without the brake applied, the vehicle may unexpectedly move.  Unintentional vehicle movement can increase the risk of injury or crash.",
+        "Improperly assembled seat belts may not adequately restrain occupants in a crash, increasing their risk of injury."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "RANGER",
+      "fetchedAt": "2026-04-13T10:24:30.765Z"
+    },
+    "genesis gv60": {
+      "complaints": 57,
+      "recalls": 9,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 0.9,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "An exploding seat belt pretensioner can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+        "A loss of drive power increases the risk of a crash.",
+        "A seat belt that fails to fasten or extend properly may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+        "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash.",
+        "Detached molding can create a road hazard for other vehicles, increasing the risk of a crash."
+      ],
+      "penalty": -0.9,
+      "yearsQueried": 7,
+      "make": "GENESIS",
+      "model": "GV60",
+      "fetchedAt": "2026-04-13T10:24:35.866Z"
+    },
+    "genesis gv70": {
+      "complaints": 116,
+      "recalls": 5,
+      "crashComplaints": 11,
+      "fireComplaints": 0,
+      "totalInjuries": 7,
+      "totalDeaths": 2,
+      "severityScore": 1.1,
+      "topComponents": [
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "An exploding seat belt pretensioner could project metal fragments into the vehicle, striking vehicle occupants and resulting in injury.",
+        "An exploding seat belt pretensioner can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+        "A loss of drive power can increase the risk of a crash.",
+        "An unexpected shift from Park to Neutral can cause a vehicle roll away and increase the risk of a crash or injury."
+      ],
+      "penalty": -2.07,
+      "yearsQueried": 7,
+      "make": "GENESIS",
+      "model": "GV70",
+      "fetchedAt": "2026-04-13T10:24:41.312Z"
+    },
+    "genesis g70": {
+      "complaints": 80,
+      "recalls": 6,
+      "crashComplaints": 10,
+      "fireComplaints": 2,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 0.6,
+      "topComponents": [
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "An electrical short circuit inside the ABS module could cause an engine compartment fire while parked or driving.",
+        "A person inside the trunk compartment may become trapped, increasing their risk of injury.",
+        "An engine compartment fire while parked or driving can increase the risk of injury.",
+        "An oil leak in the presence of hot engine components can increase the risk of an engine compartment fire.",
+        "A loss of drive power can increase the risk of a crash."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "GENESIS",
+      "model": "G70",
+      "fetchedAt": "2026-04-13T10:24:47.000Z"
+    },
+    "honda civic": {
+      "complaints": 1741,
+      "recalls": 12,
+      "crashComplaints": 102,
+      "fireComplaints": 9,
+      "totalInjuries": 67,
+      "totalDeaths": 1,
+      "severityScore": 1.5,
+      "topComponents": [
+        "STEERING",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "If the owner is not able to verify if their vehicle is involved in safety recall, it can increase the risk of injury or crash.",
+        "The unintended steering input reduces vehicle maneuverability and increases the risk of a crash.",
+        "If the information is missing or improper, it can increase the risk of injury or a crash.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash."
+      ],
+      "penalty": -2.49,
+      "yearsQueried": 7,
+      "make": "HONDA",
+      "model": "CIVIC",
+      "fetchedAt": "2026-04-13T10:24:58.306Z"
+    },
+    "honda cr-v": {
+      "complaints": 3150,
+      "recalls": 15,
+      "crashComplaints": 156,
+      "fireComplaints": 7,
+      "totalInjuries": 147,
+      "totalDeaths": 1,
+      "severityScore": 1.8,
+      "topComponents": [
+        "STEERING",
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "The unintended steering input reduces vehicle maneuverability and increases the risk of a crash.",
+        "An unlatched seat belt cannot properly restrain the seat occupant during a crash, increasing their risk of injury.",
+        "A separated rear subframe reduces vehicle handling and can suddenly disable the vehicle, increasing the risk of a crash.",
+        "The failed weld may allow fuel to leak, increasing the risk of a fire in the presence of an ignition source."
+      ],
+      "penalty": -2.79,
+      "yearsQueried": 7,
+      "make": "HONDA",
+      "model": "CR-V",
+      "fetchedAt": "2026-04-13T10:25:16.491Z"
+    },
+    "honda hr-v": {
+      "complaints": 606,
+      "recalls": 11,
+      "crashComplaints": 64,
+      "fireComplaints": 5,
+      "totalInjuries": 35,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "STEERING",
+        "SERVICE BRAKES",
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A reduction of braking performance increases the risk of a crash.",
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "An inoperative rearview camera display can reduce the driver's rear visibility, increasing the risk of a crash.",
+        "An air bag that deploys unintentionally during a crash can increase the risk of injury."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "HONDA",
+      "model": "HR-V",
+      "fetchedAt": "2026-04-13T10:25:24.999Z"
+    },
+    "honda pilot": {
+      "complaints": 1640,
+      "recalls": 23,
+      "crashComplaints": 51,
+      "fireComplaints": 14,
+      "totalInjuries": 54,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "A hood that opens while driving can obstruct the driver's view and increase the risk of a crash.",
+        "Teeth separation from the timing belt may result in an engine stall, increasing the risk of crash.",
+        "In the event of a crash, if the seat does not remain secured to the floor, the seat occupant has an increased risk of injury.",
+        "A damaged engine may run improperly or stall while driving, increasing the risk of a fire, crash, or injury.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "HONDA",
+      "model": "PILOT",
+      "fetchedAt": "2026-04-13T10:25:35.179Z"
+    },
+    "hyundai ioniq 5": {
+      "complaints": 848,
+      "recalls": 4,
+      "crashComplaints": 21,
+      "fireComplaints": 1,
+      "totalInjuries": 3,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Vehicle rollaway can increase the risk of a crash or injury.",
+        "A loss of drive power increases the risk of a crash."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "IONIQ 5",
+      "fetchedAt": "2026-04-13T10:25:42.222Z"
+    },
+    "hyundai ioniq 6": {
+      "complaints": 66,
+      "recalls": 6,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 0.6,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "VEHICLE SPEED CONTROL",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "A loss of drive power increases the risk of a crash.",
+        "A detached charging port door panel can create a road hazard for other vehicles, increasing the risk of a crash.",
+        "A detached seat belt anchor will not adequately restrain the seat occupant, increasing the risk of injury in a crash.",
+        "A loss of drive power or differential lock up can increase the risk of a crash."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "IONIQ 6",
+      "fetchedAt": "2026-04-13T10:25:47.640Z"
+    },
+    "hyundai kona": {
+      "complaints": 572,
+      "recalls": 6,
+      "crashComplaints": 39,
+      "fireComplaints": 19,
+      "totalInjuries": 39,
+      "totalDeaths": 1,
+      "severityScore": 0.9,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "VEHICLE SPEED CONTROL",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A damaged engine may stall, increasing the risk of a crash.  In addition, oil may leak onto hot exhaust components, increasing the risk of a fire.",
+        "An incorrect GAWR could result in the vehicle being overloaded, increasing the risk of a crash.",
+        "An electric oil pump assembly that overheats increases the risk of a vehicle fire.",
+        "A seat belt that does not function properly may not adequately restrain an occupant in a crash, increasing the risk of injury.",
+        "A short circuit increases the risk of an engine compartment fire."
+      ],
+      "penalty": -1.89,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "KONA",
+      "fetchedAt": "2026-04-13T10:25:55.333Z"
+    },
+    "hyundai tucson": {
+      "complaints": 1277,
+      "recalls": 7,
+      "crashComplaints": 75,
+      "fireComplaints": 28,
+      "totalInjuries": 94,
+      "totalDeaths": 0,
+      "severityScore": 0.7,
+      "topComponents": [
+        "ENGINE",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "An engine compartment fire can increase the risk of injury or crash.",
+        "Inoperative headlights or taillights can decrease visibility for both the driver and surrounding traffic, increasing the risk of a crash.",
+        "A detached roof molding could become a road hazard, increasing the risk of a crash.",
+        "Nonfunctioning trailer lights can increase the risk of a crash. A short circuit can increase the risk of a fire.",
+        "An electric oil pump assembly that overheats increases the risk of a vehicle fire."
+      ],
+      "penalty": -0.7,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "TUCSON",
+      "fetchedAt": "2026-04-13T10:26:06.181Z"
+    },
+    "hyundai santa fe": {
+      "complaints": 774,
+      "recalls": 18,
+      "crashComplaints": 59,
+      "fireComplaints": 27,
+      "totalInjuries": 45,
+      "totalDeaths": 0,
+      "severityScore": 1.8,
+      "topComponents": [
+        "ENGINE",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A steering wheel separation while driving can cause a loss of vehicle control and increase the risk of a crash.",
+        "An engine compartment fire while parked or driving can increase the risk of injury.",
+        "In the event of a crash, if the air bags become damaged during deployment they may not inflate properly, increasing the risk of injury.",
+        "A fire while parked or driving can increase the risk of injury.",
+        "A windshield that detaches from a vehicle during a crash can increase the risk of injury."
+      ],
+      "penalty": -1.8,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "SANTA FE",
+      "fetchedAt": "2026-04-13T10:26:14.373Z"
+    },
+    "jaguar e-pace": {
+      "complaints": 8,
+      "recalls": 5,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "A brake fluid leak can lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "Driving with worn brake pads can reduce braking ability, increasing the risk of a crash.",
+        "A torn air bag may not adequately protect an occupant in a crash, increasing the risk of injury.  Additionally, a torn air bag may allow the escape of hot gases which can burn an occupant.",
+        "A torn air bag may not adequately protect an occupant in a crash, increasing the risk of injury. Additionally, a torn air bag may allow hot gases to escape, which can cause a burn injury."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "JAGUAR",
+      "model": "E-PACE",
+      "fetchedAt": "2026-04-13T10:26:19.342Z"
+    },
+    "jaguar f-pace": {
+      "complaints": 46,
+      "recalls": 12,
+      "crashComplaints": 8,
+      "fireComplaints": 3,
+      "totalInjuries": 13,
+      "totalDeaths": 1,
+      "severityScore": 1.5,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "A blank instrument cluster will not show important information like vehicle speed, increasing the risk of a crash.",
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "Engine failure may increase the risk of a crash.",
+        "The driver may be unaware that the high beams are illuminated, reducing visibility for oncoming traffic, and increasing the risk of a crash.",
+        "An unsecured child restraint system can increase the risk of injury during a crash."
+      ],
+      "penalty": -2.49,
+      "yearsQueried": 7,
+      "make": "JAGUAR",
+      "model": "F-PACE",
+      "fetchedAt": "2026-04-13T10:26:24.473Z"
+    },
+    "jaguar i-pace": {
+      "complaints": 166,
+      "recalls": 13,
+      "crashComplaints": 3,
+      "fireComplaints": 4,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.3,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "A delay in deceleration, increases the distance needed to stop and the risk of a crash.",
+        "The high-voltage battery overheating increases the risk of a fire.",
+        "A high-voltage battery that overheats increases the risk of a fire.",
+        "Electrical arcing increases the risk of a fire.",
+        "In the event of a crash, the seat may not properly secure the occupant, increasing their risk of injury."
+      ],
+      "penalty": -1.3,
+      "yearsQueried": 7,
+      "make": "JAGUAR",
+      "model": "I-PACE",
+      "fetchedAt": "2026-04-13T10:26:30.623Z"
+    },
+    "jaguar xe": {
+      "complaints": 10,
+      "recalls": 5,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "SEAT BELTS",
+        "POWER TRAIN",
+        "STRUCTURE",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "The weakened rear rail assembly may allow the rear bumper beam to detach when the vehicle is being towed or the tow-bar assembly to detach when towing a trailer.  Either of these scenarios can increas",
+        "A blank instrument cluster will not show important information like vehicle speed, increasing the risk of a crash.",
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "A rearview camera that does not display an image can reduce the driver's rear view, increasing the risk of a crash."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "JAGUAR",
+      "model": "XE",
+      "fetchedAt": "2026-04-13T10:26:35.392Z"
+    },
+    "jaguar xf": {
+      "complaints": 4,
+      "recalls": 5,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "VEHICLE SPEED CONTROL",
+        "STRUCTURE",
+        "POWER TRAIN",
+        "ENGINE",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "A blank instrument cluster will not show important information like vehicle speed, increasing the risk of a crash.",
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "In the event of a crash, the driver and the front seat passenger may not be properly protected by the frontal air bags, increasing their risk of injury.",
+        "An unsecured child restraint system can increase the risk of injury during a crash.",
+        "Improperly restrained occupants have an increased risk of injury during a crash."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "JAGUAR",
+      "model": "XF",
+      "fetchedAt": "2026-04-13T10:26:40.317Z"
+    },
+    "jeep compass": {
+      "complaints": 1436,
+      "recalls": 11,
+      "crashComplaints": 63,
+      "fireComplaints": 11,
+      "totalInjuries": 34,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "If the lower control arm separates, it can cause a loss of vehicle control, increasing the risk of a crash.",
+        "An instrument cluster that is too bright, and cannot be dimmed, can reduce the driver's ability to see at night, increasing the risk of a crash.",
+        "A vehicle stall can increase the risk of a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "If the oil pump fails, the engine will stall, increasing the risk of a crash."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "JEEP",
+      "model": "COMPASS",
+      "fetchedAt": "2026-04-13T10:26:50.172Z"
+    },
+    "jeep renegade": {
+      "complaints": 547,
+      "recalls": 8,
+      "crashComplaints": 38,
+      "fireComplaints": 10,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 0.8,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "A loss of fuel pressure can cause a stall, increasing the risk of a crash.",
+        "A vehicle stall can increase the risk of a crash.",
+        "The lingering rearview image can distract the driver, increasing the risk of a crash.",
+        "Deactivated passive safety features can increase the risk of injury in the event of a crash.",
+        "The miscalibrated ORC may incorrectly deploy the air bags during a frontal crash, increasing the risk of injury."
+      ],
+      "penalty": -0.8,
+      "yearsQueried": 7,
+      "make": "JEEP",
+      "model": "RENEGADE",
+      "fetchedAt": "2026-04-13T10:26:56.947Z"
+    },
+    "jeep wrangler": {
+      "complaints": 4103,
+      "recalls": 39,
+      "crashComplaints": 90,
+      "fireComplaints": 77,
+      "totalInjuries": 53,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "STEERING",
+        "ELECTRICAL SYSTEM",
+        "SUSPENSION",
+        "ENGINE",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "A separated or severed seat belt buckle strap will result in an inoperable seat belt, increasing the risk of injury in the event of a crash.",
+        "An unexpected reduction in steering ability, can increase the risk of a crash.",
+        "If the floor pan strength is reduced and/or the rear seat mount becomes loose, the rear seat may detach in a crash, increasing the risk of injury.",
+        "If the right rear passenger door opens unexpectedly, it can increase the risk of injury.",
+        "If the incorrect park lock rod is installed, the transmission may not shift into 'PARK' and keep the vehicle from moving, increasing the risk of unintended vehicle movement and the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "JEEP",
+      "model": "WRANGLER",
+      "fetchedAt": "2026-04-13T10:27:12.496Z"
+    },
+    "jeep grand cherokee": {
+      "complaints": 2111,
+      "recalls": 45,
+      "crashComplaints": 130,
+      "fireComplaints": 28,
+      "totalInjuries": 89,
+      "totalDeaths": 2,
+      "severityScore": 2.6,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "If the incorrect park lock rod is installed, the transmission may not shift into 'PARK' and keep the vehicle from moving, increasing the risk of unintended vehicle movement and the risk of a crash.",
+        "If the vehicle maintains its speed or accelerates despite attempts to deactivate the cruise control, there would be an increased risk of a crash.",
+        "If the floor mat prevents the accelerator pedal from returning to idle, there would be an increased risk of a crash.",
+        "Combustion in the intake manifold can increase the risk of a fire.",
+        "A vehicle stall can increase the risk of a crash."
+      ],
+      "penalty": -3.57,
+      "yearsQueried": 7,
+      "make": "JEEP",
+      "model": "GRAND CHEROKEE",
+      "fetchedAt": "2026-04-13T10:27:24.973Z"
+    },
+    "kia niro": {
+      "complaints": 57,
+      "recalls": 5,
+      "crashComplaints": 14,
+      "fireComplaints": 0,
+      "totalInjuries": 13,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "The increased electrical resistance can overheat the rear seat which is above the PRA, increasing the risk of a fire.",
+        "Overheated rear seats increase the risk of a fire.",
+        "A fire increases the risk of injury.",
+        "A blank instrument cluster display will not show critical information, such as tire pressure, warning messages, and warning lights, increasing the risk of a crash.",
+        "Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "KIA",
+      "model": "NIRO",
+      "fetchedAt": "2026-04-13T10:27:30.136Z"
+    },
+    "kia sportage": {
+      "complaints": 519,
+      "recalls": 11,
+      "crashComplaints": 59,
+      "fireComplaints": 33,
+      "totalInjuries": 45,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
+        "An engine compartment fire can increase the risk of injury.",
+        "A fire while parked or driving can increase the risk of injury.",
+        "An engine stall increases the risk of a crash, and an electrical surge increases the risk of a fire.",
+        "A twisted air bag can deploy improperly, increasing the risk of injury."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "KIA",
+      "model": "SPORTAGE",
+      "fetchedAt": "2026-04-13T10:27:37.113Z"
+    },
+    "kia sorento": {
+      "complaints": 808,
+      "recalls": 13,
+      "crashComplaints": 40,
+      "fireComplaints": 43,
+      "totalInjuries": 56,
+      "totalDeaths": 1,
+      "severityScore": 1.6,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "STRUCTURE",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "If the steering column separates, it can cause a loss of steering ability, increasing the risk of a crash.",
+        "If the component detaches during deployment, it may enter the passenger compartment and be a projectile within the vehicle cabin, increasing the risk of injury.",
+        "A fire while parked or driving can increase the risk of injury.",
+        "A rearview camera that does not display an image can reduce the driver's rear view, increasing the risk of a crash.",
+        "A fuel leak increases the risk of a fire."
+      ],
+      "penalty": -2.59,
+      "yearsQueried": 7,
+      "make": "KIA",
+      "model": "SORENTO",
+      "fetchedAt": "2026-04-13T10:27:45.975Z"
+    },
+    "kia ev6": {
+      "complaints": 390,
+      "recalls": 4,
+      "crashComplaints": 17,
+      "fireComplaints": 1,
+      "totalInjuries": 8,
+      "totalDeaths": 1,
+      "severityScore": 0.7,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Vehicle rollaway can increase the risk of a crash or injury.",
+        "A loss of drive power increases the risk of a crash."
+      ],
+      "penalty": -1.69,
+      "yearsQueried": 7,
+      "make": "KIA",
+      "model": "EV6",
+      "fetchedAt": "2026-04-13T10:27:52.462Z"
+    },
+    "kia ev9": {
+      "complaints": 160,
+      "recalls": 6,
+      "crashComplaints": 1,
+      "fireComplaints": 2,
+      "totalInjuries": 4,
+      "totalDeaths": 0,
+      "severityScore": 0.6,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "SUSPENSION",
+        "VEHICLE SPEED CONTROL",
+        "STEERING",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A loss of drive power or differential lock up can increase the risk of a crash.",
+        "A seat belt retractor that does not operate as intended increases the risk of injury in a crash.",
+        "A headliner with inadequate impact protection increases the risk of injury during a crash.",
+        "A remote smart parking assist feature that miscalculates stopping distances may increase the risk of a crash.",
+        "An instrument panel screen that fails to display critical safety information, such as the speedometer or warning lights, can increase the risk of a crash."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "KIA",
+      "model": "EV9",
+      "fetchedAt": "2026-04-13T10:27:57.841Z"
+    },
+    "land rover defender": {
+      "complaints": 21,
+      "recalls": 13,
+      "crashComplaints": 1,
+      "fireComplaints": 1,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 1.3,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "STEERING",
+        "STRUCTURE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Turn signals, brake lights, and tail lights that fail to illuminate can reduce visibility to other drivers and increase the risk of a crash.",
+        "Incorrect child restraint information may result in a child seat being improperly secured, which can increase the risk of injury in a crash.",
+        "An engine stall can increase the risk of a crash.",
+        "An oil leak in the presence of an ignition source can increase the risk of a fire.",
+        "A detached raised air intake can fall off the vehicle and become a road hazard, increasing the risk of a crash."
+      ],
+      "penalty": -1.3,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "DEFENDER",
+      "fetchedAt": "2026-04-13T10:28:02.964Z"
+    },
+    "land rover discovery": {
+      "complaints": 79,
+      "recalls": 12,
+      "crashComplaints": 4,
+      "fireComplaints": 1,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1.2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "ENGINE",
+        "STRUCTURE",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "If the AEB does not intervene when needed, without warning, there would be an increased risk of a crash.",
+        "The driver may be unaware that the high beams are illuminated, reducing visibility for oncoming traffic, and increasing the risk of a crash.",
+        "If the trailer lights are not working, following traffic won't be aware the vehicle is slowing down or stopping, increasing the risk of a crash.",
+        "Rear passenger doors that open while driving can increase the risk of a crash.  An instrument cluster warning light that fails to alert the driver about unsecured doors can increase the risk of injury",
+        "Engine failure can increase the risk of crash."
+      ],
+      "penalty": -1.2,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "DISCOVERY",
+      "fetchedAt": "2026-04-13T10:28:08.290Z"
+    },
+    "land rover discovery sport": {
+      "complaints": 32,
+      "recalls": 8,
+      "crashComplaints": 2,
+      "fireComplaints": 1,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0.8,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "An unsecured child restraint system can increase the risk of injury during a crash.",
+        "The changing displays may cause driver distraction or confusion and possibly result in excessive speed, which can increase the risk of a crash.",
+        "An electrical short-circuit increases the risk of a fire.",
+        "Improperly restrained occupants have an increased risk of injury during a crash."
+      ],
+      "penalty": -0.8,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "DISCOVERY SPORT",
+      "fetchedAt": "2026-04-13T10:28:13.340Z"
+    },
+    "range rover": {
+      "complaints": 32,
+      "recalls": 18,
+      "crashComplaints": 6,
+      "fireComplaints": 1,
+      "totalInjuries": 16,
+      "totalDeaths": 2,
+      "severityScore": 2.4,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "If the AEB does not intervene when needed, without warning, there would be an increased risk of a crash.",
+        "Failure to display the rearview image will reduce the driver's visibility, increasing the risk of a crash.",
+        "The driver may be unaware that the high beams are illuminated, reducing visibility for oncoming traffic, and increasing the risk of a crash.",
+        "A rearview camera image that does not display while in reverse decreases the driver's visibility, increasing the risk of injury or crash.",
+        "Engine failure can increase the risk of crash."
+      ],
+      "penalty": -3.37,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "RANGE ROVER",
+      "fetchedAt": "2026-04-13T10:28:18.340Z"
+    },
+    "range rover evoque": {
+      "complaints": 16,
+      "recalls": 18,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 1.8,
+      "topComponents": [
+        "AIR BAGS",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "STRUCTURE",
+        "UNKNOWN OR OTHER"
+      ],
+      "recallConsequences": [
+        "If the vehicle fails to warn the driver of low tire pressure, driving the vehicle may result in tire tread separation, increasing the risk of a crash.",
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "In the event of a crash necessitating the deployment of side curtain air bags, the metal plate could detach from the headliner and strike vehicle occupants, increasing the risk of injury.",
+        "Drivers may unknowingly operate the vehicle with low tire pressure, negatively impacting vehicle handling and increasing the risk of a crash.",
+        "Seat belts that do not function properly can increase the risk of injury during a crash."
+      ],
+      "penalty": -1.8,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "RANGE ROVER EVOQUE",
+      "fetchedAt": "2026-04-13T10:28:23.262Z"
+    },
+    "range rover sport": {
+      "complaints": 76,
+      "recalls": 19,
+      "crashComplaints": 5,
+      "fireComplaints": 2,
+      "totalInjuries": 10,
+      "totalDeaths": 0,
+      "severityScore": 1.9,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "If the AEB does not intervene when needed, without warning, there would be an increased risk of a crash.",
+        "Failure to display the rearview image will reduce the driver's visibility, increasing the risk of a crash.",
+        "The driver may be unaware that the high beams are illuminated, reducing visibility for oncoming traffic, and increasing the risk of a crash.",
+        "A rearview camera image that does not display while in reverse decreases the driver's visibility, increasing the risk of injury or crash.",
+        "A rearview camera image that does not display can decrease the driver's visibility, increasing the risk of injury or crash."
+      ],
+      "penalty": -1.9,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "RANGE ROVER SPORT",
+      "fetchedAt": "2026-04-13T10:28:28.565Z"
+    },
+    "range rover velar": {
+      "complaints": 74,
+      "recalls": 10,
+      "crashComplaints": 6,
+      "fireComplaints": 4,
+      "totalInjuries": 7,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE AND ENGINE COOLING"
+      ],
+      "recallConsequences": [
+        "The driver may be unaware that the high beams are illuminated, reducing visibility for oncoming traffic, and increasing the risk of a crash.",
+        "If condensation or fog cannot be cleared, the driver's visibility may be affected, increasing the risk of a crash.",
+        "A fuel leak in the presence of an ignition source such as hot engine or exhaust components can increase the risk of a fire.",
+        "Engine failure can increase the risk of crash.",
+        "An unsecured child restraint system can increase the risk of injury during a crash."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "LAND ROVER",
+      "model": "RANGE ROVER VELAR",
+      "fetchedAt": "2026-04-13T10:28:33.936Z"
+    },
+    "lexus is": {
+      "complaints": 4,
+      "recalls": 0,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "SUSPENSION",
+        "UNKNOWN OR OTHER"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "LEXUS",
+      "model": "IS",
+      "fetchedAt": "2026-04-13T10:28:38.817Z"
+    },
+    "lexus nx": {
+      "complaints": 8,
+      "recalls": 5,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "STRUCTURE",
+        "WHEELS",
+        "UNKNOWN OR OTHER",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Fuel pump failure can cause an engine stall, increasing the risk of a crash.",
+        "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.",
+        "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+        "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
+        "A head restraint that is inadvertently removed and not reinstalled can increase the risk of injury during a rear-end crash."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "LEXUS",
+      "model": "NX",
+      "fetchedAt": "2026-04-13T10:28:43.658Z"
+    },
+    "lexus rx": {
+      "complaints": 0,
+      "recalls": 7,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.7,
+      "topComponents": [],
+      "recallConsequences": [
+        "Fuel pump failure can cause an engine stall, increasing the risk of a crash.",
+        "An air bag that does not deploy during a crash increases the risk of injury.",
+        "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
+        "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash.",
+        "A rearview image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.7,
+      "yearsQueried": 7,
+      "make": "LEXUS",
+      "model": "RX",
+      "fetchedAt": "2026-04-13T10:28:48.253Z"
+    },
+    "lexus ux": {
+      "complaints": 4,
+      "recalls": 0,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "VEHICLE SPEED CONTROL",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "LEXUS",
+      "model": "UX",
+      "fetchedAt": "2026-04-13T10:28:53.060Z"
+    },
+    "lexus rz": {
+      "complaints": 0,
+      "recalls": 2,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [],
+      "recallConsequences": [
+        "An inoperative defroster and defogger system can decrease the driver's visibility under certain driving conditions, increasing the risk of a crash.",
+        "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "LEXUS",
+      "model": "RZ",
+      "fetchedAt": "2026-04-13T10:28:57.711Z"
+    },
+    "lexus es": {
+      "complaints": 44,
+      "recalls": 4,
+      "crashComplaints": 5,
+      "fireComplaints": 0,
+      "totalInjuries": 6,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "AIR BAGS",
+        "SERVICE BRAKES",
+        "STEERING",
+        "POWER TRAIN",
+        "SEAT BELTS"
+      ],
+      "recallConsequences": [
+        "In the event of a crash, there is an increased risk of injury if the knee air bag does not deploy properly.",
+        "An air bag that does not deploy during a crash increases the risk of injury.",
+        "A rearview camera that fails to display an image can reduce the driver's rear view, increasing the risk of a crash.",
+        "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "LEXUS",
+      "model": "ES",
+      "fetchedAt": "2026-04-13T10:29:02.631Z"
+    },
+    "mazda 2": {
+      "complaints": 0,
+      "recalls": 2,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [],
+      "recallConsequences": [
+        "Fuel pump failure may cause an engine stall, increasing the risk of a crash.",
+        "Improperly adjusted headlights can reduce visibility, increasing the risk of a crash."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "MAZDA",
+      "model": "MAZDA2",
+      "fetchedAt": "2026-04-13T10:29:07.428Z"
+    },
+    "mazda 3": {
+      "complaints": 203,
+      "recalls": 15,
+      "crashComplaints": 17,
+      "fireComplaints": 4,
+      "totalInjuries": 11,
+      "totalDeaths": 2,
+      "severityScore": 2.1,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "Reduced visibility while driving can increase the risk of crash.",
+        "An engine stall can increase the risk of a crash.",
+        "Fuel pump failure may cause an engine stall, increasing the risk of a crash.",
+        "A rearview camera that does not display properly can reduce the driver's rear view, increasing the risk of a crash or injury.",
+        "Stopping the vehicle unexpectedly increases the risk of a crash."
+      ],
+      "penalty": -3.07,
+      "yearsQueried": 7,
+      "make": "MAZDA",
+      "model": "MAZDA3",
+      "fetchedAt": "2026-04-13T10:29:13.882Z"
+    },
+    "mazda 6": {
+      "complaints": 59,
+      "recalls": 2,
+      "crashComplaints": 1,
+      "fireComplaints": 1,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [
+        "ENGINE",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "Fuel pump failure may cause an engine stall, increasing the risk of a crash.",
+        "An unexpected stall increases the risk of a crash."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "MAZDA",
+      "model": "MAZDA6",
+      "fetchedAt": "2026-04-13T10:29:19.372Z"
+    },
+    "mazda cx-30": {
+      "complaints": 146,
+      "recalls": 7,
+      "crashComplaints": 21,
+      "fireComplaints": 1,
+      "totalInjuries": 20,
+      "totalDeaths": 0,
+      "severityScore": 0.7,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "If the power liftgate unexpectedly lowers while a person is accessing the rear storage area of the vehicle, it can increase their risk of injury.",
+        "Loose brake calipers can reduce braking performance or interfere with wheel rotation, affecting vehicle handling.  Either of these scenarios can increase the risk of a crash.",
+        "A fuel leak in the presence of an ignition source may increase the risk of a fire.  Additionally, the engine may stall while driving, increasing the risk of a crash.",
+        "A sudden air leak from the tire air valve may cause a loss of vehicle control while driving, increasing the risk of a crash.",
+        "Reduced braking ability can increase the distance required to stop the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.7,
+      "yearsQueried": 7,
+      "make": "MAZDA",
+      "model": "CX-30",
+      "fetchedAt": "2026-04-13T10:29:25.041Z"
+    },
+    "mazda cx-5": {
+      "complaints": 531,
+      "recalls": 3,
+      "crashComplaints": 39,
+      "fireComplaints": 4,
+      "totalInjuries": 26,
+      "totalDeaths": 0,
+      "severityScore": 0.3,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "If the air bags do not deploy properly in a crash, it can increase the risk of injury.",
+        "An unexpected stall increases the risk of a crash.",
+        "Fuel pump failure may cause an engine stall, increasing the risk of a crash."
+      ],
+      "penalty": -0.3,
+      "yearsQueried": 7,
+      "make": "MAZDA",
+      "model": "CX-5",
+      "fetchedAt": "2026-04-13T10:29:32.453Z"
+    },
+    "mercedes a-class": {
+      "complaints": 52,
+      "recalls": 0,
+      "crashComplaints": 3,
+      "fireComplaints": 1,
+      "totalInjuries": 3,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "AIR BAGS",
+        "FUEL/PROPULSION SYSTEM",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "A-CLASS",
+      "fetchedAt": "2026-04-13T10:29:37.519Z"
+    },
+    "mercedes c-class": {
+      "complaints": 214,
+      "recalls": 0,
+      "crashComplaints": 18,
+      "fireComplaints": 0,
+      "totalInjuries": 10,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE",
+        "STEERING"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "C-CLASS",
+      "fetchedAt": "2026-04-13T10:29:43.580Z"
+    },
+    "mercedes e-class": {
+      "complaints": 139,
+      "recalls": 0,
+      "crashComplaints": 10,
+      "fireComplaints": 7,
+      "totalInjuries": 13,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "STEERING",
+        "SEAT BELTS"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "E-CLASS",
+      "fetchedAt": "2026-04-13T10:29:49.534Z"
+    },
+    "mercedes g-class": {
+      "complaints": 16,
+      "recalls": 0,
+      "crashComplaints": 1,
+      "fireComplaints": 1,
+      "totalInjuries": 16,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "SUSPENSION",
+        "ELECTRONIC STABILITY CONTROL (ESC)"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "G-CLASS",
+      "fetchedAt": "2026-04-13T10:29:54.305Z"
+    },
+    "mercedes glc": {
+      "complaints": 59,
+      "recalls": 0,
+      "crashComplaints": 2,
+      "fireComplaints": 1,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "GLC",
+      "fetchedAt": "2026-04-13T10:29:59.214Z"
+    },
+    "mercedes s-class": {
+      "complaints": 97,
+      "recalls": 0,
+      "crashComplaints": 6,
+      "fireComplaints": 4,
+      "totalInjuries": 7,
+      "totalDeaths": 1,
+      "severityScore": 0.3,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "ENGINE",
+        "VEHICLE SPEED CONTROL",
+        "STEERING"
+      ],
+      "recallConsequences": [],
+      "penalty": -1.29,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "S-CLASS",
+      "fetchedAt": "2026-04-13T10:30:04.786Z"
+    },
+    "mercedes eqb": {
+      "complaints": 50,
+      "recalls": 0,
+      "crashComplaints": 4,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "EQB",
+      "fetchedAt": "2026-04-13T10:30:09.605Z"
+    },
+    "mercedes eqe": {
+      "complaints": 32,
+      "recalls": 0,
+      "crashComplaints": 10,
+      "fireComplaints": 1,
+      "totalInjuries": 5,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "UNKNOWN OR OTHER",
+        "FORWARD COLLISION AVOIDANCE",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "EQE",
+      "fetchedAt": "2026-04-13T10:30:14.538Z"
+    },
+    "mercedes eqs": {
+      "complaints": 79,
+      "recalls": 0,
+      "crashComplaints": 12,
+      "fireComplaints": 3,
+      "totalInjuries": 27,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "STRUCTURE",
+        "FORWARD COLLISION AVOIDANCE",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MERCEDES-BENZ",
+      "model": "EQS",
+      "fetchedAt": "2026-04-13T10:30:19.827Z"
+    },
+    "mini hatch": {
+      "complaints": 26,
+      "recalls": 5,
+      "crashComplaints": 7,
+      "fireComplaints": 1,
+      "totalInjuries": 5,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "AIR BAGS",
+        "STEERING",
+        "SERVICE BRAKES",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "A vehicle stall can increase the risk of a crash.",
+        "A broken steering tie rod would lead to a loss of vehicle control, increasing the risk of a crash.",
+        "If the safety systems do not deploy as intended in a roll over crash, it may increase the risk of injury.",
+        "Without a crash pad, rear seat passengers would have an increased risk of injury in the event of a side impact crash.",
+        "During a crash, a seat belt retractor that does not function as intended increases the risk of injury."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "MINI",
+      "model": "COOPER",
+      "fetchedAt": "2026-04-13T10:30:24.579Z"
+    },
+    "mini clubman": {
+      "complaints": 6,
+      "recalls": 2,
+      "crashComplaints": 4,
+      "fireComplaints": 0,
+      "totalInjuries": 5,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [
+        "AIR BAGS",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "ENGINE",
+        "HYDRAULIC"
+      ],
+      "recallConsequences": [
+        "If the trailer hitch sags or separates from the vehicle, there would be an increased risk of a crash.",
+        "A vehicle stall can increase the risk of a crash."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "MINI",
+      "model": "CLUBMAN",
+      "fetchedAt": "2026-04-13T10:30:29.244Z"
+    },
+    "mini countryman": {
+      "complaints": 26,
+      "recalls": 6,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 0.6,
+      "topComponents": [
+        "ENGINE",
+        "STEERING",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Without the crash protection plate, in the event of a crash, the fuel pump can become damaged, causing a fuel leak and increasing the risk of a fire.",
+        "If the trailer hitch sags or separates from the vehicle, there would be an increased risk of a crash.",
+        "A vehicle stall can increase the risk of a crash.",
+        "The debris could result in a short-circuit, increasing the risk of fire or injury.",
+        "A short-circuited hybrid battery may increase the risk of a fire."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "MINI",
+      "model": "COUNTRYMAN",
+      "fetchedAt": "2026-04-13T10:30:34.076Z"
+    },
+    "mini convertible": {
+      "complaints": 6,
+      "recalls": 0,
+      "crashComplaints": 1,
+      "fireComplaints": 1,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "STEERING",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "MINI",
+      "model": "CONVERTIBLE",
+      "fetchedAt": "2026-04-13T10:30:38.924Z"
+    },
+    "nissan x-trail": {
+      "complaints": 1640,
+      "recalls": 22,
+      "crashComplaints": 111,
+      "fireComplaints": 13,
+      "totalInjuries": 107,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "A blown fuse may cause an engine stall, increasing the risk of a crash.",
+        "Driver contact with a key in the collapsed position could inadvertently shut off the vehicle while driving, increasing the risk of a crash.  Additionally, if the vehicle shuts off while driving, the a",
+        "Fuel pump failure may cause an engine stall, increasing the risk of a crash.",
+        "A loss of brake fluid may reduce braking performance, increasing the risk of crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "ROGUE",
+      "fetchedAt": "2026-04-13T10:30:48.793Z"
+    },
+    "nissan leaf": {
+      "complaints": 398,
+      "recalls": 9,
+      "crashComplaints": 16,
+      "fireComplaints": 6,
+      "totalInjuries": 10,
+      "totalDeaths": 0,
+      "severityScore": 0.9,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "Reduced defroster performance can limit visibility out of the windshield, increasing the risk of a crash.",
+        "Unintentional acceleration can increase the risk of a crash.",
+        "A rearview camera that does not properly display an image can reduce the driver's rear view, increasing the risk of a crash.",
+        "A quick charging battery that overheats increases the risk of a fire."
+      ],
+      "penalty": -0.9,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "LEAF",
+      "fetchedAt": "2026-04-13T10:30:55.102Z"
+    },
+    "nissan ariya": {
+      "complaints": 38,
+      "recalls": 4,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "A steering wheel with a loose or missing bolt can detach from the steering column, causing a loss of steering control, increasing the risk of a crash.",
+        "An unexpected loss of drive power increases the risk of a crash."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "ARIYA",
+      "fetchedAt": "2026-04-13T10:30:59.920Z"
+    },
+    "porsche 718 boxster": {
+      "complaints": 1,
+      "recalls": 2,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "In the event of a crash, the air bags may not deploy, increasing the risk of injury.",
+        "A fuel leak in the presence of an ignition source can increase the risk of fire."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "718 BOXSTER",
+      "fetchedAt": "2026-04-13T10:31:04.614Z"
+    },
+    "porsche 718 cayman": {
+      "complaints": 1,
+      "recalls": 2,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.2,
+      "topComponents": [
+        "POWER TRAIN",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "In the event of a crash, the air bags may not deploy, increasing the risk of injury.",
+        "A fuel leak in the presence of an ignition source can increase the risk of fire."
+      ],
+      "penalty": -0.2,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "718 CAYMAN",
+      "fetchedAt": "2026-04-13T10:31:09.323Z"
+    },
+    "porsche 911": {
+      "complaints": 0,
+      "recalls": 10,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [],
+      "recallConsequences": [
+        "In the event of a crash, the air bags may not deploy, increasing the risk of injury.",
+        "A loose connection may fail, causing driving instability and increasing the risk of a crash.",
+        "During air bag deployment, an unsecured windshield may not support the front air bags as intended, increasing the risk of injury in a crash.",
+        "A rearview image that does not display properly reduces the driver's view behind the vehicle, increasing the risk of a crash.",
+        "Loose suspension components may detach, causing a sudden loss of vehicle stability and control, and increasing the risk of a crash."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "911",
+      "fetchedAt": "2026-04-13T10:31:14.082Z"
+    },
+    "porsche cayenne": {
+      "complaints": 60,
+      "recalls": 15,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "AIR BAGS",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "If the ski bag detaches during a crash, it can increase the risk of injury.",
+        "If the seat belt buckle breaks in the event of a crash, the occupant will not be properly restrained, increasing their risk of injury.",
+        "Loose shock absorbers may impair vehicle steering, increasing the risk of crash.",
+        "A rearview camera display that does not function as designed can reduce the driver's view of what is behind the car, increasing the risk of a crash.",
+        "If the driver is not alerted when brake pads are worn out, the driver may lose control of the vehicle while attempting to brake, increasing the risk of crash."
+      ],
+      "penalty": -1.5,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "CAYENNE",
+      "fetchedAt": "2026-04-13T10:31:19.340Z"
+    },
+    "porsche macan": {
+      "complaints": 58,
+      "recalls": 7,
+      "crashComplaints": 7,
+      "fireComplaints": 2,
+      "totalInjuries": 4,
+      "totalDeaths": 0,
+      "severityScore": 0.7,
+      "topComponents": [
+        "AIR BAGS",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "STEERING",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "Failure of the control unit may increase the risk of a crash.",
+        "The air bag will not deploy during a crash if a front passenger is undetected, increasing the risk of injury.",
+        "If the ski bag detaches during a crash, it can increase the risk of injury.",
+        "Fuel leakage in the presence of an ignition source may increase the risk of a fire.",
+        "An improperly tightened seat belt anchor can detach during a crash, increasing the risk of injury."
+      ],
+      "penalty": -0.7,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "MACAN",
+      "fetchedAt": "2026-04-13T10:31:24.500Z"
+    },
+    "porsche panamera": {
+      "complaints": 16,
+      "recalls": 10,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [
+        "ENGINE",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "SUSPENSION",
+        "ENGINE AND ENGINE COOLING"
+      ],
+      "recallConsequences": [
+        "An intermittent loss of power steering assist can increase the risk of a crash.",
+        "Impaired vehicle driveability can increase the risk of a crash.",
+        "Braking ability that is reduced due to a corroded brake line can increase the risk of a crash.",
+        "If the driver is not alerted when brake pads are worn out, the driver may lose control of the vehicle while attempting to brake, increasing the risk of crash.",
+        "If the driver is not alerted when brake pads are worn out, the vehicle may not respond as expected when braking, increasing the risk of crash."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "PANAMERA",
+      "fetchedAt": "2026-04-13T10:31:29.472Z"
+    },
+    "porsche taycan": {
+      "complaints": 211,
+      "recalls": 25,
+      "crashComplaints": 10,
+      "fireComplaints": 4,
+      "totalInjuries": 6,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "A detached pressure input rod will cause the brake pedal to fail, increasing the risk of a crash.",
+        "An activation of hazard lights in non-emergency situations could confuse other drivers, increasing the risk of a crash.",
+        "A loose control arm connection may fail, causing a loss of vehicle stability and increasing the risk of a crash.",
+        "A loss of motive power increases the risk of a crash.",
+        "An improperly secured child seat increases the risk of injury during a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "PORSCHE",
+      "model": "TAYCAN",
+      "fetchedAt": "2026-04-13T10:31:35.568Z"
+    },
+    "subaru forester": {
+      "complaints": 963,
+      "recalls": 9,
+      "crashComplaints": 120,
+      "fireComplaints": 32,
+      "totalInjuries": 64,
+      "totalDeaths": 1,
+      "severityScore": 1.2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "AIR BAGS",
+        "POWER TRAIN",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "If the connection loosens, the front passenger airbag may deactivate even though the seat is occupied, increasing the risk of injury to the front passenger in the event of a crash.",
+        "Installing incorrect tires or applying incorrect tire air pressure may increase the risk of a crash.",
+        "Missing bolts may allow the rear stabilizer bracket to shift, increasing the risk of a crash.",
+        "An unexpected loss of power while driving can increase the risk of a crash."
+      ],
+      "penalty": -2.19,
+      "yearsQueried": 7,
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "fetchedAt": "2026-04-13T10:31:45.736Z"
+    },
+    "subaru outback": {
+      "complaints": 1547,
+      "recalls": 15,
+      "crashComplaints": 89,
+      "fireComplaints": 17,
+      "totalInjuries": 47,
+      "totalDeaths": 0,
+      "severityScore": 1.5,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "Failure to display the rearview image while backing up increases the risk of crash.",
+        "The inaccurate fuel display may cause a driver to unexpectedly run out of fuel and the vehicle to stall, increasing the risk of a crash.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "In the event of a crash, the reduced strength of the vehicle body may increase the risk of injury.",
+        "If the low pressure fuel pump fails, the engine may stall without the ability to restart the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -1.5,
+      "yearsQueried": 7,
+      "make": "SUBARU",
+      "model": "OUTBACK",
+      "fetchedAt": "2026-04-13T10:31:59.440Z"
+    },
+    "subaru crosstrek": {
+      "complaints": 339,
+      "recalls": 12,
+      "crashComplaints": 43,
+      "fireComplaints": 8,
+      "totalInjuries": 22,
+      "totalDeaths": 0,
+      "severityScore": 1.2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "POWER TRAIN",
+        "STEERING",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "An unexpected loss of power while driving can increase the risk of a crash.",
+        "Missing bolts may allow the rear stabilizer bracket to shift, increasing the risk of a crash.",
+        "A short circuit in the ignition coils may cause a stall, increasing the risk of a crash.",
+        "If a short circuit occurs while driving, the vehicle may stall, increasing the risk of a crash.",
+        "If the floor mat moves out of position and interferes with the accelerator or brake pedal operation, it can increase the risk of a crash."
+      ],
+      "penalty": -1.2,
+      "yearsQueried": 7,
+      "make": "SUBARU",
+      "model": "CROSSTREK",
+      "fetchedAt": "2026-04-13T10:32:07.620Z"
+    },
+    "tesla model 3": {
+      "complaints": 2457,
+      "recalls": 31,
+      "crashComplaints": 379,
+      "fireComplaints": 19,
+      "totalInjuries": 210,
+      "totalDeaths": 11,
+      "severityScore": 3.5,
+      "topComponents": [
+        "VEHICLE SPEED CONTROL",
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "STEERING",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [
+        "Failing to stop at a stop sign can increase the risk of a crash.",
+        "The driver may be unaware that their seat belt is not fastened, increasing the risk of injury during a crash.",
+        "An improperly attached fastener may prevent the seat belt system from performing as designed, increasing the risk of injury.",
+        "A rearview camera that does not function reduces the driver's rear view, increasing the risk of a crash.",
+        "Unexpected activation of the AEB system may cause the car to stop suddenly, increasing the risk of a crash."
+      ],
+      "penalty": -4.5,
+      "yearsQueried": 7,
+      "make": "TESLA",
+      "model": "MODEL 3",
+      "fetchedAt": "2026-04-13T10:32:23.573Z"
+    },
+    "tesla model y": {
+      "complaints": 166,
+      "recalls": 33,
+      "crashComplaints": 47,
+      "fireComplaints": 0,
+      "totalInjuries": 25,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "VEHICLE SPEED CONTROL",
+        "SERVICE BRAKES",
+        "SUSPENSION",
+        "STEERING",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "Improperly attached fasteners may prevent the seat belt retention system from performing as designed, increasing the risk of injury.",
+        "An improperly attached fastener may prevent the seat belt system from performing as designed, increasing the risk of injury.",
+        "Warning lights with a smaller font size can make critical safety information on the instrument panel difficult to read, increasing the risk of a crash.",
+        "Failing to stop at a stop sign can increase the risk of a crash.",
+        "Suspension links that separate can reduce vehicle stability and control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "TESLA",
+      "model": "MODEL Y",
+      "fetchedAt": "2026-04-13T10:32:28.999Z"
+    },
+    "tesla model s": {
+      "complaints": 174,
+      "recalls": 30,
+      "crashComplaints": 15,
+      "fireComplaints": 2,
+      "totalInjuries": 3,
+      "totalDeaths": 1,
+      "severityScore": 2.3,
+      "topComponents": [
+        "STEERING",
+        "ELECTRICAL SYSTEM",
+        "SUSPENSION",
+        "SERVICE BRAKES",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "Failing to stop at a stop sign can increase the risk of a crash.",
+        "The eMMC controller wear-out condition can cause the loss of the rearview camera display, defrost/defog control settings, and exterior turn signal lighting, reducing visibility and increasing the risk",
+        "If the primary latch is inadvertently released and the secondary latch is not engaged, the hood could open unexpectedly, obstructing the driver's view and increasing the risk of a crash.",
+        "Unexpected activation of the AEB system may cause the car to stop suddenly, increasing the risk of a crash.",
+        "A delayed rearview camera image reduces the driver's rear view, increasing the risk of a crash."
+      ],
+      "penalty": -3.29,
+      "yearsQueried": 7,
+      "make": "TESLA",
+      "model": "MODEL S",
+      "fetchedAt": "2026-04-13T10:32:35.020Z"
+    },
+    "tesla model x": {
+      "complaints": 83,
+      "recalls": 32,
+      "crashComplaints": 11,
+      "fireComplaints": 2,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "STEERING",
+        "ELECTRICAL SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "AIR BAGS",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Failing to stop at a stop sign can increase the risk of a crash.",
+        "The eMMC controller wear-out condition can cause the loss of the rearview camera display, defrost/defog control settings, and exterior turn signal lighting, reducing visibility and increasing the risk",
+        "Unexpected activation of the AEB system may cause the car to stop suddenly, increasing the risk of a crash.",
+        "A delayed rearview camera image reduces the driver's rear view, increasing the risk of a crash.",
+        "A loss of power steering assist can require greater steering effort, especially at low speeds, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "TESLA",
+      "model": "MODEL X",
+      "fetchedAt": "2026-04-13T10:32:40.282Z"
+    },
+    "toyota yaris": {
+      "complaints": 32,
+      "recalls": 3,
+      "crashComplaints": 3,
+      "fireComplaints": 1,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0.3,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "STEERING"
+      ],
+      "recallConsequences": [
+        "An incorrect label may lead to unintentionally overloading the vehicle, increasing the risk of a crash.",
+        "A fuel pump failure may cause an engine stall, increasing the risk of a crash.",
+        "If the driver cannot read the label, they may unknowingly overload the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.3,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "fetchedAt": "2026-04-13T10:32:45.048Z"
+    },
+    "toyota corolla": {
+      "complaints": 769,
+      "recalls": 12,
+      "crashComplaints": 112,
+      "fireComplaints": 10,
+      "totalInjuries": 90,
+      "totalDeaths": 4,
+      "severityScore": 2.3,
+      "topComponents": [
+        "ENGINE",
+        "AIR BAGS",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "An incorrect label may lead to unintentionally overloading the vehicle, increasing the risk of a crash.",
+        "In the event of a crash, air bags and/or seat belt pretensioners that do not deploy as intended may increase the risk of injury.",
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "A vehicle stall, especially when driving a high rate of speed, can increase the risk of a crash.",
+        "If the driver cannot read the label, they may unknowingly overload the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -3.34,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "COROLLA",
+      "fetchedAt": "2026-04-13T10:32:53.616Z"
+    },
+    "toyota c-hr": {
+      "complaints": 350,
+      "recalls": 5,
+      "crashComplaints": 16,
+      "fireComplaints": 0,
+      "totalInjuries": 13,
+      "totalDeaths": 0,
+      "severityScore": 0.5,
+      "topComponents": [
+        "POWER TRAIN",
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "If the EPB cannot be applied, there is an increased risk of a vehicle rollaway if the vehicle is parked on a hill without being placed into \"Park.\"",
+        "In the event of a crash involving multiple impacts, the seat belt may not properly restrain the occupant, increasing the risk of injury.",
+        "If the bolts loosen and damage the rear brake components, or cause a rear wheel to detach, it would increase the risk of a crash.",
+        "If the driver cannot read the label, they may unknowingly overload the vehicle, increasing the risk of a crash.",
+        "An inoperative PCS that does not provide a malfunction indicator to the driver, or braking assist as expected, can increase the risk of a crash."
+      ],
+      "penalty": -0.5,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "C-HR",
+      "fetchedAt": "2026-04-13T10:32:59.674Z"
+    },
+    "toyota rav4": {
+      "complaints": 1999,
+      "recalls": 16,
+      "crashComplaints": 169,
+      "fireComplaints": 47,
+      "totalInjuries": 139,
+      "totalDeaths": 2,
+      "severityScore": 2.2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "AIR BAGS",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "An incorrect label may lead to unintentionally overloading the vehicle, increasing the risk of a crash.",
+        "An incorrect load information label can result in the operator overloading the vehicle and increasing the risk of a crash.",
+        "A battery short circuit increases the risk of a fire.",
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "A coolant leak can cause the engine to overheat and cause a vehicle stall in conventional gasoline vehicles, increasing the risk of a crash. Additionally, for all involved vehicles, the engine may get"
+      ],
+      "penalty": -3.17,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "fetchedAt": "2026-04-13T10:33:12.408Z"
+    },
+    "toyota bz4x": {
+      "complaints": 15,
+      "recalls": 4,
+      "crashComplaints": 2,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "STRUCTURE",
+        "SERVICE BRAKES",
+        "SUSPENSION",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "A wheel detaching from a moving vehicle can result in a loss of vehicle control, increasing the risk of a crash.",
+        "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash.",
+        "An inoperative defroster and defogger system can decrease the driver's visibility under certain driving conditions, increasing the risk of a crash.",
+        "A rearview camera that fails to display an image can reduce the driver's view behind the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "BZ4X",
+      "fetchedAt": "2026-04-13T10:33:17.649Z"
+    },
+    "toyota prius": {
+      "complaints": 84,
+      "recalls": 9,
+      "crashComplaints": 27,
+      "fireComplaints": 0,
+      "totalInjuries": 15,
+      "totalDeaths": 1,
+      "severityScore": 1.2,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ELECTRICAL SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "AIR BAGS",
+        "ENGINE"
+      ],
+      "recallConsequences": [
+        "An electrical short can increase the risk of a fire.",
+        "A blank main display will not show important information like vehicle speed or fuel level.  Driving with an inoperative display can increase the risk of a crash.",
+        "Deactivation of the vehicle stability control system or a loss of braking assist increases the risk of a crash.",
+        "If the driver cannot read the label, they may unknowingly overload the vehicle, increasing the risk of a crash.",
+        "A loss of drive power increases the risk of a crash."
+      ],
+      "penalty": -2.19,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "PRIUS",
+      "fetchedAt": "2026-04-13T10:33:23.293Z"
+    },
+    "toyota land cruiser": {
+      "complaints": 3,
+      "recalls": 4,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "AIR BAGS",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "In the event of a crash, deactivated air bags can increase the risk of injury .",
+        "If the driver cannot read the label, they may unknowingly overload the vehicle, increasing the risk of a crash.",
+        "A vehicle with an incorrect maximum capacity weight value may be overloaded, which can increase the risk of a crash."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "fetchedAt": "2026-04-13T10:33:28.419Z"
+    },
+    "toyota supra": {
+      "complaints": 34,
+      "recalls": 11,
+      "crashComplaints": 4,
+      "fireComplaints": 0,
+      "totalInjuries": 1,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "STEERING",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [
+        "Loss of braking assist can increase the risk of a crash.",
+        "Headlight failure can reduce the driver's visibility, increasing the risk of a crash.",
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "The failed weld may allow fuel to leak, increasing the risk of a fire in the presence of an ignition source.",
+        "In the event of a crash, the mount could become damaged and the seat belt may not properly restrain the driver, increasing their risk of injury."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "SUPRA",
+      "fetchedAt": "2026-04-13T10:33:33.543Z"
+    },
+    "toyota highlander": {
+      "complaints": 1382,
+      "recalls": 20,
+      "crashComplaints": 92,
+      "fireComplaints": 5,
+      "totalInjuries": 88,
+      "totalDeaths": 1,
+      "severityScore": 2.3,
+      "topComponents": [
+        "POWER TRAIN",
+        "SERVICE BRAKES",
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "The ECM damage may result in the engine stalling, increasing the risk of a crash.",
+        "An incorrect load information label can result in the operator overloading the vehicle and increasing the risk of a crash.",
+        "A sudden loss of braking assist can increase the risk of a crash.",
+        "If the driver cannot read the label, they may unknowingly overload the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -3.29,
+      "yearsQueried": 7,
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "fetchedAt": "2026-04-13T10:33:43.254Z"
+    },
+    "volkswagen golf": {
+      "complaints": 106,
+      "recalls": 10,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Removing the key while the shift lever is in a position other than \"Park\" increases the risk of an unintended vehicle rollaway that may result in personal injury or a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "If a coil spring fractures while driving, it may damage a rear tire causing a loss of vehicle control, increasing the risk of a crash.",
+        "If the stamped vehicle identification number (VIN) does not match the VIN on the Vehicle Certification Label, owners may be unable to tell if their vehicle is under an important safety recall, possibl",
+        "A fuel leak in the presence of an ignition source increases the risk of a fire."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "GOLF",
+      "fetchedAt": "2026-04-13T10:33:48.411Z"
+    },
+    "volkswagen tiguan": {
+      "complaints": 736,
+      "recalls": 23,
+      "crashComplaints": 22,
+      "fireComplaints": 8,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A torn seat belt may not adequately restrain the seat occupant during a crash, increasing their risk of injury.",
+        "The incorrect roof reinforcement may decrease the roof's structural integrity or impact deployment of the side curtain air bags, increasing the risk of injury in the event of a crash.",
+        "A loose or improperly tightened ball joint nut can result in the separation of the lower ball joint causing steering, traction or other stability issues, increasing the risk of a crash.",
+        "If the vehicles do not meet all regulatory requirements, there could be an increased risk of a crash, fire, or injury.",
+        "If the lower loop of the rear shock absorber detaches, there may be a loss of vehicle control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN",
+      "fetchedAt": "2026-04-13T10:33:56.648Z"
+    },
+    "volkswagen passat": {
+      "complaints": 69,
+      "recalls": 7,
+      "crashComplaints": 6,
+      "fireComplaints": 0,
+      "totalInjuries": 3,
+      "totalDeaths": 0,
+      "severityScore": 0.7,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "AIR BAGS",
+        "FUEL/PROPULSION SYSTEM"
+      ],
+      "recallConsequences": [
+        "The loose brake bracket bolts can allow the caliper to move, reducing braking ability or causing a loss of vehicle control and increasing the risk of a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "Without the blocking cap, the headlight aim can be adjusted out of specification, reducing visibility and increasing the risk of a crash.",
+        "Vehicles that do not meet all regulatory requirements may have an increased risk of a crash or injury to vehicle occupants.",
+        "In an event of a side impact crash, an incorrect side airbag may not deploy as intended, increasing the risk of injury."
+      ],
+      "penalty": -0.7,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "PASSAT",
+      "fetchedAt": "2026-04-13T10:34:01.862Z"
+    },
+    "volkswagen arteon": {
+      "complaints": 3,
+      "recalls": 6,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.6,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "AIR BAGS",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "An increased actuating force or a disconnected input rod may affect braking, increasing the risk of a crash.",
+        "A detached pressure input rod will cause the brake pedal to fail, increasing the risk of a crash.",
+        "The TPMS may misidentify a tire with low air pressure, increasing the risk of a crash.",
+        "A black or frozen rear view image reduces the driver's visibility when reversing, increasing the risk of a crash.",
+        "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "ARTEON",
+      "fetchedAt": "2026-04-13T10:34:06.730Z"
+    },
+    "volkswagen id.4": {
+      "complaints": 695,
+      "recalls": 24,
+      "crashComplaints": 84,
+      "fireComplaints": 8,
+      "totalInjuries": 54,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "STRUCTURE",
+        "VEHICLE SPEED CONTROL",
+        "SERVICE BRAKES",
+        "POWER TRAIN"
+      ],
+      "recallConsequences": [
+        "An incorrectly assembled or missing drive bushing may cause a loss of steering control, increasing the risk of a crash.",
+        "An unsecured child restraint system can increase the risk of injury during a crash.",
+        "Adjusting the horizontal headlight beam can increase glare, reducing visibility for the driver and increasing the risk of a crash.",
+        "An unreliable battery connection may cause a stall, increasing the risk of a crash.",
+        "An incorrectly folded air bag may not protect the occupant as intended during a crash, increasing the risk of injury."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "ID.4",
+      "fetchedAt": "2026-04-13T10:34:14.815Z"
+    },
+    "volvo s60": {
+      "complaints": 2,
+      "recalls": 12,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.2,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "An unsecured occupant has an increased risk of injury in the event of a crash.",
+        "If the automatic emergency braking system does not engage as intended, it can increase the risk of a crash.",
+        "Failure of the low-pressure fuel pump can cause a stall, increasing the risk of a crash.",
+        "A sudden change in vehicle handling can increase the risk of a crash.",
+        "An air bag that does not deploy properly in a crash increases the risk of injury."
+      ],
+      "penalty": -1.2,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "S60",
+      "fetchedAt": "2026-04-13T10:34:19.698Z"
+    },
+    "volvo s90": {
+      "complaints": 0,
+      "recalls": 9,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.9,
+      "topComponents": [],
+      "recallConsequences": [
+        "If the nuts are missing, in the event of a crash, the front seat structure and position may be affected, increasing the risk of injury.",
+        "If the GPS location is not provided to emergency personnel it can inhibit emergency response in the event of a crash or injury.",
+        "If the automatic emergency braking system does not engage as intended, it can increase the risk of a crash.",
+        "Failure of the low-pressure fuel pump can cause a stall, increasing the risk of a crash.",
+        "A short circuit in a high-voltage battery increases the risk of a fire."
+      ],
+      "penalty": -0.9,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "S90",
+      "fetchedAt": "2026-04-13T10:34:24.488Z"
+    },
+    "volvo v60": {
+      "complaints": 0,
+      "recalls": 11,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.1,
+      "topComponents": [],
+      "recallConsequences": [
+        "If the GPS location is not provided to emergency personnel it can inhibit emergency response in the event of a crash or injury.",
+        "An unsecured occupant has an increased risk of injury in the event of a crash.",
+        "If the automatic emergency braking system does not engage as intended, it can increase the risk of a crash.",
+        "Failure of the low-pressure fuel pump can cause a stall, increasing the risk of a crash.",
+        "A short circuit in a high-voltage battery increases the risk of a fire."
+      ],
+      "penalty": -1.1,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "V60",
+      "fetchedAt": "2026-04-13T10:34:29.271Z"
+    },
+    "volvo v90": {
+      "complaints": 0,
+      "recalls": 8,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.8,
+      "topComponents": [],
+      "recallConsequences": [
+        "If the GPS location is not provided to emergency personnel it can inhibit emergency response in the event of a crash or injury.",
+        "If the automatic emergency braking system does not engage as intended, it can increase the risk of a crash.",
+        "Failure of the low-pressure fuel pump can cause a stall, increasing the risk of a crash.",
+        "An unsecured child restraint system can increase the risk of injury during a crash.",
+        "A detached SRS control unit can decrease the performance of occupant protection systems such as air bags, seat belts, and high voltage battery disconnect, increasing the risk of injury during a crash."
+      ],
+      "penalty": -0.8,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "V90",
+      "fetchedAt": "2026-04-13T10:34:33.984Z"
+    },
+    "volvo xc40": {
+      "complaints": 5,
+      "recalls": 13,
+      "crashComplaints": 1,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.3,
+      "topComponents": [
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "FORWARD COLLISION AVOIDANCE"
+      ],
+      "recallConsequences": [
+        "If the GPS location is not provided to emergency personnel it can inhibit emergency response in the event of a crash or injury.",
+        "If the seat back moves forward during hard braking or in a crash, it can increase the risk of injury.",
+        "If the automatic emergency braking system does not engage as intended, it can increase the risk of a crash.",
+        "Reduced braking performance can increase the risk of a crash.",
+        "A disconnected high voltage system can cause a loss of drive power, increasing the risk of a crash."
+      ],
+      "penalty": -1.3,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "XC40",
+      "fetchedAt": "2026-04-13T10:34:38.761Z"
+    },
+    "volvo xc60": {
+      "complaints": 0,
+      "recalls": 18,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.8,
+      "topComponents": [],
+      "recallConsequences": [
+        "If the nuts are missing, in the event of a crash, the front seat structure and position may be affected, increasing the risk of injury.",
+        "If the tailgate lifting arms separate, the arms could project rearward with significant force, increasing the risk of injury.",
+        "If the GPS location is not provided to emergency personnel it can inhibit emergency response in the event of a crash or injury.",
+        "The risk of the front wiper arms nut fixation to loosen and not holding the arm in correct position, the wiper function could be reduced and vision could be impaired, thus increasing the risk of a cra",
+        "A seat with loose bolts may not properly restrain an occupant during a crash, increasing the risk of injury."
+      ],
+      "penalty": -1.8,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "XC60",
+      "fetchedAt": "2026-04-13T10:34:43.457Z"
+    },
+    "volvo xc90": {
+      "complaints": 0,
+      "recalls": 15,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 1.5,
+      "topComponents": [],
+      "recallConsequences": [
+        "The rear passenger may become trapped by the front seat without the ability to cancel the seat's movement, increasing the risk of injury.",
+        "If the GPS location is not provided to emergency personnel it can inhibit emergency response in the event of a crash or injury.",
+        "An improperly tightened seat belt buckle may not restrain an occupant as intended, increasing their risk of injury during a crash.",
+        "If the automatic emergency braking system does not engage as intended, it can increase the risk of a crash.",
+        "Failure of the low-pressure fuel pump can cause a stall, increasing the risk of a crash."
+      ],
+      "penalty": -1.5,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "XC90",
+      "fetchedAt": "2026-04-13T10:34:48.777Z"
+    },
+    "volvo c40": {
+      "complaints": 0,
+      "recalls": 3,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0.3,
+      "topComponents": [],
+      "recallConsequences": [
+        "A reduction in brake support functions can increase the risk of a crash.",
+        "The false warning message could prevent the detection of an actual e-call system failure, which could delay an emergency response during a crash, increasing the risk of injury.",
+        "An air bag that deploys improperly may not protect the driver as intended during a crash, increasing the risk of injury."
+      ],
+      "penalty": -0.3,
+      "yearsQueried": 7,
+      "make": "VOLVO",
+      "model": "C40",
+      "fetchedAt": "2026-04-13T10:34:53.915Z"
+    },
+    "seat leon": {
+      "complaints": 106,
+      "recalls": 10,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Removing the key while the shift lever is in a position other than \"Park\" increases the risk of an unintended vehicle rollaway that may result in personal injury or a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "If a coil spring fractures while driving, it may damage a rear tire causing a loss of vehicle control, increasing the risk of a crash.",
+        "If the stamped vehicle identification number (VIN) does not match the VIN on the Vehicle Certification Label, owners may be unable to tell if their vehicle is under an important safety recall, possibl",
+        "A fuel leak in the presence of an ignition source increases the risk of a fire."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "GOLF",
+      "fetchedAt": "2026-04-13T10:34:57.082Z"
+    },
+    "seat ateca": {
+      "complaints": 736,
+      "recalls": 23,
+      "crashComplaints": 22,
+      "fireComplaints": 8,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A torn seat belt may not adequately restrain the seat occupant during a crash, increasing their risk of injury.",
+        "The incorrect roof reinforcement may decrease the roof's structural integrity or impact deployment of the side curtain air bags, increasing the risk of injury in the event of a crash.",
+        "A loose or improperly tightened ball joint nut can result in the separation of the lower ball joint causing steering, traction or other stability issues, increasing the risk of a crash.",
+        "If the vehicles do not meet all regulatory requirements, there could be an increased risk of a crash, fire, or injury.",
+        "If the lower loop of the rear shock absorber detaches, there may be a loss of vehicle control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN",
+      "fetchedAt": "2026-04-13T10:34:59.346Z"
+    },
+    "seat tarraco": {
+      "complaints": 736,
+      "recalls": 23,
+      "crashComplaints": 22,
+      "fireComplaints": 8,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A torn seat belt may not adequately restrain the seat occupant during a crash, increasing their risk of injury.",
+        "The incorrect roof reinforcement may decrease the roof's structural integrity or impact deployment of the side curtain air bags, increasing the risk of injury in the event of a crash.",
+        "A loose or improperly tightened ball joint nut can result in the separation of the lower ball joint causing steering, traction or other stability issues, increasing the risk of a crash.",
+        "If the vehicles do not meet all regulatory requirements, there could be an increased risk of a crash, fire, or injury.",
+        "If the lower loop of the rear shock absorber detaches, there may be a loss of vehicle control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN",
+      "fetchedAt": "2026-04-13T10:35:01.633Z"
+    },
+    "skoda octavia": {
+      "complaints": 106,
+      "recalls": 10,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Removing the key while the shift lever is in a position other than \"Park\" increases the risk of an unintended vehicle rollaway that may result in personal injury or a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "If a coil spring fractures while driving, it may damage a rear tire causing a loss of vehicle control, increasing the risk of a crash.",
+        "If the stamped vehicle identification number (VIN) does not match the VIN on the Vehicle Certification Label, owners may be unable to tell if their vehicle is under an important safety recall, possibl",
+        "A fuel leak in the presence of an ignition source increases the risk of a fire."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "GOLF",
+      "fetchedAt": "2026-04-13T10:35:04.653Z"
+    },
+    "skoda karoq": {
+      "complaints": 736,
+      "recalls": 23,
+      "crashComplaints": 22,
+      "fireComplaints": 8,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A torn seat belt may not adequately restrain the seat occupant during a crash, increasing their risk of injury.",
+        "The incorrect roof reinforcement may decrease the roof's structural integrity or impact deployment of the side curtain air bags, increasing the risk of injury in the event of a crash.",
+        "A loose or improperly tightened ball joint nut can result in the separation of the lower ball joint causing steering, traction or other stability issues, increasing the risk of a crash.",
+        "If the vehicles do not meet all regulatory requirements, there could be an increased risk of a crash, fire, or injury.",
+        "If the lower loop of the rear shock absorber detaches, there may be a loss of vehicle control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN",
+      "fetchedAt": "2026-04-13T10:35:06.937Z"
+    },
+    "skoda kodiaq": {
+      "complaints": 736,
+      "recalls": 23,
+      "crashComplaints": 22,
+      "fireComplaints": 8,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A torn seat belt may not adequately restrain the seat occupant during a crash, increasing their risk of injury.",
+        "The incorrect roof reinforcement may decrease the roof's structural integrity or impact deployment of the side curtain air bags, increasing the risk of injury in the event of a crash.",
+        "A loose or improperly tightened ball joint nut can result in the separation of the lower ball joint causing steering, traction or other stability issues, increasing the risk of a crash.",
+        "If the vehicles do not meet all regulatory requirements, there could be an increased risk of a crash, fire, or injury.",
+        "If the lower loop of the rear shock absorber detaches, there may be a loss of vehicle control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN",
+      "fetchedAt": "2026-04-13T10:35:09.173Z"
+    },
+    "cupra leon": {
+      "complaints": 106,
+      "recalls": 10,
+      "crashComplaints": 3,
+      "fireComplaints": 0,
+      "totalInjuries": 2,
+      "totalDeaths": 0,
+      "severityScore": 1,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "SERVICE BRAKES"
+      ],
+      "recallConsequences": [
+        "Removing the key while the shift lever is in a position other than \"Park\" increases the risk of an unintended vehicle rollaway that may result in personal injury or a crash.",
+        "A reduction of braking performance can increase the risk of a crash.",
+        "If a coil spring fractures while driving, it may damage a rear tire causing a loss of vehicle control, increasing the risk of a crash.",
+        "If the stamped vehicle identification number (VIN) does not match the VIN on the Vehicle Certification Label, owners may be unable to tell if their vehicle is under an important safety recall, possibl",
+        "A fuel leak in the presence of an ignition source increases the risk of a fire."
+      ],
+      "penalty": -1,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "GOLF",
+      "fetchedAt": "2026-04-13T10:35:12.154Z"
+    },
+    "cupra formentor": {
+      "complaints": 736,
+      "recalls": 23,
+      "crashComplaints": 22,
+      "fireComplaints": 8,
+      "totalInjuries": 29,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "STRUCTURE"
+      ],
+      "recallConsequences": [
+        "A torn seat belt may not adequately restrain the seat occupant during a crash, increasing their risk of injury.",
+        "The incorrect roof reinforcement may decrease the roof's structural integrity or impact deployment of the side curtain air bags, increasing the risk of injury in the event of a crash.",
+        "A loose or improperly tightened ball joint nut can result in the separation of the lower ball joint causing steering, traction or other stability issues, increasing the risk of a crash.",
+        "If the vehicles do not meet all regulatory requirements, there could be an increased risk of a crash, fire, or injury.",
+        "If the lower loop of the rear shock absorber detaches, there may be a loss of vehicle control, increasing the risk of a crash."
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "VOLKSWAGEN",
+      "model": "TIGUAN",
+      "fetchedAt": "2026-04-13T10:35:14.383Z"
+    },
+    "ford escape": {
+      "complaints": 3464,
+      "recalls": 41,
+      "crashComplaints": 82,
+      "fireComplaints": 26,
+      "totalInjuries": 98,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "STRUCTURE",
+        "POWER TRAIN",
+        "ENGINE AND ENGINE COOLING",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "If the component detaches during deployment, it may enter the passenger compartment and be a projectile within the vehicle cabin, increasing the risk of injury.",
+        "A brake fluid leak may lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",
+        "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction.  Additionally, the vehicle may roll after the drive",
+        "An electrical short circuit can increase the risk of a fire.",
+        "Over cured tires may develop a break in the sidewall, resulting in sudden air loss or belt edge separation which could lead to tread/belt loss.  Either condition can cause a loss of vehicle control, i"
+      ],
+      "penalty": -2,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "ESCAPE",
+      "fetchedAt": "2026-04-13T10:36:14.218Z"
+    },
+    "ford ecosport": {
+      "complaints": 1694,
+      "recalls": 6,
+      "crashComplaints": 35,
+      "fireComplaints": 12,
+      "totalInjuries": 20,
+      "totalDeaths": 3,
+      "severityScore": 0.6000000000000001,
+      "topComponents": [
+        "ENGINE AND ENGINE COOLING",
+        "ENGINE",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "Owners could be confused by the incorrect label on the brake fluid cap, potentially causing them to replace the brake fluid with an incorrect fluid which could affect brake performance, increasing the",
+        "A loss of oil pressure can result in an engine stall and a loss of power braking assist, increasing the risk of a crash.",
+        "A loose seat back can increase the risk of injury in a crash.",
+        "Air bag modules missing the first-stage booster propellant will not deploy as intended in a crash, increasing the risk of injury.",
+        "A rearview camera that displays a blank image can reduce the driver's view behind the vehicle. A rearview image that continues to be displayed after the vehicle is shifted out of reverse may distract"
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "ECOSPORT",
+      "fetchedAt": "2026-04-13T10:36:17.591Z"
+    },
+    "nissan rogue sport": {
+      "complaints": 210,
+      "recalls": 4,
+      "crashComplaints": 22,
+      "fireComplaints": 2,
+      "totalInjuries": 24,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "Driver contact with a key in the collapsed position could inadvertently shut off the vehicle while driving, increasing the risk of a crash.  Additionally, if the vehicle shuts off while driving, the a",
+        "A seat belt retractor that does not function as intended can increase the risk of injury during a crash.",
+        "Separated hinges compromise the protection offered by the liftgate, increasing the risk of injury."
+      ],
+      "penalty": -0.4,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "ROGUE SPORT",
+      "fetchedAt": "2026-04-13T10:36:21.097Z"
+    },
+    "nissan juke": {
+      "complaints": 0,
+      "recalls": 0,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "JUKE",
+      "fetchedAt": "2026-04-13T10:36:26.478Z"
+    },
+    "nissan versa": {
+      "complaints": 268,
+      "recalls": 7,
+      "crashComplaints": 24,
+      "fireComplaints": 0,
+      "totalInjuries": 20,
+      "totalDeaths": 0,
+      "severityScore": 0.7000000000000001,
+      "topComponents": [
+        "ENGINE",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "If the vehicle stalls, it can increase the risk of a crash.",
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "Inoperable front turn signals cannot alert on-coming drivers and/or pedestrians that the vehicle will be turning, increasing the risk of a crash.",
+        "If a small hole is present, a fuel leak may occur if the operator fills the tank over half full, increasing the risk of a fire.",
+        "Loss of power steering assist can increase the steering effort required, especially at low speeds, and increase the risk of a crash."
+      ],
+      "penalty": -0.7,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "VERSA",
+      "fetchedAt": "2026-04-13T10:36:29.391Z"
+    },
+    "honda fit": {
+      "complaints": 202,
+      "recalls": 6,
+      "crashComplaints": 14,
+      "fireComplaints": 1,
+      "totalInjuries": 13,
+      "totalDeaths": 0,
+      "severityScore": 0.6000000000000001,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE",
+        "STRUCTURE",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "An inoperative rearview camera display can reduce the driver's rear visibility, increasing the risk of a crash.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "An air bag that deploys unintentionally during a crash can increase the risk of injury."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "HONDA",
+      "model": "FIT",
+      "fetchedAt": "2026-04-13T10:36:33.342Z"
+    },
+    "hyundai accent": {
+      "complaints": 76,
+      "recalls": 6,
+      "crashComplaints": 5,
+      "fireComplaints": 8,
+      "totalInjuries": 7,
+      "totalDeaths": 0,
+      "severityScore": 0.6000000000000001,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "SEAT BELTS",
+        "AIR BAGS",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [
+        "A person inside the trunk compartment may become trapped, increasing their risk of injury.",
+        "An exploding seat belt pretensioner can project metal fragments into the vehicle, striking vehicle occupants and resulting in injury.",
+        "Exploding seat belt pretensioners can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+        "An exploding seat belt pretensioner can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+        "Reduced braking performance can cause longer brake pedal travel or extend the distance required to stop the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.6,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "ACCENT",
+      "fetchedAt": "2026-04-13T10:36:36.634Z"
+    },
+    "bmw 1 series": {
+      "complaints": 9,
+      "recalls": 0,
+      "crashComplaints": 0,
+      "fireComplaints": 0,
+      "totalInjuries": 0,
+      "totalDeaths": 0,
+      "severityScore": 0,
+      "topComponents": [
+        "ENGINE",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM",
+        "SERVICE BRAKES",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [],
+      "penalty": 0,
+      "yearsQueried": 7,
+      "make": "BMW",
+      "model": "2 SERIES",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "bmw 2 series"
+    },
+    "ford kuga": {
+      "complaints": 3464,
+      "recalls": 41,
+      "crashComplaints": 82,
+      "fireComplaints": 26,
+      "totalInjuries": 98,
+      "totalDeaths": 0,
+      "severityScore": 2,
+      "topComponents": [
+        "ENGINE",
+        "STRUCTURE",
+        "POWER TRAIN",
+        "ENGINE AND ENGINE COOLING",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "If the component detaches during deployment, it may enter the passenger compartment and be a projectile within the vehicle cabin, increasing the risk of injury.",
+        "A brake fluid leak may lengthen the distance needed to stop the vehicle, increasing the risk of a crash.",
+        "A damaged or missing bushing may prevent the vehicle from shifting into the intended gear, and cause the vehicle to move in an unexpected direction.  Additionally, the vehicle may roll after the drive",
+        "An electrical short circuit can increase the risk of a fire.",
+        "Over cured tires may develop a break in the sidewall, resulting in sudden air loss or belt edge separation which could lead to tread/belt loss.  Either condition can cause a loss of vehicle control, i"
+      ],
+      "penalty": -1.4,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "ESCAPE",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "ford escape"
+    },
+    "nissan qashqai": {
+      "complaints": 210,
+      "recalls": 4,
+      "crashComplaints": 22,
+      "fireComplaints": 2,
+      "totalInjuries": 24,
+      "totalDeaths": 0,
+      "severityScore": 0.4,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "ENGINE",
+        "SERVICE BRAKES",
+        "POWER TRAIN",
+        "VEHICLE SPEED CONTROL"
+      ],
+      "recallConsequences": [
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "Driver contact with a key in the collapsed position could inadvertently shut off the vehicle while driving, increasing the risk of a crash.  Additionally, if the vehicle shuts off while driving, the a",
+        "A seat belt retractor that does not function as intended can increase the risk of injury during a crash.",
+        "Separated hinges compromise the protection offered by the liftgate, increasing the risk of injury."
+      ],
+      "penalty": -0.28,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "ROGUE SPORT",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "nissan rogue sport"
+    },
+    "nissan micra": {
+      "complaints": 268,
+      "recalls": 7,
+      "crashComplaints": 24,
+      "fireComplaints": 0,
+      "totalInjuries": 20,
+      "totalDeaths": 0,
+      "severityScore": 0.7000000000000001,
+      "topComponents": [
+        "ENGINE",
+        "POWER TRAIN",
+        "ELECTRICAL SYSTEM",
+        "VEHICLE SPEED CONTROL",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "If the vehicle stalls, it can increase the risk of a crash.",
+        "The lack of an image in the back-up camera display increases the risk of a crash.",
+        "Inoperable front turn signals cannot alert on-coming drivers and/or pedestrians that the vehicle will be turning, increasing the risk of a crash.",
+        "If a small hole is present, a fuel leak may occur if the operator fills the tank over half full, increasing the risk of a fire.",
+        "Loss of power steering assist can increase the steering effort required, especially at low speeds, and increase the risk of a crash."
+      ],
+      "penalty": -0.49,
+      "yearsQueried": 7,
+      "make": "NISSAN",
+      "model": "VERSA",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "nissan versa"
+    },
+    "honda jazz": {
+      "complaints": 202,
+      "recalls": 6,
+      "crashComplaints": 14,
+      "fireComplaints": 1,
+      "totalInjuries": 13,
+      "totalDeaths": 0,
+      "severityScore": 0.6000000000000001,
+      "topComponents": [
+        "ELECTRICAL SYSTEM",
+        "FUEL/PROPULSION SYSTEM",
+        "ENGINE",
+        "STRUCTURE",
+        "AIR BAGS"
+      ],
+      "recallConsequences": [
+        "An inoperative rearview camera display can reduce the driver's rear visibility, increasing the risk of a crash.",
+        "Fuel pump failure can cause an engine stall while driving, increasing the risk of a crash.",
+        "If the fuel pump fails, the engine can stall while driving, increasing the risk of a crash.",
+        "An air bag that deploys unintentionally during a crash can increase the risk of injury."
+      ],
+      "penalty": -0.42,
+      "yearsQueried": 7,
+      "make": "HONDA",
+      "model": "FIT",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "honda fit"
+    },
+    "hyundai i20": {
+      "complaints": 76,
+      "recalls": 6,
+      "crashComplaints": 5,
+      "fireComplaints": 8,
+      "totalInjuries": 7,
+      "totalDeaths": 0,
+      "severityScore": 0.6000000000000001,
+      "topComponents": [
+        "ENGINE",
+        "ELECTRICAL SYSTEM",
+        "SEAT BELTS",
+        "AIR BAGS",
+        "SUSPENSION"
+      ],
+      "recallConsequences": [
+        "A person inside the trunk compartment may become trapped, increasing their risk of injury.",
+        "An exploding seat belt pretensioner can project metal fragments into the vehicle, striking vehicle occupants and resulting in injury.",
+        "Exploding seat belt pretensioners can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+        "An exploding seat belt pretensioner can project metal fragments into the vehicle, strike vehicle occupants, and result in injury.",
+        "Reduced braking performance can cause longer brake pedal travel or extend the distance required to stop the vehicle, increasing the risk of a crash."
+      ],
+      "penalty": -0.42,
+      "yearsQueried": 7,
+      "make": "HYUNDAI",
+      "model": "ACCENT",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "hyundai accent"
+    },
+    "ford ecosport uk": {
+      "complaints": 1694,
+      "recalls": 6,
+      "crashComplaints": 35,
+      "fireComplaints": 12,
+      "totalInjuries": 20,
+      "totalDeaths": 3,
+      "severityScore": 0.6000000000000001,
+      "topComponents": [
+        "ENGINE AND ENGINE COOLING",
+        "ENGINE",
+        "POWER TRAIN",
+        "FUEL/PROPULSION SYSTEM",
+        "ELECTRICAL SYSTEM"
+      ],
+      "recallConsequences": [
+        "Owners could be confused by the incorrect label on the brake fluid cap, potentially causing them to replace the brake fluid with an incorrect fluid which could affect brake performance, increasing the",
+        "A loss of oil pressure can result in an engine stall and a loss of power braking assist, increasing the risk of a crash.",
+        "A loose seat back can increase the risk of injury in a crash.",
+        "Air bag modules missing the first-stage booster propellant will not deploy as intended in a crash, increasing the risk of injury.",
+        "A rearview camera that displays a blank image can reduce the driver's view behind the vehicle. A rearview image that continues to be displayed after the vehicle is shifted out of reverse may distract"
+      ],
+      "penalty": -0.42,
+      "yearsQueried": 7,
+      "make": "FORD",
+      "model": "ECOSPORT",
+      "fetchedAt": "2026-04-13T10:36:36.634Z",
+      "platformOf": "ford ecosport"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "carName": "BMW M5",
+  "slug": "bmw-m5-f10",
+  "generationContext": "F10 (2011\u20132016)",
+  "generatedAt": "2026-03-25T19:33:49.311Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M5",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "552-592 hp",
+        "mpg": "18-25 mpg (real-world)",
+        "reliabilityScore": "Average (for a high-performance car)",
+        "safetyRating": "5 stars (Euro NCAP for F10 5 Series, 2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi RS6 Avant",
+          "Mercedes-AMG E63",
+          "Porsche Panamera Turbo"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "Rod bearing wear (less common than E60, but still a concern)",
+          "High-Pressure Fuel Pump (HPFP) failures",
+          "Ignition coil and spark plug issues",
+          "DCT transmission mechatronics unit problems",
+          "Oil leaks (valve cover gaskets, oil pan)",
+          "Adaptive damper failure (expensive to replace)",
+          "Carbon build-up on intake valves"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Standard M5",
+        "maxOwners": 4,
+        "modelReasoning": "The F10 generation BMW M5 (2011-2016) is an absolute beast for the money right now! You're getting a twin-turbo V8 engine, incredible performance, and a luxurious interior for a fraction of its original price. It's a proper supercar slayer that can also do the daily commute, offering a fantastic blend of power, comfort, and prestige. The 2014 model is a sweet spot because it benefits from the LCI (Life Cycle Impulse) update, which brought minor styling tweaks, an improved iDrive system, and some other refinements, making it feel a bit more modern without a huge price jump over earlier models.",
+        "priceAnalysis": "For a well-maintained 2014 BMW M5 with around 50,000 miles, you should be looking to pay in the region of \u00a326,000. Prices can vary quite a bit based on condition, mileage, and specification (like the Competition Package), but this is a good target for a solid example. Be prepared for some negotiation, but don't expect huge discounts on desirable, well-kept cars.",
+        "runningCosts": "Running an F10 M5 isn't for the faint of heart, budget-wise! Fuel costs will be high; expect around 18-25 mpg in real-world driving, which works out to roughly 33-45 pence per mile with current petrol prices. Road tax (VED) for a 2014 model is based on CO2 emissions, placing it in the highest band, so expect to pay around \u00a3695 per year. Insurance will also be substantial, likely \u00a31,000-\u00a32,500+ annually depending on your age, postcode, and driving history. Servicing, tyres, and brakes are all performance-car expensive, so factor in \u00a31,000+ per year for maintenance, not including any unexpected repairs.",
+        "targetPrice": 26000,
+        "trimReasoning": "While there's the Competition Package, the 'Standard M5' offers phenomenal performance and luxury for the best value. The Competition Package adds a bit more power, a stiffer suspension, and a sportier exhaust, but for most drivers, the standard car is more than enough and will save you a few thousand pounds on the used market. You still get all the core M5 experience without the extra cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "4.4L Twin-Turbo V8 engine",
+            "7-speed M DCT transmission",
+            "M-specific chassis and suspension",
+            "Full leather interior",
+            "iDrive infotainment system with navigation",
+            "Heated electric sports seats",
+            "Xenon headlights"
+          ],
+          "name": "Standard M5",
+          "priceNew": 73000,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "Increased power output (575 hp)",
+            "Stiffer, lower suspension",
+            "Sport exhaust system with black chrome tips",
+            "Unique 20-inch alloy wheels",
+            "More direct steering ratio",
+            "All Standard M5 features"
+          ],
+          "name": "M5 Competition Package",
+          "priceNew": 78000,
+          "priceUsed": 29000
+        },
+        {
+          "features": [
+            "Limited edition (300 units worldwide)",
+            "Increased power output (600 hp)",
+            "Exclusive 'Frozen Dark Silver' metallic paint",
+            "Black chrome exterior accents",
+            "Unique interior badging and trim",
+            "All Competition Package features"
+          ],
+          "name": "M5 30 Jahre Edition",
+          "priceNew": 90000,
+          "priceUsed": 35000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1625,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 26000,
+            "year": "2026"
+          },
+          {
+            "percentage": 7.7,
+            "value": 24000,
+            "year": "2027"
+          },
+          {
+            "percentage": 13.5,
+            "value": 22500,
+            "year": "2028"
+          },
+          {
+            "percentage": 19.2,
+            "value": 21000,
+            "year": "2029"
+          },
+          {
+            "percentage": 25,
+            "value": 19500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The F10 M5 has already taken its biggest depreciation hit, making it a fantastic used buy. You're entering the market at a point where the value curve has flattened significantly. While it will continue to depreciate, the percentage loss year-on-year will be much less severe than when it was new, meaning you'll likely lose less money in absolute terms over a few years of ownership compared to buying a newer performance car.",
+        "totalValueLostPercent": 25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 52000,
+          "price": 25500,
+          "source": "AutoTrader",
+          "title": "2014 BMW M5 4.4 V8 DCT (LCI) - Full BMW History",
+          "url": "https://www.autotrader.co.uk/car-details/2014-bmw-m5-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 61000,
+          "price": 24995,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW M5 4.4 V8 (LCI) DCT Saloon Petrol 4dr",
+          "url": "https://www.motors.co.uk/car-details/2014-bmw-m5-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 27500,
+          "source": "Independent Dealer",
+          "title": "2015 BMW M5 4.4 V8 Competition Pack - Low Miles",
+          "url": "https://www.autotrader.co.uk/car-details/2015-bmw-m5-london"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

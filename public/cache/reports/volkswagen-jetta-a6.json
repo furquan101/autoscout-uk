@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Jetta",
+  "slug": "volkswagen-jetta-a6",
+  "generationContext": "A6 (2011\u20132018)",
+  "generatedAt": "2026-03-25T16:11:55.114Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Jetta",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "125 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia",
+          "Ford Focus Saloon",
+          "Audi A3 Saloon"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "DSG gearbox issues (if applicable, check service history)",
+          "Timing chain wear (less common on later 1.4 TSI engines, but worth checking service records)",
+          "Water pump leaks",
+          "DPF issues on diesel models if not driven regularly on motorways"
+        ],
+        "idealMileage": "50,000\n\n\u201370,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Volkswagen Jetta from this generation (2011-2018) is a bit of a hidden gem in the UK. It's essentially a Golf with a bigger boot, offering all the solid build quality and reliable engineering you'd expect from VW, but often at a lower price point than a comparable Golf. It's a practical, comfortable, and understated saloon that's great for families or anyone needing more boot space than a hatchback. The 2016 model is a sweet spot because it benefits from the mid-cycle facelift (around 2014-2015) which brought updated styling and some tech improvements, without carrying the premium of the very last models. It's also old enough that the steepest depreciation has already happened.",
+        "priceAnalysis": "Compared to its Golf sibling, the Jetta typically offers better value for money on the used market. Because it wasn't as popular in the UK, demand is lower, which translates to more attractive prices. Our target price of around \n\n\u00a37,500 for a 2016 SE model with average mileage reflects this, offering a lot of car for your cash. Prices can vary based on condition, exact mileage, and service history, so be prepared to negotiate.",
+        "runningCosts": "For a 1.4 TSI petrol engine, you can expect decent running costs. Fuel economy should be around 45-50 mpg, which at current petrol prices (approx. \n\n\u00a31.45/litre or \n\n\u00a36.60/gallon) works out to roughly 15 pence per mile. Road tax (VED) for a 2016 model will likely be in the \n\n\u00a3150-\u00a3190 per year bracket, depending on its exact CO2 emissions. Insurance will be in the mid-range for a family saloon, varying based on your age, location, and driving history. Servicing costs are typical for a Volkswagen, with plenty of independent specialists able to handle maintenance at reasonable prices.",
+        "targetPrice": 7500,
+        "trimReasoning": "The SE trim is usually the best value for the Jetta. It comes with a good balance of essential features like alloy wheels, air conditioning, cruise control, and a decent infotainment system, without pushing the price up too much for luxuries you might not need. The 'Match' trim, if you find one, is also excellent as it often bundles popular options at a competitive price. The entry-level 'S' can feel a bit basic, while the 'GT' adds sportier styling and more features but might be harder to find and command a higher price without a significant jump in practicality for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch steel wheels",
+            "Air conditioning",
+            "Electric windows (front and rear)",
+            "CD player with MP3 compatibility"
+          ],
+          "name": "S",
+          "priceNew": 19000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Cruise control",
+            "Front fog lights",
+            "Bluetooth connectivity",
+            "DAB radio",
+            "Parking sensors (front and rear)"
+          ],
+          "name": "SE",
+          "priceNew": 21000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "Sports seats",
+            "Dual-zone climate control",
+            "Satellite navigation",
+            "Automatic headlights and wipers"
+          ],
+          "name": "GT",
+          "priceNew": 24000,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.7,
+            "value": 6800,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 6000,
+            "year": "2028"
+          },
+          {
+            "percentage": 69.3,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 4500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a 2016 Jetta, the steepest part of its depreciation curve is long gone. You're buying a car that has already lost most of its initial value, meaning your future depreciation will be much slower and more predictable. This makes it a great sweet spot for a used purchase, as you're unlikely to lose a huge amount of money over a few years of ownership.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 7295,
+          "source": "AutoTrader",
+          "title": "2016 Volkswagen Jetta 1.4 TSI SE 4dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 7850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Volkswagen Jetta 1.4 TSI Match 4dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/example-listing-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 6999,
+          "source": "Independent Dealer",
+          "title": "2015 Volkswagen Jetta 1.4 TSI SE 4dr Petrol Manual",
+          "url": "https://www.cargurus.co.uk/car-details/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

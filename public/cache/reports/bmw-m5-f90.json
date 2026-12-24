@@ -1,0 +1,166 @@
+{
+  "carName": "BMW M5",
+  "slug": "bmw-m5-f90",
+  "generationContext": "F90 (2017\u2013present)",
+  "generatedAt": "2026-03-25T19:34:12.064Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M5",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "600-625hp",
+        "mpg": "18-25 mpg",
+        "reliabilityScore": "Good, but expect higher maintenance costs due to performance nature",
+        "safetyRating": "5-star Euro NCAP (based on 5 Series)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG E63 S",
+          "Audi RS6 Avant",
+          "Porsche Panamera Turbo"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Oil leaks (valve cover gaskets, oil pan gaskets)",
+          "Suspension components (bushings, adaptive dampers can be costly)",
+          "Brake wear (especially if carbon ceramics are fitted)",
+          "Electronics glitches (iDrive, sensors)",
+          "High tyre wear"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "M5 (standard, pre-LCI)",
+        "maxOwners": 2,
+        "modelReasoning": "The F90 generation BMW M5 is a fantastic choice if you're looking for a supercar-slaying saloon that can also comfortably ferry the family. It's incredibly fast, luxurious, and surprisingly practical for its performance. The all-wheel-drive system makes it much more usable in all conditions compared to previous M5s, but you can still unleash its rear-wheel-drive hooligan side with a flick of a button. It's a proper driver's car with a phenomenal V8 engine.",
+        "priceAnalysis": "For a 2019 model, you're looking at a sweet spot where the initial steep depreciation has already occurred. Prices for a good condition M5 (non-Competition) with around 30-50k miles typically range from \u00a345,000 to \u00a355,000. Competition models will command a premium of \u00a35,000-\u00a310,000 more. Always factor in the high running costs when budgeting.",
+        "runningCosts": "Running an M5 isn't cheap, but you know that going in! Fuel will be your biggest expense, expect around 65-75p per mile at current petrol prices. Road tax (VED) for a 2019 model will be \u00a3580 per year for the first five years from registration (due to the luxury car supplement), then \u00a3190 annually. Insurance is very high, likely \u00a31,500-\u00a33,000+ per year depending on your age, location, and no-claims bonus. Servicing and tyre replacements will also be significantly more expensive than a regular car.",
+        "targetPrice": 47500,
+        "trimReasoning": "While the M5 Competition offers a bit more power and a stiffer suspension setup, the standard M5 (especially a well-optioned pre-LCI model) represents the best value. It's still incredibly potent and thrilling to drive, but you avoid the significant price premium of the Competition. Many of the 'must-have' features like the advanced driver assistance systems and premium audio were often added as options to the standard car, so look for one with a good spec sheet."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "600hp Twin-Turbo V8",
+            "M Sport Differential",
+            "Adaptive M Suspension",
+            "M xDrive AWD system",
+            "Leather upholstery",
+            "Heated front seats",
+            "iDrive infotainment with navigation"
+          ],
+          "name": "M5 (Standard)",
+          "priceNew": 90000,
+          "priceUsed": 48000
+        },
+        {
+          "features": [
+            "625hp Twin-Turbo V8",
+            "Stiffer engine mounts",
+            "Revised suspension tuning",
+            "Sport exhaust system",
+            "20-inch M light alloy wheels",
+            "M Sport seats (optional on standard M5)"
+          ],
+          "name": "M5 Competition",
+          "priceNew": 100000,
+          "priceUsed": 58000
+        },
+        {
+          "features": [
+            "Standard M5 features",
+            "Soft-close doors",
+            "Heated rear seats",
+            "Massage function for front seats",
+            "Ventilated front seats",
+            "Ambient air package",
+            "Display Key"
+          ],
+          "name": "M5 (with Comfort Plus Pack)",
+          "priceNew": 93000,
+          "priceUsed": 50000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 45000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11,
+            "value": 40000,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 36000,
+            "year": "2028"
+          },
+          {
+            "percentage": 27,
+            "value": 33000,
+            "year": "2029"
+          },
+          {
+            "percentage": 33,
+            "value": 30000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 M5 in 2026 means you're picking it up after the steepest part of its depreciation curve. The initial owner took the biggest hit, and while performance cars will always depreciate, the rate slows down significantly after 5-7 years. You'll still lose some value, but it's a much more manageable amount compared to buying new or a much younger used model.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 46995,
+          "source": "AutoTrader",
+          "title": "2019 BMW M5 4.4 V8 BiTurbo Auto xDrive (s/s) 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 48500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 BMW M5 4.4 V8 Competition Auto xDrive (s/s) 4dr",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 51000,
+          "price": 44990,
+          "source": "Independent Dealer",
+          "title": "2019 BMW M5 4.4 V8 BiTurbo Auto xDrive (s/s) 4dr",
+          "url": "https://www.cargurus.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

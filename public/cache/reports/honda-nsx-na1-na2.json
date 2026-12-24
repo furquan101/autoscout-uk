@@ -1,0 +1,164 @@
+{
+  "carName": "Honda NSX",
+  "slug": "honda-nsx-na1-na2",
+  "generationContext": "1st Generation (NA1/NA2) (1990\u20132005)",
+  "generatedAt": "2026-03-25T16:36:04.947Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda NSX",
+      "year": 1997,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "290 hp",
+        "mpg": "20-22 mpg",
+        "reliabilityScore": "Excellent for a supercar of its era, but requires diligent maintenance.",
+        "safetyRating": "Not rated by modern standards; typical for a 90s sports car."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche 911 (993 generation)",
+          "Ferrari 348",
+          "Lotus Esprit V8"
+        ],
+        "bestValueYear": "1997",
+        "commonIssues": [
+          "ABS pump failure (expensive to repair)",
+          "Snap ring issue on early 5-speed manual gearboxes (often fixed by now, but check service history)",
+          "Timing belt service (critical and costly, ensure it's been done)",
+          "Rust in common areas like sills and wheel arches",
+          "Age-related electrical gremlins",
+          "Clutch wear (especially on manual cars driven hard)"
+        ],
+        "idealMileage": "40,000\u201370,000 miles",
+        "idealTrim": "NSX 3.2L Manual (NA2)",
+        "maxOwners": 5,
+        "modelReasoning": "The Honda NSX is a truly special car, often called the 'everyday supercar' for its surprising reliability and usability compared to its Italian rivals. It offers an incredible driving experience, a timeless design, and thanks to its Honda engineering, it's far less temperamental than many other supercars from its era. It's a solid choice not just for driving pleasure but also as a potential appreciating asset.",
+        "priceAnalysis": "Unlike most used cars, the Honda NSX, especially the 1st generation, has been appreciating steadily over the last decade. Prices vary significantly based on condition, mileage, service history, and specification (3.0L vs 3.2L, manual vs auto, fixed roof vs Targa). Expect to pay a premium for well-maintained, lower-mileage examples. This isn't a car that will depreciate; it's an investment.",
+        "runningCosts": "Running an NSX isn't cheap, but it's manageable for a supercar. Fuel costs will be high, likely around \u00a30.25-\u00a30.30 per mile given its 20-22 mpg and requiring premium unleaded. VED (road tax) for a 1997 model is \u00a3295 per year. Insurance will require a specialist classic car policy, which can be surprisingly reasonable if you have a good driving record, limited mileage, and secure garaging, but still expect a few hundred pounds annually. Maintenance is the biggest cost, with specialist parts and labour being expensive. Budget for significant service costs, especially for major items like timing belt changes.",
+        "targetPrice": 95000,
+        "trimReasoning": "The 1997 model year marked a significant upgrade for the NSX, introducing the larger 3.2-litre V6 engine and a much-desired 6-speed manual gearbox (replacing the earlier 5-speed). This combination provides a noticeable boost in performance and a more engaging driving experience, making it highly sought after by enthusiasts. It retains the classic pop-up headlight look that many prefer over the later facelifted models, offering a great balance of classic aesthetics and improved mechanics. This specific year and spec represent a sweet spot for performance, collectibility, and long-term value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.0L V6 engine",
+            "5-speed manual gearbox",
+            "Pop-up headlights",
+            "Leather interior",
+            "Climate control"
+          ],
+          "name": "NSX 3.0L (NA1)",
+          "priceNew": 60000,
+          "priceUsed": 80000
+        },
+        {
+          "features": [
+            "3.0L V6 engine",
+            "5-speed manual gearbox",
+            "Removable targa roof",
+            "Pop-up headlights",
+            "Leather interior",
+            "Climate control"
+          ],
+          "name": "NSX-T 3.0L (NA1)",
+          "priceNew": 65000,
+          "priceUsed": 90000
+        },
+        {
+          "features": [
+            "3.2L V6 engine",
+            "6-speed manual gearbox",
+            "Improved brakes",
+            "Pop-up headlights (pre-2002 facelift)",
+            "Leather interior",
+            "Climate control"
+          ],
+          "name": "NSX 3.2L Manual (NA2)",
+          "priceNew": 70000,
+          "priceUsed": 105000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": -1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 95000,
+            "year": "2026"
+          },
+          {
+            "percentage": 101.05,
+            "value": 96000,
+            "year": "2027"
+          },
+          {
+            "percentage": 102.11,
+            "value": 97000,
+            "year": "2028"
+          },
+          {
+            "percentage": 103.16,
+            "value": 98000,
+            "year": "2029"
+          },
+          {
+            "percentage": 104.21,
+            "value": 99000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Honda NSX 1st generation is a classic car that has already passed its depreciation curve and is now an appreciating asset. The 'sweet spot' for buying is less about avoiding depreciation and more about securing a well-maintained example before prices climb even higher. The 3.2L manual models, in particular, are highly sought after and show strong signs of continued value growth, making them a solid investment.",
+        "totalValueLostPercent": -4.21
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Surrey",
+          "mileage": 62000,
+          "price": 92500,
+          "source": "AutoTrader",
+          "title": "1997 Honda NSX 3.2 V6 Manual, Full Service History",
+          "url": "https://www.autotrader.co.uk/car-details/1997-honda-nsx-3-2-v6-manual"
+        },
+        {
+          "condition": "Used",
+          "location": "Hertfordshire",
+          "mileage": 48000,
+          "price": 105000,
+          "source": "Motors.co.uk Dealer",
+          "title": "1999 Honda NSX 3.2 V6 Coupe, Low Mileage, Recent Service",
+          "url": "https://www.motors.co.uk/car-details/1999-honda-nsx-3-2-v6-coupe"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 88000,
+          "source": "Independent Dealer",
+          "title": "1996 Honda NSX-T 3.0 V6 Manual, Targa Top",
+          "url": "https://www.cargurus.co.uk/car-details/1996-honda-nsx-t-3-0-v6-manual"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "carName": "Ford S-Max",
+  "slug": "ford-s-max",
+  "generatedAt": "2026-03-24T16:10:35.913Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford S-Max",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-190 hp",
+        "mpg": "45-50 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "SEAT Alhambra",
+          "Volkswagen Sharan",
+          "Citro\u00ebn Grand C4 SpaceTourer"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues, especially if mainly used for short journeys",
+          "Electrical gremlins (e.g., infotainment glitches, sensor faults)",
+          "Rear suspension bushes can wear, leading to knocking noises",
+          "Powershift automatic gearbox can be problematic if not regularly serviced",
+          "Rust on subframe or suspension components (more common on older models, but worth checking)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "ST-Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford S-Max is a fantastic choice if you need a practical 7-seater that doesn't feel like a boring van to drive. It's got a surprisingly sporty feel for an MPV, with sharp steering and good handling. The interior is really flexible, making it easy to carry people or loads, and it's comfortable on longer journeys. Plus, Ford parts are generally easy to find and not too expensive, which helps with running costs.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old model with typical mileage, a Ford S-Max ST-Line from 2020 should be around \u00a319,149. Prices have softened a bit recently, so you're getting good value. You might find slightly older or higher mileage models for less, or newer/lower mileage ones for a bit more, but this is a solid target.",
+        "runningCosts": "For a 2.0 EcoBlue Diesel S-Max, you're looking at fuel costs of around 15p per mile, assuming current diesel prices and 48 MPG. Road tax (VED) for a 2020 diesel will be around \u00a3180 per year. Insurance will vary a lot based on your personal circumstances, but expect to pay roughly \u00a3500-\u00a3800 annually. Servicing costs are generally reasonable for a Ford.",
+        "targetPrice": 19149,
+        "trimReasoning": "The ST-Line trim is definitely the sweet spot for the S-Max. It gives you a sportier look with unique body styling and bigger wheels, plus a slightly firmer (but still comfortable) suspension setup that enhances the driving experience. Inside, you often get partial leather seats, a larger touchscreen, and privacy glass, making it feel a bit more premium than the Zetec or Titanium, without a huge jump in price. It holds its value better too, thanks to the desirable looks and extra kit."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Front and rear parking sensors",
+            "DAB radio with Bluetooth",
+            "Dual-zone climate control",
+            "Quickclear heated windscreen"
+          ],
+          "name": "Zetec",
+          "priceNew": 30000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Satellite navigation",
+            "Automatic headlights and wipers",
+            "Cruise control",
+            "Keyless start",
+            "Power-folding door mirrors"
+          ],
+          "name": "Titanium",
+          "priceNew": 32500,
+          "priceUsed": 18000
+        },
+        {
+          "features": [
+            "18-inch or 19-inch ST-Line alloy wheels",
+            "Sport suspension",
+            "Unique ST-Line body styling kit",
+            "Partial leather sports seats",
+            "Privacy glass",
+            "Larger touchscreen infotainment system"
+          ],
+          "name": "ST-Line",
+          "priceNew": 35000,
+          "priceUsed": 19149
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1579.5,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 19149,
+            "year": "2026"
+          },
+          {
+            "percentage": 11,
+            "value": 17030,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 15327,
+            "year": "2028"
+          },
+          {
+            "percentage": 27,
+            "value": 13947,
+            "year": "2029"
+          },
+          {
+            "percentage": 33,
+            "value": 12831,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 5-6 year old S-Max like this means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart buy. You'll still see a steady drop, but it won't be as dramatic as buying new or nearly new.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45500,
+          "price": 18995,
+          "source": "AutoTrader",
+          "title": "2020 Ford S-Max 2.0 EcoBlue ST-Line 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2020/ford-s-max-st-line-auto-diesel-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 51200,
+          "price": 17950,
+          "source": "Motors.co.uk",
+          "title": "2020 Ford S-Max 2.0 EcoBlue Titanium 5dr",
+          "url": "https://www.motors.co.uk/car-details/2020/ford-s-max-titanium-diesel-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 59800,
+          "price": 16499,
+          "source": "Independent Dealer",
+          "title": "2019 Ford S-Max 2.0 EcoBlue Zetec 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2019/ford-s-max-zetec-diesel-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Mitsubishi Pajero",
+  "slug": "mitsubishi-pajero-gen2",
+  "generationContext": "2nd Generation (1991\u20131999)",
+  "generatedAt": "2026-03-25T17:23:53.879Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mitsubishi Pajero",
+      "year": 1997,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "125 HP (2.8 TD)",
+        "mpg": "20-25 MPG",
+        "reliabilityScore": "Good for its age, dependent on maintenance",
+        "safetyRating": "No Euro NCAP rating available for this generation"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Land Cruiser (J80/J90)",
+          "Nissan Patrol (Y60/Y61)",
+          "Land Rover Discovery 1"
+        ],
+        "bestValueYear": "1997",
+        "commonIssues": [
+          "Rust (chassis, sills, wheel arches are common spots)",
+          "Fuel pump issues (especially on the 2.8 TD engine)",
+          "Automatic gearbox problems (check for smooth shifts)",
+          "Suspension bushes wear (listen for knocks and creaks)",
+          "Electrical gremlins due to age (check all lights, windows, and dashboard functions)"
+        ],
+        "idealMileage": "100,000\u2013150,000 miles",
+        "idealTrim": "GLS",
+        "maxOwners": 4,
+        "modelReasoning": "The 2nd generation Mitsubishi Pajero (also known as the Shogun in the UK) is a fantastic choice if you're looking for a truly rugged, capable, and relatively simple 4x4. It's built like a tank, renowned for its off-road prowess thanks to its Super Select 4WD system, and surprisingly comfortable for its era. For its age, it offers incredible value as a workhorse, greenlaner, or even a classic daily driver if you find a well-preserved example. The 1997 model year is a sweet spot, having benefited from earlier production refinements while still being firmly in the robust 2nd generation.",
+        "priceAnalysis": "Prices for these older Pajeros vary wildly based on condition, mileage, and crucially, rust. A good, solid example with minimal rust and a well-documented service history will command a premium, but you can find projects for much less. The market for these is more about enthusiast demand and condition than typical depreciation curves for newer vehicles.",
+        "runningCosts": "For a 2.8 TD Diesel: Fuel costs around 20-25 MPG, so at current UK diesel prices (~\u00a31.50/litre), expect around 27-34 pence per mile. VED (road tax) for cars registered before March 2001 is based on engine size, typically around \u00a3325-\u00a3360 per year for a 2.8L. Insurance will depend heavily on your age, location, and no-claims bonus, but expect it to be higher than a modern car due to age and parts availability. Maintenance can be a significant cost if you don't do some work yourself, especially for rust repair and sourcing specific older parts.",
+        "targetPrice": 4500,
+        "trimReasoning": "The GLS trim offers a great balance of comfort and capability. It typically comes with features like electric windows, air conditioning (if still working!), and a more comfortable interior than the basic GLX, without the added complexity or rarity of the top-tier Exceed models. It's generally the most common and well-rounded choice for a used Pajero, providing good value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual windows",
+            "Basic cloth seats",
+            "Steel wheels",
+            "Manual locking hubs (on some early models)"
+          ],
+          "name": "GLX",
+          "priceNew": 20000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Electric windows",
+            "Air conditioning (optional/standard depending on year)",
+            "Alloy wheels",
+            "Better quality cloth interior",
+            "Central locking"
+          ],
+          "name": "GLS",
+          "priceNew": 23000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Leather seats",
+            "Electric sunroof",
+            "Cruise control",
+            "Heated seats",
+            "Premium sound system"
+          ],
+          "name": "Exceed",
+          "priceNew": 26000,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 2,
+            "value": 4600,
+            "year": "2027"
+          },
+          {
+            "percentage": 4,
+            "value": 4700,
+            "year": "2028"
+          },
+          {
+            "percentage": 6,
+            "value": 4800,
+            "year": "2029"
+          },
+          {
+            "percentage": 8,
+            "value": 4900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, traditional depreciation curves don't really apply. Its value is almost entirely dictated by its condition, service history, and how well it's been maintained, especially regarding rust. A well-preserved example with a solid chassis and good mechanicals might even see a slight increase in value over time as a sought-after classic 4x4, rather than depreciating.",
+        "totalValueLostPercent": -5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 130000,
+          "price": 4800,
+          "source": "Independent Dealer",
+          "title": "1997 Mitsubishi Pajero 2.8 TD GLS - Solid Example",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Glasgow",
+          "mileage": 155000,
+          "price": 3200,
+          "source": "Private Seller",
+          "title": "1996 Mitsubishi Shogun 2.5 TD GLX - Project/Workhorse",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 5500,
+          "source": "Motors.co.uk Dealer",
+          "title": "1998 Mitsubishi Pajero 2.8 TD Exceed - Low Miles for Age",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

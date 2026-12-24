@@ -1,0 +1,160 @@
+{
+  "carName": "Mercedes A-Class",
+  "slug": "mercedes-a-class-w169",
+  "generationContext": "W169 (2005\u20132012)",
+  "generatedAt": "2026-03-25T07:47:07.907Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes A-Class",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-116 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5 Stars (Euro NCAP 2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Audi A3",
+          "BMW 1 Series"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Rust (wheel arches, sills, tailgate)",
+          "Automatic gearbox (Autotronic CVT) issues",
+          "Suspension wear (bushes, springs)",
+          "Electrical gremlins (windows, central locking)",
+          "Corroding brake lines"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Elegance",
+        "maxOwners": 4,
+        "modelReasoning": "The Mercedes A-Class (W169 generation) is a practical and compact family car that still carries that premium badge appeal without the premium price tag on the used market. It's surprisingly spacious inside for its footprint, making it a good choice for city driving or small families. We've picked the 2010 model as the sweet spot because it benefits from the mid-cycle facelift and any early production kinks would have been ironed out, offering a more refined and potentially more reliable experience than the very first models.",
+        "priceAnalysis": "For a 2010 Mercedes A-Class Elegance with around 70,000-90,000 miles, you should be looking to pay in the region of \u00a34,500-\u00a35,500. While the anchor price for a *newer* A-Class is much higher, this W169 generation is a different beast entirely in terms of value. Prices have largely stabilised for cars of this age, so you're buying into a segment where depreciation will be minimal going forward, making it a very cost-effective entry into Mercedes ownership.",
+        "runningCosts": "Running a 2010 A-Class petrol will involve fuel costs of around 15-18 pence per mile, assuming current petrol prices and 40-45 mpg. Road tax (VED) for a 2010 petrol model will likely be in the \u00a3160-\u00a3200 per year bracket depending on CO2 emissions. Insurance will vary greatly by driver, but expect it to be moderate for a car of this age and engine size. Maintenance costs can be a bit higher than a Ford or Vauxhall due to it being a Mercedes, so factor in a bit extra for servicing and potential repairs.",
+        "targetPrice": 5000,
+        "trimReasoning": "The Elegance trim offers a great balance of comfort and features without pushing the price too high. You'll typically get things like alloy wheels, a more comfortable interior trim, and often better standard equipment than the basic Classic model. It feels a bit more 'Mercedes' without being overly complex or expensive to maintain like the top-tier Avantgarde might have been when new."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual air conditioning",
+            "CD player",
+            "Electric front windows"
+          ],
+          "name": "A160 Classic",
+          "priceNew": 15000,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Automatic climate control",
+            "Leather steering wheel",
+            "Front fog lights",
+            "Electric rear windows"
+          ],
+          "name": "A180 Elegance",
+          "priceNew": 17500,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Larger alloy wheels",
+            "Part-leather upholstery",
+            "Chrome exterior trim",
+            "Rain-sensing wipers"
+          ],
+          "name": "A200 Avantgarde",
+          "priceNew": 20000,
+          "priceUsed": 6200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5000,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 4700,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 4400,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 4100,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 3800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2010 A-Class now means you're getting a car that has already taken its biggest depreciation hit. The value curve for cars of this age tends to flatten out significantly. You'll lose relatively little in absolute terms over the next few years, making it a financially sensible purchase if you plan to keep it for a while.",
+        "totalValueLostPercent": 70
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 4995,
+          "source": "AutoTrader",
+          "title": "2010 Mercedes-Benz A-Class A180 Elegance 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 89000,
+          "price": 4250,
+          "source": "Motors.co.uk Dealer",
+          "title": "Mercedes A-Class 1.7 A180 Elegance CVT 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 65000,
+          "price": 5499,
+          "source": "Independent Dealer",
+          "title": "2010 Mercedes A180 Elegance Petrol Manual, Low Miles",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

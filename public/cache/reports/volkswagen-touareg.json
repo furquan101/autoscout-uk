@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Touareg",
+  "slug": "volkswagen-touareg",
+  "generatedAt": "2026-03-24T15:49:23.293Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Touareg",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "286 bhp",
+        "mpg": "34-38 mpg combined",
+        "reliabilityScore": "Good, but complex systems can lead to costly repairs",
+        "safetyRating": "5-star Euro NCAP (2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X5",
+          "Audi Q7",
+          "Volvo XC90"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Air suspension faults (if fitted)",
+          "Electrical glitches (infotainment, sensors)",
+          "DPF (Diesel Particulate Filter) issues on lower mileage/city driven cars",
+          "AdBlue system faults"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "R-Line Tech",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Touareg is a fantastic choice if you're looking for a large, comfortable, and premium SUV without the badge snobbery (or higher price tag) of some rivals. It shares a platform with the Bentley Bentayga, Audi Q7, and Porsche Cayenne, so you're getting serious engineering under the skin. It's brilliant for long journeys, has a huge boot, and is surprisingly capable off-road if you ever need it. The 3.0 TDI diesel engine is a strong, smooth workhorse, perfect for towing or cruising.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Touareg R-Line 3.0 TDI with 30-50k miles typically sells for around \u00a331,499. Prices have softened slightly from their pandemic peaks, making now a decent time to buy. Expect to pay a bit more for lower mileage or higher-spec trims like the Black Edition, and a bit less for earlier models or higher mileage.",
+        "runningCosts": "Running a Touareg isn't cheap, but it's competitive for a large premium SUV. Fuel will be your biggest cost: at around 20p per mile for diesel (based on 35 mpg and \u00a31.60/litre), a typical 10,000 miles a year will set you back about \u00a32,000. Road tax for a 2021 model will be \u00a3190 per year from April 2026 onwards, as the premium car surcharge will have expired. Insurance can vary wildly, but budget \u00a3700-\u00a31,200+ annually depending on your postcode and driving history. Servicing costs are in line with other premium brands, with minor services around \u00a3300-\u00a3400 and major ones \u00a3500-\u00a3700. Tyres are also a significant expense due to their size.",
+        "targetPrice": 31499,
+        "trimReasoning": "The R-Line Tech trim offers the best balance of sporty looks, desirable features, and value for money. It comes with a more aggressive body kit, larger alloys, and often includes desirable tech like the 'Innovision Cockpit' (digital dash and large central screen) and advanced driver assistance systems as standard or common options. It feels genuinely premium inside and out, without pushing the price too high like some of the very top-end trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Discover Premium Navigation",
+            "Adaptive Cruise Control",
+            "LED headlights",
+            "19-inch alloy wheels"
+          ],
+          "name": "SEL",
+          "priceNew": 52000,
+          "priceUsed": 26500
+        },
+        {
+          "features": [
+            "R-Line body styling kit",
+            "20-inch 'Braga' alloy wheels",
+            "R-Line specific interior trim",
+            "Dynamic LED indicators",
+            "Heated front seats"
+          ],
+          "name": "R-Line",
+          "priceNew": 57000,
+          "priceUsed": 29500
+        },
+        {
+          "features": [
+            "Innovision Cockpit (digital dash and 15-inch infotainment)",
+            "21-inch 'Suzuka' alloy wheels",
+            "Panoramic sunroof",
+            "Black exterior styling pack",
+            "Advanced driver assistance systems"
+          ],
+          "name": "R-Line Tech",
+          "priceNew": 62000,
+          "priceUsed": 32000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1850,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 31499,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 29000,
+            "year": "2027"
+          },
+          {
+            "percentage": 86,
+            "value": 27000,
+            "year": "2028"
+          },
+          {
+            "percentage": 81,
+            "value": 25400,
+            "year": "2029"
+          },
+          {
+            "percentage": 77,
+            "value": 24100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Touareg at 3-4 years old is a smart move for depreciation. The steepest drop in value has already occurred, meaning you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out considerably, so you'll lose less money each year compared to buying new.",
+        "totalValueLostPercent": 23.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 31995,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen Touareg 3.0 V6 TDI 286 R-Line Tech 5dr Tiptronic",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 29990,
+          "source": "Motors.co.uk",
+          "title": "2021 Volkswagen Touareg 3.0 V6 TDI 286 SEL 5dr Tiptronic",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 52000,
+          "price": 28750,
+          "source": "AutoTrader",
+          "title": "2020 Volkswagen Touareg 3.0 V6 TDI 286 R-Line 5dr Tiptronic",
+          "url": "https://www.autotrader.co.uk/car-search?make=volkswagen&model=touareg&year-from=2021"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

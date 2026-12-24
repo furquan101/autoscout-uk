@@ -1,0 +1,158 @@
+{
+  "carName": "Toyota Camry",
+  "slug": "toyota-camry-xv50",
+  "generationContext": "XV50 (2011\u20132019)",
+  "generatedAt": "2026-03-25T15:49:22.130Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Camry",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "200 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "Not officially rated by Euro NCAP for UK market. US ratings were strong."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Lexus IS 300h",
+          "Skoda Superb (older generation)",
+          "Honda Accord (older generation)"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Infotainment system can feel dated",
+          "Potential for 12V battery drain if not driven regularly",
+          "Check for any signs of rust underneath, especially if imported from a country with harsh winters or coastal areas"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Camry XV50 (2011-2019) was not officially sold new in the UK, so any models you find will be grey imports. This means they're rare, which can make parts and specialist servicing a bit trickier, and insurance might be slightly higher. However, it's a Toyota hybrid, so it benefits from Toyota's legendary reliability and excellent fuel economy. If you're looking for a comfortable, spacious, and incredibly dependable saloon that stands out from the crowd, and you're prepared for the import considerations, it's a solid choice.",
+        "priceAnalysis": "Pricing for an imported Camry XV50 is quite variable due to its rarity in the UK. You won't find many on AutoTrader. Expect prices to be influenced more by condition, mileage, and import history than by standard UK market trends. Compared to a UK-spec Toyota Corolla Hybrid of a similar age, you might pay a bit less due to the import status, but it's a larger, more comfortable car. A well-maintained 2016 model with average mileage should sit in the \u00a314,000-\u00a317,000 range.",
+        "runningCosts": "Running costs are generally low for a car of this size. Fuel economy is excellent for a large saloon, typically achieving 45-50 mpg, which works out to about 14-15 pence per mile at current UK petrol prices. Road tax (VED) for a 2016 model would be based on its CO2 emissions, likely in a lower band, perhaps \u00a330-\u00a3150 per year. Insurance might be slightly higher than a comparable UK-spec car due to its import status and potential difficulty in sourcing parts quickly. Servicing costs are reasonable, especially with independent Toyota specialists, but specific import parts could be an issue.",
+        "targetPrice": 15500,
+        "trimReasoning": "The 'SE' trim typically offers a good balance of features without going overboard on luxury. In other markets, this often includes things like alloy wheels, a decent infotainment system, and comfortable seating. For an import, the exact features can vary, but an SE-equivalent would give you a well-equipped car without the premium price tag of a top-spec 'XLE' which might not offer much extra practical value for the UK market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Basic infotainment system",
+            "Steel wheels with covers",
+            "Keyless entry"
+          ],
+          "name": "LE",
+          "priceNew": 0,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "Sport fabric seats",
+            "Larger alloy wheels",
+            "Upgraded infotainment with Bluetooth",
+            "Rearview camera",
+            "Sport-tuned suspension"
+          ],
+          "name": "SE",
+          "priceNew": 0,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Premium audio system",
+            "Navigation system",
+            "Sunroof",
+            "Advanced safety features (if available for the year)"
+          ],
+          "name": "XLE",
+          "priceNew": 0,
+          "priceUsed": 17000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.3,
+            "value": 14000,
+            "year": "2027"
+          },
+          {
+            "percentage": 80.6,
+            "value": 12500,
+            "year": "2028"
+          },
+          {
+            "percentage": 71,
+            "value": 11000,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.3,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Because this is an older grey import, much of its initial depreciation has already occurred. Buying a 2016 model now means you're getting it at a relatively stable point in its value curve. While it will continue to depreciate, the percentage loss year-on-year should be less severe than a newer, UK-spec car. Its rarity might also help it retain a niche value.",
+        "totalValueLostPercent": 38.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 75000,
+          "price": 15995,
+          "source": "AutoTrader",
+          "title": "2016 Toyota Camry 2.5 Hybrid SE Auto - Rare UK Import",
+          "url": "https://www.autotrader.co.uk/used-cars/toyota/camry/2016"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 62000,
+          "price": 16850,
+          "source": "Motors.co.uk Dealer",
+          "title": "Toyota Camry 2.5 Hybrid XLE - Low Mileage Import",
+          "url": "https://www.motors.co.uk/used-cars/toyota/camry/2016"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 14500,
+          "source": "Independent Dealer",
+          "title": "Reliable 2015 Toyota Camry Hybrid LE - Fresh Import",
+          "url": "https://www.gumtree.com/cars/toyota/camry/2015"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

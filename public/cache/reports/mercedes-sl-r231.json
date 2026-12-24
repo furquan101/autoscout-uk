@@ -1,0 +1,163 @@
+{
+  "carName": "Mercedes SL",
+  "slug": "mercedes-sl-r231",
+  "generationContext": "R231 (2012\u20132020)",
+  "generatedAt": "2026-03-25T14:48:43.943Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes SL",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "367 hp",
+        "mpg": "28-32 mpg (real-world)",
+        "reliabilityScore": "Good (for a complex luxury car)",
+        "safetyRating": "Untested by Euro NCAP, but built to high Mercedes-Benz safety standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche 911 (991 generation) Convertible",
+          "BMW 6 Series Convertible",
+          "Jaguar F-Type Convertible"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Active Body Control (ABC) suspension issues (expensive to fix if fitted)",
+          "Retractable hardtop mechanism glitches or leaks",
+          "Electrical gremlins (test all features)",
+          "Uneven tyre wear, especially rear",
+          "Brake wear on powerful models (costly replacements)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SL400",
+        "maxOwners": 3,
+        "modelReasoning": "The Mercedes SL R231 generation (2012-2020) offers a fantastic blend of luxury, comfort, and performance, making it a superb grand tourer. It's a proper two-seater roadster that feels special every time you get in. The facelifted models from 2016 onwards are particularly appealing, benefiting from updated styling, improved infotainment, and the excellent 9G-Tronic gearbox. It's a solid choice if you want a sophisticated convertible that can cover long distances effortlessly.",
+        "priceAnalysis": "The R231 has already taken its biggest depreciation hit, especially the earlier models. Buying a 2017 SL400 now means you're getting a lot of car for your money compared to its original price. Prices are relatively stable for well-maintained examples, so you shouldn't see a massive drop in value over the next few years, assuming you keep it in good condition and don't rack up huge mileage.",
+        "runningCosts": "Running costs for an SL400 will be on the higher side, as expected for a luxury performance car. Fuel consumption will be around 28-32 mpg in mixed driving, translating to roughly 22-23 pence per mile with current petrol prices. Road tax (VED) for a 2017 model will be \u00a3520 per year due to its original list price being over \u00a340,000. Insurance will also be significant, likely \u00a3800-\u00a31500+ annually depending on your age, location, and no-claims bonus. Servicing at a Mercedes specialist will be cheaper than a main dealer but still substantial, and expect higher costs for consumables like tyres and brakes.",
+        "targetPrice": 36000,
+        "trimReasoning": "The SL400, introduced with the facelift, is arguably the sweet spot in the R231 range. Its 3.0-litre twin-turbo V6 engine offers a fantastic balance of power (367hp) and efficiency, feeling almost as quick as the V8 SL500 in real-world driving but with better fuel economy and often lower insurance. Paired with the smooth 9G-Tronic automatic gearbox, it's a refined and potent package without the higher running costs or complexity of the AMG models or the older SL350's less powerful engine."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.5L V6 (306hp)",
+            "7G-Tronic automatic gearbox",
+            "Leather interior",
+            "COMAND infotainment system",
+            "Heated seats",
+            "Bi-xenon headlights"
+          ],
+          "name": "SL350 (Pre-facelift)",
+          "priceNew": 70000,
+          "priceUsed": 24000
+        },
+        {
+          "features": [
+            "3.0L V6 twin-turbo (367hp)",
+            "9G-Tronic automatic gearbox",
+            "Updated LED headlights",
+            "Larger infotainment screen",
+            "Apple CarPlay/Android Auto (on later models)",
+            "Airscarf neck-level heating"
+          ],
+          "name": "SL400 (Post-facelift)",
+          "priceNew": 75000,
+          "priceUsed": 36000
+        },
+        {
+          "features": [
+            "4.7L V8 twin-turbo (455hp)",
+            "9G-Tronic automatic gearbox",
+            "More standard luxury features",
+            "Larger alloy wheels",
+            "Often includes Active Body Control (ABC) suspension"
+          ],
+          "name": "SL500 (Post-facelift)",
+          "priceNew": 85000,
+          "priceUsed": 42000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 36000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.3,
+            "value": 32500,
+            "year": "2027"
+          },
+          {
+            "percentage": 81.9,
+            "value": 29500,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 27000,
+            "year": "2029"
+          },
+          {
+            "percentage": 69.4,
+            "value": 25000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The R231 SL has already experienced its steepest depreciation curve, particularly the earlier models. Buying a 2017 model now means you're acquiring it at a point where its value is stabilising. While it will continue to depreciate, the rate will be much slower than when it was new, making it a relatively sensible purchase for a luxury convertible in terms of future value retention.",
+        "totalValueLostPercent": 30.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 35995,
+          "source": "AutoTrader",
+          "title": "2017 Mercedes-Benz SL400 AMG Line 3.0 V6 9G-Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 41500,
+          "source": "Motors.co.uk",
+          "title": "2016 Mercedes-Benz SL500 AMG Line 4.7 V8 9G-Tronic",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 38500,
+          "source": "Independent Dealer",
+          "title": "2018 Mercedes-Benz SL400 Grand Edition 3.0 V6 Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

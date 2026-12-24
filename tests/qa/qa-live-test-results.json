@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-01-19T08:44:47.617Z",
+  "baseUrl": "http://localhost:5173",
+  "results": {
+    "desktop": {
+      "passed": 10,
+      "failed": 0,
+      "warnings": 3,
+      "tests": [
+        {
+          "name": "Homepage - Page Load",
+          "status": "passed",
+          "details": "HTTP 200"
+        },
+        {
+          "name": "Homepage - Branding",
+          "status": "passed"
+        },
+        {
+          "name": "Homepage - Images Present",
+          "status": "warning",
+          "details": "No static image tags in HTML"
+        },
+        {
+          "name": "Toyota Yaris Page - Page Load",
+          "status": "passed",
+          "details": "HTTP 200"
+        },
+        {
+          "name": "Toyota Yaris Page - Branding",
+          "status": "passed"
+        },
+        {
+          "name": "Toyota Yaris Page - Images Present",
+          "status": "warning",
+          "details": "No static image tags in HTML"
+        },
+        {
+          "name": "BMW 3 Series Page - Page Load",
+          "status": "passed",
+          "details": "HTTP 200"
+        },
+        {
+          "name": "BMW 3 Series Page - Branding",
+          "status": "passed"
+        },
+        {
+          "name": "BMW 3 Series Page - Images Present",
+          "status": "warning",
+          "details": "No static image tags in HTML"
+        }
+      ]
+    },
+    "mobile": {
+      "passed": 4,
+      "failed": 0,
+      "warnings": 2,
+      "tests": [
+        {
+          "name": "Homepage - Page Load",
+          "status": "passed",
+          "details": "HTTP 200"
+        },
+        {
+          "name": "Homepage - Branding",
+          "status": "passed"
+        },
+        {
+          "name": "Homepage - Images Present",
+          "status": "warning",
+          "details": "No static image tags in HTML"
+        },
+        {
+          "name": "Toyota Yaris Page - Page Load",
+          "status": "passed",
+          "details": "HTTP 200"
+        },
+        {
+          "name": "Toyota Yaris Page - Branding",
+          "status": "passed"
+        },
+        {
+          "name": "Toyota Yaris Page - Images Present",
+          "status": "warning",
+          "details": "No static image tags in HTML"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "totalTests": 19,
+    "totalPassed": 14,
+    "totalFailed": 0,
+    "totalWarnings": 5,
+    "desktopPassRate": 76.9,
+    "mobilePassRate": 66.7,
+    "avgPassRate": 71.8
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Infiniti Q30",
+  "slug": "infiniti-q30",
+  "generatedAt": "2026-03-24T17:54:48.413Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Infiniti Q30",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "168hp",
+        "mpg": "50-55 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz A-Class",
+          "Audi A3 Sportback",
+          "BMW 1 Series"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Infotainment system can feel a bit dated compared to newer cars",
+          "Some owners report minor electrical gremlins, similar to its Mercedes A-Class platform sibling",
+          "Diesel Particulate Filter (DPF) issues if mainly used for short, urban journeys",
+          "Brake wear can be higher due to the car's weight"
+        ],
+        "idealMileage": "40,000\u201370,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 3,
+        "modelReasoning": "The Infiniti Q30 is a bit of a hidden gem! It's essentially a stylish, more distinctive take on the Mercedes-Benz A-Class, as it shares its platform and many components. This means you get Mercedes engineering and comfort, but often at a more attractive price point on the used market. It's comfortable, handles well, and has a premium feel inside. Since it's been discontinued, it offers great value now that the initial steep depreciation has passed.",
+        "priceAnalysis": "For a 2018 model, you should be looking to pay around \u00a310,500 for a well-maintained 'Premium' trim with average mileage. Prices for the Q30 have stabilised significantly since its discontinuation, making it a smart buy now. You'll find a range from about \u00a38,000 for older, higher mileage SE models up to \u00a313,000 for a top-spec 'Sport' from 2019.",
+        "runningCosts": "For the 2.2d diesel engine, you can expect fuel costs of around 14p per mile based on current diesel prices and its typical 50-55 mpg. Road tax (VED) for a 2018 diesel model will be around \u00a3180 per year. Insurance costs are generally moderate, but as always, this can vary significantly based on your personal circumstances.",
+        "targetPrice": 10500,
+        "trimReasoning": "The 'Premium' trim hits the sweet spot for the Q30. It adds desirable features like 18-inch alloy wheels, dual-zone climate control, heated front seats, and rear parking sensors, which really enhance the comfort and convenience without pushing the price up too much like the 'Sport Tech' models. It feels genuinely premium without being overly flashy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED daytime running lights",
+            "Cruise control",
+            "DAB radio",
+            "Bluetooth connectivity"
+          ],
+          "name": "SE",
+          "priceNew": 20500,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "Heated front seats",
+            "Automatic lights and wipers"
+          ],
+          "name": "Premium",
+          "priceNew": 23000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Sport suspension",
+            "Unique front and rear bumpers",
+            "Sports seats",
+            "Flat-bottom steering wheel"
+          ],
+          "name": "Sport",
+          "priceNew": 25000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 10500,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.5,
+            "value": 9500,
+            "year": "2027"
+          },
+          {
+            "percentage": 19,
+            "value": 8500,
+            "year": "2028"
+          },
+          {
+            "percentage": 28.5,
+            "value": 7500,
+            "year": "2029"
+          },
+          {
+            "percentage": 38.1,
+            "value": 6500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Q30 now means you're past the steepest part of its depreciation curve. As it's already an older, discontinued model, its value will drop at a much slower rate compared to a newer car, making it a good value proposition for long-term ownership. You're unlikely to lose a huge percentage of its value in the coming years.",
+        "totalValueLostPercent": 38.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 52000,
+          "price": 10495,
+          "source": "AutoTrader",
+          "title": "2018 Infiniti Q30 2.2d Premium Auto",
+          "url": "https://www.autotrader.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 41000,
+          "price": 12990,
+          "source": "Motors.co.uk",
+          "title": "2019 Infiniti Q30 2.2d Sport Auto",
+          "url": "https://www.motors.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 7999,
+          "source": "Independent Dealer",
+          "title": "2017 Infiniti Q30 1.5d SE Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/201701011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

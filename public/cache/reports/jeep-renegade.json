@@ -1,0 +1,159 @@
+{
+  "carName": "Jeep Renegade",
+  "slug": "jeep-renegade",
+  "generatedAt": "2026-03-24T21:55:01.970Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Renegade",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150hp",
+        "mpg": "38 mpg",
+        "reliabilityScore": "3/5",
+        "safetyRating": "5 stars (with Safety Pack)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "Renault Captur",
+          "Skoda Karoq"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Electrical glitches (infotainment, sensors)",
+          "Gearbox issues (especially with automatic models)",
+          "Oil consumption on some petrol engines",
+          "Suspension component wear"
+        ],
+        "idealMileage": "30,000\n\u201345,000 miles",
+        "idealTrim": "Limited",
+        "maxOwners": 2,
+        "modelReasoning": "The Jeep Renegade is a solid choice if you're looking for something a bit different in the compact SUV market. It stands out with its distinctive, rugged styling and offers a more commanding driving position. While it's not a hardcore off-roader, it handles light off-road duties better than most rivals in its class, especially in 4x4 versions. It's also quite practical for its size, with a decent boot and a surprisingly spacious cabin, making it a good option for small families or those who need a versatile urban explorer.",
+        "priceAnalysis": "Based on current UK market data for a 2021 model with around 30-50k miles, you should aim to pay around \u00a312,770 for a well-maintained Jeep Renegade. Prices can vary a bit depending on the specific trim and condition, but this figure represents a fair market value. It's a good time to buy as used car prices have softened recently, offering better value than a year or two ago.",
+        "runningCosts": "Running a petrol Jeep Renegade 1.3 T4 will cost you roughly: Fuel: Around 17p per mile (based on 38 mpg and current petrol prices). For 10,000 miles a year, that's about \u00a31,700. Road Tax (VED): \u00a3190 per year for a 2021 petrol model. Insurance: Expect to pay around \u00a3750 per year, though this can vary significantly based on your age, location, and driving history. Total estimated annual running costs (excluding servicing and unexpected repairs) would be in the region of \u00a32,640.",
+        "targetPrice": 12770,
+        "trimReasoning": "The Limited trim is definitely the sweet spot for the Renegade. It strikes a great balance between features, comfort, and value. You get a much-improved infotainment system with an 8.4-inch touchscreen and navigation, dual-zone climate control, rear parking sensors, and often nicer interior finishes. While the Longitude is a bit cheaper, the Limited's extra creature comforts make it a more enjoyable daily driver without pushing the price too high like the more off-road focused Trailhawk. It feels like a more premium car for a relatively small jump in price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Uconnect 5-inch touchscreen radio",
+            "DAB radio and Bluetooth",
+            "Manual air conditioning",
+            "Cruise control"
+          ],
+          "name": "Longitude",
+          "priceNew": 22000,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Uconnect 8.4-inch touchscreen with Sat Nav",
+            "Dual-zone automatic climate control",
+            "Rear parking sensors",
+            "Leather-wrapped steering wheel"
+          ],
+          "name": "Limited",
+          "priceNew": 25000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "Unique 17-inch off-road alloy wheels",
+            "Increased ride height and off-road suspension",
+            "Skid plates",
+            "Jeep Active Drive Low 4x4 system",
+            "Rock mode in Selec-Terrain system"
+          ],
+          "name": "Trailhawk",
+          "priceNew": 29000,
+          "priceUsed": 15000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1030,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12770,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.7,
+            "value": 11200,
+            "year": "2027"
+          },
+          {
+            "percentage": 79.1,
+            "value": 10100,
+            "year": "2028"
+          },
+          {
+            "percentage": 72.8,
+            "value": 9300,
+            "year": "2029"
+          },
+          {
+            "percentage": 67.7,
+            "value": 8650,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Jeep Renegade like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will lose value at a much slower rate over the next few years compared to buying new. This makes it a great value proposition for long-term ownership.",
+        "totalValueLostPercent": 32.3
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 35200,
+          "price": 12800,
+          "source": "AutoTrader",
+          "title": "2021 Jeep Renegade 1.3 T4 Limited",
+          "url": "https://www.autotrader.co.uk/car-details/2021/jeep-renegade-limited-1.3-t4"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 45800,
+          "price": 10500,
+          "source": "Motors.co.uk",
+          "title": "2020 Jeep Renegade 1.0 T3 Longitude",
+          "url": "https://www.motors.co.uk/car-details/2020/jeep-renegade-longitude-1.0-t3"
+        },
+        {
+          "condition": "Very Good",
+          "location": "London",
+          "mileage": 28100,
+          "price": 13500,
+          "source": "Independent Dealer",
+          "title": "2021 Jeep Renegade 1.3 T4 Limited Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/2021/jeep-renegade-limited-1.3-t4-low-mileage"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Volvo C40",
+  "slug": "volvo-c40",
+  "generatedAt": "2026-03-24T17:42:29.898Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo C40",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "231 hp (Single Motor)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Polestar 2",
+          "Kia EV6",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Software glitches (infotainment, app connectivity)",
+          "12V battery drain",
+          "Rapid tyre wear (due to weight and instant torque)",
+          "Charging issues (slow charging, not initiating)"
+        ],
+        "idealMileage": "20,000\n\u201340,000 miles",
+        "idealTrim": "Plus",
+        "maxOwners": 2,
+        "modelReasoning": "The Volvo C40 is a fantastic choice if you're looking for a stylish, safe, and premium electric SUV. It shares a lot with the XC40 Recharge but has that sleeker, coupe-SUV look. Volvos are known for their safety, and the C40 is no exception, packed with driver assistance tech. It's comfortable, quiet, and offers decent performance, especially in the Single Motor version which balances power with efficiency. The liquid-cooled 69kWh battery is well-managed, helping to maintain its health over time with an expected degradation of around 1.8% per year.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, and the C40 is no exception, offering great value compared to its new price. A 2022 C40 Recharge Single Motor Plus, which was around \u00a350,000 new, can now be found for around \u00a323,000-\u00a325,000. This aligns with the broader market trend where premium EVs have depreciated sharply, making them an attractive second-hand buy. While the average used EV price is lower, the C40's premium badge and features command a slightly higher price point.",
+        "runningCosts": "Running a Volvo C40 is generally cheap, especially if you can charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 8.3p per mile, which is roughly \u00a3829 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an amazing 3p per mile, costing only about \u00a3304 a year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax is free until April 2025, then it's \u00a3195 per year. Insurance can be a bit higher for premium EVs, so budget around \u00a3800-\u00a31200 annually, depending on your circumstances. Public rapid charging (70-85p/kWh) is much more expensive at 23.3\u201328.3p/mile, so try to stick to home charging.",
+        "targetPrice": 23500,
+        "trimReasoning": "The 'Plus' trim hits the sweet spot for value. It adds some really useful features over the 'Core' like Pixel LED headlights for better visibility, a 360-degree camera which is a godsend for parking, a premium Harman Kardon sound system, and a heated steering wheel for those cold UK mornings. Crucially, it often includes a heat pump, which significantly improves efficiency in colder weather, extending your real-world range. You get a lot more comfort and tech without jumping to the 'Ultimate' trim's higher price tag, which often includes features you might not strictly need."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19\" alloy wheels",
+            "LED headlights",
+            "Google Android Automotive infotainment",
+            "Heated front seats",
+            "Rear parking sensors"
+          ],
+          "name": "Core",
+          "priceNew": 47000,
+          "priceUsed": 21000
+        },
+        {
+          "features": [
+            "All Core features plus:",
+            "Pixel LED headlights",
+            "360-degree camera",
+            "Harman Kardon sound system",
+            "Heated steering wheel",
+            "Heat pump"
+          ],
+          "name": "Plus",
+          "priceNew": 50000,
+          "priceUsed": 23500
+        },
+        {
+          "features": [
+            "All Plus features plus:",
+            "Panoramic glass roof",
+            "Larger alloy wheels",
+            "Advanced driver assistance systems (Pilot Assist)",
+            "Leather-free upholstery"
+          ],
+          "name": "Ultimate",
+          "priceNew": 55000,
+          "priceUsed": 26000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1600,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 21150,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 19398,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 17693,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 16200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2022 model year is currently the sweet spot. It's 4 years old in 2026, meaning it's already taken the biggest hit in depreciation from its new price. You're getting a relatively modern EV with good tech and battery health, but at a significantly reduced cost. Buying now means you avoid the steepest part of the depreciation curve that new cars experience, and you'll still benefit from a few years of lower depreciation before it levels out further.",
+        "totalValueLostPercent": 31
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28500,
+          "price": 23995,
+          "source": "AutoTrader",
+          "title": "2022 Volvo C40 Recharge Single Motor Plus 69kWh Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022/volvo/c40/plus"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 22750,
+          "source": "Motors.co.uk",
+          "title": "2022 Volvo C40 Recharge Single Motor Core 69kWh Auto",
+          "url": "https://www.motors.co.uk/car-details/2022/volvo/c40/core"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 21000,
+          "price": 25490,
+          "source": "Independent Dealer",
+          "title": "2022 Volvo C40 Recharge Single Motor Ultimate 69kWh Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022/volvo/c40/ultimate"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

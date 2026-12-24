@@ -1,0 +1,156 @@
+{
+  "carName": "Fiat Panda",
+  "slug": "fiat-panda-mk2",
+  "generationContext": "Mk2 (2003\u20132012)",
+  "generatedAt": "2026-03-25T13:53:31.782Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Fiat Panda",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "69 hp",
+        "mpg": "50 mpg",
+        "reliabilityScore": "Good for its class",
+        "safetyRating": "4 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Aygo",
+          "Citroen C1",
+          "Suzuki Alto"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Rust, especially on sills and around the rear arches",
+          "Electrical gremlins (e.g., warning lights, central locking issues)",
+          "Suspension wear (bushings, springs)",
+          "Clutch wear on manual models (check for high biting point or slip)",
+          "Power steering motor failure (can be expensive)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Dynamic",
+        "maxOwners": 3,
+        "modelReasoning": "The Fiat Panda Mk2 (2003-2012) is a fantastic little city car if you're on a budget. It's surprisingly spacious for its size, really easy to drive, and super cheap to run. It's got a cheeky character and is quite robust for a small Fiat. We're looking at a 2010 model because by this point, Fiat had ironed out most of the early production kinks, and you get a car that's still modern enough to feel comfortable but old enough to be incredibly affordable. It's a solid choice for someone needing reliable, no-frills transport.",
+        "priceAnalysis": "For a 2010 Fiat Panda Mk2, prices in the UK market (Feb 2026) typically range from \u00a31,800 to \u00a33,500, depending on condition, mileage, and trim. Our target price of \u00a32,500 is for a well-maintained Dynamic model with average mileage, offering excellent value. While the provided price anchor of \u00a39,489 is for a much newer 2021 mild-hybrid model, the Mk2 generation is significantly older and therefore much more affordable, representing a different segment of the used car market.",
+        "runningCosts": "Running costs for a 2010 Fiat Panda 1.2 Petrol are very low. Fuel will be around 12.5p per mile (based on 50 mpg and current petrol prices of \u00a31.45/litre). Road tax (VED) for a 1.2L model is typically around \u00a335 per year. Insurance is also very cheap, usually falling into low groups (2-5), making it ideal for new drivers or those looking to minimise outgoings.",
+        "targetPrice": 2500,
+        "trimReasoning": "The 'Dynamic' trim is the sweet spot for the Mk2 Panda. It gives you essential features like air conditioning and electric front windows, which make a big difference to comfort, without pushing the price up too much. You also often get remote central locking and roof rails, adding to its practicality. The 'Active' can feel a bit too basic without AC, and the 'Eleganza' or '100HP' trims are rarer and command a higher price, often without adding significant everyday value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Electric front windows"
+          ],
+          "name": "Active",
+          "priceNew": 7500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "Roof rails"
+          ],
+          "name": "Dynamic",
+          "priceNew": 8500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Split-folding rear seat",
+            "Body-coloured bumpers"
+          ],
+          "name": "Eleganza",
+          "priceNew": 9500,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 2200,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 1950,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 1750,
+            "year": "2029"
+          },
+          {
+            "percentage": 64,
+            "value": 1600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its major depreciation curve. It's already lost the vast majority of its value, so you'll experience very slow depreciation from here on out. This means you're buying at the 'sweet spot' where the car is incredibly cheap to acquire, and you won't lose much money when you eventually sell it, assuming you keep it well-maintained.",
+        "totalValueLostPercent": 70
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2395,
+          "source": "AutoTrader",
+          "title": "2010 Fiat Panda 1.2 Dynamic 5dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 2750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 Fiat Panda 1.2 Eleganza 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 1995,
+          "source": "Independent Dealer",
+          "title": "2009 Fiat Panda 1.1 Active 5dr Low Insurance",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

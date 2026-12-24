@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Kadjar",
+  "slug": "renault-kadjar",
+  "generatedAt": "2026-03-24T17:20:08.372Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Kadjar",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "140-160 hp",
+        "mpg": "42-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Qashqai",
+          "Kia Sportage",
+          "Peugeot 3008"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Infotainment system glitches (R-Link 2)",
+          "Some reports of electrical gremlins (sensors, warning lights)",
+          "Wear and tear on suspension components (bushes, drop links)",
+          "Brake caliper issues (sticking)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Dynamique S Nav",
+        "maxOwners": 3,
+        "modelReasoning": "The Renault Kadjar is a solid choice if you're looking for a practical, comfortable, and well-equipped family SUV without breaking the bank. It shares its platform with the popular Nissan Qashqai, meaning it benefits from proven mechanicals, but often comes at a slightly lower price point. It's easy to drive, offers a decent amount of space for passengers and luggage, and the petrol engines are generally refined and economical enough for daily use.",
+        "priceAnalysis": "Based on current UK market trends for 3-4 year old mid-size SUVs, a 2019 Kadjar sits in a sweet spot for value. Prices have stabilised after the post-pandemic surge, making it an attractive used buy. You'll find good examples significantly cheaper than a comparable new car, and even a few thousand less than its Nissan Qashqai sibling, offering excellent bang for your buck.",
+        "runningCosts": "For a 1.3 TCe petrol model, you can expect fuel costs of around 18 pence per mile, assuming current petrol prices. Road tax (VED) for a 2019 petrol car is typically \u00a3180 per year. Insurance costs will vary, but budget around \u00a3500-\u00a3800 annually. Servicing is generally reasonable for a Renault, typically \u00a3200-\u00a3350 per year for a standard service.",
+        "targetPrice": 12500,
+        "trimReasoning": "The Dynamique S Nav trim is definitely the one to go for. It hits a fantastic balance between features and value. You get a lot of desirable kit as standard, like sat-nav, front and rear parking sensors, a reversing camera, dual-zone climate control, and a more advanced infotainment system, without paying the premium for the top-spec GT Line. It makes the car feel much more modern and comfortable for daily driving."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Cruise control",
+            "DAB radio",
+            "Manual air conditioning"
+          ],
+          "name": "Play (Expression+ equivalent)",
+          "priceNew": 21000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "R-Link 2 infotainment with sat-nav",
+            "Front and rear parking sensors",
+            "Reversing camera",
+            "Dual-zone climate control",
+            "Automatic lights and wipers"
+          ],
+          "name": "Dynamique S Nav",
+          "priceNew": 24500,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "Full LED headlights",
+            "Bose sound system",
+            "Leather upholstery",
+            "Heated front seats",
+            "Panoramic sunroof (optional)",
+            "Advanced safety features"
+          ],
+          "name": "GT Line",
+          "priceNew": 27000,
+          "priceUsed": 14000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1075,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 11250,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 10125,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 9112,
+            "year": "2029"
+          },
+          {
+            "percentage": 65.6,
+            "value": 8200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Kadjar now means you're past the steepest part of its depreciation curve. While it will continue to lose value, the rate slows down significantly. You're getting a well-equipped, relatively modern SUV for a fraction of its new price, and it should hold its value reasonably well for the next few years compared to buying a brand new car.",
+        "totalValueLostPercent": 34.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 12250,
+          "source": "AutoTrader",
+          "title": "2019 Renault Kadjar 1.3 TCe Dynamique S Nav 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 11995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Renault Kadjar 1.3 TCe Dynamique S Nav 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 13100,
+          "source": "Independent Dealer",
+          "title": "2019 Renault Kadjar 1.3 TCe GT Line 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

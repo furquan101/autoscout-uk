@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Golf",
+  "slug": "volkswagen-golf-mk7",
+  "generationContext": "Mk7 (2013\u20132019)",
+  "generatedAt": "2026-03-25T07:43:06.442Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Golf",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "123 bhp",
+        "mpg": "38-45 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Audi A3",
+          "Skoda Octavia"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "DSG gearbox mechatronics (if automatic)",
+          "Water pump failures",
+          "Infotainment system glitches",
+          "Rear brake caliper issues (sticking)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Match Edition",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Golf Mk7 is a fantastic all-rounder. It's known for its solid build quality, comfortable ride, and refined driving experience. It's practical for families, efficient for commutes, and holds its value reasonably well. It feels more premium than many rivals without the premium price tag of an Audi or BMW.",
+        "priceAnalysis": "For a 2017 Mk7 Golf, especially the popular Match Edition with around 40,000-60,000 miles, you should be looking to pay in the region of \u00a39,500 to \u00a311,500. This is significantly less than a newer Mk8, offering excellent value for money as it's already taken its biggest depreciation hit.",
+        "runningCosts": "Expect around 16-17 pence per mile for fuel, based on current petrol prices and a realistic 40 mpg. Road tax (VED) for a 2017 petrol car is \u00a3180 per year. Insurance is typically moderate, depending on your age and location, expect \u00a3400-\u00a3800 annually. Overall, expect total running costs (fuel, tax, insurance, basic maintenance) to be around \u00a31,500-\u00a32,000 per year, excluding major repairs.",
+        "targetPrice": 10500,
+        "trimReasoning": "The Match Edition is often considered the sweet spot for the Mk7 Golf. It adds desirable features like satellite navigation, front and rear parking sensors, adaptive cruise control, and automatic lights/wipers over the SE trim, making it much more comfortable and convenient for daily driving without a huge jump in price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Electric windows",
+            "15-inch steel wheels"
+          ],
+          "name": "S",
+          "priceNew": 18000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "Adaptive Cruise Control",
+            "Front Assist",
+            "Automatic headlights",
+            "Rain-sensing wipers",
+            "16-inch alloy wheels",
+            "Car-Net App Connect"
+          ],
+          "name": "SE",
+          "priceNew": 20000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "Power-folding door mirrors",
+            "16-inch 'Lyon' alloy wheels",
+            "Winter pack (heated seats)"
+          ],
+          "name": "Match Edition",
+          "priceNew": 21500,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.3,
+            "value": 9800,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.7,
+            "value": 9100,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 8400,
+            "year": "2029"
+          },
+          {
+            "percentage": 73.3,
+            "value": 7700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2017 model year represents a great sweet spot for the Mk7 Golf. It benefits from the mid-cycle facelift, which brought updated infotainment, slightly revised styling, and some engine refinements, addressing any minor niggles from earlier models. By 2026, a 2017 model has already taken its biggest depreciation hit, meaning you're buying it at a much more stable point in its value curve, offering good value for money and slower future depreciation.",
+        "totalValueLostPercent": 27
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 10750,
+          "source": "AutoTrader",
+          "title": "2017 Volkswagen Golf 1.4 TSI Match Edition 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 10995,
+          "source": "Motors.co.uk Dealer",
+          "title": "VW Golf 1.4 TSI Match Edition Hatchback 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 9990,
+          "source": "Independent Dealer",
+          "title": "2017 Volkswagen Golf 1.4 TSI Match Edition",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

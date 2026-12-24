@@ -1,0 +1,159 @@
+{
+  "carName": "Seat Cordoba",
+  "slug": "seat-cordoba",
+  "generatedAt": "2026-03-24T18:36:14.380Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Cordoba",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-100 bhp (1.4L-1.6L)",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average for its age, based on VW Group components",
+        "safetyRating": "4 stars (Euro NCAP 2002 for Ibiza, on which Cordoba is based)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Fabia (2007-2009)",
+          "VW Polo (2007-2009)",
+          "Ford Fiesta (2007-2009)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Window regulators can fail",
+          "Central locking can be temperamental",
+          "Coil packs on petrol engines (can cause misfires)",
+          "Suspension bushes and components wear out with age",
+          "Potential for rust on older examples, especially around wheel arches and sills",
+          "Power steering pump issues (less common, but worth checking)"
+        ],
+        "idealMileage": "90,000\u2013110,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Seat Cordoba from this era is a no-frills, budget-friendly car that shares its underpinnings with the reliable VW Polo and Skoda Fabia. It's a practical choice if you need cheap transport and aren't bothered about modern features. It's simple to maintain and parts are generally affordable, making it a good option for someone on a tight budget looking for a runaround.",
+        "priceAnalysis": "The Cordoba has long since passed its main depreciation phase, meaning you're buying it at the very bottom of its value curve. Prices are very low, typically under \u00a31,500 for a decent runner. This makes it an incredibly affordable entry into car ownership, though you should always factor in potential maintenance costs for a car of this age.",
+        "runningCosts": "For a 1.4L petrol engine, expect fuel costs around 16 pence per mile. Road tax (VED) for a 2007 model will likely be in the region of \u00a3180-\u00a3220 per year, depending on the exact CO2 emissions. Insurance groups are low, so premiums should be relatively cheap, likely \u00a3300-\u00a3600 annually for a typical driver. Budget extra for general maintenance and repairs, as older cars will inevitably need more attention.",
+        "targetPrice": 1200,
+        "trimReasoning": "The 'Sport' trim offers a slightly more appealing package than the basic 'S' or 'SX' models, often including alloy wheels, front fog lights, and a slightly sportier interior. While it won't transform the car into a performance machine, these small upgrades make it a more pleasant place to be without significantly increasing the purchase price or running costs. It's the best balance of features for the money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver and passenger airbags",
+            "CD player",
+            "Electric front windows"
+          ],
+          "name": "S",
+          "priceNew": 9500,
+          "priceUsed": 800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Remote central locking",
+            "Electric mirrors",
+            "Alloy wheels (optional)"
+          ],
+          "name": "SX",
+          "priceNew": 10500,
+          "priceUsed": 1100
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Front fog lights",
+            "Sport suspension",
+            "15-inch alloy wheels",
+            "CD player with MP3 compatibility"
+          ],
+          "name": "Sport",
+          "priceNew": 11500,
+          "priceUsed": 1400
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 16.7,
+            "value": 1000,
+            "year": "2027"
+          },
+          {
+            "percentage": 15,
+            "value": 850,
+            "year": "2028"
+          },
+          {
+            "percentage": 17.6,
+            "value": 700,
+            "year": "2029"
+          },
+          {
+            "percentage": 21.4,
+            "value": 550,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Seat Cordoba is well past its main depreciation curve. You're buying it at or near its absolute lowest value, meaning future monetary losses will be minimal in real terms, though the percentage loss on its remaining value might still seem high. It's a 'bottomed out' car, making it a very cheap purchase.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 995,
+          "source": "AutoTrader",
+          "title": "2007 SEAT CORDOBA 1.4 S 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 1250,
+          "source": "Motors.co.uk",
+          "title": "2007 SEAT CORDOBA 1.4 SX 16V 5dr",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 112000,
+          "price": 850,
+          "source": "Independent Dealer",
+          "title": "2007 SEAT CORDOBA 1.2 S 12V 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

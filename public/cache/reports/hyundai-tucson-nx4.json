@@ -1,0 +1,161 @@
+{
+  "carName": "Hyundai Tucson",
+  "slug": "hyundai-tucson-nx4",
+  "generationContext": "NX4 (Gen 4) (2020\u2013present)",
+  "generatedAt": "2026-03-25T12:25:31.538Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai Tucson",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "150-180 hp",
+        "mpg": "28-35 mpg",
+        "reliabilityScore": "4/5 stars",
+        "safetyRating": "5 stars (Euro NCAP 2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Sportage",
+          "Nissan Qashqai",
+          "Skoda Karoq"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Check for any infotainment system glitches, as early software versions sometimes had minor bugs (often fixed with updates).",
+          "Listen for any unusual rattles or squeaks from the interior, though generally build quality is good.",
+          "As with any used car, ensure a full service history is present and check for even tyre wear and brake condition."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The 2021 Hyundai Tucson (NX4 generation) is a fantastic choice if you're looking for a stylish, practical, and well-equipped family SUV. It really stands out with its bold design, spacious and comfortable interior, and a good array of technology. Buying a 2021 model means you're getting a car that's still very modern but has already taken the biggest hit on depreciation, making it a much smarter financial move than buying new. It's a reliable option that offers a comfortable ride and plenty of space for passengers and luggage.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Hyundai Tucson Premium 1.6 T-GDi with around 30,000-50,000 miles should cost you in the region of \u00a315,000-\u00a316,500. Prices can vary a bit depending on the exact mileage, overall condition, and any optional extras fitted, but this range gives you a good target.",
+        "runningCosts": "For a 1.6 T-GDi Mild Hybrid, you can expect around 30-35 mpg in mixed driving. With petrol currently at about \u00a31.45 per litre, that works out to roughly 19-22 pence per mile for fuel. Road tax (VED) for a 2021 petrol/mild hybrid model is typically \u00a3180 per year. Insurance costs will vary greatly depending on your personal circumstances, but budget around \u00a3500-\u00a3850 annually for a typical family driver. Servicing costs are generally reasonable, with main dealer services typically ranging from \u00a3250-\u00a3400.",
+        "targetPrice": 15450,
+        "trimReasoning": "The Premium trim hits a real sweet spot for value. It gives you a significant upgrade in features over the base SE Connect without jumping to the higher price tag of the N Line S. You'll enjoy a larger 10.25-inch touchscreen, heated front seats and steering wheel, keyless entry and start, and front parking sensors \u2013 all making for a much more comfortable and convenient driving experience without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Cruise control"
+          ],
+          "name": "SE Connect",
+          "priceNew": 28000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Keyless entry and start",
+            "Front parking sensors",
+            "Dual-zone climate control"
+          ],
+          "name": "Premium",
+          "priceNew": 30500,
+          "priceUsed": 15450
+        },
+        {
+          "features": [
+            "N Line exterior styling",
+            "Leather/suede upholstery",
+            "Panoramic sunroof",
+            "Ventilated front seats",
+            "Krell premium audio system",
+            "Blind Spot Collision Avoidance Assist"
+          ],
+          "name": "N Line S",
+          "priceNew": 34000,
+          "priceUsed": 18000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1612.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15450,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.3,
+            "value": 13500,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.4,
+            "value": 11800,
+            "year": "2028"
+          },
+          {
+            "percentage": 66.7,
+            "value": 10300,
+            "year": "2029"
+          },
+          {
+            "percentage": 58.2,
+            "value": 9000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Hyundai Tucson in 2026 means you're picking it up after the steepest part of its depreciation curve. The initial owner has absorbed the biggest drop in value, leaving you with a modern car that will depreciate at a much slower rate over the next few years. It's a smart move to get good value for your money.",
+        "totalValueLostPercent": 41.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 35000,
+          "price": 15200,
+          "source": "AutoTrader",
+          "title": "2021 Hyundai Tucson 1.6 T-GDi Premium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 13800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Hyundai Tucson 1.6 T-GDi SE Connect 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 28000,
+          "price": 18500,
+          "source": "Independent Dealer",
+          "title": "2022 Hyundai Tucson 1.6 T-GDi N Line S 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

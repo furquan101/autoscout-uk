@@ -1,0 +1,160 @@
+{
+  "carName": "Toyota Corolla",
+  "slug": "toyota-corolla-e120",
+  "generationContext": "E120 (2002\u20132007)",
+  "generatedAt": "2026-03-25T12:22:35.764Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Corolla",
+      "year": 2005,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp (1.6L)",
+        "mpg": "38\u201345 mpg (real-world)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4-star Euro NCAP (2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Civic (2001-2005)",
+          "Ford Focus (2004-2008)",
+          "Mazda 3 (2003-2009)"
+        ],
+        "bestValueYear": "2005",
+        "commonIssues": [
+          "Rust on rear wheel arches and sills",
+          "Corrosion of the exhaust system",
+          "Rear brake caliper sticking",
+          "Minor electrical gremlins (e.g., central locking, window motors)",
+          "Worn suspension bushes and components due to age"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "T3",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Corolla E120 generation (2002-2007) is a fantastic choice if you're looking for a super reliable, no-frills car that's cheap to buy and run. It's known for its robust build quality and straightforward mechanics, meaning fewer headaches down the line. It might not be the most exciting car, but it's a solid, dependable workhorse that will get you from A to B without fuss. We've picked a post-facelift model (2005 onwards) as they often ironed out any minor early build issues.",
+        "priceAnalysis": "For a car of this age, prices are very low, making it an excellent budget buy. You're looking at around \u00a31,800 to \u00a32,800 for a decent example. The price will depend heavily on condition, service history, and mileage rather than just age. Toyota's strong reputation for reliability means even older models hold their value relatively well compared to some rivals, but we're talking about a small absolute value here.",
+        "runningCosts": "Running costs for a 2005 Toyota Corolla 1.6L petrol are generally low. Fuel will be around 17p per mile based on current petrol prices (\u00a31.50/litre) and a realistic 40 mpg. Road tax (VED) for a 2005 1.6L model will likely be in the \u00a3200-\u00a3250 per year range. Insurance is typically very affordable for these cars, often falling between \u00a3300-\u00a3600 annually depending on your personal circumstances. Maintenance is usually just routine servicing, as major faults are rare.",
+        "targetPrice": 2200,
+        "trimReasoning": "The T3 trim hits the sweet spot for the E120 Corolla. It offers a good balance of comfort and essential features like air conditioning, electric windows, and alloy wheels, without adding unnecessary complexity or cost that you might find in the higher T Spirit. It's practical, comfortable enough for daily driving, and still very affordable."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Central locking",
+            "Power steering"
+          ],
+          "name": "T2",
+          "priceNew": 13000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front and rear windows",
+            "Alloy wheels",
+            "Front fog lights",
+            "Remote central locking"
+          ],
+          "name": "T3",
+          "priceNew": 14500,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Climate control",
+            "Automatic headlights",
+            "Rain-sensing wipers",
+            "Larger alloy wheels",
+            "CD changer"
+          ],
+          "name": "T Spirit",
+          "priceNew": 16000,
+          "priceUsed": 2600
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 2000,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 1800,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 1600,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 1500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the major depreciation has long since occurred. The 'sweet spot' for buying is now, as you're getting maximum utility for minimal outlay. Future value loss will be very slow in absolute terms, mostly dictated by the car's condition and maintenance rather than age alone. It's unlikely to lose much more money, making it a very stable investment at this price point.",
+        "totalValueLostPercent": 32
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 2350,
+          "source": "AutoTrader",
+          "title": "2005 Toyota Corolla 1.6 VVT-i T3 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1995,
+          "source": "Motors.co.uk",
+          "title": "2004 Toyota Corolla 1.4 VVT-i T2 3dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 2750,
+          "source": "Independent Dealer",
+          "title": "2006 Toyota Corolla 1.6 VVT-i T Spirit 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

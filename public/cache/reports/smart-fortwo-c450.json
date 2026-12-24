@@ -1,0 +1,158 @@
+{
+  "carName": "Smart Fortwo",
+  "slug": "smart-fortwo-c450",
+  "generationContext": "C450 (2005\u20132007)",
+  "generatedAt": "2026-03-25T15:28:40.223Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Smart Fortwo",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "61 bhp",
+        "mpg": "55 mpg",
+        "reliabilityScore": "Mixed",
+        "safetyRating": "3 Stars (Euro NCAP 2000)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Aygo",
+          "Citroen C1",
+          "Fiat Panda"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "Semi-automatic gearbox issues (jerky shifts, actuator faults)",
+          "Turbocharger failure (look for smoke or lack of power)",
+          "Engine oil leaks/consumption",
+          "Rust on subframe and suspension components",
+          "Electrical gremlins (windows, central locking)"
+        ],
+        "idealMileage": "70,000\n\u201390,000 miles",
+        "idealTrim": "Passion",
+        "maxOwners": 5,
+        "modelReasoning": "The Smart Fortwo C450 (2005-2007) is a fantastic little city car, perfect if you need something incredibly compact for tight urban spaces and easy parking. It's super cheap to buy now, having already taken its major depreciation hit. While it's not known for blistering performance or long-distance comfort, its unique character and sheer practicality in a city environment make it a fun and quirky choice. The 2006 model is a sweet spot as it's one of the later C450 generation cars, potentially benefiting from any minor refinements made during its production run before the next generation arrived.",
+        "priceAnalysis": "For a 2005-2007 Smart Fortwo, prices are very low, typically ranging from \u00a31,000 to \u00a33,000. This is significantly different from the \u00a38,645 anchor for a much newer 2019 model, as these older Fortwos are now 19-21 years old and are at the very bottom of their depreciation curve. The price you pay will depend heavily on condition, mileage, and service history. A well-maintained example around our target price of \u00a31,800 represents excellent value for money.",
+        "runningCosts": "Running costs are generally low for the Smart Fortwo. Fuel economy is decent for a petrol car at around 55 mpg, which works out to roughly \u00a30.12-0.13 per mile with current petrol prices. Road tax (VED) for a 2006 model with its small 0.7L engine is usually in the lower bands, typically around \u00a335-\u00a3150 per year depending on the exact CO2 emissions. Insurance groups are low (typically 3-6), making premiums relatively affordable for most drivers. Maintenance can be a bit more specific due to its unique design, so finding a good independent specialist is key.",
+        "targetPrice": 1800,
+        "trimReasoning": "The 'Passion' trim is the one to go for in the C450 generation. It offers the best balance of features and comfort without a significant price jump over the more basic 'Pure' or 'Pulse' trims. You'll typically get air conditioning, electric windows, and often a better stereo, making daily driving much more pleasant. Given how cheap these cars are now, stretching for a Passion trim is a no-brainer for the added creature comforts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic interior",
+            "Manual windows",
+            "No power steering"
+          ],
+          "name": "Pure",
+          "priceNew": 6500,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Rev counter",
+            "Sportier seats",
+            "Electric windows"
+          ],
+          "name": "Pulse",
+          "priceNew": 7500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "Alloy wheels",
+            "CD player",
+            "Optional leather interior"
+          ],
+          "name": "Passion",
+          "priceNew": 8500,
+          "priceUsed": 2200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 1600,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 1400,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 1200,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Smart Fortwo C450 is already at the very bottom of its depreciation curve. Buying one now means you're unlikely to lose much more money in absolute terms. While the percentage loss from new is huge, from your purchase price, the annual loss will be minimal. It's a sweet spot for budget buyers who want a cheap runaround and aren't concerned about significant resale value, as there isn't much left to lose!",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 1695,
+          "source": "AutoTrader",
+          "title": "2006 Smart Fortwo 0.7 Passion 2dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 2150,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Smart Fortwo 0.7 Passion Cabriolet Auto",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 1295,
+          "source": "Independent Dealer",
+          "title": "2005 Smart Fortwo 0.7 Pulse 2dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

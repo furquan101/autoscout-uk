@@ -1,0 +1,156 @@
+{
+  "carName": "Peugeot 307",
+  "slug": "peugeot-307",
+  "generatedAt": "2026-03-24T18:23:19.802Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 307",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110-140 hp",
+        "mpg": "35-42 mpg",
+        "reliabilityScore": "Below Average",
+        "safetyRating": "5 Stars (2001 Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk2)",
+          "Vauxhall Astra (H)",
+          "Renault Megane (Mk2)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Electrical faults (windows, central locking, BSI unit)",
+          "Suspension wear (bushes, anti-roll bar links)",
+          "Engine cooling system issues (thermostat, water pump)",
+          "FAP filter blockages (diesel models)",
+          "Power steering pump failures"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Peugeot 307, especially a later model like 2007, offers a lot of car for very little money. It's comfortable, practical, and surprisingly spacious for a family hatchback. While it's an older design, it can be a solid choice for someone on a tight budget who needs reliable, basic transport, provided you find a well-maintained example.",
+        "priceAnalysis": "Prices for the Peugeot 307 are at rock bottom, typically ranging from \u00a31,000 to \u00a32,500 for a decent, running example. You're buying into a segment where depreciation is no longer a major factor; you're paying for the remaining life of the car. Condition and service history are far more important than mileage at this price point.",
+        "runningCosts": "Running costs will primarily be fuel, insurance, and maintenance. For a 1.6L petrol, expect around 16-18 pence per mile for fuel (based on ~\u00a31.45/litre and 40 mpg). Road tax (VED) for a 2007 1.6L petrol would likely be in the \u00a3200-\u00a3250 range per year. Insurance can vary wildly, but expect it to be moderate for an older car. The biggest variable will be maintenance, as older cars inevitably need more repairs. Budget for annual servicing and potential repairs.",
+        "targetPrice": 1800,
+        "trimReasoning": "The Sport trim often gives you a few nice-to-haves like alloy wheels, sportier seats, and sometimes better interior trim, making it feel a bit more special than the basic S or even SE, without adding much to the used price. It's a good way to get a slightly more premium feel for the same budget."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic electric windows",
+            "CD player",
+            "Steel wheels"
+          ],
+          "name": "S",
+          "priceNew": 14000,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Front fog lights",
+            "Electric rear windows",
+            "Alloy wheels"
+          ],
+          "name": "SE",
+          "priceNew": 15500,
+          "priceUsed": 1600
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Larger alloy wheels",
+            "Automatic wipers/lights",
+            "Climate control"
+          ],
+          "name": "Sport",
+          "priceNew": 17000,
+          "priceUsed": 2000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 91.7,
+            "value": 1650,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.3,
+            "value": 1500,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 1350,
+            "year": "2029"
+          },
+          {
+            "percentage": 66.7,
+            "value": 1200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Peugeot 307 is already well past its main depreciation curve. You're buying it at or near its absolute lowest value, meaning you won't lose much more money on depreciation. The 'sweet spot' for buying was probably 5-7 years ago when it was still losing value rapidly. Now, any loss will be minimal, mostly reflecting wear and tear or market fluctuations for very old cars.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 95000,
+          "price": 1495,
+          "source": "AutoTrader",
+          "title": "2007 Peugeot 307 1.6 S",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 1750,
+          "source": "Motors.co.uk",
+          "title": "2007 Peugeot 307 1.6 SE",
+          "url": "https://www.motors.co.uk/car-details/example-listing-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 1995,
+          "source": "AutoTrader",
+          "title": "2007 Peugeot 307 2.0 Sport",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

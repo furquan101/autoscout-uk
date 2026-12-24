@@ -1,0 +1,162 @@
+{
+  "carName": "MG ZT",
+  "slug": "mg-zt",
+  "generatedAt": "2026-03-24T18:13:47.046Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG ZT",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "160-190 bhp (depending on engine)",
+        "mpg": "25-30 mpg",
+        "reliabilityScore": "Fair (known issues, but robust if maintained)",
+        "safetyRating": "Not rated by modern Euro NCAP standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (E46)",
+          "Audi A4 (B6)",
+          "Ford Mondeo ST220"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "K-Series engine head gasket failure (check if upgraded)",
+          "Cooling system leaks (radiator, hoses, thermostat)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Front suspension bushes wear",
+          "Air conditioning system failure"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "ZT 190 (V6)",
+        "maxOwners": 4,
+        "modelReasoning": "The MG ZT is a fantastic choice if you're looking for something a bit different, with a real sense of occasion and a comfortable, well-appointed interior. It's essentially a sportier version of the Rover 75, offering a great blend of classic British charm and surprisingly engaging driving dynamics, especially in the more powerful V6 guise. It stands out from the crowd and offers a lot of car for the money, appealing to enthusiasts who appreciate its unique character.",
+        "priceAnalysis": "Prices for the MG ZT are generally low, reflecting its age and niche appeal. However, well-maintained examples, particularly the desirable ZT 190 V6 or ZT-T estate, are starting to see their values stabilise and even slightly increase as they become modern classics. You're buying into a passionate owner community, which helps with parts and advice. Don't expect it to be a massive investment, but a good one won't lose much more money.",
+        "runningCosts": "Running an MG ZT can be a mixed bag. Fuel costs for the V6 (ZT 190) will be higher, expect around 25-30 pence per mile at current petrol prices. Road tax (VED) for a 2004 2.5L V6 will be in the higher band, around \u00a3395 per year. Insurance can be reasonable for an older car, but performance trims might be a bit more. The biggest factor will be maintenance; while parts are generally available, finding specialists and addressing common issues (like the cooling system or potential K-Series head gasket) can add to costs. Budget for preventative maintenance.",
+        "targetPrice": 3500,
+        "trimReasoning": "The ZT 190 with its 2.5-litre V6 engine is the sweet spot for enthusiasts. It offers a smooth, powerful engine with a lovely exhaust note, making it genuinely quick for its era. It also tends to be more robust than the K-Series four-cylinder models, particularly regarding the infamous head gasket issues. You get a great blend of performance, comfort, and that distinctive ZT character, making it the most desirable and rewarding trim to own."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.8L K-Series engine",
+            "Manual gearbox",
+            "Cloth upholstery",
+            "Air conditioning",
+            "17-inch alloy wheels"
+          ],
+          "name": "ZT 120",
+          "priceNew": 17000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "2.5L KV6 engine",
+            "Manual or automatic gearbox",
+            "Half-leather sports seats",
+            "Climate control",
+            "18-inch alloy wheels",
+            "Sport suspension"
+          ],
+          "name": "ZT 160",
+          "priceNew": 20000,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "2.5L KV6 engine (190bhp)",
+            "Manual or automatic gearbox",
+            "Full leather sports seats (optional)",
+            "Premium sound system (optional)",
+            "18-inch 'Apex' or 'Gridspoke' alloy wheels",
+            "Uprated brakes and suspension"
+          ],
+          "name": "ZT 190",
+          "priceNew": 22500,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 97,
+            "value": 3400,
+            "year": "2027"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2028"
+          },
+          {
+            "percentage": 91,
+            "value": 3200,
+            "year": "2029"
+          },
+          {
+            "percentage": 89,
+            "value": 3100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG ZT has long passed its main depreciation curve. Its value is now largely dependent on condition, mileage, and service history, particularly for desirable trims like the ZT 190. A well-maintained example might even see a slight increase in value over time as a modern classic, rather than a significant loss. You're buying it at or near its lowest point.",
+        "totalValueLostPercent": 10
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 3200,
+          "source": "AutoTrader",
+          "title": "2004 MG ZT 190 Saloon, Full Service History",
+          "url": "https://www.autotrader.co.uk/car-details/2004/mg-zt/190/birmingham/example"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 2500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2004 MG ZT 160, Recent MOT, Drives Well",
+          "url": "https://www.motors.co.uk/car-details/2004/mg-zt/160/manchester/example"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 4000,
+          "source": "Independent Dealer",
+          "title": "2005 MG ZT 190+ (Facelift), Low Mileage, Enthusiast Owned",
+          "url": "https://www.independentdealer.co.uk/car-details/2005/mg-zt/190/bristol/example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

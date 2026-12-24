@@ -1,0 +1,164 @@
+{
+  "carName": "Kia e-Niro",
+  "slug": "kia-e-niro-de",
+  "generationContext": "1st Generation (2018\u20132022)",
+  "generatedAt": "2026-03-25T14:18:54.200Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia e-Niro",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201 hp",
+        "mpg": "3.4 mi/kWh (real-world)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5 Stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai Kona Electric (64kWh)",
+          "MG ZS EV Long Range",
+          "Skoda Enyaq iV 60"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "12V battery drain (can occur if not driven regularly, common in many EVs)",
+          "Tyre wear (due to instant torque and vehicle weight, check tread depth)",
+          "Infotainment glitches (usually resolved with software updates)",
+          "Check for recall fixes, specifically a potential power relay issue on some early models"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "3",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia e-Niro (1st Gen, 2018-2022) is a fantastic choice if you're looking for a reliable, practical, and efficient electric car. It's known for its impressive real-world range, especially with the 64kWh battery, which is liquid-cooled for better battery health and longevity. Kia's 7-year warranty (from new) means many used models still have significant manufacturer warranty remaining, covering the battery too. It's comfortable, easy to drive, and offers a good amount of space for a family car, making it a solid all-rounder.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, making the e-Niro a great value buy right now. For a 2021 model with 30,000-50,000 miles, you should be aiming for around \u00a316,000. This price point reflects the depreciation hit these cars have taken, but you're getting a well-built EV with a robust 64kWh battery that, thanks to its liquid cooling, shows an expected degradation of only ~1.8% per year. This means a 5-year-old model (like a 2021 in 2026) should still have around 91% State of Health (SoH), giving you roughly 58.24kWh usable capacity and excellent real-world range for the price.",
+        "runningCosts": "Running an e-Niro is super cheap, especially if you can charge at home. Based on its real-world efficiency of ~3.4 mi/kWh: If you're on a standard home electricity rate (around 24.5p/kWh), it'll cost you about 7.1p/mile, or roughly \u00a3713 a year for 10,000 miles. But if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a tiny 2.6p/mile, or just \u00a3262 a year for 10,000 miles \u2013 saving you about \u00a3451 annually! Road tax for EVs is free until April 2025, then it's \u00a3195 per year. Insurance costs are moderate for an EV of this size, typically in line with similar petrol SUVs.",
+        "targetPrice": 16000,
+        "trimReasoning": "The '3' trim for the 64kWh e-Niro is definitely the sweet spot. It adds a larger 10.25-inch touchscreen with built-in sat-nav, heated front seats, a heated steering wheel, and privacy glass over the '2' trim, all for a relatively small jump in price. These features significantly enhance comfort and convenience without pushing the cost up to the '4' trim's premium, which often includes leather and ventilated seats that aren't essential for everyone. You get excellent value for money with the '3' trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "7-inch touchscreen infotainment system",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Adaptive cruise control",
+            "Apple CarPlay/Android Auto"
+          ],
+          "name": "2 (64kWh)",
+          "priceNew": 34995,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "All '2' features plus:",
+            "10.25-inch touchscreen with satellite navigation",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Privacy glass",
+            "Wireless phone charger"
+          ],
+          "name": "3 (64kWh)",
+          "priceNew": 37495,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "All '3' features plus:",
+            "Leather upholstery",
+            "Ventilated front seats",
+            "Electric driver's seat",
+            "Front parking sensors",
+            "JBL premium sound system",
+            "Electric sunroof"
+          ],
+          "name": "4 (64kWh)",
+          "priceNew": 40495,
+          "priceUsed": 17800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1327.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 16000,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 14240,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 12816,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 11652,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 10690,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Kia e-Niro in 2026 means you're getting it after the steepest part of its depreciation curve. EVs, especially early models, have seen significant value drops, but the e-Niro's strong reputation and practical range mean its value should stabilise more predictably from here. You're essentially letting the first owner take the biggest hit, allowing you to enjoy a great EV at a much more affordable price with slower future depreciation.",
+        "totalValueLostPercent": 56.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 15850,
+          "source": "AutoTrader",
+          "title": "2021 Kia e-Niro 64kWh 3 Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021/kia-e-niro-3-64kwh"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 16200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Kia e-Niro 64kWh 3 Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2021/kia-e-niro-3-64kwh"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 14995,
+          "source": "Independent Dealer",
+          "title": "2020 Kia e-Niro 64kWh 2 Auto 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2020/kia-e-niro-2-64kwh"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

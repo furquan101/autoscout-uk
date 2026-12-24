@@ -1,0 +1,161 @@
+{
+  "carName": "Audi A7",
+  "slug": "audi-a7-c7",
+  "generationContext": "Typ 4G (C7) (2010\u20132018)",
+  "generatedAt": "2026-03-25T13:20:30.865Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A7",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "272hp",
+        "mpg": "45-50 MPG",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (based on A6 platform)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 6 Series Gran Coupe",
+          "Mercedes-Benz CLS",
+          "Porsche Panamera"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Air suspension problems (if fitted)",
+          "DSG/S-Tronic gearbox mechatronic unit failures (less common on later models)",
+          "MMI system glitches or software issues",
+          "EGR valve and DPF blockages on high-mileage diesel engines",
+          "Electrical gremlins (e.g., sensor failures)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Audi A7 (C7 generation, 2010-2018) is a fantastic choice if you're looking for a stylish, luxurious, and practical car that stands out from the crowd. It combines the elegance of a coupe with the practicality of a hatchback, offering a spacious interior and a decent boot. The 2016 model is a sweet spot because it's late enough in the C7 generation to have most of the kinks ironed out from earlier models, often benefiting from mid-cycle updates, but it's already taken a significant hit on depreciation, making it much more affordable than newer generations. It still feels modern and premium, offering a great driving experience with powerful yet efficient engines, especially the 3.0 TDI.",
+        "priceAnalysis": "Based on current UK market trends for a 2016 Audi A7 S Line 3.0 TDI with around 60,000-80,000 miles, a fair price to pay would be in the region of \u00a319,500. While some might be listed higher, this is a realistic target price that reflects the car's age, mileage, and the current softening of the used car market. Always be prepared to negotiate, especially if you find any minor imperfections.",
+        "runningCosts": "Running an Audi A7 3.0 TDI isn't super cheap, but it's manageable for a premium car. Fuel costs for the 3.0 TDI engine, averaging around 45-50 MPG, would be about \u00a30.15-\u00a30.16 per mile with current diesel prices. Road tax (VED) for a 2016 model will be based on its CO2 emissions, typically around \u00a3240-\u00a3300 per year. Insurance will vary greatly depending on your personal circumstances, but expect to pay anywhere from \u00a3800 to \u00a31,200+ annually. Servicing can be a bit pricier than a mainstream car, so factor in around \u00a3300-\u00a3600 per year for routine maintenance.",
+        "targetPrice": 19500,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It gives the A7 a much sportier and more aggressive look with its unique bumpers, side skirts, and larger alloy wheels, which really suit the car's coupe-like profile. Inside, you usually get upgraded sports seats, S Line badging, and a generally higher level of standard equipment and nicer materials compared to the base SE trim. It offers the best balance of aesthetics, features, and resale value without jumping to the much pricier and potentially harder-to-insure performance models like the S7 or RS7."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "MMI Navigation Plus",
+            "Cruise control",
+            "Front and rear parking sensors",
+            "Automatic headlights and wipers"
+          ],
+          "name": "SE",
+          "priceNew": 45000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "S Line exterior styling (sportier bumpers, side skirts)",
+            "19-inch alloy wheels",
+            "Sports suspension",
+            "Valcona leather sports seats",
+            "LED headlights"
+          ],
+          "name": "S Line",
+          "priceNew": 50000,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "Black styling package (grille, window surrounds)",
+            "20-inch alloy wheels (often Rotor design)",
+            "Privacy glass",
+            "Bose surround sound system",
+            "Piano black interior inlays"
+          ],
+          "name": "Black Edition",
+          "priceNew": 53000,
+          "priceUsed": 21500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2125,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 19500,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 17000,
+            "year": "2027"
+          },
+          {
+            "percentage": 76,
+            "value": 14800,
+            "year": "2028"
+          },
+          {
+            "percentage": 66,
+            "value": 12800,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 11000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this A7 at a great point in its depreciation curve. The steepest drops have already happened in its early years. While it will continue to lose value, the rate of depreciation from 2026 onwards will be much slower and more predictable. This means you're getting a lot of car for your money and won't suffer the massive initial losses a new car owner would.",
+        "totalValueLostPercent": 43.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 18995,
+          "source": "AutoTrader",
+          "title": "2016 Audi A7 3.0 TDI S Line Sportback S Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/2024..."
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 19750,
+          "source": "Motors.co.uk Dealer",
+          "title": "Audi A7 3.0 TDI Quattro S Line Black Edition 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2024..."
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 81000,
+          "price": 17999,
+          "source": "Independent Dealer",
+          "title": "2016 Audi A7 3.0 TDI S Line Auto (ULEZ Compliant)",
+          "url": "https://www.cargurus.co.uk/car-details/2024..."
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

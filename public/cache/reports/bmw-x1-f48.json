@@ -1,0 +1,163 @@
+{
+  "carName": "BMW X1",
+  "slug": "bmw-x1-f48",
+  "generationContext": "F48 (2015\u20132022)",
+  "generatedAt": "2026-03-25T12:39:56.763Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X1",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "190 hp",
+        "mpg": "39-44 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi Q3",
+          "Mercedes-Benz GLA",
+          "Volvo XC40"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Timing chain wear (less common on 2021 models but worth checking service history)",
+          "Minor electrical glitches (e.g., iDrive system)",
+          "Suspension bushes can wear, leading to knocking noises",
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "xLine",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW X1 (F48 generation) is a fantastic choice if you're looking for a premium compact SUV that's practical, drives well, and offers that desirable BMW badge. The 2021 model benefits from the mid-life facelift, bringing updated styling, improved infotainment, and refined engines. It's a comfortable family car with a decent boot, and the diesel engines are surprisingly economical for its size, making it a solid all-rounder for UK roads.",
+        "priceAnalysis": "Based on current (February 2026) UK market data, a 2021 BMW X1 xDrive20d xLine with around 30,000-50,000 miles typically sells for around \u00a317,399. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, but this is a strong benchmark. The market has softened a bit since peak prices, so you're getting good value for a premium SUV.",
+        "runningCosts": "For a diesel X1, you're looking at decent fuel economy. At current diesel prices (around \u00a31.55/litre), you can expect roughly 17-19 pence per mile. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance will vary widely based on your age, location, and driving history, but expect it to be in the \u00a3600-\u00a31000 range annually for a typical driver.",
+        "targetPrice": 17399,
+        "trimReasoning": "The xLine trim is our top pick because it strikes a perfect balance between luxury, features, and value. You get a more rugged, stylish exterior look compared to the base SE, plus nicer interior touches like leather upholstery, heated seats, and a more advanced infotainment system, without jumping to the higher price point of the M Sport. It feels premium without being overly flashy, and it holds its value well."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED headlights",
+            "DAB radio",
+            "BMW Navigation",
+            "Rear parking sensors",
+            "Automatic tailgate"
+          ],
+          "name": "SE",
+          "priceNew": 30000,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Sport leather steering wheel",
+            "Silver exterior trim",
+            "Enhanced infotainment"
+          ],
+          "name": "xLine",
+          "priceNew": 33000,
+          "priceUsed": 17399
+        },
+        {
+          "features": [
+            "19-inch M Sport alloy wheels",
+            "M Sport suspension",
+            "Aerodynamic body styling",
+            "Alcantara/cloth upholstery",
+            "M Sport steering wheel",
+            "Ambient lighting"
+          ],
+          "name": "M Sport",
+          "priceNew": 36000,
+          "priceUsed": 19000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1622.25,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 17399,
+            "year": "2026"
+          },
+          {
+            "percentage": 11,
+            "value": 15485,
+            "year": "2027"
+          },
+          {
+            "percentage": 21,
+            "value": 13772,
+            "year": "2028"
+          },
+          {
+            "percentage": 30,
+            "value": 12257,
+            "year": "2029"
+          },
+          {
+            "percentage": 37,
+            "value": 10910,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The biggest drop in value for the X1 has already happened in its first few years. Buying a 2021 model now means you're getting it past that initial steep depreciation curve. While it will continue to lose value, the rate of loss will be much slower, making it a smarter long-term buy than a brand new one.",
+        "totalValueLostPercent": 37.29
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 17500,
+          "source": "AutoTrader",
+          "title": "2021 BMW X1 xDrive20d xLine Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021-bmw-x1-xdrive20d-xline"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 16800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 BMW X1 sDrive18d xLine Automatic",
+          "url": "https://www.motors.co.uk/car-details/2021-bmw-x1-sdrive18d-xline"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 18900,
+          "source": "Independent Dealer",
+          "title": "2021 BMW X1 xDrive20d M Sport Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2021-bmw-x1-xdrive20d-m-sport"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

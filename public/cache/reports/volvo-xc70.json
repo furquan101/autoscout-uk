@@ -1,0 +1,163 @@
+{
+  "carName": "Volvo XC70",
+  "slug": "volvo-xc70",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T20:24:44.255Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo XC70",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "181-215 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "Excellent"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A6 Allroad",
+          "Subaru Outback",
+          "Skoda Superb Estate 4x4"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "DPF issues (especially D5 engines if not driven long distances)",
+          "Front suspension components (bushes, ball joints)",
+          "Electrical gremlins (e.g., parking sensors, infotainment)",
+          "Automatic gearbox issues (less common but expensive)",
+          "Rear differential/AWD system wear (on higher mileage models)"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "SE Lux",
+        "maxOwners": 3,
+        "modelReasoning": "The Volvo XC70 is a fantastic choice if you're looking for a safe, comfortable, and incredibly practical estate car with a bit of off-road capability. It's built like a tank, offers a smooth ride, and the D4/D5 diesel engines are known for their longevity if well-maintained. It's a great family car or a workhorse for those who need space and all-weather confidence.",
+        "priceAnalysis": "Prices for a well-maintained 2015 XC70 have largely stabilised. You're buying into a lot of car for the money, as the steepest depreciation has already occurred. Expect to pay a bit more for lower mileage or top-spec models, but generally, they offer excellent value compared to newer SUVs.",
+        "runningCosts": "For a 2015 D4/D5 diesel, expect fuel costs around 14-16p per mile (based on ~\u00a31.55/litre diesel and 45-50mpg). Road tax (VED) for a 2015 model will likely be in the \u00a3200-\u00a3300 range annually, depending on the exact CO2 emissions. Insurance will vary, but expect it to be moderate for a family estate. Servicing costs are typical for a premium brand, so budget for regular maintenance.",
+        "targetPrice": 10500,
+        "trimReasoning": "The SE Lux trim is our top pick because it comes loaded with features like leather upholstery, heated seats, sat-nav, and active bi-xenon headlights as standard, making it feel much more premium without a huge jump in price over the SE. It offers the best blend of comfort, technology, and value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cruise control",
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "17-inch alloy wheels",
+            "Bluetooth connectivity"
+          ],
+          "name": "SE",
+          "priceNew": 34000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Active bi-xenon headlights",
+            "Power tailgate",
+            "18-inch alloy wheels"
+          ],
+          "name": "SE Lux",
+          "priceNew": 37000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "Sport seats",
+            "R-Design styling kit",
+            "Lowered sport chassis",
+            "Unique R-Design alloy wheels",
+            "DAB radio",
+            "Aluminium interior trim"
+          ],
+          "name": "R-Design",
+          "priceNew": 38500,
+          "priceUsed": 11500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.3,
+            "value": 9800,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.7,
+            "value": 9100,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 8400,
+            "year": "2029"
+          },
+          {
+            "percentage": 73.3,
+            "value": 7700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the XC70 well past its steepest depreciation curve. Most of the value loss happened in its first 5-7 years. From here on, the depreciation will be slower in percentage terms, making it a good value proposition. It will still lose value, but at a more manageable rate.",
+        "totalValueLostPercent": 26.67
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 10995,
+          "source": "AutoTrader",
+          "title": "2015 Volvo XC70 D4 SE Lux Geartronic AWD",
+          "url": "https://www.autotrader.co.uk/car-details/2015XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 95000,
+          "price": 11800,
+          "source": "Motors.co.uk",
+          "title": "2015 Volvo XC70 D5 R-Design Geartronic AWD",
+          "url": "https://www.motors.co.uk/car-details/2015XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 9250,
+          "source": "Independent Dealer",
+          "title": "2015 Volvo XC70 D4 SE FWD Manual",
+          "url": "https://www.cargurus.co.uk/car-details/2015XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

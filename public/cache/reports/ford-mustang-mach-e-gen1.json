@@ -1,0 +1,161 @@
+{
+  "carName": "Ford Mustang Mach-E",
+  "slug": "ford-mustang-mach-e-gen1",
+  "generationContext": "1st Generation (2021\u2013present)",
+  "generatedAt": "2026-03-25T13:59:13.806Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Mustang Mach-E",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "269-480 hp (depending on trim)",
+        "mpg": "N/A",
+        "reliabilityScore": "Good for an EV, fewer moving parts than petrol cars. Ford's general reliability is average, but EVs often fare better.",
+        "safetyRating": "5-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Tesla Model Y",
+          "Hyundai IONIQ 5",
+          "Kia EV6"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Software glitches (often fixed with updates)",
+          "12V battery issues (can lead to 'brick' situations if not maintained)",
+          "Charging port issues (some early models had alignment problems)",
+          "Potential for reduced range in very cold weather",
+          "Tyre wear can be higher due to vehicle weight and instant torque"
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Extended Range RWD",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Mustang Mach-E is a fantastic choice if you're looking for an electric SUV that blends iconic Mustang styling with modern EV practicality. It's got a spacious, tech-filled interior, a comfortable ride, and offers a genuinely engaging driving experience, especially for an SUV. The liquid-cooled battery (70kWh usable when new) is great for longevity, with an expected degradation of only around 1.8% per year, meaning a 2022 model should still have excellent battery health. It's a solid family car that stands out from the crowd.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, especially after Tesla's price cuts, making cars like the Mach-E much more accessible. A 2022 Extended Range RWD model, typically 3-4 years old with 30-50k miles, is currently sitting around the \u00a323,000 mark. This represents excellent value compared to its new price, as the initial depreciation hit has already been absorbed. The market is still softening slightly, so there's good room for negotiation.",
+        "runningCosts": "Running an electric car like the Mach-E can be incredibly cheap, especially if you charge at home. With a standard home electricity rate (24.5p/kWh), you're looking at about 6.9p/mile, or roughly \u00a3689 a year for 10,000 miles. But if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super-low 2.5p/mile, costing only about \u00a3253 a year for 10,000 miles! That's a huge saving of \u00a3436 annually. Just remember, public rapid chargers are much more expensive (19.4\u201323.6p/mile), so try to use them sparingly. Road tax for EVs is free until April 2025, then it's \u00a3195 per year. Insurance costs will vary widely based on your personal circumstances, but expect it to be moderate for a premium EV.",
+        "targetPrice": 23000,
+        "trimReasoning": "The 'Extended Range RWD' trim hits the sweet spot for the Mach-E. You get a much more usable real-world range (around 249 miles from the 70kWh battery) compared to the Standard Range, without paying the premium for the all-wheel-drive system, which adds weight and complexity while slightly reducing efficiency. It's still quick enough for most, comfortable, and comes with a great level of standard kit, making it the best balance of range, performance, and value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "70kWh battery",
+            "RWD",
+            "15.5-inch touchscreen",
+            "Ford Co-Pilot360 Assist 2.0",
+            "Heated front seats"
+          ],
+          "name": "Standard Range RWD",
+          "priceNew": 45000,
+          "priceUsed": 20000
+        },
+        {
+          "features": [
+            "91kWh battery",
+            "RWD",
+            "Increased range",
+            "B&O Sound System",
+            "Panoramic fixed-glass roof (optional)"
+          ],
+          "name": "Extended Range RWD",
+          "priceNew": 49000,
+          "priceUsed": 23000
+        },
+        {
+          "features": [
+            "91kWh battery",
+            "AWD",
+            "Faster acceleration",
+            "Red brake calipers",
+            "Unique exterior styling elements"
+          ],
+          "name": "Extended Range AWD",
+          "priceNew": 52000,
+          "priceUsed": 26000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1941.25,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 23000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 20240,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 18216,
+            "year": "2028"
+          },
+          {
+            "percentage": 9,
+            "value": 16560,
+            "year": "2029"
+          },
+          {
+            "percentage": 8,
+            "value": 15235,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Mach-E in 2026 means you're picking it up after the steepest part of its depreciation curve. EVs, especially premium ones, lose a significant chunk of their value in the first few years. By buying a 3-4 year old model, you're letting the first owner take that hit, giving you much better value retention for the years you own it. The battery health should still be excellent, and you'll likely have some manufacturer warranty remaining.",
+        "totalValueLostPercent": 33.76
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 22895,
+          "source": "AutoTrader",
+          "title": "2022 Ford Mustang Mach-E Extended Range RWD 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 21999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Ford Mustang Mach-E Extended Range RWD",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 29800,
+          "price": 23450,
+          "source": "Independent Dealer",
+          "title": "2022 Ford Mustang Mach-E Extended Range RWD Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

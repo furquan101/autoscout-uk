@@ -1,0 +1,163 @@
+{
+  "carName": "Mercedes EQS",
+  "slug": "mercedes-eqs",
+  "generatedAt": "2026-03-24T16:24:26.347Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes EQS",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "329-751 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good, but complex tech can lead to software quirks.",
+        "safetyRating": "5-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche Taycan",
+          "Audi e-tron GT",
+          "BMW i7"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Software glitches and infotainment system quirks are not uncommon, so check all functions thoroughly.",
+          "Due to its weight and power, tyre wear can be significant, especially on larger wheel options. Check tyre condition and brand.",
+          "The advanced air suspension system should be checked for any unusual noises or uneven ride height.",
+          "Ensure all driver assistance features (like adaptive cruise control, lane keeping) are working correctly, as these are complex systems."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "EQS 450+ AMG Line Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes EQS is a fantastic choice if you're looking for a truly luxurious electric saloon. It offers an incredibly smooth and quiet ride, a stunning interior packed with cutting-edge technology (like the Hyperscreen on some models), and a very impressive real-world range thanks to its large 100kWh liquid-cooled battery. It's basically an S-Class, but electric, so you get top-tier comfort and refinement. The initial depreciation hit on these high-end EVs has been significant, meaning you can now pick up a nearly new one for a fraction of its original price, making it a much better value proposition.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 3-4 year old Mercedes EQS 450+ AMG Line Premium with around 30,000-50,000 miles is typically selling for around \u00a344,490. This reflects the broader softening of the used EV market and the steep initial depreciation of luxury cars. The 100kWh battery, with an expected degradation of ~1.8% per year, means a 2022 model should still have around 91kWh usable capacity at 5 years old, offering excellent range retention. You're getting a lot of car for your money compared to its new price.",
+        "runningCosts": "Running an EQS can be surprisingly affordable for such a luxury car, especially if you charge at home. With a real-world efficiency of about 3.8 mi/kWh, charging at a standard home rate (Ofgem cap 24.5p/kWh) will cost you around 6.4p/mile, or about \u00a3645 per year if you drive 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a fantastic 2.4p/mile, costing only about \u00a3237 per year for 10,000 miles \u2013 a saving of \u00a3408 annually! Just avoid relying on public rapid chargers (18.4\u201322.4p/mile) for daily use. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance will be on the higher side due to the car's value and performance, so always get quotes.",
+        "targetPrice": 44490,
+        "trimReasoning": "The EQS 450+ AMG Line Premium offers the best balance of luxury, range, and value. The 450+ rear-wheel drive model provides excellent range (up to 487 miles WLTP, around 380 real-world) and plenty of power for daily driving. The 'AMG Line' adds sporty styling cues, while 'Premium' brings desirable features like the Burmester surround sound system, augmented reality navigation, and a panoramic sunroof, without pushing the price too high like the 'Premium Plus' or more powerful 580 models. You get almost all the bells and whistles without the top-tier price tag."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "MBUX infotainment system with 12.8-inch OLED central display",
+            "12.3-inch digital driver display",
+            "20-inch alloy wheels",
+            "Heated front seats",
+            "LED headlights",
+            "Rear-wheel steering (4.5 degrees)"
+          ],
+          "name": "EQS 450+ AMG Line",
+          "priceNew": 105000,
+          "priceUsed": 41500
+        },
+        {
+          "features": [
+            "All AMG Line features plus:",
+            "Burmester surround sound system",
+            "Panoramic sliding sunroof",
+            "Augmented Reality navigation",
+            "Parking Package with 360-degree camera",
+            "Digital Light headlights"
+          ],
+          "name": "EQS 450+ AMG Line Premium",
+          "priceNew": 115000,
+          "priceUsed": 44490
+        },
+        {
+          "features": [
+            "All AMG Line Premium features plus:",
+            "MBUX Hyperscreen (three integrated displays across the dashboard)",
+            "Head-up display",
+            "Active ambient lighting",
+            "Nappa leather upholstery",
+            "Rear-wheel steering (10 degrees)",
+            "More powerful 580 4MATIC all-wheel drive powertrain"
+          ],
+          "name": "EQS 580 4MATIC AMG Line Premium Plus",
+          "priceNew": 140000,
+          "priceUsed": 58000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3585.75,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 44490,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 39151,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 35236,
+            "year": "2028"
+          },
+          {
+            "percentage": 8,
+            "value": 32417,
+            "year": "2029"
+          },
+          {
+            "percentage": 7,
+            "value": 30147,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The EQS has already experienced its steepest depreciation curve in its first few years. Buying a 2022 model in 2026 means you're getting it after this initial drop, making it a 'sweet spot' for value. While it will continue to depreciate, the rate should be more gradual compared to buying new. You'll benefit from a significantly lower purchase price while still enjoying a relatively new, high-tech luxury EV.",
+        "totalValueLostPercent": 32.23
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 43995,
+          "source": "AutoTrader",
+          "title": "2022 Mercedes-Benz EQS 450+ AMG Line Premium 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45200,
+          "price": 42800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Mercedes-Benz EQS 450+ AMG Line Premium 100kWh",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32100,
+          "price": 45500,
+          "source": "Independent Dealer",
+          "title": "2022 Mercedes EQS 450+ AMG Line Premium Auto 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2022XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

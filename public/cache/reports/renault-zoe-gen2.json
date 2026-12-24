@@ -1,0 +1,165 @@
+{
+  "carName": "Renault Zoe",
+  "slug": "renault-zoe-gen2",
+  "generationContext": "2nd Generation (2019\u2013present)",
+  "generatedAt": "2026-03-25T15:21:06.214Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Zoe",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "134 hp (R135 motor)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Average (battery health check essential)",
+        "safetyRating": "0 stars (Euro NCAP 2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (40kWh)",
+          "Peugeot e-208",
+          "Vauxhall Corsa-e"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Air-cooled battery: The 52kWh battery is air-cooled, which can lead to faster degradation, especially if frequently rapid-charged or driven in hot climates. Always request a battery health check (State of Health - SoH) before buying. Reject any air-cooled EV below 75% SoH.",
+          "Euro NCAP 0-star rating: The 2020 facelifted Zoe received a 0-star Euro NCAP safety rating due to the removal of side airbags and lack of modern safety tech like Autonomous Emergency Braking (AEB) as standard. This is a significant concern for safety-conscious buyers.",
+          "Charging speed: While the 52kWh models can have optional 50kW DC rapid charging, many only have 22kW AC charging. Check the specification carefully if rapid charging is important to you.",
+          "Infotainment glitches: Some owners report occasional issues with the infotainment system."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Zoe, particularly the 2nd Generation 52kWh model from 2020, is a fantastic choice if you're looking for an affordable, compact electric car primarily for city driving and shorter commutes. It offers a decent real-world range for its size and is incredibly cheap to run, especially if you can charge at home on an off-peak tariff. It's nippy around town and easy to park. However, it's crucial to be aware of its air-cooled battery, which requires a health check, and its very poor Euro NCAP safety rating from 2020, which might be a deal-breaker for some.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the Zoe much more affordable. A 2020 52kWh Renault Zoe, which is the sweet spot for this generation, can be found for around \u00a38,000. This represents excellent value for an electric city car with a decent range, especially compared to its original new price. The depreciation has already hit hard, so you're buying at a much lower point.",
+        "runningCosts": "Running an electric car like the Zoe is generally very cheap, especially if you can charge at home on an off-peak smart tariff. Home Charging: Based on a real-world efficiency of around 3.8 miles per kWh: At the standard UK electricity cap (approx. 24.5p/kWh), it costs about 6.4p per mile, or roughly \u00a3645 per year for 10,000 miles. On a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to about 2.4p per mile, costing only around \u00a3237 per year for 10,000 miles. That's a saving of over \u00a3400 a year! Road Tax (VED): EVs are currently exempt from VED until April 2025. From then, it will be \u00a3195 per year. Insurance: Insurance costs are generally reasonable for a small city car, but can vary based on your location, age, and driving history. Expect to pay \u00a3400-\u00a3800 annually.",
+        "targetPrice": 8000,
+        "trimReasoning": "The GT Line trim for the 2020 Zoe offers the best balance of features and value. While the Play trim is cheaper, the GT Line adds desirable upgrades like a larger infotainment screen with navigation, a reversing camera, rear parking sensors, and more premium interior finishes (like part-leatherette upholstery). These features significantly enhance the driving experience and comfort without a huge jump in price, making it feel like a much more modern and well-equipped car for daily use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 22kWh, air-cooled, 3.5%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch infotainment system",
+            "DAB radio",
+            "Bluetooth",
+            "Manual air conditioning",
+            "15-inch steel wheels"
+          ],
+          "name": "Play",
+          "priceNew": 27495,
+          "priceUsed": 7200
+        },
+        {
+          "features": [
+            "9.3-inch Easy Link infotainment with navigation",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Automatic climate control",
+            "16-inch alloy wheels"
+          ],
+          "name": "Iconic",
+          "priceNew": 29495,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "9.3-inch Easy Link infotainment with navigation",
+            "Reversing camera",
+            "Front parking sensors",
+            "Part-leatherette upholstery",
+            "Heated steering wheel",
+            "17-inch alloy wheels"
+          ],
+          "name": "GT Line",
+          "priceNew": 31495,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 725,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 7000,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.4,
+            "value": 6200,
+            "year": "2028"
+          },
+          {
+            "percentage": 9.7,
+            "value": 5600,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.9,
+            "value": 5100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 52kWh Zoe now means you're getting a car that has already taken a significant depreciation hit. The initial steep drop in value from new has largely occurred, and while EVs continue to depreciate, the rate for older models tends to slow down. This makes it a good time to buy, as you'll lose less money over the next few years compared to buying a newer EV.",
+        "totalValueLostPercent": 36.25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42500,
+          "price": 7995,
+          "source": "AutoTrader",
+          "title": "2020 Renault Zoe GT Line R135 52kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-search?make=renault&model=zoe&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 7750,
+          "source": "Motors.co.uk",
+          "title": "2020 Renault Zoe Iconic R135 52kWh Electric 5dr Auto",
+          "url": "https://www.motors.co.uk/search/?make=renault&model=zoe"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 8200,
+          "source": "Independent Dealer",
+          "title": "2020 Renault Zoe GT Line R135 52kWh Rapid Charge",
+          "url": "https://www.autotrader.co.uk/car-search?make=renault&model=zoe&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 22kWh, air-cooled, 3.5%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    }
+  }
+}

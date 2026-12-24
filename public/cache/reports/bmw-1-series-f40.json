@@ -1,0 +1,160 @@
+{
+  "carName": "BMW 1 Series",
+  "slug": "bmw-1-series-f40",
+  "generationContext": "F40 (2019\u2013present)",
+  "generatedAt": "2026-03-25T12:20:37.962Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 1 Series",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "136 hp",
+        "mpg": "32-36 mpg (real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A3 Sportback",
+          "Mercedes-Benz A-Class",
+          "Volkswagen Golf"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (often resolved with software updates)",
+          "Minor electrical issues (sensors, warning lights)",
+          "Suspension noise, particularly on M Sport models with stiffer setups",
+          "Expensive run-flat tyre replacements and potential impact on ride comfort"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "118i Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW 1 Series (F40 generation) is a fantastic choice if you're looking for a premium hatchback that's a bit more exciting to drive than your average family car. It offers a great balance of comfort, a high-quality interior, and that signature BMW driving feel, even though this generation is front-wheel drive. It's practical enough for daily use, and the 118i petrol engine is surprisingly punchy while still being reasonably economical.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW 118i Sport with around 30-50k miles typically sells for around \u00a316,500. Prices can vary a bit depending on condition, exact mileage, and optional extras, but aiming for this ballpark will get you a solid example. Be wary of anything significantly cheaper without a clear reason.",
+        "runningCosts": "For the 118i petrol, you're looking at around 32-36 mpg in real-world driving. With petrol prices around \u00a31.45 per litre, that works out to roughly \u00a30.19 per mile for fuel. Road tax (VED) for a 2021 model is currently \u00a3190 per year. Insurance costs will vary a lot based on your personal circumstances, but expect it to be a bit higher than a non-premium brand due to the BMW badge and repair costs.",
+        "targetPrice": 16500,
+        "trimReasoning": "The 118i Sport trim hits a real sweet spot for value. It comes with a good level of standard equipment, including sport seats, LED headlights, and a decent infotainment system, without pushing the price up too much like the M Sport. You get a comfortable yet engaging ride, and it looks smart without being overly aggressive. It's the perfect balance of features and affordability for a used model."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8.8-inch iDrive infotainment system",
+            "LED headlights",
+            "DAB radio",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "118i SE",
+          "priceNew": 25500,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Sport steering wheel",
+            "Gloss black exterior trim",
+            "Larger alloy wheels",
+            "Dual-zone climate control"
+          ],
+          "name": "118i Sport",
+          "priceNew": 27000,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "M Sport suspension",
+            "M Sport aerodynamic styling",
+            "Larger M Sport alloy wheels",
+            "Alcantara/cloth upholstery",
+            "M Sport steering wheel"
+          ],
+          "name": "118i M Sport",
+          "priceNew": 29000,
+          "priceUsed": 18500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1119.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 16478,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 14500,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 12800,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 11300,
+            "year": "2029"
+          },
+          {
+            "percentage": 61,
+            "value": 10000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're letting the first owner take the biggest hit of depreciation. The 1 Series, like most premium cars, loses a significant chunk of its value in the first few years. By buying it at 3-4 years old, you're getting a car that's still relatively new, has modern tech, and has settled into a much slower depreciation curve, offering better long-term value.",
+        "totalValueLostPercent": 39.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 16250,
+          "source": "AutoTrader",
+          "title": "2021 BMW 1 Series 1.5 118i Sport Hatchback 5dr Petrol Manual Euro 6 (s/s)",
+          "url": "https://www.autotrader.co.uk/car-details/2021/bmw/1-series/sport/petrol/manual/birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 16795,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 BMW 1 Series 118i Sport 5dr",
+          "url": "https://www.motors.co.uk/car-details/2021/bmw/1-series/118i-sport/manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 15999,
+          "source": "Independent Dealer",
+          "title": "2021 BMW 1 Series 118i Sport 1.5 Petrol Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/bmw/1-series/118i-sport/bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

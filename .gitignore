@@ -1,8 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
 node_modules
 dist
+dist-ssr
+*.local
+
+# Environment variables
 .env
-.env.*
-!.env.example
-.vercel
+.env.local
+.env.production
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
 .DS_Store
-*.log
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Database files
+backend/database/*.db
+backend/database/*.db-journal
+
+# Disk cache (persists across restarts, not committed to repo)
+backend/cache/
+.vercel
+.env*.local
+
+# Test output
+playwright-report/
+test-results.json
+test-run-results.txt
+test-results/
+
+# Scraped images (large binaries, uploaded to Supabase separately)
+scraped_images/
+
+# Temp/local docs
+NOTION_DEPLOYMENT_PAGE.md
+TEST_RESULTS_SUMMARY.md
+EXECUTE_NOW.md
+RUN_ME_FIRST.md
+HOMEPAGE_PRELOAD.md
+QUICK_FIX_SLOW_LOADING.md
+PRELOAD_SUMMARY.md
+LOADING_OPTIMIZATIONS.md
+
+# Benchmark/analysis scripts output
+scripts/price-update-summary-*.json
+.worktrees/
+
+# DQ harness — validator-run.json regenerates; labels.json is committed
+backend/dq/data/validator-run.json

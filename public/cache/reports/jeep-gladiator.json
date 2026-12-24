@@ -1,0 +1,160 @@
+{
+  "carName": "Jeep Gladiator",
+  "slug": "jeep-gladiator",
+  "generatedAt": "2026-03-24T17:56:56.773Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Gladiator",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "285 hp",
+        "mpg": "20 MPG (combined)",
+        "reliabilityScore": "Average",
+        "safetyRating": "Poor (based on Jeep Wrangler's 1-star Euro NCAP rating)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ranger",
+          "Toyota Hilux",
+          "Isuzu D-Max"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment glitches",
+          "Soft top leaks (if fitted)",
+          "Potential for 'death wobble' (though less common in newer models, still worth checking steering components)",
+          "Rust on chassis components (especially if used off-road and not cleaned properly)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Rubicon",
+        "maxOwners": 2,
+        "modelReasoning": "If you're after something truly unique that stands out from the crowd and offers serious off-road capability combined with the practicality of a pickup bed, the Jeep Gladiator is a fantastic choice. It's essentially a Wrangler with a longer wheelbase and a bed, meaning you get that iconic open-air driving experience and legendary Jeep toughness. It's not the most refined on-road, and it's thirsty, but for adventure seekers, it's hard to beat its character and versatility.",
+        "priceAnalysis": "The Gladiator is a niche vehicle in the UK, so prices can vary. A 2021 model will have taken its initial depreciation hit, making it a more sensible used buy than new. Expect to pay a premium for the Rubicon trim due to its enhanced off-road features and desirability. Prices are relatively stable for these unique vehicles compared to mainstream SUVs, but running costs are high.",
+        "runningCosts": "Running a Jeep Gladiator, especially with the 3.6L V6 petrol engine, isn't cheap. Fuel costs will be significant, likely around 25-30 pence per mile at current petrol prices. Road tax (VED) for a vehicle registered after April 2017 will be \u00a3190 per year, plus a \u00a3390 'premium car' supplement for five years from the second year of registration if its new list price was over \u00a340,000 (which it almost certainly was). Insurance will also be on the higher side due to its size, power, and niche appeal. Servicing costs are comparable to other large 4x4s.",
+        "targetPrice": 38000,
+        "trimReasoning": "The Rubicon trim is the one to go for if you want the full Gladiator experience. It comes with heavy-duty Dana 44 axles, electronic locking differentials, a disconnecting front sway bar, and larger off-road tyres. These features make it incredibly capable off-road and highly desirable, meaning it often holds its value better than the more road-focused Overland trim. It's the true spirit of Jeep in a pickup package."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Uconnect 8.4-inch touchscreen with navigation",
+            "Apple CarPlay/Android Auto",
+            "Leather-trimmed seats",
+            "Body-colour hardtop",
+            "18-inch alloy wheels"
+          ],
+          "name": "Overland",
+          "priceNew": 50000,
+          "priceUsed": 35000
+        },
+        {
+          "features": [
+            "Heavy-duty Dana 44 front and rear axles",
+            "Tru-Lok electronic locking differentials",
+            "Electronic front sway bar disconnect",
+            "Rock-Trac 4x4 system",
+            "Off-road specific tyres",
+            "Fox shock absorbers"
+          ],
+          "name": "Rubicon",
+          "priceNew": 55000,
+          "priceUsed": 38000
+        },
+        {
+          "features": [
+            "Unique 80th Anniversary badging",
+            "Granite Crystal metallic accents",
+            "18-inch alloy wheels with Granite Crystal finish",
+            "Uconnect 8.4-inch with navigation",
+            "Leather seats with 80th Anniversary tag"
+          ],
+          "name": "80th Anniversary",
+          "priceNew": 53000,
+          "priceUsed": 36500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2375,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 38000,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 35000,
+            "year": "2027"
+          },
+          {
+            "percentage": 85,
+            "value": 32500,
+            "year": "2028"
+          },
+          {
+            "percentage": 79,
+            "value": 30500,
+            "year": "2029"
+          },
+          {
+            "percentage": 75,
+            "value": 28500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Gladiator in 2026 means you're getting it after the steepest part of its depreciation curve. While it's still a significant investment, the rate of value loss should slow down considerably from this point, especially for a desirable Rubicon trim. Its niche appeal helps it retain value better than many mainstream vehicles in the long run.",
+        "totalValueLostPercent": 25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 37500,
+          "source": "AutoTrader",
+          "title": "2021 Jeep Gladiator 3.6 V6 Rubicon Auto 4x4",
+          "url": "https://www.autotrader.co.uk/car-details/2021/jeep/gladiator/rubicon/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 39000,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Jeep Gladiator 3.6 V6 Rubicon Launch Edition",
+          "url": "https://www.motors.co.uk/car-details/2021/jeep/gladiator/rubicon/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 34995,
+          "source": "Independent Dealer",
+          "title": "2021 Jeep Gladiator 3.6 V6 Overland Auto 4x4",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/jeep/gladiator/overland/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

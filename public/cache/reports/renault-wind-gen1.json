@@ -1,0 +1,161 @@
+{
+  "carName": "Renault Wind",
+  "slug": "renault-wind-gen1",
+  "generationContext": "1st Generation (2010\u20132013)",
+  "generatedAt": "2026-03-25T17:50:05.415Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Wind",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100-133 hp",
+        "mpg": "38-46 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "3 Stars (Euro NCAP 2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot 207 CC",
+          "Mazda MX-5",
+          "Mini Convertible"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Roof mechanism failures (leaks, slow operation, sensor issues)",
+          "Electrical gremlins (windows, central locking, dashboard warnings)",
+          "Suspension components (bushes, springs) wearing out",
+          "Water ingress into the boot or cabin",
+          "Turbocharger issues on 1.2 TCe engine if not maintained"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "GT Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Renault Wind is a really quirky and unique little car, perfect if you want something a bit different that stands out from the crowd. It's essentially a two-seater roadster based on the Twingo platform, but with a clever single-piece electric folding hardtop roof that tucks away in just 12 seconds. It's not about blistering performance, but it's fun to drive, especially the 1.6 VVT engine, and it's pretty compact for city driving. It's a niche choice, so you'll get a lot of car for not much money, making it a great budget convertible.",
+        "priceAnalysis": "The Renault Wind has already taken its biggest depreciation hit years ago. Prices are now very low, making it an affordable entry into convertible ownership. Expect to pay between \u00a32,500 and \u00a34,000 for a decent example, depending on mileage, condition, and trim. It's a buyer's market for these, so there's room to negotiate, especially if you find one with minor cosmetic issues.",
+        "runningCosts": "Running costs are generally low for the Wind. The 1.2 TCe engine is the most economical, achieving around 44-46 mpg, which at current petrol prices (approx. \u00a31.45/litre or \u00a36.60/gallon) works out to about 14-15 pence per mile. The 1.6 VVT will be closer to 38-40 mpg, or 16-17 pence per mile. Road tax (VED) for a 2012 model will be based on CO2 emissions: the 1.2 TCe (134 g/km) is around \u00a3180 per year, and the 1.6 VVT (165 g/km) is about \u00a3255 per year. Insurance will vary but should be reasonable for a small, older car, though its niche status might slightly push up parts costs for repairs. Budget around \u00a3400-\u00a3700 annually for insurance depending on your profile.",
+        "targetPrice": 3500,
+        "trimReasoning": "The GT Line trim is the one to go for. It comes with the sportier styling, including unique alloy wheels, a rear diffuser, and a slightly more aggressive front bumper, which really suits the car's character. Inside, you often get part-leather seats and a few more creature comforts than the basic Dynamique. It offers the best balance of looks, features, and engine choice (often paired with the more powerful 1.6 VVT) without a significant price jump over the Dynamique S. For a car like the Wind, getting the top-spec model for a minimal premium is a no-brainer."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Manual air conditioning",
+            "Electric windows",
+            "CD radio with MP3",
+            "Remote central locking"
+          ],
+          "name": "Dynamique",
+          "priceNew": 15500,
+          "priceUsed": 2700
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Climate control",
+            "Automatic headlights and wipers",
+            "Bluetooth connectivity",
+            "Part-leather upholstery"
+          ],
+          "name": "Dynamique S",
+          "priceNew": 16700,
+          "priceUsed": 3200
+        },
+        {
+          "features": [
+            "17-inch 'Dark Metal' alloy wheels",
+            "Sportier exterior styling kit",
+            "Full leather upholstery (optional)",
+            "Cruise control",
+            "Specific GT Line badging"
+          ],
+          "name": "GT Line",
+          "priceNew": 17900,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 91.4,
+            "value": 3200,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.9,
+            "value": 2900,
+            "year": "2028"
+          },
+          {
+            "percentage": 74.3,
+            "value": 2600,
+            "year": "2029"
+          },
+          {
+            "percentage": 65.7,
+            "value": 2300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Renault Wind has already depreciated significantly, losing the vast majority of its value. Buying one now means you're getting it at or very near its depreciation floor. Future value loss will be minimal in absolute terms, making it a very cost-effective car to own from a depreciation perspective. It's unlikely to drop much further unless it develops major mechanical issues.",
+        "totalValueLostPercent": 78
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 3495,
+          "source": "AutoTrader",
+          "title": "2012 Renault Wind 1.2 TCe Dynamique S 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 2850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 Renault Wind 1.6 VVT GT Line 2dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 45000,
+          "price": 3999,
+          "source": "Independent Dealer",
+          "title": "2012 Renault Wind 1.2 TCe GT Line 2dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

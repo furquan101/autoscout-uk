@@ -1,0 +1,159 @@
+{
+  "carName": "Skoda Octavia",
+  "slug": "skoda-octavia-1u",
+  "generationContext": "First Generation (Typ 1U) (1996\u20132010)",
+  "generatedAt": "2026-03-25T11:54:36.163Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Octavia",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "102 hp (1.6 MPI)",
+        "mpg": "35-42 mpg",
+        "reliabilityScore": "Good for its age",
+        "safetyRating": "4 Stars (Euro NCAP 2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf Mk5",
+          "Ford Focus Mk2",
+          "Vauxhall Astra H"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Rust on wheel arches and sills",
+          "Electric window regulator failures",
+          "Central locking malfunctions",
+          "Worn suspension bushes (especially front lower arms)",
+          "Occasional coil pack issues on petrol engines"
+        ],
+        "idealMileage": "90,000\u2013130,000 miles",
+        "idealTrim": "Elegance",
+        "maxOwners": 4,
+        "modelReasoning": "The First Generation Skoda Octavia (Typ 1U) is a fantastic choice if you're looking for a super practical, no-nonsense car that's incredibly cheap to buy and run. It's essentially a Volkswagen Golf Mk4 underneath, meaning you get solid, proven engineering without the VW price tag. It's known for its huge boot, comfortable ride, and generally robust build quality. For its age, it's a very reliable workhorse that just keeps going if looked after.",
+        "priceAnalysis": "For a car of this age (15-25 years old), prices are very low, typically ranging from \u00a31,500 to \u00a33,000 depending on condition, mileage, and service history. The market for these is driven by condition rather than specific year, as depreciation has largely bottomed out. Expect to pay a bit more for well-maintained examples with lower mileage or a full service history.",
+        "runningCosts": "Running costs are very low. For a 1.6 petrol, expect around 17p per mile in fuel (based on 38 mpg and \u00a31.45/litre petrol). Road tax (VED) for a 2007 1.6 petrol is typically around \u00a3240 per year. Insurance groups are low, so expect to pay \u00a3300-\u00a3600 annually depending on your personal circumstances. Parts are widely available and inexpensive due to its VW Group underpinnings.",
+        "targetPrice": 2200,
+        "trimReasoning": "The Elegance trim is the sweet spot for the First Gen Octavia. It adds useful creature comforts like climate control, alloy wheels, and often better interior materials over the more basic Classic or Ambiente trims, without adding too much complexity or cost. It feels a bit more special without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual windows (front electrics on later models)",
+            "Basic radio/cassette player",
+            "Steel wheels",
+            "No air conditioning"
+          ],
+          "name": "Classic",
+          "priceNew": 13500,
+          "priceUsed": 1600
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Air conditioning",
+            "CD player",
+            "Body-coloured bumpers"
+          ],
+          "name": "Ambiente",
+          "priceNew": 15000,
+          "priceUsed": 2100
+        },
+        {
+          "features": [
+            "Climate control",
+            "Alloy wheels",
+            "Electric rear windows",
+            "Front fog lights",
+            "Upgraded interior trim"
+          ],
+          "name": "Elegance",
+          "priceNew": 16800,
+          "priceUsed": 2600
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 14,
+            "value": 1900,
+            "year": "2027"
+          },
+          {
+            "percentage": 27,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 41,
+            "value": 1300,
+            "year": "2029"
+          },
+          {
+            "percentage": 55,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is already at the very bottom of its depreciation curve. From here, the value loss will be minimal in absolute terms, mostly reflecting condition and mileage rather than age. You'll lose very little money on it if you keep it for a few years, assuming you buy a good example.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 112000,
+          "price": 1895,
+          "source": "AutoTrader",
+          "title": "2007 Skoda Octavia 1.6 Ambiente 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 2350,
+          "source": "Motors.co.uk",
+          "title": "2008 Skoda Octavia 1.6 Elegance 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 135000,
+          "price": 1500,
+          "source": "Independent Dealer",
+          "title": "2006 Skoda Octavia 1.9 TDI Classic 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

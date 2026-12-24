@@ -1,0 +1,162 @@
+{
+  "carName": "Vauxhall Corsa",
+  "slug": "vauxhall-corsa-corsa_f",
+  "generationContext": "Corsa F (2019\u2013present)",
+  "generatedAt": "2026-03-25T07:42:39.908Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Corsa",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100ps",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Peugeot 208",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (software updates often resolve)",
+          "Minor electrical gremlins (e.g., sensor faults)",
+          "Occasional reports of turbocharger issues on early 1.2T models (less common on 2021+)",
+          "Check for uneven tyre wear, especially on sportier trims"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SE Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Vauxhall Corsa is a fantastic choice if you're looking for a reliable, practical, and affordable supermini. It's one of the UK's best-selling cars for a reason! The 2021 model, part of the Corsa F generation, is modern, easy to drive, and has a comfortable ride. It's also pretty cheap to run, making it a solid all-rounder for daily commutes or smaller families.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Vauxhall Corsa 1.2T 100ps SE Premium with around 30,000-50,000 miles should cost you roughly \u00a39,048. This price reflects the recent softening in the used car market, meaning you're getting good value for a relatively new car that has already taken its biggest depreciation hit. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras.",
+        "runningCosts": "Running a 2021 Corsa 1.2T petrol is quite economical. Fuel costs will be around 16.5p per mile, assuming 40 mpg and petrol at \u00a31.45/litre. For 10,000 miles a year, that's about \u00a31,650. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance for a Corsa typically falls into groups 10-15, so expect to pay roughly \u00a3500-\u00a3800 annually, depending on your age, location, and driving history. All in, you're looking at an estimated annual running cost of around \u00a32,340-\u00a32,640, excluding servicing.",
+        "targetPrice": 9048,
+        "trimReasoning": "The SE Premium trim hits a real sweet spot for value. It builds on the basic SE with some really useful additions like rear parking sensors, electric rear windows, and front fog lights, making day-to-day driving much more convenient. You get a modern infotainment system with Apple CarPlay/Android Auto, LED headlights, and cruise control as standard, without paying the premium for the sportier or top-spec trims that often don't add much essential functionality for the extra cash."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "LED headlights",
+            "Cruise control",
+            "Air conditioning",
+            "16-inch alloy wheels"
+          ],
+          "name": "SE",
+          "priceNew": 16500,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "All SE features plus:",
+            "Rear parking sensors",
+            "Electric rear windows",
+            "Front fog lights",
+            "Driver's seat lumbar adjustment"
+          ],
+          "name": "SE Premium",
+          "priceNew": 17500,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "All SE Premium features plus:",
+            "Sport seats",
+            "Black roof and exterior accents",
+            "Larger 17-inch alloy wheels",
+            "Vauxhall Navi infotainment with satellite navigation",
+            "Sport mode"
+          ],
+          "name": "SRi Nav",
+          "priceNew": 19000,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 987,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9048,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.21,
+            "value": 7800,
+            "year": "2027"
+          },
+          {
+            "percentage": 75.16,
+            "value": 6800,
+            "year": "2028"
+          },
+          {
+            "percentage": 65.21,
+            "value": 5900,
+            "year": "2029"
+          },
+          {
+            "percentage": 56.37,
+            "value": 5100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Corsa in 2026 means you're getting a car that's already absorbed the steepest part of its depreciation curve. The initial drop in value from new has largely happened, so your future losses will be more gradual. This makes it a smart purchase for retaining value over the next few years compared to buying a brand new car.",
+        "totalValueLostPercent": 43.64
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 35400,
+          "price": 9100,
+          "source": "AutoTrader",
+          "title": "2021 Vauxhall Corsa 1.2 SE Premium 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42100,
+          "price": 10200,
+          "source": "Motors.co.uk",
+          "title": "2021 Vauxhall Corsa 1.2 SRi Nav 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48750,
+          "price": 8600,
+          "source": "Independent Dealer",
+          "title": "2021 Vauxhall Corsa 1.2 SE 75ps 5dr Hatchback",
+          "url": "https://www.independentdealer.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

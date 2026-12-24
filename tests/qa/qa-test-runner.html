@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoScout QA Test Runner</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background: #1a1a1a;
+            color: #00ff00;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #000;
+            padding: 30px;
+            border: 2px solid #00ff00;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: #00ffff;
+            text-shadow: 0 0 10px #00ffff;
+        }
+        .test-controls {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        button {
+            background: #00ff00;
+            color: #000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        button:hover {
+            background: #00ffff;
+            box-shadow: 0 0 20px #00ffff;
+        }
+        button:disabled {
+            background: #666;
+            cursor: not-allowed;
+        }
+        .viewport-selector {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        select {
+            padding: 10px;
+            font-size: 16px;
+            background: #222;
+            color: #00ff00;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+        }
+        #test-output {
+            background: #0a0a0a;
+            border: 1px solid #00ff00;
+            padding: 20px;
+            min-height: 400px;
+            max-height: 600px;
+            overflow-y: auto;
+            font-size: 14px;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            border-radius: 5px;
+        }
+        .status {
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .status.running {
+            background: #ffcc00;
+            color: #000;
+        }
+        .status.success {
+            background: #00ff00;
+            color: #000;
+        }
+        .status.error {
+            background: #ff0000;
+            color: #fff;
+        }
+        .hidden {
+            display: none;
+        }
+        .summary {
+            margin-top: 20px;
+            padding: 20px;
+            background: #1a1a1a;
+            border: 2px solid #00ffff;
+            border-radius: 5px;
+        }
+        .summary h2 {
+            color: #00ffff;
+            margin-top: 0;
+        }
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+        }
+        .metric:last-child {
+            border-bottom: none;
+        }
+        .metric-value {
+            color: #00ffff;
+            font-weight: bold;
+        }
+        .pass { color: #00ff00; }
+        .fail { color: #ff0000; }
+        .warn { color: #ffcc00; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚗 AutoScout QA Test Runner</h1>
+        
+        <div class="test-controls">
+            <div class="viewport-selector">
+                <label for="viewport">Viewport:</label>
+                <select id="viewport">
+                    <option value="desktop">Desktop (1920x1080)</option>
+                    <option value="mobile">Mobile (375x667)</option>
+                    <option value="tablet">Tablet (768x1024)</option>
+                </select>
+            </div>
+            <button id="run-homepage-test">Test Homepage</button>
+            <button id="run-carpage-test">Test Car Page</button>
+            <button id="run-all-tests">Run All Tests</button>
+            <button id="clear-output">Clear Output</button>
+        </div>
+        
+        <div id="status" class="status hidden"></div>
+        
+        <div id="test-output">
+Ready to run tests. Select a viewport and click a test button above.
+        </div>
+        
+        <div id="summary" class="summary hidden">
+            <h2>📊 Test Summary</h2>
+            <div id="summary-content"></div>
+        </div>
+    </div>
+
+    <script src="/qa-test-suite.js"></script>
+    <script>
+        const output = document.getElementById('test-output');
+        const status = document.getElementById('status');
+        const summary = document.getElementById('summary');
+        const summaryContent = document.getElementById('summary-content');
+        const viewportSelect = document.getElementById('viewport');
+        
+        // Override console.log to capture output
+        const originalLog = console.log;
+        const originalError = console.error;
+        const originalWarn = console.warn;
+        
+        function appendOutput(text, type = 'log') {
+            const timestamp = new Date().toLocaleTimeString();
+            let color = '#00ff00';
+            if (type === 'error') color = '#ff0000';
+            if (type === 'warn') color = '#ffcc00';
+            if (type === 'info') color = '#00ffff';
+            
+            output.innerHTML += `<span style="color: ${color}">[${timestamp}] ${text}</span>\n`;
+            output.scrollTop = output.scrollHeight;
+        }
+        
+        console.log = function(...args) {
+            originalLog.apply(console, args);
+            appendOutput(args.join(' '), 'log');
+        };
+        
+        console.error = function(...args) {
+            originalError.apply(console, args);
+            appendOutput(args.join(' '), 'error');
+        };
+        
+        console.warn = function(...args) {
+            originalWarn.apply(console, args);
+            appendOutput(args.join(' '), 'warn');
+        };
+        
+        function setStatus(text, type) {
+            status.textContent = text;
+            status.className = `status ${type}`;
+            status.classList.remove('hidden');
+        }
+        
+        function clearStatus() {
+            status.classList.add('hidden');
+        }
+        
+        function setViewport(viewport) {
+            const viewports = {
+                desktop: { width: 1920, height: 1080 },
+                mobile: { width: 375, height: 667 },
+                tablet: { width: 768, height: 1024 }
+            };
+            
+            const vp = viewports[viewport];
+            if (vp) {
+                window.resizeTo(vp.width, vp.height);
+                appendOutput(`Viewport set to ${viewport}: ${vp.width}x${vp.height}`, 'info');
+            }
+        }
+        
+        function showSummary() {
+            const results = window.AutoScoutQA.testResults;
+            const viewport = viewportSelect.value;
+            const data = results[viewport];
+            
+            if (!data) return;
+            
+            const total = data.passed + data.failed + data.warnings;
+            const passRate = total > 0 ? ((data.passed / total) * 100).toFixed(1) : 0;
+            
+            let html = `
+                <div class="metric">
+                    <span>Total Tests:</span>
+                    <span class="metric-value">${total}</span>
+                </div>
+                <div class="metric">
+                    <span>Passed:</span>
+                    <span class="metric-value pass">✓ ${data.passed}</span>
+                </div>
+                <div class="metric">
+                    <span>Failed:</span>
+                    <span class="metric-value fail">✗ ${data.failed}</span>
+                </div>
+                <div class="metric">
+                    <span>Warnings:</span>
+                    <span class="metric-value warn">⚠ ${data.warnings}</span>
+                </div>
+                <div class="metric">
+                    <span>Pass Rate:</span>
+                    <span class="metric-value">${passRate}%</span>
+                </div>
+                <div class="metric">
+                    <span>Images Tested:</span>
+                    <span class="metric-value">${data.images.length}</span>
+                </div>
+            `;
+            
+            summaryContent.innerHTML = html;
+            summary.classList.remove('hidden');
+        }
+        
+        async function runTest(testFn, testName) {
+            try {
+                setStatus(`Running ${testName}...`, 'running');
+                const viewport = viewportSelect.value;
+                
+                appendOutput(`\n${'='.repeat(60)}`, 'info');
+                appendOutput(`Starting ${testName} on ${viewport} viewport`, 'info');
+                appendOutput(`${'='.repeat(60)}\n`, 'info');
+                
+                setViewport(viewport);
+                
+                // Wait a moment for viewport to adjust
+                await new Promise(resolve => setTimeout(resolve, 500));
+                
+                await testFn(viewport);
+                
+                showSummary();
+                setStatus(`${testName} completed!`, 'success');
+                
+            } catch (error) {
+                console.error(`Test error: ${error.message}`);
+                setStatus(`${testName} failed!`, 'error');
+            }
+        }
+        
+        // Event listeners
+        document.getElementById('run-homepage-test').addEventListener('click', () => {
+            runTest(window.AutoScoutQA.testHomepage, 'Homepage Tests');
+        });
+        
+        document.getElementById('run-carpage-test').addEventListener('click', () => {
+            runTest(window.AutoScoutQA.testCarPage, 'Car Page Tests');
+        });
+        
+        document.getElementById('run-all-tests').addEventListener('click', async () => {
+            setStatus('Running all tests...', 'running');
+            const viewport = viewportSelect.value;
+            
+            appendOutput(`\n${'='.repeat(60)}`, 'info');
+            appendOutput(`FULL TEST SUITE - ${viewport.toUpperCase()} VIEWPORT`, 'info');
+            appendOutput(`${'='.repeat(60)}\n`, 'info');
+            
+            setViewport(viewport);
+            await new Promise(resolve => setTimeout(resolve, 500));
+            
+            await window.AutoScoutQA.runQATests(viewport);
+            
+            showSummary();
+            setStatus('All tests completed!', 'success');
+            
+            // Generate and display final report
+            window.AutoScoutQA.generateReport();
+        });
+        
+        document.getElementById('clear-output').addEventListener('click', () => {
+            output.textContent = 'Output cleared. Ready for new tests.\n';
+            summary.classList.add('hidden');
+            clearStatus();
+        });
+        
+        // Initial message
+        appendOutput('🚀 AutoScout QA Test Suite Ready!', 'info');
+        appendOutput('Select a viewport and test type above to begin.', 'info');
+        appendOutput(`Current viewport: ${viewportSelect.value}\n`, 'info');
+    </script>
+</body>
+</html>

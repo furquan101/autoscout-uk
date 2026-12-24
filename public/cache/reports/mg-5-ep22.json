@@ -1,0 +1,161 @@
+{
+  "carName": "MG 5",
+  "slug": "mg-5-ep22",
+  "generationContext": "EP22 (2020\u2013present)",
+  "generatedAt": "2026-03-25T14:50:03.113Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG 5",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "156 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good (backed by 7-year/80,000-mile warranty)",
+        "safetyRating": "4-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (40kWh)",
+          "Renault Zoe (52kWh)",
+          "Vauxhall Corsa-e"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Minor software glitches in infotainment system (early models)",
+          "Higher tyre wear due to EV torque and weight",
+          "Check battery health and charging port functionality"
+        ],
+        "idealMileage": "15,000\u201330,000 miles",
+        "idealTrim": "Trophy",
+        "maxOwners": 2,
+        "modelReasoning": "The MG 5 is a fantastic choice if you're looking for a practical, affordable electric estate car. It offers a decent range (especially the post-facelift 61.1 kWh battery) and a surprisingly spacious boot, making it great for families or those who need to carry a lot of gear. MG's 7-year/80,000-mile warranty provides excellent peace of mind, which is a big plus for a used EV. It's not the most exciting car to drive, but it's comfortable, quiet, and incredibly cheap to run.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the MG 5 excellent value. A 2022 model, benefiting from the facelift and larger battery, has already taken its biggest depreciation hit. We're seeing prices settle in the mid-teens, offering a lot of electric car for your money compared to rivals.",
+        "runningCosts": "Running an MG 5 is very cheap. Home charging on a standard tariff (around 34p/kWh) will cost you about 8.3p per mile, equating to roughly \u00a3830 for 10,000 miles a year. If you switch to a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops to an incredible 1.8p per mile, or about \u00a3180 annually for 10,000 miles. Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally competitive for the MG 5.",
+        "targetPrice": 14800,
+        "trimReasoning": "For the best value, we recommend the 2022 'Trophy' trim. This is the post-facelift model, which means you get the larger 61.1 kWh battery for a better range (up to 250 miles WLTP) and the updated styling. The Trophy trim adds some nice creature comforts like heated front seats, an electric driver's seat, and roof rails, making it feel a bit more premium without a huge jump in price over the SE. It's the sweet spot for features and range."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "10.25-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "MG Pilot advanced driver assistance systems"
+          ],
+          "name": "MG5 EV SE (2022 Long Range)",
+          "priceNew": 30995,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Leather-style upholstery",
+            "Heated front seats",
+            "Electric driver's seat",
+            "Roof rails",
+            "Rear privacy glass",
+            "MG Pilot advanced driver assistance systems"
+          ],
+          "name": "MG5 EV Trophy (2022 Long Range)",
+          "priceNew": 33495,
+          "priceUsed": 14800
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Leather-style upholstery",
+            "Heated front seats",
+            "Electric driver's seat",
+            "Rear parking sensors"
+          ],
+          "name": "MG5 EV Exclusive (2021 Long Range)",
+          "priceNew": 27495,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14800,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 13000,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 11700,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 10700,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 9800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG 5, especially a 2022 model, has already gone through its steepest depreciation curve. Buying now means you're getting a car that has already lost a significant chunk of its new value, making it a much more financially sensible purchase. While all EVs will continue to depreciate, the rate should slow down considerably from this point, offering better value retention for you.",
+        "totalValueLostPercent": 34
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 22500,
+          "price": 14995,
+          "source": "AutoTrader",
+          "title": "2022 MG 5 EV Long Range Trophy 61.1kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28000,
+          "price": 13750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 MG 5 EV Long Range SE 61.1kWh 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 35000,
+          "price": 12200,
+          "source": "Independent Dealer",
+          "title": "2021 MG 5 EV Long Range Exclusive 52.5kWh 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

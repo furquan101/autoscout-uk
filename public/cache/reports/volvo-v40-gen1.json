@@ -1,0 +1,161 @@
+{
+  "carName": "Volvo V40",
+  "slug": "volvo-v40-gen1",
+  "generationContext": "First Generation (1995\u20132004)",
+  "generatedAt": "2026-03-25T16:18:46.736Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo V40",
+      "year": 2002,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "122 hp (1.8L)",
+        "mpg": "32 mpg",
+        "reliabilityScore": "Average for its age, but well-maintained examples are robust.",
+        "safetyRating": "Good for its time (Euro NCAP 4-star rating in 2000)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk1)",
+          "Vauxhall Astra (G)",
+          "Volkswagen Golf (Mk4)",
+          "Saab 9-3 (Mk1)"
+        ],
+        "bestValueYear": "2002",
+        "commonIssues": [
+          "Front suspension components (wishbones, bushes, anti-roll bar links) wear out",
+          "Electrical gremlins (central locking, electric windows, dashboard lights, ABS sensor faults)",
+          "Exhaust system corrosion",
+          "Oil leaks from engine/gearbox",
+          "MAF sensor issues causing rough running"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "1.8 SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Volvo V40 (first generation, 1995\u20132004) is a fantastic choice if you're looking for a super affordable, safe, and comfortable small family car. It might be older, but Volvos from this era were built like tanks and offered excellent safety features for their time. The 2002 model year is a sweet spot because it benefits from the mid-cycle facelift and improvements (like updated engines and interior tweaks) that ironed out some earlier kinks, without being significantly more expensive than older models. It's a practical estate that's easy to live with, offering decent boot space and a smooth ride.",
+        "priceAnalysis": "These cars are now at the very bottom of their depreciation curve, meaning you can pick one up for a steal. Prices are heavily dependent on condition, service history, and mileage, but a good, well-maintained example can be found for under \u00a32,000. Don't expect perfection at this price, but a solid runner is definitely achievable.",
+        "runningCosts": "For a 1.8L petrol engine, you're looking at around 20-22 pence per mile for fuel (based on 32 mpg and current petrol prices). Road tax (VED) for a 2002 model will be around \u00a3340 per year. Insurance will vary but expect it to be in groups 15-20, so budget \u00a3400-\u00a3800 annually depending on your personal circumstances. Maintenance costs can be higher due to age, so factor in a contingency fund for repairs.",
+        "targetPrice": 1500,
+        "trimReasoning": "The 1.8 SE trim offers the best balance of features, comfort, and running costs. It typically comes with air conditioning, alloy wheels, and a better interior finish than the basic 'S' model, without the higher fuel consumption and insurance of the more powerful T4 versions. It's a comfortable cruiser that's still relatively economical for its age."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Power steering",
+            "Driver and passenger airbags"
+          ],
+          "name": "1.8 S",
+          "priceNew": 16000,
+          "priceUsed": 900
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric rear windows",
+            "CD player",
+            "Side airbags"
+          ],
+          "name": "1.8 SE",
+          "priceNew": 18000,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Climate control",
+            "Sport suspension",
+            "Performance tyres",
+            "Turbocharged engine"
+          ],
+          "name": "2.0 T4",
+          "priceNew": 22000,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 6.7,
+            "value": 1400,
+            "year": "2027"
+          },
+          {
+            "percentage": 7.1,
+            "value": 1300,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.7,
+            "value": 1200,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.3,
+            "value": 1100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Volvo V40 from this era has already experienced almost all of its depreciation. You're buying it at the very bottom of its value curve, meaning future losses will be minimal. While it won't appreciate, you're unlikely to lose much more money on its value over the next few years, making it a very cost-effective purchase from a depreciation standpoint.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 1250,
+          "source": "Independent Dealer",
+          "title": "2001 Volvo V40 1.8 SE Estate - Good Runner",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 1695,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Volvo V40 1.8 SE Petrol - FSH",
+          "url": "https://www.motors.co.uk/car-details/202602017890123"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 130000,
+          "price": 895,
+          "source": "Private Seller",
+          "title": "2000 Volvo V40 1.8 S - Spares or Repair Project",
+          "url": "https://www.gumtree.com/car-details/202602014567890"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

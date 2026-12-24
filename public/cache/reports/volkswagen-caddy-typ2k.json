@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen Caddy",
+  "slug": "volkswagen-caddy-typ2k",
+  "generationContext": "Typ 2K (Third Generation) (2004\u20132010)",
+  "generatedAt": "2026-03-25T16:01:48.427Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Caddy",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "70-140 hp",
+        "mpg": "40-50 mpg",
+        "reliabilityScore": "Good for a commercial vehicle, known for robustness.",
+        "safetyRating": "Not officially rated by Euro NCAP for this generation, basic safety features."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Transit Connect",
+          "Citroen Berlingo",
+          "Peugeot Partner"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Dual-mass flywheel and clutch wear (especially on higher mileage 1.9 TDI models)",
+          "EGR valve and DPF issues (common on older diesels, particularly with short journeys)",
+          "Rust around wheel arches and sills (check carefully)",
+          "Suspension components (bushes, springs) due to load carrying",
+          "Turbocharger issues on higher mileage 1.9 TDI engines"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Trendline",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Caddy from the 2004-2010 generation is a fantastic choice if you're looking for a versatile and robust small van or a practical family MPV (Caddy Life). It's built on the Golf platform, so it drives well for a van, offering a more car-like experience than some rivals. It's known for its durability and strong engines, especially the 1.9 TDI, which can rack up serious mileage if well-maintained. It holds its value surprisingly well for a commercial vehicle of its age, making it a smart buy.",
+        "priceAnalysis": "For a 2009 Caddy, you'll find prices vary quite a bit based on condition, mileage, and whether it's a panel van or a 'Life' passenger version. We're seeing good examples of the 2009 Trendline panel van with around 100,000 miles typically selling for \u00a34,500-\u00a35,500. Passenger versions (Caddy Life) can fetch a bit more. Always haggle, but expect to pay around our target price for a well-looked-after example.",
+        "runningCosts": "Running costs for a 2009 diesel Caddy are reasonable. Fuel will be your biggest expense; at current diesel prices (around \u00a31.50/litre), a Caddy averaging 45 mpg will cost you about 15p per mile. Road tax (VED) for a 2009 diesel will likely be in the \u00a3250-\u00a3300 per year range, depending on its specific CO2 emissions. Insurance varies wildly, but expect moderate costs for a commercial vehicle. Maintenance can be higher than a small car due to its commercial nature and age, so factor in potential repairs for common issues.",
+        "targetPrice": 4800,
+        "trimReasoning": "The 'Trendline' trim offers the best balance of practicality and comfort for the Caddy. While the 'Startline' is a bit too basic, the Trendline adds essentials like electric windows, central locking, and often a better stereo, making daily driving much more pleasant without significantly increasing the price. If you find a 'Caddy Life' passenger version in Trendline spec, it's even better for family use, offering more seats and windows."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual windows",
+            "Basic radio/CD player",
+            "Unpainted bumpers"
+          ],
+          "name": "Startline",
+          "priceNew": 12500,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Remote central locking",
+            "Body-coloured bumpers (often)",
+            "Improved interior trim",
+            "Heated electric mirrors (often)"
+          ],
+          "name": "Trendline",
+          "priceNew": 14500,
+          "priceUsed": 4800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels (optional)",
+            "Front fog lights",
+            "More comfortable seating",
+            "Upgraded infotainment (optional)"
+          ],
+          "name": "Highline / Caddy Life",
+          "priceNew": 16500,
+          "priceUsed": 5800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4800,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 4500,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 4200,
+            "year": "2028"
+          },
+          {
+            "percentage": 81,
+            "value": 3900,
+            "year": "2029"
+          },
+          {
+            "percentage": 75,
+            "value": 3600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this Caddy well past its steepest depreciation curve. For a commercial vehicle of this age, the value loss per year is relatively flat. This means you're unlikely to lose a huge percentage of your purchase price over the next few years, making it a financially sound choice if you plan to keep it for a while.",
+        "totalValueLostPercent": 70
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 4695,
+          "source": "AutoTrader",
+          "title": "2009 Volkswagen Caddy 1.9 TDI Trendline Panel Van",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 4250,
+          "source": "Motors.co.uk",
+          "title": "2008 Volkswagen Caddy 1.9 TDI Startline Van",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 5399,
+          "source": "Independent Dealer",
+          "title": "2009 Volkswagen Caddy Maxi 1.9 TDI Trendline",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

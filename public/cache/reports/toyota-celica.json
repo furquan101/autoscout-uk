@@ -1,0 +1,160 @@
+{
+  "carName": "Toyota Celica",
+  "slug": "toyota-celica",
+  "generatedAt": "2026-03-24T18:44:53.098Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Celica",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "140 hp (1.8 VVTi)",
+        "mpg": "36 MPG",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4/5 Stars (Euro NCAP 2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5 (Mk2/Mk2.5)",
+          "Honda Civic Type R (EP3)",
+          "Audi TT (Mk1)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Oil consumption (especially pre-2003 140hp models due to piston ring design)",
+          "Rust on sills, rear arches, and subframes",
+          "Catalytic converter failure (can cause MOT issues)",
+          "Lift bolt failure on T-Sport 190hp models (prevents high-lift cam engagement)",
+          "Worn suspension bushes causing knocking noises"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "1.8 VVTi",
+        "maxOwners": 5,
+        "modelReasoning": "The Toyota Celica (7th generation) is a fantastic choice if you're looking for a stylish, fun-to-drive coupe that's also incredibly reliable. It handles really well, looks sharp even today, and because it's a Toyota, it generally just keeps going. It's a great blend of sports car looks and everyday usability without breaking the bank.",
+        "priceAnalysis": "Prices for the 7th gen Celica vary quite a bit depending on condition, mileage, and whether it's the standard 1.8 VVTi or the more potent T-Sport. For a good, well-maintained 1.8 VVTi from around 2004, you should expect to pay between \u00a33,500 and \u00a34,500. T-Sport models, especially those with the lift bolts replaced, can command a premium, often in the \u00a35,000-\u00a37,000 range. Be wary of very cheap examples, as they might hide significant rust or mechanical issues.",
+        "runningCosts": "Running costs for a 2004 Celica are pretty reasonable for a sports coupe. Fuel economy for the 1.8 VVTi is around 36 MPG, so at current petrol prices (approx. \u00a31.45/litre), you're looking at about 18p per mile. Road tax (VED) for a 2004 1.8L model will likely be in the Band I or J category, costing around \u00a3300-\u00a3365 per year. Insurance will depend on your age and no-claims bonus, but it's generally moderate for this type of car. Maintenance is usually straightforward and parts are readily available, keeping servicing costs down.",
+        "targetPrice": 4000,
+        "trimReasoning": "We'd recommend the 1.8 VVTi (140hp) trim. While the T-Sport (190hp) offers more power, the standard 1.8 VVTi is a better all-rounder for most people. It's still plenty quick, more economical, and crucially, it doesn't suffer from the specific 'lift bolt' issue that can affect the T-Sport's engine. It's also generally easier to find a well-cared-for example at a more attractive price point, offering the best balance of performance, reliability, and running costs."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "Electric windows",
+            "CD player",
+            "Sports seats"
+          ],
+          "name": "1.8 VVTi",
+          "priceNew": 17000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Climate control",
+            "Leather upholstery",
+            "Front fog lights",
+            "Electric sunroof"
+          ],
+          "name": "1.8 VVTi Premium",
+          "priceNew": 19000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sport suspension",
+            "Unique interior trim",
+            "More powerful 190hp engine",
+            "T-Sport badging"
+          ],
+          "name": "1.8 VVT-i T-Sport",
+          "priceNew": 20500,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 97.5,
+            "value": 3900,
+            "year": "2027"
+          },
+          {
+            "percentage": 95,
+            "value": 3800,
+            "year": "2028"
+          },
+          {
+            "percentage": 92.5,
+            "value": 3700,
+            "year": "2029"
+          },
+          {
+            "percentage": 90,
+            "value": 3600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Toyota Celica is already a modern classic, meaning it's well past its major depreciation curve. Buying a good example now means you're unlikely to lose much money on it over the next few years, assuming you maintain it well. In fact, very clean, low-mileage examples, especially T-Sports, could even see a slight increase in value as they become rarer and more sought after by enthusiasts. It's a great time to buy if you want to enjoy a fun car without the usual depreciation hit.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 3850,
+          "source": "AutoTrader",
+          "title": "2004 Toyota Celica 1.8 VVTi, FSH, Long MOT",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 4300,
+          "source": "Motors.co.uk",
+          "title": "Toyota Celica 1.8 VVTi Premium, Leather, Low Miles",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Fair",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 3200,
+          "source": "Independent Dealer",
+          "title": "2004 Toyota Celica 1.8 VVTi, Recent Service",
+          "url": "https://www.independentdealer.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "carName": "BMW 5 Series",
+  "slug": "bmw-5-series",
+  "generatedAt": "2026-03-24T21:45:59.096Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 5 Series",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "190 hp",
+        "mpg": "37-42 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz E-Class",
+          "Audi A6",
+          "Volvo S90"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "EGR cooler issues (check recall status)",
+          "iDrive software glitches",
+          "Suspension bush wear (especially on M Sport)",
+          "AdBlue system faults on diesels",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "520d SE",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW 5 Series is a fantastic choice if you're looking for a comfortable, refined, and engaging executive saloon. It handles beautifully, feels incredibly solid on the motorway, and the interior quality is top-notch. It's a proper premium car that still offers good practicality for families or long commutes.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2020 BMW 520d SE with 30,000-50,000 miles should be around \u00a323,233. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. M Sport models will typically fetch a few thousand more.",
+        "runningCosts": "Running a 520d involves a few costs. Fuel-wise, you're looking at around \u00a30.17 per mile for diesel, assuming 40 mpg and current fuel prices. Road tax (VED) for a 2020 model will be \u00a3580 per year for the first 6 years (due to its original list price likely being over \u00a340k), dropping to \u00a3190 per year afterwards. Insurance can be moderate to high, typically in the \u00a3700-\u00a31,200 range depending on your personal circumstances. Servicing at a BMW main dealer can be pricey, but independent BMW specialists offer more affordable options, usually \u00a3250-\u00a3500 per service.",
+        "targetPrice": 23233,
+        "trimReasoning": "The 520d SE trim is the sweet spot for value. You get all the essential luxury features, a comfortable ride, and the excellent 2.0-litre diesel engine which offers a great balance of performance and fuel economy. It's refined enough for long journeys but still punchy when you need it. The M Sport looks sportier but often comes with a stiffer ride and a higher price tag without a significant boost in everyday usability for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Front and rear parking sensors",
+            "Satellite navigation",
+            "LED headlights",
+            "Automatic climate control",
+            "17-inch alloy wheels"
+          ],
+          "name": "520d SE",
+          "priceNew": 38000,
+          "priceUsed": 23233
+        },
+        {
+          "features": [
+            "Sport seats",
+            "M Sport suspension",
+            "M Sport styling kit",
+            "19-inch M light alloy wheels",
+            "Ambient lighting",
+            "Larger infotainment screen"
+          ],
+          "name": "520d M Sport",
+          "priceNew": 42000,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "Plug-in hybrid powertrain",
+            "Electric-only driving range (approx. 30 miles)",
+            "Sport seats",
+            "M Sport styling kit",
+            "19-inch M light alloy wheels",
+            "Ambient lighting"
+          ],
+          "name": "530e M Sport",
+          "priceNew": 48000,
+          "priceUsed": 27500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2325,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23233,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 20445,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 17992,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 15833,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 13933,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old BMW 5 Series like this 2020 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much smarter financial move. You get a premium car at a significantly reduced price, and it will hold its value reasonably well for the next few years.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 42500,
+          "price": 22995,
+          "source": "AutoTrader",
+          "title": "2020 BMW 5 Series 520d SE Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2020/bmw/5-series/520d-se-auto"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 23450,
+          "source": "Motors.co.uk",
+          "title": "2020 BMW 5 Series 520d SE Saloon",
+          "url": "https://www.motors.co.uk/car-details/2020/bmw/5-series/520d-se-saloon"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 49000,
+          "price": 21990,
+          "source": "Independent Dealer",
+          "title": "2020 BMW 520d SE Automatic Diesel",
+          "url": "https://www.independentdealer.co.uk/car-details/2020/bmw/5-series/520d-se-automatic"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

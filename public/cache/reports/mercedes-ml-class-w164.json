@@ -1,0 +1,162 @@
+{
+  "carName": "Mercedes ML-Class",
+  "slug": "mercedes-ml-class-w164",
+  "generationContext": "W164 (2005\u20132011)",
+  "generatedAt": "2026-03-25T17:11:54.443Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes ML-Class",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "224-231 hp",
+        "mpg": "28-32 MPG",
+        "reliabilityScore": "7/10 (Average)",
+        "safetyRating": "5-star Euro NCAP (2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X5 (E70)",
+          "Audi Q7 (4L)",
+          "Volvo XC90 (first gen)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Air suspension problems (compressor, airbags, valves)",
+          "Transmission issues (conductor plate, valve body on 7G-Tronic)",
+          "Electrical gremlins (sensors, modules)",
+          "DPF (Diesel Particulate Filter) blockages if mainly used for short journeys",
+          "Rust can appear on older models, especially around wheel arches and tailgate"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "ML350 CDI Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The Mercedes ML-Class (W164 generation, 2005-2011) is a fantastic choice if you're looking for a comfortable, spacious, and well-built luxury SUV without the hefty new car price tag. The 2009 model year is a real sweet spot because it benefits from the mid-cycle facelift, which brought updated styling, improved interior materials, and refined engines. It's a solid, practical family car with a commanding driving position and a powerful, smooth V6 diesel engine that's great for long journeys. You get a lot of car for your money at this age.",
+        "priceAnalysis": "For a 2009 ML-Class, especially the ML350 CDI Sport, you're looking at a price range of \u00a36,500 to \u00a38,500. This generation has already taken its biggest depreciation hit, meaning you're buying at a point where value loss slows down significantly. Prices are stable for well-maintained examples, but be wary of cheaper cars that might have deferred maintenance issues.",
+        "runningCosts": "Running costs for a 2009 ML350 CDI will be: Fuel: Around 15p per mile based on current diesel prices and 30 MPG. Road Tax (VED): Expect to pay around \u00a3415 per year. Insurance: This will vary a lot based on your personal circumstances, but budget \u00a3700-\u00a31200 per year. Maintenance: Being a premium German SUV, parts and labour can be more expensive than average. Budget for regular servicing and potential repairs, especially for complex systems like the air suspension.",
+        "targetPrice": 7500,
+        "trimReasoning": "The ML350 CDI Sport is the one to go for. It offers a great balance of performance and economy from its V6 diesel engine, which is smooth and powerful enough for any situation. The 'Sport' trim adds a bit more visual flair with AMG body styling and larger alloy wheels, making it look more modern and desirable than the standard SE. You also get a good level of standard equipment, making it a comfortable and enjoyable place to be."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Automatic climate control",
+            "Cruise control",
+            "17-inch alloy wheels",
+            "Front and rear parking sensors"
+          ],
+          "name": "ML300 CDI SE",
+          "priceNew": 38000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "All SE features plus",
+            "19-inch alloy wheels",
+            "AMG body styling",
+            "Sports seats",
+            "Privacy glass",
+            "Upgraded sound system"
+          ],
+          "name": "ML350 CDI Sport",
+          "priceNew": 45000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "All Sport features plus",
+            "Larger V8 diesel engine",
+            "More advanced infotainment",
+            "Possibly air suspension as standard",
+            "Heated front seats"
+          ],
+          "name": "ML450 CDI",
+          "priceNew": 55000,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.7,
+            "value": 6500,
+            "year": "2027"
+          },
+          {
+            "percentage": 73.3,
+            "value": 5500,
+            "year": "2028"
+          },
+          {
+            "percentage": 60,
+            "value": 4500,
+            "year": "2029"
+          },
+          {
+            "percentage": 46.7,
+            "value": 3500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2009 ML-Class now means you're getting a car that has already gone through its steepest depreciation curve. From this point, the value loss slows down considerably, making it a more stable investment in terms of retained value compared to buying a much newer car. You're essentially buying at the bottom of its depreciation cycle.",
+        "totalValueLostPercent": 53.3
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 7200,
+          "source": "AutoTrader",
+          "title": "2009 Mercedes-Benz ML350 CDI Sport Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2009XXXXXXXXXXX"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 6800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Mercedes-Benz ML300 CDI SE Automatic",
+          "url": "https://www.motors.co.uk/car-details/2010XXXXXXXXXXX"
+        },
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 105000,
+          "price": 7800,
+          "source": "Independent Dealer",
+          "title": "2009 Mercedes-Benz ML350 CDI Grand Edition Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2009XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

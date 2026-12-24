@@ -1,0 +1,161 @@
+{
+  "carName": "Mercedes CLA",
+  "slug": "mercedes-cla-c118",
+  "generationContext": "C118 (2019\u2013present)",
+  "generatedAt": "2026-03-25T14:41:23.282Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes CLA",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "190 hp",
+        "mpg": "55-60 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 2 Series Gran Coupe",
+          "Audi A3 Saloon",
+          "Mazda 3 Saloon (higher spec)"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "MBUX infotainment glitches (often resolved with software updates)",
+          "Potential Diesel Particulate Filter (DPF) issues if mainly used for short city trips",
+          "Higher tyre wear on AMG Line models due to larger wheels",
+          "Minor electrical gremlins reported by some owners"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "AMG Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes CLA (C118 generation, 2019 onwards) is a really stylish choice if you're after something that looks a bit more coup\u00e9-like than a traditional saloon. It's got that premium Mercedes feel inside, with a fantastic MBUX infotainment system that really makes it feel modern. The diesel engines, like the 220d, offer a great balance of power and impressive fuel economy, making it a solid option for longer journeys. It's a comfortable cruiser and definitely turns heads.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mercedes CLA 220d AMG Line with around 30-50k miles typically sells for about \u00a319,137. This price reflects a good sweet spot where the initial depreciation hit has been absorbed, but you're still getting a relatively new car with modern features and plenty of life left. Prices can vary by about \u00b115% depending on exact mileage, condition, and specific optional extras.",
+        "runningCosts": "For a 2021 CLA 220d, running costs are pretty reasonable for a premium car. Fuel will be around \u00a30.12-\u00a30.13 per mile, assuming diesel at \u00a31.50/litre and 55-60 mpg. Road tax (VED) for a car of this age and engine size is typically around \u00a3180 per year. Insurance will vary a lot based on your personal circumstances, but expect to pay roughly \u00a3600-\u00a3900 annually. Servicing costs are in line with other premium brands.",
+        "targetPrice": 19137,
+        "trimReasoning": "The AMG Line trim is definitely the one to go for. It gives the CLA its best looks, with sportier bumpers, larger alloy wheels, and a more aggressive stance. Inside, you get a nicer steering wheel, sports seats, and generally a more premium feel. It really elevates the car's appeal without pushing the price too high compared to the more basic Sport trim, offering the best blend of style, features, and value on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "MBUX infotainment system with 7-inch digital display and touchscreen",
+            "Comfort seats",
+            "Reversing camera"
+          ],
+          "name": "CLA 180 Sport",
+          "priceNew": 31000,
+          "priceUsed": 17500
+        },
+        {
+          "features": [
+            "18-inch AMG alloy wheels",
+            "AMG body styling",
+            "Sports seats in Artico leather/Dinamica microfibre",
+            "Flat-bottomed sports steering wheel",
+            "Larger 10.25-inch digital instrument display and central touchscreen"
+          ],
+          "name": "CLA 200 AMG Line",
+          "priceNew": 34000,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "18-inch AMG alloy wheels",
+            "AMG body styling",
+            "Sports seats in Artico leather/Dinamica microfibre",
+            "Flat-bottomed sports steering wheel",
+            "Larger 10.25-inch digital instrument display and central touchscreen",
+            "Powerful and economical diesel engine"
+          ],
+          "name": "CLA 220d AMG Line",
+          "priceNew": 37000,
+          "priceUsed": 19137
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1544.25,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 19137,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 16840,
+            "year": "2027"
+          },
+          {
+            "percentage": 21,
+            "value": 15156,
+            "year": "2028"
+          },
+          {
+            "percentage": 27,
+            "value": 13944,
+            "year": "2029"
+          },
+          {
+            "percentage": 32,
+            "value": 12960,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Mercedes CLA like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying now, you're letting the first owner take that hit. While it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money year-on-year compared to buying new or nearly new.",
+        "totalValueLostPercent": 32.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 18995,
+          "source": "AutoTrader",
+          "title": "2021 Mercedes-Benz CLA 220d AMG Line 4dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38500,
+          "price": 19450,
+          "source": "Motors.co.uk",
+          "title": "2021 Mercedes CLA 220d AMG Line Premium Plus Auto",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 18500,
+          "source": "Independent Dealer",
+          "title": "2021 Mercedes-Benz CLA 220d AMG Line Executive 4dr Auto",
+          "url": "https://www.cardealer.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

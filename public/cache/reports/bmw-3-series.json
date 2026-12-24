@@ -1,0 +1,161 @@
+{
+  "carName": "BMW 3 Series",
+  "slug": "bmw-3-series",
+  "generatedAt": "2026-03-24T15:32:07.116Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 3 Series",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "190 hp",
+        "mpg": "40-46 mpg",
+        "reliabilityScore": "Poor",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Corolla",
+          "Honda Civic",
+          "Mazda 3"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Timing chain failure (rattling/ticking from engine, especially on startup, \u00a32,000-\u00a34,000 repair)",
+          "Oil leaks (around rocker cover, oil filter housing, sump, hundreds of pounds)",
+          "Diesel Particulate Filter (DPF) issues (warning lights, reduced power, \u00a31,000+ for replacement)",
+          "Suspension component wear (knocking/creaking over bumps, worn bushes/ball joints, hundreds of pounds)",
+          "Electrical gremlins (iDrive, windows, sensors, difficult to diagnose, hundreds to thousands of pounds)",
+          "Turbocharger failure (whining/whistling under acceleration, \u00a31,500-\u00a32,500 repair)"
+        ],
+        "idealMileage": "50,000\u201365,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 2,
+        "modelReasoning": "Look, I need to be straight with you: buying a used BMW 3 Series, especially certain generations, can be a real headache and a money pit. While they drive great and look good, their reliability record in the UK is, frankly, poor. You're looking at a car that often suffers from expensive, common faults that can quickly wipe out any savings you made on the purchase price. We're talking about things like timing chain failures, which can destroy the engine, and chronic oil leaks. The electrical systems can be temperamental, leading to frustrating and costly diagnostic bills. Diesel Particulate Filter (DPF) issues are also common, especially if the car isn't regularly driven on long journeys, and fixing those isn't cheap. Essentially, you're buying into a high risk of significant, unforeseen repair bills that can easily run into thousands of pounds, making it a financially risky choice. On top of this, BMWs tend to depreciate faster than more reliable brands once they hit a certain age and mileage, meaning you'll lose more money when you come to sell it.",
+        "priceAnalysis": "The target price reflects the significant risks associated with this model's reliability and depreciation. While asking prices might be higher, a savvy buyer should aim lower to account for the almost inevitable future repair costs and rapid value loss. Don't be swayed by the badge; focus on the long-term financial implications.",
+        "runningCosts": "Beyond the purchase price, you need to budget significantly for potential repairs. A timing chain replacement could set you back \u00a32,000-\u00a34,000. DPF issues can be \u00a31,000+. Even smaller oil leaks or electrical faults can quickly add up to hundreds of pounds. Servicing is also more expensive than average, and parts are premium-priced. On top of that, BMWs, especially older ones with a reputation for issues, suffer from faster depreciation once they hit a certain age and mileage. You'll likely lose a substantial amount of its value over just a few years, making it a double whammy of high running costs and poor resale value.",
+        "targetPrice": 18500,
+        "trimReasoning": "If you absolutely must go for a 3 Series, the Sport trim offers a good balance. It's well-equipped without adding the extra complexity and potentially more expensive components found in the M Sport, such as adaptive suspension, which can be costly to repair if it goes wrong. The ride is also slightly more comfortable than the firmer M Sport setup, which can be a blessing on UK roads."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "iDrive infotainment system",
+            "Automatic climate control",
+            "Rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "320d SE (2019)",
+          "priceNew": 33000,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Sport leather steering wheel",
+            "Larger alloy wheels",
+            "Black exterior trim",
+            "Ambient lighting"
+          ],
+          "name": "320d Sport (2019)",
+          "priceNew": 35000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "M Sport suspension",
+            "M Sport aerodynamic styling",
+            "M Sport brakes",
+            "Heated front seats",
+            "Digital cockpit"
+          ],
+          "name": "320d M Sport (2019)",
+          "priceNew": 37000,
+          "priceUsed": 18500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1983.75,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 18500,
+            "year": "2026"
+          },
+          {
+            "percentage": 18,
+            "value": 15170,
+            "year": "2027"
+          },
+          {
+            "percentage": 14,
+            "value": 13046,
+            "year": "2028"
+          },
+          {
+            "percentage": 11,
+            "value": 11610,
+            "year": "2029"
+          },
+          {
+            "percentage": 9,
+            "value": 10565,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "While the steepest initial depreciation has already occurred for a 2021 model, the ongoing risk of expensive mechanical and electrical failures means that the 'sweet spot' for value is heavily offset by the high potential for running costs. You might save on the purchase price, but you're likely to pay more in repairs and continued depreciation than with a more reliable alternative.",
+        "totalValueLostPercent": 42.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48500,
+          "price": 19250,
+          "source": "AutoTrader",
+          "title": "2021 BMW 3 Series 320d Sport Saloon 4dr Diesel Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 18700,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW 320d Sport 2.0 Diesel Automatic 2021",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 20100,
+          "source": "Independent Dealer",
+          "title": "2021 BMW 3 Series 320d Sport Auto Diesel",
+          "url": "https://www.cardealer.co.uk/listing/2021XXXXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

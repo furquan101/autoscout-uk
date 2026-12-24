@@ -1,0 +1,161 @@
+{
+  "carName": "Toyota Hilux",
+  "slug": "toyota-hilux-mk7",
+  "generationContext": "Hilux Mk7 (2011\u20132015)",
+  "generatedAt": "2026-03-25T15:52:12.445Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Hilux",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "144-171 hp",
+        "mpg": "32-36 mpg",
+        "reliabilityScore": "9/10 (Excellent)",
+        "safetyRating": "Good for a commercial vehicle of its era"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ranger",
+          "Isuzu D-Max",
+          "Mitsubishi L200"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Rust on chassis and bodywork (especially around rear arches and load bed)",
+          "Injector issues (check service history for replacements, though less common on later Mk7s)",
+          "DPF (Diesel Particulate Filter) blockages if mainly used for short, urban journeys",
+          "Wear on leaf springs if consistently heavily loaded or used off-road",
+          "Prop shaft universal joints can wear, leading to vibrations"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Invincible",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota Hilux, especially the Mk7 generation (2011-2015), is legendary for its bulletproof reliability and incredible durability. It's a proper workhorse that can handle pretty much anything you throw at it, whether it's tough off-road conditions or hauling heavy loads. It might not be the most refined pickup, but it's built to last, making it a solid choice for anyone needing a dependable vehicle that holds its value really well.",
+        "priceAnalysis": "Hilux models, even older ones, command strong prices in the used market due to their reputation. While you might find cheaper alternatives, the Hilux's longevity means you're investing in a vehicle that will likely serve you well for many more years and retain a good chunk of its value when you eventually sell it. Expect to pay a premium compared to some rivals, but it's often worth it for the peace of mind.",
+        "runningCosts": "For a 2013 diesel Hilux, expect fuel costs to be around 19-20p per mile, based on current diesel prices and its typical 32-36 mpg. Road tax (VED) for Light Goods Vehicles like the Hilux is currently \u00a3320 per year. Insurance will vary depending on your personal circumstances, but expect it to be moderate, likely in the \u00a3500-\u00a31000 range annually. Servicing costs are generally reasonable for a Toyota.",
+        "targetPrice": 12500,
+        "trimReasoning": "The 'Invincible' trim is the top-spec for the Mk7 Hilux and offers the best balance of rugged capability and creature comforts. You get things like alloy wheels, climate control, and often leather seats, making it a much more pleasant place to be without compromising its workhorse nature. It holds its value particularly well too, making it a smart long-term buy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual air conditioning",
+            "Electric front windows",
+            "Basic radio/CD player"
+          ],
+          "name": "Active",
+          "priceNew": 19500,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Manual air conditioning",
+            "Electric windows",
+            "Bluetooth connectivity",
+            "Chrome exterior trim"
+          ],
+          "name": "HL3",
+          "priceNew": 22000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Automatic climate control",
+            "Leather upholstery (often)",
+            "Cruise control",
+            "Chrome styling pack",
+            "Touchscreen infotainment (optional)"
+          ],
+          "name": "Invincible",
+          "priceNew": 25000,
+          "priceUsed": 13000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 900,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 8,
+            "value": 11500,
+            "year": "2027"
+          },
+          {
+            "percentage": 16,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 24,
+            "value": 9500,
+            "year": "2029"
+          },
+          {
+            "percentage": 32,
+            "value": 8500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Hilux holds its value incredibly well, far better than many passenger cars. Its reputation for reliability and utility means there's always strong demand. While it will depreciate, the percentage loss is much lower than average, especially for a vehicle of this age. You're buying into a very stable asset.",
+        "totalValueLostPercent": 32
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 11995,
+          "source": "AutoTrader",
+          "title": "2013 Toyota Hilux 2.5 D-4D Invincible Double Cab Pickup",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 115000,
+          "price": 10990,
+          "source": "Motors.co.uk",
+          "title": "2014 Toyota Hilux 2.5 D-4D HL3 Double Cab 4x4",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 13495,
+          "source": "Independent Dealer",
+          "title": "2013 Toyota Hilux 3.0 D-4D Invincible Auto Double Cab",
+          "url": "https://www.independentdealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

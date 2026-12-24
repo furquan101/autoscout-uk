@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>VSS Explorer — AutoScout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand: #1c3c95;
+      --brand-soft: #e8eeff;
+      --brand-dark: #142a6b;
+      --bg: #f8f9fa;
+      --ink: #111827;
+      --ink-soft: #374151;
+      --ink-mute: #6b7280;
+      --line: #e5e7eb;
+      --green: #16a34a;
+      --green-soft: #dcfce7;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --red: #dc2626;
+      --red-soft: #fee2e2;
+      --purple: #7c3aed;
+      --teal: #0d9488;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; min-height: 100%;
+      background: #0b1020;
+      font-family: 'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .stage {
+      position: fixed; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .slide {
+      width: 1920px; height: 1080px;
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+      padding: 32px 48px 28px;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 22px;
+      transform-origin: center center;
+      box-shadow: 0 30px 80px rgba(0,0,0,.4);
+    }
+    .slide::before {
+      content: '';
+      position: absolute; top: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle at center, rgba(28,60,149,.10) 0%, rgba(28,60,149,0) 70%);
+      pointer-events: none;
+    }
+
+    /* Header */
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { display: flex; align-items: center; gap: 4px; }
+    .logo .tag {
+      background: var(--brand); color: #fff; padding: 4px 8px; border-radius: 4px;
+      font-weight: 700; font-style: italic; font-size: 22px; letter-spacing: -0.03em;
+    }
+    .logo .mark {
+      font-weight: 700; font-style: italic; color: var(--brand);
+      font-size: 22px; letter-spacing: -0.03em;
+    }
+    .title-block h1 {
+      font-size: 36px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink);
+    }
+    .title-block p { font-size: 14px; color: var(--ink-mute); margin-top: 2px; }
+
+    .presets { display: flex; gap: 8px; }
+    .preset {
+      border: 1px solid var(--line); background: #fff;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 12px; font-weight: 600; color: var(--ink-soft);
+      cursor: pointer;
+      transition: all .15s ease;
+      font-family: inherit;
+    }
+    .preset:hover { border-color: var(--brand); color: var(--brand); }
+    .preset.active {
+      background: var(--brand); color: #fff; border-color: var(--brand);
+    }
+
+    /* Main */
+    main {
+      display: grid;
+      grid-template-columns: 520px 1fr;
+      gap: 22px;
+      min-height: 0;
+    }
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: 16px;
+      padding: 22px 24px;
+      display: flex; flex-direction: column; gap: 16px;
+      min-height: 0;
+    }
+    .card-title {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--brand);
+    }
+    .card h2 {
+      font-size: 20px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em;
+    }
+
+    /* Sliders */
+    .group-title {
+      font-size: 11px; font-weight: 700; color: var(--ink-mute);
+      text-transform: uppercase; letter-spacing: 0.1em;
+      margin-top: 4px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .group-title.first { margin-top: 0; }
+
+    .slider {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 4px 10px;
+      align-items: center;
+      padding: 2px 0;
+    }
+    .slider .label {
+      font-size: 13px; font-weight: 500; color: var(--ink); grid-column: 1;
+    }
+    .slider .label small {
+      font-size: 11px; color: var(--ink-mute); font-weight: 400; margin-left: 6px;
+    }
+    .slider .val {
+      font-size: 14px; font-weight: 700; color: var(--brand);
+      font-family: 'Roboto Mono', monospace;
+      grid-column: 2;
+      min-width: 52px; text-align: right;
+    }
+    .slider .val.neg { color: var(--red); }
+    .slider input[type=range] {
+      grid-column: 1 / -1;
+      width: 100%;
+      -webkit-appearance: none;
+      background: transparent;
+      height: 20px;
+      cursor: pointer;
+    }
+    .slider input[type=range]::-webkit-slider-runnable-track {
+      height: 4px; background: var(--line); border-radius: 999px;
+    }
+    .slider input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 16px; height: 16px; border-radius: 999px;
+      background: var(--brand);
+      margin-top: -6px;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,.2);
+      cursor: pointer;
+    }
+    .slider input.neg::-webkit-slider-thumb {
+      background: var(--red);
+    }
+    .slider input[type=range]::-moz-range-track {
+      height: 4px; background: var(--line); border-radius: 999px;
+    }
+    .slider input[type=range]::-moz-range-thumb {
+      width: 16px; height: 16px; border-radius: 999px;
+      background: var(--brand); border: 2px solid #fff;
+    }
+
+    .controls { display: flex; flex-direction: column; gap: 6px; min-height: 0; overflow-y: auto; padding-right: 4px; }
+
+    /* Chart area */
+    .chart-card {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 16px;
+    }
+    .chart-header {
+      display: flex; justify-content: space-between; align-items: flex-end;
+    }
+    .final-score-box {
+      display: flex; align-items: baseline; gap: 12px;
+    }
+    .final-score-box .vss {
+      font-size: 72px; font-weight: 700; color: var(--brand);
+      letter-spacing: -0.04em; line-height: 1; font-family: 'Roboto Mono', monospace;
+    }
+    .final-score-box .slash { font-size: 28px; color: var(--ink-mute); font-weight: 500; }
+    .final-score-box .max { font-size: 28px; color: var(--ink-mute); font-weight: 500; }
+    .final-score-box .verdict {
+      display: inline-block;
+      padding: 6px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 700;
+      margin-left: 8px;
+    }
+    .final-score-box .verdict.good { background: var(--green-soft); color: var(--green); }
+    .final-score-box .verdict.ok { background: var(--amber-soft); color: var(--amber); }
+    .final-score-box .verdict.bad { background: var(--red-soft); color: var(--red); }
+
+    .legend { display: flex; gap: 16px; align-items: center; }
+    .legend-item {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12px; color: var(--ink-soft);
+    }
+    .legend-item .sw { width: 12px; height: 12px; border-radius: 3px; }
+
+    /* SVG chart */
+    .chart-wrapper {
+      background: linear-gradient(180deg, #fafbfc 0%, #fff 100%);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px 28px 16px;
+      position: relative;
+      min-height: 0;
+    }
+    svg.chart { width: 100%; height: 100%; display: block; }
+
+    .tooltip {
+      position: absolute;
+      background: rgba(17, 24, 39, 0.96);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .12s ease;
+      max-width: 240px;
+      line-height: 1.4;
+      z-index: 10;
+      font-family: inherit;
+    }
+    .tooltip b { display: block; margin-bottom: 2px; font-size: 13px; }
+    .tooltip .mono { font-family: 'Roboto Mono', monospace; color: #c7d2fe; }
+
+    /* Breakdown strip */
+    .breakdown {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .break {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #fafbfc;
+    }
+    .break .lbl {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.1em; color: var(--ink-mute);
+    }
+    .break .val {
+      font-size: 22px; font-weight: 700; color: var(--ink);
+      font-family: 'Roboto Mono', monospace;
+      margin-top: 4px;
+    }
+    .break .sub {
+      font-size: 11px; color: var(--ink-mute); margin-top: 2px;
+    }
+    .break .weight {
+      display: inline-block;
+      font-size: 11px; font-weight: 600; color: var(--brand);
+      background: var(--brand-soft);
+      padding: 2px 6px; border-radius: 4px;
+      margin-left: 6px;
+      font-family: 'Roboto Mono', monospace;
+    }
+
+    .formula-strip {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 13px; color: var(--ink-soft);
+      padding: 10px 14px;
+      background: var(--brand-soft);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .formula-strip b { color: var(--brand); font-weight: 700; }
+
+    footer {
+      position: absolute; bottom: 12px; left: 48px; right: 48px;
+      display: flex; justify-content: space-between;
+      font-size: 11px; color: var(--ink-mute);
+    }
+    footer b { color: var(--ink); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide" id="slide">
+      <header>
+        <div style="display:flex; align-items:center; gap:24px;">
+          <div class="logo">
+            <div class="tag">Auto</div>
+            <div class="mark">Scout</div>
+          </div>
+          <div class="title-block">
+            <h1>VSS Explorer — drag the sliders</h1>
+            <p>See how each input shapes the final Vehicle Suitability Score. Try the presets or roll your own.</p>
+          </div>
+        </div>
+        <div class="presets" id="presets">
+          <button class="preset active" data-preset="civic">Honda Civic (typical)</button>
+          <button class="preset" data-preset="lemon">Recall-laden lemon</button>
+          <button class="preset" data-preset="newEV">Shiny new EV</button>
+          <button class="preset" data-preset="oldDiesel">Tired diesel</button>
+        </div>
+      </header>
+
+      <main>
+        <!-- LEFT: CONTROLS -->
+        <section class="card">
+          <div>
+            <div class="card-title">Inputs</div>
+            <h2>Adjust the signals</h2>
+          </div>
+
+          <div class="controls" id="controls">
+            <div class="group-title first">Reliability engine</div>
+
+            <div class="slider">
+              <div class="label">MOT score <small>0–100 (age-binned, severity-weighted)</small></div>
+              <div class="val" id="v-mot">75</div>
+              <input type="range" id="s-mot" min="0" max="100" value="75" step="1">
+            </div>
+
+            <div class="slider">
+              <div class="label">Sentiment (Parkers × 20) <small>expert rating × 20</small></div>
+              <div class="val" id="v-sent">80</div>
+              <input type="range" id="s-sent" min="0" max="100" value="80" step="1">
+            </div>
+
+            <div class="slider">
+              <div class="label">Known-fault penalty <small>knownFaults.json, capped at −15</small></div>
+              <div class="val neg" id="v-faults">0</div>
+              <input type="range" class="neg" id="s-faults" min="-15" max="0" value="0" step="0.5">
+            </div>
+
+            <div class="slider">
+              <div class="label">DVSA UK recall penalty <small>capped at −4.5</small></div>
+              <div class="val neg" id="v-dvsa">0</div>
+              <input type="range" class="neg" id="s-dvsa" min="-4.5" max="0" value="0" step="0.1">
+            </div>
+
+            <div class="slider">
+              <div class="label">NHTSA penalty <small>US complaints, capped at −4.5</small></div>
+              <div class="val neg" id="v-nhtsa">0</div>
+              <input type="range" class="neg" id="s-nhtsa" min="-4.5" max="0" value="0" step="0.1">
+            </div>
+
+            <div class="slider">
+              <div class="label">Parkers penalty <small>−0.5 per fault, capped at −3</small></div>
+              <div class="val neg" id="v-parkers">0</div>
+              <input type="range" class="neg" id="s-parkers" min="-3" max="0" value="0" step="0.5">
+            </div>
+
+            <div class="group-title">Depreciation engine</div>
+            <div class="slider">
+              <div class="label">Depreciation score <small>higher = holds value</small></div>
+              <div class="val" id="v-dep">65</div>
+              <input type="range" id="s-dep" min="0" max="100" value="65" step="1">
+            </div>
+
+            <div class="group-title">Running-costs engine (TCO)</div>
+            <div class="slider">
+              <div class="label">TCO score <small>higher = cheaper to run</small></div>
+              <div class="val" id="v-tco">60</div>
+              <input type="range" id="s-tco" min="0" max="100" value="60" step="1">
+            </div>
+          </div>
+        </section>
+
+        <!-- RIGHT: CHART -->
+        <section class="card chart-card">
+          <div class="chart-header">
+            <div>
+              <div class="card-title">Output</div>
+              <div class="final-score-box">
+                <div class="vss" id="final-vss">6.7</div>
+                <div class="slash">/</div>
+                <div class="max">10</div>
+                <div class="verdict" id="verdict">Strong</div>
+              </div>
+            </div>
+            <div class="legend">
+              <div class="legend-item"><div class="sw" style="background:#1c3c95;"></div>Contribution to VSS</div>
+              <div class="legend-item"><div class="sw" style="background:#dc2626;"></div>Penalties (reliability only)</div>
+              <div class="legend-item"><div class="sw" style="background:#e5e7eb;"></div>Headroom to 100</div>
+            </div>
+          </div>
+
+          <div class="chart-wrapper" id="chart-wrapper">
+            <svg class="chart" id="chart" viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid meet"></svg>
+            <div class="tooltip" id="tooltip"></div>
+          </div>
+
+          <div class="breakdown" id="breakdown">
+            <div class="break">
+              <div class="lbl">Reliability (S_r)<span class="weight">× 0.40</span></div>
+              <div class="val" id="b-sr">72.5</div>
+              <div class="sub" id="b-sr-sub">0.7 × MOT + 0.3 × Sent − penalties</div>
+            </div>
+            <div class="break">
+              <div class="lbl">Depreciation (S_d)<span class="weight">× 0.30</span></div>
+              <div class="val" id="b-sd">65.0</div>
+              <div class="sub" id="b-sd-sub">Live AutoTrader vs MSRP</div>
+            </div>
+            <div class="break">
+              <div class="lbl">Running costs (S_m)<span class="weight">× 0.30</span></div>
+              <div class="val" id="b-sm">60.0</div>
+              <div class="sub" id="b-sm-sub">Fuel + tax + insurance + servicing + depreciation/yr</div>
+            </div>
+          </div>
+
+          <div class="formula-strip">
+            VSS = <b>0.40</b> × <span id="f-sr">72.5</span>  +  <b>0.30</b> × <span id="f-sd">65.0</span>  +  <b>0.30</b> × <span id="f-sm">60.0</span>  =  <b><span id="f-vss">67.0</span> / 100</b>  →  <b><span id="f-vss10">6.7</span> / 10</b>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div>autoscout.fyi · VSS Explorer · <b>vssCalculator.js</b> + <b>reliabilityEngine.js</b></div>
+        <div>Drag sliders to explore · click a bar for details</div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Fit 1920×1080 to viewport
+    function fit() {
+      const s = document.getElementById('slide');
+      const scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+      s.style.transform = `scale(${scale})`;
+    }
+    fit();
+    window.addEventListener('resize', fit);
+
+    // ────────────────────────────── State ──────────────────────────────
+    const state = {
+      mot: 75, sent: 80,
+      faults: 0, dvsa: 0, nhtsa: 0, parkers: 0,
+      dep: 65, tco: 60,
+    };
+
+    const presets = {
+      civic:     { mot: 82, sent: 86, faults: 0,   dvsa: 0,    nhtsa: 0,    parkers: 0,    dep: 68, tco: 65 },
+      lemon:     { mot: 58, sent: 40, faults: -8,  dvsa: -4.5, nhtsa: -3.5, parkers: -2.5, dep: 30, tco: 35 },
+      newEV:     { mot: 80, sent: 74, faults: -1,  dvsa: 0,    nhtsa: -0.5, parkers: -1,   dep: 28, tco: 78 },
+      oldDiesel: { mot: 62, sent: 58, faults: -4,  dvsa: -1.5, nhtsa: -0.5, parkers: -1.5, dep: 78, tco: 38 },
+    };
+
+    // ────────────────────────────── Compute ────────────────────────────
+    function computeReliability() {
+      const mScore = state.mot;
+      const iSent = state.sent;
+      const penalty = state.faults + state.dvsa + state.nhtsa + state.parkers;
+      let sR = 0.7 * mScore + 0.3 * iSent + penalty;
+      sR = Math.max(0, Math.min(100, sR));
+      return { sR, mScore, iSent, penalty };
+    }
+    function computeVSS() {
+      const { sR } = computeReliability();
+      const sD = state.dep;
+      const sM = state.tco;
+      const vss = 0.40 * sR + 0.30 * sD + 0.30 * sM;
+      return { sR, sD, sM, vss, vss10: vss / 10 };
+    }
+
+    // ────────────────────────────── Chart ──────────────────────────────
+    const W = 1200, H = 380;
+    const MARGIN = { top: 30, right: 40, bottom: 60, left: 60 };
+    const chartW = W - MARGIN.left - MARGIN.right;
+    const chartH = H - MARGIN.top - MARGIN.bottom;
+
+    const svg = document.getElementById('chart');
+    const tooltip = document.getElementById('tooltip');
+    const wrapper = document.getElementById('chart-wrapper');
+
+    function yScale(val) {
+      // val in [0, 100] → pixel y (inverted)
+      return MARGIN.top + chartH - (val / 100) * chartH;
+    }
+
+    function renderChart() {
+      const { sR, sD, sM, vss, vss10 } = computeVSS();
+      const { mScore, iSent, penalty } = computeReliability();
+
+      // Each bar = a score (0-100). We stack contributions.
+      // Bar 1: Reliability — MOT×0.7 (brand) + Sent×0.3 (teal) − penalties (red)
+      // Bar 2: Depreciation — full (brand)
+      // Bar 3: TCO — full (brand)
+      // Bar 4: Final VSS (highlighted) — shown as a single filled bar
+
+      const bars = [
+        {
+          id: 'sr', label: 'Reliability', weight: 0.40, score: sR,
+          segs: [
+            { label: '0.7 × MOT',       val: 0.7 * mScore, color: '#1c3c95', tipExtra: `MOT score: ${mScore.toFixed(0)}/100 · contributes ${(0.7*mScore).toFixed(1)}` },
+            { label: '0.3 × Sentiment', val: 0.3 * iSent,  color: '#0d9488', tipExtra: `Parkers (×20): ${iSent.toFixed(0)}/100 · contributes ${(0.3*iSent).toFixed(1)}` },
+            { label: 'Penalties',       val: penalty,      color: '#dc2626', tipExtra: `Faults ${state.faults} + DVSA ${state.dvsa} + NHTSA ${state.nhtsa} + Parkers ${state.parkers}` },
+          ],
+          contrib: sR * 0.40,
+        },
+        {
+          id: 'sd', label: 'Depreciation', weight: 0.30, score: sD,
+          segs: [{ label: 'Depreciation score', val: sD, color: '#7c3aed', tipExtra: 'Live AutoTrader vs MSRP, brand & EV adjustments' }],
+          contrib: sD * 0.30,
+        },
+        {
+          id: 'sm', label: 'Running costs', weight: 0.30, score: sM,
+          segs: [{ label: 'TCO score', val: sM, color: '#d97706', tipExtra: 'Fuel + tax + insurance + servicing + yearly depreciation' }],
+          contrib: sM * 0.30,
+        },
+        {
+          id: 'vss', label: 'Final VSS', weight: 1.00, score: vss,
+          segs: [{ label: 'Weighted total', val: vss, color: '#16a34a', tipExtra: `${(sR*0.40).toFixed(1)} + ${(sD*0.30).toFixed(1)} + ${(sM*0.30).toFixed(1)} = ${vss.toFixed(1)}` }],
+          contrib: vss,
+          isFinal: true,
+        },
+      ];
+
+      const n = bars.length;
+      const gap = 60;
+      const barW = (chartW - gap * (n - 1)) / n;
+
+      let html = '';
+
+      // Grid lines
+      for (let v = 0; v <= 100; v += 25) {
+        const y = yScale(v);
+        html += `<line x1="${MARGIN.left}" x2="${MARGIN.left + chartW}" y1="${y}" y2="${y}"
+                  stroke="#e5e7eb" stroke-dasharray="2 4" />`;
+        html += `<text x="${MARGIN.left - 10}" y="${y + 4}" text-anchor="end"
+                  font-size="11" fill="#6b7280" font-family="Roboto Mono">${v}</text>`;
+      }
+
+      bars.forEach((bar, i) => {
+        const x = MARGIN.left + i * (barW + gap);
+
+        // Headroom (grey background)
+        html += `<rect x="${x}" y="${MARGIN.top}" width="${barW}" height="${chartH}"
+                  fill="#f3f4f6" rx="6" />`;
+
+        // Build stacked segments from bottom up.
+        // For reliability we have MOT + Sent as positive stack, then penalties
+        // as a separate red bar overlaid (visually subtracted from the top).
+        let stackBase = 0;
+        const zeroY = yScale(0);
+
+        bar.segs.forEach((seg) => {
+          if (seg.val === 0) return;
+          if (seg.val > 0) {
+            const startY = yScale(stackBase);
+            const endY = yScale(stackBase + seg.val);
+            const segH = startY - endY;
+            html += `<rect class="bar-seg"
+                      data-tip="${seg.label}|${seg.val.toFixed(1)}|${seg.tipExtra}"
+                      x="${x}" y="${endY}" width="${barW}" height="${segH}"
+                      fill="${seg.color}"
+                      rx="${(stackBase === 0 && bar.isFinal) ? 6 : 0}"
+                      style="cursor: pointer;"
+                      />`;
+            stackBase += seg.val;
+          } else {
+            // Negative (penalty) — draw red cross-hatch on top of stackBase
+            const penVal = Math.abs(seg.val);
+            const topOfPositive = yScale(stackBase);
+            const penTop = yScale(stackBase);
+            const penBottom = yScale(Math.max(0, stackBase + seg.val));
+            html += `<rect class="bar-seg"
+                      data-tip="${seg.label}|${seg.val.toFixed(1)}|${seg.tipExtra}"
+                      x="${x}" y="${penTop}" width="${barW}" height="${penBottom - penTop}"
+                      fill="${seg.color}"
+                      fill-opacity="0.9"
+                      style="cursor: pointer;"
+                      />`;
+            // hash pattern overlay
+            html += `<rect x="${x}" y="${penTop}" width="${barW}" height="${penBottom - penTop}"
+                      fill="url(#hash)" pointer-events="none" />`;
+            stackBase += seg.val;
+          }
+        });
+
+        // Bar outline
+        html += `<rect x="${x}" y="${MARGIN.top}" width="${barW}" height="${chartH}"
+                  fill="none" stroke="${bar.isFinal ? '#16a34a' : '#e5e7eb'}"
+                  stroke-width="${bar.isFinal ? 2 : 1}" rx="6" />`;
+
+        // Score label on top of bar
+        const scoreY = yScale(Math.max(0, Math.min(100, bar.score))) - 10;
+        html += `<text x="${x + barW/2}" y="${scoreY}" text-anchor="middle"
+                  font-size="18" font-weight="700" fill="${bar.isFinal ? '#16a34a' : '#111827'}"
+                  font-family="Roboto Mono">${bar.score.toFixed(1)}</text>`;
+
+        // Bar X-axis label
+        html += `<text x="${x + barW/2}" y="${MARGIN.top + chartH + 22}" text-anchor="middle"
+                  font-size="14" font-weight="600" fill="#111827">${bar.label}</text>`;
+        html += `<text x="${x + barW/2}" y="${MARGIN.top + chartH + 40}" text-anchor="middle"
+                  font-size="12" fill="#6b7280" font-family="Roboto Mono">weight ${bar.weight.toFixed(2)}</text>`;
+      });
+
+      // Y-axis label
+      html += `<text x="15" y="${MARGIN.top + chartH/2}" text-anchor="middle"
+                font-size="12" fill="#6b7280" transform="rotate(-90 15 ${MARGIN.top + chartH/2})"
+                font-family="Roboto Mono">Score (0 – 100)</text>`;
+
+      svg.innerHTML = `
+        <defs>
+          <pattern id="hash" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="6" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+          </pattern>
+        </defs>
+        ${html}
+      `;
+
+      // Numbers panel
+      document.getElementById('final-vss').textContent = vss10.toFixed(1);
+      document.getElementById('b-sr').textContent = sR.toFixed(1);
+      document.getElementById('b-sd').textContent = sD.toFixed(1);
+      document.getElementById('b-sm').textContent = sM.toFixed(1);
+      document.getElementById('b-sr-sub').textContent = `0.7×${mScore.toFixed(0)} + 0.3×${iSent.toFixed(0)} + (${penalty.toFixed(1)}) = ${sR.toFixed(1)}`;
+      document.getElementById('f-sr').textContent = sR.toFixed(1);
+      document.getElementById('f-sd').textContent = sD.toFixed(1);
+      document.getElementById('f-sm').textContent = sM.toFixed(1);
+      document.getElementById('f-vss').textContent = vss.toFixed(1);
+      document.getElementById('f-vss10').textContent = vss10.toFixed(1);
+
+      const verdictEl = document.getElementById('verdict');
+      verdictEl.classList.remove('good', 'ok', 'bad');
+      if (vss10 >= 7) { verdictEl.textContent = 'Strong'; verdictEl.classList.add('good'); }
+      else if (vss10 >= 5) { verdictEl.textContent = 'Average'; verdictEl.classList.add('ok'); }
+      else { verdictEl.textContent = 'Avoid'; verdictEl.classList.add('bad'); }
+
+      bindTooltips();
+    }
+
+    function bindTooltips() {
+      svg.querySelectorAll('.bar-seg').forEach(el => {
+        el.addEventListener('mousemove', e => {
+          const tip = el.getAttribute('data-tip').split('|');
+          tooltip.innerHTML = `<b>${tip[0]}</b><span class="mono">${tip[1]} pts</span><br>${tip[2]}`;
+          tooltip.style.opacity = '1';
+          const rect = wrapper.getBoundingClientRect();
+          tooltip.style.left = (e.clientX - rect.left + 14) + 'px';
+          tooltip.style.top  = (e.clientY - rect.top - 8) + 'px';
+        });
+        el.addEventListener('mouseleave', () => { tooltip.style.opacity = '0'; });
+      });
+    }
+
+    // ────────────────────────────── Bindings ───────────────────────────
+    const sliderIds = [
+      ['s-mot', 'mot', 'v-mot', v => Math.round(v)],
+      ['s-sent', 'sent', 'v-sent', v => Math.round(v)],
+      ['s-faults', 'faults', 'v-faults', v => v.toFixed(1)],
+      ['s-dvsa', 'dvsa', 'v-dvsa', v => v.toFixed(1)],
+      ['s-nhtsa', 'nhtsa', 'v-nhtsa', v => v.toFixed(1)],
+      ['s-parkers', 'parkers', 'v-parkers', v => v.toFixed(1)],
+      ['s-dep', 'dep', 'v-dep', v => Math.round(v)],
+      ['s-tco', 'tco', 'v-tco', v => Math.round(v)],
+    ];
+    sliderIds.forEach(([sid, key, vid, fmt]) => {
+      const s = document.getElementById(sid);
+      const v = document.getElementById(vid);
+      s.addEventListener('input', () => {
+        state[key] = parseFloat(s.value);
+        v.textContent = fmt(state[key]);
+        document.querySelectorAll('.preset').forEach(b => b.classList.remove('active'));
+        renderChart();
+      });
+    });
+
+    document.querySelectorAll('.preset').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.preset').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const p = presets[btn.dataset.preset];
+        Object.assign(state, p);
+        sliderIds.forEach(([sid, key, vid, fmt]) => {
+          document.getElementById(sid).value = state[key];
+          document.getElementById(vid).textContent = fmt(state[key]);
+        });
+        renderChart();
+      });
+    });
+
+    renderChart();
+  </script>
+</body>
+</html>

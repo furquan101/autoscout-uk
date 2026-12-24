@@ -1,0 +1,160 @@
+{
+  "carName": "Citroen C4",
+  "slug": "citroen-c4-gen2",
+  "generationContext": "Second Generation (2010\u20132018)",
+  "generatedAt": "2026-03-25T13:48:13.176Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Citroen C4",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "120hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5 Stars (Euro NCAP 2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Vauxhall Astra",
+          "Volkswagen Golf"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Electrical gremlins (e.g., infotainment, sensors)",
+          "Suspension wear (bushes, shock absorbers)",
+          "Timing chain issues on some 1.6 VTi engines (listen for rattles)",
+          "Water pump leaks",
+          "Air conditioning faults"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "VTR+",
+        "maxOwners": 3,
+        "modelReasoning": "The second-generation Citroen C4 (2010-2018) is a fantastic choice if you're looking for a comfortable, practical, and affordable family hatchback. It might not be the most exciting car to drive, but it excels at soaking up bumps and offering a relaxed ride, which is great for longer journeys or just dealing with UK roads. It's also generally well-equipped for the price, offering good value for money. We're focusing on the 2015 model as it's a mid-cycle car, meaning most of the early production kinks would have been ironed out, but it's still old enough to have taken a significant depreciation hit, making it very affordable.",
+        "priceAnalysis": "For a 2015 Citroen C4, you're looking at a sweet spot where depreciation has largely flattened out. Prices for a well-maintained VTR+ model with average mileage (60k-90k) should be in the \u00a34,000-\u00a35,000 range. You might find cheaper ones, but they could have higher mileage or more wear and tear. Don't be afraid to haggle a bit, especially if you spot any minor imperfections.",
+        "runningCosts": "Running a 2015 1.6 VTi petrol C4 is pretty reasonable. Fuel costs will be around 14-15 pence per mile, assuming petrol at \u00a31.50/litre and 48 mpg. Road tax (VED) for this era of C4 is typically around \u00a3180-\u00a3200 per year, depending on the exact CO2 emissions. Insurance will vary a lot based on your age, location, and driving history, but expect to pay roughly \u00a3400-\u00a3700 annually. Servicing costs are generally average for a car of this age and class.",
+        "targetPrice": 4500,
+        "trimReasoning": "The VTR+ trim is our top pick because it hits the sweet spot between features and cost. It usually comes with desirable upgrades like alloy wheels, automatic climate control, rear parking sensors, and a better infotainment system than the basic VTR, without pushing the price up too much like the top-spec Exclusive models. You get a much more comfortable and convenient driving experience for not much more money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player with MP3 compatibility",
+            "Remote central locking"
+          ],
+          "name": "VTR",
+          "priceNew": 17000,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Automatic climate control",
+            "Rear parking sensors",
+            "Bluetooth connectivity",
+            "Electric rear windows"
+          ],
+          "name": "VTR+",
+          "priceNew": 19000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Part-leather upholstery",
+            "Satellite navigation",
+            "Panoramic glass roof (optional)",
+            "Front parking sensors"
+          ],
+          "name": "Exclusive",
+          "priceNew": 21500,
+          "priceUsed": 5200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 550,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 84.4,
+            "value": 3800,
+            "year": "2027"
+          },
+          {
+            "percentage": 71.1,
+            "value": 3200,
+            "year": "2028"
+          },
+          {
+            "percentage": 60,
+            "value": 2700,
+            "year": "2029"
+          },
+          {
+            "percentage": 51.1,
+            "value": 2300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2015 Citroen C4 means you're getting a car that has already gone through its steepest depreciation curve. From this point onwards, the value loss will be much slower in absolute terms, making it a financially smart purchase if you plan to keep it for a few years. You're essentially letting someone else take the big hit.",
+        "totalValueLostPercent": 48.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 4250,
+          "source": "AutoTrader",
+          "title": "2015 Citroen C4 1.6 VTi VTR+ 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/2015/citroen-c4-vtr-plus"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 4700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2015 Citroen C4 1.6 VTi VTR+ Hatchback",
+          "url": "https://www.motors.co.uk/car-details/2015/citroen-c4-vtr-plus-petrol"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 3995,
+          "source": "Independent Dealer",
+          "title": "2015 Citroen C4 1.6 VTi VTR+ Manual",
+          "url": "https://www.cargurus.co.uk/car-details/2015/citroen-c4-vtr-plus-used"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

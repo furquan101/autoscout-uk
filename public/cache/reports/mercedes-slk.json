@@ -1,0 +1,161 @@
+{
+  "carName": "Mercedes SLK",
+  "slug": "mercedes-slk",
+  "generatedAt": "2026-03-24T18:11:31.655Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes SLK",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "184-306 hp",
+        "mpg": "35-45 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW Z4",
+          "Audi TT Roadster",
+          "Porsche Boxster"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Roof mechanism issues (leaks, motor failure, sensors)",
+          "Rust on older models (check wheel arches and sills)",
+          "Suspension component wear (bushes, shock absorbers)",
+          "Electrical gremlins (infotainment, sensors)",
+          "Brake and tyre wear (especially rear tyres)"
+        ],
+        "idealMileage": "40,000\n\u201360,000 miles",
+        "idealTrim": "SLK 250 AMG Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The Mercedes SLK is a fantastic choice if you're looking for a stylish, fun-to-drive convertible with a solid retractable hardtop. It offers a great blend of Mercedes' premium feel, decent performance, and that open-air experience. It's a bit of a head-turner and generally holds its value reasonably well for a sports car, especially now that the biggest depreciation hit is long gone. Plus, it's a Mercedes, so you get that sense of quality and comfort.",
+        "priceAnalysis": "For a well-maintained 2015 Mercedes SLK 250 AMG Sport with around 40,000-60,000 miles, you should be aiming to pay in the region of \u00a313,500 to \u00a315,500. Prices can vary a bit based on exact mileage, condition, and optional extras, but don't be afraid to negotiate, especially if you find one that's been sitting on a forecourt for a while. Always check the service history thoroughly!",
+        "runningCosts": "Running an SLK 250 will involve a few costs. Fuel-wise, at around 40 mpg and current petrol prices (approx. \u00a31.45/litre), you're looking at about 16.5p per mile. Road tax (VED) for a 2015 model will likely be around \u00a3220 per year, depending on its specific CO2 emissions. Insurance can vary widely based on your age, location, and driving history, but expect to pay anywhere from \u00a3500 to \u00a3900 annually. Servicing costs are typical for a premium brand, so budget for around \u00a3250-\u00a3500 for a minor/major service.",
+        "targetPrice": 14500,
+        "trimReasoning": "The SLK 250 AMG Sport is definitely the sweet spot. The 250 engine (often a 1.8L petrol or 2.1L diesel) gives you a great balance of power and economy, making it enjoyable without being overly expensive to run. The 'AMG Sport' trim adds a lot of visual appeal with its sportier body kit and larger alloy wheels, plus you often get a slightly firmer, more engaging ride thanks to the sports suspension. It just looks and feels a bit more special than the standard trims without jumping to the higher running costs of the V6 SLK 350."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Leather upholstery",
+            "Climate control",
+            "Bluetooth connectivity",
+            "DAB radio"
+          ],
+          "name": "SLK 200",
+          "priceNew": 32000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "AMG body styling",
+            "18-inch AMG alloy wheels",
+            "Sports suspension",
+            "Heated seats (often optional but common)",
+            "Nappa leather multi-function steering wheel",
+            "Cruise control"
+          ],
+          "name": "SLK 250 AMG Sport",
+          "priceNew": 36000,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "3.5L V6 engine",
+            "Larger brakes",
+            "Often higher standard specification",
+            "Memory package for seats and steering column",
+            "Harman Kardon Logic 7 surround sound system (optional)"
+          ],
+          "name": "SLK 350",
+          "priceNew": 42000,
+          "priceUsed": 17000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.1,
+            "value": 13500,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.2,
+            "value": 12500,
+            "year": "2028"
+          },
+          {
+            "percentage": 79.3,
+            "value": 11500,
+            "year": "2029"
+          },
+          {
+            "percentage": 72.4,
+            "value": 10500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The SLK has already gone through its steepest depreciation curve. Buying a 2015 model now means you're getting it at a point where its value loss will be much slower in the coming years. It's a great time to buy if you plan to keep it for a few years, as you won't see massive drops in value.",
+        "totalValueLostPercent": 27.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 13995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2015 Mercedes-Benz SLK 250 AMG Sport 1.8 2dr Auto",
+          "url": "https://www.motors.co.uk/car-details-example-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 14750,
+          "source": "AutoTrader",
+          "title": "2015 Mercedes-Benz SLK 250 AMG Sport 2.1 CDI 2dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details-example-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 13200,
+          "source": "Independent Dealer",
+          "title": "2015 Mercedes-Benz SLK 200 AMG Sport 1.8 2dr Manual",
+          "url": "https://www.independentdealer.co.uk/car-details-example-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "carName": "Volvo S90",
+  "slug": "volvo-s90",
+  "generatedAt": "2026-03-24T17:43:16.588Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo S90",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid Diesel",
+        "horsepower": "197 hp",
+        "mpg": "45-50 MPG",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series",
+          "Mercedes-Benz E-Class",
+          "Audi A6"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment (Sensus) system can sometimes glitch or freeze",
+          "Minor electrical gremlins (e.g., parking sensors, keyless entry)",
+          "AdBlue system issues on some diesel models",
+          "Air suspension problems (if fitted, less common on lower trims)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Momentum Pro",
+        "maxOwners": 2,
+        "modelReasoning": "The Volvo S90 is a fantastic choice if you're looking for a comfortable, safe, and stylish executive saloon without the hefty price tag of its German rivals when new. It offers a refined driving experience, a beautifully minimalist interior, and Volvo's legendary safety features. Buying one a few years old means you get a lot of car for your money, as premium saloons tend to depreciate quite a bit in their early years, making them a smart used buy.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old Volvo S90 Momentum Pro B4 (2021 model with around 30-50k miles) typically sells for around \u00a319,469. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You're getting a lot of luxury and technology for this price point, which is excellent value compared to buying new.",
+        "runningCosts": "For a Mild Hybrid Diesel S90, you can expect decent fuel economy, typically around 45-50 MPG, which works out to about 16p per mile with current diesel prices. Road tax (VED) for a 2021 model will be \u00a3190 per year, plus an additional \u00a3390 for 5 years if the car's new price was over \u00a340,000 (which most S90s were). Insurance costs can vary widely but typically fall in the \u00a3600-\u00a31000 per year range, depending on your age, location, and driving history.",
+        "targetPrice": 19469,
+        "trimReasoning": "The Momentum Pro trim is often the sweet spot for the S90. It builds on the already well-equipped Momentum with desirable upgrades like active bending LED headlights, a heated steering wheel, power passenger seat, and a reversing camera, without jumping to the higher price point of the Inscription or sportier R-Design trims. You get a great balance of luxury, technology, and value, making it a comfortable and practical choice for everyday driving."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Sensus Connect infotainment with 9-inch touchscreen",
+            "LED headlights",
+            "Heated front seats",
+            "Rear parking sensors",
+            "18-inch alloy wheels",
+            "Leather upholstery"
+          ],
+          "name": "Momentum",
+          "priceNew": 38000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "All Momentum features plus:",
+            "Active bending LED headlights",
+            "Heated steering wheel",
+            "Power passenger seat",
+            "Front parking sensors",
+            "Reversing camera",
+            "Power-operated bootlid"
+          ],
+          "name": "Momentum Pro",
+          "priceNew": 41000,
+          "priceUsed": 19000
+        },
+        {
+          "features": [
+            "All Momentum Pro features plus:",
+            "Sportier exterior styling (R-Design body kit)",
+            "R-Design specific sports seats",
+            "Stiffer sports suspension",
+            "Larger 19-inch alloy wheels",
+            "Black exterior accents"
+          ],
+          "name": "R-Design",
+          "priceNew": 43000,
+          "priceUsed": 21000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1745,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 19469,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 17132,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 15419,
+            "year": "2028"
+          },
+          {
+            "percentage": 10,
+            "value": 13877,
+            "year": "2029"
+          },
+          {
+            "percentage": 10,
+            "value": 12489,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a premium saloon like the S90 at 3-5 years old is a smart move because the steepest part of its depreciation curve has already passed. You're essentially letting the first owner take the biggest hit. From this point, the value loss becomes more gradual, meaning you'll likely retain a good portion of your investment over the next few years compared to buying new.",
+        "totalValueLostPercent": 35.86
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 19250,
+          "source": "AutoTrader",
+          "title": "2021 Volvo S90 2.0 B4D Momentum Pro Auto (Mild Hybrid)",
+          "url": "https://www.autotrader.co.uk/car-details/2021-volvo-s90-momentum-pro-b4d"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 19800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Volvo S90 2.0 B4D Momentum Pro Saloon Geartronic",
+          "url": "https://www.motors.co.uk/car-details/2021-volvo-s90-momentum-pro-b4d"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 18700,
+          "source": "Independent Dealer",
+          "title": "2020 Volvo S90 2.0 B4D Momentum Pro Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/2020-volvo-s90-momentum-pro-b4d"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

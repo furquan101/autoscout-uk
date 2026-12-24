@@ -1,0 +1,162 @@
+{
+  "carName": "Ford Ranger",
+  "slug": "ford-ranger-t6",
+  "generationContext": "T6 (P375) (2012\u20132022)",
+  "generatedAt": "2026-03-25T14:01:23.041Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Ranger",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "170-213 hp",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Hilux",
+          "Isuzu D-Max",
+          "Mitsubishi L200"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "DPF issues (especially with short journeys)",
+          "Rust on chassis and load bed (check thoroughly)",
+          "Wear on suspension components (leaf springs, bushes)",
+          "Infotainment system glitches"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Wildtrak",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Ranger is a fantastic choice if you need a versatile pickup that can handle both tough work and family duties. It's known for its strong engines, impressive towing capacity, and a surprisingly comfortable ride for a truck. The 2021 model benefits from the later T6.2 facelift, which brought in the more efficient 2.0L EcoBlue diesel engine and improved interior tech, making it a great balance of modern features and value.",
+        "priceAnalysis": "The UK used car market has seen some softening since the pandemic peaks, and pickups like the Ranger have followed suit. A 2021 Wildtrak with 30-50k miles should be around \u00a323,649. Prices can vary by condition, exact mileage, and optional extras, but this is a solid benchmark for a well-maintained example.",
+        "runningCosts": "Running a diesel Ranger means you'll be looking at around 23p per mile for fuel, based on current diesel prices and a realistic 30 mpg. Road tax (VED) for a commercial vehicle like this is around \u00a3320 per year. Insurance costs can vary a lot, but expect to pay roughly \u00a3600-\u00a31200 annually depending on your age, location, and driving history.",
+        "targetPrice": 23649,
+        "trimReasoning": "The Wildtrak trim is definitely the sweet spot for the Ranger. It gives you a great blend of rugged capability and creature comforts. You get a more aggressive look, better interior finishes, and usually more tech like a larger infotainment screen, sat-nav, and advanced driver aids. It also holds its value really well, making it a smart long-term buy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch steel wheels",
+            "Manual air conditioning",
+            "DAB radio with Bluetooth",
+            "Electric front windows",
+            "Rear differential lock"
+          ],
+          "name": "XL",
+          "priceNew": 26000,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Chrome exterior accents",
+            "Cruise control",
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors"
+          ],
+          "name": "XLT",
+          "priceNew": 32000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Sport styling pack",
+            "Leather upholstery",
+            "Satellite navigation",
+            "Reversing camera",
+            "Heated front seats",
+            "Power-folding mirrors"
+          ],
+          "name": "Wildtrak",
+          "priceNew": 38000,
+          "priceUsed": 20000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1815.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 23649,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 21047,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 19152,
+            "year": "2028"
+          },
+          {
+            "percentage": 74,
+            "value": 17620,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 16386,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Ranger in 2026 means you're past the steepest part of its depreciation curve. Pickups tend to hold their value better than regular cars, and by buying a 5-year-old model, you get a modern vehicle that's already taken a significant hit in value, leaving you with a more stable asset for the next few years.",
+        "totalValueLostPercent": 30.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 23995,
+          "source": "AutoTrader",
+          "title": "2021 Ford Ranger 2.0 EcoBlue Wildtrak Auto 4WD",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 17490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Ford Ranger 2.0 EcoBlue XLT Manual 4WD",
+          "url": "https://www.motors.co.uk/car-details/202002021234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 62000,
+          "price": 19500,
+          "source": "Independent Dealer",
+          "title": "2019 Ford Ranger 3.2 TDCi Wildtrak Auto 4WD",
+          "url": "https://www.cargurus.co.uk/car-details/201903031234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

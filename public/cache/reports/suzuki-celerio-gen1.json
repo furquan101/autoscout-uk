@@ -1,0 +1,160 @@
+{
+  "carName": "Suzuki Celerio",
+  "slug": "suzuki-celerio-gen1",
+  "generationContext": "1st Generation (2014\u20132021)",
+  "generatedAt": "2026-03-25T15:39:22.256Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Suzuki Celerio",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "67 hp",
+        "mpg": "65.7 mpg (combined)",
+        "reliabilityScore": "8/10",
+        "safetyRating": "3/5 stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Picanto",
+          "Hyundai i10",
+          "Dacia Sandero"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Clutch wear (especially on early models, check for slipping or heavy pedal)",
+          "Water ingress in the boot (check for damp carpets or rust)",
+          "Minor electrical glitches (e.g., warning lights, infotainment issues)",
+          "Brake judder (check for vibration when braking)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SZ3",
+        "maxOwners": 3,
+        "modelReasoning": "The Suzuki Celerio, from its 1st generation (2014\u20132021), is a fantastic little city car if you're looking for something incredibly cheap to buy and run. It's known for its no-frills approach, offering a surprisingly spacious interior for its size and excellent fuel economy. It's a solid choice for urban driving and short commutes, being easy to park and manoeuvre. We're focusing on the 2018 model as it's past any early build issues and offers a great balance of age, mileage, and value in the current used market.",
+        "priceAnalysis": "For a 2018 Suzuki Celerio SZ3 with around 30,000-50,000 miles, you should aim to pay around \u00a36,000. Prices can vary slightly based on condition, exact mileage, and optional extras, but this is a fair target for a well-maintained example. Newer models or top-spec SZ4s might creep up to \u00a36,500-\u00a37,000, while older or higher mileage SZ2s could be found for under \u00a35,000.",
+        "runningCosts": "Running a Celerio is super cheap! Fuel costs will be around 11p per mile, based on its excellent 65.7 mpg and current petrol prices. Road tax (VED) for a 2018 model is \u00a3190 per year. Insurance is also very affordable, typically falling into groups 7-10, making it one of the cheapest cars to insure. Overall, it's one of the most budget-friendly cars on the road.",
+        "targetPrice": 6000,
+        "trimReasoning": "The SZ3 trim is definitely the sweet spot for the Celerio. While the entry-level SZ2 is very basic, the SZ3 adds essential features like air conditioning, alloy wheels, and Bluetooth connectivity, which significantly improve the driving experience and resale value without a huge jump in price. The top-spec SZ4 adds a few more luxuries like rear electric windows and front fog lights, but the price increase isn't always justified for the extra kit."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD tuner",
+            "DAB radio",
+            "USB connectivity",
+            "Electric front windows",
+            "Remote central locking"
+          ],
+          "name": "SZ2",
+          "priceNew": 7999,
+          "priceUsed": 4750
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "14-inch alloy wheels",
+            "Bluetooth connectivity",
+            "Body-coloured door mirrors and handles",
+            "Rear privacy glass"
+          ],
+          "name": "SZ3",
+          "priceNew": 8999,
+          "priceUsed": 5750
+        },
+        {
+          "features": [
+            "Rear electric windows",
+            "Front fog lights",
+            "Chrome front grille accents",
+            "Polished alloy wheels",
+            "Rear parking sensors (optional on some models)"
+          ],
+          "name": "SZ4",
+          "priceNew": 9999,
+          "priceUsed": 6250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 450,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6000,
+            "year": "2026"
+          },
+          {
+            "percentage": 91.7,
+            "value": 5500,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.3,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 76.7,
+            "value": 4600,
+            "year": "2029"
+          },
+          {
+            "percentage": 70,
+            "value": 4200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Celerio now, especially a 2018 model, means you're getting it past its steepest depreciation curve. These cars are already at a very affordable price point, so while they will continue to lose value, the absolute amount lost each year will be relatively small. This makes it a great car to buy if you plan to keep it for a few years and want minimal financial hit from depreciation.",
+        "totalValueLostPercent": 30
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 5995,
+          "source": "AutoTrader",
+          "title": "2018 Suzuki Celerio 1.0 SZ3 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 6250,
+          "source": "Motors.co.uk",
+          "title": "2018 Suzuki Celerio 1.0 SZ4 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 5499,
+          "source": "Independent Dealer",
+          "title": "2018 Suzuki Celerio 1.0 SZ2 5dr Hatchback",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

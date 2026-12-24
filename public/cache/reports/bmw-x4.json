@@ -1,0 +1,163 @@
+{
+  "carName": "BMW X4",
+  "slug": "bmw-x4",
+  "generatedAt": "2026-03-24T16:02:44.289Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X4",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "265 hp",
+        "mpg": "Around 42 mpg",
+        "reliabilityScore": "Good (average for premium brands)",
+        "safetyRating": "5-star Euro NCAP (based on X3)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz GLC Coupe",
+          "Audi Q5 Sportback",
+          "Porsche Macan"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "iDrive system glitches",
+          "Suspension component wear (bushes, linkages)",
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys",
+          "Occasional electrical gremlins",
+          "Brake wear (can be accelerated due to vehicle weight)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "xDrive30d M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW X4 is a fantastic choice if you're looking for something that stands out from the crowd. It offers that sporty, coupe-like styling combined with the practicality and elevated driving position of an SUV. You get BMW's renowned driving dynamics, a high-quality interior, and a powerful yet relatively efficient diesel engine in the xDrive30d, making it great for both daily commutes and longer trips. It feels premium and offers a comfortable, engaging drive.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old BMW X4 xDrive30d M Sport with 30-50k miles, a fair price is around \u00a328,740. You might see prices vary by a few thousand pounds depending on the exact mileage, condition, and optional extras fitted. Always haggle a bit, but this figure gives you a solid benchmark.",
+        "runningCosts": "For the xDrive30d diesel, you're looking at fuel costs of about \u00a30.16 per mile, assuming current diesel prices and around 42 mpg. Road tax (VED) for a 2021 model that likely cost over \u00a340k new will be \u00a3580 per year for the first five years, then \u00a3190 annually. Insurance can be a bit pricey for a premium SUV, typically ranging from \u00a3700-\u00a31200 per year depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 28740,
+        "trimReasoning": "The xDrive30d M Sport trim is the sweet spot for the X4. You get a powerful 3.0-litre diesel engine that's smooth and offers plenty of torque, making it effortless to drive. The M Sport trim adds a much more aggressive and stylish look with its body kit, larger alloy wheels, and sportier interior touches. It also often comes with M Sport suspension, which, while a bit firmer, enhances the driving experience without being overly harsh for daily use. It's the most popular trim, meaning better resale value too."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "BMW Navigation System",
+            "Front and rear parking sensors",
+            "LED headlights",
+            "Heated front seats",
+            "Automatic tailgate"
+          ],
+          "name": "xLine",
+          "priceNew": 48000,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "M Sport exterior styling package",
+            "M Sport suspension",
+            "Larger M Sport alloy wheels",
+            "Sport seats",
+            "M Sport leather steering wheel",
+            "Ambient lighting"
+          ],
+          "name": "M Sport",
+          "priceNew": 52000,
+          "priceUsed": 29500
+        },
+        {
+          "features": [
+            "More powerful engine (326 hp)",
+            "M Sport differential",
+            "Adaptive M suspension",
+            "Performance braking system",
+            "Specific M Sport styling accents",
+            "Upgraded exhaust system"
+          ],
+          "name": "M40d",
+          "priceNew": 62000,
+          "priceUsed": 37000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2471,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 28740,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 25866,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 23279,
+            "year": "2028"
+          },
+          {
+            "percentage": 30,
+            "value": 20951,
+            "year": "2029"
+          },
+          {
+            "percentage": 34,
+            "value": 18856,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old X4 like a 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much more financially sensible purchase. You get a relatively modern car with most of its life ahead of it, without paying the hefty new car premium.",
+        "totalValueLostPercent": 34.39
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 28995,
+          "source": "AutoTrader",
+          "title": "2021 BMW X4 xDrive30d M Sport Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021/bmw-x4/xdrive30d-m-sport"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 27850,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW X4 xDrive30d M Sport 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2021/bmw-x4/xdrive30d-m-sport"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 29990,
+          "source": "Independent Dealer",
+          "title": "2021 BMW X4 xDrive30d M Sport Pro Pack",
+          "url": "https://www.cargurus.co.uk/car-details/2021/bmw-x4/xdrive30d-m-sport-pro-pack"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

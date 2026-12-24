@@ -1,0 +1,160 @@
+{
+  "carName": "BMW 8 Series",
+  "slug": "bmw-8-series-g15",
+  "generationContext": "G15 (2018\u2013present)",
+  "generatedAt": "2026-03-25T13:31:39.715Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 8 Series",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "320 hp",
+        "mpg": "40-45 MPG",
+        "reliabilityScore": "7/10 (Above average for a luxury car, but complex)",
+        "safetyRating": "5-star (Euro NCAP equivalent, based on similar BMW models)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A7 Sportback",
+          "Mercedes-Benz CLS",
+          "Porsche Panamera"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "iDrive/infotainment glitches",
+          "Electrical sensor issues",
+          "Air suspension components (if fitted)",
+          "Rapid brake wear on performance models"
+        ],
+        "idealMileage": "30,000\n\n50,000 miles",
+        "idealTrim": "840d M Sport Gran Coupe",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW 8 Series Gran Coupe is a fantastic choice if you're looking for a stylish, luxurious, and powerful four-door coupe that stands out from the crowd. The G15 generation, launched in 2018, offers a blend of grand touring comfort and sporty dynamics. The 2021 model year is a sweet spot because it's past the initial steep depreciation, often still benefits from some manufacturer warranty or extended warranty options, and any early production kinks would have been ironed out. It's a sophisticated car that feels special every time you get behind the wheel.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW 840d M Sport Gran Coupe with 30,000-50,000 miles typically sells for around \u00a331,990. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Be prepared to negotiate slightly, but don't expect huge discounts on desirable specs.",
+        "runningCosts": "For the 840d diesel, you're looking at fuel costs of around 21p per mile, assuming current diesel prices of \u00a31.50/litre and 40 MPG. Road tax (VED) for a 2021 model will be \u00a3580 per year for the first five years (due to the luxury car supplement for cars over \u00a340k new), dropping to \u00a3190 per year afterwards. Insurance will be on the higher side, likely in the range of \u00a31,000-\u00a32,000+ annually, depending on your age, location, and driving history. Servicing costs for a premium BMW can also be substantial, so factor in a few hundred pounds a year for routine maintenance.",
+        "targetPrice": 31990,
+        "trimReasoning": "The 840d M Sport Gran Coupe is arguably the best value in the range. The 3.0-litre diesel engine offers a fantastic blend of strong performance (320hp) and surprisingly good fuel economy for such a large, powerful car. It's perfect for long journeys, providing effortless cruising and plenty of torque. The M Sport trim adds a more aggressive styling package, sportier suspension, and enhanced interior features, making it feel more special without the significantly higher running costs of the V8 M850i."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "340hp 3.0L Petrol Engine",
+            "M Sport Styling",
+            "Adaptive M Suspension",
+            "Harman Kardon Sound System",
+            "Heated Leather Seats"
+          ],
+          "name": "840i Gran Coupe M Sport",
+          "priceNew": 78000,
+          "priceUsed": 28000
+        },
+        {
+          "features": [
+            "320hp 3.0L Diesel Engine",
+            "M Sport Styling",
+            "xDrive All-Wheel Drive",
+            "Professional Navigation",
+            "Parking Assistant Plus"
+          ],
+          "name": "840d Gran Coupe M Sport",
+          "priceNew": 82000,
+          "priceUsed": 30000
+        },
+        {
+          "features": [
+            "530hp 4.4L Twin-Turbo V8",
+            "M Sport Differential",
+            "Integral Active Steering",
+            "Laserlight Headlights",
+            "Ventilated Seats"
+          ],
+          "name": "M850i xDrive Gran Coupe",
+          "priceNew": 98000,
+          "priceUsed": 40000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3247.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 31990,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.5,
+            "value": 28000,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.6,
+            "value": 24500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.2,
+            "value": 21500,
+            "year": "2029"
+          },
+          {
+            "percentage": 59.4,
+            "value": 19000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're getting the car at its sweet spot, after the steepest initial depreciation has occurred. The value has dropped significantly from new, but it's still a relatively modern car with many years of life left, offering a great balance of luxury, performance, and value for money.",
+        "totalValueLostPercent": 40.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 31495,
+          "source": "AutoTrader",
+          "title": "2021 BMW 8 Series 840d M Sport Gran Coupe",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 30990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 BMW 8 Series 840d M Sport Gran Coupe xDrive",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 32990,
+          "source": "Independent Dealer",
+          "title": "2021 BMW 8 Series 840d M Sport Gran Coupe Pro Nav",
+          "url": "https://www.independentdealer.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

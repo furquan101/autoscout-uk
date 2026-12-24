@@ -1,0 +1,162 @@
+{
+  "carName": "Volkswagen CC",
+  "slug": "volkswagen-cc-gen1",
+  "generationContext": "1st Generation (2008\u20132011)",
+  "generatedAt": "2026-03-25T16:06:05.682Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen CC",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140-170 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (based on Passat)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A5 Sportback",
+          "BMW 3 Series Saloon",
+          "Skoda Superb"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "DSG gearbox mechatronic unit failure (if fitted)",
+          "DPF (Diesel Particulate Filter) blockages if not driven regularly on motorways",
+          "EGR valve issues",
+          "Water ingress into boot or footwells due to blocked drains",
+          "Wear in suspension bushes and components"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "GT",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen CC, especially from its first generation (originally Passat CC), offers a fantastic blend of style, comfort, and practicality without breaking the bank. It's essentially a more stylish, coup\u00e9-like version of the reliable Passat, making it a great choice if you want something a bit more distinctive than a standard saloon. It's a superb motorway cruiser, quiet and comfortable, and the 2.0 TDI engine is generally robust if well-maintained, offering good fuel economy.",
+        "priceAnalysis": "For a 2010-2011 Volkswagen CC 2.0 TDI GT with around 80,000-120,000 miles, you should expect to pay in the region of \u00a35,000-\u00a36,000. Prices can vary based on condition, service history, and specific features, but this range represents a well-maintained example in the current UK used market.",
+        "runningCosts": "Running a 2.0 TDI CC will involve: Fuel costs of around 14-16 pence per mile, assuming 45-55 mpg and current diesel prices. Road tax (VED) for a 2010 model will likely be around \u00a3230 per year, depending on the exact CO2 emissions. Insurance costs are highly variable but expect to pay \u00a3400-\u00a3700 annually for a typical driver. Servicing costs are standard for a Volkswagen diesel.",
+        "targetPrice": 5500,
+        "trimReasoning": "The GT trim is definitely the sweet spot for the 1st generation CC. It adds desirable features like leather/Alcantara upholstery, heated front seats, satellite navigation, front and rear parking sensors, and larger alloy wheels, significantly enhancing comfort and the overall premium feel without a huge jump in price compared to the base models. It offers the best balance of luxury and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Air conditioning",
+            "Electric windows",
+            "CD/radio with MP3 compatibility",
+            "Cloth upholstery"
+          ],
+          "name": "S",
+          "priceNew": 21000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather/Alcantara upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "GT",
+          "priceNew": 25000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "R-Line body styling kit",
+            "18-inch 'Mallory' alloy wheels",
+            "Sport suspension",
+            "R-Line specific interior trim",
+            "Leather multifunction steering wheel"
+          ],
+          "name": "R-Line",
+          "priceNew": 27000,
+          "priceUsed": 6000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 550,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.3,
+            "value": 4800,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.4,
+            "value": 4200,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.3,
+            "value": 3700,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 3300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car has already taken its biggest depreciation hit. You're buying it at a point where its value is relatively stable, meaning you won't lose a huge amount of money in absolute terms over the next few years, making it a very cost-effective purchase.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 5295,
+          "source": "AutoTrader",
+          "title": "2010 Volkswagen CC 2.0 TDI GT 4dr Diesel Manual",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 4850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 Volkswagen CC 2.0 TDI GT DSG 4dr Diesel Automatic",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 5990,
+          "source": "Independent Dealer",
+          "title": "2010 Volkswagen CC 2.0 TDI R-Line 4dr Diesel Manual",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

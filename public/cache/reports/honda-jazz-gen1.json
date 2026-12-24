@@ -1,0 +1,160 @@
+{
+  "carName": "Honda Jazz",
+  "slug": "honda-jazz-gen1",
+  "generationContext": "GD (2002\u20132008)",
+  "generatedAt": "2026-03-25T13:04:25.233Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda Jazz",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "82 hp (1.4 i-DSI)",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4/5 stars (Euro NCAP 2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Yaris (2006-2011)",
+          "Ford Fiesta (2002-2008)",
+          "Vauxhall Corsa (2006-2014)"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "CVT gearbox issues (pre-2005 models, if not serviced)",
+          "Ignition coil pack failures",
+          "Catalytic converter issues",
+          "Rust on rear arches and sills",
+          "Air conditioning leaks"
+        ],
+        "idealMileage": "75,000\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Honda Jazz from this era (GD generation, 2002-2008) is a fantastic choice if you're looking for a super reliable, incredibly practical, and economical small car. It's famous for its 'Magic Seats' which offer amazing interior flexibility, making it feel much bigger than it is. It's cheap to run, easy to drive, and Honda's reputation for bulletproof reliability means it'll likely keep going for many more years with basic maintenance.",
+        "priceAnalysis": "For a 2006 Honda Jazz, you're looking at a car that has already taken its major depreciation hit. Prices are very stable now, primarily reflecting condition, mileage, and service history rather than age alone. You'll find good examples between \u00a32,000 and \u00a33,000. Be wary of anything significantly cheaper unless it's a project car.",
+        "runningCosts": "Fuel: At current petrol prices (approx. \u00a31.45/litre), with 50 mpg, you're looking at around 13p per mile. Road Tax (VED): For a 2006 1.4L model, VED is typically in Band F or G, costing around \u00a3180-\u00a3220 per year. Insurance: Group 10-15, so it's generally affordable, but always get a quote based on your personal details.",
+        "targetPrice": 2500,
+        "trimReasoning": "The SE trim offers a great balance. It usually comes with air conditioning, electric windows all around, and alloy wheels, which are nice creature comforts without pushing the price up too much. The 'Sport' trim adds a slightly firmer suspension and body kit, which isn't essential for most buyers, and the base 'S' trim can feel a bit sparse."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Remote central locking",
+            "Driver and passenger airbags"
+          ],
+          "name": "S",
+          "priceNew": 10500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric rear windows",
+            "Alloy wheels",
+            "Body-coloured bumpers",
+            "Magic Seats"
+          ],
+          "name": "SE",
+          "priceNew": 11500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Side skirts",
+            "Front fog lights",
+            "Leather steering wheel",
+            "Unique alloy wheels"
+          ],
+          "name": "Sport",
+          "priceNew": 12500,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 2350,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 2200,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 2050,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 1900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It's already lost almost all its value, so future losses will be minimal, typically only a few hundred pounds a year. This means you're unlikely to lose much money if you decide to sell it in a few years, assuming you keep it in good condition.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 85000,
+          "price": 2650,
+          "source": "Independent Dealer",
+          "title": "2006 Honda Jazz 1.4 SE, Manual, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Fair",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Honda Jazz 1.2 S, Low Mileage for Year",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 2800,
+          "source": "AutoTrader",
+          "title": "2005 Honda Jazz 1.4 Sport, Well Maintained",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

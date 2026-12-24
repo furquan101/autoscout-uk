@@ -1,0 +1,162 @@
+{
+  "carName": "Aston Martin DBX",
+  "slug": "aston-martin-dbx",
+  "generatedAt": "2026-03-24T17:46:35.307Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Aston Martin DBX",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "542 bhp",
+        "mpg": "19.8 mpg (combined)",
+        "reliabilityScore": "Below average for mainstream cars, but typical for a low-volume luxury brand. Expect higher maintenance.",
+        "safetyRating": "Not rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Lamborghini Urus",
+          "Bentley Bentayga V8",
+          "Porsche Cayenne Turbo"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (though improved with updates)",
+          "Minor electrical gremlins (e.g., sensor faults)",
+          "Potential for air suspension issues (listen for unusual noises, check ride height)",
+          "Interior trim rattles or squeaks (common in early models)"
+        ],
+        "idealMileage": "15,000\u201325,000 miles",
+        "idealTrim": "DBX V8 (well-optioned)",
+        "maxOwners": 2,
+        "modelReasoning": "If you're looking for an SUV that truly stands out and offers a proper Aston Martin driving experience, the DBX is a fantastic choice. It combines the practicality of an SUV with the stunning looks, luxurious interior, and thrilling performance you'd expect from the brand. It's surprisingly capable both on-road and off, making it a versatile luxury vehicle. Buying a used one means you avoid the massive initial depreciation, making it a much more sensible (relatively speaking!) purchase.",
+        "priceAnalysis": "The DBX, like most ultra-luxury cars, suffers significant depreciation in its first few years. This is great news for used buyers! A 2021 model has already taken the biggest hit, meaning you can get into a nearly new Aston Martin for a fraction of its original price. Prices are now stabilising somewhat, but you'll still see a gradual decline. Our target price reflects a well-maintained, mid-mileage example.",
+        "runningCosts": "Running a DBX isn't cheap, as you'd expect. Fuel costs will be high due to its powerful V8 engine and low MPG, expect around 36p per mile at current petrol prices. Road tax (VED) for cars registered after April 2017 with a list price over \u00a340,000 is \u00a3580 per year (\u00a3190 standard rate + \u00a3390 luxury car supplement). Insurance will be very expensive, likely \u00a32,000-\u00a35,000+ annually depending on your personal circumstances. Servicing is also main dealer only and costly.",
+        "targetPrice": 105000,
+        "trimReasoning": "The standard DBX V8 is the sweet spot for value. While the DBX707 offers more power, it commands a significant premium and hasn't depreciated as much yet. The V8 is already incredibly fast and luxurious, and finding one with desirable options like the Sport Pack, upgraded audio, or specific interior finishes will give you the best experience without overspending on the '707' badge. Focus on condition and service history over chasing the absolute top-spec."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "4.0L Twin-Turbo V8 engine",
+            "All-wheel drive",
+            "Adaptive air suspension",
+            "Full leather interior",
+            "10.25-inch infotainment screen",
+            "22-inch alloy wheels"
+          ],
+          "name": "DBX V8",
+          "priceNew": 160000,
+          "priceUsed": 100000
+        },
+        {
+          "features": [
+            "All DBX V8 features",
+            "Sport Exhaust",
+            "Dark exterior trim package",
+            "Sports seats",
+            "Carbon fibre interior trim options",
+            "Upgraded sound system"
+          ],
+          "name": "DBX V8 (Well-Optioned)",
+          "priceNew": 175000,
+          "priceUsed": 110000
+        },
+        {
+          "features": [
+            "697 bhp 4.0L Twin-Turbo V8 engine",
+            "Enhanced 9-speed automatic transmission",
+            "Carbon ceramic brakes",
+            "Unique exterior styling (grille, diffuser, spoiler)",
+            "Sport+ driving mode",
+            "Specific 23-inch alloy wheels"
+          ],
+          "name": "DBX707",
+          "priceNew": 195000,
+          "priceUsed": 150000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 5000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 105000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.5,
+            "value": 95000,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.9,
+            "value": 87000,
+            "year": "2028"
+          },
+          {
+            "percentage": 76.2,
+            "value": 80000,
+            "year": "2029"
+          },
+          {
+            "percentage": 71.4,
+            "value": 75000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The biggest depreciation hit for the DBX happens in its first 2-3 years. Buying a 2021 model means you're stepping in after this initial steep drop, allowing you to enjoy the car without suffering the most significant loss in value. While it will continue to depreciate, the curve flattens out, offering better value retention compared to buying new.",
+        "totalValueLostPercent": 28.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 22500,
+          "price": 107995,
+          "source": "AutoTrader",
+          "title": "2021 Aston Martin DBX 4.0 V8 Auto 4WD Euro 6 (s/s) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 18000,
+          "price": 104500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Aston Martin DBX 4.0 V8 (542bhp) SUV Petrol Automatic",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28000,
+          "price": 99990,
+          "source": "Independent Dealer",
+          "title": "2020 Aston Martin DBX 4.0 V8 Auto 4WD 5dr - Full Aston History",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

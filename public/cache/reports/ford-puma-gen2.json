@@ -1,0 +1,157 @@
+{
+  "carName": "Ford Puma",
+  "slug": "ford-puma-gen2",
+  "generationContext": "Second Generation (2019\u2013present)",
+  "generatedAt": "2026-03-25T07:48:46.259Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Puma",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "125-155 hp",
+        "mpg": "41\u201346 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "Renault Captur",
+          "Peugeot 2008"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Mild-hybrid battery issues (some early models)",
+          "Infotainment glitches with the SYNC system",
+          "Rear axle noise (less common)",
+          "Stiff or rattling boot floor mechanism (Megabox)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "ST-Line X",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Puma is a fantastic choice if you're looking for a small SUV that's genuinely fun to drive. It handles really well, feels agile, and the 1.0 EcoBoost mild-hybrid engine offers a great balance of performance and fuel efficiency. It's also surprisingly practical for its size, especially with the clever 'Megabox' storage under the boot floor. Buying a 2021 model means you're getting a car that's past its initial depreciation hit but still feels modern and has plenty of life left.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Ford Puma 1.0T ST-Line X with around 30-50k miles typically sells for around \u00a312,428. Prices can vary slightly based on exact mileage, condition, and specific optional extras, but this is a solid benchmark for a good example.",
+        "runningCosts": "Running costs for the Puma are pretty reasonable. You can expect real-world fuel economy of 41-46 mpg, which at current petrol prices (around \u00a31.50/litre) works out to roughly 16p per mile. Road tax for a 2021 1.0 EcoBoost mild-hybrid is \u00a3190 per year. Insurance is generally moderate, sitting in groups 13-18 depending on the exact spec and your personal circumstances.",
+        "targetPrice": 12428,
+        "trimReasoning": "The ST-Line X trim is definitely the sweet spot for the Puma. It builds on the sporty ST-Line styling with a more aggressive body kit and sport suspension, but crucially adds a lot of desirable features that make it feel more premium. You get a fantastic B&O sound system, privacy glass, larger alloy wheels, and a more advanced infotainment setup, all without a huge jump in price compared to the standard ST-Line. It offers the best blend of looks, features, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen with Sat Nav",
+            "Rear Parking Sensors",
+            "Cruise Control",
+            "Apple CarPlay/Android Auto"
+          ],
+          "name": "Titanium",
+          "priceNew": 22000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "ST-Line body styling kit",
+            "Sport suspension",
+            "Flat-bottom steering wheel",
+            "12.3-inch digital instrument cluster"
+          ],
+          "name": "ST-Line",
+          "priceNew": 23500,
+          "priceUsed": 11800
+        },
+        {
+          "features": [
+            "B&O Premium Sound System",
+            "Privacy Glass",
+            "Larger 18-inch alloy wheels",
+            "Red stitching interior accents"
+          ],
+          "name": "ST-Line X",
+          "priceNew": 25000,
+          "priceUsed": 12428
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 807,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12428,
+            "year": "2026"
+          },
+          {
+            "percentage": 6.6,
+            "value": 11600,
+            "year": "2027"
+          },
+          {
+            "percentage": 6.9,
+            "value": 10800,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.4,
+            "value": 10000,
+            "year": "2029"
+          },
+          {
+            "percentage": 8,
+            "value": 9200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Puma now means you're getting it after the steepest part of its depreciation curve. The initial big drop in value has already happened, so you'll lose less money year-on-year compared to buying new. It's a great time to pick one up and enjoy relatively stable resale values for the next few years.",
+        "totalValueLostPercent": 26
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 35500,
+          "price": 12500,
+          "source": "AutoTrader",
+          "title": "2021 Ford Puma 1.0 EcoBoost mHEV ST-Line X 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021/ford/puma/st-line-x/example"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 42100,
+          "price": 11900,
+          "source": "Motors.co.uk",
+          "title": "Ford Puma 1.0 EcoBoost Hybrid ST-Line 5dr",
+          "url": "https://www.motors.co.uk/car-details/2021/ford/puma/st-line/example"
+        },
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 48700,
+          "price": 11200,
+          "source": "Independent Dealer",
+          "title": "2021 Ford Puma 1.0 EcoBoost Titanium 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/ford/puma/titanium/example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

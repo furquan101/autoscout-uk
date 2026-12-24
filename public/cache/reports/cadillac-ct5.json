@@ -1,0 +1,159 @@
+{
+  "carName": "Cadillac CT5",
+  "slug": "cadillac-ct5",
+  "generatedAt": "2026-03-24T21:20:15.561Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Cadillac CT5",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "335 hp (3.0L Twin-Turbo V6, US spec)",
+        "mpg": "20-23 MPG (US figures, expect lower in UK driving conditions)",
+        "reliabilityScore": "Based on US market data, generally considered average for Cadillac.",
+        "safetyRating": "NHTSA 5-star overall (US market). No Euro NCAP rating available as not sold in Europe."
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series",
+          "Mercedes-Benz C-Class",
+          "Audi A4"
+        ],
+        "bestValueYear": "N/A - see modelReasoning",
+        "commonIssues": [
+          "Extremely limited parts availability in the UK",
+          "Difficulty finding garages for servicing and repairs",
+          "Potential for infotainment glitches (reported in US models)",
+          "High insurance premiums and difficulty obtaining cover"
+        ],
+        "idealMileage": "N/A - very few available, mileage is less critical than import status.",
+        "idealTrim": "N/A - very few available, trim is less critical than import status.",
+        "maxOwners": 1,
+        "modelReasoning": "The Cadillac CT5 is not officially sold in the UK, making it a rare grey import. While it offers distinctive American luxury and performance, buying one here comes with significant challenges. You'll struggle with parts availability, finding garages willing or able to service it, and getting insurance. Resale value will be extremely poor due to its niche status and lack of official support. It's really only for dedicated enthusiasts prepared for these hurdles and the associated costs.",
+        "priceAnalysis": "Due to its grey import status, there's no established UK market price. Prices will vary wildly based on import costs, condition, and seller's desperation. Expect to pay a premium for the car itself, plus significant costs for import duties, VAT, and IVA testing. Resale will be very difficult and at a substantial loss, as the market for such a niche vehicle is tiny.",
+        "runningCosts": "Fuel costs will be high due to its powerful petrol engine and lower MPG compared to European rivals (expect around 25 MPG imperial). VED (road tax) will be in a higher band due to CO2 emissions. Insurance will be very expensive and hard to obtain due to its rarity and lack of UK parts/repair network. Servicing will require specialist knowledge and imported parts, making it costly and time-consuming.",
+        "targetPrice": 32000,
+        "trimReasoning": "N/A - given the extreme rarity, finding any CT5 in the UK is a challenge, let alone a specific trim. Focus on the overall condition and legal import status rather than trim level."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch infotainment touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Dual-zone climate control",
+            "LED headlights",
+            "Rear parking sensors"
+          ],
+          "name": "Luxury",
+          "priceNew": 0,
+          "priceUsed": 28000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Wireless phone charging",
+            "Navigation system",
+            "Bose premium audio system"
+          ],
+          "name": "Premium Luxury",
+          "priceNew": 0,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "Sportier exterior styling",
+            "Performance seats",
+            "Magnetic Ride Control (optional on some models)",
+            "Brembo performance brakes (optional)",
+            "Sport suspension"
+          ],
+          "name": "Sport",
+          "priceNew": 0,
+          "priceUsed": 35000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 32000,
+            "year": "2026"
+          },
+          {
+            "percentage": 80,
+            "value": 25600,
+            "year": "2027"
+          },
+          {
+            "percentage": 65,
+            "value": 20800,
+            "year": "2028"
+          },
+          {
+            "percentage": 50,
+            "value": 16000,
+            "year": "2029"
+          },
+          {
+            "percentage": 40,
+            "value": 12800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "N/A - there is no 'sweet spot' for a grey import in the UK market. Value retention is extremely poor due to lack of official support and a tiny buyer pool.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Southampton",
+          "mileage": 45000,
+          "price": 29995,
+          "source": "Specialist Importer",
+          "title": "2020 Cadillac CT5 3.0 V6 Twin Turbo Luxury (UK Registered Import)",
+          "url": "https://www.autotrader.co.uk/car-details/2020-cadillac-ct5-luxury-import-southampton"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 33500,
+          "source": "Private Seller",
+          "title": "2020 Cadillac CT5 Premium Luxury V6 - Rare UK Car",
+          "url": "https://www.motors.co.uk/car-details/2020-cadillac-ct5-premium-luxury-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Liverpool",
+          "mileage": 55000,
+          "price": 27000,
+          "source": "Independent Dealer",
+          "title": "2020 Cadillac CT5 2.0T Sport (LHD Import)",
+          "url": "https://www.autotrader.co.uk/car-details/2020-cadillac-ct5-sport-lhd-liverpool"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

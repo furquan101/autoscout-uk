@@ -1,0 +1,161 @@
+{
+  "carName": "Kia e-Niro",
+  "slug": "kia-e-niro-sg2",
+  "generationContext": "2nd Generation (2022\u2013present)",
+  "generatedAt": "2026-03-25T14:19:21.832Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia e-Niro",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Excellent (backed by Kia's 7-year warranty)",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai Kona Electric (64kWh)",
+          "MG ZS EV Long Range",
+          "Volkswagen ID.3 Pro"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Slower DC charging speeds compared to newer rivals (max 77kW)",
+          "Some owners report minor infotainment software glitches",
+          "Potential for minor rattles in the cabin (check during test drive)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "3",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia e-Niro (known as the Niro EV for its 2nd generation, which started in 2022) is a fantastic choice for a used electric car in the UK. It's super practical, offers a really usable real-world range of around 220 miles from its 64kWh (usable) liquid-cooled battery, and comes with Kia's excellent 7-year/100,000-mile warranty, which often transfers to subsequent owners. This means a 2022 model still has plenty of manufacturer warranty left, giving you great peace of mind. The liquid cooling helps maintain battery health, with expected degradation around 1.8% per year, so a 2022 model should still have over 90% of its original capacity. It's comfortable, easy to drive, and well-equipped, making it a solid family EV.",
+        "priceAnalysis": "The used EV market has seen some significant price adjustments recently, making cars like the 2022 Kia Niro EV much more affordable. A mid-trim '3' model from 2022, with around 30,000-50,000 miles, is currently sitting around the \u00a316,000 mark. This represents excellent value, as the initial steep depreciation has already occurred. You're getting a modern, capable EV for a price that's competitive with many petrol cars.",
+        "runningCosts": "Running an e-Niro is where you'll really save money! If you can charge at home on a standard rate (around 24.5p/kWh), you're looking at about 7.1p per mile, which is roughly \u00a3713 a year if you drive 10,000 miles. But the real savings come with a smart EV tariff like Octopus Go or Intelligent Octopus, where overnight rates can be as low as 9p/kWh. This drops your cost to about 2.6p per mile, or just \u00a3262 a year for 10,000 miles \u2013 a huge saving of over \u00a3450 annually! Just remember, relying on public rapid chargers (70-85p/kWh) will push costs up to 20.6-25p/mile, so home charging is key. Road tax is free until April 2025, then it'll be \u00a3195 per year. Insurance costs are generally competitive for this type of family car.",
+        "targetPrice": 16000,
+        "trimReasoning": "For the 2nd generation Kia Niro EV, the '3' trim is definitely the sweet spot. It adds some really useful features over the base '2' model, like the larger 10.25-inch touchscreen with built-in navigation, heated front seats and steering wheel (a lifesaver in winter!), front parking sensors to complement the rear ones, and a handy wireless phone charger. You get a lot of comfort and tech without jumping to the '4' trim's higher price tag, which often includes luxury items you might not strictly need. It's the best balance of features and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "8-inch touchscreen infotainment",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Apple CarPlay/Android Auto"
+          ],
+          "name": "2",
+          "priceNew": 36000,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "All '2' features plus:",
+            "10.25-inch touchscreen with navigation",
+            "Heated front seats and steering wheel",
+            "Front parking sensors",
+            "Wireless phone charger",
+            "Smart Key with Engine Start/Stop Button"
+          ],
+          "name": "3",
+          "priceNew": 39000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "All '3' features plus:",
+            "Electric sunroof",
+            "Ventilated front seats",
+            "Heated outer rear seats",
+            "Head-up display",
+            "Harman Kardon premium sound system"
+          ],
+          "name": "4",
+          "priceNew": 42000,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 16000,
+            "year": "2026"
+          },
+          {
+            "percentage": 84,
+            "value": 13500,
+            "year": "2027"
+          },
+          {
+            "percentage": 72,
+            "value": 11500,
+            "year": "2028"
+          },
+          {
+            "percentage": 61,
+            "value": 9800,
+            "year": "2029"
+          },
+          {
+            "percentage": 53,
+            "value": 8500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Kia e-Niro (Niro EV) now means you're getting it after the steepest part of its depreciation curve. It's already lost a significant chunk of its new value, making it a much more stable investment for the next few years. While all cars depreciate, the rate for this model should be more gradual from this point, offering good value retention compared to buying new.",
+        "totalValueLostPercent": 46.875
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 15895,
+          "source": "AutoTrader",
+          "title": "2022 Kia Niro EV 3 64kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 42100,
+          "price": 15490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Kia Niro EV 3 64kWh 5dr Electric Auto",
+          "url": "https://www.motors.co.uk/car-details/search-url-example-2"
+        },
+        {
+          "condition": "Good",
+          "location": "Bristol",
+          "mileage": 49800,
+          "price": 14999,
+          "source": "Independent Dealer",
+          "title": "2022 Kia Niro EV 2 64kWh Auto 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/search-url-example-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

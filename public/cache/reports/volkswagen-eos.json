@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen Eos",
+  "slug": "volkswagen-eos",
+  "generatedAt": "2026-03-24T18:52:36.356Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Eos",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "160-200 hp (depending on engine)",
+        "mpg": "35-40 mpg (combined)",
+        "reliabilityScore": "Average (3/5 stars, with convertible roof being a potential weak point)",
+        "safetyRating": "5 stars (Euro NCAP 2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A3 Cabriolet",
+          "BMW 1 Series Convertible",
+          "Mazda MX-5 (different class, but great fun)",
+          "Peugeot 308 CC"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Retractable hardtop mechanism failure (motors, sensors, leaks)",
+          "Water ingress into the cabin (often from blocked drain tubes or roof seals)",
+          "Electrical gremlins (windows, sensors, infotainment)",
+          "Timing chain wear on some TSI engines (listen for rattles on startup)",
+          "DSG gearbox issues (if equipped, check for jerky shifts or hesitation)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Eos is a great choice if you're looking for an affordable convertible with a solid retractable hardtop roof, meaning you get the best of both worlds: open-air motoring and coup\u00e9-like security and refinement. It's based on the Golf platform, so it drives well and feels like a proper VW inside. For its age, it still offers a decent level of comfort and features, making it a good value proposition for sunny days.",
+        "priceAnalysis": "The Eos has already taken its biggest depreciation hit, so you're buying it at a point where values are relatively stable. Prices for good examples have bottomed out, making it an attractive option for a second car or a fun weekend cruiser. Expect to pay a bit more for lower mileage or higher-spec GT models, but the sweet spot is definitely in the mid-range trims.",
+        "runningCosts": "For a 2.0 TSI petrol engine, you're looking at around 18p per mile for fuel, based on current petrol prices and average MPG. Road tax (VED) for a 2012 model will likely be in the region of \u00a3260-\u00a3300 per year, depending on the specific engine's CO2 emissions. Insurance costs will vary widely based on your personal circumstances, but expect it to be moderate for a 2.0L convertible. Maintenance can be a bit higher than a standard Golf due to the complex roof mechanism, so factor that in.",
+        "targetPrice": 6500,
+        "trimReasoning": "The SE trim hits the sweet spot for the Eos. It comes with a good balance of features like climate control, alloy wheels, and parking sensors, without pushing the price up too much. You get a comfortable and well-equipped car for everyday use, but still enjoy the convertible experience. Higher trims like Sport or GT add a bit more luxury or sportiness, but the SE offers the best value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric windows",
+            "CD player",
+            "16-inch steel wheels"
+          ],
+          "name": "S",
+          "priceNew": 20000,
+          "priceUsed": 4800
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "Automatic headlights and wipers",
+            "17-inch alloy wheels",
+            "Cruise control"
+          ],
+          "name": "SE",
+          "priceNew": 23000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Sport suspension",
+            "18-inch alloy wheels"
+          ],
+          "name": "GT",
+          "priceNew": 27000,
+          "priceUsed": 8000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 600,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 6500,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 5850,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 5265,
+            "year": "2028"
+          },
+          {
+            "percentage": 10,
+            "value": 4738,
+            "year": "2029"
+          },
+          {
+            "percentage": 10,
+            "value": 4264,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Eos has already depreciated significantly, meaning you're buying it at a point where its value loss will be much slower in monetary terms. While it will continue to lose value, the percentage loss on your initial purchase price will be less dramatic than buying a newer car. This makes it a good time to buy if you plan to keep it for a few years and enjoy the convertible experience without a huge financial hit.",
+        "totalValueLostPercent": 70
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 6295,
+          "source": "AutoTrader",
+          "title": "2012 Volkswagen Eos 2.0 TSI SE Convertible",
+          "url": "https://www.autotrader.co.uk/car-details/2024XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 5990,
+          "source": "Motors.co.uk",
+          "title": "VW Eos 2.0 TSI SE Convertible 2dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/2024XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 68000,
+          "price": 7150,
+          "source": "Independent Dealer",
+          "title": "Volkswagen Eos 2.0 TSI GT Convertible, Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/2024XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

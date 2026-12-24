@@ -1,0 +1,157 @@
+{
+  "carName": "Renault Modus",
+  "slug": "renault-modus-gen1",
+  "generationContext": "1st Generation (2004\u20132012)",
+  "generatedAt": "2026-03-25T17:49:42.348Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Modus",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "98 hp (1.4 16V)",
+        "mpg": "42 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Jazz",
+          "Nissan Note",
+          "Vauxhall Meriva"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Suspension wear (bushes, springs, shock absorbers)",
+          "Power steering pump failures (electric system)",
+          "Gearbox issues (especially automatic 'Proactive' transmissions)",
+          "Catalytic converter failure",
+          "Rust on sills and wheel arches"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Modus, particularly from the 2009 model year, is a great little car if you're looking for something super affordable and practical. It's like a mini MPV, so you get a surprising amount of space inside for its compact size, making it really easy to park and navigate city streets. It was also quite advanced for its time in terms of safety, achieving a 5-star Euro NCAP rating. It's a no-frills, honest car that's cheap to buy and generally straightforward to maintain, perfect for a first car or a second family runabout.",
+        "priceAnalysis": "For a 2009 Renault Modus, you're looking at the very budget end of the market. Prices have bottomed out, meaning you won't lose much more money on depreciation. A good condition 2009 Modus with reasonable mileage (60k-90k) should be available for around \u00a31,800-\u00a32,500. Be wary of anything significantly cheaper unless you're prepared for immediate repairs.",
+        "runningCosts": "Running costs are pretty low. For a 1.4 16V petrol engine, you can expect around 42 mpg, which works out to about 14.5p per mile in fuel at current prices (\u00a31.28/litre). Road tax (VED) for a 2009 1.4L petrol is typically around \u00a3180 per year. Insurance groups are low, so premiums should be quite affordable, likely in the \u00a3300-\u00a3600 range depending on your age and driving history. Maintenance is generally inexpensive, but watch out for common issues.",
+        "targetPrice": 2200,
+        "trimReasoning": "The Dynamique trim offers the best balance of features without adding too much complexity or cost. You usually get things like alloy wheels, air conditioning, electric windows all round, and a better stereo, which make daily driving much more comfortable. It's a step up from the basic Authentique or Expression trims without being overly fancy, and at this age, the price difference between trims is minimal, so you might as well go for the one with more creature comforts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Front electric windows",
+            "CD player"
+          ],
+          "name": "Authentique",
+          "priceNew": 9995,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Body-coloured bumpers",
+            "Remote central locking"
+          ],
+          "name": "Expression",
+          "priceNew": 10995,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Automatic headlights and wipers",
+            "Electric rear windows",
+            "Front fog lights"
+          ],
+          "name": "Dynamique",
+          "priceNew": 11995,
+          "priceUsed": 2200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 1900,
+            "year": "2027"
+          },
+          {
+            "percentage": 73,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 59,
+            "value": 1300,
+            "year": "2029"
+          },
+          {
+            "percentage": 45,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2009 model year is a sweet spot because it's late enough in the 1st generation's production run that most early manufacturing quirks would have been ironed out, but it's still old enough that its depreciation has largely flattened out. You're buying it at close to its minimum value, so while it will continue to lose a small amount each year, the percentage loss on your initial purchase will be less impactful than buying a slightly newer, more expensive car.",
+        "totalValueLostPercent": 55
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2150,
+          "source": "AutoTrader",
+          "title": "2009 Renault Modus 1.4 16V Dynamique 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 1995,
+          "source": "Motors.co.uk Dealer",
+          "title": "Renault Modus 1.2 Expression Manual Petrol",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 69000,
+          "price": 2400,
+          "source": "Independent Dealer",
+          "title": "2009 Renault Modus 1.4 Dynamique, Low Mileage",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

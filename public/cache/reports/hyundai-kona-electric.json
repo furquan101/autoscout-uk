@@ -1,0 +1,167 @@
+{
+  "carName": "Hyundai Kona Electric",
+  "slug": "hyundai-kona-electric",
+  "generationContext": null,
+  "generatedAt": "2026-04-18T11:02:33.212Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai Kona Electric",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "136 hp",
+        "mpg": "4.1 mi/kWh equivalent",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf 40kWh",
+          "MG4",
+          "Peugeot e-208"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Modest charging speed (max 100kW DC)",
+          "Some hard interior plastics",
+          "Not a sporty drive",
+          "A recall for the eCall system where VIN information may not be sent in an emergency (check if resolved)."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 2,
+        "modelReasoning": "The Hyundai Kona Electric is a fantastic choice if you're looking for a practical, reliable, and efficient electric car. It offers a decent real-world range for daily commutes and longer trips, especially with its liquid-cooled battery which helps maintain battery health over time. It's easy to drive, has a good amount of tech, and running costs are super low, making it a smart buy for anyone wanting to switch to electric.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 3-4 year old Hyundai Kona Electric (like a 2022 model) in a mid-range trim with 30,000-50,000 miles typically sells for around \u00a314,000. This is a really competitive price for an EV with a usable 36kWh battery and a real-world range of about 147 miles. The liquid-cooled battery means you can expect good long-term health, with degradation around 1.8% per year, so a 4-year-old model should still have around 93% of its original capacity.",
+        "runningCosts": "Running a Kona Electric is incredibly cheap, especially if you can charge at home. On a standard home electricity tariff (around 24.5p/kWh), it costs about 6p per mile, which works out to roughly \u00a3600 a year for 10,000 miles. If you have a smart meter and an EV-friendly tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to an amazing 2.2p per mile, costing only about \u00a3220 a year for 10,000 miles! That's a saving of \u00a3380 a year. Just try to avoid relying on expensive public rapid chargers (17.1\u201320.7p/mile) for daily use. Road tax is currently free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance typically falls into group 25-33, so it's fairly reasonable.",
+        "targetPrice": 14000,
+        "trimReasoning": "The 'Premium' trim is definitely the sweet spot for value. It adds some really nice-to-have features over the base 'SE Connect', like the larger 10.25-inch touchscreen with built-in sat-nav, a Krell premium sound system, heated front seats, and a heated steering wheel. These features significantly improve the driving experience without pushing the price up too much, giving you a great balance of comfort, tech, and affordability."
+      },
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 36kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "8-inch touchscreen infotainment system",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Adaptive cruise control"
+          ],
+          "name": "SE Connect",
+          "priceNew": 30000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen with sat-nav",
+            "Krell premium audio system",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Front parking sensors",
+            "Wireless phone charging"
+          ],
+          "name": "Premium",
+          "priceNew": 32000,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Ventilated front seats",
+            "Electric driver's seat",
+            "Head-up display",
+            "Blind-spot monitoring",
+            "Sunroof (model year dependent)"
+          ],
+          "name": "Ultimate",
+          "priceNew": 35000,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 14000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.7,
+            "value": 12500,
+            "year": "2027"
+          },
+          {
+            "percentage": 12,
+            "value": 11000,
+            "year": "2028"
+          },
+          {
+            "percentage": 10.9,
+            "value": 9800,
+            "year": "2029"
+          },
+          {
+            "percentage": 10.2,
+            "value": 8800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The initial steep depreciation hit for the Kona Electric has largely passed, making a 3-4 year old model a smart purchase. You're buying it after the biggest value drop, so your future depreciation will be much slower in absolute terms, meaning you'll lose less money each year compared to buying new.",
+        "totalValueLostPercent": 37.14
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 13800,
+          "source": "AutoTrader",
+          "title": "2022 Hyundai Kona Electric Premium 39kWh",
+          "url": "https://www.autotrader.co.uk/car-search?make=hyundai&model=kona%20electric&year-from=2022&trim=premium",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/hyundai_kona_electric.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 13500,
+          "source": "Motors.co.uk",
+          "title": "2022 Hyundai Kona Electric Premium 39kWh Auto",
+          "url": "https://www.motors.co.uk/car-search?make=hyundai&model=kona%20electric&year-from=2022&trim=premium",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/hyundai_kona_electric.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 14250,
+          "source": "Independent Dealer",
+          "title": "2022 Hyundai Kona Electric Premium 39kWh",
+          "url": "https://www.autotrader.co.uk/car-search?make=hyundai&model=kona%20electric&year-from=2022&trim=premium",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/hyundai_kona_electric.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 36kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    }
+  }
+}

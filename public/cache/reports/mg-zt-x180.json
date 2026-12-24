@@ -1,0 +1,165 @@
+{
+  "carName": "MG ZT",
+  "slug": "mg-zt-x180",
+  "generationContext": "X180 (2001\u20132005)",
+  "generatedAt": "2026-03-25T17:17:21.181Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG ZT",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "135-190 hp",
+        "mpg": "25-45 mpg",
+        "reliabilityScore": "Below Average",
+        "safetyRating": "Not rated by modern Euro NCAP standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo ST220",
+          "Vauxhall Vectra GSi",
+          "BMW 3 Series (E46)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Head gasket failure (1.8T K-series engine)",
+          "Cooling system leaks",
+          "Electrical gremlins (windows, central locking)",
+          "Suspension bush wear",
+          "Rust on sills and wheel arches",
+          "Inlet manifold issues (2.5 KV6 engine)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "ZT 190",
+        "maxOwners": 5,
+        "modelReasoning": "The MG ZT, based on the comfortable Rover 75, offers a unique blend of British charm, a surprisingly sporty drive, and a comfortable interior. It's a bit of a cult classic now, offering a lot of car for very little money. While it has a reputation for some mechanical quirks, particularly with the K-series engine, a well-maintained example, especially with the BMW diesel or the KV6 petrol, can be a rewarding and distinctive choice. It's not for everyone, but if you appreciate its character and are prepared for potential maintenance, it's a fun retro saloon.",
+        "priceAnalysis": "Prices for the MG ZT have bottomed out, meaning you can pick up a decent example for a very low cost. The key is finding one that has been well-looked after, as neglected cars can quickly become money pits. Expect to pay more for well-documented service history and recent work addressing common issues. The market is driven by enthusiasts now, so pristine examples might command a slight premium.",
+        "runningCosts": "Running costs can be a mixed bag. Fuel economy for the V6 petrol is around 25-30 mpg, while the 1.8T might manage 30-35 mpg. The 2.0 CDTi diesel is the most economical, often achieving 40-45 mpg. Road tax (VED) for a 2004 model will be based on engine size, typically around \u00a3325-\u00a3395 per year. Insurance will vary, but for an older, less common car, it might be surprisingly reasonable for experienced drivers, but parts can be harder to source and more expensive for some specific components. Maintenance is the biggest variable; budget for potential repairs, especially if common issues haven't been addressed.",
+        "targetPrice": 3000,
+        "trimReasoning": "The ZT 190, with its 2.5-litre KV6 engine, offers a smooth, characterful power delivery that really suits the car's sporty-yet-refined nature. It's a step up in performance and feel from the 1.8T, and while it has its own specific maintenance points (like the inlet manifold), it avoids the notorious head gasket issues of the K-series. For those prioritising economy and robustness, the ZT 135 CDTi (with the BMW diesel engine) is an excellent alternative, known for its strong torque and better fuel efficiency."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "Half-leather sports seats",
+            "Climate control",
+            "CD player",
+            "Electric windows"
+          ],
+          "name": "ZT 160",
+          "priceNew": 19000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Full leather sports seats",
+            "Upgraded sound system",
+            "Cruise control",
+            "Traction control",
+            "Unique exterior styling elements"
+          ],
+          "name": "ZT 190",
+          "priceNew": 21000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Cloth sports seats",
+            "Climate control",
+            "Electric windows",
+            "Trip computer",
+            "Diesel engine"
+          ],
+          "name": "ZT 135 CDTi",
+          "priceNew": 20000,
+          "priceUsed": 2500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3000,
+            "year": "2026"
+          },
+          {
+            "percentage": 97,
+            "value": 2900,
+            "year": "2027"
+          },
+          {
+            "percentage": 93,
+            "value": 2800,
+            "year": "2028"
+          },
+          {
+            "percentage": 90,
+            "value": 2700,
+            "year": "2029"
+          },
+          {
+            "percentage": 87,
+            "value": 2600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG ZT has already depreciated almost as much as it ever will. Buying one now means you're getting it at or very near its absolute floor value. Future depreciation will be minimal in monetary terms, often less than the cost of a good service. The main 'cost' will be maintenance and keeping it on the road, rather than losing value on the car itself. Well-maintained examples might even see a slight increase in value among enthusiasts.",
+        "totalValueLostPercent": 10
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 2850,
+          "source": "AutoTrader",
+          "title": "2004 MG ZT 190 2.5 V6 Saloon - Full Leather, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/2004/MG/ZT/190/V6/Birmingham"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2003 MG ZT 135 CDTi - Diesel, Long MOT",
+          "url": "https://www.motors.co.uk/car-details/2003/MG/ZT/135/CDTi/Manchester"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 75000,
+          "price": 3750,
+          "source": "Independent Dealer",
+          "title": "2005 MG ZT 190+ 2.5 V6 - Low Mileage, Enthusiast Owned",
+          "url": "https://www.independentdealer.co.uk/car-details/2005/MG/ZT/190+/V6/Bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

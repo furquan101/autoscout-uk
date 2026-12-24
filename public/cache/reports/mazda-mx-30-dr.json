@@ -1,0 +1,159 @@
+{
+  "carName": "Mazda MX-30",
+  "slug": "mazda-mx-30-dr",
+  "generationContext": "DR (2020\u2013present)",
+  "generatedAt": "2026-03-25T14:38:41.384Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mazda MX-30",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "143 hp",
+        "mpg": "124 miles (WLTP range)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG ZS EV",
+          "Hyundai Kona Electric",
+          "Nissan Leaf"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Limited range (124 miles WLTP) might not suit all drivers",
+          "Rear-hinged 'freestyle' doors can be less practical for frequent rear passenger use"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Makoto",
+        "maxOwners": 2,
+        "modelReasoning": "The Mazda MX-30 is a solid choice if you're looking for a stylish, well-built electric car primarily for city driving and shorter commutes. It drives really nicely, with that typical Mazda 'fun-to-drive' feel, and the interior is a lovely place to be with its sustainable materials. Mazda has a great reputation for reliability, and while the MX-30's range is its main limitation, it's perfectly adequate for many people's daily needs. Plus, its unique design really stands out from the crowd.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the MX-30 much more affordable. A 2022 Makoto trim with around 30-50k miles is currently a fantastic deal at around \u00a39,795. This reflects the general softening of the used EV market, especially for models with more modest ranges, offering excellent value for money compared to their new price.",
+        "runningCosts": "Running an MX-30 is pretty cheap! If you charge at home on a standard tariff, you're looking at about 9.7p per mile. But if you switch to a smart tariff like Octopus Go or Intelligent Octopus, which offers cheaper overnight rates, that drops to a super-low 2.1p per mile. For 10,000 miles a year, that's roughly \u00a3210! Road tax is free until April 2025, then it'll be \u00a3195 per year. Insurance costs will vary, but generally, it's comparable to other compact SUVs.",
+        "targetPrice": 9795,
+        "trimReasoning": "The Makoto trim is definitely the one to go for. It's the top-spec model, so you get all the bells and whistles without a huge jump in price on the used market. This means you'll enjoy features like a premium Bose sound system, a 360-degree camera, heated steering wheel, and a sunroof, making the driving experience much more comfortable and luxurious. Given the current used prices, the extra features of the Makoto offer superb value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8.8-inch infotainment screen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Adaptive cruise control",
+            "LED headlights"
+          ],
+          "name": "SE-L Lux",
+          "priceNew": 28500,
+          "priceUsed": 7800
+        },
+        {
+          "features": [
+            "Heated front seats",
+            "Power-adjustable driver's seat",
+            "Keyless entry",
+            "Front parking sensors",
+            "Reversing camera"
+          ],
+          "name": "Sport Lux",
+          "priceNew": 30500,
+          "priceUsed": 8800
+        },
+        {
+          "features": [
+            "Bose premium sound system",
+            "360-degree camera",
+            "Heated steering wheel",
+            "Sunroof",
+            "Driver monitoring system",
+            "Unique interior trim"
+          ],
+          "name": "Makoto",
+          "priceNew": 32500,
+          "priceUsed": 9795
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 932.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9795,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 8325,
+            "year": "2027"
+          },
+          {
+            "percentage": 74.8,
+            "value": 7326,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.3,
+            "value": 6593,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.9,
+            "value": 6065,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the MX-30 at a great time! The initial steep depreciation from new has already happened, especially with the recent EV market adjustments. By picking up a 3-4 year old model, you're letting the first owner take the biggest hit. While EVs will continue to depreciate, the rate should slow down, meaning you'll lose less money year-on-year compared to buying new.",
+        "totalValueLostPercent": 38.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 9495,
+          "source": "AutoTrader",
+          "title": "2022 Mazda MX-30 35.5kWh Makoto Auto 5dr Electric",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 9895,
+          "source": "Motors.co.uk",
+          "title": "2022 Mazda MX-30 35.5kWh Makoto Auto 5dr Electric",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 9250,
+          "source": "Independent Dealer",
+          "title": "2022 Mazda MX-30 35.5kWh Makoto Auto 5dr Electric",
+          "url": "https://www.independentdealer.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

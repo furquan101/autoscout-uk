@@ -1,0 +1,157 @@
+{
+  "carName": "Skoda Enyaq",
+  "slug": "skoda-enyaq-gen1",
+  "generationContext": "1st Generation (2020\u2013present)",
+  "generatedAt": "2026-03-25T15:24:00.683Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Enyaq",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "177 hp",
+        "mpg": "~3.4 mi/kWh",
+        "reliabilityScore": "85% (Above Average)",
+        "safetyRating": "5 Stars (Euro NCAP 2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen ID.4",
+          "Cupra Born",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Early software glitches (mostly resolved by updates)",
+          "Infotainment system occasional lag",
+          "Some reports of 12V battery drain (less common in newer models)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "iV 60 Loft",
+        "maxOwners": 2,
+        "modelReasoning": "The Skoda Enyaq is a fantastic choice if you're looking for a practical, comfortable, and family-friendly electric SUV. It offers a good real-world range, especially for daily driving, and benefits from Skoda's reputation for solid build quality. The 58kWh usable battery (in the iV 60 model) is liquid-cooled, which is great for battery longevity and consistent charging performance. With an expected degradation of around 1.8% per year, a 2022 model should still have excellent battery health, likely around 91% State of Health (SoH) by 2027, giving you about 52.78kWh remaining.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making the Enyaq iV 60 a real bargain. For a 2022 model, you should aim to pay around \u00a317,000. This price reflects the general softening of the used EV market, especially after new car price cuts from brands like Tesla. It's a great opportunity to get a relatively new, well-equipped EV at a much lower price than it would have been a year or two ago. The liquid-cooled battery system also adds confidence in its long-term value and performance.",
+        "runningCosts": "Running an Enyaq can be incredibly cheap, especially if you charge at home on a smart EV tariff. On a standard home rate (around 24.5p/kWh), you're looking at about 7.1p per mile, which is roughly \u00a3714 a year for 10,000 miles. But if you switch to a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 2.6p per mile, or just \u00a3262 a year for 10,000 miles! That's a saving of over \u00a3450 a year. Just be mindful that public rapid chargers are much more expensive (20.6\u201325p/mile), so try to rely on home charging. Road tax is free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally mid-range for an electric SUV, so get a few quotes.",
+        "targetPrice": 17000,
+        "trimReasoning": "The iV 60 Loft trim offers the best balance of features and value. It comes with a great 13-inch infotainment system, 19-inch alloy wheels, heated front seats, and parking sensors, giving you plenty of modern tech and comfort without pushing the price up too much. Higher trims like Suite or Sportline add more luxury or sportiness but often aren't worth the extra cash on the used market, as the Loft already feels very well-equipped."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch Proteus alloy wheels",
+            "13-inch infotainment touchscreen",
+            "Heated front seats",
+            "Rear parking sensors",
+            "LED headlights"
+          ],
+          "name": "iV 60 Loft",
+          "priceNew": 39000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "20-inch Vega alloy wheels",
+            "Sustainable interior materials (wool/recycled bottles)",
+            "Electric driver's seat with memory",
+            "Full LED Matrix headlights"
+          ],
+          "name": "iV 60 Lodge",
+          "priceNew": 40000,
+          "priceUsed": 17500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Electric front seats with memory and lumbar support",
+            "Chrome exterior detailing",
+            "Acoustic front side windows"
+          ],
+          "name": "iV 60 Suite",
+          "priceNew": 42000,
+          "priceUsed": 18500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1434.5,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 17000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 14960,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 13464,
+            "year": "2028"
+          },
+          {
+            "percentage": 9,
+            "value": 12252,
+            "year": "2029"
+          },
+          {
+            "percentage": 8,
+            "value": 11262,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Skoda Enyaq in 2026 means you're picking it up after the steepest part of its depreciation curve has already passed. EVs, especially newer models, tend to lose a significant chunk of their value in the first few years. By opting for a 3-4 year old model, you benefit from a much lower purchase price while still getting a car that's modern, has good battery health, and plenty of warranty remaining. The depreciation will continue, but at a slower, more predictable rate.",
+        "totalValueLostPercent": 33.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 16895,
+          "source": "AutoTrader",
+          "title": "2022 Skoda Enyaq iV 60 Loft 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 17250,
+          "source": "Motors.co.uk",
+          "title": "Skoda Enyaq iV 60 Loft 58kWh Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 35000,
+          "price": 17490,
+          "source": "Independent Dealer",
+          "title": "2022 Skoda Enyaq iV 60 Loft Electric Estate",
+          "url": "https://www.independentdealer.co.uk/car-details/2022XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

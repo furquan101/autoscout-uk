@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Laguna",
+  "slug": "renault-laguna-x74",
+  "generationContext": "Laguna II (2001\u20132007)",
+  "generatedAt": "2026-03-25T17:48:31.421Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Laguna",
+      "year": 2005,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "120-130 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "2/5",
+        "safetyRating": "5-star Euro NCAP (2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk3)",
+          "Vauxhall Vectra (C)",
+          "Peugeot 407"
+        ],
+        "bestValueYear": "2005",
+        "commonIssues": [
+          "Electrical gremlins (especially key card and dashboard displays)",
+          "Window regulator failures",
+          "Turbocharger issues (diesel models)",
+          "Suspension component wear (bushes, ball joints)",
+          "Injector problems (diesel)",
+          "Power steering pump leaks"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Laguna II was a bold, stylish car for its time, known for its comfortable ride and spacious interior. It was also one of the first cars to achieve a 5-star Euro NCAP safety rating, which was a huge selling point. However, its reputation was severely hampered by widespread reliability issues, particularly with electronics and key cards, especially in earlier models. By 2005, some of these issues were supposedly ironed out with the facelift, making it a slightly less risky, but still budget-friendly, option if you're prepared for potential quirks. It's now a very cheap way to get a lot of car for your money, but it's definitely a 'buy with your eyes open' kind of purchase.",
+        "priceAnalysis": "Prices for the Laguna II are now at rock bottom, reflecting its age and historical reliability concerns. You'll find them for well under \u00a32,000, making them incredibly cheap to buy. The challenge isn't the purchase price, but the potential for repair costs. A good service history and evidence of previous electrical work are crucial.",
+        "runningCosts": "For a 2005 1.9 dCi Diesel: Fuel costs will be around 15-18p per mile (assuming 47mpg and diesel at ~\u00a31.55/litre). Road tax (VED) for a 2005 1.9 dCi would likely be in Band G or H, so around \u00a3220-\u00a3290 per year. Insurance will vary greatly by driver, but expect it to be on the cheaper side due to the car's low value and age, likely in groups 15-20. Maintenance can be a wildcard due to common issues.",
+        "targetPrice": 1800,
+        "trimReasoning": "The Dynamique trim offers a good balance of sporty looks and decent equipment without going overboard on complex electronics that might fail. You'll typically get alloy wheels, climate control, and better seats, making it a more pleasant place to be than the basic Authentique, but often for a very similar price on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Manual air conditioning",
+            "Remote central locking"
+          ],
+          "name": "Authentique",
+          "priceNew": 15000,
+          "priceUsed": 1000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Automatic headlights and wipers",
+            "Climate control",
+            "Electric rear windows"
+          ],
+          "name": "Expression",
+          "priceNew": 17000,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Half-leather sports seats",
+            "Cruise control",
+            "Rear parking sensors",
+            "Upgraded sound system"
+          ],
+          "name": "Dynamique",
+          "priceNew": 19000,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 1600,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 1400,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 1200,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Laguna II has long passed its main depreciation curve. You're buying it at or near its absolute lowest value. While it won't lose much money in raw pounds, its percentage loss could still feel significant if you only keep it for a year or two and it drops another few hundred quid. The real 'sweet spot' for this car was probably 5-7 years ago when it was still relatively modern but had shed most of its value. Now, it's a very cheap car that will continue to slowly decline in value until it's worth little more than scrap.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 1750,
+          "source": "AutoTrader",
+          "title": "2005 Renault Laguna 1.9 dCi Dynamique 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 1600,
+          "source": "Motors.co.uk Dealer",
+          "title": "2006 Renault Laguna 2.0 16V Expression 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 110000,
+          "price": 1200,
+          "source": "Independent Dealer",
+          "title": "2004 Renault Laguna 1.9 dCi Authentique 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

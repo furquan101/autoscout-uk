@@ -1,0 +1,161 @@
+{
+  "carName": "BMW M3",
+  "slug": "bmw-m3-e90",
+  "generationContext": "E90/E92/E93 M3 (2007\u20132013)",
+  "generatedAt": "2026-03-25T19:31:10.606Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M3",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "414 bhp",
+        "mpg": "18-24 MPG (real-world)",
+        "reliabilityScore": "7/10 (requires specialist care)",
+        "safetyRating": "5-star Euro NCAP (for standard 3 Series)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz C63 AMG (W204)",
+          "Audi RS4 (B7)",
+          "Porsche Cayman S (987)"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Rod bearing wear (critical, often preventative maintenance is done)",
+          "Throttle actuator failure",
+          "EDC (Electronic Damper Control) issues (if fitted)",
+          "Differential leaks",
+          "VANOS solenoid failures"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "E92 M3 Coupe",
+        "maxOwners": 4,
+        "modelReasoning": "The E9x generation BMW M3 is a truly special car, often considered the last of the 'analogue' M3s thanks to its glorious, high-revving naturally aspirated 4.0-litre V8 engine. It delivers an intoxicating driving experience with incredible throttle response and a fantastic soundtrack. It's a proper driver's car that feels connected and engaging, making it a future classic. While it demands attention and maintenance, the reward is a truly unique performance machine.",
+        "priceAnalysis": "For a 2010 E92 M3 Coupe in good condition with around 60,000-80,000 miles, you should expect to pay in the region of \u00a322,000-\u00a327,000. Prices for these cars have largely stabilised and are even starting to creep up for well-maintained examples, as they become more sought after by enthusiasts. Don't be afraid to negotiate, but be prepared to pay a fair price for a car with a solid service history and evidence of preventative maintenance.",
+        "runningCosts": "Running an E9x M3 isn't cheap, but you know that going in! Fuel economy is around 18-24 MPG, so at current petrol prices (Super Unleaded ~\u00a31.50/litre), you're looking at roughly 33p per mile. Road tax (VED) for a car registered in 2010 will be the higher rate, around \u00a3695 per year. Insurance will be significant, likely \u00a31,000-\u00a32,500+ annually depending on your age, location, and driving history. Maintenance is the big one: these cars require specialist care, and parts can be expensive. Budget at least \u00a31,000-\u00a32,000 annually for servicing, potential repairs, and preventative work like rod bearing replacements if not already done.",
+        "targetPrice": 24500,
+        "trimReasoning": "The E92 M3 Coupe is arguably the most iconic and desirable body style of this generation. It offers the best balance of classic M3 looks, chassis rigidity, and driving purity. While the E90 Saloon offers more practicality and the E93 Convertible open-top motoring, the Coupe is the one that truly captures the essence of the M3. A 2010 model benefits from the minor LCI (facelift) updates, including revised iDrive, making it a slightly more refined package than earlier cars."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "4.0L V8 engine",
+            "Manual or DCT gearbox",
+            "iDrive infotainment system",
+            "Leather interior",
+            "M-specific suspension and brakes"
+          ],
+          "name": "E90 M3 Saloon",
+          "priceNew": 50000,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "4.0L V8 engine",
+            "Manual or DCT gearbox",
+            "Sport seats",
+            "Bi-Xenon headlights",
+            "18-inch alloy wheels (optional 19-inch)"
+          ],
+          "name": "E92 M3 Coupe",
+          "priceNew": 52000,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "Retractable hardtop roof",
+            "Heated seats",
+            "Parking sensors",
+            "Enhanced sound system options",
+            "Optional Electronic Damper Control (EDC)"
+          ],
+          "name": "E93 M3 Convertible",
+          "priceNew": 55000,
+          "priceUsed": 21000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 24500,
+            "year": "2026"
+          },
+          {
+            "percentage": 98,
+            "value": 24000,
+            "year": "2027"
+          },
+          {
+            "percentage": 97.1,
+            "value": 23800,
+            "year": "2028"
+          },
+          {
+            "percentage": 96.7,
+            "value": 23700,
+            "year": "2029"
+          },
+          {
+            "percentage": 96.3,
+            "value": 23600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The E9x M3 has largely passed its steepest depreciation curve. Buying now means you're getting into a car that is either holding its value very well or potentially starting to appreciate, especially for well-maintained examples. It's becoming a modern classic, so future value retention is expected to be strong, making it a good 'investment' for an enthusiast.",
+        "totalValueLostPercent": 3.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 23995,
+          "source": "AutoTrader",
+          "title": "2010 BMW M3 4.0 V8 E92 Coupe DCT",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 25490,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW M3 4.0 V8 E92 Manual, Full Service History",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 81000,
+          "price": 21999,
+          "source": "Independent Dealer",
+          "title": "2009 BMW M3 E90 Saloon, EDC, Rod Bearings Done",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

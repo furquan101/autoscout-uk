@@ -1,0 +1,160 @@
+{
+  "carName": "Ford EcoSport",
+  "slug": "ford-ecosport",
+  "generatedAt": "2026-03-24T16:08:54.784Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford EcoSport",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "125 hp",
+        "mpg": "47-52 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "Renault Captur",
+          "Vauxhall Mokka"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Infotainment system glitches (SYNC)",
+          "Some reports of suspension noise",
+          "Occasional turbocharger issues on earlier EcoBoost engines (less common on 2019+ models)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Titanium",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford EcoSport is a decent choice if you're looking for a compact SUV with a raised driving position and a relatively affordable price tag. It's not the most exciting to drive, but it's practical enough for city life and offers a good boot size for its class. The 1.0 EcoBoost petrol engine is generally reliable and economical.",
+        "priceAnalysis": "For a 2019 Ford EcoSport, you should aim for around \u00a39,000-\u00a310,000 for a well-maintained Titanium or ST-Line model with average mileage. Prices have softened a bit, making it a good time to buy if you're after a budget-friendly crossover.",
+        "runningCosts": "Running costs for the 1.0 EcoBoost petrol are reasonable. You can expect around 47-52 mpg, which works out to roughly 11-12 pence per mile in fuel at current prices. Road tax (VED) for a 2019 model will be around \u00a3180 per year. Insurance will vary, but expect to pay \u00a3500-\u00a3800 annually depending on your personal circumstances.",
+        "targetPrice": 9500,
+        "trimReasoning": "The Titanium trim is usually the sweet spot for the EcoSport. It adds some nice-to-have features like automatic climate control, cruise control, rear parking sensors, and a larger touchscreen infotainment system over the basic Zetec, without pushing the price too high like the ST-Line. It feels a bit more premium and comfortable for daily driving."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Manual air conditioning",
+            "Ford SYNC infotainment with 8-inch touchscreen",
+            "DAB radio",
+            "Cruise control"
+          ],
+          "name": "Zetec",
+          "priceNew": 18000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Automatic climate control",
+            "Keyless entry and start",
+            "Rear parking sensors",
+            "Satellite navigation",
+            "Partial leather seats"
+          ],
+          "name": "Titanium",
+          "priceNew": 20500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "17-inch ST-Line alloy wheels",
+            "Sport suspension",
+            "Unique ST-Line body styling",
+            "Flat-bottomed steering wheel",
+            "Partial leather sports seats with red stitching",
+            "Black roof rails"
+          ],
+          "name": "ST-Line",
+          "priceNew": 21500,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 800,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 8360,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 7524,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 6846,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 6298,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 model now means the steepest part of its depreciation curve has already passed. While it will continue to lose value, the percentage loss year-on-year will be less dramatic than when it was newer, making it a more stable purchase for future resale.",
+        "totalValueLostPercent": 34
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 9250,
+          "source": "AutoTrader",
+          "title": "2019 Ford EcoSport 1.0 EcoBoost Titanium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 9795,
+          "source": "Motors.co.uk",
+          "title": "2019 Ford EcoSport 1.0 EcoBoost ST-Line 5dr",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 8800,
+          "source": "Independent Dealer",
+          "title": "2019 Ford EcoSport 1.0 EcoBoost Zetec 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

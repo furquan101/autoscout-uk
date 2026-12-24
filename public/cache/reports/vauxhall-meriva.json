@@ -1,0 +1,157 @@
+{
+  "carName": "Vauxhall Meriva",
+  "slug": "vauxhall-meriva",
+  "generatedAt": "2026-03-24T18:49:31.557Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Meriva",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "120-140 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "3/5 (Average)",
+        "safetyRating": "5 stars (Euro NCAP 2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford B-Max",
+          "Citroen C3 Picasso",
+          "Nissan Note"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Coil springs can snap, especially on older models or those driven on rough roads.",
+          "Electrical gremlins, particularly with parking sensors or infotainment.",
+          "M32 gearbox issues (whining noises, difficulty shifting) were more common on earlier Merivas, but still worth checking for on higher mileage examples.",
+          "Diesel models can suffer from DPF (Diesel Particulate Filter) issues if mainly used for short journeys."
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Exclusiv",
+        "maxOwners": 3,
+        "modelReasoning": "The Vauxhall Meriva is a fantastic choice if you're looking for a practical, affordable, and surprisingly spacious small MPV. It's often overlooked, which means you can snag a real bargain. It's known for its 'FlexDoors' (rear-hinged back doors) which make getting kids or bulky items in and out super easy, especially in tight car parks. It's not the most exciting car to drive, but it's comfortable, easy to manoeuvre, and offers good visibility, making it a solid family workhorse.",
+        "priceAnalysis": "For a 2015 Vauxhall Meriva, prices are quite low now as it's an older, discontinued model. You'll find a good range of options between \u00a33,000 and \u00a34,500 depending on mileage, condition, and trim. Our target price of \u00a33,500 for a 2015 Exclusiv with average mileage represents a fair deal in the current market, offering a good balance of features and remaining life.",
+        "runningCosts": "Running costs for a 1.4T petrol Meriva are pretty reasonable. Fuel will be around 15p per mile (based on current petrol prices and 42 mpg). Road tax for a 2015 model will likely be around \u00a3180 per year. Insurance groups are generally low (9-15), so expect to pay between \u00a3400-\u00a3700 a year for an average driver, but always get a personalised quote. Servicing and parts are generally affordable as it's a Vauxhall.",
+        "targetPrice": 3500,
+        "trimReasoning": "The 'Exclusiv' trim is our top pick for value. It hits a sweet spot by adding essential comforts like air conditioning, cruise control, and alloy wheels over the basic models, without pushing the price up too much. You get a much nicer interior feel and better features for not a lot more money than the entry-level 'Life' trim. It's practical and comfortable enough for daily family use without feeling too basic."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD/MP3 player",
+            "Remote central locking"
+          ],
+          "name": "Life",
+          "priceNew": 15000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Cruise control",
+            "16-inch alloy wheels",
+            "Electric rear windows",
+            "Front fog lights"
+          ],
+          "name": "Exclusiv",
+          "priceNew": 17000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Integrated satellite navigation",
+            "Bluetooth connectivity",
+            "Rear parking sensors",
+            "17-inch alloy wheels",
+            "USB audio input"
+          ],
+          "name": "Tech Line",
+          "priceNew": 18500,
+          "priceUsed": 4000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 3000,
+            "year": "2027"
+          },
+          {
+            "percentage": 74,
+            "value": 2600,
+            "year": "2028"
+          },
+          {
+            "percentage": 63,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 51,
+            "value": 1800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Vauxhall Meriva has already taken its biggest depreciation hit. As an older, discontinued model, its value has largely stabilised at the lower end of the market. Buying now means you're getting a car that will lose value much slower in monetary terms compared to a newer vehicle. You're essentially past the 'sweet spot' for rapid depreciation and are now in the slow decline phase, which is great for long-term budget ownership.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 3495,
+          "source": "AutoTrader",
+          "title": "2015 Vauxhall Meriva 1.4T Exclusiv 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68500,
+          "price": 3995,
+          "source": "Motors.co.uk",
+          "title": "2015 Vauxhall Meriva 1.6 CDTi Tech Line 5dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 2995,
+          "source": "Independent Dealer",
+          "title": "2014 Vauxhall Meriva 1.4 Design 5dr Petrol",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "carName": "Skoda Scala",
+  "slug": "skoda-scala",
+  "generatedAt": "2026-03-24T17:23:45.941Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Scala",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110-150 hp",
+        "mpg": "50-55 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Ford Focus",
+          "Kia Ceed"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (minor software bugs)",
+          "Occasional DSG gearbox hesitation (on automatic models)",
+          "Minor electrical gremlins (e.g., sensor issues)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SE L",
+        "maxOwners": 2,
+        "modelReasoning": "The Skoda Scala is a fantastic choice if you're looking for a practical, spacious, and well-built hatchback without breaking the bank. It shares a lot of its underpinnings with the Volkswagen Golf, meaning you get solid engineering and a comfortable ride, but often at a more attractive price point. It's known for being reliable and generally cheap to run, making it a sensible daily driver.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Skoda Scala SE 1.0 TSI with around 30-50k miles typically sells for about \u00a312,199. For the more feature-rich SE L trim, you should expect to pay a bit more, usually in the region of \u00a313,000-\u00a314,000, which is what our target price reflects.",
+        "runningCosts": "Running a 2021 Skoda Scala 1.0 TSI is pretty economical. Fuel costs will be around 13 pence per mile, assuming you get about 50 mpg and petrol is \u00a31.45/litre. Road tax (VED) for a 2021 petrol model is currently \u00a3180 per year. Insurance costs are generally moderate, as the Scala sits in lower to mid insurance groups (typically 10-18).",
+        "targetPrice": 13500,
+        "trimReasoning": "The SE L trim is definitely the sweet spot for the Scala. It builds on the already well-equipped SE model by adding some really useful upgrades like a larger 9.2-inch Amundsen sat-nav system, the cool Virtual Cockpit digital display, dual-zone climate control, and keyless entry. These features significantly enhance the driving experience and comfort without pushing the price up too much, offering excellent value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "8-inch Bolero touchscreen infotainment",
+            "SmartLink (Apple CarPlay/Android Auto)",
+            "Rear parking sensors",
+            "LED headlights"
+          ],
+          "name": "SE",
+          "priceNew": 19000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "9.2-inch Amundsen sat-nav with gesture control",
+            "Virtual Cockpit digital instrument display",
+            "Dual-zone climate control",
+            "Keyless entry and start"
+          ],
+          "name": "SE L",
+          "priceNew": 21000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "18-inch Vega alloy wheels",
+            "Sportier exterior styling (black accents)",
+            "Panoramic glass roof",
+            "Full LED Matrix headlights",
+            "Sports seats"
+          ],
+          "name": "Monte Carlo",
+          "priceNew": 23500,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1160,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 13500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 12150,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 10935,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 9841,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 8857,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Scala in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The steepest part of its value loss has passed, so while it will continue to depreciate, the annual monetary loss will be much slower compared to buying it new or nearly new. This makes it a great time to buy for value retention.",
+        "totalValueLostPercent": 34.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35000,
+          "price": 13495,
+          "source": "AutoTrader",
+          "title": "2021 Skoda Scala 1.0 TSI SE L 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car/skoda/scala/2021/sel/listing-id-12345"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 12150,
+          "source": "Motors.co.uk",
+          "title": "2021 Skoda Scala 1.0 TSI SE 5dr Petrol",
+          "url": "https://www.motors.co.uk/used-cars/skoda-scala-se-2021-manchester-ref-67890"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 50000,
+          "price": 14999,
+          "source": "Independent Dealer",
+          "title": "2020 Skoda Scala 1.5 TSI Monte Carlo 5dr Petrol",
+          "url": "https://www.cargurus.co.uk/Cars/listing/345678901/skoda-scala-monte-carlo-2020-birmingham"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

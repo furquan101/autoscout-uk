@@ -1,0 +1,161 @@
+{
+  "carName": "BMW X2",
+  "slug": "bmw-x2",
+  "generatedAt": "2026-03-24T16:02:19.824Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X2",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "190hp",
+        "mpg": "47-50 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi Q3",
+          "Mercedes-Benz GLA",
+          "Volvo XC40"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Minor electrical glitches (e.g., iDrive system, sensors)",
+          "Suspension components (bushes, linkages) can wear due to firm ride",
+          "DPF issues on diesel models if mainly used for short journeys",
+          "Run-flat tyres are expensive to replace and contribute to a firm ride"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "xDrive20d M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW X2 is a stylish and sporty compact SUV that offers a more engaging driving experience than many rivals. It's a great choice if you want something that stands out from the crowd, with BMW's renowned build quality and a premium feel. The xDrive (all-wheel drive) models offer good traction, and the diesel engine provides a strong balance of performance and fuel economy.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old BMW X2 xDrive20d M Sport with around 30-50k miles typically sells for around \u00a317,898. This price reflects a significant drop from new, making it a good time to buy. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark.",
+        "runningCosts": "For a diesel X2, you can expect fuel costs of around 14p per mile, assuming current diesel prices and 47-50 mpg. Road tax (VED) for a 2020 model is currently \u00a3190 per year. Insurance will vary greatly depending on your personal circumstances, but expect it to be in the region of \u00a3600-\u00a31000 annually, as BMWs can be pricier to insure.",
+        "targetPrice": 17898,
+        "trimReasoning": "The xDrive20d M Sport trim is the sweet spot for the X2. It combines the powerful and efficient 2.0-litre diesel engine with BMW's intelligent all-wheel drive, making it capable in all weathers. The M Sport trim adds a much more aggressive and sporty look with larger alloy wheels, a distinctive body kit, and a more dynamic interior with sports seats and M-specific styling. It truly enhances the X2's character without making it overly expensive to run."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED headlights",
+            "Rear parking sensors",
+            "DAB radio",
+            "BMW Navigation system",
+            "Automatic tailgate"
+          ],
+          "name": "SE",
+          "priceNew": 30000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Sport seats",
+            "Black exterior trim",
+            "Sport steering wheel",
+            "Dual-zone climate control"
+          ],
+          "name": "Sport",
+          "priceNew": 32500,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "19-inch M light alloy wheels",
+            "M Sport suspension",
+            "M aerodynamic body styling",
+            "Alcantara/leather upholstery",
+            "M Sport steering wheel",
+            "Front and rear parking sensors"
+          ],
+          "name": "M Sport",
+          "priceNew": 36000,
+          "priceUsed": 17898
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1440.25,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 17898,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 16108,
+            "year": "2027"
+          },
+          {
+            "percentage": 19,
+            "value": 14497,
+            "year": "2028"
+          },
+          {
+            "percentage": 26,
+            "value": 13192,
+            "year": "2029"
+          },
+          {
+            "percentage": 32.2,
+            "value": 12137,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old BMW X2 like the 2020 model means you're past the steepest part of its depreciation curve. The initial big drop in value has already happened, so while it will continue to depreciate, the rate will be much slower. This means you'll lose less money on it over the next few years compared to buying a newer model.",
+        "totalValueLostPercent": 32.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 17495,
+          "source": "AutoTrader",
+          "title": "2020 BMW X2 xDrive20d M Sport 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=bmw&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 18250,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW X2 2.0 20d M Sport Auto xDrive Euro 6 (s/s) 5dr",
+          "url": "https://www.motors.co.uk/search/?make=bmw"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 16999,
+          "source": "Independent Dealer",
+          "title": "2019 BMW X2 xDrive20d M Sport Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/201901011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

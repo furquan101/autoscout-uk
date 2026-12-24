@@ -1,0 +1,160 @@
+{
+  "carName": "BMW 4 Series",
+  "slug": "bmw-4-series-g22",
+  "generationContext": "2nd Generation (2021\u2013present)",
+  "generatedAt": "2026-03-25T13:27:32.435Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 4 Series",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "184 hp (420i)",
+        "mpg": "40-45 mpg combined",
+        "reliabilityScore": "Good, with typical premium car maintenance needs",
+        "safetyRating": "5-star Euro NCAP (based on BMW 3 Series G20)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A5 Coupe",
+          "Mercedes-Benz C-Class Coupe",
+          "Lexus RC"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "iDrive infotainment system glitches (software updates often resolve these)",
+          "Tyre wear, especially on larger M Sport wheels and run-flat tyres",
+          "Minor electrical gremlins (sensors, warning lights)",
+          "Brake wear can be accelerated by driving style"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The 2021 BMW 4 Series (G22 generation) is a fantastic choice if you're after a stylish, sporty coupe that still offers a good dose of practicality. It's known for its engaging driving dynamics, premium interior, and strong engine options. Buying a 2021 model means you're getting the first year of the current generation, so it's had its initial big depreciation hit but still feels very modern and fresh. It's a proper driver's car that also looks the part.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW 420i M Sport Coupe with 30-50k miles typically sells for around \u00a324,500. This is a sweet spot, offering significant savings over new while retaining a lot of its premium feel and modern features. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition, but aim for this range.",
+        "runningCosts": "For a 420i Petrol, you're looking at fuel costs of around 16p per mile, assuming 42 MPG and current petrol prices. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance will vary greatly by driver, but expect to pay anywhere from \u00a3700 to \u00a31,200+ annually, as it's a premium car. Servicing costs are in line with other premium German brands.",
+        "targetPrice": 24500,
+        "trimReasoning": "The M Sport trim is definitely the one to go for. It really enhances the 4 Series' sporty appeal with more aggressive styling, larger alloy wheels (usually 19-inch), and a sportier interior with M Sport seats and steering wheel. Crucially, it also comes with M Sport suspension, which sharpens up the handling even further. It's the most popular trim, so it holds its value better and is easier to sell on when the time comes. You get the best of both worlds: premium features and a genuinely sporty feel without jumping to the much more expensive M Performance models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "Sport seats",
+            "iDrive infotainment with navigation",
+            "Front and rear parking sensors"
+          ],
+          "name": "Sport",
+          "priceNew": 40000,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "19-inch M Sport alloy wheels",
+            "M Sport aerodynamic body styling",
+            "M Sport suspension",
+            "M Sport leather steering wheel",
+            "Upgraded interior trim"
+          ],
+          "name": "M Sport",
+          "priceNew": 43000,
+          "priceUsed": 24500
+        },
+        {
+          "features": [
+            "3.0-litre TwinPower Turbo inline-six engine (374hp)",
+            "xDrive all-wheel drive",
+            "M Sport differential",
+            "Larger M Sport brakes",
+            "Specific M Performance styling accents"
+          ],
+          "name": "M440i xDrive",
+          "priceNew": 55000,
+          "priceUsed": 35000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2375,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 24500,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.8,
+            "value": 21500,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.6,
+            "value": 19000,
+            "year": "2028"
+          },
+          {
+            "percentage": 69.4,
+            "value": 17000,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.2,
+            "value": 15000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old BMW 4 Series like the 2021 model is a smart move. The steepest depreciation has already occurred in its first few years, so you're getting a premium car at a much more accessible price. While it will continue to depreciate, the rate slows down considerably, meaning you'll lose less money year-on-year compared to buying new or nearly new.",
+        "totalValueLostPercent": 38.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 24750,
+          "source": "AutoTrader",
+          "title": "2021 BMW 420i M Sport Coupe Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021/bmw/420i-msport-coupe"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 23995,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW 4 Series 420d M Sport Coupe 2.0 Diesel",
+          "url": "https://www.motors.co.uk/car-details/2021/bmw/420d-msport-coupe"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 31000,
+          "price": 27200,
+          "source": "Independent Dealer",
+          "title": "2021 BMW 430i M Sport Pro Edition Coupe",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/bmw/430i-msport-pro"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

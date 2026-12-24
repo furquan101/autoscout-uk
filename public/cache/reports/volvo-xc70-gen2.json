@@ -1,0 +1,164 @@
+{
+  "carName": "Volvo XC70",
+  "slug": "volvo-xc70-gen2",
+  "generationContext": "2nd Generation (2007\u20132016)",
+  "generatedAt": "2026-03-25T19:17:07.400Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo XC70",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "215 hp",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "Excellent (5-star Euro NCAP equivalent for its era)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A6 Allroad",
+          "Subaru Outback",
+          "Skoda Superb Estate 4x4"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "AWD system (Haldex) requires regular fluid changes, otherwise can fail",
+          "Swirl flaps on D5 engines can stick/fail",
+          "EGR valve issues (common on diesels)",
+          "Automatic gearbox (Geartronic) needs fluid changes every 60k miles",
+          "Suspension bushes and shock absorbers wear"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "SE Lux Geartronic AWD",
+        "maxOwners": 3,
+        "modelReasoning": "The Volvo XC70, especially the 2nd generation, is a fantastic choice if you need a practical, safe, and comfortable estate car with genuine all-weather capability. It's built like a tank, offers a huge boot, and the D5 diesel engine is a proven workhorse. It's less 'SUV' and more 'rugged estate', giving you a lower centre of gravity than many SUVs but still with decent ground clearance and Volvo's legendary safety.",
+        "priceAnalysis": "For a 2014-2015 model, prices have largely stabilised. You're looking at a sweet spot where the initial depreciation has long passed, and you can get a well-equipped, robust car for a very reasonable sum. Expect to pay a bit more for lower mileage examples or those with a full Volvo service history.",
+        "runningCosts": "Running costs for a D5 diesel XC70 include fuel, which at current UK prices (around \u00a31.50/litre) would be roughly 18-20 pence per mile. Road tax (VED) for a 2014 D5 AWD would be in the \u00a3290-\u00a3340 range annually, depending on CO2 emissions. Insurance will vary but expect it to be moderate for a family estate. Servicing costs are reasonable for a premium brand, but specialist parts can be pricier than mainstream.",
+        "targetPrice": 10500,
+        "trimReasoning": "The SE Lux trim is definitely the one to go for. It comes packed with features like leather upholstery, heated seats, sat-nav, active bending xenon headlights, and a premium sound system, making long journeys much more comfortable. The Geartronic automatic gearbox is smooth, and the AWD system provides excellent traction in all conditions, making it a truly versatile car without being overly complex."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cruise Control",
+            "Dual Zone Climate Control",
+            "Rear Parking Sensors",
+            "17-inch Alloy Wheels",
+            "CD Player with Aux Input"
+          ],
+          "name": "SE",
+          "priceNew": 32000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "Leather Upholstery",
+            "Heated Front Seats",
+            "Satellite Navigation",
+            "Active Bending Xenon Headlights",
+            "Power Tailgate",
+            "18-inch Alloy Wheels",
+            "DAB Radio"
+          ],
+          "name": "SE Lux",
+          "priceNew": 36000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "Sport Seats",
+            "Unique R-Design Styling Kit",
+            "Sports Chassis",
+            "18-inch Ixion Alloy Wheels",
+            "Aluminium Interior Trim",
+            "Digital Driver Display"
+          ],
+          "name": "R-Design",
+          "priceNew": 37500,
+          "priceUsed": 11000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1125,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10500,
+            "year": "2026"
+          },
+          {
+            "percentage": 85.7,
+            "value": 9000,
+            "year": "2027"
+          },
+          {
+            "percentage": 74.3,
+            "value": 7800,
+            "year": "2028"
+          },
+          {
+            "percentage": 64.8,
+            "value": 6800,
+            "year": "2029"
+          },
+          {
+            "percentage": 57.1,
+            "value": 6000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2014 model year represents a sweet spot because it benefits from the mid-cycle facelift improvements (like the updated infotainment and digital dash) without carrying the premium of the very last models. Its value has largely stabilised, meaning you'll experience slower percentage depreciation compared to newer cars, making it a smart buy for long-term ownership.",
+        "totalValueLostPercent": 42.86
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 10250,
+          "source": "AutoTrader",
+          "title": "2014 Volvo XC70 2.4 D5 SE Lux Geartronic AWD",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 95000,
+          "price": 9800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2014 Volvo XC70 2.4 D5 SE Lux Auto AWD",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 8995,
+          "source": "Independent Dealer",
+          "title": "2013 Volvo XC70 2.4 D5 SE Geartronic AWD",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

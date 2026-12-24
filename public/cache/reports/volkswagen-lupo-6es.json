@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen Lupo",
+  "slug": "volkswagen-lupo-6es",
+  "generationContext": "Mk1 (1998\u20132005)",
+  "generatedAt": "2026-03-25T18:34:56.827Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Lupo",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "50-75 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "3/5 (Good for its age, but expect wear and tear)",
+        "safetyRating": "3-star Euro NCAP (historical, basic by modern standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ka (Mk1)",
+          "Toyota Yaris (Mk1)",
+          "Fiat Punto (Mk2)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Rust (especially wheel arches, sills, tailgate)",
+          "Electrical gremlins (central locking, electric windows, dashboard lights)",
+          "Worn suspension components (bushes, shock absorbers)",
+          "Exhaust system rust and leaks",
+          "Power steering pump failure (on models with power steering)",
+          "Window regulator failure"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "S",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Lupo, specifically the Mk1 (1998-2005), is a fantastic little city car. It's super compact, making it a breeze to park and navigate tight UK streets. Despite its small size, it feels surprisingly solid thanks to that classic VW build quality from its era. It's also known for being pretty economical to run, which is a big plus for a first car or a cheap second run-around. While it's an older car, a well-maintained Lupo can still be a reliable and charming companion.",
+        "priceAnalysis": "The Lupo is firmly in the 'budget classic' category now. Prices are very low, typically ranging from under \u00a31,000 for a rougher example to around \u00a32,000-\u00a33,000 for a really tidy one, or more for the rare GTI. The market is quite stable at this low price point, meaning you won't lose much more money on depreciation once you buy it.",
+        "runningCosts": "Running a Lupo is generally cheap. For a 1.0 or 1.4 petrol, you can expect around 45-55 mpg, which at current petrol prices (around \u00a31.45/litre or \u00a36.60/gallon) works out to roughly 12-15 pence per mile. Road tax (VED) for a 2003 model will likely be in the \u00a3160-\u00a3200 per year bracket, depending on the exact engine and emissions. Insurance will be very low, especially for the smaller engines, making it ideal for new drivers. Maintenance costs are also low, as parts are readily available and mechanics are familiar with them.",
+        "targetPrice": 1200,
+        "trimReasoning": "The 'S' trim is usually the sweet spot for the Lupo. It gives you a few nice-to-haves over the very basic 'E' model, like central locking, electric windows, and often a slightly nicer interior, without pushing up the insurance or purchase price too much. It's a great balance of comfort and affordability for everyday use. The 'Sport' is also good if you want a slightly firmer ride and better seats, but the 'S' is generally easier to find and cheaper to insure."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic steel wheels",
+            "Manual windows",
+            "No central locking",
+            "Basic radio/cassette player"
+          ],
+          "name": "E",
+          "priceNew": 7000,
+          "priceUsed": 800
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Body-coloured bumpers",
+            "Improved interior trim"
+          ],
+          "name": "S",
+          "priceNew": 8500,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Sport suspension",
+            "Sports seats",
+            "Front fog lights",
+            "Leather steering wheel"
+          ],
+          "name": "Sport",
+          "priceNew": 10000,
+          "priceUsed": 1500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 83,
+            "value": 1000,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 900,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 800,
+            "year": "2029"
+          },
+          {
+            "percentage": 58,
+            "value": 700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Lupo is well past its main depreciation curve. Buying one now means you're picking it up at or near its lowest value point. While it will still lose a small amount of monetary value each year, the percentage loss from its current low price might seem high, but the actual cash you lose will be minimal. This makes it a great car if you're looking to minimise future financial loss on your vehicle.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1350,
+          "source": "AutoTrader",
+          "title": "2003 Volkswagen Lupo 1.4 S 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 995,
+          "source": "Motors.co.uk",
+          "title": "2002 Volkswagen Lupo 1.0 E 3dr",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1695,
+          "source": "Independent Dealer",
+          "title": "2004 Volkswagen Lupo 1.4 Sport 3dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

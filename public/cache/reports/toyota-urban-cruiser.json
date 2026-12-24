@@ -1,0 +1,154 @@
+{
+  "carName": "Toyota Urban Cruiser",
+  "slug": "toyota-urban-cruiser",
+  "generatedAt": "2026-03-24T18:47:19.980Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Urban Cruiser",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100 hp",
+        "mpg": "47 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "3 stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke (early generation)",
+          "Suzuki SX4",
+          "Skoda Yeti (early generation)"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "DPF issues (diesel models)",
+          "Minor electrical gremlins (e.g., infotainment)",
+          "Rust on older examples (check wheel arches/sills)"
+        ],
+        "idealMileage": "70,000\u2013100,000 miles",
+        "idealTrim": "TR",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota Urban Cruiser is a quirky but practical compact SUV, offering Toyota's legendary reliability in a small, city-friendly package. It's a great choice if you're looking for a no-frills, dependable runabout that won't break the bank to buy or maintain. It's not fast or luxurious, but it's honest and durable, perfect for urban driving and occasional longer trips.",
+        "priceAnalysis": "The Urban Cruiser is an older model, discontinued in 2014, which means its initial depreciation has long since bottomed out. Prices are very stable and affordable now, making it a budget-friendly option. Expect to pay around \u00a34,000-\u00a35,500 for a well-maintained 2012-2014 model with average mileage. Prices won't drop much further, so it's a good buy if you plan to keep it for a few years.",
+        "runningCosts": "For the 1.33L petrol model, you can expect around 47 mpg. At current UK petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon), this works out to roughly 14.5 pence per mile. Road tax (VED) for a 2012 1.33L petrol model would be around \u00a3150-\u00a3160 per year (Band G/H). Insurance will be in a low group, making it generally affordable, but always get a quote. Servicing costs are typically low for Toyotas.",
+        "targetPrice": 4750,
+        "trimReasoning": "The 'TR' trim offers a good balance of essential features without pushing the price up too much. You'll typically get air conditioning, alloy wheels, and a decent stereo system, which are all you really need in a car like this. Higher trims like 'Icon' might add a few more creature comforts but often aren't worth the extra cost on such an old model."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player"
+          ],
+          "name": "Urban Cruiser",
+          "priceNew": 14500,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Bluetooth connectivity",
+            "Electric rear windows"
+          ],
+          "name": "TR",
+          "priceNew": 15900,
+          "priceUsed": 4750
+        },
+        {
+          "features": [
+            "Keyless entry",
+            "Rear parking sensors",
+            "Automatic climate control",
+            "USB connectivity"
+          ],
+          "name": "Icon",
+          "priceNew": 17200,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4750,
+            "year": "2026"
+          },
+          {
+            "percentage": 96.8,
+            "value": 4600,
+            "year": "2027"
+          },
+          {
+            "percentage": 92.6,
+            "value": 4400,
+            "year": "2028"
+          },
+          {
+            "percentage": 88.4,
+            "value": 4200,
+            "year": "2029"
+          },
+          {
+            "percentage": 84.2,
+            "value": 4000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Urban Cruiser is already well past its major depreciation phase. You're buying it at the bottom of its value curve, meaning it will lose very little money in the coming years. This makes it an excellent choice for budget-conscious buyers who want to minimise future financial loss.",
+        "totalValueLostPercent": 15
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 4495,
+          "source": "Independent Dealer",
+          "title": "2012 Toyota Urban Cruiser 1.33 VVT-i TR 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 5295,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Toyota Urban Cruiser 1.4 D-4D Icon 5dr",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 3995,
+          "source": "Private Seller",
+          "title": "2011 Toyota Urban Cruiser 1.33 VVT-i 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

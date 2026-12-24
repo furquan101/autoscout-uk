@@ -1,0 +1,163 @@
+{
+  "carName": "Nissan Cube",
+  "slug": "nissan-cube-z11",
+  "generationContext": "2nd Generation (2005\u20132009)",
+  "generatedAt": "2026-03-25T17:26:51.235Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Cube",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "97-109 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Good for its age, typical Nissan robustness",
+        "safetyRating": "Not rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Jazz (2008-2014)",
+          "Toyota Yaris Verso (2000-2005)",
+          "Suzuki Wagon R+ (2000-2007)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rust, especially on imported models not treated for UK winters",
+          "CVT gearbox issues (juddering, slipping) if fluid not changed regularly",
+          "Suspension components (bushes, shock absorbers) due to age and mileage",
+          "Air conditioning system leaks or failures",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "1.5 15X",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan Cube is a fantastic choice if you're looking for something truly unique and practical! It's got that quirky, boxy style that really stands out, and inside it's surprisingly spacious and versatile for its size. Think of it as a super-practical city car with a huge personality. Nissan's engines from this era are generally reliable, so you're getting a robust little car that's also easy to drive and park.",
+        "priceAnalysis": "For a 2008 model, the Cube has already lost most of its value, making it a very affordable entry into car ownership. Prices are quite stable now at the lower end of the market. You're looking at a sweet spot where you get a lot of character and practicality for not a lot of cash, especially compared to more conventional hatchbacks of the same age.",
+        "runningCosts": "Running a 2008 Nissan Cube is pretty budget-friendly. Fuel costs for the 1.4L or 1.5L petrol engine will be around 15 pence per mile, assuming petrol at \u00a31.45/litre and 42 MPG. Road tax (VED) for a car of this age will likely be in the \u00a3150-\u00a3200 per year range, depending on the exact CO2 emissions. Insurance is generally low, often falling into groups 10-15, making it quite cheap to cover. Maintenance is also straightforward, as parts are readily available and it's not overly complex.",
+        "targetPrice": 3500,
+        "trimReasoning": "The 1.5 15X trim is often the best value because it typically comes with the slightly more powerful 1.5-litre engine, which makes it a bit more comfortable on motorways without sacrificing much in terms of fuel economy. It also tends to have a few more creature comforts and features than the absolute base models, like automatic climate control or better audio, making it a more pleasant daily driver without a significant jump in price. It's the sweet spot for a balance of power, features, and affordability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.4L Petrol Engine",
+            "Manual or CVT Gearbox",
+            "Basic Cloth Interior",
+            "Manual Air Conditioning",
+            "CD Player"
+          ],
+          "name": "1.4 Standard",
+          "priceNew": 0,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "1.5L Petrol Engine",
+            "CVT Gearbox",
+            "Improved Cloth Interior",
+            "Automatic Climate Control",
+            "Electric Windows",
+            "Keyless Entry"
+          ],
+          "name": "1.5 15X",
+          "priceNew": 0,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "1.5L Petrol Engine",
+            "CVT Gearbox",
+            "Unique Body Kit",
+            "Alloy Wheels",
+            "Upgraded Interior Trim",
+            "Privacy Glass"
+          ],
+          "name": "1.5 Rider",
+          "priceNew": 0,
+          "priceUsed": 4200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2027"
+          },
+          {
+            "percentage": 89,
+            "value": 3100,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 77,
+            "value": 2700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this Cube at the very bottom of its depreciation curve. Most of its value has already been lost, so you won't see huge drops in value year-on-year. While it will still depreciate, the actual cash amount you lose will be minimal, making it a very cost-effective car to own from a depreciation standpoint.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 3450,
+          "source": "AutoTrader",
+          "title": "2008 Nissan Cube 1.5 15X Auto, Fresh Import",
+          "url": "https://www.autotrader.co.uk/car-details/2008/nissan/cube/15x-auto-birmingham"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 2995,
+          "source": "Motors.co.uk",
+          "title": "2008 Nissan Cube 1.4 Standard, Manual, Low Tax",
+          "url": "https://www.motors.co.uk/car-details/2008/nissan/cube/14-standard-manchester"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 65000,
+          "price": 4100,
+          "source": "Independent Dealer",
+          "title": "2008 Nissan Cube 1.5 Rider, Top Spec, ULEZ Compliant",
+          "url": "https://www.independentdealer.co.uk/car-details/2008/nissan/cube/15-rider-london"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

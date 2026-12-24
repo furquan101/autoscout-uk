@@ -1,0 +1,52 @@
+{
+  "standardRate": 200,
+  "evRate": 200,
+  "evExemptUntil": "2025-04-01",
+  "wealthTaxThreshold": 40000,
+  "electricWealthTaxThreshold": 50000,
+  "wealthTaxAmount": 440,
+  "wealthTaxYears": 5,
+  "bands": {
+    "pre2001": {
+      "upTo1549cc": 230,
+      "over1549cc": 375,
+      "petrol": 375,
+      "diesel": 375
+    },
+    "2001to2017": {
+      "bandA": 20,
+      "bandB": 20,
+      "bandC": 35,
+      "bandD": 170,
+      "bandE": 200,
+      "bandF": 225,
+      "bandG": 275,
+      "bandH": 325,
+      "bandI": 360,
+      "bandJ": 410,
+      "bandK": 445,
+      "bandL": 760,
+      "bandM": 790,
+      "co2Thresholds": [
+        { "maxCo2": 100, "band": "bandA" },
+        { "maxCo2": 110, "band": "bandB" },
+        { "maxCo2": 120, "band": "bandC" },
+        { "maxCo2": 130, "band": "bandD" },
+        { "maxCo2": 140, "band": "bandE" },
+        { "maxCo2": 150, "band": "bandF" },
+        { "maxCo2": 165, "band": "bandG" },
+        { "maxCo2": 175, "band": "bandH" },
+        { "maxCo2": 185, "band": "bandI" },
+        { "maxCo2": 200, "band": "bandJ" },
+        { "maxCo2": 225, "band": "bandK" },
+        { "maxCo2": 255, "band": "bandL" },
+        { "maxCo2": 9999, "band": "bandM" }
+      ]
+    },
+    "post2017": {
+      "standardRate": 200,
+      "firstYearRate": "varies_by_co2"
+    }
+  },
+  "notes": "Rates effective from 1 April 2026. From April 2025, EVs are no longer exempt and pay standard rate. Petrol/diesel cars with list price over £40,000 and electric cars with list price over £50,000 pay an additional £440/year for 5 years from the second licence."
+}

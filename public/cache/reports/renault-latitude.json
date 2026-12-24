@@ -1,0 +1,161 @@
+{
+  "carName": "Renault Latitude",
+  "slug": "renault-latitude",
+  "generatedAt": "2026-03-24T18:31:00.358Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Latitude",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-175 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "3/5",
+        "safetyRating": "5-star Euro NCAP (2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Vauxhall Insignia",
+          "Skoda Superb"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "DPF issues (especially if used for short journeys)",
+          "Electrical gremlins (check all dashboard functions)",
+          "Suspension bush wear (listen for knocks over bumps)",
+          "Turbocharger issues on higher mileage examples (look for blue smoke or lack of power)"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Dynamique TomTom",
+        "maxOwners": 3,
+        "modelReasoning": "The Renault Latitude is a bit of a hidden gem if you're looking for a lot of car for very little money. It's essentially a rebadged Samsung SM5/SM7, offering executive saloon comfort and space without the premium badge price tag. It wasn't a big seller in the UK, so it's quite rare, which means it's suffered massive depreciation from new. This is great for a used buyer! You get a comfortable, well-equipped cruiser that's surprisingly refined on motorways. Just be aware that its rarity can sometimes make finding specific parts a bit trickier, though the 2.0 dCi engine is widely used across Renault models.",
+        "priceAnalysis": "Because the Latitude was never a popular choice in the UK, its resale values have plummeted. You can pick up a well-maintained example for a fraction of its original cost. The market for these is very small, so sellers often have to price them aggressively to move them on. This means there's good room for negotiation, especially if you find one that's been sitting for a while.",
+        "runningCosts": "For a 2.0 dCi diesel, expect fuel costs around 16-18p per mile (based on \u00a31.50/litre diesel and 40-45mpg). Road tax (VED) for a 2012 model will be based on its CO2 emissions, likely in the \u00a3180-\u00a3250 per year range. Insurance will be moderate for a car of this size and power, but its rarity might push up quotes slightly as fewer data points exist for insurers. Budget around \u00a3400-\u00a3700 annually depending on your personal circumstances.",
+        "targetPrice": 4500,
+        "trimReasoning": "The Dynamique TomTom trim offers a fantastic balance of features for the money. You'll typically get integrated sat-nav, dual-zone climate control, cruise control, automatic lights and wipers, and decent alloy wheels. It feels premium enough without being overly complex, and the added tech like sat-nav is a real bonus at this price point."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Manual air conditioning",
+            "CD/radio with MP3",
+            "Electric windows",
+            "Cruise control"
+          ],
+          "name": "Expression",
+          "priceNew": 21000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Integrated TomTom satellite navigation",
+            "Dual-zone climate control",
+            "Automatic lights and wipers",
+            "Bluetooth connectivity",
+            "Rear parking sensors"
+          ],
+          "name": "Dynamique TomTom",
+          "priceNew": 23500,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Bose sound system",
+            "Electric driver's seat with memory",
+            "Front and rear parking sensors"
+          ],
+          "name": "Initiale",
+          "priceNew": 27000,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.3,
+            "value": 4200,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.7,
+            "value": 3900,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 3600,
+            "year": "2029"
+          },
+          {
+            "percentage": 73.3,
+            "value": 3300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its steepest depreciation curve. The initial massive drop in value has already happened. From here on, the depreciation will be much slower in absolute terms, meaning you won't lose a huge amount of money year-on-year, assuming you keep it well-maintained.",
+        "totalValueLostPercent": 27
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 4200,
+          "source": "Independent Dealer",
+          "title": "2012 Renault Latitude 2.0 dCi Dynamique TomTom - Excellent Condition",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 5300,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Renault Latitude 2.0 dCi Initiale - Top Spec, Leather",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 3500,
+          "source": "Private Seller",
+          "title": "2011 Renault Latitude 2.0 dCi Expression - Reliable Commuter",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

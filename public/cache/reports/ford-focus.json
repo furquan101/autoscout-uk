@@ -1,0 +1,161 @@
+{
+  "carName": "Ford Focus",
+  "slug": "ford-focus",
+  "generatedAt": "2026-03-24T15:33:45.415Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Focus",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "123-155 hp",
+        "mpg": "38-45 mpg",
+        "reliabilityScore": "Poor",
+        "safetyRating": "5-star Euro NCAP (2018 model, but mechanical reliability can compromise safety)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Corolla (Hybrid)",
+          "Honda Civic",
+          "Mazda 3"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "1.0 EcoBoost 'wet belt' degradation leading to catastrophic engine failure",
+          "Powershift automatic gearbox failures (primarily pre-2018, but reputation and some later issues persist)",
+          "Electrical gremlins (infotainment, sensors, warning lights)",
+          "Suspension component wear (bushes, shock absorbers)",
+          "Turbocharger failures on EcoBoost engines"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Titanium",
+        "maxOwners": 2,
+        "modelReasoning": "Alright, let's be straight: I strongly recommend you AVOID the Ford Focus, especially models equipped with the 1.0 EcoBoost engine. While it's a popular car and can be cheap to buy, it's notorious for serious reliability issues that can lead to incredibly expensive, even catastrophic, repairs. The biggest culprit is the 'wet belt' in the 1.0 EcoBoost engine. This timing belt runs in oil, and if it degrades (which it often does prematurely), it can clog the oil pickup, starve the engine of oil, and cause total engine failure. This isn't a cheap fix; we're talking thousands of pounds, often more than the car is worth. Even if you avoid the EcoBoost, earlier Powershift automatic gearboxes were also highly problematic. Owners frequently report electrical gremlins, suspension issues, and general unreliability. This car will likely cost you a lot more in the long run than you save on the purchase price.",
+        "priceAnalysis": "The target price for a used Ford Focus might seem appealingly low, but this is a direct reflection of its poor reliability and high depreciation. You're buying into a known risk. While a 2019 Titanium might be around \u00a39,500, be prepared for potential repair bills that could easily add another \u00a32,000-\u00a35,000 within a few years, especially if the wet belt hasn't been replaced or inspected. This makes it a poor financial investment, as the money saved upfront will likely be spent on repairs, and its resale value will continue to plummet.",
+        "runningCosts": "Beyond fuel and insurance, the running costs for a Ford Focus can be significantly higher than average due to the high likelihood of major mechanical failures. Engine repairs (especially the wet belt) can be thousands, and even smaller electrical or suspension issues can quickly add up. Factor in potential breakdown recovery and lost time, and this car becomes a money pit.",
+        "targetPrice": 9500,
+        "trimReasoning": "If you absolutely must buy a Ford Focus, the Titanium trim from 2019 is a slightly less problematic choice, primarily because it offers a good balance of features without the added complexity of higher-end trims, and you're more likely to find one with a manual gearbox. Opting for a manual transmission helps you avoid the notorious Powershift automatic gearbox issues that plagued earlier models and some later ones. However, the fundamental 1.0 EcoBoost wet belt issue remains a significant risk across most petrol models of this generation, regardless of trim. Always prioritize a full service history and evidence of wet belt inspection/replacement."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Air conditioning",
+            "DAB radio",
+            "Cruise control",
+            "16-inch alloy wheels"
+          ],
+          "name": "Zetec",
+          "priceNew": 20500,
+          "priceUsed": 8750
+        },
+        {
+          "features": [
+            "Keyless entry and start",
+            "Dual-zone climate control",
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "LED daytime running lights",
+            "17-inch alloy wheels"
+          ],
+          "name": "Titanium",
+          "priceNew": 22500,
+          "priceUsed": 9750
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Unique ST-Line body styling",
+            "Flat-bottomed steering wheel",
+            "Sports seats",
+            "17-inch ST-Line alloy wheels"
+          ],
+          "name": "ST-Line",
+          "priceNew": 23500,
+          "priceUsed": 10750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1068.25,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 82,
+            "value": 7790,
+            "year": "2027"
+          },
+          {
+            "percentage": 70,
+            "value": 6622,
+            "year": "2028"
+          },
+          {
+            "percentage": 61,
+            "value": 5827,
+            "year": "2029"
+          },
+          {
+            "percentage": 55,
+            "value": 5244,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "There isn't a true 'sweet spot' for the Ford Focus in terms of depreciation, as its value is heavily impacted by its known reliability issues. While buying an older model (like a 2019) means you avoid the steepest initial depreciation, the risk of costly repairs means your total cost of ownership could still be very high. The depreciation curve for this model is steeper than average due to its poor reputation, meaning you'll lose a significant percentage of its value quickly, especially as it ages and approaches the mileage where major failures are more common.",
+        "totalValueLostPercent": 44.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 9200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Ford Focus 1.0 EcoBoost Titanium 5dr Manual",
+          "url": "https://www.motors.co.uk/ford/focus/2019/titanium/example123"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 10500,
+          "source": "Independent Dealer",
+          "title": "2020 Ford Focus 1.0 EcoBoost ST-Line 5dr Manual",
+          "url": "https://www.autotrader.co.uk/car-details/2020/ford/focus/st-line/example456"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 8500,
+          "source": "Car Supermarket",
+          "title": "2019 Ford Focus 1.0 EcoBoost Zetec 5dr Manual",
+          "url": "https://www.motors.co.uk/ford/focus/2019/zetec/example789"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

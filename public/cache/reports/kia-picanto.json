@@ -1,0 +1,158 @@
+{
+  "carName": "Kia Picanto",
+  "slug": "kia-picanto",
+  "generatedAt": "2026-03-24T21:55:22.286Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Picanto",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "66-83 hp",
+        "mpg": "55-60 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4 stars (Euro NCAP 2017 with optional safety pack)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai i10",
+          "Toyota Aygo X",
+          "Volkswagen Up!"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Minor electrical glitches (e.g., infotainment system)",
+          "Faster than average brake wear (common for city cars)",
+          "Suspension bushes on higher mileage examples"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT-Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia Picanto is a fantastic choice if you're looking for a small, reliable, and incredibly cheap-to-run city car. It's surprisingly spacious for its size, easy to park, and comes with Kia's excellent 7-year warranty (which often transfers to subsequent owners, offering great peace of mind even on a used model). It's a no-nonsense car that just gets on with the job, perfect for urban driving and shorter commutes.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Kia Picanto 1.0 SE with around 30-50k miles typically sells for around \u00a310,169. Prices can vary by a few hundred pounds depending on the exact trim, condition, and mileage. Sportier GT-Line models or higher-spec '3' trims might fetch a bit more, while basic '1' or '2' models will be slightly less. Always compare prices across multiple platforms.",
+        "runningCosts": "Running a Picanto is very affordable. Fuel costs are low, averaging around 12p per mile based on 58 mpg and current petrol prices. Road tax (VED) for a 2021 petrol model is \u00a3180 per year. Insurance is also very cheap, typically falling into the lowest groups (1-10), making it ideal for new drivers or those looking to keep costs down.",
+        "targetPrice": 10850,
+        "trimReasoning": "We'd recommend looking for a 'GT-Line' trim from 2021. While the '2' or '3' trims offer good value, the GT-Line adds a sportier look with unique bumpers, side skirts, and larger alloy wheels, making it feel a bit more special without a huge jump in price. You also get a nicer interior with contrasting stitching and a better infotainment system, making daily driving more enjoyable. It's a great balance of features, style, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Air conditioning",
+            "Electric front windows"
+          ],
+          "name": "2",
+          "priceNew": 12500,
+          "priceUsed": 9750
+        },
+        {
+          "features": [
+            "GT-Line styling kit (sporty bumpers, side skirts)",
+            "16-inch alloy wheels",
+            "LED daytime running lights",
+            "Sports seats with artificial leather upholstery",
+            "Rear parking sensors"
+          ],
+          "name": "GT-Line",
+          "priceNew": 14500,
+          "priceUsed": 10850
+        },
+        {
+          "features": [
+            "Automatic air conditioning",
+            "Heated front seats and steering wheel",
+            "Cruise control with speed limiter",
+            "Rear privacy glass",
+            "Electric rear windows"
+          ],
+          "name": "3",
+          "priceNew": 15000,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 825,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.5,
+            "value": 9500,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.9,
+            "value": 8700,
+            "year": "2028"
+          },
+          {
+            "percentage": 75.2,
+            "value": 7900,
+            "year": "2029"
+          },
+          {
+            "percentage": 68.6,
+            "value": 7200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Picanto holds its value reasonably well for a city car, especially in the first few years. Buying a 3-5 year old model like the 2021 we're discussing means you've let the initial steep depreciation hit the first owner. From here, the value loss slows down, making it a good long-term hold. You can expect to lose around \u00a3825 per year on average over the next four years, which is quite manageable.",
+        "totalValueLostPercent": 31.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 10495,
+          "source": "AutoTrader",
+          "title": "2021 Kia Picanto 1.0 GT-Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021/kia/picanto/gt-line/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 10990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Kia Picanto 1.0 GT-Line S 5dr",
+          "url": "https://www.motors.co.uk/car-details/2021/kia/picanto/gt-line-s/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 9999,
+          "source": "Independent Dealer",
+          "title": "2021 Kia Picanto 1.0 2 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/kia/picanto/2/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

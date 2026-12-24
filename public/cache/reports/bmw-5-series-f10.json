@@ -1,0 +1,167 @@
+{
+  "carName": "BMW 5 Series",
+  "slug": "bmw-5-series-f10",
+  "generationContext": "F10 (2010\u20132016)",
+  "generatedAt": "2026-03-25T12:30:40.971Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 5 Series",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "184-190 bhp",
+        "mpg": "37-42 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP 2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A6",
+          "Mercedes-Benz E-Class",
+          "Lexus GS"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Timing chain issues (especially on early N47 diesel engines, though 2015 models are less prone but still worth checking service history)",
+          "EGR cooler failures",
+          "Suspension bushes wearing out (leading to knocking noises)",
+          "iDrive system glitches",
+          "Electrical gremlins (e.g., parking sensors, window motors)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "520d SE",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW 5 Series (F10 generation) is a fantastic choice if you're looking for a premium executive saloon that offers a brilliant blend of comfort, refinement, and driving dynamics without breaking the bank. It feels incredibly solid on the road, handles long journeys with ease, and the 520d diesel engine is surprisingly economical for its size, making it a great all-rounder for UK roads. It's a step up in quality and driving experience from many mainstream cars.",
+        "priceAnalysis": "For a 2015 F10, you're looking at a sweet spot where the initial heavy depreciation has already occurred. While the newer G30 generation (2017 onwards) holds a higher price, the F10 offers incredible value for money, giving you a lot of car for significantly less. Prices for a well-maintained 2015 520d SE with average mileage typically sit around the \u00a312,500 mark in early 2026. Be prepared to pay a bit more for M Sport trims or lower mileage examples, but don't go much higher than \u00a314,000-\u00a315,000 for a 520d.",
+        "runningCosts": "Running a 2015 520d involves a few costs. Fuel for the diesel engine will be around 17-19 pence per mile based on current UK diesel prices (\u00a31.50/litre) and 37-42 mpg. Road tax (VED) for a 2015 model is based on CO2 emissions, so for a 520d, expect around \u00a3135-\u00a3160 per year. Insurance can be a bit higher than average due to it being a premium brand, so get a few quotes. Servicing costs are moderate for a BMW, but independent specialists can help keep these down. Factor in potential repair costs for common issues as the car ages.",
+        "targetPrice": 12500,
+        "trimReasoning": "The 520d SE trim is often the best value. It comes with a great level of standard equipment, including leather seats, sat-nav, front and rear parking sensors, and cruise control, making it a very comfortable and practical car. While the M Sport looks a bit sportier and has firmer suspension, the SE offers a more compliant ride, which is often preferred for everyday UK driving, and you avoid the M Sport premium on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Dual-zone climate control",
+            "DAB radio"
+          ],
+          "name": "520d SE",
+          "priceNew": 33000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "M Sport body styling",
+            "Sport seats",
+            "M Sport suspension",
+            "Larger alloy wheels",
+            "Leather upholstery",
+            "Satellite navigation",
+            "Front and rear parking sensors"
+          ],
+          "name": "520d M Sport",
+          "priceNew": 36000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "More powerful 3.0L six-cylinder diesel engine",
+            "Leather upholstery",
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Dual-zone climate control"
+          ],
+          "name": "530d SE",
+          "priceNew": 40000,
+          "priceUsed": 14000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 8,
+            "value": 11500,
+            "year": "2027"
+          },
+          {
+            "percentage": 16,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 24,
+            "value": 9500,
+            "year": "2029"
+          },
+          {
+            "percentage": 32,
+            "value": 8500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its steepest depreciation curve. While it will continue to lose value, the annual percentage loss will be much smaller than for a newer car. This means you're getting a lot of car for your money and won't suffer a huge financial hit when you eventually sell it, assuming you keep it for a few years.",
+        "totalValueLostPercent": 32
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 11995,
+          "source": "AutoTrader",
+          "title": "2015 BMW 5 Series 2.0 520d SE Auto (s/s) 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 13490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2015 BMW 5 Series 2.0 520d M Sport Saloon Auto Diesel",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 10999,
+          "source": "Independent Dealer",
+          "title": "BMW 5 Series 2.0 520d SE Automatic Diesel 4dr Saloon 2015",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

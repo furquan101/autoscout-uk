@@ -1,0 +1,160 @@
+{
+  "carName": "Mazda RX-8",
+  "slug": "mazda-rx-8",
+  "generatedAt": "2026-03-24T18:06:01.715Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mazda RX-8",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "231 PS",
+        "mpg": "23.9 MPG (combined)",
+        "reliabilityScore": "Below average (due to engine specifics)",
+        "safetyRating": "4/5 Euro NCAP (2003 model)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan 350Z",
+          "Honda S2000",
+          "BMW Z4"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Apex seal wear leading to low compression (hot starting issues, loss of power)",
+          "High oil consumption (requires frequent topping up)",
+          "Catalytic converter failure (due to unburnt fuel)",
+          "Ignition coil and spark plug issues",
+          "Rust on rear arches and sills"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "231ps (High Power) or R3",
+        "maxOwners": 4,
+        "modelReasoning": "The Mazda RX-8 is a truly unique sports car, primarily because of its rotary Wankel engine. It offers an incredibly smooth, high-revving driving experience unlike anything else, with fantastic handling and a balanced chassis. It's a driver's car through and through, and its distinctive styling still turns heads. However, it's crucial to understand that the rotary engine demands specific care and has known reliability challenges, particularly with apex seals and oil consumption. It's not a 'fit and forget' car, but for an enthusiast willing to put in the effort, it offers an unparalleled driving connection for the money.",
+        "priceAnalysis": "Prices for the RX-8 have largely bottomed out, making it an affordable entry into a unique sports car. However, the price is heavily dependent on the engine's health. A car with a documented engine rebuild will command a premium, while one with original, high-mileage engine or known compression issues will be significantly cheaper. Be wary of 'bargains' as they often hide expensive engine work. Our target price reflects a well-maintained example with good compression, or one with a recent, documented engine rebuild.",
+        "runningCosts": "Running an RX-8 is not cheap. Fuel economy is poor, typically around 20-25 MPG, meaning high fuel bills (approx. 31p per mile at current petrol prices). Road tax (VED) for a 2010 231ps model is high at \u00a3695 per year due to its CO2 emissions. Insurance can also be costly for a performance car. Crucially, the rotary engine consumes oil by design, so you'll need to regularly top up with specific low-ash oil. The biggest potential cost is an engine rebuild, which can range from \u00a32,500 to \u00a34,000+ if needed.",
+        "targetPrice": 6500,
+        "trimReasoning": "The 231ps (High Power) version is the one to go for, offering a significant boost in performance over the 192ps model, making the most of the rotary engine's character. If your budget allows, the R3 trim (available from 2008 onwards) is the ultimate choice. It comes with Bilstein dampers, Recaro seats, and a more aggressive body kit, enhancing the already excellent driving dynamics and interior feel. It's the most sought-after trim and holds its value best among RX-8s, especially with a healthy engine."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "192 PS engine",
+            "18-inch alloy wheels",
+            "Climate control",
+            "CD player"
+          ],
+          "name": "192ps",
+          "priceNew": 21995,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "231 PS engine",
+            "6-speed manual gearbox",
+            "Leather upholstery",
+            "Bose sound system",
+            "Xenon headlights"
+          ],
+          "name": "231ps (High Power)",
+          "priceNew": 23995,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "231 PS engine",
+            "Bilstein dampers",
+            "Recaro sports seats",
+            "19-inch alloy wheels",
+            "Unique body kit",
+            "Keyless entry and start"
+          ],
+          "name": "R3",
+          "priceNew": 26995,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6500,
+            "year": "2026"
+          },
+          {
+            "percentage": 97,
+            "value": 6300,
+            "year": "2027"
+          },
+          {
+            "percentage": 95,
+            "value": 6175,
+            "year": "2028"
+          },
+          {
+            "percentage": 93,
+            "value": 6050,
+            "year": "2029"
+          },
+          {
+            "percentage": 91,
+            "value": 5925,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The RX-8 has already experienced its steepest depreciation. For well-maintained examples, especially the R3 trim or those with documented engine rebuilds, values are likely to stabilise or even see a slight increase over time as they become more sought after by enthusiasts. Average examples will continue a very slow decline, but the major losses are long past. Buying now means you're unlikely to lose a significant amount more, provided you buy a good one.",
+        "totalValueLostPercent": 9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 6800,
+          "source": "AutoTrader",
+          "title": "2010 Mazda RX-8 1.3 231ps R3 Coupe 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 5950,
+          "source": "Motors.co.uk",
+          "title": "2010 Mazda RX-8 1.3 231ps Coupe Petrol Manual (Engine Rebuild at 65k)",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 55000,
+          "price": 7200,
+          "source": "Independent Dealer",
+          "title": "2011 Mazda RX-8 1.3 R3 Coupe 2dr Petrol Manual (FSH)",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

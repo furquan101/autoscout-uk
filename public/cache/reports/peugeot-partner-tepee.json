@@ -1,0 +1,159 @@
+{
+  "carName": "Peugeot Partner Tepee",
+  "slug": "peugeot-partner-tepee",
+  "generatedAt": "2026-03-24T18:24:55.699Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot Partner Tepee",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "100 hp",
+        "mpg": "58 mpg",
+        "reliabilityScore": "Average (3/5)",
+        "safetyRating": "3/5 stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen Berlingo Multispace",
+          "Fiat Doblo",
+          "Ford Tourneo Connect"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Diesel Particulate Filter (DPF) issues, especially if used for short journeys",
+          "Suspension wear, particularly on the rear axle",
+          "Electrical gremlins (e.g., sensors, infotainment glitches)",
+          "Sliding door mechanisms can become stiff or noisy over time",
+          "Wear and tear on interior plastics, especially in higher mileage examples"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Allure",
+        "maxOwners": 2,
+        "modelReasoning": "The Peugeot Partner Tepee is a fantastic choice if you need a seriously practical and spacious car without breaking the bank. It's essentially a van with windows and seats, which means you get a huge boot, plenty of headroom, and sliding rear doors that are brilliant in tight car parks. It's robust, generally reliable for its class, and the diesel engines offer really good fuel economy, making it cheap to run for its size. It's perfect for families, dog owners, or anyone who regularly needs to haul bulky items.",
+        "priceAnalysis": "Prices for the Partner Tepee have largely stabilised now that it's an older model, making it excellent value for money. You're past the steepest part of its depreciation curve, so you get a lot of car for your cash. Compared to more fashionable SUVs, you'll find these offer far more space for significantly less money.",
+        "runningCosts": "For a 1.6 BlueHDi diesel, you can expect around \u00a30.12 per mile for fuel, based on current UK diesel prices and its 58 mpg. Annual VED (road tax) for a 2017 model will likely be in the \u00a330-\u00a3135 range, depending on the exact CO2 emissions. Insurance costs are generally moderate, sitting in lower groups. Just be aware that diesel cars, especially older ones, can sometimes have DPF issues if they're not driven on longer runs regularly, which can be a costly fix.",
+        "targetPrice": 7800,
+        "trimReasoning": "The Allure trim is definitely the sweet spot. It adds some really useful features like alloy wheels, rear parking sensors, a touchscreen infotainment system, and cruise control, which make daily driving much more comfortable and enjoyable. It feels a bit less basic than the Active trim but doesn't push the price up too much, offering the best balance of equipment and value. The Outdoor trim is also great if you like the slightly rugged look and higher ground clearance."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual air conditioning",
+            "Electric front windows",
+            "Radio/CD player"
+          ],
+          "name": "Active",
+          "priceNew": 16500,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Rear parking sensors",
+            "7-inch touchscreen infotainment with Bluetooth",
+            "Cruise control",
+            "Front fog lights"
+          ],
+          "name": "Allure",
+          "priceNew": 18000,
+          "priceUsed": 7800
+        },
+        {
+          "features": [
+            "Raised suspension",
+            "Underbody protection",
+            "Mud flaps",
+            "Roof bars",
+            "Grip Control (advanced traction control)"
+          ],
+          "name": "Outdoor",
+          "priceNew": 19500,
+          "priceUsed": 8200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 650,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7800,
+            "year": "2026"
+          },
+          {
+            "percentage": 89.7,
+            "value": 7000,
+            "year": "2027"
+          },
+          {
+            "percentage": 80.8,
+            "value": 6300,
+            "year": "2028"
+          },
+          {
+            "percentage": 73.1,
+            "value": 5700,
+            "year": "2029"
+          },
+          {
+            "percentage": 66.7,
+            "value": 5200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its initial steep depreciation phase. Most of the value loss has already happened, meaning you'll likely experience a much slower rate of depreciation compared to buying a newer car. This makes it a smart purchase for long-term ownership, as you're getting maximum utility for minimal ongoing value loss.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 7495,
+          "source": "AutoTrader",
+          "title": "2017 Peugeot Partner Tepee 1.6 BlueHDi Allure 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 8100,
+          "source": "Motors.co.uk",
+          "title": "2017 Peugeot Partner Tepee 1.6 BlueHDi Outdoor 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 6850,
+          "source": "Independent Dealer",
+          "title": "2017 Peugeot Partner Tepee 1.6 BlueHDi Active 5dr",
+          "url": "https://www.exampledealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

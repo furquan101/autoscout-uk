@@ -1,0 +1,164 @@
+{
+  "carName": "Audi A4",
+  "slug": "audi-a4-b8",
+  "generationContext": "B8 (2008\u20132016)",
+  "generatedAt": "2026-03-25T12:33:36.292Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A4",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "177 hp",
+        "mpg": "40-46 mpg (real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (F30 generation)",
+          "Mercedes-Benz C-Class (W204 generation)",
+          "Volkswagen Passat"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "Timing chain tensioner issues (especially on earlier 2.0 TFSI petrol engines, less common on later diesels)",
+          "DPF (Diesel Particulate Filter) blockages if mainly used for short journeys",
+          "MMI (Multi Media Interface) system glitches or failures",
+          "Oil consumption on some 2.0 TFSI petrol engines",
+          "Wear in suspension components (bushes, control arms) leading to knocking noises"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Audi A4 B8 generation (2008-2016) is a fantastic choice if you're looking for a premium feel without the premium price tag of a newer car. The 2014 model year is a real sweet spot. It's late enough in the B8's production run that most of the early kinks were ironed out, and it benefits from the mid-cycle facelift (B8.5) introduced in late 2011/early 2012, which brought sharper styling and improved MMI systems. It's also old enough to have taken a significant hit on depreciation, making it much more affordable than a B9 generation A4, but still feels modern enough inside and out. It offers a comfortable ride, a high-quality interior, and efficient engines, especially the 2.0 TDI.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a well-maintained 2014 Audi A4 2.0 TDI S Line with around 70,000-90,000 miles typically sells for around \u00a38,500-\u00a39,500. While the 2020 S Line 35 TFSI is priced around \u00a318,375, the 2014 B8 model, being an older generation and 6 years older, has depreciated significantly, offering excellent value. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aiming for the middle of this range should get you a good example.",
+        "runningCosts": "For a 2014 2.0 TDI A4, running costs are reasonable for a premium car. Fuel will be your biggest expense: at current diesel prices (around \u00a31.55/litre), you're looking at roughly 16 pence per mile based on real-world MPG. Road tax (VED) for a 2014 2.0 TDI typically falls into the \u00a3180-\u00a3220 per year bracket, depending on the exact CO2 emissions. Insurance will vary greatly based on your age, location, and driving history, but expect it to be in a mid-range bracket for a car of this type. Servicing costs are moderate for an Audi, but independent specialists can help keep these down.",
+        "targetPrice": 9000,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It strikes the perfect balance between sporty looks, enhanced features, and value. You get a more aggressive body kit, larger alloy wheels, sportier suspension (which can be a bit firm for some, so test drive!), and most importantly, much nicer sports seats with better bolstering. It really elevates the interior and exterior feel compared to the more basic SE trim, without jumping to the higher running costs or initial purchase price of an S4. It also holds its value better than lower trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Automatic headlights and wipers",
+            "DAB radio",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "Climate control",
+            "Rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 28000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "18-inch S Line alloy wheels",
+            "S Line body styling (sportier bumpers, side skirts)",
+            "Sports suspension",
+            "Part-leather sports seats",
+            "Xenon headlights with LED daytime running lights",
+            "Three-spoke multi-function steering wheel"
+          ],
+          "name": "S Line",
+          "priceNew": 32000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "19-inch Rotor design alloy wheels",
+            "Black styling package (grille, window surrounds, mirrors)",
+            "Privacy glass",
+            "Bang & Olufsen sound system (often optional, but common)",
+            "Full leather upholstery (often optional, but common)"
+          ],
+          "name": "Black Edition",
+          "priceNew": 35000,
+          "priceUsed": 10000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9000,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The B8 generation A4 has already taken its biggest depreciation hit. Buying a 2014 model now means you're getting a lot of car for your money, and its value will continue to fall, but at a much slower rate than a newer vehicle. You're essentially buying at the bottom of the depreciation curve for this generation, meaning your future losses will be less severe in percentage terms.",
+        "totalValueLostPercent": 44
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 8750,
+          "source": "AutoTrader",
+          "title": "2014 Audi A4 2.0 TDI S Line Saloon Diesel Manual",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 78000,
+          "price": 9200,
+          "source": "Motors.co.uk Dealer",
+          "title": "Audi A4 2.0 TDI S Line Black Edition 4dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 92000,
+          "price": 7995,
+          "source": "Independent Dealer",
+          "title": "2014 Audi A4 2.0 TDI SE Technik Saloon Diesel",
+          "url": "https://www.cardealer.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Ssangyong Rodius",
+  "slug": "ssangyong-rodius",
+  "generatedAt": "2026-03-24T18:40:05.556Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ssangyong Rodius",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "178 hp (2.2L Diesel)",
+        "mpg": "30-35 MPG (real-world combined)",
+        "reliabilityScore": "Mixed, generally robust but watch for specific issues",
+        "safetyRating": "No Euro NCAP rating available for this generation"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Sedona/Carnival",
+          "Hyundai i800",
+          "Ford Galaxy"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Suspension bushes wear (especially rear)",
+          "Electrical gremlins (windows, central locking)",
+          "DPF issues on models used for short journeys",
+          "Rust around wheel arches and sills",
+          "Automatic gearbox can be slow or clunky if not maintained"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "EX",
+        "maxOwners": 3,
+        "modelReasoning": "The Ssangyong Rodius is a bit of a Marmite car when it comes to looks, but if you need serious space on a budget, it's hard to beat. It offers seating for up to seven (or even eleven in some markets, though seven is standard in the UK) with a huge boot, or you can fold seats down for van-like cargo capacity. It's built to be a workhorse, so while it might not be the most refined, it's generally robust if looked after. It's also already taken a massive hit on depreciation, making it a very affordable large MPV.",
+        "priceAnalysis": "The Rodius has always been a budget-friendly option, and on the used market, it represents incredible value for its size. Prices have stabilised at a low point, meaning you're buying it after the steepest depreciation curve. A well-maintained 2016 EX model with average mileage should fall comfortably within our target price range.",
+        "runningCosts": "Running costs for a 2.2L diesel Rodius will include fuel at around 19p per mile (based on 35 MPG and \u00a31.50/litre diesel). Road tax (VED) for a 2016 model will be around \u00a3360 per year due to its CO2 emissions. Insurance is typically moderate, falling into groups 20-25, so expect \u00a3400-\u00a3700 annually depending on your personal circumstances. Servicing costs are reasonable, but specific Ssangyong parts can sometimes be pricier or take longer to source than more common brands.",
+        "targetPrice": 7500,
+        "trimReasoning": "The EX trim offers a great balance of features without pushing the price up too much. You'll typically get things like alloy wheels, climate control, and often an automatic gearbox, which makes driving such a large vehicle much more relaxed. The base SE can feel a bit sparse, and the top-spec ELX doesn't always justify the extra cost for the additional luxuries on a car of this type and age."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric windows",
+            "CD player with AUX/USB",
+            "16-inch steel wheels"
+          ],
+          "name": "SE",
+          "priceNew": 20000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "17-inch alloy wheels",
+            "Rear parking sensors",
+            "Cruise control",
+            "Automatic gearbox (often standard or optional)"
+          ],
+          "name": "EX",
+          "priceNew": 23000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Electric driver's seat adjustment",
+            "Touchscreen infotainment with navigation",
+            "Privacy glass"
+          ],
+          "name": "ELX",
+          "priceNew": 26000,
+          "priceUsed": 8500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 80,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 66.7,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 56,
+            "value": 4200,
+            "year": "2029"
+          },
+          {
+            "percentage": 46.7,
+            "value": 3500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Rodius well past its initial steep depreciation phase. The value has already bottomed out significantly, meaning you'll lose less in absolute terms over your ownership period compared to buying a newer car. It's now in the 'affordable workhorse' segment where depreciation slows down considerably, making it a smart buy if you plan to keep it for a few years.",
+        "totalValueLostPercent": 53.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 7250,
+          "source": "AutoTrader",
+          "title": "2016 Ssangyong Rodius 2.2 EX MPV Diesel Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 6800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2015 Ssangyong Rodius 2.2 EX 5dr Diesel Manual",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 8100,
+          "source": "Independent Dealer",
+          "title": "2017 Ssangyong Rodius 2.2 ELX MPV Diesel Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

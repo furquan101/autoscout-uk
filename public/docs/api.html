@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>AutoScout public API</title>
+  <meta name="description" content="Documentation for AutoScout's public, read-only used-car guide API.">
+  <link rel="canonical" href="https://autoscout.fyi/docs/api">
+  <link rel="service-desc" href="/.well-known/openapi.json" type="application/vnd.oai.openapi+json;version=3.1">
+</head>
+<body>
+  <main>
+    <h1>AutoScout public API</h1>
+    <p>The API exposes published AutoScout used-car guide data for informational use. It is read-only and does not provide vehicle purchasing, account, or authentication operations.</p>
+
+    <h2>Discovery</h2>
+    <ul>
+      <li><a href="/.well-known/openapi.json">OpenAPI 3.1 description</a></li>
+      <li><a href="/.well-known/api-catalog">RFC 9727 API catalog</a></li>
+      <li><a href="/llms.txt">Agent-readable content index</a></li>
+    </ul>
+
+    <h2>Base URL</h2>
+    <p><code>http://localhost:3001/api</code></p>
+
+    <h2>Endpoints</h2>
+    <ul>
+      <li><code>GET /health</code> — service availability.</li>
+      <li><code>GET /top-cars</code> — current recommended used-car collection.</li>
+      <li><code>GET /worst-cars</code> — models and generations to avoid.</li>
+      <li><code>GET /car-report/{carName}</code> — a published report for a car model, such as <code>Ford Fiesta</code>.</li>
+    </ul>
+
+    <h2>Use responsibly</h2>
+    <p>Results are informational. Confirm a specific vehicle's history, condition, and current market price before making a purchase decision.</p>
+  </main>
+</body>
+</html>

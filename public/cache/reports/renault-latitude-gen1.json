@@ -1,0 +1,163 @@
+{
+  "carName": "Renault Latitude",
+  "slug": "renault-latitude-gen1",
+  "generationContext": "1st Generation (2010\u20132015)",
+  "generatedAt": "2026-03-25T17:49:18.685Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Latitude",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-175 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average (prone to electrical issues and DPF problems)",
+        "safetyRating": "5 stars (Euro NCAP 2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Vauxhall Insignia",
+          "Skoda Superb"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Electrical gremlins (e.g., infotainment, sensors, wiring issues)",
+          "Diesel Particulate Filter (DPF) blockages (especially on lower mileage cars or those used for short journeys)",
+          "Suspension component wear (bushes, linkages, leading to knocking noises)",
+          "Automatic gearbox issues (less common, but expensive if they occur, check for smooth shifts)",
+          "Turbocharger issues on higher mileage diesels (listen for whining or lack of power)"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 3,
+        "modelReasoning": "The Renault Latitude, from its 2010-2015 generation, was Renault's attempt at a large, comfortable executive saloon. It didn't sell particularly well in the UK, which means it's now an absolute bargain on the used market. If you're after a lot of car for not much money, with a focus on comfort and space over sporty driving, it's a solid choice. It's well-equipped for the price and offers a smooth, quiet ride, especially on motorways. Just be aware that its lack of popularity means parts might be a little harder to source than for a Ford Mondeo, and resale will be tough.",
+        "priceAnalysis": "Because the Latitude wasn't a big seller and has already depreciated heavily, you can pick one up for very little money. Prices are at the bottom of their curve, making it a great value proposition if you find a well-maintained example. Don't be afraid to haggle, as demand is low.",
+        "runningCosts": "For a 2.0 dCi diesel, you're looking at fuel costs of around 16-18 pence per mile, based on current diesel prices and its 40-45 mpg. Road tax (VED) for a 2013 model will likely be in the \u00a3180-\u00a3220 per year range, depending on the exact CO2 emissions. Insurance for a large saloon like this will vary, but expect it to be moderate, perhaps \u00a3400-\u00a3700 annually for a typical driver, depending on your postcode and no-claims bonus.",
+        "targetPrice": 4500,
+        "trimReasoning": "The Dynamique trim offers the best balance of features and value. It comes with plenty of kit like dual-zone climate control, cruise control, parking sensors, and a decent infotainment system, without pushing the price up too much. The top-spec Initiale adds a few more luxuries but doesn't command a significantly higher resale value, so the Dynamique is the smart choice for a used buy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Dual-zone climate control",
+            "Cruise control",
+            "Rear parking sensors",
+            "Bluetooth connectivity",
+            "Automatic headlights and wipers"
+          ],
+          "name": "Dynamique",
+          "priceNew": 23000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Electric front seats with memory",
+            "Bose sound system",
+            "Satellite navigation"
+          ],
+          "name": "Initiale",
+          "priceNew": 26000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "16-inch steel wheels",
+            "Manual air conditioning",
+            "CD player with AUX input",
+            "Electric front windows",
+            "Remote central locking"
+          ],
+          "name": "Expression",
+          "priceNew": 20000,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 4000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 3500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 3000,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 2500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It's already lost the vast majority of its value, so while it will continue to depreciate, the actual monetary loss each year will be relatively small. This makes it a very cost-effective car to own in terms of depreciation.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 82000,
+          "price": 4250,
+          "source": "AutoTrader",
+          "title": "2013 Renault Latitude 2.0 dCi Dynamique 4dr Diesel Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 4700,
+          "source": "Motors.co.uk Dealer",
+          "title": "Renault Latitude 2.0 dCi Dynamique Auto 2013",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 3995,
+          "source": "Independent Dealer",
+          "title": "2013 Renault Latitude 2.0 dCi Dynamique Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

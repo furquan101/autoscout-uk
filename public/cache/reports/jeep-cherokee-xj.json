@@ -1,0 +1,160 @@
+{
+  "carName": "Jeep Cherokee",
+  "slug": "jeep-cherokee-xj",
+  "generationContext": "XJ (1993\u20132001)",
+  "generatedAt": "2026-03-25T16:39:02.106Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Cherokee",
+      "year": 1999,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "190 hp",
+        "mpg": "15-20 mpg",
+        "reliabilityScore": "Robust engine, but age-related issues common",
+        "safetyRating": "Poor by modern standards (no Euro NCAP rating for this generation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Discovery 1",
+          "Toyota Land Cruiser Colorado",
+          "Mitsubishi Shogun"
+        ],
+        "bestValueYear": "1999",
+        "commonIssues": [
+          "Rust (sills, floorpans, rear arches)",
+          "Cooling system issues (radiator, water pump, thermostat)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Suspension bushes and leaf springs wear",
+          "Steering box play leading to vague steering"
+        ],
+        "idealMileage": "100,000\u2013150,000 miles",
+        "idealTrim": "Limited",
+        "maxOwners": 5,
+        "modelReasoning": "The Jeep Cherokee XJ (1993-2001) is a true classic and a fantastic choice if you're after something rugged, capable, and with a strong character. The 4.0-litre straight-six petrol engine is legendary for its bulletproof reliability and simple mechanics, making it relatively easy to maintain for a competent DIYer or specialist. It's a proper old-school 4x4 that can handle tough terrain, and it has a huge enthusiast following, which means parts and knowledge are readily available. The later models, especially from 1997 onwards, benefited from interior updates and some rust-proofing improvements, making them the sweet spot.",
+        "priceAnalysis": "For a Jeep Cherokee XJ, the price isn't about age or mileage as much as it is about condition. A well-maintained, solid example with minimal rust and a good service history will command a premium. You're looking at a range of \u00a37,000 to \u00a312,000 for a really good one. Project cars can be found for less, but be prepared for significant work. The target price of \u00a39,500 is for a solid, presentable 1999 Limited model.",
+        "runningCosts": "Running an XJ isn't cheap, but it's part of the classic ownership experience. Fuel costs will be high due to the low MPG (expect around 15-20 mpg, so roughly 20-25p per mile at current petrol prices). Road tax (VED) for a car of this age and engine size will be around \u00a3325-\u00a3360 per year. Insurance can be surprisingly reasonable if you opt for a classic car policy, but standard policies might be higher. Maintenance is key; while the engine is robust, age-related wear and tear on other components will require attention, so budget for regular servicing and potential repairs.",
+        "targetPrice": 9500,
+        "trimReasoning": "The Limited trim is often the best value for the XJ. It gives you a good balance of comfort features like leather seats, air conditioning, electric windows, and cruise control, without adding too much complexity that could lead to more issues down the line. It feels a bit more 'premium' than the Sport model, making it a more pleasant daily driver or weekend cruiser, while still retaining all the rugged capability of the Cherokee."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth seats",
+            "Manual windows (on some early models)",
+            "Basic interior trim",
+            "Steel wheels"
+          ],
+          "name": "Sport",
+          "priceNew": 0,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "Leather seats",
+            "Air conditioning",
+            "Electric windows and mirrors",
+            "Cruise control",
+            "Alloy wheels",
+            "Roof rack"
+          ],
+          "name": "Limited",
+          "priceNew": 0,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "Two-tone paint",
+            "Specific cloth or leather interior trim",
+            "Alloy wheels",
+            "Similar features to Limited"
+          ],
+          "name": "Country",
+          "priceNew": 0,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 101,
+            "value": 9600,
+            "year": "2027"
+          },
+          {
+            "percentage": 102,
+            "value": 9700,
+            "year": "2028"
+          },
+          {
+            "percentage": 103,
+            "value": 9800,
+            "year": "2029"
+          },
+          {
+            "percentage": 105,
+            "value": 10000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a well-maintained Jeep Cherokee XJ, especially the desirable 4.0L petrol models, depreciation isn't really a concern. As a classic vehicle, its value is more tied to its condition, originality, and rarity. Good examples are likely to hold their value or even appreciate slightly over time, rather than depreciate. The sweet spot for buying is finding one that has been looked after, as this will ensure its long-term value retention.",
+        "totalValueLostPercent": 0
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 125000,
+          "price": 8995,
+          "source": "AutoTrader",
+          "title": "1999 Jeep Cherokee 4.0 Limited Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 140000,
+          "price": 7950,
+          "source": "Motors.co.uk",
+          "title": "1998 Jeep Cherokee 4.0 Sport Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 10500,
+          "source": "Independent Dealer",
+          "title": "2000 Jeep Cherokee 4.0 Country Auto - FSH",
+          "url": "https://www.exampledealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

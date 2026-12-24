@@ -1,0 +1,155 @@
+{
+  "carName": "Toyota C-HR",
+  "slug": "toyota-c-hr",
+  "generatedAt": "2026-03-24T21:48:20.624Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota C-HR",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "122 bhp",
+        "mpg": "around 57-60 mpg",
+        "reliabilityScore": "Excellent (Top 5 brand)",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke Hybrid",
+          "Hyundai Kona Hybrid",
+          "Kia Niro Hybrid"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Limited rear visibility due to design",
+          "Infotainment system can feel a bit dated on earlier models",
+          "Minor rattles/squeaks (less common)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Dynamic Hybrid",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota C-HR is a fantastic choice if you're looking for a stylish, reliable, and economical compact SUV. It stands out with its distinctive looks and, being a Toyota hybrid, it's known for its bulletproof reliability and impressive fuel efficiency, especially around town. It's a solid car that holds its value well and won't give you many headaches.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Toyota C-HR 1.8 Hybrid Dynamic with around 30,000-50,000 miles should realistically sell for around \u00a317,495. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong benchmark.",
+        "runningCosts": "Running costs for the C-HR Hybrid are very reasonable. You can expect fuel costs of around 12p per mile, thanks to its efficient hybrid system. Road tax (VED) for models registered after April 2017 is \u00a3180 per year. Insurance costs are generally moderate for a Toyota, but will depend on your personal circumstances and driving history.",
+        "targetPrice": 17495,
+        "trimReasoning": "The 'Dynamic Hybrid' trim hits a sweet spot for value. It comes with a great balance of features like 18-inch alloy wheels, front and rear parking sensors, heated front seats, and a good infotainment system, without pushing the price too high. You get a lot of comfort and tech for your money, making it a more enjoyable daily driver than the entry-level 'Icon' without the premium of the 'Excel' for features you might not need."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "8-inch touchscreen infotainment",
+            "Reversing camera",
+            "Adaptive cruise control"
+          ],
+          "name": "Icon Hybrid",
+          "priceNew": 28000,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Privacy glass",
+            "Front and rear parking sensors",
+            "Heated front seats"
+          ],
+          "name": "Design Hybrid",
+          "priceNew": 30000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "LED headlights",
+            "JBL premium sound system",
+            "Blind-spot monitor",
+            "Keyless entry and start"
+          ],
+          "name": "Dynamic Hybrid",
+          "priceNew": 32000,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1274.75,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 17495,
+            "year": "2026"
+          },
+          {
+            "percentage": 9,
+            "value": 15920,
+            "year": "2027"
+          },
+          {
+            "percentage": 16.3,
+            "value": 14646,
+            "year": "2028"
+          },
+          {
+            "percentage": 23,
+            "value": 13474,
+            "year": "2029"
+          },
+          {
+            "percentage": 29.2,
+            "value": 12396,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2021 model year represents a great sweet spot. It's new enough to have modern features and low mileage, but old enough to have taken the steepest hit of its initial depreciation. Toyota's generally hold their value very well, so you won't see a dramatic drop in the coming years compared to some other brands.",
+        "totalValueLostPercent": 29.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 41200,
+          "price": 17495,
+          "source": "AutoTrader",
+          "title": "2021 Toyota C-HR 1.8 Hybrid Dynamic 5dr CVT",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 50500,
+          "price": 16000,
+          "source": "Motors.co.uk",
+          "title": "2020 Toyota C-HR 1.8 Hybrid Design 5dr CVT",
+          "url": "https://www.motors.co.uk/search/?make=toyota&model=c+hr"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 62100,
+          "price": 14500,
+          "source": "Independent Dealer",
+          "title": "2019 Toyota C-HR 1.8 Hybrid Icon 5dr CVT",
+          "url": "https://www.cargurus.co.uk/car-details/201901011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

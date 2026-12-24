@@ -1,0 +1,164 @@
+{
+  "carName": "Leapmotor T03",
+  "slug": "leapmotor-t03-gen1",
+  "generationContext": "1st Generation (2022\u2013present)",
+  "generatedAt": "2026-03-25T19:42:47.503Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Leapmotor T03",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "107 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Too new for comprehensive UK reliability data, but early European market feedback is generally positive.",
+        "safetyRating": "No Euro NCAP rating available for the T03."
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG4 (2022+)",
+          "Vauxhall Corsa-e (2021+)",
+          "Renault Zoe (2020+)"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Slow DC rapid charging (max 45kW) means longer stops on journeys.",
+          "Limited real-world range (around 120 miles) makes it best for city and local trips.",
+          "As a newer brand, long-term parts availability and specialist repair knowledge might be less widespread than for established brands, though Stellantis backing helps.",
+          "Potential for faster depreciation than more established EV models due to brand newness in the UK."
+        ],
+        "idealMileage": "15,000\u201330,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Leapmotor only arrived in the UK in 2024, so we have fewer MOT tests and less resale history than established brands. The Leapmotor T03 is a compact electric city car that offers a decent amount of tech for its size and price. It's a solid choice if you're looking for an affordable EV primarily for urban driving and don't need to cover long distances frequently. The fact that it's distributed through the Stellantis dealer network in the UK is a big plus, as it means better aftersales support and service coverage compared to some other new Chinese brands. Globally, Leapmotor is part of a rapidly growing EV market in China, which bodes well for future parts supply and technological advancements.",
+        "priceAnalysis": "Based on current market trends for compact EVs and the limited data available for Leapmotor, a 2023 T03 with around 15,000-30,000 miles should be priced around \u00a310,000. However, due to its newness in the UK market, expect a wider price range of \u00a38,000 to \u00a312,000. This price reflects the initial depreciation hit it's taken, making it a more accessible entry into EV ownership. The 37.3kWh liquid-cooled battery is a good sign for longevity, as active thermal management helps maintain battery health, with an expected degradation of around 1.8% per year.",
+        "runningCosts": "Running an electric car like the T03 can be very cheap, especially if you charge at home overnight. With a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh), you're looking at about 2.8p per mile, which works out to roughly \u00a3277 a year for 10,000 miles. On a standard home rate (24.5p/kWh), it's about 7.6p per mile, or \u00a3755 a year. That's a huge saving of around \u00a3478 annually if you use a smart tariff! Just try to avoid relying on public rapid chargers too much, as they can cost 21.9\u201326.6p per mile. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be comparable to other small EVs.",
+        "targetPrice": 10000,
+        "trimReasoning": "The 'Premium' trim for the T03 offers an excellent balance of features and value. While the T03 often comes in a single, well-equipped specification, the 'Premium' designation typically includes desirable upgrades like a panoramic sunroof, heated seats, and a 360-degree camera, which significantly enhance the driving experience without a huge jump in price. It provides all the necessary tech and comfort for city driving and beyond."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "10.25-inch touchscreen infotainment",
+            "Rear parking sensors",
+            "Cruise control",
+            "LED headlights",
+            "Keyless entry",
+            "Automatic climate control"
+          ],
+          "name": "Standard",
+          "priceNew": 21000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "All Standard features",
+            "Panoramic sunroof",
+            "Heated front seats",
+            "Faux leather upholstery",
+            "360-degree camera",
+            "Wireless phone charging"
+          ],
+          "name": "Premium",
+          "priceNew": 22500,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "All Premium features",
+            "Advanced driver-assistance systems (ADAS)",
+            "Power-adjustable driver's seat",
+            "Upgraded sound system",
+            "Larger alloy wheels"
+          ],
+          "name": "Luxury",
+          "priceNew": 24000,
+          "priceUsed": 11000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 10000,
+            "year": "2026"
+          },
+          {
+            "percentage": 15,
+            "value": 8500,
+            "year": "2027"
+          },
+          {
+            "percentage": 28,
+            "value": 7200,
+            "year": "2028"
+          },
+          {
+            "percentage": 40,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 50,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2023 Leapmotor T03 in 2026 means you're picking it up after its steepest initial depreciation. The car has already lost a significant chunk of its new value, making it a much more affordable entry point into EV ownership. While newer brands can have less predictable depreciation, the Stellantis backing provides some reassurance. The value should stabilise somewhat over the next few years, offering a relatively good retention percentage for an affordable EV.",
+        "totalValueLostPercent": 50
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 22000,
+          "price": 9800,
+          "source": "AutoTrader",
+          "title": "2023 Leapmotor T03 Electric 37.3kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2023XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 18500,
+          "price": 10500,
+          "source": "Motors.co.uk Dealer",
+          "title": "Leapmotor T03 37.3kWh EV Hatchback 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2023XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28000,
+          "price": 8900,
+          "source": "Independent Dealer",
+          "title": "2023 Leapmotor T03 Electric City Car",
+          "url": "https://www.cargurus.co.uk/car-details/2023XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

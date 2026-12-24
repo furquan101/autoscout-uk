@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Passat",
+  "slug": "volkswagen-passat-b6",
+  "generationContext": "B6 (2005\u20132010)",
+  "generatedAt": "2026-03-25T12:03:10.247Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Passat",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140 hp",
+        "mpg": "40-46 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk4)",
+          "Skoda Octavia (Mk2)",
+          "Vauxhall Insignia (Mk1)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "DSG gearbox mechatronics (if automatic)",
+          "Diesel Particulate Filter (DPF) blockages",
+          "EGR valve failures",
+          "Injector problems (earlier 2.0 TDI PD engines)",
+          "Electric parking brake faults",
+          "Rust on front wings"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Passat B6 (2005-2010) is a fantastic choice if you're looking for a comfortable, spacious, and economical family car on a budget. It's known for its solid build quality, refined ride, and practical interior. The diesel engines, especially the 2.0 TDI, offer excellent fuel economy for longer journeys, making it a great motorway cruiser. While it's an older model, a well-maintained Passat B6 still feels substantial and offers a lot of car for the money.",
+        "priceAnalysis": "For a 2008 Volkswagen Passat B6, you're looking at a very different price point than the newer models. The verified price anchor of \u00a313,890 is for a much newer 2021 Passat. For a 2008 B6, prices have largely bottomed out, making them incredibly affordable. Expect to pay between \u00a32,500 and \u00a34,500 depending on mileage, condition, and service history. Our target price of \u00a33,500 is for a well-maintained 2.0 TDI SE with around 100,000 miles.",
+        "runningCosts": "Running a 2008 2.0 TDI Passat will mainly involve diesel fuel, which currently costs around 15-17 pence per mile. Road tax (VED) for a 2008 2.0 TDI will likely be in the \u00a3220-\u00a3260 per year range, depending on its exact CO2 emissions. Insurance costs will vary significantly based on your age, location, and driving history, but for a car of this age, it should be relatively affordable for an experienced driver. Factor in routine servicing and potential repairs for an older vehicle.",
+        "targetPrice": 3500,
+        "trimReasoning": "The SE trim is the sweet spot for the B6 Passat. It adds a good amount of desirable features over the basic 'S' model, such as alloy wheels, automatic lights and wipers, cruise control, and a better stereo, without pushing the price up too much. It offers a comfortable and well-equipped interior that still feels modern enough for daily use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric windows",
+            "Air conditioning",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 18500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Multi-function steering wheel",
+            "Electronic parking brake"
+          ],
+          "name": "SE",
+          "priceNew": 20500,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "17-inch alloy wheels",
+            "Chrome exterior trim",
+            "Parking sensors"
+          ],
+          "name": "Highline",
+          "priceNew": 23000,
+          "priceUsed": 4500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2027"
+          },
+          {
+            "percentage": 89,
+            "value": 3100,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 77,
+            "value": 2700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2008 Passat B6 now means you're purchasing a car that has already gone through the vast majority of its depreciation. The value loss from this point onwards will be much slower and less significant in absolute terms. You're essentially buying at the bottom of the depreciation curve, meaning you'll lose very little money on it over the next few years, assuming it's well-maintained.",
+        "totalValueLostPercent": 23
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 3200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 Volkswagen Passat 2.0 TDI SE 4dr",
+          "url": "https://www.motors.co.uk/volkswagen/passat/2008/example-listing-1"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 3800,
+          "source": "AutoTrader",
+          "title": "2008 Volkswagen Passat 2.0 TDI Highline Estate",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-2"
+        },
+        {
+          "condition": "Fair",
+          "location": "Bristol",
+          "mileage": 130000,
+          "price": 2700,
+          "source": "Independent Dealer",
+          "title": "2008 Volkswagen Passat 1.9 TDI S Saloon",
+          "url": "https://www.independentdealer.co.uk/volkswagen/passat/2008/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "carName": "Volkswagen Taigo",
+  "slug": "volkswagen-taigo",
+  "generatedAt": "2026-03-24T17:41:20.158Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Taigo",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-150 hp",
+        "mpg": "47-55 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen T-Cross",
+          "Skoda Kamiq",
+          "Ford Puma"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Being a relatively new model, widespread common faults aren't extensively documented yet. However, general VW Group points to check include: infotainment system glitches (ensure it's responsive and all features work), any unusual noises from the DSG automatic gearbox if fitted (though the 1.0 TSI often comes with a manual or a less problematic torque converter auto), and ensure all electricals work as expected. Always check for full service history."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Style",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Taigo is a fantastic choice if you're looking for a stylish, practical, and modern compact SUV. It's essentially a coup\u00e9-SUV version of the popular T-Cross, offering a bit more flair with its sloping roofline. You get that solid VW build quality, a comfortable ride, and a well-equipped interior. It's also relatively new to the market, so even a 2022 model will feel very fresh and modern.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Volkswagen Taigo 1.0 TSI Style with around 30,000-50,000 miles should be priced around \u00a315,500-\u00a317,500. The anchor price of \u00a314,685 for an SE model is a good starting point, and the Style trim adds a bit more value, pushing it slightly higher. Prices can vary based on specific options and condition.",
+        "runningCosts": "Running costs for a 2022 Taigo 1.0 TSI are quite reasonable. For fuel, expect around 13-15p per mile for petrol. Road tax (VED) for a 2022 petrol car is currently \u00a3190 per year. Insurance will vary, but expect it to be in a similar bracket to a VW Polo or T-Cross, typically \u00a3400-\u00a3800 per year depending on your age, location, and no-claims bonus. Overall, running costs are reasonable for a modern petrol SUV.",
+        "targetPrice": 16500,
+        "trimReasoning": "The 'Style' trim is often the sweet spot for the Taigo. It adds some great features over the entry-level 'Life' model, like larger alloy wheels, LED matrix headlights, a digital cockpit, and more advanced driver assistance systems, making it feel much more premium without a huge jump in price. It offers the best blend of equipment, comfort, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch infotainment",
+            "Apple CarPlay/Android Auto",
+            "LED headlights",
+            "16-inch alloy wheels",
+            "Front Assist",
+            "Lane Assist"
+          ],
+          "name": "Life",
+          "priceNew": 22000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "Digital Cockpit Pro",
+            "IQ.LIGHT LED matrix headlights",
+            "17-inch alloy wheels",
+            "Ambient lighting",
+            "Parking sensors front and rear"
+          ],
+          "name": "Style",
+          "priceNew": 24500,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "R-Line styling kit",
+            "17-inch 'Valencia' alloy wheels",
+            "Sports seats",
+            "Adaptive Cruise Control",
+            "Keyless entry",
+            "Larger digital cockpit"
+          ],
+          "name": "R-Line",
+          "priceNew": 27000,
+          "priceUsed": 18500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1292,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14685,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 13060,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 11623,
+            "year": "2028"
+          },
+          {
+            "percentage": 71,
+            "value": 10460,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 9518,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Taigo in 2026 means you're picking it up after the steepest part of its depreciation curve. New cars lose a lot of value in their first 2-3 years, so you're letting someone else take that hit. From here, the depreciation slows down, making it a smarter buy for long-term value retention.",
+        "totalValueLostPercent": 35
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35500,
+          "price": 16995,
+          "source": "AutoTrader",
+          "title": "2022 Volkswagen Taigo 1.0 TSI Style 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42100,
+          "price": 14250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Volkswagen Taigo 1.0 TSI Life 5dr",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 30200,
+          "price": 18999,
+          "source": "Independent Dealer",
+          "title": "2022 Volkswagen Taigo 1.5 TSI R-Line 5dr DSG",
+          "url": "https://www.cargurus.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

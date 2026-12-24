@@ -1,0 +1,165 @@
+{
+  "carName": "Volvo V90",
+  "slug": "volvo-v90-gen1",
+  "generationContext": "First Generation (2016\u2013present)",
+  "generatedAt": "2026-03-25T16:20:32.758Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo V90",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "197-250 hp",
+        "mpg": "35-50 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series Touring",
+          "Mercedes-Benz E-Class Estate",
+          "Audi A6 Avant"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (Sensus system can be slow or freeze)",
+          "DPF issues on older diesel models if not driven long enough distances",
+          "Air suspension problems (if fitted, usually on higher trims)",
+          "Minor electrical gremlins (e.g., parking sensors, keyless entry)",
+          "Tyre wear can be high, especially on larger wheels"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Momentum Pro B4",
+        "maxOwners": 2,
+        "modelReasoning": "The Volvo V90 is a fantastic choice if you're looking for a premium, comfortable, and incredibly safe estate car. It offers a huge amount of space for families and luggage, making it perfect for long journeys or daily duties. Volvos are renowned for their build quality and safety features, giving you real peace of mind. Plus, its stylish and understated design means it still looks fresh and modern on the road.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volvo V90 Momentum Pro B4 with around 30,000-50,000 miles typically sells for around \u00a320,900. This represents excellent value for a premium estate car that has already taken its biggest depreciation hit, offering a lot of car for your money.",
+        "runningCosts": "Fuel costs for a B4 diesel will be around 15-16p per mile, while a B5 petrol will be closer to 18-20p per mile, depending on driving style and current fuel prices. Road tax for a 2021 model is typically \u00a3180-\u00a3200 per year. Insurance will be moderate to high, depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 20900,
+        "trimReasoning": "The Momentum Pro trim strikes a fantastic balance, offering a lot of premium features like a larger infotainment screen, heated seats, power tailgate, and advanced driver aids, without the significantly higher price tag of the Inscription or R-Design. The B4 engine (whether diesel or petrol mild-hybrid) provides a good blend of power and efficiency for everyday driving and longer journeys, making it the sweet spot for value and usability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "9-inch Sensus infotainment",
+            "DAB radio",
+            "Dual-zone climate control",
+            "Rear parking sensors",
+            "17-inch alloy wheels"
+          ],
+          "name": "Momentum",
+          "priceNew": 38000,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "Adaptive LED headlights",
+            "Heated front seats",
+            "Power tailgate",
+            "Front parking sensors",
+            "Reversing camera",
+            "Larger driver display",
+            "18-inch alloy wheels"
+          ],
+          "name": "Momentum Pro",
+          "priceNew": 41000,
+          "priceUsed": 21000
+        },
+        {
+          "features": [
+            "Nappa leather upholstery",
+            "Electric front seats with memory",
+            "Chrome exterior trim",
+            "Wood interior inlays",
+            "Integrated sun blinds",
+            "19-inch alloy wheels"
+          ],
+          "name": "Inscription",
+          "priceNew": 44000,
+          "priceUsed": 23500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1797,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 20900,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 18810,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 16929,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 15236,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 13712,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 V90 in 2026 means you're getting a car that has already absorbed the steepest part of its depreciation curve. From here, the value loss will be much slower and more predictable, making it a smart purchase for long-term ownership as you'll lose less money over the next few years compared to buying new.",
+        "totalValueLostPercent": 34.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 20500,
+          "source": "AutoTrader",
+          "title": "2021 Volvo V90 B4 Mild Hybrid Diesel Momentum Pro Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 62000,
+          "price": 18995,
+          "source": "Motors.co.uk",
+          "title": "2020 Volvo V90 D4 Diesel Momentum Geartronic Estate",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 23990,
+          "source": "Independent Dealer",
+          "title": "2021 Volvo V90 B5 Mild Hybrid Petrol Inscription Auto",
+          "url": "https://www.cardealer.co.uk/car-details/2021XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

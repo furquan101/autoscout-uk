@@ -1,0 +1,159 @@
+{
+  "carName": "Lancia Ypsilon",
+  "slug": "lancia-ypsilon",
+  "generatedAt": "2026-03-24T18:00:31.148Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Lancia Ypsilon",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "69-85 hp",
+        "mpg": "50-65 mpg",
+        "reliabilityScore": "2/5",
+        "safetyRating": "2-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Fiat 500",
+          "Ford Ka",
+          "Toyota Aygo"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Electrical gremlins (e.g., warning lights, infotainment issues)",
+          "Suspension components (wear and tear, especially on UK roads)",
+          "Interior trim quality (can show wear quickly)",
+          "Parts availability (major challenge in the UK)",
+          "Rust (check common areas like wheel arches and sills)"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Gold",
+        "maxOwners": 3,
+        "modelReasoning": "The Lancia Ypsilon is a stylish and quirky city car, primarily sold in Italy and other European LHD markets. Lancia hasn't officially sold cars in the UK for decades, so any Ypsilon you find here will almost certainly be a personal import. This makes it a very unique choice, but comes with significant challenges. While it offers Italian flair and a comfortable ride for its size, finding parts, specialist mechanics, and even insurance can be a real headache. Its rarity means resale value is highly unpredictable \u2013 it could be very hard to sell, or find a niche buyer who appreciates its uniqueness. It's definitely not a car for someone looking for a straightforward, easy ownership experience. The 2-star Euro NCAP rating from 2015 is also a significant concern for safety.",
+        "priceAnalysis": "Due to its status as a rare import and Lancia's absence from the UK market, pricing for the Ypsilon is highly variable and often reflects its niche appeal rather than typical market forces. You might find examples priced very cheaply because they are hard to sell, or slightly higher if an owner is trying to recoup import costs. Expect a wider price range than for mainstream cars. We've used a target price that reflects its age, segment, and the practical challenges of ownership in the UK.",
+        "runningCosts": "For a 2015 1.2L petrol Ypsilon, fuel costs would be around 12 pence per mile (based on 55 mpg and current petrol prices of \u00a31.45/litre). Road tax (VED) for a 2015 model with CO2 emissions around 115 g/km would typically be \u00a330 per year. Insurance can be higher than average due to its rarity and the potential difficulty in sourcing parts for repairs. Maintenance costs could also be elevated due to the need for specialist knowledge and imported parts.",
+        "targetPrice": 4000,
+        "trimReasoning": "The 'Gold' trim typically offers a good balance of features without being overly complex or expensive. It usually includes essentials like air conditioning, electric windows, and a decent audio system, making it comfortable for daily use. Higher trims like 'Platinum' might add more luxuries but could also introduce more potential electrical components to go wrong, which is a bigger risk with a rare import where parts are hard to find."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "Radio/CD player with MP3",
+            "Remote central locking"
+          ],
+          "name": "Silver",
+          "priceNew": 10500,
+          "priceUsed": 3200
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Electric rear windows",
+            "Leather steering wheel",
+            "Bluetooth connectivity",
+            "Alloy wheels"
+          ],
+          "name": "Gold",
+          "priceNew": 12000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Part-leather upholstery",
+            "Rear parking sensors",
+            "Cruise control",
+            "Chrome exterior details",
+            "Larger alloy wheels"
+          ],
+          "name": "Platinum",
+          "priceNew": 13500,
+          "priceUsed": 4800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 7.5,
+            "value": 3700,
+            "year": "2027"
+          },
+          {
+            "percentage": 8.1,
+            "value": 3400,
+            "year": "2028"
+          },
+          {
+            "percentage": 8.8,
+            "value": 3100,
+            "year": "2029"
+          },
+          {
+            "percentage": 9.7,
+            "value": 2800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Lancia Ypsilon, especially a 2015 model, has already passed its steepest depreciation curve. Its value is now largely dictated by its niche status as a rare import rather than typical market depreciation. While it will continue to lose some value, the annual loss in absolute terms will be relatively small. The 'sweet spot' for buying is now, as you're getting it at a very low price point, but be aware that selling it on might also be challenging.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 3850,
+          "source": "Independent Dealer",
+          "title": "2015 Lancia Ypsilon 1.2 Gold (Import)",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 4200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2015 Lancia Ypsilon 0.9 TwinAir Platinum",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 3500,
+          "source": "Private Seller",
+          "title": "2015 Lancia Ypsilon 1.2 Silver",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

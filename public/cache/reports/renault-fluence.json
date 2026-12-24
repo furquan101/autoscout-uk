@@ -1,0 +1,158 @@
+{
+  "carName": "Renault Fluence",
+  "slug": "renault-fluence",
+  "generatedAt": "2026-03-24T18:29:28.362Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Fluence Z.E.",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "95hp",
+        "mpg": "Approx. 80-100 miles range (real-world)",
+        "reliabilityScore": "Average for an early EV, but battery lease adds complexity.",
+        "safetyRating": "4 stars (Euro NCAP 2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (24kWh models)",
+          "Renault Zoe (early models)",
+          "Mitsubishi i-MiEV"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Battery degradation (reduced range)",
+          "Battery lease complications (ensure terms are clear or battery is owned)",
+          "Charging port issues",
+          "General age-related electrical faults"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 3,
+        "modelReasoning": "Okay, so the Renault Fluence Z.E. is a bit of a unicorn in the UK! It was an early electric car, sold from 2012-2014, and wasn't a huge seller. This means finding one can be tricky, and the market for them is very small. The biggest thing to know is that many were sold with a battery lease agreement, meaning you owned the car but rented the battery. This significantly complicates ownership and resale, often making them very cheap to buy but with ongoing monthly costs. If you find one where the battery has been purchased outright, that's a much better deal, but they are rare. It's a basic, no-frills EV, but if you need a very cheap second car for short trips and can navigate the battery situation, it could be an option.",
+        "priceAnalysis": "Given its age, rarity, and the common battery lease model, the Fluence Z.E. is one of the cheapest EVs you can buy. Prices are extremely low, often in the \u00a32,000-\u00a34,000 range for models where the battery is still leased. If you're lucky enough to find one where the battery has been purchased, it might fetch a little more, but not much. The market is very soft for these old, limited-range EVs.",
+        "runningCosts": "As an EV, running costs are generally low. Electricity for home charging (using a smart tariff like Octopus Go or Intelligent Octopus) could be around 5-10p per mile. Road tax is currently free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance will depend heavily on your personal circumstances, but expect it to be similar to a small petrol car. Maintenance will be simpler than an ICE car, but battery health is a key concern.",
+        "targetPrice": 2500,
+        "trimReasoning": "The Dynamique trim was generally the higher specification available, offering a few more creature comforts like alloy wheels, automatic lights/wipers, and a better stereo. For a car this old and cheap, the price difference between trims will be negligible, so you might as well go for the best-equipped one you can find."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "CD player with MP3 compatibility",
+            "16-inch steel wheels"
+          ],
+          "name": "Expression",
+          "priceNew": 17500,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Automatic headlights and wipers",
+            "Rear parking sensors",
+            "Bluetooth connectivity",
+            "16-inch alloy wheels",
+            "Cruise control"
+          ],
+          "name": "Dynamique",
+          "priceNew": 18500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "Upgraded sound system",
+            "17-inch alloy wheels"
+          ],
+          "name": "Privilege",
+          "priceNew": 19500,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 2300,
+            "year": "2027"
+          },
+          {
+            "percentage": 84,
+            "value": 2100,
+            "year": "2028"
+          },
+          {
+            "percentage": 76,
+            "value": 1900,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 1700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car has already hit the bottom of its depreciation curve. You're buying it at rock-bottom prices, so further significant value loss is unlikely. However, its value will continue to slowly decline as it gets older and battery technology improves.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 2200,
+          "source": "Independent Dealer",
+          "title": "2013 Renault Fluence Z.E. Dynamique - Battery Leased",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 2800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Renault Fluence Z.E. Privilege - Battery Owned",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 52000,
+          "price": 1900,
+          "source": "Private Seller",
+          "title": "2012 Renault Fluence Z.E. Expression - Cheap EV",
+          "url": "https://www.gumtree.com/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

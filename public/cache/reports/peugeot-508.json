@@ -1,0 +1,162 @@
+{
+  "carName": "Peugeot 508",
+  "slug": "peugeot-508",
+  "generatedAt": "2026-03-24T17:16:10.691Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 508",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "160-180 hp",
+        "mpg": "50-60 MPG",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP 2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Superb",
+          "Mazda 6",
+          "Ford Mondeo"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "AdBlue system faults (check warning lights and service history)",
+          "Infotainment system glitches (ensure touchscreen is responsive)",
+          "Minor electrical gremlins (test all buttons and features)",
+          "DPF issues if primarily used for short city drives"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Peugeot 508 is a stylish and comfortable executive saloon (or estate, if you go for the SW). It offers a premium feel without the premium price tag of German rivals, boasts good fuel economy, especially with the diesel engines, and has a distinctive design that stands out. It's a solid choice for someone wanting a refined and practical car for longer journeys.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old Peugeot 508 GT Line 2.0 BlueHDi with around 30-50k miles, you should aim to pay around \u00a313,145. Prices have softened slightly in the used market, so there's good value to be had. Be prepared to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.",
+        "runningCosts": "For a 2.0 BlueHDi diesel, expect fuel costs to be around 12-13 pence per mile. Road tax (VED) for a 2020 model will be approximately \u00a3165 per year. Insurance will be moderate, typically in the \u00a3500-\u00a3800 range annually for an average driver. Expect annual running costs (fuel for 10k miles, VED, insurance) to be in the region of \u00a32,000-\u00a32,500, not including servicing and consumables.",
+        "targetPrice": 13145,
+        "trimReasoning": "The GT Line trim is definitely the sweet spot for the 508. it gives you all the sporty looks with its unique grille, larger alloys, and twin exhaust-style finishers, plus a fantastic interior with the i-Cockpit, part-leather seats, and a good infotainment system. You get a lot of premium features without jumping to the top-tier GT, which can be significantly more expensive for not much extra benefit."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Peugeot i-Cockpit with 8-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Dual-zone climate control",
+            "Automatic headlights and wipers"
+          ],
+          "name": "Allure",
+          "priceNew": 30000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "18-inch 'Hirone' diamond cut alloy wheels",
+            "Full LED headlights",
+            "GT Line exterior styling pack",
+            "Part leather-effect trim with 'Colyn' cloth",
+            "Connected 3D Navigation",
+            "Front and rear parking sensors with Visiopark 1 (180\u00b0 camera)"
+          ],
+          "name": "GT Line",
+          "priceNew": 33000,
+          "priceUsed": 13145
+        },
+        {
+          "features": [
+            "19-inch 'Augusta' diamond cut alloy wheels",
+            "Nappa leather upholstery",
+            "FOCAL premium audio system",
+            "Active Suspension Control",
+            "Driver Sport Pack",
+            "Adaptive Cruise Control"
+          ],
+          "name": "GT",
+          "priceNew": 38000,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1236,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 13145,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 11830,
+            "year": "2027"
+          },
+          {
+            "percentage": 11,
+            "value": 10528,
+            "year": "2028"
+          },
+          {
+            "percentage": 11.5,
+            "value": 9310,
+            "year": "2029"
+          },
+          {
+            "percentage": 11.8,
+            "value": 8210,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 Peugeot 508 now means you're letting the first owner take the biggest hit of depreciation. The car has already lost a significant chunk of its value, and from here on, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying new or a much younger used car.",
+        "totalValueLostPercent": 37.55
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 12995,
+          "source": "AutoTrader",
+          "title": "2020 Peugeot 508 2.0 BlueHDi GT Line",
+          "url": "https://www.autotrader.co.uk/car-details/2020-peugeot-508-gt-line-diesel"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 11250,
+          "source": "Motors.co.uk",
+          "title": "2019 Peugeot 508 1.5 BlueHDi Allure",
+          "url": "https://www.motors.co.uk/car-details/2019-peugeot-508-allure-diesel"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 13500,
+          "source": "Independent Dealer",
+          "title": "2020 Peugeot 508 1.6 PureTech GT Line",
+          "url": "https://www.independentdealer.co.uk/car-details/2020-peugeot-508-gt-line-petrol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

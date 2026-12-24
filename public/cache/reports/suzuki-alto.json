@@ -1,0 +1,156 @@
+{
+  "carName": "Suzuki Alto",
+  "slug": "suzuki-alto",
+  "generatedAt": "2026-03-24T18:42:26.815Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Suzuki Alto",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "68 bhp",
+        "mpg": "64.2 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "3/5 stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Picanto",
+          "Hyundai i10",
+          "Toyota Aygo"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Clutch wear (especially in city driving)",
+          "Exhaust system corrosion",
+          "Minor electrical gremlins (e.g., central locking)",
+          "Rear wheel arch rust (check carefully)"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "SZ3",
+        "maxOwners": 3,
+        "modelReasoning": "The Suzuki Alto is a fantastic little city car if you're looking for something super cheap to buy and run. It's known for being incredibly economical on fuel, easy to park, and surprisingly reliable for its age and price point. It's not going to win any races, but for nipping around town or short commutes, it's a solid, no-frills choice that won't break the bank.",
+        "priceAnalysis": "For a 2012 Suzuki Alto, you should be looking to pay around \u00a33,200 for a decent SZ3 model with average mileage. Prices can vary a bit depending on condition and exact mileage, but anything significantly higher might be overpriced, and anything much lower could signal potential issues. Always check the service history and MOT records.",
+        "runningCosts": "Running an Alto is where it really shines! Fuel costs are very low, averaging around 10-11 pence per mile based on current petrol prices and its excellent 64.2 mpg. Road tax (VED) for a 2012 1.0L model is typically just \u00a320 a year, or even free for some specific low-emission variants. Insurance is usually in the lowest groups, making it very affordable for new drivers or those looking to save money. Expect annual insurance to be in the \u00a3300-\u00a3500 range, depending on your age and postcode.",
+        "targetPrice": 3200,
+        "trimReasoning": "The SZ3 trim is the sweet spot for the Alto. It adds a few nice-to-haves over the basic SZ, like air conditioning and electric front windows, without significantly bumping up the price. The SZ4 is the top trim and might include alloy wheels and front fog lights, but the extra cost usually isn't worth it for the minimal additional features on such a budget-focused car. The SZ3 gives you the best balance of comfort and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Power steering",
+            "Driver and passenger airbags"
+          ],
+          "name": "SZ",
+          "priceNew": 7000,
+          "priceUsed": 2750
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "CD player with MP3 compatibility"
+          ],
+          "name": "SZ3",
+          "priceNew": 8000,
+          "priceUsed": 3200
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Body-coloured door handles and mirrors",
+            "Air conditioning",
+            "Electric front windows"
+          ],
+          "name": "SZ4",
+          "priceNew": 9000,
+          "priceUsed": 3700
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3200,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.5,
+            "value": 2800,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 2400,
+            "year": "2028"
+          },
+          {
+            "percentage": 62.5,
+            "value": 2000,
+            "year": "2029"
+          },
+          {
+            "percentage": 53.1,
+            "value": 1700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Alto has already gone through its steepest depreciation curve. Buying a 2012 model now means you're getting it at a point where it loses value much slower in absolute terms. You'll still see some depreciation, but it's more gradual, making it a good long-term cheap runner.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 3150,
+          "source": "AutoTrader",
+          "title": "2012 Suzuki Alto 1.0 SZ3 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 3400,
+          "source": "Motors.co.uk Dealer",
+          "title": "Suzuki Alto 1.0 SZ4 Hatchback 5dr Petrol Manual (ULEZ Compliant)",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 2895,
+          "source": "Independent Dealer",
+          "title": "2013 Suzuki Alto 1.0 SZ 5dr Hatchback - Low Insurance",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

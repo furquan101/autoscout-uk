@@ -1,0 +1,168 @@
+{
+  "carName": "Renault Zoe",
+  "slug": "renault-zoe-gen1",
+  "generationContext": "1st Generation (2013\u20132019)",
+  "generatedAt": "2026-03-25T15:20:30.183Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Zoe",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "92 hp",
+        "mpg": "4.6 mi/kWh",
+        "reliabilityScore": "Average",
+        "safetyRating": "5 Stars (Euro NCAP 2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (24/30kWh)",
+          "Vauxhall Corsa-e",
+          "Peugeot e-208"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Battery degradation due to air-cooling (always request a battery health check, reject below 75% SoH)",
+          "No DC rapid charging (AC only up to 22kW)",
+          "Confirm battery ownership status (some early models were lease-only)",
+          "12V battery issues",
+          "Brake discs/pads can seize if not used regularly"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Dynamique Nav",
+        "maxOwners": 3,
+        "modelReasoning": "The 1st generation Renault Zoe (2013-2019) is a fantastic little city car if you understand its limitations. It's super cheap to run, especially if you can charge at home on a smart tariff, and it's surprisingly nippy around town. It's a solid choice for someone looking for a very affordable entry into EV ownership, primarily for shorter commutes or as a second car. However, be aware that this generation uses an air-cooled 22kWh battery, which means it's more susceptible to degradation over time compared to newer, liquid-cooled EVs. Also, it lacks DC rapid charging, so long journeys require more planning and longer stops at AC chargers.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, making older models like the 1st Gen Zoe very affordable. While a 2020 52kWh Zoe might fetch around \u00a38,000, a 2017 22kWh model is considerably less. Our target price of \u00a36,500 for a 2017 Dynamique Nav reflects its age, smaller battery, and lack of DC charging. It's crucial to get a battery health check before buying, as the actual usable range will depend heavily on the battery's State of Health (SoH). Factor in potential battery replacement costs (\u00a33,000-\u00a38,000) if the SoH is low, though many will still be perfectly usable for city driving.",
+        "runningCosts": "Running a Zoe is where it really shines, especially if you charge at home. Based on real-world efficiency of ~4.6 mi/kWh: at a standard home rate (24.5p/kWh), it'll cost you about 5.3p/mile, or around \u00a3534 a year for 10,000 miles. If you're on a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a tiny 2p/mile, or just \u00a3196 a year for 10,000 miles \u2013 a saving of \u00a3338 annually! Road tax is free until April 2025, then it will be \u00a3195 per year. Insurance for a Zoe is generally reasonable, typically falling into groups 18-22, so expect to pay \u00a3400-\u00a3700 annually depending on your circumstances. Avoid relying on public rapid chargers (15.2\u201318.5p/mile) for daily use as they're much more expensive and this generation can't even use them.",
+        "targetPrice": 6500,
+        "trimReasoning": "The 'Dynamique Nav' trim for the 2017 Zoe offers the best balance of features and value. It adds useful upgrades over the entry-level Expression Nav, such as alloy wheels, rear parking sensors, automatic lights and wipers, and a better infotainment system with navigation, without pushing the price too high. You get a much more comfortable and convenient driving experience for a relatively small increase in cost compared to the base model. The top-spec Signature Nav is nice with leather and a Bose system, but the extra cost isn't always justified for a car of this age and purpose."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 22kWh, air-cooled, 3.5%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "R90 electric motor",
+            "Automatic climate control",
+            "7-inch touchscreen infotainment with navigation",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "Electric windows"
+          ],
+          "name": "Expression Nav",
+          "priceNew": 18995,
+          "priceUsed": 5800
+        },
+        {
+          "features": [
+            "All Expression Nav features plus:",
+            "16-inch 'Black Shadow' alloy wheels",
+            "Rear parking sensors",
+            "Automatic headlights and wipers",
+            "Keyless entry and start",
+            "Electric folding door mirrors"
+          ],
+          "name": "Dynamique Nav",
+          "priceNew": 20495,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "All Dynamique Nav features plus:",
+            "Leather upholstery",
+            "Heated front seats",
+            "Bose premium sound system",
+            "Reversing camera",
+            "17-inch 'Tech Run' alloy wheels"
+          ],
+          "name": "Signature Nav",
+          "priceNew": 21995,
+          "priceUsed": 7200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1075,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 6500,
+            "year": "2026"
+          },
+          {
+            "percentage": 20,
+            "value": 5200,
+            "year": "2027"
+          },
+          {
+            "percentage": 23,
+            "value": 4000,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 3000,
+            "year": "2029"
+          },
+          {
+            "percentage": 26,
+            "value": 2200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this Zoe well past its steepest depreciation curve, which is great! However, as an older EV with an air-cooled battery and limited range/charging capabilities, it will continue to depreciate. The value loss will be less in absolute terms than a new car, but the percentage loss on the remaining value will still be significant as newer, more capable EVs become even more affordable. Expect a steady decline, especially as the battery ages further.",
+        "totalValueLostPercent": 66.15
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 6450,
+          "source": "AutoTrader",
+          "title": "2017 Renault Zoe Dynamique Nav R90 22kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 6800,
+          "source": "Motors.co.uk Dealer",
+          "title": "Renault Zoe 22kWh Dynamique Nav R90 Hatchback 5dr Electric Auto",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 5995,
+          "source": "Independent Dealer",
+          "title": "2017 Renault Zoe Expression Nav R90 22kWh Electric 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 22kWh, air-cooled, 3.5%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    }
+  }
+}

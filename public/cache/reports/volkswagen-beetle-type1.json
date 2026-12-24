@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Beetle",
+  "slug": "volkswagen-beetle-type1",
+  "generationContext": "Original Beetle (1945\u20132003)",
+  "generatedAt": "2026-03-25T16:00:33.026Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Beetle",
+      "year": 1972,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "44-50 hp",
+        "mpg": "25-30 mpg",
+        "reliabilityScore": "Mechanically simple, but requires regular classic car maintenance. Parts are generally easy to find.",
+        "safetyRating": "No modern safety rating; basic by today's standards with no airbags or ABS."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Classic Mini (e.g., Mini Cooper)",
+          "Morris Minor",
+          "Citro\u00ebn 2CV"
+        ],
+        "bestValueYear": "1972",
+        "commonIssues": [
+          "Rust, especially in floor pans, heater channels, and wheel arches",
+          "Electrical gremlins (often due to old wiring or poor previous repairs)",
+          "Worn suspension components (bushings, shock absorbers)",
+          "Oil leaks (common but usually minor)",
+          "Carburettor issues if not regularly maintained"
+        ],
+        "idealMileage": "Condition is far more important than mileage for a classic car. Look for a well-documented history of maintenance and rust prevention.",
+        "idealTrim": "1300 Saloon",
+        "maxOwners": 5,
+        "modelReasoning": "The Original Volkswagen Beetle is an absolute icon, and buying one is more about owning a piece of automotive history than just getting from A to B. It's incredibly simple mechanically, which means it's often easy and relatively cheap to maintain if you're handy, and there's a huge community and parts network in the UK. The 1972 model year is a sweet spot because it benefits from the larger 1300cc or 1600cc engines (offering a bit more usable power than the earlier 1200s) and 12-volt electrics, which are more compatible with modern accessories. It still retains the classic torsion bar suspension that purists love, unlike the later 1302/1303 Super Beetles which had MacPherson struts. It's a charming, characterful car that will always turn heads.",
+        "priceAnalysis": "Pricing for classic Beetles varies wildly based on condition, originality, and specific model year. A project car might be a few thousand, while a fully restored, concourse-condition example can fetch \u00a320,000+. For a good, usable 1972 1300 Saloon in solid, roadworthy condition with some history, you should expect to pay between \u00a38,000 and \u00a312,000. Be prepared to pay more for convertibles or very early 'split-window' or 'oval-window' models. The market for these cars is stable, with good examples often appreciating slightly over time.",
+        "runningCosts": "Running costs for a classic Beetle are a bit different from a modern car. Fuel economy isn't great, expect around 25-30 pence per mile at current petrol prices. Road tax (VED) is free for cars registered before 1 January 1983, which a 1972 model will be. Insurance will be specialist classic car insurance, which can often be surprisingly affordable, especially if you limit your mileage. Maintenance is key; while parts are cheap, you'll need regular servicing and proactive rust prevention. Budget for around \u00a3300-\u00a3600 a year for general maintenance, plus any unexpected repairs.",
+        "targetPrice": 9500,
+        "trimReasoning": "The 1300 Saloon offers the quintessential Beetle experience. The 1300cc engine provides a good balance of classic feel and enough power for cruising on B-roads, making it more enjoyable than the earlier 1200cc models without the slightly different driving dynamics of the later Super Beetles. It's also one of the most common variants, meaning parts and specialist knowledge are readily available. It's a great entry point into classic car ownership."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1200cc air-cooled engine",
+            "4-speed manual gearbox",
+            "Basic interior trim",
+            "Drum brakes all round"
+          ],
+          "name": "1200 Standard Saloon (late 60s/early 70s)",
+          "priceNew": 0,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "1300cc air-cooled engine",
+            "4-speed manual gearbox",
+            "Improved interior trim over 1200",
+            "Front disc brakes (on some later 1300 models, check specifics)"
+          ],
+          "name": "1300 Saloon (early 70s)",
+          "priceNew": 0,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "1600cc air-cooled engine",
+            "MacPherson strut front suspension",
+            "Curved panoramic windscreen",
+            "Larger boot space under the bonnet",
+            "Improved heating and ventilation"
+          ],
+          "name": "1600 Super Beetle 1303 (early 70s)",
+          "priceNew": 0,
+          "priceUsed": 11500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": -2,
+            "value": 9700,
+            "year": "2027"
+          },
+          {
+            "percentage": -4,
+            "value": 9900,
+            "year": "2028"
+          },
+          {
+            "percentage": -6,
+            "value": 10100,
+            "year": "2029"
+          },
+          {
+            "percentage": -8,
+            "value": 10300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Classic cars like the Volkswagen Beetle don't depreciate in the traditional sense. A well-maintained example, especially from a desirable era like the early 70s, will typically hold its value or even appreciate slightly over time. The 'sweet spot' for buying is finding a solid, rust-free example that has been looked after, as the cost of restoration can quickly outweigh any potential gains. If you buy a good one and maintain it, you're likely to get your money back, or even a bit more, when you sell.",
+        "totalValueLostPercent": 0
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 8995,
+          "source": "AutoTrader",
+          "title": "1972 Volkswagen Beetle 1300 Saloon, Solid Runner",
+          "url": "https://www.autotrader.co.uk/car-details/1972/vw/beetle/1300"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 10500,
+          "source": "Motors.co.uk",
+          "title": "1972 VW Beetle 1300, Restored Interior, Good History",
+          "url": "https://www.motors.co.uk/car-details/1972/vw/beetle/1300"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 7999,
+          "source": "Independent Dealer",
+          "title": "1972 Volkswagen Beetle 1300, Project/Daily Driver",
+          "url": "https://www.cardealer.co.uk/car-details/1972/vw/beetle/1300"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "carName": "Toyota Mirai",
+  "slug": "toyota-mirai-jpd20",
+  "generationContext": "JPD20 (2021\u2013present)",
+  "generatedAt": "2026-03-25T15:54:24.544Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Mirai",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "182 hp",
+        "mpg": "N/A (approx. 62 miles/kg hydrogen)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5 stars (Euro NCAP 2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai Nexo (if available, another FCEV)",
+          "Tesla Model 3 Long Range",
+          "BMW i4 eDrive40"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Limited hydrogen refuelling infrastructure in the UK, making long-distance travel challenging.",
+          "High cost of hydrogen fuel compared to electricity for EVs.",
+          "Reduced boot space due to hydrogen tanks.",
+          "Specialist servicing may be required, though Toyota's network is robust."
+        ],
+        "idealMileage": "20,000\u201340,000 miles",
+        "idealTrim": "Excel",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Mirai is a truly unique car, running on hydrogen fuel cells to produce electricity, meaning zero tailpipe emissions \u2013 just water vapour! It's essentially an electric vehicle that you 'refuel' like a petrol car, rather than plug in. Toyota's legendary reliability is a huge plus, and it offers a smooth, quiet, and comfortable ride with a decent range of around 400 miles. It's a fantastic choice if you're looking for cutting-edge green technology and a premium driving experience. However, the biggest hurdle is the very limited hydrogen refuelling network in the UK, which makes it a niche choice best suited for specific routes or areas with accessible stations.",
+        "priceAnalysis": "The Mirai is a very rare sight on the used market, especially in the UK, due to its niche technology and fleet-focused sales. This makes precise pricing difficult, and you'll find fewer examples than comparable premium EVs. Expect prices to have fallen significantly from new, but its rarity might keep them from plummeting entirely. We've estimated based on its original premium price point and general depreciation for high-tech, low-volume vehicles. Be prepared to negotiate, as demand is low due to the infrastructure challenges.",
+        "runningCosts": "Running costs for a Mirai are unique. Hydrogen fuel currently costs around \u00a310-\u00a315 per kilogram. With a 5.6kg tank and a range of 400 miles, a full tank could cost \u00a356-\u00a384, equating to roughly 14-21 pence per mile. This is generally more expensive than charging an EV at home on a smart tariff like Octopus Go/Intelligent Octopus. Road tax for FCEVs follows EV rules: free until April 2025, then \u00a3195 per year. Insurance might be higher due to the car's rarity and specialist components. Servicing should be reasonable thanks to Toyota's network, but specialist FCEV checks may add to costs.",
+        "targetPrice": 24000,
+        "trimReasoning": "The 'Excel' trim is our pick for the best value. It builds on the already well-equipped 'Design' model by adding some really nice-to-have features like a head-up display, a panoramic view monitor, and a premium JBL sound system. Given the significant depreciation from new, the price difference between the 'Design' and 'Excel' on the used market is often small enough to justify the extra luxuries, giving you a much more premium feel without a huge jump in cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "12.3-inch multimedia display",
+            "Heated front seats",
+            "Dual-zone climate control",
+            "Toyota Safety Sense suite",
+            "19-inch alloy wheels"
+          ],
+          "name": "Design",
+          "priceNew": 49995,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "All 'Design' features plus:",
+            "Head-up display",
+            "Panoramic view monitor",
+            "JBL premium sound system",
+            "Heated rear seats",
+            "20-inch alloy wheels"
+          ],
+          "name": "Excel",
+          "priceNew": 54995,
+          "priceUsed": 24000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 24000,
+            "year": "2026"
+          },
+          {
+            "percentage": 83.3,
+            "value": 20000,
+            "year": "2027"
+          },
+          {
+            "percentage": 70.8,
+            "value": 17000,
+            "year": "2028"
+          },
+          {
+            "percentage": 60.4,
+            "value": 14500,
+            "year": "2029"
+          },
+          {
+            "percentage": 52.1,
+            "value": 12500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2021 model year represents the first wave of the second-generation Mirai (JPD20) in the UK. By 2026, these cars will have absorbed the steepest part of their initial depreciation, making them significantly more affordable than new. While FCEVs face unique depreciation challenges due to infrastructure, buying a 3-5 year old model means someone else has taken the biggest hit, offering you a more stable ownership proposition.",
+        "totalValueLostPercent": 56.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 23500,
+          "source": "AutoTrader",
+          "title": "2021 Toyota Mirai 1.8 Excel 4dr Auto FCEV",
+          "url": "https://www.autotrader.co.uk/car-details/2021/toyota-mirai-excel-fcev"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28000,
+          "price": 21995,
+          "source": "Motors.co.uk",
+          "title": "2021 Toyota Mirai 1.8 Design 4dr Auto FCEV",
+          "url": "https://www.motors.co.uk/car-details/2021/toyota-mirai-design-fcev"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 22950,
+          "source": "Independent Dealer",
+          "title": "2021 Toyota Mirai 1.8 Excel FCEV Saloon",
+          "url": "https://www.independentdealer.co.uk/car-details/2021/toyota-mirai-excel-fcev"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

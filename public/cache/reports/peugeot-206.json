@@ -1,0 +1,157 @@
+{
+  "carName": "Peugeot 206",
+  "slug": "peugeot-206",
+  "generatedAt": "2026-03-24T18:22:02.461Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 206",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-110 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "3/5",
+        "safetyRating": "4/5 stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rear axle wear (can be costly to repair)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Head gasket failure (especially on older, less maintained models)",
+          "Suspension components (bushes, shock absorbers)",
+          "Exhaust system corrosion"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "S",
+        "maxOwners": 4,
+        "modelReasoning": "The Peugeot 206 is a fantastic choice if you're looking for a super affordable, no-frills run-around or a first car. It's compact, easy to park, and generally cheap to insure, making it a popular option for city driving and new drivers. While it's an older model, a well-maintained 206 can still offer reliable basic transport.",
+        "priceAnalysis": "Prices for the Peugeot 206 have largely bottomed out, meaning you're getting a lot of car for very little money. You'll find most examples in the \u00a31,000-\u00a32,500 range, depending heavily on condition, mileage, and service history. Don't expect pristine, but aim for a mechanically sound car. The market is stable for these older, budget cars.",
+        "runningCosts": "Running a Peugeot 206 is generally quite cheap. Fuel costs for a 1.4L petrol engine will be around 15-18 pence per mile, assuming current petrol prices of ~\u00a31.45/litre and 40mpg. Road tax (VED) for a 2008 1.4L model typically falls into the \u00a3160-\u00a3200 per year bracket. Insurance is usually very affordable, especially for smaller engines, often in groups 6-10. Maintenance can be a bit of a mixed bag; parts are generally inexpensive, but some common issues like the rear axle can be a bigger repair bill.",
+        "targetPrice": 1500,
+        "trimReasoning": "The 'S' trim offers the best balance of basic features and value. It usually includes essentials like electric front windows, central locking, and a CD player, without adding too much complexity or cost. Higher trims like 'Sport' might have slightly better seats or alloys, but for a car of this age and price point, the 'S' is perfectly adequate and often easier to find in good condition without a significant price premium."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver's airbag",
+            "Immobiliser",
+            "Steel wheels"
+          ],
+          "name": "Style",
+          "priceNew": 9000,
+          "priceUsed": 1100
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "CD player",
+            "Body-coloured bumpers"
+          ],
+          "name": "S",
+          "priceNew": 10500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Sports seats",
+            "Air conditioning (optional on some models)"
+          ],
+          "name": "Sport",
+          "priceNew": 12000,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 1350,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 1200,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 1050,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For the Peugeot 206, the 'sweet spot' for depreciation was many years ago. By 2026, these cars have already lost the vast majority of their value. You're buying at the very bottom of the depreciation curve, meaning you won't lose much more money on its value. The main costs from here on will be maintenance and running costs, not depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1450,
+          "source": "AutoTrader",
+          "title": "2008 Peugeot 206 1.4 S 3dr Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1195,
+          "source": "Motors.co.uk Dealer",
+          "title": "Peugeot 206 1.1 Style 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1850,
+          "source": "Independent Dealer",
+          "title": "2008 Peugeot 206 1.6 Sport 3dr Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

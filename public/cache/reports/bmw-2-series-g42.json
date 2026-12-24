@@ -1,0 +1,161 @@
+{
+  "carName": "BMW 2 Series",
+  "slug": "bmw-2-series-g42",
+  "generationContext": "G42 Coupe (2022\u2013present)",
+  "generatedAt": "2026-03-25T13:25:30.011Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 2 Series",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "184 hp (220i)",
+        "mpg": "42-45 mpg (combined)",
+        "reliabilityScore": "Good (3.5/5)",
+        "safetyRating": "4-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A3 Saloon",
+          "Mercedes-Benz CLA Coupe",
+          "Toyota GR86"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "iDrive software glitches (early models)",
+          "Potential for minor electrical gremlins",
+          "Run-flat tyre wear and cost"
+        ],
+        "idealMileage": "25,000\u201340,000 miles",
+        "idealTrim": "220i M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW 2 Series G42 Coupe, launched in 2022, is a fantastic choice if you're looking for a compact, sporty coupe with a premium feel and engaging driving dynamics. It's a proper driver's car, offering a great balance of performance, comfort, and BMW's renowned build quality. Compared to its predecessor, the G42 feels more refined and modern, making it a solid option for those who enjoy driving.",
+        "priceAnalysis": "The price anchor provided (\u00a315,845 for a 2021 Sport Coupe 218i) refers to the previous generation (F22) 2 Series. For the newer G42 generation, which started in 2022, prices are naturally higher. A 2022 BMW 220i M Sport, with around 25,000-40,000 miles, typically sells for around \u00a325,000-\u00a327,000 in the current UK market (February 2026). This reflects a reasonable depreciation from its new price, offering good value for a relatively new premium coupe.",
+        "runningCosts": "Running costs for a 220i Petrol will be around \u00a30.17 per mile for fuel (based on 40mpg and \u00a31.50/litre petrol). Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. If the original new price was over \u00a340,000, there's an additional \u00a3390 supplement for five years, which the M Sport trim might just avoid, but the M240i would definitely incur. Insurance groups for the 220i typically fall between 25-35, so expect moderate to high premiums depending on your personal circumstances.",
+        "targetPrice": 25500,
+        "trimReasoning": "The 220i M Sport trim is the sweet spot for the G42. It gives you the excellent 2.0-litre turbocharged petrol engine, which is punchy enough for daily driving and offers good fuel economy. More importantly, the M Sport trim adds a sportier suspension, more aggressive styling, larger alloy wheels, and a much nicer interior with M Sport seats and steering wheel. It truly enhances the driving experience and the car's curb appeal without jumping to the significantly more expensive and powerful M240i."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED headlights",
+            "Sport seats",
+            "BMW Live Cockpit Plus",
+            "Parking Assistant"
+          ],
+          "name": "220i Sport",
+          "priceNew": 35000,
+          "priceUsed": 23000
+        },
+        {
+          "features": [
+            "18-inch M light alloy wheels",
+            "M Sport suspension",
+            "M Sport exterior styling",
+            "M Sport leather steering wheel",
+            "Alcantara/Sensatec upholstery",
+            "Variable Sport Steering"
+          ],
+          "name": "220i M Sport",
+          "priceNew": 38000,
+          "priceUsed": 25500
+        },
+        {
+          "features": [
+            "19-inch M light alloy wheels",
+            "M Sport differential",
+            "M Sport brakes",
+            "Adaptive M suspension",
+            "Harman Kardon Surround Sound System",
+            "Vernasca leather upholstery"
+          ],
+          "name": "M240i xDrive",
+          "priceNew": 48000,
+          "priceUsed": 32000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 25500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 23460,
+            "year": "2027"
+          },
+          {
+            "percentage": 85,
+            "value": 21583,
+            "year": "2028"
+          },
+          {
+            "percentage": 76,
+            "value": 19425,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 17482,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 model in 2026 means you're letting the first owner take the biggest hit of depreciation. The car has already lost a significant chunk of its value (around 33% from new), and while it will continue to depreciate, the rate will slow down. This makes it a smart purchase for retaining value over the next few years compared to buying new.",
+        "totalValueLostPercent": 32
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 24995,
+          "source": "AutoTrader",
+          "title": "2022 BMW 2 Series 2.0 220i M Sport Coupe 2dr Petrol Auto Euro 6 (s/s)",
+          "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28500,
+          "price": 26250,
+          "source": "Motors.co.uk",
+          "title": "BMW 2 Series 220i M Sport Coupe Auto (2022) - Low Mileage",
+          "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 25400,
+          "source": "Independent Dealer",
+          "title": "2022 BMW 2 Series 220i M Sport Auto Petrol Coupe",
+          "url": "https://www.independentdealer.co.uk/car-details/2022XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

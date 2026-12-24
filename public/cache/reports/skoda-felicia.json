@@ -1,0 +1,158 @@
+{
+  "carName": "Skoda Felicia",
+  "slug": "skoda-felicia",
+  "generatedAt": "2026-03-24T18:37:50.635Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Felicia",
+      "year": 1999,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "54-75 hp",
+        "mpg": "35-45 mpg",
+        "reliabilityScore": "Good for its age, but condition-dependent",
+        "safetyRating": "Poor by modern standards (pre-Euro NCAP for many features)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (Mk4/Mk5)",
+          "Vauxhall Corsa (B/C)",
+          "Volkswagen Polo (Mk3)"
+        ],
+        "bestValueYear": "2000",
+        "commonIssues": [
+          "Rust on sills, wheel arches, and tailgate",
+          "Electrical gremlins (windows, central locking)",
+          "Suspension wear (bushes, shock absorbers)",
+          "Head gasket issues (especially on 1.3 engines if neglected)",
+          "Worn interior components (seats, plastics)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "1.3 GLXi",
+        "maxOwners": 5,
+        "modelReasoning": "The Skoda Felicia is a fantastic choice if you're looking for incredibly cheap, no-frills motoring. It's a simple, robust car that's easy to work on and parts are generally inexpensive. It won't win any races or turn heads, but it's a reliable little workhorse for getting from A to B, especially if you find a well-maintained example. It's truly at the bottom of its depreciation curve, so you won't lose much money on it.",
+        "priceAnalysis": "Prices for the Felicia are extremely low, often under \u00a31,500. The key here isn't getting the absolute cheapest, but finding one that's been looked after. A slightly higher price for a car with good service history and minimal rust is a much better investment than a 'bargain' that needs immediate work. Condition is king for a car of this age.",
+        "runningCosts": "Running costs are very low. Fuel economy for the 1.3-litre engine is around 35-45 mpg, which at current petrol prices (approx. \u00a31.45/litre or \u00a36.59/gallon) works out to roughly 15-19 pence per mile. Road tax (VED) for cars of this age is typically fixed and low, often around \u00a3180-\u00a3200 per year. Insurance will likely be in the lowest groups, making it very affordable, especially for experienced drivers. Maintenance is cheap due to simple mechanics and readily available parts.",
+        "targetPrice": 1200,
+        "trimReasoning": "The 1.3 GLXi trim offers the best balance of basic features and reliability. The 1.3-litre engine is simple and robust, and the GLXi trim usually includes a few creature comforts like central locking and electric front windows, which are nice to have without adding complexity or cost. Avoid the very basic LXi if you want any amenities, and the 1.6-litre, while more powerful, can sometimes be harder to find parts for and isn't significantly more refined."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic steel wheels",
+            "Manual windows",
+            "No central locking",
+            "Heater"
+          ],
+          "name": "1.3 LXi",
+          "priceNew": 7000,
+          "priceUsed": 750
+        },
+        {
+          "features": [
+            "Central locking",
+            "Electric front windows",
+            "Power steering (on some models)",
+            "Radio/cassette player"
+          ],
+          "name": "1.3 GLXi",
+          "priceNew": 8500,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Electric mirrors",
+            "Sunroof (optional)",
+            "More comfortable seats"
+          ],
+          "name": "1.6 GLXi",
+          "priceNew": 9500,
+          "priceUsed": 1400
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 95,
+            "value": 1150,
+            "year": "2027"
+          },
+          {
+            "percentage": 90,
+            "value": 1100,
+            "year": "2028"
+          },
+          {
+            "percentage": 85,
+            "value": 1050,
+            "year": "2029"
+          },
+          {
+            "percentage": 80,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Skoda Felicia is already well past its main depreciation phase. You're buying it at the absolute bottom of its value curve. Any further depreciation will be minimal, and a well-maintained example might even hold its value or slightly increase if it becomes a niche classic. The sweet spot is finding a good one now.",
+        "totalValueLostPercent": 98
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1195,
+          "source": "AutoTrader",
+          "title": "1999 Skoda Felicia 1.3 GLXi Hatchback, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/example-felicia-1999-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 950,
+          "source": "Motors.co.uk",
+          "title": "2000 Skoda Felicia 1.3 LXi, MOT till Oct 2026",
+          "url": "https://www.motors.co.uk/car-details/example-felicia-2000-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1495,
+          "source": "Independent Dealer",
+          "title": "1998 Skoda Felicia 1.6 GLXi, Low Miles for Age, Clean",
+          "url": "https://www.independentdealer.co.uk/car-details/example-felicia-1998-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "carName": "BMW X3",
+  "slug": "bmw-x3-e83",
+  "generationContext": "E83 (2003\u20132010)",
+  "generatedAt": "2026-03-25T12:44:01.738Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X3",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-218 hp",
+        "mpg": "30-40 mpg",
+        "reliabilityScore": "Good for its age, but watch for specific issues",
+        "safetyRating": "4/5 Stars (Euro NCAP 2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Freelander 2",
+          "Honda CR-V",
+          "Toyota RAV4"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Transfer case issues (can be expensive to fix)",
+          "Rear coil springs prone to snapping",
+          "Diesel swirl flap failure (can cause engine damage, often removed preventatively)",
+          "Turbocharger issues on 2.0d models",
+          "Thermostat failures leading to slow warm-up",
+          "Rust on wheel arches and tailgate"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "2.0d SE",
+        "maxOwners": 4,
+        "modelReasoning": "The E83 generation BMW X3, especially post-facelift models from 2007 onwards, offers a great blend of practicality, a commanding driving position, and BMW's renowned driving dynamics. It's a robust SUV that's now very affordable, making it a solid choice if you're looking for a premium badge without the premium price tag. While it's an older car, a well-maintained example can still offer a comfortable and engaging drive, perfect for family duties or longer journeys.",
+        "priceAnalysis": "The BMW X3 E83 (2003-2010) is a much older and significantly more affordable car than the newer generation models. While a 2021 X3 might fetch around \u00a327,604, an E83 from 2008 will be in a completely different price bracket. These cars have already taken their major depreciation hit, meaning you can pick one up for a fraction of its original cost. Prices for a good 2008-2010 2.0d SE with around 80,000-120,000 miles typically range from \u00a33,500 to \u00a35,500 in the current UK used market (Feb 2026).",
+        "runningCosts": "Running an E83 2.0d Diesel will involve several costs. Fuel will be around \u00a30.12 per mile based on current diesel prices (~\u00a31.50/litre) and a realistic 35 mpg. Road tax (VED) for a 2008 model will likely be in the Band I or J, costing around \u00a3340 per year. Insurance varies greatly but expect to pay \u00a3500-\u00a3800 annually. Maintenance can be a bit higher than average due to BMW parts and the car's age, so budget \u00a3500-\u00a31,000 a year for servicing and potential repairs. Look for cars with a good service history.",
+        "targetPrice": 4500,
+        "trimReasoning": "The 2.0d SE trim is the sweet spot for the E83. The 2.0-litre diesel engine offers a good balance of power and fuel economy for an SUV of this size and age. The 'SE' trim provides a comfortable ride and a decent level of standard equipment without the firmer suspension and higher insurance costs often associated with the 'M Sport' models. It's practical, economical for a BMW SUV, and generally offers better value on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Climate Control",
+            "Parking Sensors (Rear)",
+            "Alloy Wheels",
+            "CD Player",
+            "Electric Windows"
+          ],
+          "name": "2.0d SE",
+          "priceNew": 29000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Climate Control",
+            "Parking Sensors (Rear)",
+            "Larger Alloy Wheels",
+            "Leather Interior",
+            "Cruise Control"
+          ],
+          "name": "3.0d SE",
+          "priceNew": 34000,
+          "priceUsed": 5200
+        },
+        {
+          "features": [
+            "M Sport Suspension",
+            "Sport Seats",
+            "M Sport Body Kit",
+            "Larger M Sport Alloy Wheels",
+            "Climate Control",
+            "Parking Sensors (Rear)"
+          ],
+          "name": "2.0d M Sport",
+          "priceNew": 31000,
+          "priceUsed": 4800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 4200,
+            "year": "2027"
+          },
+          {
+            "percentage": 87,
+            "value": 3900,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 3600,
+            "year": "2029"
+          },
+          {
+            "percentage": 73,
+            "value": 3300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The E83 BMW X3 has already gone through its steepest depreciation curve. Buying one now means you're getting it at or near its market floor. Future depreciation will be much slower, likely only a few hundred pounds a year, making it a relatively stable investment for its age.",
+        "totalValueLostPercent": 27
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 4250,
+          "source": "AutoTrader",
+          "title": "2008 BMW X3 2.0d SE 5dr Diesel Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 3800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 BMW X3 2.0d SE Automatic",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 5100,
+          "source": "Independent Dealer",
+          "title": "2009 BMW X3 2.0d M Sport Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

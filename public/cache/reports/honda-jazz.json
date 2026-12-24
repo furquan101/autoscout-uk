@@ -1,0 +1,161 @@
+{
+  "carName": "Honda Jazz",
+  "slug": "honda-jazz",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T20:15:42.572Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda Jazz",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "107 hp",
+        "mpg": "55-65 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Yaris Hybrid",
+          "Skoda Fabia",
+          "Volkswagen Polo"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Minor infotainment glitches",
+          "Potential for 12V battery issues if not driven regularly"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "Elegance",
+        "maxOwners": 2,
+        "modelReasoning": "The Honda Jazz is a fantastic choice if you're looking for a super practical, reliable, and incredibly fuel-efficient small car. It's known for its 'Magic Seats' which offer amazing versatility for carrying awkward loads, and the hybrid powertrain means you'll save a lot on fuel, especially around town. Hondas are built to last, so you can expect many years of trouble-free motoring.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Honda Jazz e:HEV Elegance with 30-50k miles typically sells for around \u00a314,150. This is a great price for a relatively new, highly efficient, and reliable car that still has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "runningCosts": "Running costs for the Jazz e:HEV are very low. You can expect to get 55-65 mpg in real-world driving. At current petrol prices (~\u00a31.45/litre), that works out to roughly 10-11 pence per mile. Road tax (VED) for hybrids registered after April 2017 is currently \u00a3180 per year. Insurance is generally on the lower side for a Jazz, making it an affordable car to keep on the road.",
+        "targetPrice": 14150,
+        "trimReasoning": "The Elegance trim hits a real sweet spot for value. It comes with all the essential features like the 9-inch Honda CONNECT infotainment system with Apple CarPlay and Android Auto, front and rear parking sensors, and a rear-view camera, which are really handy. You also get heated front seats for those chilly mornings. It offers a significant upgrade over the base SE without jumping to the top-spec EX/Advance, which adds features you might not strictly need for the extra cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Cruise control",
+            "Automatic lights and wipers",
+            "Honda SENSING safety suite"
+          ],
+          "name": "SE",
+          "priceNew": 18995,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "9-inch Honda CONNECT infotainment",
+            "Apple CarPlay/Android Auto",
+            "Front and rear parking sensors",
+            "Rear-view camera",
+            "Heated front seats",
+            "Keyless entry and start"
+          ],
+          "name": "Elegance",
+          "priceNew": 20195,
+          "priceUsed": 14150
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "LED fog lights",
+            "Blind-spot monitoring",
+            "Heated steering wheel",
+            "Two-tone paint options",
+            "Premium interior finishes"
+          ],
+          "name": "EX",
+          "priceNew": 22495,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1112.5,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 14150,
+            "year": "2026"
+          },
+          {
+            "percentage": 9,
+            "value": 12876,
+            "year": "2027"
+          },
+          {
+            "percentage": 18.2,
+            "value": 11717,
+            "year": "2028"
+          },
+          {
+            "percentage": 24.7,
+            "value": 10663,
+            "year": "2029"
+          },
+          {
+            "percentage": 31.45,
+            "value": 9700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Honda Jazz means you're getting a car that's already taken its biggest depreciation hit. From here, the value loss slows down considerably. You're essentially buying at a point where you can enjoy the car for several years without seeing a massive drop in its resale value, making it a smart financial move.",
+        "totalValueLostPercent": 31.45
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2021 Honda Jazz 1.5 i-MMD Hybrid Elegance 5dr eCVT",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 13500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Honda Jazz 1.5 i-MMD Hybrid SE 5dr eCVT",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 14995,
+          "source": "Independent Dealer",
+          "title": "2021 Honda Jazz 1.5 i-MMD Hybrid EX 5dr eCVT",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

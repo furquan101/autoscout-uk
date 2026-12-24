@@ -1,0 +1,160 @@
+{
+  "carName": "Nissan Primera",
+  "slug": "nissan-primera-p11",
+  "generationContext": "P11 (1996\u20132002)",
+  "generatedAt": "2026-03-25T17:29:14.028Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Primera",
+      "year": 2001,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "114-140 hp",
+        "mpg": "35-42 MPG",
+        "reliabilityScore": "4/5",
+        "safetyRating": "3/5 (Euro NCAP 1997)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk2/Mk3)",
+          "Vauxhall Vectra (B/C)",
+          "Honda Accord (CG/CL)"
+        ],
+        "bestValueYear": "2001",
+        "commonIssues": [
+          "Rust, especially on rear wheel arches and sills",
+          "Worn suspension bushes and anti-roll bar links",
+          "MAF (Mass Air Flow) sensor issues causing rough running",
+          "Electrical gremlins (central locking, electric windows)",
+          "Power steering pump leaks"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Nissan Primera from the P11 generation (1996-2002) is a fantastic choice if you're looking for a super-cheap, reliable, and no-nonsense runabout. It might not be the flashiest car on the road, but it's known for its robust engines and straightforward mechanics, making it relatively easy and inexpensive to maintain. The P11-144 facelift models (from late 1999 onwards) offer a slightly more modern look and a few refinements over the earlier P11s, making the 2001 model year a sweet spot for value and minor improvements.",
+        "priceAnalysis": "For a car of this age, prices are very low, often under \u00a32,000. The market for these cars is driven by condition and service history rather than specific mileage or year, as most are now over 20 years old. You're essentially buying a car that's already hit the bottom of its depreciation curve, meaning you won't lose much more money on its value.",
+        "runningCosts": "Running costs are generally low. Fuel economy for the 1.8L or 2.0L petrol engines is around 35-42 MPG, which at current petrol prices (approx. 145p/litre) works out to about 18-20p per mile. Road tax (VED) for a 2001 2.0L model would be around \u00a3295 per year. Insurance groups are low (typically 10-15), so premiums should be affordable, likely in the \u00a3300-\u00a3600 range depending on your personal circumstances. Parts are readily available and generally inexpensive.",
+        "targetPrice": 1200,
+        "trimReasoning": "The SE trim offers a great balance of comfort and features without adding unnecessary complexity or cost. You'll typically find air conditioning, electric windows all round, alloy wheels, and a decent stereo system. It's a step up from the basic 'S' model but avoids the potentially more complex (and thus more expensive to fix) features sometimes found on the top-spec 'SVE' or 'GT' models, which might have leather or sat-nav that could be faulty at this age."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Electric front windows",
+            "Central locking",
+            "Driver's airbag"
+          ],
+          "name": "S",
+          "priceNew": 14500,
+          "priceUsed": 800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric rear windows",
+            "CD player",
+            "Front fog lights"
+          ],
+          "name": "SE",
+          "priceNew": 16500,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Climate control",
+            "Half-leather upholstery",
+            "Larger alloy wheels",
+            "Trip computer",
+            "Side airbags"
+          ],
+          "name": "SVE",
+          "priceNew": 18500,
+          "priceUsed": 1500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 83,
+            "value": 1000,
+            "year": "2027"
+          },
+          {
+            "percentage": 67,
+            "value": 800,
+            "year": "2028"
+          },
+          {
+            "percentage": 58,
+            "value": 700,
+            "year": "2029"
+          },
+          {
+            "percentage": 50,
+            "value": 600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is well past its main depreciation curve. You're buying it at the very bottom, meaning future value loss will be minimal, likely only a few hundred pounds over several years. Your biggest 'cost' will be maintenance and repairs, not depreciation.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1150,
+          "source": "AutoTrader",
+          "title": "2001 Nissan Primera 1.8 SE 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 995,
+          "source": "Motors.co.uk",
+          "title": "2000 Nissan Primera 2.0 SVE Automatic",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1495,
+          "source": "Independent Dealer",
+          "title": "2001 Nissan Primera 1.8 Sport+ 5dr Hatchback",
+          "url": "https://www.cardealer.co.uk/car-details/2026XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

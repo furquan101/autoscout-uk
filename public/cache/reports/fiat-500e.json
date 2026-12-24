@@ -1,0 +1,163 @@
+{
+  "carName": "Fiat 500e",
+  "slug": "fiat-500e",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:46:18.612Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Fiat 500e",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "118 hp",
+        "mpg": "4.2 mi/kWh",
+        "reliabilityScore": "Good for an EV, average for a Fiat.",
+        "safetyRating": "4-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot e-208",
+          "Vauxhall Corsa-e",
+          "Renault Zoe"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Limited real-world range (~140 miles), especially in colder weather or at higher speeds.",
+          "Occasional 12V battery issues (common in many EVs).",
+          "Infotainment software glitches can occur.",
+          "DC rapid charging is slower than some rivals (max 85kW)."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Icon",
+        "maxOwners": 2,
+        "modelReasoning": "The Fiat 500e is a fantastic choice if you're looking for a stylish, compact electric car that's perfect for city driving and shorter commutes. It's got that iconic retro look but with modern EV tech, making it fun to drive and super cheap to run. The 37.3kWh usable battery, with its liquid cooling, helps maintain battery health, and degradation is expected to be quite low at around 1.8% per year. It's not a long-distance cruiser, but for urban life, it's brilliant.",
+        "priceAnalysis": "The used EV market has seen some significant adjustments recently, making cars like the 500e much more affordable. Our research shows a typical 3-4 year old mid-trim model, like the Icon, should be around \u00a313,100. This price reflects the market softening after the initial boom, offering great value for money. Always compare prices across multiple platforms and consider the battery health (SoH) if possible, though average used EV SoH is still very healthy at over 95%.",
+        "runningCosts": "Running a Fiat 500e is one of its biggest advantages. If you can charge at home, especially on a smart EV tariff, it's incredibly cheap. On a standard home rate (24.5p/kWh), you're looking at about 5.9p/mile, which is roughly \u00a3590 a year for 10,000 miles. But if you get a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to about 2.2p/mile, costing only around \u00a3217 a year for 10,000 miles \u2013 a saving of over \u00a3370! Road tax is free until April 2025, then it's \u00a3195 per year. Insurance costs will vary but are generally reasonable for a small city car.",
+        "targetPrice": 13100,
+        "trimReasoning": "The 'Icon' trim hits the sweet spot for value. It adds a lot of desirable features over the entry-level 'Action' model, like a larger 10.25-inch infotainment screen, sat-nav, automatic climate control, and nicer alloy wheels, without jumping to the premium price tag of the 'La Prima'. You get a much more comfortable and tech-savvy experience for a relatively small price increase, making it the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch infotainment system",
+            "DAB radio",
+            "Manual air conditioning",
+            "15-inch steel wheels",
+            "Keyless go"
+          ],
+          "name": "Action",
+          "priceNew": 23000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "10.25-inch infotainment system with navigation",
+            "Automatic climate control",
+            "16-inch alloy wheels",
+            "Cruise control",
+            "Rear parking sensors",
+            "Keyless entry"
+          ],
+          "name": "Icon",
+          "priceNew": 26000,
+          "priceUsed": 13100
+        },
+        {
+          "features": [
+            "Panoramic glass sunroof",
+            "Full LED headlights",
+            "Leatherette upholstery",
+            "JBL audio system",
+            "360-degree parking sensors",
+            "Wireless phone charging",
+            "17-inch alloy wheels"
+          ],
+          "name": "La Prima",
+          "priceNew": 30000,
+          "priceUsed": 15000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1004.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 13100,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 11790,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 10729,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 9871,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 9081,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Fiat 500e now means you're letting the first owner absorb the steepest part of the depreciation curve. EVs, especially smaller ones, have seen significant value adjustments, so you're buying into a more stable market. The battery degradation is minimal at this age, meaning you get most of the original range and performance for a much lower price. It's a great time to pick one up.",
+        "totalValueLostPercent": 30.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 12750,
+          "source": "AutoTrader",
+          "title": "2022 Fiat 500e Icon 37.3kWh Auto 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 11995,
+          "source": "Motors.co.uk",
+          "title": "2022 Fiat 500e Action 37.3kWh Electric Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 14800,
+          "source": "Independent Dealer",
+          "title": "2022 Fiat 500e La Prima 37.3kWh Auto 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

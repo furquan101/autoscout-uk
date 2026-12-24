@@ -1,0 +1,161 @@
+{
+  "carName": "Citroen C1",
+  "slug": "citroen-c1",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:44:22.456Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Citroen C1",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "72hp",
+        "mpg": "60-65 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "4 Stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Aygo",
+          "Peugeot 108",
+          "Kia Picanto",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Water ingress (check boot and door seals)",
+          "Clutch wear (especially if driven mostly in stop-start traffic)",
+          "Exhaust system corrosion",
+          "Rear brake drums can stick if not regularly used",
+          "Minor electrical gremlins (infotainment)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Flair",
+        "maxOwners": 2,
+        "modelReasoning": "The Citroen C1 is a fantastic little city car, especially if you're looking for something cheap to run and easy to park. It's essentially the same car as the Toyota Aygo and Peugeot 108, built in the same factory, so you get a lot of shared reliability and parts. It's a solid choice for first-time drivers or anyone needing a nimble urban companion. It's not going to win any races, but it's surprisingly spacious for its size and very economical.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Citroen C1 Flair with around 30-50k miles should be around \u00a38,424. This is a really competitive price for a reliable, modern city car. Prices have softened a bit since the pandemic peaks, so now's a good time to buy one of these.",
+        "runningCosts": "Running costs for a C1 are super low. You're looking at about 11p per mile for fuel with current petrol prices and its excellent 60-65 mpg. Road tax (VED) for a 2020 model is typically \u00a3180 per year. Insurance is also very affordable, usually falling into groups 6-10, making it a great option for new drivers. Overall, it's one of the cheapest cars to keep on the road.",
+        "targetPrice": 8424,
+        "trimReasoning": "The 'Flair' trim is definitely the one to go for. It hits that sweet spot between value and features. You get a 7-inch touchscreen with Apple CarPlay/Android Auto, a reversing camera, alloy wheels, and a few other creature comforts that make a big difference for daily driving. The 'Feel' trim is a bit too basic, and while 'Origins' is nice, it's often just a styling pack on top of Flair and can be harder to find without adding much practical value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Electric front windows",
+            "LED daytime running lights"
+          ],
+          "name": "Feel",
+          "priceNew": 10500,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
+            "Reversing camera",
+            "15-inch alloy wheels",
+            "Air conditioning",
+            "Leather steering wheel"
+          ],
+          "name": "Flair",
+          "priceNew": 12000,
+          "priceUsed": 8424
+        },
+        {
+          "features": [
+            "Unique 'Origins' styling pack",
+            "Specific interior trim",
+            "Automatic air conditioning",
+            "Keyless entry and start (on some models)",
+            "Based on Flair trim features"
+          ],
+          "name": "Origins",
+          "priceNew": 13000,
+          "priceUsed": 8900
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 631,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8424,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 7581,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 6900,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 6350,
+            "year": "2029"
+          },
+          {
+            "percentage": 70,
+            "value": 5900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old C1 like this 2020 model means you've let the first owner take the biggest hit on depreciation. City cars like the C1 tend to hold their value quite well after the initial drop, especially given their low running costs and high demand. You're getting a car that's still relatively modern but at a much more affordable price point, and it won't lose value as quickly as a brand new one.",
+        "totalValueLostPercent": 30
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 8695,
+          "source": "AutoTrader",
+          "title": "2020 Citroen C1 1.0 VTi Flair 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 8250,
+          "source": "Motors.co.uk",
+          "title": "2020 Citroen C1 1.0 VTi Flair (72bhp) Hatchback",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 8890,
+          "source": "Independent Dealer",
+          "title": "2020 Citroen C1 1.0 VTi Flair 5dr Petrol Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

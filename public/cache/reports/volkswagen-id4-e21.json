@@ -1,0 +1,162 @@
+{
+  "carName": "Volkswagen ID.4",
+  "slug": "volkswagen-id4-e21",
+  "generationContext": "1st Generation (2020\u2013present)",
+  "generatedAt": "2026-03-25T20:17:09.424Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen ID.4",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "204 PS (150 kW)",
+        "mpg": "~3 mi/kWh",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Enyaq iV",
+          "Hyundai IONIQ 5",
+          "Kia EV6"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Early software glitches (mostly fixed with updates)",
+          "12V auxiliary battery drain issues",
+          "Infotainment system occasional lag or freezes",
+          "Some reports of trim rattles"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "Life Pro Performance",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen ID.4 is a fantastic choice if you're looking for a practical, comfortable, and spacious electric SUV. It offers a good real-world range, especially with the 77kWh battery, making it suitable for longer journeys as well as daily commutes. VW's build quality is generally solid, and the ID.4 provides a smooth, quiet ride. It's a great family car with plenty of boot space and a modern, minimalist interior. The liquid-cooled battery is a big plus, helping to maintain battery health and charging speeds over time, with expected degradation around 1.8% per year.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making the ID.4 a much more affordable option than it was a year or two ago. A 2022 ID.4 with the 77kWh battery and around 30,000-50,000 miles can be found for around \u00a319,000. This represents excellent value, as the initial depreciation hit has already been absorbed by the first owner. Prices are stabilising, so now is a good time to buy.",
+        "runningCosts": "Running an ID.4 can be incredibly cheap, especially if you can charge at home on a smart EV tariff. At a standard home rate (24.5p/kWh), you're looking at about 8.1p/mile, which is roughly \u00a3813 a year for 10,000 miles. However, with a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to about 3p/mile, costing only around \u00a3299 a year for 10,000 miles! That's a saving of over \u00a3500 annually. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary based on your personal circumstances, but generally, EVs can be slightly more expensive to insure than comparable petrol cars.",
+        "targetPrice": 19000,
+        "trimReasoning": "The 'Life Pro Performance' trim offers the best balance of range, features, and value. It comes with the larger 77kWh battery, giving you a real-world range of around 230 miles, and the 204 PS motor provides ample power for everyday driving. You get a good level of standard equipment, including a larger infotainment screen, heated seats, and navigation, without paying the premium for features you might not need in the higher 'Family' or 'Max' trims. It's the sweet spot for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "52kWh battery",
+            "148 PS motor",
+            "10-inch infotainment",
+            "Cloth seats",
+            "18-inch alloy wheels"
+          ],
+          "name": "Pure Performance",
+          "priceNew": 35000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "77kWh battery",
+            "204 PS motor",
+            "12-inch Discover Pro navigation",
+            "Heated front seats",
+            "20-inch alloy wheels",
+            "Reversing camera"
+          ],
+          "name": "Life Pro Performance",
+          "priceNew": 43000,
+          "priceUsed": 19000
+        },
+        {
+          "features": [
+            "77kWh battery",
+            "204 PS motor",
+            "Panoramic glass roof",
+            "3-zone climate control",
+            "Privacy glass",
+            "Matrix LED headlights"
+          ],
+          "name": "Family Pro Performance",
+          "priceNew": 46000,
+          "priceUsed": 21000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 19000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 16500,
+            "year": "2027"
+          },
+          {
+            "percentage": 76,
+            "value": 14500,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 12800,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 11500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 ID.4 in 2026 means you're getting it after the steepest part of its depreciation curve. EVs, especially newer models, tend to lose a significant chunk of their value in the first few years. By buying a 3-4 year old model, you're letting the first owner take that hit, allowing you to benefit from a much lower purchase price while still getting a relatively modern car with plenty of battery warranty left.",
+        "totalValueLostPercent": 39.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 18750,
+          "source": "AutoTrader",
+          "title": "2022 Volkswagen ID.4 Life Pro Performance 77kWh Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 19200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 VW ID.4 Life Pro Performance 77kWh Electric SUV",
+          "url": "https://www.motors.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 19500,
+          "source": "Independent Dealer",
+          "title": "2022 Volkswagen ID.4 Life Pro Performance 77kWh 204PS",
+          "url": "https://www.cargurus.co.uk/car-details/202201011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

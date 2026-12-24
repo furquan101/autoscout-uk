@@ -1,0 +1,158 @@
+{
+  "carName": "Audi A1",
+  "slug": "audi-a1-gen1",
+  "generationContext": "8X (2010\u20132018)",
+  "generatedAt": "2026-03-25T13:19:01.166Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A1",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp",
+        "mpg": "52 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Polo",
+          "MINI Cooper",
+          "Ford Fiesta"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment glitches",
+          "Minor trim rattles",
+          "Occasional sensor faults"
+        ],
+        "idealMileage": "30,000\n\n50,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi A1 is a fantastic choice if you're after a premium small car. It feels really well-built, has a stylish interior with good tech, and the engines are efficient. A 2021 model has already taken its biggest depreciation hit, making it great value now.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi A1 Sport 1.0 TFSI with 30,000-50,000 miles typically sells for around \n\n14,199. This is a sweet spot as it's past the steepest depreciation but still feels modern and has plenty of life left.",
+        "runningCosts": "For a 1.0 TFSI petrol engine, you can expect around 52 mpg, which works out to about 12.7p per mile in fuel costs (based on current UK petrol prices). Road tax (VED) for a 2021 model is \n\n180 per year. Insurance will vary, but typically falls into groups 15-20, so budget around \n\n400-\n\n700 annually depending on your personal circumstances. Servicing costs are moderate for an Audi, typically \n\n250-\n\n450 a year for routine maintenance.",
+        "targetPrice": 14199,
+        "trimReasoning": "The Sport trim is our top pick for value. It comes with a great balance of features like sport seats, larger alloy wheels, and a more dynamic look, without pushing the price up too much like the S Line or Black Edition trims can. It feels premium without the premium price tag."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8.8-inch MMI touchscreen",
+            "DAB radio",
+            "LED headlights",
+            "15-inch alloy wheels"
+          ],
+          "name": "Technik",
+          "priceNew": 20000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sport seats",
+            "Audi Smartphone Interface",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "Sport",
+          "priceNew": 22000,
+          "priceUsed": 14199
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "S Line body styling",
+            "Sport suspension",
+            "LED rear lights with dynamic indicators",
+            "Part-leather upholstery"
+          ],
+          "name": "S Line",
+          "priceNew": 24000,
+          "priceUsed": 16000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1220,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14199,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 12779,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 11501,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 10351,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 9316,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the A1 at a point where it's already absorbed the steepest part of its depreciation curve. From here, the value loss will be more gradual, meaning you'll likely retain a good portion of your investment over the next few years compared to buying new.",
+        "totalValueLostPercent": 34.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 32000,
+          "price": 14995,
+          "source": "AutoTrader",
+          "title": "2021 Audi A1 30 TFSI Sport 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 14199,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi A1 1.0 TFSI Sport S Tronic",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 55000,
+          "price": 13250,
+          "source": "Independent Dealer",
+          "title": "2021 Audi A1 25 TFSI Technik 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

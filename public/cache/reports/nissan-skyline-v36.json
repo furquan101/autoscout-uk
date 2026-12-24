@@ -1,0 +1,161 @@
+{
+  "carName": "Nissan Skyline",
+  "slug": "nissan-skyline-v36",
+  "generationContext": "V36 (2007\u20132014)",
+  "generatedAt": "2026-03-25T17:31:05.231Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Skyline",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "215-330 hp",
+        "mpg": "20-25 mpg",
+        "reliabilityScore": "Good for a performance import, but depends heavily on maintenance history.",
+        "safetyRating": "No Euro NCAP rating as it was not officially sold in the UK. Equivalent Infiniti G37 models performed reasonably well in US tests for the era."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Infiniti G37 Coupe/Saloon",
+          "Lexus IS F",
+          "BMW 335i (E90/E92)"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Rust (especially on sills and arches due to UK weather and age of imports)",
+          "Worn suspension bushings",
+          "Oil gallery gasket issues on earlier VQ37VHR engines (less common on later models, but worth checking service history)",
+          "Cam cover leaks",
+          "Potential for neglected maintenance due to import status"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "370GT",
+        "maxOwners": 3,
+        "modelReasoning": "The Nissan Skyline V36, especially the 370GT, is a fantastic choice if you're looking for a stylish, powerful, and relatively unique Japanese performance car without breaking the bank. It offers a great driving experience thanks to its potent V6 engine and balanced chassis. As an import, it stands out from the usual UK cars and offers a lot of car for the money. It's essentially the Infiniti G37, so parts availability isn't too bad, and the VQ engine is known for its robustness if looked after. The 2010 model year is a sweet spot as it benefits from the more powerful 3.7L V6 engine (in 370GT models) and generally has had any early production quirks ironed out, while still being affordable.",
+        "priceAnalysis": "Prices for V36 Skylines in the UK vary quite a bit depending on condition, mileage, and specific trim. A well-maintained 370GT from around 2010 can fetch between \u00a310,000 and \u00a315,000. Lower trims or higher mileage examples will be cheaper, but it's worth paying a bit more for a good one. The market for these is quite stable as they're sought-after imports.",
+        "runningCosts": "For a 370GT, expect around 20-25 MPG, which at current petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon) means roughly 27-34 pence per mile. VED (road tax) for a car of this age and engine size will be in the higher bands, likely around \u00a3395-\u00a3600 per year. Insurance will be higher than average due to its performance nature and import status, so get quotes! Servicing costs are reasonable for a Nissan, but specialist parts might be needed for some import-specific items.",
+        "targetPrice": 12500,
+        "trimReasoning": "The 370GT is definitely the one to go for. it comes with the more powerful 3.7-litre V6 engine, giving you that proper sports car feel. You'll also often find better standard equipment like leather seats, a premium sound system, and more aggressive styling, making it the most rewarding version to own and drive."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "2.5L V6 engine",
+            "Cloth seats",
+            "Basic infotainment system",
+            "Standard alloy wheels"
+          ],
+          "name": "250GT",
+          "priceNew": 0,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "3.5L V6 engine",
+            "Leather/cloth mix upholstery",
+            "Improved interior trim",
+            "Optional navigation system",
+            "Larger alloy wheels"
+          ],
+          "name": "350GT",
+          "priceNew": 0,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "3.7L V6 engine (VQ37VHR)",
+            "Full leather interior",
+            "Premium audio system",
+            "Sport suspension",
+            "Larger, more aggressive alloy wheels",
+            "Paddle shifters (automatic models)"
+          ],
+          "name": "370GT",
+          "priceNew": 0,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.6,
+            "value": 11800,
+            "year": "2027"
+          },
+          {
+            "percentage": 5.1,
+            "value": 11200,
+            "year": "2028"
+          },
+          {
+            "percentage": 4.5,
+            "value": 10700,
+            "year": "2029"
+          },
+          {
+            "percentage": 3.7,
+            "value": 10300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The V36 Skyline is already past its steepest depreciation curve. Buying one now means you're getting a lot of performance and style for your money, and it's likely to hold its value relatively well over the next few years, especially for well-maintained examples. Enthusiast cars like this often find a stable price point.",
+        "totalValueLostPercent": 17.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 13495,
+          "source": "AutoTrader",
+          "title": "2010 Nissan Skyline 370GT V6 Auto Coupe - Fresh Import",
+          "url": "https://www.autotrader.co.uk/car-details/2010-nissan-skyline-370gt-v6-auto-coupe-fresh-import"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 11995,
+          "source": "Motors.co.uk",
+          "title": "Nissan Skyline 370GT 3.7 V6 Automatic Saloon - Low Miles",
+          "url": "https://www.motors.co.uk/car-details/2010-nissan-skyline-370gt-3-7-v6-automatic-saloon-low-miles"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 12995,
+          "source": "Independent Dealer",
+          "title": "2011 Nissan Skyline 370GT Coupe - Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/2011-nissan-skyline-370gt-coupe-full-service-history"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

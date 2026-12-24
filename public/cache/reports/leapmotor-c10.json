@@ -1,0 +1,161 @@
+{
+  "carName": "Leapmotor C10",
+  "slug": "leapmotor-c10",
+  "generatedAt": "2026-03-24T21:17:31.791Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Leapmotor C10",
+      "year": 2025,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "Around 230 hp",
+        "mpg": "N/A (Electric Vehicle)",
+        "reliabilityScore": "Not yet rated (new to UK market)",
+        "safetyRating": "Not yet rated (expected Euro NCAP 5-star)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG ZS EV",
+          "BYD Atto 3",
+          "Skoda Enyaq"
+        ],
+        "bestValueYear": "2025",
+        "commonIssues": [
+          "Limited data due to newness. Potential software glitches or infotainment system bugs common with new models.",
+          "Always check that all electrical systems, charging ports, and driver assistance features are working correctly.",
+          "Ensure the car has been serviced according to the manufacturer's schedule to maintain the battery warranty."
+        ],
+        "idealMileage": "Under 10,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 1,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Leapmotor only arrived in the UK in 2025, so we have fewer MOT tests and less resale history than established brands. The C10 is a new electric family SUV, brought to the UK market through the Stellantis distribution network, which should help with dealer access and service support. It comes with an 8-year/100,000-mile battery warranty, offering good peace of mind. The 69.9kWh liquid-cooled battery is a decent size for a family car, providing a claimed WLTP range of 283 miles, and the active thermal management helps maintain battery health and charging speeds, with an expected degradation of around 1.8% per year.",
+        "priceAnalysis": "The Leapmotor C10 is very new to the UK market, so used prices are still establishing themselves. Based on the current market for new Chinese EVs and applying a typical initial depreciation, you should aim to pay between \u00a317,600 and \u00a326,400 for a nearly-new 2025 model. This wider range accounts for the limited data and the general volatility in the used EV market following recent price adjustments across the industry.",
+        "runningCosts": "Running an electric car like the C10 can be very cost-effective, especially if you can charge at home. Based on a real-world efficiency of about 3.2 miles per kWh, charging on a standard home electricity rate (around 24.5p/kWh) would cost you roughly 7.7p per mile, or about \u00a3775 a year if you drive 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that cost drops significantly to about 2.8p per mile, or just \u00a3285 a year for 10,000 miles \u2013 a saving of around \u00a3490 annually! Just remember, public rapid chargers are much more expensive, costing 21.9-26.6p per mile, so try to rely on home charging. Road tax for EVs is currently free until April 2025, after which it will be \u00a3195 per year. Insurance might be a bit higher than a comparable petrol car due to it being a new EV model and potential parts availability, so always get quotes.",
+        "targetPrice": 22000,
+        "trimReasoning": "The 'Premium' trim hits a sweet spot, offering a good balance of essential features and desirable tech without pushing the price too high. You'll likely get a larger infotainment screen, improved driver assistance features, and more comfortable interior finishes compared to the base model, making it a more enjoyable daily driver without the premium price tag of the top-tier 'Luxury'."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "10.25-inch infotainment screen",
+            "Rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "Standard",
+          "priceNew": 29000,
+          "priceUsed": 19000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Panoramic sunroof",
+            "Heated front seats",
+            "12.8-inch infotainment screen",
+            "360-degree camera",
+            "Adaptive cruise control"
+          ],
+          "name": "Premium",
+          "priceNew": 33000,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Ventilated front seats",
+            "Premium sound system",
+            "Head-up display",
+            "Advanced driver assistance package"
+          ],
+          "name": "Luxury",
+          "priceNew": 37000,
+          "priceUsed": 25000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2464,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 22000,
+            "year": "2026"
+          },
+          {
+            "percentage": 18,
+            "value": 18040,
+            "year": "2027"
+          },
+          {
+            "percentage": 30,
+            "value": 15334,
+            "year": "2028"
+          },
+          {
+            "percentage": 38.6,
+            "value": 13494,
+            "year": "2029"
+          },
+          {
+            "percentage": 44.8,
+            "value": 12145,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a new brand like Leapmotor, the initial depreciation can be quite steep as the market gets used to it. The sweet spot for buying used is likely in its first year or two (i.e., 2025-2026 models) where you benefit from the initial drop in value. For selling, holding onto it for 3-5 years might see the steepest part of the curve flatten out, but expect significant value loss in the first few years. Given the rapid evolution of EV tech, newer models might impact resale value down the line.",
+        "totalValueLostPercent": 44.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 4500,
+          "price": 21500,
+          "source": "AutoTrader",
+          "title": "2025 Leapmotor C10 Premium 69.9kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2025-leapmotor-c10-premium-electric"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 7800,
+          "price": 19995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2025 Leapmotor C10 Standard 69.9kWh Electric SUV",
+          "url": "https://www.motors.co.uk/car-details/2025-leapmotor-c10-standard-electric"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 2100,
+          "price": 24999,
+          "source": "Independent Dealer",
+          "title": "2025 Leapmotor C10 Luxury 69.9kWh Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2025-leapmotor-c10-luxury-electric"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

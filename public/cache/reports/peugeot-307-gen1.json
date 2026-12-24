@@ -1,0 +1,161 @@
+{
+  "carName": "Peugeot 307",
+  "slug": "peugeot-307-gen1",
+  "generationContext": "1st Generation (2001\u20132008)",
+  "generatedAt": "2026-03-25T17:37:46.884Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 307",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 bhp (1.6L)",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Average (for its age)",
+        "safetyRating": "5 stars (Euro NCAP 2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk1/Mk2)",
+          "Vauxhall Astra (Mk5)",
+          "Renault Megane (Mk2)"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "Electrical gremlins (especially BSI unit)",
+          "Suspension bushes and anti-roll bar links wear",
+          "Power steering pump leaks",
+          "Clutch wear (manuals)",
+          "Window regulator failures",
+          "Air conditioning issues"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The Peugeot 307, particularly from the 2006 model year, is a very affordable and practical hatchback. It offers a comfortable ride and a decent amount of space for a family car of its era. While it's an older model, a well-maintained example can still provide reliable transport at a very low purchase price. It's a solid choice if you're on a tight budget and need something simple and functional.",
+        "priceAnalysis": "These cars are now at the very bottom of their depreciation curve, meaning you can pick one up for a very low price. The market for 15-20 year old cars is driven more by condition and MOT history than specific year or mileage, as long as it's within reasonable bounds. Expect to pay between \u00a31,200 and \u00a32,500 for a decent example from a private seller or small independent dealer.",
+        "runningCosts": "For a 1.6L petrol engine, you can expect around 38-42 mpg. At current petrol prices (approx. \u00a31.45/litre), this works out to roughly 17-19 pence per mile. Road tax (VED) for a 2006 model will likely be in the region of \u00a3200-\u00a3250 per year, depending on the exact CO2 emissions. Insurance costs will vary widely based on your age, location, and driving history, but generally, the 307 is in a lower insurance group, making it relatively affordable.",
+        "targetPrice": 1800,
+        "trimReasoning": "The 'Sport' trim from 2006 offers a good balance of features without being overly complex. You'll typically get alloy wheels, sportier seats, and a slightly better interior finish than the basic 'S' or 'Urban' models, often without a significant price premium on the used market. It makes the car feel a bit more special without adding much to potential running costs."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Remote central locking",
+            "CD player",
+            "Power steering"
+          ],
+          "name": "S",
+          "priceNew": 12500,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric rear windows",
+            "Front fog lights",
+            "Body-coloured mirrors"
+          ],
+          "name": "SE",
+          "priceNew": 14000,
+          "priceUsed": 1600
+        },
+        {
+          "features": [
+            "Sport seats",
+            "Larger alloy wheels",
+            "Climate control",
+            "Automatic headlights and wipers",
+            "CD changer (optional)"
+          ],
+          "name": "Sport",
+          "priceNew": 15500,
+          "priceUsed": 1900
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 1650,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 1500,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 1350,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 1200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Peugeot 307 has already experienced its most significant depreciation. Buying a 2006 model now means you're getting it at or near the bottom of its value curve. Future depreciation will be very slow, mainly reflecting wear and tear or the cost of repairs rather than market forces. You won't lose much more money on its value, assuming it's kept in reasonable condition.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1750,
+          "source": "AutoTrader",
+          "title": "2006 Peugeot 307 1.6 Sport 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 1495,
+          "source": "Motors.co.uk Dealer",
+          "title": "Peugeot 307 1.6 SE 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 2100,
+          "source": "Independent Dealer",
+          "title": "2007 Peugeot 307 1.6 Sport with FSH",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

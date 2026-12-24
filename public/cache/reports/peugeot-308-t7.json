@@ -1,0 +1,158 @@
+{
+  "carName": "Peugeot 308",
+  "slug": "peugeot-308-t7",
+  "generationContext": "First generation (2007\u20132013)",
+  "generatedAt": "2026-03-25T15:03:01.792Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 308",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "130 hp",
+        "mpg": "35\u201339 mpg (real-world combined)",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2013 rating for 2nd Gen)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Ford Focus",
+          "Vauxhall Astra"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Timing belt degradation (1.2 PureTech wet belt design, critical to check service history for replacement)",
+          "Excessive oil consumption (linked to timing belt issues)",
+          "Infotainment system glitches (freezing, slow response)",
+          "Suspension noises (worn bushes or drop links)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT Line",
+        "maxOwners": 2,
+        "modelReasoning": "The 2021 Peugeot 308 (second generation) is a stylish and comfortable hatchback that offers a good balance of efficiency and practicality. It stands out with its distinctive interior design, including the i-Cockpit setup, and generally offers a smooth ride. The 1.2 PureTech petrol engine is punchy and economical for its size, making it a solid choice for everyday driving.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Peugeot 308 GT Line with 30-50k miles typically fetches around \u00a312,847. This represents good value for a car that's only 5 years old, having already absorbed the steepest part of its depreciation curve. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a strong benchmark.",
+        "runningCosts": "For the 1.2 PureTech petrol engine, expect real-world fuel economy of 35-39 mpg. At current petrol prices (approx. \u00a31.45/litre), this works out to roughly 17-18 pence per mile. Road tax (VED) for a 2021 model is a flat rate of \u00a3190 per year. Insurance costs will vary but typically fall into groups 18-22, so budget around \u00a3500-\u00a3800 annually depending on your personal circumstances.",
+        "targetPrice": 12847,
+        "trimReasoning": "The GT Line trim offers the best blend of sporty looks, desirable features, and value. It adds more aggressive styling, larger alloy wheels, full LED headlights, and a more premium interior feel compared to lower trims like Active Premium or Allure, without a significant jump in price. You get a lot of car for your money, making it feel more special than its rivals."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "9.7-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "Active Premium",
+          "priceNew": 22000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Front parking sensors",
+            "Reversing camera",
+            "LED headlights"
+          ],
+          "name": "Allure",
+          "priceNew": 24000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "Sporty exterior styling",
+            "17-inch alloy wheels",
+            "Full LED headlights with dynamic indicators",
+            "GT Line specific interior trim",
+            "Driver Sport Pack"
+          ],
+          "name": "GT Line",
+          "priceNew": 26000,
+          "priceUsed": 12847
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 761.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12847,
+            "year": "2026"
+          },
+          {
+            "percentage": 93.3,
+            "value": 12000,
+            "year": "2027"
+          },
+          {
+            "percentage": 87.2,
+            "value": 11200,
+            "year": "2028"
+          },
+          {
+            "percentage": 81.7,
+            "value": 10500,
+            "year": "2029"
+          },
+          {
+            "percentage": 76.3,
+            "value": 9800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Peugeot 308 in 2026 means you're getting a car that's already five years old. This is generally the sweet spot for used car purchases, as the initial steep depreciation from new has already occurred. From this point, the car's value will continue to decline, but at a much slower and more predictable rate, making it a financially sound purchase for long-term ownership.",
+        "totalValueLostPercent": 23.57
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 12995,
+          "source": "AutoTrader",
+          "title": "2021 Peugeot 308 1.2 PureTech GT Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 12650,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Peugeot 308 1.2 PureTech 130 GT Line EAT8",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 12499,
+          "source": "Independent Dealer",
+          "title": "2021 Peugeot 308 GT Line 1.2 PureTech Manual",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

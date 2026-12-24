@@ -1,0 +1,160 @@
+{
+  "carName": "BMW 2 Series",
+  "slug": "bmw-2-series-f44",
+  "generationContext": "F44 Gran Coup\u00e9 (2020\u2013present)",
+  "generatedAt": "2026-03-25T13:26:15.034Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 2 Series Gran Coup\u00e9",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "136 hp",
+        "mpg": "40-45 mpg (combined real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A3 Saloon",
+          "Mercedes-Benz A-Class Saloon",
+          "Mazda 3 Saloon"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Potential for minor software glitches in early models (infotainment)",
+          "Run-flat tyres can be expensive to replace and affect ride comfort",
+          "Some owners report minor interior rattles",
+          "Brake wear can be higher due to performance-oriented driving"
+        ],
+        "idealMileage": "40,000\u201350,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW 2 Series Gran Coup\u00e9 is a fantastic choice if you're after a stylish, premium compact car that's a bit more practical than a traditional coup\u00e9. It offers that classic BMW driving feel, even though it's based on a front-wheel-drive platform, meaning it's nimble and engaging. It's also got a decent boot and enough space for four adults, making it a good all-rounder for daily commutes and weekend trips. The 2021 model hits a sweet spot for value, having already taken its biggest depreciation hit but still feeling modern and well-equipped.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW 218i Gran Coup\u00e9 Sport with around 30-50k miles typically sells for around \u00a315,845. You might find slightly cheaper SE models or pay a bit more for an M Sport, but the Sport trim offers the best balance of features and value. Always aim to negotiate a little, especially if you find a car that's been on the forecourt for a while.",
+        "runningCosts": "Running costs for the 218i are pretty reasonable for a premium brand. Fuel will be your biggest expense, averaging around 15.7 pence per mile if you're getting 42 mpg with petrol at \u00a31.45/litre. Road tax (VED) is \u00a3190 per year for cars registered after April 2017. Insurance will vary greatly depending on your age, location, and driving history, but expect it to be in the mid-range for a BMW.",
+        "targetPrice": 15800,
+        "trimReasoning": "The 'Sport' trim is definitely the one to go for. It gives you a much sportier look and feel than the entry-level 'SE' without jumping to the higher price tag of the 'M Sport'. You get things like larger alloy wheels, sports seats, and a more aggressive body kit, which really enhance the car's appeal. It feels more premium and looks sharper, making it better value for money both when you buy it and when you eventually sell it on."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "LED headlights",
+            "BMW Live Cockpit Plus with 8.8-inch touchscreen",
+            "DAB radio",
+            "Rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 27000,
+          "priceUsed": 14900
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sport seats",
+            "Sport steering wheel",
+            "Gloss Black exterior trim",
+            "Dual-zone climate control"
+          ],
+          "name": "Sport",
+          "priceNew": 29000,
+          "priceUsed": 15800
+        },
+        {
+          "features": [
+            "18-inch M Sport alloy wheels",
+            "M Sport suspension",
+            "M Sport steering wheel",
+            "Aerodynamic M Sport body styling",
+            "Alcantara/cloth upholstery"
+          ],
+          "name": "M Sport",
+          "priceNew": 31000,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1568.75,
+        "curve": [
+          {
+            "percentage": 54.6,
+            "value": 15845,
+            "year": "2026"
+          },
+          {
+            "percentage": 48,
+            "value": 13920,
+            "year": "2027"
+          },
+          {
+            "percentage": 42,
+            "value": 12180,
+            "year": "2028"
+          },
+          {
+            "percentage": 37,
+            "value": 10730,
+            "year": "2029"
+          },
+          {
+            "percentage": 33,
+            "value": 9570,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're getting the car after its steepest depreciation curve. The initial drop from new is the biggest, so you're letting someone else take that hit. From here, the value loss will be more gradual, making it a smarter purchase if you plan to keep the car for a few years.",
+        "totalValueLostPercent": 39.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 15995,
+          "source": "AutoTrader",
+          "title": "2021 BMW 2 Series 218i Sport Gran Coupe 4dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 15450,
+          "source": "Motors.co.uk",
+          "title": "BMW 2 Series 1.5 218i Sport Gran Coupe Auto (s/s) 4dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 39000,
+          "price": 16800,
+          "source": "Independent Dealer",
+          "title": "2021 BMW 2 Series 218i M Sport Gran Coupe 4dr Petrol",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

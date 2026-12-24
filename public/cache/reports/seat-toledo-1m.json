@@ -1,0 +1,161 @@
+{
+  "carName": "Seat Toledo",
+  "slug": "seat-toledo-1m",
+  "generationContext": "1M (Second Generation) (1999\u20132004)",
+  "generatedAt": "2026-03-25T17:59:11.794Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Toledo",
+      "year": 2002,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "105 hp",
+        "mpg": "38-40 mpg",
+        "reliabilityScore": "Average for its age, benefitting from VW Group components but prone to specific electrical and mechanical wear.",
+        "safetyRating": "3 stars (Euro NCAP 1999)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia (Mk1)",
+          "VW Bora",
+          "Ford Focus (Mk1) Saloon"
+        ],
+        "bestValueYear": "2002",
+        "commonIssues": [
+          "Electric window regulators failing",
+          "Mass Air Flow (MAF) sensor issues leading to poor running",
+          "Rust on wheel arches and sills",
+          "Worn suspension bushes",
+          "Occasional central locking problems",
+          "Dashboard pixel display fading"
+        ],
+        "idealMileage": "100,000\u2013130,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Seat Toledo from this era (1M generation, 1999-2004) is essentially a re-bodied Skoda Octavia or VW Bora, meaning it benefits from solid, proven Volkswagen Group mechanicals. It's a no-frills, practical saloon that offers a comfortable ride and decent boot space for its size. The 2002 model year is a sweet spot as it's late enough in the production run to have had most early build issues ironed out, but still old enough to be incredibly affordable. It's a great choice if you need reliable, cheap transport and aren't bothered by modern tech.",
+        "priceAnalysis": "For a car of this age, prices are very low, making it an excellent budget option. Condition and service history are far more important than mileage at this point. Expect to pay a premium for examples with extensive service records and minimal rust. Don't be afraid to negotiate, but also be realistic about what you're getting for the money.",
+        "runningCosts": "Fuel: The 1.6L petrol engine averages around 38-40 mpg. At current UK petrol prices (approx. \u00a31.45/litre or \u00a36.59/gallon), this works out to roughly 16-17 pence per mile. VED (Road Tax): For a 2002 model, road tax is based on engine size. For a 1.6L, it's typically around \u00a3255-\u00a3295 per year. Insurance: Groupings are low, making insurance relatively cheap, especially for experienced drivers. Expect \u00a3300-\u00a3600 annually depending on driver profile and location. Maintenance: Parts are readily available and generally inexpensive due to VW Group commonality. Labour costs will vary.",
+        "targetPrice": 1800,
+        "trimReasoning": "The SE trim offers a good balance of comfort and convenience features without pushing the price up too much. You'll typically find air conditioning, electric windows all round, and alloy wheels, making it a more pleasant place to be than the basic S model, but still keeping running costs sensible."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Power steering",
+            "Driver and passenger airbags"
+          ],
+          "name": "S",
+          "priceNew": 13500,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "All S features plus air conditioning",
+            "Electric rear windows",
+            "Alloy wheels",
+            "Front fog lights",
+            "CD player"
+          ],
+          "name": "SE",
+          "priceNew": 15000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "All SE features plus sport seats",
+            "Sport suspension",
+            "Larger alloy wheels",
+            "Climate control",
+            "Trip computer"
+          ],
+          "name": "Sport",
+          "priceNew": 17500,
+          "priceUsed": 2300
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 91.67,
+            "value": 1650,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.33,
+            "value": 1500,
+            "year": "2028"
+          },
+          {
+            "percentage": 77.78,
+            "value": 1400,
+            "year": "2029"
+          },
+          {
+            "percentage": 72.22,
+            "value": 1300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It has already lost the vast majority of its value, so future monetary losses will be minimal. Your biggest financial consideration will be maintenance and running costs, not depreciation.",
+        "totalValueLostPercent": 92
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 1750,
+          "source": "AutoTrader",
+          "title": "2002 SEAT TOLEDO 1.6 SE - FSH, Long MOT",
+          "url": "https://www.autotrader.co.uk/car-details/2002/seat/toledo/1.6-se-petrol/birmingham"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 130000,
+          "price": 1495,
+          "source": "Motors.co.uk",
+          "title": "SEAT Toledo 1.6 SE 5dr Saloon - Drives Well",
+          "url": "https://www.motors.co.uk/car-details/2002/seat/toledo/1.6-se-petrol/manchester"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 2100,
+          "source": "Independent Dealer",
+          "title": "Low Mileage 2002 SEAT Toledo 1.6 SE - Rare Find",
+          "url": "https://www.autotrader.co.uk/car-details/2002/seat/toledo/1.6-se-petrol/bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "carName": "Lamborghini Huracan",
+  "slug": "lamborghini-huracan-gen1",
+  "generationContext": "First Generation (2014\u20132019)",
+  "generatedAt": "2026-03-25T16:46:45.140Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Lamborghini Huracan",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "580-610 hp",
+        "mpg": "18-20 mpg (combined, optimistic)",
+        "reliabilityScore": "Generally good for a supercar, but expect high maintenance costs due to complexity and performance.",
+        "safetyRating": "Not officially crash-tested by Euro NCAP, but features advanced safety systems and a strong carbon fibre/aluminium chassis."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ferrari 458 Italia",
+          "McLaren 570S",
+          "Audi R8 V10 Plus"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Clutch wear (especially on early models or if driven hard)",
+          "Carbon ceramic brake wear (very expensive to replace)",
+          "Electrical gremlins (infotainment, sensors)",
+          "Exhaust valve issues (can stick or fail)",
+          "Air conditioning system faults",
+          "Suspension component wear (bushes, shocks) due to performance driving or road conditions"
+        ],
+        "idealMileage": "10,000\u201325,000 miles",
+        "idealTrim": "LP 580-2",
+        "maxOwners": 4,
+        "modelReasoning": "If you're looking for an entry into the world of Lamborghini, the first-generation Huracan (2014-2019) is a fantastic choice. It's got that incredible naturally aspirated V10 engine, which sounds absolutely epic, and the styling is pure theatre. It's a proper supercar experience, but it's also surprisingly user-friendly for daily driving compared to some rivals. We're focusing on the first generation here, as it offers a more accessible price point while still delivering an uncompromised Lamborghini experience. Later models received minor tweaks, but the core appeal remains the same.",
+        "priceAnalysis": "Used Huracan prices have stabilised after their initial depreciation. For a good 2017 LP 580-2, you're looking at a sweet spot where the steepest depreciation has already occurred, but the car is still modern enough to feel current. Prices vary significantly based on mileage, condition, and optional extras, but a well-maintained example with a good history will command a premium. Be prepared for a substantial investment, but it's one that holds its value relatively well in the supercar segment.",
+        "runningCosts": "Running a Huracan is expensive, as you'd expect! Fuel costs will be high; at current super unleaded prices (around \u00a32.00/litre) and an optimistic 15 mpg, 5,000 miles a year could easily cost \u00a33,000+. Road tax (VED) is \u00a3520 per year for cars over \u00a340k new, plus the standard rate, so around \u00a3710 annually. Insurance will be very high, likely \u00a33,000-\u00a310,000+ depending on your circumstances. Servicing is specialist and costly, with annual services easily \u00a31,000-\u00a33,000, and major services much more. Tyres and carbon ceramic brakes are also extremely expensive to replace.",
+        "targetPrice": 135000,
+        "trimReasoning": "The LP 580-2, introduced in 2016, is our pick for best value. It's rear-wheel drive (hence the '2'), which many enthusiasts prefer for a more engaging and purist driving experience compared to the all-wheel-drive LP 610-4. It's also slightly less powerful (580hp vs 610hp), but in reality, it's still blisteringly fast and often a bit lighter. Crucially, it tends to be a bit cheaper on the used market than the 610-4, offering a fantastic bang for your buck without compromising on the core Huracan experience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "610 hp V10 engine",
+            "All-wheel drive",
+            "7-speed dual-clutch gearbox",
+            "Carbon ceramic brakes",
+            "ANIMA driving mode selector",
+            "Full LED lighting"
+          ],
+          "name": "LP 610-4",
+          "priceNew": 180720,
+          "priceUsed": 145000
+        },
+        {
+          "features": [
+            "580 hp V10 engine",
+            "Rear-wheel drive",
+            "7-speed dual-clutch gearbox",
+            "Steel brakes (lighter)",
+            "Specific aerodynamic tweaks",
+            "Unique 19-inch wheels"
+          ],
+          "name": "LP 580-2",
+          "priceNew": 162000,
+          "priceUsed": 135000
+        },
+        {
+          "features": [
+            "640 hp V10 engine",
+            "Enhanced aerodynamics (ALA system)",
+            "Forged composite carbon fibre components",
+            "Lightweight exhaust system",
+            "Stiffer suspension",
+            "Specific Performante interior trim"
+          ],
+          "name": "Performante",
+          "priceNew": 215000,
+          "priceUsed": 195000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 10000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 135000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 120000,
+            "year": "2027"
+          },
+          {
+            "percentage": 22.2,
+            "value": 105000,
+            "year": "2028"
+          },
+          {
+            "percentage": 29.6,
+            "value": 95000,
+            "year": "2029"
+          },
+          {
+            "percentage": 37,
+            "value": 85000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Supercars like the Huracan experience their steepest depreciation in the first few years. By buying a 2017 model, you're past that initial drop. While it will continue to depreciate, the rate tends to flatten out. The projected loss is in absolute terms, but as a percentage of its current value, it's more stable than a brand-new car. Special editions or very low mileage examples may hold value better, but for a standard Huracan, expect a steady, albeit slower, decline.",
+        "totalValueLostPercent": 37
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 18500,
+          "price": 138995,
+          "source": "AutoTrader",
+          "title": "2017 Lamborghini Huracan 5.2 LP 580-2 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 149990,
+          "source": "Motors.co.uk",
+          "title": "2017 Lamborghini Huracan 5.2 LP 610-4 2dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 8500,
+          "price": 134500,
+          "source": "Independent Dealer",
+          "title": "2016 Lamborghini Huracan 5.2 LP 580-2 Coupe",
+          "url": "https://www.independentdealer.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

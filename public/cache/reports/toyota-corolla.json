@@ -1,0 +1,154 @@
+{
+  "carName": "Toyota Corolla",
+  "slug": "toyota-corolla",
+  "generatedAt": "2026-03-24T21:44:27.745Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Corolla",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "122 hp",
+        "mpg": "55-65 mpg",
+        "reliabilityScore": "9/10",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Civic",
+          "Skoda Octavia",
+          "Kia Ceed"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Generally very few significant issues, but check for routine wear and tear items like brakes and tyres. Some owners report minor infotainment system quirks."
+        ],
+        "idealMileage": "40,000\n\n\u201350,000 miles",
+        "idealTrim": "Excel",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Corolla is a fantastic choice for a used car in the UK, especially the hybrid models. It's renowned for its bulletproof reliability, excellent fuel economy, and comfortable ride. These cars are built to last, easily handling 100,000+ miles with proper maintenance, meaning your money is safer in a Corolla than many other cars. It's practical for families, easy to drive, and cheap to maintain, making it a sensible and stress-free option.",
+        "priceAnalysis": "The verified used price for a 2021 Excel Touring Sports Hybrid with 30-50k miles is around \n\n\u00a314,813. Toyota Corollas are known for their strong residual values in the UK, often retaining more value than competitors. This means while the initial purchase might seem a touch higher than some rivals, you'll likely get more back when you sell it on. Prices can vary by a few hundred pounds based on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "runningCosts": "Fuel costs are excellent, averaging around 11 pence per mile thanks to its hybrid system (based on 60 mpg and \n\n\u00a31.45/litre petrol). Road tax (VED) for hybrid models registered before April 2025 is \n\n\u00a3170 per year, then \n\n\u00a3190 from April 2025. Insurance costs are generally moderate, typically ranging from \n\n\u00a3400-\n\n\u00a3700 annually depending on your personal circumstances.",
+        "targetPrice": 14813,
+        "trimReasoning": "The Excel trim offers a fantastic balance of features and value. It comes packed with goodies like a larger infotainment screen with sat-nav, heated seats, keyless entry, and advanced safety features, without pushing the price too high. It feels a lot more premium than the lower trims but still maintains that sensible Corolla ethos. It's the one to go for if you want a bit of luxury and convenience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch infotainment system",
+            "Reversing camera",
+            "Adaptive Cruise Control",
+            "Automatic LED headlights"
+          ],
+          "name": "Icon",
+          "priceNew": 23750,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Privacy glass",
+            "Heated front seats",
+            "Front and rear parking sensors"
+          ],
+          "name": "Design",
+          "priceNew": 25500,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Keyless entry and start",
+            "Bi-LED headlights",
+            "Blind Spot Monitor"
+          ],
+          "name": "Excel",
+          "priceNew": 27950,
+          "priceUsed": 14500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 994.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14813,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 13924,
+            "year": "2027"
+          },
+          {
+            "percentage": 87,
+            "value": 12940,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 11905,
+            "year": "2029"
+          },
+          {
+            "percentage": 73,
+            "value": 10834,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2021 model year represents a sweet spot because it's new enough to benefit from modern features and lower mileage, but old enough to have taken the initial depreciation hit. Toyota Corollas hold their value exceptionally well, so buying a 3-4 year old model means you're getting a reliable car that won't lose a huge chunk of its value over the next few years, making it a smart long-term investment.",
+        "totalValueLostPercent": 26.9
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 14995,
+          "source": "AutoTrader",
+          "title": "2021 Toyota Corolla 1.8 VVT-i Hybrid Excel Touring Sports",
+          "url": "https://www.autotrader.co.uk/car-details/search?make=Toyota&model=Corolla&year=2021&trim=Excel"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 13950,
+          "source": "Motors.co.uk",
+          "title": "2021 Toyota Corolla 1.8 VVT-i Hybrid Design Hatchback",
+          "url": "https://www.motors.co.uk/car-details/search?make=Toyota&model=Corolla&year=2021&trim=Design"
+        },
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 55000,
+          "price": 12500,
+          "source": "Independent Dealer",
+          "title": "2020 Toyota Corolla 1.8 VVT-i Hybrid Icon Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/search?make=Toyota&model=Corolla&year=2020&trim=Icon"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Hyundai Tucson",
+  "slug": "hyundai-tucson-jm",
+  "generationContext": "JM (Gen 1) (2004\u20132009)",
+  "generatedAt": "2026-03-25T12:24:16.049Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai Tucson",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "148 hp",
+        "mpg": "35\u201340 mpg",
+        "reliabilityScore": "Good for its age",
+        "safetyRating": "4-star Euro NCAP (2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Sportage (Mk2)",
+          "Honda CR-V (Mk2/3)",
+          "Nissan Qashqai (Mk1)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rust (sills, arches, subframe)",
+          "Worn suspension components (bushes, shocks)",
+          "Seizing brake calipers (especially rear)",
+          "DPF issues on diesels if not regularly driven long distances"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "CDX",
+        "maxOwners": 4,
+        "modelReasoning": "The first-generation Hyundai Tucson (JM) from 2004-2009 is a fantastic budget-friendly SUV if you need something robust and practical without breaking the bank. It's known for being a simple, no-frills workhorse, offering decent space and a comfortable ride for its age. While it won't have the tech of newer cars, its mechanical simplicity often means easier and cheaper repairs. It's a solid choice for someone looking for a reliable, older family SUV or a second car.",
+        "priceAnalysis": "Given its age, the Tucson JM has largely bottomed out in depreciation. You're looking at a very affordable entry into SUV ownership. Prices vary significantly based on condition and mileage, but a well-maintained example offers excellent value for money. Don't expect a pristine car, but a solid runner can be found for a very modest sum.",
+        "runningCosts": "For a 2.0 CRDi diesel, expect around 35-40 mpg. At current diesel prices (approx \u00a31.55/litre or \u00a37.05/gallon), that's about 17-20 pence per mile. Road tax (VED) for a 2008 2.0 CRDi will likely be in the \u00a3250-\u00a3300 per year range. Insurance will depend on your personal circumstances, but generally, older, less powerful SUVs like this are in lower insurance groups, making them relatively affordable to cover.",
+        "targetPrice": 3500,
+        "trimReasoning": "The CDX trim offers a great balance of features without pushing the price too high. You'll typically get air conditioning, alloy wheels, electric windows all round, and sometimes leather seats, making it a more comfortable and pleasant place to be than the basic GSI, without the potential complexity or higher price of the Limited/Premium models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric windows (front)",
+            "CD player",
+            "Steel wheels",
+            "Central locking"
+          ],
+          "name": "GSI",
+          "priceNew": 15000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric windows (all round)",
+            "Front fog lights",
+            "Optional leather seats"
+          ],
+          "name": "CDX",
+          "priceNew": 17500,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Climate control",
+            "Heated front seats",
+            "Cruise control",
+            "Roof rails"
+          ],
+          "name": "Limited/Premium",
+          "priceNew": 20000,
+          "priceUsed": 4200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2027"
+          },
+          {
+            "percentage": 89,
+            "value": 3100,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 77,
+            "value": 2700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its main depreciation curve. It's already lost most of its value, so future losses will be minimal in absolute terms. This means you're unlikely to lose much money if you sell it in a few years, assuming you maintain it well.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 95000,
+          "price": 3495,
+          "source": "Independent Dealer",
+          "title": "2008 Hyundai Tucson 2.0 CRDi CDX 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 2750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Hyundai Tucson 2.0 GSI Petrol 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 110000,
+          "price": 3999,
+          "source": "AutoTrader Dealer",
+          "title": "2009 Hyundai Tucson 2.0 CRDi Limited 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

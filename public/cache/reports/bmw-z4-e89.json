@@ -1,0 +1,167 @@
+{
+  "carName": "BMW Z4",
+  "slug": "bmw-z4-e89",
+  "generationContext": "E89 (2009\u20132016)",
+  "generatedAt": "2026-03-25T19:36:55.223Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW Z4",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "184-340 hp",
+        "mpg": "30-40 mpg",
+        "reliabilityScore": "3.5/5",
+        "safetyRating": "Not rated by Euro NCAP (E89 generation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz SLK (R172)",
+          "Audi TT Roadster (8J)",
+          "Porsche Boxster (987)"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Electric water pump failure",
+          "VANOS solenoid issues",
+          "Ignition coil/spark plug problems",
+          "Retractable hardtop mechanism issues (sensors, motors)",
+          "Suspension bush wear",
+          "Oil leaks (valve cover gasket, oil filter housing)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "sDrive20i M Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW Z4 E89 is a fantastic choice if you're looking for a stylish, engaging, and relatively practical two-seater roadster. Its retractable hardtop means you get the security and refinement of a coupe with the thrill of open-top motoring. BMW's renowned driving dynamics make it a joy on twisty B-roads, and the engines offer a good blend of performance and efficiency. It's a proper driver's car that still turns heads. The 2013 model year is a sweet spot as it benefits from the E89's mid-cycle facelift, which brought subtle styling tweaks and improved engine options, ironing out some earlier build issues while still offering great value.",
+        "priceAnalysis": "For a well-maintained 2013 BMW Z4 E89, you should expect to pay between \u00a310,000 and \u00a314,000. Prices vary significantly based on engine size, mileage, condition, and specific trim level. The sDrive20i and sDrive28i models offer the best value, while the more powerful sDrive35i/sDrive35is command a premium. Always factor in service history and check for common issues, as neglected examples can be costly.",
+        "runningCosts": "Running costs for a petrol Z4 will include fuel, VED (road tax), and insurance. For an sDrive20i (2.0L turbo), expect around 35 mpg. At current UK petrol prices (approx. \u00a31.50/litre or \u00a36.82/gallon), this works out to about 19p per mile. VED for a 2013 model is typically around \u00a3240-\u00a3300 per year, depending on CO2 emissions. Insurance can be higher for sports cars, so get quotes, but expect \u00a3500-\u00a31000+ annually depending on your age, location, and no-claims bonus.",
+        "targetPrice": 12500,
+        "trimReasoning": "The sDrive20i M Sport is the sweet spot. The 2.0-litre turbocharged engine offers a great balance of performance (184hp) and economy, making it enjoyable without being overly expensive to run. The M Sport trim adds a more aggressive body kit, larger alloy wheels, and a sportier interior with M Sport seats and steering wheel, significantly enhancing its curb appeal and driving feel without the higher running costs of the 6-cylinder models. It's the most popular and desirable trim for good reason."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "DAB radio",
+            "Bluetooth connectivity",
+            "Manual air conditioning",
+            "Sport seats",
+            "Electric folding hardtop"
+          ],
+          "name": "sDrive18i SE",
+          "priceNew": 27500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "18-inch M Sport alloy wheels",
+            "M Sport suspension",
+            "M Aerodynamic body styling",
+            "Leather M Sport seats",
+            "M Sport steering wheel",
+            "Dual-zone climate control",
+            "Front and rear parking sensors"
+          ],
+          "name": "sDrive20i M Sport",
+          "priceNew": 33000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "19-inch M Sport alloy wheels",
+            "3.0L TwinPower Turbo inline-6 engine",
+            "Adaptive M Sport suspension",
+            "Heated electric M Sport seats",
+            "Professional navigation system",
+            "Xenon headlights",
+            "Harmon Kardon sound system (optional, often fitted)"
+          ],
+          "name": "sDrive35i M Sport",
+          "priceNew": 42000,
+          "priceUsed": 16500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 11750,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 11000,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 10250,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The E89 Z4 has already taken its biggest depreciation hit. Buying a 2013 model now means you're getting it at a point where its value loss will be much slower in percentage terms compared to a newer car. While it will continue to depreciate, the annual monetary loss will be relatively small, making it a good long-term hold if well-maintained.",
+        "totalValueLostPercent": 24
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 11995,
+          "source": "AutoTrader",
+          "title": "2013 BMW Z4 sDrive20i M Sport 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 13490,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW Z4 2.0 sDrive20i M Sport Roadster 2dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 10999,
+          "source": "Independent Dealer",
+          "title": "2014 BMW Z4 sDrive20i M Sport Convertible",
+          "url": "https://www.independentdealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen Jetta",
+  "slug": "volkswagen-jetta-a5",
+  "generationContext": "A5 (2005\u20132010)",
+  "generatedAt": "2026-03-25T16:11:32.203Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Jetta",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140 hp (2.0 TDI)",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Good (3.5/5)",
+        "safetyRating": "5 stars (Euro NCAP 2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia (2008-2010)",
+          "Ford Focus Saloon (2008-2010)",
+          "Honda Civic Saloon (2008-2010)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) blockages, especially if used for short journeys",
+          "EGR (Exhaust Gas Recirculation) valve issues",
+          "Dual-mass flywheel failure (can be costly)",
+          "DSG gearbox mechatronic unit problems (if automatic)",
+          "Electrical gremlins (e.g., window regulators, central locking)"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Volkswagen Jetta from the A5 generation (2005-2010) is a really solid choice if you're after a practical, no-nonsense saloon. It's essentially a Golf with a boot, so you get that renowned VW build quality, comfortable ride, and a spacious interior, especially for rear passengers. It's often overlooked compared to the Golf, which means you can usually snag a great deal. We're recommending the 2008 model as the sweet spot. By this point, any early production niggles from the 2005-2007 cars would have been ironed out, and you're getting a well-developed, reliable package without paying a premium for the very last models of the generation.",
+        "priceAnalysis": "For a 2008 Jetta SE with around 80,000-100,000 miles, you should be looking to pay in the region of \u00a33,500. Prices can vary a bit depending on condition, service history, and exact mileage, but this is a realistic target for a well-maintained example. Don't be afraid to haggle a little, especially if you spot any minor imperfections.",
+        "runningCosts": "Running a 2.0 TDI Jetta from 2008 is generally quite economical for a car of its size. Fuel costs for the 2.0 TDI (140hp) average around 14-16 pence per mile based on current diesel prices and 45-50 mpg. Road tax (VED) for a 2008 model will likely be in the \u00a3180-\u00a3220 per year bracket, depending on its specific CO2 emissions. Insurance will vary based on your personal circumstances, but for an older, less powerful car, it should be relatively affordable compared to newer, higher-performance vehicles.",
+        "targetPrice": 3500,
+        "trimReasoning": "The SE trim is definitely the one to go for. It strikes the perfect balance between value and features. You get a decent amount of kit like alloy wheels, climate control, cruise control, and a good sound system, without jumping to the 'Sport' trim which might have a slightly firmer ride and higher insurance. It's comfortable, practical, and offers everything you really need for daily driving without unnecessary frills."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual air conditioning",
+            "CD player",
+            "Electric front windows"
+          ],
+          "name": "S",
+          "priceNew": 15000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Dual-zone climate control",
+            "Cruise control",
+            "Electric front and rear windows",
+            "Multi-function steering wheel"
+          ],
+          "name": "SE",
+          "priceNew": 17000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "Sports seats",
+            "Front fog lights",
+            "Upgraded stereo system"
+          ],
+          "name": "Sport",
+          "priceNew": 19000,
+          "priceUsed": 4000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 3000,
+            "year": "2027"
+          },
+          {
+            "percentage": 74,
+            "value": 2600,
+            "year": "2028"
+          },
+          {
+            "percentage": 66,
+            "value": 2300,
+            "year": "2029"
+          },
+          {
+            "percentage": 57,
+            "value": 2000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2008 Jetta means you're getting a car that has already gone through its steepest depreciation curve. While it will continue to lose value, the rate of loss in absolute terms will be much slower. You're buying into a very affordable segment where the car's value is more tied to its condition and mileage than its age, making it a relatively stable investment for the next few years.",
+        "totalValueLostPercent": 43
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 92000,
+          "price": 3450,
+          "source": "AutoTrader",
+          "title": "2008 Volkswagen Jetta 2.0 TDI SE 4dr Diesel",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 3695,
+          "source": "Motors.co.uk Dealer",
+          "title": "VW Jetta 2.0 TDI SE Manual, Full Service History",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 2995,
+          "source": "Independent Dealer",
+          "title": "2008 Volkswagen Jetta 1.9 TDI S (Lower Spec)",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

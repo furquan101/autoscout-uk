@@ -1,0 +1,161 @@
+{
+  "carName": "Jeep Cherokee",
+  "slug": "jeep-cherokee-kj",
+  "generationContext": "KJ (2001\u20132007)",
+  "generatedAt": "2026-03-25T16:39:21.292Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Cherokee",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "161 hp (2.8 CRD)",
+        "mpg": "28-30 mpg (2.8 CRD)",
+        "reliabilityScore": "Average (for its age)",
+        "safetyRating": "Not rated by Euro NCAP for this generation"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Freelander 1 (2005-2006)",
+          "Toyota RAV4 (2004-2005)",
+          "Suzuki Grand Vitara (2005-2007)"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "Rust, especially on sills and chassis",
+          "Suspension bushes and ball joints wear",
+          "Rear differential issues (check for leaks/noise)",
+          "Automatic transmission problems (check for smooth shifts)",
+          "Electrical gremlins (windows, central locking)",
+          "Glow plug issues on diesel models"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Limited 2.8 CRD",
+        "maxOwners": 4,
+        "modelReasoning": "The Jeep Cherokee KJ (2001-2007) is a rugged, capable 4x4 that's now very affordable. It's a solid choice if you need genuine off-road ability or a tough workhorse, and you're prepared for the realities of owning an older vehicle. It's not the most refined, but it's built to take a beating. We're focusing on the later years (like 2006) as they often had minor improvements and are still old enough to be at the bottom of their depreciation curve.",
+        "priceAnalysis": "For a car of this age, prices are heavily dependent on condition, service history, and mileage. The market for these older 4x4s is quite stable at the lower end. You're looking for a well-maintained example rather than the cheapest one, as repair costs can quickly outweigh the purchase price. The target price reflects a good, usable example, not a project car.",
+        "runningCosts": "Running a 2.8 CRD diesel Cherokee will involve fuel costs of around \u00a30.25 per mile (based on 28 mpg and diesel at ~\u00a31.55/litre). Road tax (VED) for a car of this age is typically in the higher bands, around \u00a3395 per year. Insurance will vary greatly depending on your age, location, and driving history, but expect it to be moderate for an older 4x4. Maintenance costs can be higher due to its age and potential for wear and tear, so factor in a healthy repair budget.",
+        "targetPrice": 4000,
+        "trimReasoning": "The Limited trim offers a good balance of features and value. You'll typically get leather seats, climate control, and better sound systems compared to the basic Sport model, without the potentially more complex (and thus more expensive to repair) off-road specific features of the Renegade. The 2.8 CRD diesel engine is generally preferred for its torque and better fuel economy than the petrol options, making it more practical for daily use and towing."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth seats",
+            "Manual air conditioning",
+            "Basic stereo",
+            "Steel wheels"
+          ],
+          "name": "Sport 2.8 CRD",
+          "priceNew": 19500,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Leather seats",
+            "Automatic climate control",
+            "Cruise control",
+            "Alloy wheels",
+            "Infinity sound system"
+          ],
+          "name": "Limited 2.8 CRD",
+          "priceNew": 23000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Unique exterior styling",
+            "Off-road suspension",
+            "Skid plates",
+            "Cloth seats with unique trim",
+            "Roof rack"
+          ],
+          "name": "Renegade 2.8 CRD",
+          "priceNew": 21500,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 92.5,
+            "value": 3700,
+            "year": "2027"
+          },
+          {
+            "percentage": 85,
+            "value": 3400,
+            "year": "2028"
+          },
+          {
+            "percentage": 77.5,
+            "value": 3100,
+            "year": "2029"
+          },
+          {
+            "percentage": 70,
+            "value": 2800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car this old, you're already well past the steepest part of the depreciation curve. The 'sweet spot' is now, as you'll lose very little in monetary value each year, assuming you buy a well-maintained example. Any further depreciation will be slow and steady, largely dictated by condition and mileage rather than age.",
+        "totalValueLostPercent": 30
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 3850,
+          "source": "AutoTrader",
+          "title": "2006 Jeep Cherokee 2.8 CRD Limited Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 3200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2005 Jeep Cherokee 2.8 CRD Sport Manual",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 4500,
+          "source": "Independent Dealer",
+          "title": "2006 Jeep Cherokee 2.8 CRD Limited Auto - FSH",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

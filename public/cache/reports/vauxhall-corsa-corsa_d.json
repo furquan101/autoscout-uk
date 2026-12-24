@@ -1,0 +1,158 @@
+{
+  "carName": "Vauxhall Corsa",
+  "slug": "vauxhall-corsa-corsa_d",
+  "generationContext": "Corsa D (2006\u20132014)",
+  "generatedAt": "2026-03-25T07:41:51.839Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Corsa",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "80-90 hp",
+        "mpg": "37-42 mpg",
+        "reliabilityScore": "7/10 (Average)",
+        "safetyRating": "5 Stars (Euro NCAP 2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Volkswagen Polo",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Electric Power Steering (EPS) failure (listen for unusual noises or heavy steering)",
+          "Timing chain wear on 1.0L/1.2L/1.4L petrol engines (listen for rattles, especially on cold start)",
+          "Water pump leaks",
+          "Heater resistor failure (fan only working on one speed)",
+          "Coil pack failure (can cause misfires)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Vauxhall Corsa D (2006-2014) is a super popular choice in the UK, and for good reason! It's known for being easy to drive, especially around town, and generally pretty cheap to run. The 2012 model is a sweet spot because it benefits from the 2010 facelift, which brought some nice improvements to the engines and interior. It's a solid first car or a reliable little runabout for daily commutes.",
+        "priceAnalysis": "For a 2012 Vauxhall Corsa D, you're looking at a much lower price point than newer models. While a 2021 Corsa might be around \u00a39,048, a well-maintained 2012 model with 60,000-80,000 miles will typically fall into the \u00a32,500-\u00a34,000 range. This means you're buying a car that has already taken its biggest depreciation hit, offering great value for money.",
+        "runningCosts": "Running a 2012 petrol Corsa is generally affordable. Fuel costs will be around 16.5p per mile based on current petrol prices and realistic MPG. Road tax (VED) for a 2012 1.2L petrol Corsa is typically around \u00a3150 per year. Insurance is usually low, especially for experienced drivers, making it a budget-friendly option.",
+        "targetPrice": 3200,
+        "trimReasoning": "The 'SE' trim is our top pick for the Corsa D. It offers a fantastic balance of comfort and features without pushing the price too high. You'll often find it includes air conditioning, cruise control, automatic lights and wipers, and a nicer interior finish than the more basic 'Expression' or 'Club' models. It feels a bit more grown-up and comfortable for daily driving without being overly complex or expensive to maintain like some of the sportier 'SRi' versions."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player with MP3 compatibility",
+            "Electric front windows",
+            "Remote central locking"
+          ],
+          "name": "Expression",
+          "priceNew": 9995,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sports seats",
+            "Front fog lights",
+            "Air conditioning (optional on some models)"
+          ],
+          "name": "SXi",
+          "priceNew": 12495,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Cruise control",
+            "Automatic lights and wipers",
+            "16-inch alloy wheels",
+            "Leather-trimmed steering wheel"
+          ],
+          "name": "SE",
+          "priceNew": 13995,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 375,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3200,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.5,
+            "value": 2800,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 2400,
+            "year": "2028"
+          },
+          {
+            "percentage": 62.5,
+            "value": 2000,
+            "year": "2029"
+          },
+          {
+            "percentage": 53.1,
+            "value": 1700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2012 Corsa D now means you're getting a car that has already gone through its steepest depreciation. While it will continue to lose value, the percentage loss year-on-year will be much smaller compared to a newer car. This makes it a smart buy if you're looking to minimise future financial hits from depreciation.",
+        "totalValueLostPercent": 46.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 3150,
+          "source": "AutoTrader",
+          "title": "2012 Vauxhall Corsa 1.2 SE 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 3600,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Vauxhall Corsa 1.4 SE 3dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 2895,
+          "source": "Independent Dealer",
+          "title": "2012 Vauxhall Corsa 1.2 SXi 5dr Manual",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

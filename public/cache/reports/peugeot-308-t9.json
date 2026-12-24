@@ -1,0 +1,159 @@
+{
+  "carName": "Peugeot 308",
+  "slug": "peugeot-308-t9",
+  "generationContext": "Second generation (2014\u20132021)",
+  "generatedAt": "2026-03-25T15:03:27.544Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 308",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "130 hp",
+        "mpg": "35-40 mpg (real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Volkswagen Golf",
+          "Vauxhall Astra"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "1.2 PureTech timing belt degradation (wet belt design) - ensure it's been inspected or replaced if due",
+          "AdBlue system issues on diesel models (crystallisation, sensor faults) - if considering a diesel",
+          "Infotainment glitches or freezing",
+          "Suspension noises (bushes, drop links) - listen for knocks over bumps"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "GT Line",
+        "maxOwners": 2,
+        "modelReasoning": "The second-generation Peugeot 308 (2014-2021) is a really stylish and comfortable hatchback, often overlooked next to its German rivals. It offers a great blend of efficiency, a surprisingly premium-feeling interior, and a smooth ride. We're focusing on a 2018 model because it benefits from the 2017 facelift, which brought updated styling, improved infotainment, and some tech upgrades, but it's had enough time to depreciate nicely, making it a fantastic used buy.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Peugeot 308 GT Line 1.2 PureTech with 30-50k miles typically sells for around \u00a312,847. For a 2018 GT Line with 40-60k miles, you should aim for a price in the region of \u00a39,000-\u00a310,500. This price point offers excellent value, as the car has taken its biggest depreciation hit but still feels modern and has plenty of life left.",
+        "runningCosts": "For the 1.2 PureTech petrol engine, you can expect around 35-40 mpg in real-world driving. At current petrol prices (approx. \u00a31.45/litre), that works out to roughly 18p per mile for fuel. Road tax (VED) for a 2018 model will be around \u00a3190 per year. Insurance costs are average for a family hatchback, typically ranging from \u00a3400-\u00a3700 annually depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 9800,
+        "trimReasoning": "The GT Line trim is definitely the sweet spot for the 308. It adds a sportier look with full LED headlights, larger alloy wheels, and a more aggressive front grille, making it stand out. Inside, you often get a nicer interior with part-Alcantara or leatherette seats, a panoramic glass roof (sometimes optional), and a more comprehensive infotainment system. It feels a lot more premium than the lower trims without a huge jump in price on the used market, giving you a lot of bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "DAB radio with Bluetooth",
+            "Cruise control with speed limiter",
+            "Rear parking sensors"
+          ],
+          "name": "Active",
+          "priceNew": 20000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Automatic lights and wipers",
+            "Front parking sensors",
+            "Electric folding door mirrors",
+            "Larger alloy wheels"
+          ],
+          "name": "Allure",
+          "priceNew": 22500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "Full LED headlights",
+            "Sportier exterior styling pack",
+            "Part-Alcantara/leatherette upholstery",
+            "Reversing camera",
+            "Larger unique alloy wheels"
+          ],
+          "name": "GT Line",
+          "priceNew": 25000,
+          "priceUsed": 11000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 925,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9800,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.2,
+            "value": 8800,
+            "year": "2027"
+          },
+          {
+            "percentage": 20.4,
+            "value": 7800,
+            "year": "2028"
+          },
+          {
+            "percentage": 29.6,
+            "value": 6900,
+            "year": "2029"
+          },
+          {
+            "percentage": 37.8,
+            "value": 6100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2018 model means you're getting a car that's already gone through its steepest depreciation curve. While it will continue to lose value, the percentage loss year-on-year will be less dramatic than a newer car. This makes it a smart buy if you plan to keep it for a few years, as you'll retain a larger proportion of your initial investment compared to buying a nearly new model.",
+        "totalValueLostPercent": 37.8
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 9995,
+          "source": "AutoTrader",
+          "title": "2018 Peugeot 308 1.2 PureTech GT Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 9450,
+          "source": "Motors.co.uk",
+          "title": "Peugeot 308 1.2 PureTech GT Line Hatchback 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/201801011234567"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 10200,
+          "source": "Independent Dealer",
+          "title": "2018 Peugeot 308 1.2 PureTech GT Line 130 BHP",
+          "url": "https://www.independentdealer.co.uk/car-details/201801011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

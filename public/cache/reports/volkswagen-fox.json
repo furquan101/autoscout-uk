@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Fox",
+  "slug": "volkswagen-fox",
+  "generatedAt": "2026-03-24T18:52:57.089Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Fox",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "55-75 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Good for its age, simple mechanics",
+        "safetyRating": "4-star Euro NCAP (tested 2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Fiat Panda (2004-2011)",
+          "Toyota Aygo (2005-2014)",
+          "Hyundai i10 (2008-2013)"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Rust, especially around wheel arches and sills",
+          "Worn suspension components (bushes, springs, shock absorbers)",
+          "Electrical gremlins (central locking, window motors)",
+          "Corrosion of the exhaust system",
+          "Power steering pump failure (less common, but worth checking)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "1.2",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Fox is a fantastic little city car if you're on a tight budget. It's super simple, which means there's less to go wrong, and when something does, parts are generally cheap and easy to find. It's surprisingly spacious inside for such a small car, making it practical for daily errands or as a first car. It's not going to win any races, but it's reliable and cheap to run, which is exactly what you need from a budget hatchback.",
+        "priceAnalysis": "The Fox is at the very bottom of its depreciation curve, meaning you're buying it for a rock-bottom price. Expect to pay between \u00a31,800 and \u00a32,800 for a decent example. This makes it an incredibly affordable entry into car ownership, and you won't lose much more money on depreciation.",
+        "runningCosts": "Running costs are a real strong point for the Fox. Fuel economy for the 1.2L petrol engine is around 45-50 mpg, which at current UK petrol prices (approx. \u00a31.45/litre) works out to about 13-15 pence per mile. Road tax (VED) for a 1.2L model from this era is typically around \u00a3130-\u00a3150 per year. Insurance is usually very low, often in the lowest groups, making it ideal for new drivers or those looking to keep costs down.",
+        "targetPrice": 2250,
+        "trimReasoning": "The 1.2-litre petrol engine is the most common and, frankly, the best value for the Fox. It's perfectly adequate for city driving and occasional motorway trips, offering a good balance of economy and performance for its size. The 1.4-litre is a bit punchier but less common and doesn't offer a significant enough advantage to justify a potentially higher price or harder search. Sticking with the 1.2 keeps things simple and cheap."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.2L Petrol Engine",
+            "Power Steering",
+            "CD Player",
+            "Driver and Passenger Airbags"
+          ],
+          "name": "1.2",
+          "priceNew": 7995,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "1.4L Petrol Engine",
+            "Power Steering",
+            "Electric Front Windows",
+            "Central Locking",
+            "CD Player"
+          ],
+          "name": "1.4",
+          "priceNew": 8495,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "1.2L Petrol Engine",
+            "Power Steering",
+            "Electric Front Windows",
+            "Remote Central Locking",
+            "Body-coloured Bumpers"
+          ],
+          "name": "Urban",
+          "priceNew": 8295,
+          "priceUsed": 2400
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2250,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 2100,
+            "year": "2027"
+          },
+          {
+            "percentage": 87,
+            "value": 1950,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 1800,
+            "year": "2029"
+          },
+          {
+            "percentage": 73,
+            "value": 1650,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Volkswagen Fox is well past its main depreciation curve. You're buying it at a point where it has already lost the vast majority of its value. This means you won't experience significant financial loss due to depreciation during your ownership, making it a very cost-effective purchase.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2195,
+          "source": "AutoTrader",
+          "title": "2009 Volkswagen Fox 1.2 3dr Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 2499,
+          "source": "Motors.co.uk",
+          "title": "2010 Volkswagen Fox 1.2 Urban 3dr Petrol",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 1850,
+          "source": "Independent Dealer",
+          "title": "2008 Volkswagen Fox 1.2 3dr Hatchback",
+          "url": "https://www.independentdealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

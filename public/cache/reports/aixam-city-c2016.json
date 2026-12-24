@@ -1,0 +1,158 @@
+{
+  "carName": "Aixam City",
+  "slug": "aixam-city-c2016",
+  "generationContext": "Aixam City (2016) (2016\u2013present)",
+  "generatedAt": "2026-03-25T19:21:56.300Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Aixam City",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "8-15 hp",
+        "mpg": "80-90 mpg",
+        "reliabilityScore": "Average for a quadricycle, but generally lower than conventional cars due to simpler construction and specific use cases.",
+        "safetyRating": "Poor (Euro NCAP tested similar Aixam quadricycles in 2016, which scored very low for occupant protection compared to standard cars.)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ligier JS50",
+          "Microcar Due",
+          "Citroen Ami",
+          "Toyota Aygo (if you have a full driving license)"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "CVT belt wear (can require replacement every 15,000-20,000 miles)",
+          "Minor electrical gremlins (e.g., dashboard lights, window motors)",
+          "Body panel rattles and fitment issues (due to lightweight construction)",
+          "Suspension bush wear (especially on rougher roads)"
+        ],
+        "idealMileage": "10,000\u201325,000 miles",
+        "idealTrim": "City Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The Aixam City is a unique choice, primarily for those who need urban mobility but don't have a full driving license (as it can be driven on a moped license from age 16 with CBT). It's super easy to park, incredibly economical on fuel, and perfect for short city commutes. However, it's important to remember it's a quadricycle, not a car, meaning lower top speeds, simpler construction, and significantly less crash protection than a conventional car. It's a solid choice if its specific limitations meet your needs.",
+        "priceAnalysis": "Aixam City models, especially those a few years old, tend to hold their value reasonably well within their niche market. Demand is steady from specific buyer groups, and supply isn't as high as conventional cars. Prices don't fluctuate as wildly as the mainstream used car market.",
+        "runningCosts": "Running costs are very low. For a diesel model, you're looking at around 10p per mile for fuel (based on \u00a31.50/litre and 85mpg). Road tax (VED) for a 2016 model is typically around \u00a335 per year. Insurance can be a bit higher for younger drivers due to the specific license requirements, but for older drivers, it's usually competitive. Maintenance is generally straightforward, though CVT belt changes are a regular expense.",
+        "targetPrice": 6500,
+        "trimReasoning": "The City Sport trim offers a great balance of value and features. It usually adds a few desirable extras like alloy wheels, a slightly sportier interior, and sometimes better infotainment, making it feel a bit more modern and comfortable than the basic 'City' model, without a huge jump in price compared to the 'Premium' or 'Evo' trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic interior",
+            "Steel wheels",
+            "Electric windows",
+            "Radio/CD player"
+          ],
+          "name": "City",
+          "priceNew": 9500,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Sporty interior accents",
+            "Upgraded sound system",
+            "Rear parking sensors"
+          ],
+          "name": "City Sport",
+          "priceNew": 10500,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "Leatherette seats",
+            "Touchscreen infotainment with Bluetooth",
+            "Reversing camera",
+            "Chrome exterior trim"
+          ],
+          "name": "City Premium",
+          "priceNew": 11500,
+          "priceUsed": 7500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 425,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92.3,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 86.2,
+            "value": 5600,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 73.8,
+            "value": 4800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Aixam City means the steepest part of its depreciation curve has already passed. These vehicles tend to hold their value reasonably well afterwards due to their niche market and specific demand, making them a relatively stable purchase compared to conventional cars.",
+        "totalValueLostPercent": 26.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 6750,
+          "source": "Independent Dealer",
+          "title": "2019 Aixam City Sport Diesel Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 18000,
+          "price": 6200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2018 Aixam City Premium Diesel Auto",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 9000,
+          "price": 7500,
+          "source": "AutoTrader",
+          "title": "2020 Aixam City Diesel Automatic Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

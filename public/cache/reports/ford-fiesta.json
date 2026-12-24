@@ -1,0 +1,160 @@
+{
+  "carName": "Ford Fiesta",
+  "slug": "ford-fiesta",
+  "generatedAt": "2026-03-24T15:32:26.608Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Fiesta",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "99-123 bhp",
+        "mpg": "37-42 mpg (real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (2017 Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Polo",
+          "Vauxhall Corsa",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "1.0L EcoBoost 'wet belt' issues (check service history for belt changes)",
+          "Infotainment (SYNC) system glitches or freezing",
+          "Rear suspension bushes wear (can cause knocking noises)",
+          "Water ingress in the boot or around the tailgate"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Titanium",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Fiesta is a fantastic choice for a used car in the UK! It's been a best-seller for years, and for good reason. It's super fun to drive, handles brilliantly on UK roads, and is generally very economical to run. It's also practical enough for daily errands and comfortable for longer trips, making it a great all-rounder. Plus, parts are readily available and most mechanics know them inside out.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Ford Fiesta 1.0T EcoBoost Titanium with 30,000-50,000 miles should realistically be bought for around \u00a310,625. Prices can vary by \u00a31,000-\u00a31,500 depending on exact mileage, condition, and optional extras. While Ford discontinued the Fiesta in 2023, this has actually helped its used values hold up quite well as supply is now finite.",
+        "runningCosts": "Running a 1.0L EcoBoost petrol Fiesta is pretty affordable. Fuel costs will be around 17-18 pence per mile, assuming current petrol prices and real-world MPG. Road tax (VED) for a 2021 model is a flat \u00a3190 per year. Insurance is generally on the lower side for a supermini, making it a good option for those looking to keep costs down.",
+        "targetPrice": 10625,
+        "trimReasoning": "The Titanium trim hits the sweet spot for value and features. It adds nice-to-haves like automatic headlights and wipers, cruise control, climate control, and better infotainment compared to the entry-level Zetec. You get a much more comfortable and convenient car without paying the premium for the sportier ST-Line, which often just adds styling tweaks rather than significant comfort or tech upgrades."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Air conditioning",
+            "DAB radio",
+            "Electric front windows",
+            "Alloy wheels"
+          ],
+          "name": "Zetec",
+          "priceNew": 17000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "Automatic headlights and wipers",
+            "Climate control",
+            "Cruise control",
+            "Rear parking sensors",
+            "Keyless start",
+            "Upgraded interior trim"
+          ],
+          "name": "Titanium",
+          "priceNew": 19000,
+          "priceUsed": 10625
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Unique ST-Line body styling kit",
+            "Sports seats",
+            "Flat-bottomed steering wheel",
+            "Larger alloy wheels"
+          ],
+          "name": "ST-Line",
+          "priceNew": 20000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1031.25,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10625,
+            "year": "2026"
+          },
+          {
+            "percentage": 89.4,
+            "value": 9500,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 8500,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.6,
+            "value": 7500,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.2,
+            "value": 6500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Fiesta like this 2021 model means you've let the first owner take the biggest hit on depreciation. Fiestas tend to hold their value reasonably well for a supermini, especially now that they're discontinued, making them a solid long-term purchase. You'll still see some value loss, but it's much slower than buying new.",
+        "totalValueLostPercent": 38.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 10495,
+          "source": "AutoTrader",
+          "title": "2021 Ford Fiesta 1.0 EcoBoost Titanium 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021-ford-fiesta-titanium"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 10750,
+          "source": "Motors.co.uk Dealer",
+          "title": "Ford Fiesta 1.0 EcoBoost Titanium (Nav) 2021",
+          "url": "https://www.motors.co.uk/car-details/2021-ford-fiesta-titanium-nav"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 49000,
+          "price": 9999,
+          "source": "Independent Dealer",
+          "title": "2021 Ford Fiesta 1.0T EcoBoost Titanium 5 Door Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/2021-ford-fiesta-titanium"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

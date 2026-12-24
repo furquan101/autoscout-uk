@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen California",
+  "slug": "volkswagen-california-t6.1",
+  "generationContext": "T6.1 California (2019\u2013present)",
+  "generatedAt": "2026-03-25T16:04:10.632Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen California",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-204 hp",
+        "mpg": "30-38 mpg",
+        "reliabilityScore": "Good (7/10)",
+        "safetyRating": "4 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz Marco Polo",
+          "Ford Transit Custom Camper",
+          "Renault Trafic Camper"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) blockages if mostly used for short trips",
+          "Electrical gremlins (infotainment system, pop-top motor)",
+          "Water ingress around pop-top seals (check for dampness)",
+          "Rust, especially around wheel arches and seams on older models (less common on T6.1 but worth a check)"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "Coast",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen California is a fantastic choice if you're looking for a versatile campervan that's also practical enough for daily driving. It's built on the reliable Transporter platform, so it feels like driving a large car rather than a van. The T6.1 generation brought some nice tech upgrades and improved driver assistance features, making it a comfortable and safe option for adventures or just getting around town. They hold their value incredibly well, which is a huge bonus when it comes to resale.",
+        "priceAnalysis": "Used California prices are notoriously strong, reflecting their high demand and limited supply. For a 2020 Coast model with moderate mileage, you should expect to pay around \u00a350,000. While this might seem high, it's a reflection of its excellent residual values. Don't be afraid to negotiate, but expect dealers to hold firm due to popularity. Always compare prices across AutoTrader and Motors.co.uk to get a feel for the market.",
+        "runningCosts": "Running a diesel California involves a few costs. Fuel will be around \u00a30.20 per mile based on current diesel prices (~\u00a31.55/litre) and an average of 35 mpg. Road tax (VED) for a 2020 diesel model will likely be around \u00a3260 per year. Insurance can vary quite a bit for campervans, but budget for \u00a3500-\u00a3900 annually, depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 50000,
+        "trimReasoning": "The 'Coast' trim is often the sweet spot for the California. It gives you the essential camper features like the pop-top roof, a compact kitchen (sink, two-burner hob, fridge), and sleeping for four, without the higher price tag of the 'Ocean' trim. While the 'Ocean' adds an electric pop-top and some extra luxuries, the 'Coast' offers the best balance of functionality and value for money, especially on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual pop-top roof",
+            "Sleeping for 4 (2 in pop-top, 2 on fold-flat bench)",
+            "Flexible seating for 5-7 people",
+            "No integrated kitchen (cooler box optional)"
+          ],
+          "name": "Beach",
+          "priceNew": 50000,
+          "priceUsed": 42000
+        },
+        {
+          "features": [
+            "Manual pop-top roof",
+            "Sleeping for 4",
+            "Integrated kitchen (sink, two-burner hob, 42L fridge)",
+            "Wardrobe and storage cupboards",
+            "Auxiliary heater"
+          ],
+          "name": "Coast",
+          "priceNew": 60000,
+          "priceUsed": 50000
+        },
+        {
+          "features": [
+            "Electric pop-top roof",
+            "Sleeping for 4",
+            "Integrated kitchen (sink, two-burner hob, 42L fridge)",
+            "Climatronic 3-zone air conditioning",
+            "LED headlights",
+            "More advanced infotainment system"
+          ],
+          "name": "Ocean",
+          "priceNew": 70000,
+          "priceUsed": 58000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 50000,
+            "year": "2026"
+          },
+          {
+            "percentage": 6,
+            "value": 47000,
+            "year": "2027"
+          },
+          {
+            "percentage": 6.4,
+            "value": 44000,
+            "year": "2028"
+          },
+          {
+            "percentage": 5.7,
+            "value": 41500,
+            "year": "2029"
+          },
+          {
+            "percentage": 6,
+            "value": 39000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Volkswagen California holds its value exceptionally well, far better than most cars. This depreciation curve shows that while it will lose some value, the percentage loss each year is relatively low. Buying a 2020 model now means you're past the steepest part of its depreciation curve, making it a smart investment if you plan to keep it for a few years. You'll likely see an annual loss of around \u00a32,500-\u00a33,000, which is quite good for a vehicle of this price.",
+        "totalValueLostPercent": 22
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 51995,
+          "source": "AutoTrader",
+          "title": "2020 Volkswagen California 2.0 TDI Coast DSG",
+          "url": "https://www.autotrader.co.uk/car-details/2020xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 50500,
+          "source": "Motors.co.uk",
+          "title": "2020 VW California 2.0 TDI 150 Coast",
+          "url": "https://www.motors.co.uk/car-details/2020xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Edinburgh",
+          "mileage": 48000,
+          "price": 49000,
+          "source": "Independent Dealer",
+          "title": "2020 Volkswagen California Coast 150PS Diesel",
+          "url": "https://www.independentdealer.co.uk/car-details/2020xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

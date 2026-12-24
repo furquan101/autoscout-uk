@@ -1,0 +1,162 @@
+{
+  "carName": "Xpeng G6",
+  "slug": "xpeng-g6-gen1",
+  "generationContext": "1st Generation (2024\u2013present)",
+  "generatedAt": "2026-03-25T19:45:56.218Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Xpeng G6",
+      "year": 2025,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "286-480 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Limited UK data, but early European market feedback is generally positive. Manufacturer warranty is a good indicator.",
+        "safetyRating": "No Euro NCAP rating yet"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BYD Seal",
+          "Tesla Model Y",
+          "Hyundai IONIQ 5"
+        ],
+        "bestValueYear": "2025",
+        "commonIssues": [
+          "\u26a0\ufe0f Limited UK data means fewer MOT tests and less long-term reliability history compared to established brands.",
+          "Potential for software glitches, common with new EV models and complex infotainment systems.",
+          "Aftersales network is still developing in the UK, which could impact servicing and parts availability.",
+          "No Euro NCAP safety rating available yet for this model."
+        ],
+        "idealMileage": "10,000\u201315,000 miles",
+        "idealTrim": "Long Range",
+        "maxOwners": 1,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Xpeng only arrived in the UK in late 2024, so we have fewer MOT tests and less resale history than established brands. The Xpeng G6 is a really interesting choice if you're looking for a cutting-edge electric SUV. It boasts an advanced 800V architecture, which means incredibly fast DC charging (up to 215kW) \u2013 great for long trips. Xpeng is a major player globally, which bodes well for future parts supply and service network growth. While UK data is scarce, Xpeng's presence in other European markets like Norway has seen broadly positive owner feedback. The liquid-cooled 66kWh battery is a good size, offering a decent WLTP range of 304 miles, and active thermal management helps maintain battery health, with expected degradation around 1.8% per year.",
+        "priceAnalysis": "The Xpeng G6 is very new to the UK market, having only launched in late 2024. This means that a 2025 model, which would be around a year old in February 2026, will have experienced significant initial depreciation. Based on the current softening used EV market and the newness of the brand, we're anchoring the price for a 2025 Long Range model at around \u00a325,000. However, due to the limited data, you should expect a wider price range, so factor in a \u00b120% uncertainty band, meaning prices could realistically be between \u00a320,000 and \u00a330,000. This rapid initial drop makes it an attractive proposition for a buyer looking for a nearly-new, high-tech EV at a much lower price than new.",
+        "runningCosts": "Running an Xpeng G6, like most EVs, can be very cost-effective, especially if you charge at home. With a real-world efficiency of around 3.6 mi/kWh, charging at a standard home rate (24.5p/kWh) would cost about 6.8p/mile, or roughly \u00a3682 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.5p/mile, or just \u00a3251 per year for 10,000 miles \u2013 a saving of \u00a3431 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 for the first year and \u00a3195 annually thereafter. Insurance costs can be higher for newer EVs due to repair complexity and parts availability, so get several quotes.",
+        "targetPrice": 25000,
+        "trimReasoning": "The 'Long Range' trim offers the best balance of range, performance, and value. It typically comes with the larger 66kWh battery, providing a very usable real-world range for most journeys without the added cost of the 'Performance' model's extra power, which many drivers won't fully utilise. It's likely to be well-equipped with standard features, making it a comfortable and technologically advanced daily driver without pushing the budget too high. Given the rapid initial depreciation of new brands, this trim offers excellent bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "66kWh battery",
+            "RWD",
+            "Standard infotainment",
+            "Basic driver assistance"
+          ],
+          "name": "Standard Range",
+          "priceNew": 45000,
+          "priceUsed": 22000
+        },
+        {
+          "features": [
+            "66kWh battery",
+            "RWD",
+            "Enhanced infotainment",
+            "Advanced driver assistance (ADAS)",
+            "Panoramic sunroof"
+          ],
+          "name": "Long Range",
+          "priceNew": 48000,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "66kWh battery",
+            "AWD",
+            "Premium audio system",
+            "Full ADAS suite",
+            "Sport seats",
+            "Performance brakes"
+          ],
+          "name": "Performance",
+          "priceNew": 52000,
+          "priceUsed": 28000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2463.25,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 25000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 21250,
+            "year": "2027"
+          },
+          {
+            "percentage": 74.8,
+            "value": 18700,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.32,
+            "value": 16830,
+            "year": "2029"
+          },
+          {
+            "percentage": 60.59,
+            "value": 15147,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2025 Xpeng G6 in 2026 means you're benefiting from the steepest part of its depreciation curve. As a very new brand to the UK, the initial drop from new will be significant. By purchasing it after its first year, you let the first owner absorb that major loss, getting a nearly-new car at a much more attractive price. While depreciation will continue, the rate should slow down after this initial period, making it a more stable investment for the next few years.",
+        "totalValueLostPercent": 39.41
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 12000,
+          "price": 24500,
+          "source": "AutoTrader",
+          "title": "2025 Xpeng G6 Long Range RWD 66kWh",
+          "url": "https://www.autotrader.co.uk/car-details/2025-xpeng-g6-long-range"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 9500,
+          "price": 25995,
+          "source": "Motors.co.uk",
+          "title": "Xpeng G6 66kWh Long Range 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2025-xpeng-g6-long-range"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 14000,
+          "price": 23800,
+          "source": "Independent Dealer",
+          "title": "2025 Xpeng G6 Long Range Electric SUV",
+          "url": "https://www.independentdealer.co.uk/car-details/2025-xpeng-g6-long-range"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

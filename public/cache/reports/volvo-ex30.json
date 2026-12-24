@@ -1,0 +1,164 @@
+{
+  "carName": "Volvo EX30",
+  "slug": "volvo-ex30",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:59:31.987Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo EX30",
+      "year": 2024,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "272 hp (Single Motor Extended Range)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good (Volvo generally reliable, new model so long-term data pending)",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG4 EV",
+          "Cupra Born",
+          "Hyundai Kona Electric"
+        ],
+        "bestValueYear": "2024",
+        "commonIssues": [
+          "As a very new model, widespread common faults aren't yet established. Early models of any new car can sometimes have software glitches, so ensure all updates are applied.",
+          "Check for any unusual noises from the suspension or brakes during a test drive.",
+          "Inspect the charging port for damage and ensure the charging cable locks securely.",
+          "Verify all infotainment features work correctly, as new systems can sometimes be buggy.",
+          "Always check the battery health report if available, though for a 1-2 year old EV, significant degradation is unlikely (expected ~1.8%/year)."
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Plus",
+        "maxOwners": 1,
+        "modelReasoning": "The Volvo EX30 is a fantastic choice if you're looking for a compact, stylish, and safe electric SUV. It's brand new to the market, offering cutting-edge design, a premium feel, and Volvo's renowned safety features in a smaller, more urban-friendly package. It boasts a decent range and fast charging capabilities, making it practical for both daily commutes and longer trips. Being a Volvo, you can expect solid build quality and a comfortable, minimalist interior. It's a fresh face in the EV market, so you'll be getting a very modern car.",
+        "priceAnalysis": "The EX30 is a very new model, only launched in late 2023/early 2024. This means that by February 2026, a 2024 model will be around 1.5 to 2 years old. While the average used EV price for a 3-4 year old car is around \u00a324,900, the EX30 is a premium, highly desirable, and much newer vehicle. Therefore, a 2024 EX30 Plus will command a higher price, likely in the \u00a328,000-\u00a332,000 range, reflecting its age and market position. We've set a target price of \u00a329,000 for a well-specified 'Plus' trim.",
+        "runningCosts": "Running an EX30 is generally very cost-effective, especially if you can charge at home. Based on a real-world efficiency of ~3.4 mi/kWh and 10,000 miles per year: If you charge at a standard home rate (Ofgem cap 24.5p/kWh), it'll cost you around 7.2p/mile, or about \u00a3719 per year. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 2.6p/mile, or roughly \u00a3264 per year \u2013 saving you around \u00a3455 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs can be a bit higher for newer EVs, so always get a few quotes.",
+        "targetPrice": 29000,
+        "trimReasoning": "The 'Plus' trim is our top recommendation for the EX30. While the 'Core' is a great entry point, the 'Plus' adds some really desirable features like a Harman Kardon sound system, a panoramic roof, and a more advanced driver assistance package, which significantly enhance the driving experience and resale value. The 'Ultra' trim is fantastic but often pushes the price up quite a bit for features that aren't essential for everyone. The 'Plus' hits that sweet spot, giving you a lot of bang for your buck without overspending."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Rear parking sensors",
+            "Fixed panoramic roof",
+            "9-inch infotainment screen",
+            "Keyless entry and start",
+            "Heated front seats and steering wheel"
+          ],
+          "name": "Core Single Motor Extended Range",
+          "priceNew": 33795,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "All Core features plus:",
+            "Harman Kardon premium sound system",
+            "Pilot Assist (adaptive cruise control with steering assist)",
+            "Power-operated tailgate",
+            "Dual-zone climate control",
+            "Wireless phone charging"
+          ],
+          "name": "Plus Single Motor Extended Range",
+          "priceNew": 38295,
+          "priceUsed": 29000
+        },
+        {
+          "features": [
+            "All Plus features plus:",
+            "360-degree camera",
+            "Park Pilot Assist (automatic parking)",
+            "20-inch alloy wheels",
+            "Electric front seats",
+            "Heat pump (improves winter efficiency)"
+          ],
+          "name": "Ultra Single Motor Extended Range",
+          "priceNew": 42045,
+          "priceUsed": 32500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2339.5,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 29000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 25520,
+            "year": "2027"
+          },
+          {
+            "percentage": 21,
+            "value": 22968,
+            "year": "2028"
+          },
+          {
+            "percentage": 27,
+            "value": 21120,
+            "year": "2029"
+          },
+          {
+            "percentage": 32,
+            "value": 19642,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a new EV like the EX30, the steepest depreciation occurs in the first couple of years. Buying a 2024 model in 2026 means you've let someone else take the initial hit. The car will continue to depreciate, but at a slower rate. The sweet spot for selling might be around 2028-2029, before the car hits its 5-year mark and newer battery technologies potentially emerge, though it will still hold a decent percentage of its value.",
+        "totalValueLostPercent": 32.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 8500,
+          "price": 28750,
+          "source": "AutoTrader",
+          "title": "2024 Volvo EX30 Plus Single Motor Extended Range",
+          "url": "https://www.autotrader.co.uk/car-details/2024/volvo/ex30/plus/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 11200,
+          "price": 27995,
+          "source": "Motors.co.uk",
+          "title": "2024 Volvo EX30 Plus Single Motor Extended Range",
+          "url": "https://www.motors.co.uk/car-details/2024/volvo/ex30/plus/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 6800,
+          "price": 29500,
+          "source": "Independent Dealer",
+          "title": "2024 Volvo EX30 Ultra Single Motor Extended Range",
+          "url": "https://www.independentdealer.co.uk/car-details/2024/volvo/ex30/ultra/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "carName": "Mercedes GLE Coupe",
+  "slug": "mercedes-gle-coupe",
+  "generatedAt": "2026-03-24T18:09:14.728Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes GLE Coupe",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "272 hp",
+        "mpg": "35-40 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X6",
+          "Audi Q8",
+          "Porsche Cayenne Coupe"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Air suspension problems (listen for compressor noise, check for uneven stance)",
+          "Infotainment glitches (check MBUX system responsiveness)",
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys",
+          "Electrical gremlins (check all electronic features work as expected)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "AMG Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Mercedes GLE Coupe is a fantastic choice if you're looking for a luxury SUV with a sporty, distinctive look. It blends the practicality of an SUV with the sleek lines of a coupe, offering a high-quality interior, comfortable ride, and powerful engine options. It's a premium badge that holds its value reasonably well for its class, especially after the initial depreciation hit.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mercedes GLE 350d AMG Line with typical mileage (30-50k) should realistically cost around \u00a334,995. Prices can vary by a few thousand depending on exact mileage, condition, and specific optional extras, but this is a solid target.",
+        "runningCosts": "Fuel: For the 350d diesel, expect around 18-20p per mile for fuel, based on current diesel prices and 35-40 mpg. VED (Road Tax): For a 2021 model, you'll pay \u00a3580 for 2026 (due to the premium car tax for vehicles over \u00a340k new), then it drops to the standard \u00a3190 annually from 2027. Insurance: Expect \u00a3800-\u00a31500+ per year, depending on your age, location, and driving history. Servicing: Mercedes main dealer servicing can be quite expensive, so many owners opt for reputable independent specialists to save money.",
+        "targetPrice": 34995,
+        "trimReasoning": "The AMG Line trim is definitely the one to go for. It gives you all the sporty looks and upgraded interior touches that make the GLE Coupe so desirable, like the aggressive body kit and larger alloy wheels, without pushing the price up too much for the more powerful (and thirstier) AMG engines. It's a great balance of style, features, and running costs."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "AMG body styling",
+            "20-inch alloy wheels",
+            "LED headlights",
+            "MBUX infotainment system",
+            "Heated front seats",
+            "Reversing camera"
+          ],
+          "name": "GLE 300d 4MATIC AMG Line",
+          "priceNew": 60000,
+          "priceUsed": 29000
+        },
+        {
+          "features": [
+            "All AMG Line features plus:",
+            "21-inch alloy wheels",
+            "Multibeam LED headlights",
+            "Burmester surround sound system",
+            "Panoramic sunroof",
+            "Augmented reality navigation",
+            "360-degree camera"
+          ],
+          "name": "GLE 350d 4MATIC AMG Line Premium",
+          "priceNew": 68000,
+          "priceUsed": 33000
+        },
+        {
+          "features": [
+            "All Premium features plus:",
+            "Larger alloy wheels (often 22-inch)",
+            "Nappa leather upholstery",
+            "Ventilated front seats",
+            "Head-up display",
+            "Driving Assistance Package"
+          ],
+          "name": "GLE 400d 4MATIC AMG Line Premium Plus",
+          "priceNew": 75000,
+          "priceUsed": 37000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2600,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 34995,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 31495,
+            "year": "2027"
+          },
+          {
+            "percentage": 81.9,
+            "value": 28660,
+            "year": "2028"
+          },
+          {
+            "percentage": 75.3,
+            "value": 26367,
+            "year": "2029"
+          },
+          {
+            "percentage": 70.1,
+            "value": 24521,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 GLE Coupe in 2026 means you're past the steepest part of its depreciation curve. The biggest drops in value happen in the first few years, so you'll lose less money over your ownership period compared to buying new. It's a good sweet spot for value retention.",
+        "totalValueLostPercent": 30
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 34750,
+          "source": "AutoTrader",
+          "title": "2021 Mercedes-Benz GLE 350d 4MATIC AMG Line Premium 5dr 9G-Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 32995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Mercedes-Benz GLE 350d 4MATIC AMG Line 5dr Diesel Auto",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 30000,
+          "price": 39000,
+          "source": "Independent Dealer",
+          "title": "2021 Mercedes-Benz GLE 400d 4MATIC AMG Line Premium Plus 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Kia Sportage",
+  "slug": "kia-sportage-ja",
+  "generationContext": "First Generation (1994\u20132004)",
+  "generatedAt": "2026-03-25T12:25:59.227Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Sportage",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "128 hp",
+        "mpg": "20-25 mpg",
+        "reliabilityScore": "Fair (for its age)",
+        "safetyRating": "Not rated by Euro NCAP (too old for modern standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Suzuki Grand Vitara (1998-2005)",
+          "Honda CR-V (1997-2001)",
+          "Toyota RAV4 (2000-2005)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Rust on chassis and bodywork (especially sills and wheel arches)",
+          "Electrical gremlins (windows, central locking)",
+          "Exhaust system corrosion",
+          "Suspension bush wear",
+          "Head gasket issues (less common but possible)"
+        ],
+        "idealMileage": "80,000\n120,000 miles",
+        "idealTrim": "XS",
+        "maxOwners": 4,
+        "modelReasoning": "Alright, so you're looking at a classic! The first-generation Kia Sportage (1994-2004) is a proper old-school 4x4, built when SUVs were more about utility than luxury. It's a rugged, no-frills machine that's surprisingly capable off-road thanks to its ladder chassis and proper low-range gearbox. It's a great choice if you need something cheap, cheerful, and tough for light off-roading, towing, or just getting around in bad weather without breaking the bank. Just a heads-up, the price anchor provided in my training data (\u00a315,450) is for a much newer, 2021 Sportage. For a first-generation model like the 2003 one we're discussing, prices are *significantly* lower, reflecting its age and classic status.",
+        "priceAnalysis": "Given its age, a 2003 Kia Sportage is firmly in the 'budget classic' category. You're looking at prices typically between \u00a31,800 and \u00a33,500 for a decent example in 2026. The exact price will depend heavily on condition, mileage, and service history. Don't expect pristine, but aim for one that's been looked after. Anything under \u00a31,500 might be a project, and anything over \u00a34,000 would need to be an exceptionally low-mileage, immaculate example, which is rare for these.",
+        "runningCosts": "Running a 1st Gen Sportage means embracing its old-school charm, including its thirst for petrol. Expect real-world MPG around 20-25 mpg. At current UK petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon), that's roughly 27-34 pence per mile. Road tax (VED) for a 2003 2.0L petrol will be in the higher band, likely around \u00a3325-\u00a3360 per year. Insurance will vary wildly based on your age, location, and no-claims bonus, but it's generally in a lower group due to its age and lower value. Maintenance costs can be low if you're handy, as parts are relatively simple, but finding specific parts might take a little longer now.",
+        "targetPrice": 2500,
+        "trimReasoning": "The XS trim is a good shout because it usually came with a few more comforts than the basic GS, like alloy wheels, air conditioning, and electric windows, without adding too much complexity or cost. These small upgrades make it a bit more liveable for daily use, and they don't significantly impact the used price compared to the base model."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric windows",
+            "Central locking",
+            "Power steering"
+          ],
+          "name": "GS",
+          "priceNew": 14000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Air conditioning",
+            "Electric windows",
+            "Central locking",
+            "Roof rails"
+          ],
+          "name": "XS",
+          "priceNew": 15500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Leather seats",
+            "CD player",
+            "Heated mirrors",
+            "Alloy wheels",
+            "Air conditioning"
+          ],
+          "name": "Executive",
+          "priceNew": 16500,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 2350,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 2200,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 2050,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 1900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car this old, you're already buying it at or very near its depreciation floor. The value won't drop much further in absolute terms, so you're unlikely to lose a significant amount of money if you keep it for a few years. The sweet spot for buying is now, as long as you find a well-maintained example.",
+        "totalValueLostPercent": 24
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 95000,
+          "price": 2750,
+          "source": "Independent Dealer",
+          "title": "2003 Kia Sportage 2.0 XS 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 110000,
+          "price": 1995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Kia Sportage 2.0 GS 5dr",
+          "url": "https://www.motors.co.uk/car-details/search-url-example-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 88000,
+          "price": 3200,
+          "source": "AutoTrader",
+          "title": "2004 Kia Sportage 2.0 Executive 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/search-url-example-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

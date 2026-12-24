@@ -1,0 +1,163 @@
+{
+  "carName": "BMW M4",
+  "slug": "bmw-m4-g82",
+  "generationContext": "G82 (2021\u2013present)",
+  "generatedAt": "2026-03-25T19:33:00.688Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M4",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "503 hp",
+        "mpg": "27.7 mpg",
+        "reliabilityScore": "Good for a high-performance vehicle, but expect higher running costs.",
+        "safetyRating": "5 stars (Euro NCAP for 4 Series)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi RS5",
+          "Mercedes-AMG C63",
+          "Porsche 911 (991.2 generation)"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Noisy carbon ceramic brakes (if fitted) at low speeds",
+          "Occasional iDrive software glitches",
+          "Rapid tyre wear, especially on the rear axle",
+          "Higher wear on suspension components if driven hard"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Competition",
+        "maxOwners": 3,
+        "modelReasoning": "The BMW M4 (G82 generation) is a fantastic choice if you're looking for serious performance combined with everyday usability. It's incredibly powerful, handles brilliantly, and the interior is packed with modern tech. While it's a performance car, it's still a BMW, so build quality is generally high, and it holds its value well for its class. The 2021 model is the sweet spot as it's the first year of the G82, meaning you get the latest generation's improvements at a more accessible used price point compared to newer years, having already taken the biggest depreciation hit.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 BMW M4 Competition with around 30,000-50,000 miles should be targeted in the \u00a346,000-\u00a348,000 range. Prices can vary based on specific options (like carbon ceramic brakes or individual paint) and condition, but this is a realistic price for a good example.",
+        "runningCosts": "Running an M4 isn't cheap, but it's part of the performance car experience. Fuel costs will be significant; at around \u00a31.50/litre for super unleaded and 27.7 mpg, you're looking at roughly \u00a30.25 per mile. Road tax (VED) for a 2021 model will be \u00a3580 per year (standard rate plus premium car supplement). Insurance is also high, typically ranging from \u00a31,500 to \u00a33,000+ annually depending on your age, location, and driving history. Servicing and performance tyres will also be more expensive than a regular car.",
+        "targetPrice": 47000,
+        "trimReasoning": "The 'Competition' trim is definitely the one to go for. It's the most common and desirable variant of the G82 M4, offering a significant bump in horsepower (503 hp vs 473 hp in the base M4) and coming standard with the excellent 8-speed M Steptronic automatic gearbox. While the base M4 initially offered a manual, the Competition's automatic is incredibly quick and well-suited to the car's character. It also includes specific tuning and an M Sport exhaust, making it feel more special and ensuring better resale value down the line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "480 hp TwinPower Turbo inline-six engine",
+            "Rear-wheel drive",
+            "6-speed manual gearbox (initially, later auto only)",
+            "Adaptive M suspension",
+            "M Sport differential",
+            "M Sport seats",
+            "iDrive 7 infotainment system"
+          ],
+          "name": "M4 Coupe",
+          "priceNew": 76000,
+          "priceUsed": 43000
+        },
+        {
+          "features": [
+            "503 hp TwinPower Turbo inline-six engine",
+            "Rear-wheel drive",
+            "8-speed M Steptronic automatic gearbox",
+            "Specific Competition tuning",
+            "M Sport exhaust system",
+            "Larger alloy wheels"
+          ],
+          "name": "M4 Competition Coupe",
+          "priceNew": 79000,
+          "priceUsed": 47000
+        },
+        {
+          "features": [
+            "503 hp TwinPower Turbo inline-six engine",
+            "M xDrive all-wheel drive system (switchable to RWD)",
+            "8-speed M Steptronic automatic gearbox",
+            "Enhanced traction and all-weather performance",
+            "All M4 Competition features"
+          ],
+          "name": "M4 Competition xDrive Coupe",
+          "priceNew": 82000,
+          "priceUsed": 50000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3170,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 46879,
+            "year": "2026"
+          },
+          {
+            "percentage": 9,
+            "value": 42660,
+            "year": "2027"
+          },
+          {
+            "percentage": 17,
+            "value": 38990,
+            "year": "2028"
+          },
+          {
+            "percentage": 23,
+            "value": 36000,
+            "year": "2029"
+          },
+          {
+            "percentage": 29,
+            "value": 33290,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 M4 in 2026 means you're picking it up after the steepest part of its depreciation curve. Performance cars like the M4 tend to hold a stronger residual value than average cars, but the initial drop from new is always the largest. By buying a 3-4 year old model, you're letting the first owner absorb that significant loss, making it a much smarter financial move for you.",
+        "totalValueLostPercent": 29
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 45995,
+          "source": "AutoTrader",
+          "title": "2021 BMW M4 Competition 3.0 BiTurbo 510 Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 47850,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW M4 3.0 Competition M Steptronic (s/s) 2dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 44999,
+          "source": "Independent Dealer",
+          "title": "2021 BMW M4 Competition Coupe Auto Petrol",
+          "url": "https://www.cardealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

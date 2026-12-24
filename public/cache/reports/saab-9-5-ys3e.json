@@ -1,0 +1,163 @@
+{
+  "carName": "Saab 9-5",
+  "slug": "saab-9-5-ys3e",
+  "generationContext": "1st Generation (2005\u20132010)",
+  "generatedAt": "2026-03-25T17:55:39.650Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Saab 9-5",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150-260 hp (depending on engine variant)",
+        "mpg": "25-35 mpg",
+        "reliabilityScore": "Good for its age, but maintenance is key",
+        "safetyRating": "5-star Euro NCAP (2003 rating for this generation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volvo S60/V70 (2005-2009)",
+          "BMW 5 Series (E60/E61, 2003-2010)",
+          "Audi A6 (C6, 2004-2011)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "SID (Saab Information Display) pixel failure",
+          "Ignition cassette (DI cassette) failure",
+          "PCV (Positive Crankcase Ventilation) system blockages",
+          "Turbocharger issues (especially on higher mileage or poorly maintained examples)",
+          "Suspension bushes wearing out",
+          "Rust around wheel arches and sills on older examples"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Aero",
+        "maxOwners": 4,
+        "modelReasoning": "The Saab 9-5, especially from the 2005-2010 generation, offers a unique blend of comfort, safety, and quirky Swedish charm that you won't find in many other cars. It's a solid choice if you're looking for a distinctive executive car that's now incredibly affordable. They're well-built, often very comfortable for long journeys, and have a strong safety record. While the brand is no longer around, parts are generally still available, and there's a passionate owner community.",
+        "priceAnalysis": "Prices for the 1st generation Saab 9-5 have bottomed out. You're looking at very low entry costs, making them fantastic value for money if you find a well-maintained example. The price difference between a good and a poor example can be significant, so focus on condition and service history rather than just the lowest price.",
+        "runningCosts": "For a 2008 2.3T petrol, you're looking at fuel costs of around 18-22 pence per mile, assuming current petrol prices and 28 MPG. Road tax (VED) will be in the higher bands, likely around \u00a3360-\u00a3415 per year depending on the exact CO2 emissions. Insurance will vary greatly by driver, but generally, it's reasonable for an older, less 'desirable' car to thieves. Maintenance can be a bit higher than average if you're not doing some work yourself, especially if you encounter common Saab-specific issues.",
+        "targetPrice": 3500,
+        "trimReasoning": "The Aero trim is the one to go for if you can find a good one. It comes with the most powerful engines (often the 2.3T with 250-260hp), sportier suspension, and a much higher level of standard equipment, including leather seats, premium audio, and more distinctive styling. For the minimal price difference on the used market compared to lower trims, the Aero offers the best driving experience and features, making it the best value for money in the long run. Just be aware that the sportier suspension might mean a slightly firmer ride and potentially more wear on components if driven hard."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "CD player",
+            "16-inch alloy wheels",
+            "Electric windows"
+          ],
+          "name": "Linear",
+          "priceNew": 22000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Part-leather upholstery",
+            "Automatic climate control",
+            "Upgraded audio system",
+            "17-inch alloy wheels",
+            "Cruise control"
+          ],
+          "name": "Vector",
+          "priceNew": 26000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Full leather sports seats",
+            "Premium audio system (Harman Kardon)",
+            "Sport suspension",
+            "17 or 18-inch alloy wheels",
+            "Xenon headlights",
+            "More powerful engine options (e.g., 2.3T 260hp)"
+          ],
+          "name": "Aero",
+          "priceNew": 30000,
+          "priceUsed": 4500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 97,
+            "value": 3400,
+            "year": "2027"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2028"
+          },
+          {
+            "percentage": 91,
+            "value": 3200,
+            "year": "2029"
+          },
+          {
+            "percentage": 88,
+            "value": 3100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the depreciation 'sweet spot' has long passed. You're buying at the bottom of the depreciation curve. The value will likely remain relatively stable, with any further loss being minimal, assuming the car is well-maintained. Exceptional, low-mileage examples might even see a slight appreciation over time as they become more classic.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 3250,
+          "source": "AutoTrader",
+          "title": "2008 Saab 9-5 2.3T Vector Sport Auto, Full Service History",
+          "url": "https://www.autotrader.co.uk/car-details/2008/saab/9-5/vector-sport-auto"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 4800,
+          "source": "Motors.co.uk",
+          "title": "2009 Saab 9-5 2.3T Aero Manual, Low Miles, Pristine Condition",
+          "url": "https://www.motors.co.uk/car-details/2009/saab/9-5/aero-manual"
+        },
+        {
+          "condition": "Fair",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 2500,
+          "source": "Independent Dealer",
+          "title": "2007 Saab 9-5 2.0T Linear, MOT till next year",
+          "url": "https://www.independentdealer.co.uk/car-details/2007/saab/9-5/linear"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

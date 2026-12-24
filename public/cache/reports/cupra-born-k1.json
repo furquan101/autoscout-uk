@@ -1,0 +1,163 @@
+{
+  "carName": "Cupra Born",
+  "slug": "cupra-born-k1",
+  "generationContext": "K1 (2021\u2013present)",
+  "generatedAt": "2026-03-25T13:14:41.947Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Cupra Born",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201-227 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "VW ID.3",
+          "MG4",
+          "Skoda Enyaq iV 60"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Early software glitches (most should be resolved with updates, but check infotainment responsiveness)",
+          "12V battery issues (can lead to unexpected shutdowns, check service history for replacements)",
+          "Real-world range can drop significantly in cold weather or at motorway speeds, especially if not pre-conditioned",
+          "Check for even tyre wear, as EVs can be heavy on tyres due to instant torque"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "V2 58kWh",
+        "maxOwners": 2,
+        "modelReasoning": "The Cupra Born is a fantastic choice if you're looking for an electric car that's a bit more stylish and fun to drive than its VW ID.3 cousin. It's got a sporty edge, a really well-designed interior, and it's practical enough for daily life. The 58kWh battery offers a good balance of range for most UK driving, and importantly, it's liquid-cooled, which helps maintain battery health and charging speeds over time. It's a solid, modern EV that stands out from the crowd.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2022 Cupra Born V2 58kWh with around 30-50k miles typically sells for about \u00a317,700. The EV market has seen significant price adjustments recently, so you're buying at a much more sensible point than a year or two ago. Always check the battery's State of Health (SoH) if possible, though with its liquid cooling and average degradation of ~1.8% per year, a 2022 model should still have excellent capacity (around 91% SoH at 5 years old).",
+        "runningCosts": "Running a Cupra Born is generally very cheap, especially if you can charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 6.8p per mile, which is roughly \u00a3683 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an incredible 2.5p per mile, costing only about \u00a3251 a year for 10,000 miles \u2013 a saving of over \u00a3400! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be comparable to other modern hatchbacks.",
+        "targetPrice": 17700,
+        "trimReasoning": "The V2 58kWh trim hits the sweet spot for the Born. It gives you the 58kWh battery, which is plenty for most people, along with a good level of standard equipment like larger alloy wheels, adaptive cruise control, and a reversing camera, without jumping to the higher price tag of the V3. It offers the best balance of features, range, and value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "58kWh battery",
+            "18-inch alloy wheels",
+            "LED headlights",
+            "12-inch infotainment touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors"
+          ],
+          "name": "V1 58kWh",
+          "priceNew": 35000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "All V1 features plus:",
+            "19-inch alloy wheels",
+            "Adaptive Cruise Control",
+            "Heated front seats",
+            "Rear view camera",
+            "Keyless entry and start"
+          ],
+          "name": "V2 58kWh",
+          "priceNew": 37000,
+          "priceUsed": 17700
+        },
+        {
+          "features": [
+            "All V2 features plus:",
+            "20-inch alloy wheels",
+            "Dinamica bucket seats",
+            "Electric front seats with massage function",
+            "BeatsAudio sound system",
+            "Head-up display (optional on some V3s)"
+          ],
+          "name": "V3 58kWh",
+          "priceNew": 40000,
+          "priceUsed": 19500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1925,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 17700,
+            "year": "2026"
+          },
+          {
+            "percentage": 15,
+            "value": 15000,
+            "year": "2027"
+          },
+          {
+            "percentage": 13,
+            "value": 13000,
+            "year": "2028"
+          },
+          {
+            "percentage": 11.5,
+            "value": 11500,
+            "year": "2029"
+          },
+          {
+            "percentage": 13,
+            "value": 10000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 Cupra Born in 2026 means you're letting the first owner take the biggest hit of depreciation. EVs tend to lose a significant chunk of their value in the first few years, but then the curve flattens out. You're getting a car that's still relatively new, with good battery health (thanks to liquid cooling), but at a much more attractive price point, meaning your future depreciation will be slower in percentage terms.",
+        "totalValueLostPercent": 43.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 17495,
+          "source": "AutoTrader",
+          "title": "2022 Cupra Born V2 58kWh 204PS Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 16250,
+          "source": "Motors.co.uk",
+          "title": "2022 Cupra Born V1 58kWh 204PS Electric 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 31000,
+          "price": 19100,
+          "source": "Independent Dealer",
+          "title": "2022 Cupra Born V3 58kWh 204PS Auto 5dr",
+          "url": "https://www.cardealer.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

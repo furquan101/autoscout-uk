@@ -1,0 +1,158 @@
+{
+  "carName": "Volkswagen Touran",
+  "slug": "volkswagen-touran",
+  "generatedAt": "2026-03-24T17:41:45.782Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Touran",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford S-Max",
+          "Skoda Kodiaq",
+          "SEAT Alhambra"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Water pump failures (can be costly)",
+          "DSG gearbox issues (less common on newer petrols, but worth checking for smooth shifts)",
+          "Electrical gremlins (infotainment system glitches, sensor faults)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "SE Family",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Touran is a fantastic choice if you need a practical, reliable, and comfortable 7-seater without going for a big SUV. It's got that solid VW build quality, a versatile interior with plenty of space for the whole family and their gear, and it's surprisingly easy to drive for its size. Perfect for family duties, school runs, and longer trips, offering a great balance of practicality and refinement.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volkswagen Touran 1.5 TSI SE with around 30-50k miles is typically selling for around \u00a318,799. This is a fair price for a well-regarded family MPV that holds its value reasonably well. Prices can vary by about \u00a31,500-\u00a32,000 depending on exact mileage, condition, and specific optional extras.",
+        "runningCosts": "Expect running costs to be reasonable for a family car. For the 1.5 TSI petrol engine, fuel will be around 16 pence per mile. Road tax is \u00a3180 annually for a 2021 petrol car. Insurance typically ranges from \u00a3500-\u00a3800 a year, depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 18799,
+        "trimReasoning": "The SE Family trim is often the sweet spot for the Touran. It builds on the already well-equipped SE with useful additions like a panoramic sunroof, rear privacy glass, and sometimes a few extra tech bits, making it feel a bit more premium and family-friendly without a massive jump in price or running costs. It offers excellent value for families looking for those extra comforts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth connectivity",
+            "Manual air conditioning",
+            "16-inch alloy wheels"
+          ],
+          "name": "S",
+          "priceNew": 26000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "Adaptive Cruise Control",
+            "Front and rear parking sensors",
+            "Automatic lights and wipers",
+            "Composition Media infotainment with Apple CarPlay/Android Auto",
+            "Panoramic sunroof",
+            "Rear privacy glass"
+          ],
+          "name": "SE Family",
+          "priceNew": 29000,
+          "priceUsed": 18799
+        },
+        {
+          "features": [
+            "Larger 17-inch alloy wheels",
+            "Discover Navigation system",
+            "Heated front seats",
+            "Keyless entry and start",
+            "Sportier styling (R-Line adds specific body kit)"
+          ],
+          "name": "SEL",
+          "priceNew": 32000,
+          "priceUsed": 20500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1449.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18799,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.5,
+            "value": 17000,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.4,
+            "value": 15500,
+            "year": "2028"
+          },
+          {
+            "percentage": 75.5,
+            "value": 14200,
+            "year": "2029"
+          },
+          {
+            "percentage": 69.2,
+            "value": 13000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Touran at 3-4 years old means you've let the first owner take the biggest hit of depreciation. From this point, the value loss slows down considerably, offering a much better return on your investment compared to buying new or nearly new. You get a well-maintained car with plenty of life left at a significantly reduced price.",
+        "totalValueLostPercent": 30.85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 18995,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen Touran 1.5 TSI SE Family 5dr Petrol MPV",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 17950,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Volkswagen Touran 1.5 TSI SE 5dr MPV",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 20750,
+          "source": "Independent Dealer",
+          "title": "2021 Volkswagen Touran 1.5 TSI SEL 5dr Petrol MPV",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

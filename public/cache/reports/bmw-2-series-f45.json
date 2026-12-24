@@ -1,0 +1,161 @@
+{
+  "carName": "BMW 2 Series",
+  "slug": "bmw-2-series-f45",
+  "generationContext": "F45 Active Tourer/F46 Gran Tourer (2014\u20132021)",
+  "generatedAt": "2026-03-25T13:24:31.868Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 2 Series Active Tourer",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "136 hp (218i)",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz B-Class",
+          "Volkswagen Golf SV",
+          "Audi A3 Sportback"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Electrical gremlins (iDrive, sensors)",
+          "Suspension component wear (bushes, shock absorbers), especially on M Sport models",
+          "Oil leaks (valve cover gasket, oil filter housing) on older, higher mileage examples",
+          "Timing chain issues (less common on newer petrol engines, but check service history)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW 2 Series Active Tourer (F45) is a fantastic choice if you're looking for a practical family car that still offers that premium BMW feel and a bit of driving fun. It's an MPV, so you get a higher driving position and a really versatile interior with plenty of space for passengers and luggage, which is great for family life. The 2021 model is the last year of this generation, meaning all the little kinks and issues from earlier models would have been ironed out, making it a very refined and reliable option. It's a solid blend of practicality, comfort, and a touch of luxury without being overly large.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW 218i Active Tourer M Sport with around 40,000-60,000 miles typically sits in the \u00a315,500-\u00a317,500 range. Our target price of \u00a316,500 represents a fair deal for a well-maintained example of this popular trim.",
+        "runningCosts": "For a 218i petrol model, fuel costs will be around 15 pence per mile, assuming current petrol prices of \u00a31.50/litre and achieving about 45 mpg. Road tax (VED) for a 2021 model will be around \u00a3180-\u00a3200 per year. Insurance costs are moderate for this type of car, varying based on your personal details, but generally competitive for a premium brand. Servicing costs are typical for a BMW, so expect them to be a bit higher than a mainstream brand, but independent specialists can help keep these down.",
+        "targetPrice": 16500,
+        "trimReasoning": "The M Sport trim is definitely the one to go for if you can find it. It really elevates the car's appearance with sportier bumpers, larger alloy wheels, and M Sport badging, making it look much sharper than the standard models. Inside, you get more supportive sports seats, a nicer steering wheel, and usually a better infotainment system with enhanced features. It offers the best balance of aesthetics, comfort, and technology, and it tends to hold its value better than the lower trims, making it a smart long-term buy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "DAB radio",
+            "Rear parking sensors",
+            "Automatic headlights and wipers",
+            "Dual-zone climate control"
+          ],
+          "name": "SE",
+          "priceNew": 27000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sport seats",
+            "Sport steering wheel",
+            "Gloss black exterior trim",
+            "LED headlights"
+          ],
+          "name": "Sport",
+          "priceNew": 29000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "18-inch M Sport alloy wheels",
+            "M Sport aerodynamic body styling",
+            "M Sport suspension",
+            "Alcantara/cloth upholstery",
+            "M Sport leather steering wheel",
+            "Navigation system"
+          ],
+          "name": "M Sport",
+          "priceNew": 31000,
+          "priceUsed": 15000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1650,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 16500,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.9,
+            "value": 14500,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.6,
+            "value": 12800,
+            "year": "2028"
+          },
+          {
+            "percentage": 68.5,
+            "value": 11300,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 9900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're getting a car that's already taken the steepest depreciation hit. BMWs, like most premium brands, lose a significant chunk of their value in the first few years. By picking a 5-year-old car, you're entering the market at a point where the depreciation curve flattens out considerably, meaning you'll lose less money year-on-year compared to buying a newer model. This makes it a great sweet spot for value retention.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 16250,
+          "source": "AutoTrader",
+          "title": "2021 BMW 218i Active Tourer 1.5 M Sport (s/s) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 15995,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW 2 Series 218i M Sport Active Tourer 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 16800,
+          "source": "Independent Dealer",
+          "title": "2021 BMW 218i M Sport Active Tourer Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

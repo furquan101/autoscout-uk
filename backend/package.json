@@ -1,0 +1,37 @@
+{
+  "name": "autoscout-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend service for scraping and ranking top used cars",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "pregenerate-reports": "node scripts/pregenerateReports.js",
+    "import-vmmrdb": "node scripts/importVMMRdb.js",
+    "import-vmmrdb-top100": "node scripts/importVMMRdb.js --top100",
+    "check-image-db": "node scripts/checkImageDatabase.js"
+  },
+  "dependencies": {
+    "@browserbasehq/sdk": "^2.10.0",
+    "@google/genai": "^1.37.0",
+    "@supabase/supabase-js": "^2.91.1",
+    "axios": "^1.6.2",
+    "better-sqlite3": "^13.2.0",
+    "cheerio": "^1.0.0-rc.12",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "googleapis": "^128.0.0",
+    "helmet": "^7.1.0",
+    "node-cache": "^5.1.2",
+    "node-cron": "^4.2.1",
+    "puppeteer": "^21.6.1",
+    "resend": "^6.10.0",
+    "sharp": "^0.33.2",
+    "twitter-api-v2": "^1.15.0"
+  }
+}

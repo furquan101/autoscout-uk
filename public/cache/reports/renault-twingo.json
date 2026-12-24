@@ -1,0 +1,158 @@
+{
+  "carName": "Renault Twingo",
+  "slug": "renault-twingo",
+  "generatedAt": "2026-03-24T17:22:08.844Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Twingo",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "70-90 hp",
+        "mpg": "50-60 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 Stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Up!",
+          "Hyundai i10",
+          "Kia Picanto"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Clutch wear on manual gearboxes (check for slipping or heavy pedal)",
+          "Minor electrical gremlins (check all lights, infotainment, and electric windows)",
+          "Turbocharger issues on 0.9 TCe engines if not properly maintained (listen for unusual noises, check service history)",
+          "Rear brake drum wear (listen for grinding noises)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Iconic",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Twingo is a fantastic little city car, especially for nipping around tight UK streets. Its unique rear-engine, rear-wheel-drive layout means it has an incredibly tight turning circle, making parking and U-turns a breeze. It's surprisingly spacious for its size, especially for front passengers, and the engines are economical, keeping running costs down. It's a solid choice if you want something a bit different from the usual city car crowd, offering a fun and practical package.",
+        "priceAnalysis": "For a 2019 Twingo, prices have settled nicely. Compared to rivals like the VW Up! or Kia Picanto of a similar age, the Twingo often offers a bit more character for slightly less money, as Renaults tend to depreciate a little faster. We're looking at a sweet spot where the initial depreciation hit has already been taken, but you're still getting a relatively modern car with plenty of life left. Aiming for a mid-range trim like 'Iconic' gives you a good balance of features without overspending.",
+        "runningCosts": "Running a Twingo is pretty kind on your wallet. Fuel costs for the 1.0 SCe or 0.9 TCe engines will be around 12 pence per mile, based on current petrol prices and its excellent MPG. Road tax (VED) for a 2019 model is the flat rate of \u00a3190 per year. Insurance groups are low, typically between 3 and 10, so premiums should be very affordable, especially for younger drivers or those with a good no-claims bonus.",
+        "targetPrice": 7800,
+        "trimReasoning": "The 'Iconic' trim is definitely the one to go for. It builds on the 'Play' and 'Dynamique' trims by adding some really useful and desirable features like automatic climate control, rear parking sensors, and a better infotainment system with smartphone integration (Apple CarPlay/Android Auto). It makes the car feel much more modern and comfortable for daily driving without pushing the price up too much. You get a lot of bang for your buck with the Iconic."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "DAB radio with Bluetooth",
+            "LED daytime running lights",
+            "Electric front windows"
+          ],
+          "name": "Play",
+          "priceNew": 11295,
+          "priceUsed": 6800
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Air conditioning",
+            "Cruise control",
+            "Leather steering wheel",
+            "R&GO smartphone integration"
+          ],
+          "name": "Dynamique",
+          "priceNew": 12795,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Automatic climate control",
+            "Rear parking sensors",
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
+            "Automatic headlights and wipers"
+          ],
+          "name": "Iconic",
+          "priceNew": 13795,
+          "priceUsed": 8200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 628.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7800,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 6864,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 6178,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 5684,
+            "year": "2029"
+          },
+          {
+            "percentage": 68,
+            "value": 5286,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Twingo in 2026 means you're picking it up after its steepest depreciation period. The initial big drops in value have already happened, so you'll lose less money each year compared to buying new. This makes it a smart financial move, as you get a good, reliable car without taking the biggest hit on its value.",
+        "totalValueLostPercent": 32.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42500,
+          "price": 7695,
+          "source": "AutoTrader",
+          "title": "2019 Renault Twingo 1.0 SCe Iconic 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 8150,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Renault Twingo 0.9 TCe Iconic 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 7299,
+          "source": "Independent Dealer",
+          "title": "2019 Renault Twingo 1.0 SCe Dynamique 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

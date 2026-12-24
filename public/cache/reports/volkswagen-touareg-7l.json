@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Touareg",
+  "slug": "volkswagen-touareg-7l",
+  "generationContext": "Gen 1 (2002\u20132010)",
+  "generatedAt": "2026-03-25T12:52:27.497Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Touareg",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "225-240 hp",
+        "mpg": "25-30 mpg",
+        "reliabilityScore": "Good, but complex systems require maintenance",
+        "safetyRating": "4-star Euro NCAP (2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X5 (E70)",
+          "Mercedes-Benz ML-Class (W164)",
+          "Land Rover Discovery 3"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Air suspension (if fitted) can fail",
+          "Propshaft centre bearing wear",
+          "EGR valve and DPF issues (diesel models)",
+          "Electrical gremlins (windows, central locking)",
+          "Rust around the tailgate/boot lid"
+        ],
+        "idealMileage": "100,000\u2013130,000 miles",
+        "idealTrim": "Altitude",
+        "maxOwners": 4,
+        "modelReasoning": "The first-generation Volkswagen Touareg (2002-2010) is a robust and capable SUV, offering a premium feel and strong off-road ability for a fraction of its original price. The 2008 model, being post-facelift, benefits from some refinements and engine improvements over the earlier cars, making it a sweet spot for value. It's a comfortable cruiser, excellent for towing, and surprisingly capable off-road if you find one with air suspension and the low-range gearbox.",
+        "priceAnalysis": "For a 2008 Volkswagen Touareg 3.0 V6 TDI Altitude with around 100,000-130,000 miles, you should aim to pay around \u00a35,800. Prices can vary from \u00a34,500 for higher mileage or less desirable specs, up to \u00a37,000 for exceptionally clean, lower mileage examples or the rare V10 TDI. Always factor in potential maintenance costs for an older premium SUV.",
+        "runningCosts": "Running a 2008 Touareg 3.0 TDI will involve fuel costs of around 27p per mile (based on 27 mpg and current diesel prices). Road tax (VED) is quite high for these older, larger diesels, typically around \u00a3675 per year. Insurance will be moderate to high, likely in groups 30-35, so get some quotes. Be prepared for higher maintenance costs than a standard family car due to its complexity and premium parts.",
+        "targetPrice": 5800,
+        "trimReasoning": "The Altitude trim offers a great balance of luxury and practicality without going overboard on price. You'll typically get features like leather upholstery, heated seats, satellite navigation, and often the desirable air suspension, making it a very comfortable and well-equipped SUV for the money. It feels much more premium than its price tag suggests."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Climate control",
+            "17-inch alloy wheels",
+            "CD player"
+          ],
+          "name": "SE",
+          "priceNew": 35000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Sports seats",
+            "18-inch alloy wheels",
+            "Parking sensors"
+          ],
+          "name": "Sport",
+          "priceNew": 38000,
+          "priceUsed": 5200
+        },
+        {
+          "features": [
+            "Full leather interior",
+            "Heated front seats",
+            "Satellite navigation",
+            "Air suspension (optional but common)",
+            "Chrome exterior accents"
+          ],
+          "name": "Altitude",
+          "priceNew": 42000,
+          "priceUsed": 6000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5800,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 5400,
+            "year": "2027"
+          },
+          {
+            "percentage": 86,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 79,
+            "value": 4600,
+            "year": "2029"
+          },
+          {
+            "percentage": 72,
+            "value": 4200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2008 Touareg now means you're getting a lot of car for very little money, and it has already taken its biggest depreciation hit. While it will continue to lose value, the annual loss will be much smaller in absolute terms compared to a newer car. You're essentially buying at the bottom of the depreciation curve, meaning your ownership costs are more about maintenance than value loss.",
+        "totalValueLostPercent": 28
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 110000,
+          "price": 5890,
+          "source": "AutoTrader",
+          "title": "2008 Volkswagen Touareg 3.0 V6 TDI Altitude Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 125000,
+          "price": 4995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Volkswagen Touareg 3.0 V6 TDI Sport Tiptronic",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 6300,
+          "source": "Independent Dealer",
+          "title": "2009 Volkswagen Touareg 3.0 V6 TDI SE Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

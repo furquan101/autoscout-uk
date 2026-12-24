@@ -1,0 +1,160 @@
+{
+  "carName": "Mini Paceman",
+  "slug": "mini-paceman",
+  "generatedAt": "2026-03-24T18:14:46.684Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mini Paceman",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "184 hp",
+        "mpg": "42 mpg",
+        "reliabilityScore": "3/5 - Average",
+        "safetyRating": "5-star Euro NCAP (based on Countryman)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A1",
+          "DS3",
+          "Nissan Juke"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "Timing chain wear (especially on N14/N18 engines)",
+          "High oil consumption",
+          "Clutch wear on manual models",
+          "Suspension bush deterioration",
+          "Electrical gremlins (e.g., infotainment, sensors)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Cooper S",
+        "maxOwners": 3,
+        "modelReasoning": "The Mini Paceman is a quirky and stylish choice if you love the Mini brand but want something a bit more unique than the standard hatch or Countryman. It's essentially a two-door coupe version of the Countryman, offering a fun driving experience with that classic Mini go-kart feel. It's not the most practical car, especially with only two doors and limited rear space, but it stands out from the crowd. It's a solid choice for someone looking for character and driving enjoyment over outright practicality.",
+        "priceAnalysis": "Prices for the Paceman have largely stabilised now that it's an older, discontinued model. You're past the steepest part of its depreciation curve. Expect to pay a premium for well-maintained, lower-mileage examples, especially the sportier Cooper S or JCW trims. The niche appeal means fewer on the market, so good deals can be found if you're patient, but don't expect huge bargains.",
+        "runningCosts": "For a 2014 Mini Paceman Cooper S (1.6L Petrol): Fuel costs will be around 16-18p per mile based on 42 mpg and current petrol prices (approx \u00a31.45/litre). Road tax (VED) for a 2014 model will be based on CO2 emissions, typically around \u00a3180-\u00a3220 per year. Insurance will vary greatly by driver, but expect it to be moderate to high for a Cooper S, especially for younger drivers, due to its performance. Servicing costs are typical for a Mini, which can be a bit pricier than mainstream brands.",
+        "targetPrice": 8250,
+        "trimReasoning": "The Cooper S trim offers the best balance of performance, features, and value. The standard Cooper can feel a bit underpowered for the car's size, while the John Cooper Works (JCW) can be significantly more expensive to buy and insure, with only a marginal increase in everyday usability. The Cooper S gives you that proper 'hot hatch' feel with its 184hp engine, sportier suspension, and better standard equipment without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Sport button"
+          ],
+          "name": "Cooper",
+          "priceNew": 19500,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sport suspension",
+            "Twin exhaust",
+            "Part-leather sports seats",
+            "Xenon headlights (optional, often fitted)"
+          ],
+          "name": "Cooper S",
+          "priceNew": 23500,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "18-inch JCW alloy wheels",
+            "JCW aerodynamic kit",
+            "Uprated brakes",
+            "Full leather sports seats",
+            "More powerful engine (218hp)"
+          ],
+          "name": "John Cooper Works",
+          "priceNew": 29000,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 600,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8250,
+            "year": "2026"
+          },
+          {
+            "percentage": 7.8,
+            "value": 7600,
+            "year": "2027"
+          },
+          {
+            "percentage": 7.9,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.8,
+            "value": 6450,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.5,
+            "value": 5900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Paceman now means you're getting it well past its major depreciation hit. The value will continue to drop, but at a much slower rate than a newer car. You'll lose less money in absolute terms over a few years of ownership compared to buying a 3-year-old model.",
+        "totalValueLostPercent": 64.9
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 7895,
+          "source": "AutoTrader",
+          "title": "2014 MINI Paceman 1.6 Cooper S ALL4 3dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 8690,
+          "source": "Motors.co.uk",
+          "title": "2014 MINI Paceman 1.6 Cooper S 3dr Petrol Automatic",
+          "url": "https://www.motors.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Fair",
+          "location": "Bristol",
+          "mileage": 88000,
+          "price": 6999,
+          "source": "Independent Dealer",
+          "title": "2013 MINI Paceman 1.6 Cooper S 3dr Petrol Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/202401011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

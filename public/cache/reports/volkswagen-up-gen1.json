@@ -1,0 +1,158 @@
+{
+  "carName": "Volkswagen Up",
+  "slug": "volkswagen-up-gen1",
+  "generationContext": "1st Generation (2011\u2013present)",
+  "generatedAt": "2026-03-25T16:16:01.886Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Up",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "60-75 hp",
+        "mpg": "55-65 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "3 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Citigo",
+          "Kia Picanto",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Water pump failures (especially on 1.0L engines)",
+          "Clutch wear (common with city driving)",
+          "Minor electrical glitches (e.g., infotainment)",
+          "Rear brake drum corrosion"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Move Up",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Up is a fantastic choice if you're looking for a small, economical, and surprisingly practical city car. It's part of the first generation that's been around since 2011, and by 2020, it had matured into a really solid package. It's known for being fun to drive, easy to park, and has a surprisingly spacious interior for its size. Running costs are low, making it ideal for first-time buyers or as a second family car. It feels more 'grown-up' than some rivals, with a quality interior and a solid driving experience.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Volkswagen Up Move Up with around 30,000-50,000 miles typically sells for around \u00a311,595. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a good target to aim for. You might find slightly older models (2019) or higher mileage examples for a bit less, or pristine, low-mileage cars for a bit more.",
+        "runningCosts": "Running an Up is super affordable. Fuel costs will be around 11-12p per mile, assuming current petrol prices and its excellent 55-65 mpg. Road tax (VED) for a 2020 petrol model is \u00a3180 per year. Insurance is typically very low, as the Up falls into the lowest insurance groups (1-5), making it one of the cheapest cars to insure.",
+        "targetPrice": 11595,
+        "trimReasoning": "The 'Move Up' trim is definitely the sweet spot for value. It comes with essential features like air conditioning, electric front windows, and a decent 5-inch colour infotainment system with smartphone integration, which makes a huge difference for daily usability. It's a significant step up from the very basic 'Take Up!' but avoids the higher price tag of the 'High Up!' which often adds more cosmetic upgrades rather than essential features."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual rear windows",
+            "Basic radio",
+            "No air conditioning"
+          ],
+          "name": "Take Up! 1.0 60PS",
+          "priceNew": 10500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Body-coloured mirrors and handles",
+            "5-inch colour infotainment with smartphone integration"
+          ],
+          "name": "Move Up! 1.0 60PS",
+          "priceNew": 12000,
+          "priceUsed": 11595
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Heated front seats",
+            "Front fog lights",
+            "Leather steering wheel",
+            "More advanced infotainment"
+          ],
+          "name": "High Up! 1.0 75PS",
+          "priceNew": 13500,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 11595,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 10000,
+            "year": "2027"
+          },
+          {
+            "percentage": 76,
+            "value": 8800,
+            "year": "2028"
+          },
+          {
+            "percentage": 67,
+            "value": 7800,
+            "year": "2029"
+          },
+          {
+            "percentage": 59,
+            "value": 6800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Volkswagen Up, especially a 3-4 year old model like a 2020, has already absorbed the steepest part of its depreciation curve. This means you're buying it at a point where its value loss will be much slower over the next few years compared to buying new. It holds its value reasonably well for a city car, so you won't see a massive drop when you come to sell it on.",
+        "totalValueLostPercent": 41.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 11495,
+          "source": "AutoTrader",
+          "title": "2020 Volkswagen Up 1.0 Move Up 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-search?make=volkswagen&model=up&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 10995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Volkswagen Up 1.0 High Up 3dr Petrol Hatchback",
+          "url": "https://www.motors.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28000,
+          "price": 9995,
+          "source": "Independent Dealer",
+          "title": "2020 Volkswagen Up 1.0 Take Up 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-search?make=volkswagen&model=up&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Opel Insignia",
+  "slug": "opel-insignia",
+  "generatedAt": "2026-03-24T18:21:41.286Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Insignia",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "170 hp",
+        "mpg": "50-55 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Skoda Superb",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Diesel Particulate Filter (DPF) issues on diesel models, especially if used for short journeys",
+          "EGR valve problems",
+          "Electrical gremlins (e.g., infotainment glitches, sensor faults)",
+          "Suspension components (bushes, springs) can wear over time"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "SRI Nav",
+        "maxOwners": 2,
+        "modelReasoning": "The Vauxhall Insignia is a fantastic choice if you're looking for a comfortable, spacious, and well-equipped family car without breaking the bank. It offers great value on the used market, especially compared to its premium rivals, and is known for its smooth ride and decent fuel economy, particularly with the diesel engines. It's a solid workhorse that handles motorway miles with ease.",
+        "priceAnalysis": "For a 2019 Vauxhall Insignia, prices have settled nicely after their initial depreciation. You'll find that the 2.0 CDTi diesel models offer a great balance of power and economy, making them popular. Compared to similar-sized cars like the Ford Mondeo or Skoda Superb, the Insignia often comes in slightly cheaper, giving you more car for your money. We're seeing 2019 models in good condition with average mileage typically selling for around \u00a310,000-\u00a312,000.",
+        "runningCosts": "Running costs for a 2.0 CDTi diesel Insignia are quite reasonable. Fuel will be around \u00a30.15-\u00a30.18 per mile, assuming diesel at \u00a31.50/litre and achieving 50-55 mpg. Road tax (VED) for models registered after April 2017 is typically \u00a3180-\u00a3190 per year. Insurance costs are generally mid-range for a car of this size, depending on your personal circumstances. Servicing is also fairly affordable through independent garages.",
+        "targetPrice": 11000,
+        "trimReasoning": "The SRI Nav trim is definitely the sweet spot for the Insignia. It adds a sportier look with larger alloy wheels and more aggressive styling, but crucially, it comes with a much better infotainment system including satellite navigation, Apple CarPlay, and Android Auto. You also get front and rear parking sensors, automatic lights and wipers, and more comfortable sports seats. It offers a great balance of features, comfort, and aesthetics without pushing the price up too much like the Elite Nav."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "7-inch touchscreen infotainment with DAB radio",
+            "Cruise control",
+            "Automatic headlights",
+            "Air conditioning"
+          ],
+          "name": "Design",
+          "priceNew": 23000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels (sportier design)",
+            "8-inch touchscreen infotainment with Sat Nav, Apple CarPlay/Android Auto",
+            "Sports seats",
+            "Front and rear parking sensors",
+            "Automatic lights and wipers"
+          ],
+          "name": "SRI Nav",
+          "priceNew": 26000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Dual-zone climate control",
+            "Advanced driver assistance systems"
+          ],
+          "name": "Elite Nav",
+          "priceNew": 29500,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 11000,
+            "year": "2026"
+          },
+          {
+            "percentage": 82,
+            "value": 9000,
+            "year": "2027"
+          },
+          {
+            "percentage": 68,
+            "value": 7500,
+            "year": "2028"
+          },
+          {
+            "percentage": 55,
+            "value": 6000,
+            "year": "2029"
+          },
+          {
+            "percentage": 45,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Insignia at a great time! It's already taken the biggest hit in depreciation, so you're getting a lot of car for your money. While it will continue to lose value, the rate of depreciation will slow down considerably compared to its first few years. This means you'll likely retain a decent chunk of its value over the next few years of ownership.",
+        "totalValueLostPercent": 55
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 10850,
+          "source": "AutoTrader",
+          "title": "2019 Vauxhall Insignia 2.0 CDTi SRI Nav Grand Sport",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 10495,
+          "source": "Motors.co.uk Dealer",
+          "title": "Vauxhall Insignia 2.0 CDTi SRI Nav 5dr Hatchback 2019",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 11200,
+          "source": "Independent Dealer",
+          "title": "2019 Vauxhall Insignia 2.0 CDTi SRI Nav Auto Grand Sport",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

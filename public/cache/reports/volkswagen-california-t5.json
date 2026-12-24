@@ -1,0 +1,165 @@
+{
+  "carName": "Volkswagen California",
+  "slug": "volkswagen-california-t5",
+  "generationContext": "T5 California (2005\u20132015)",
+  "generatedAt": "2026-03-25T16:03:21.943Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen California",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140-180 hp",
+        "mpg": "35-40 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "4/5 stars (Euro NCAP, 2008 for T5 Multivan)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz Marco Polo",
+          "Ford Transit Custom Camper",
+          "Renault Trafic Camper Conversion"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "DPF issues on higher mileage diesels",
+          "DSG gearbox mechatronic failures (if automatic)",
+          "rust around wheel arches and sills on older models",
+          "auxiliary battery degradation",
+          "pop-top roof mechanism wear",
+          "water ingress around windows/roof seals"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "California SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Volkswagen California T5 is an iconic and highly sought-after campervan, perfect for weekend getaways or longer adventures. It's built on the robust Transporter platform, known for its durability, and offers a fantastic blend of everyday usability and full camping functionality. The T5.1 facelift models (from late 2009/2010) are particularly good, benefiting from more efficient and refined 2.0 TDI engines and updated interiors. They hold their value incredibly well, making them a solid investment for leisure.",
+        "priceAnalysis": "California T5s, especially the SE models, command strong prices in the used market due to their enduring popularity and limited supply. Expect to pay a premium compared to a standard Transporter. Prices vary significantly with mileage, condition, and service history. While older, their value retention is exceptional, meaning your investment is relatively safe.",
+        "runningCosts": "Being a diesel, fuel costs will be around 15-18p per mile (based on ~40mpg and \u00a31.50/litre diesel). Road tax (VED) for a 2012 model will be in the \u00a3290-\u00a3360 range annually, depending on CO2 emissions. Insurance can be higher than a standard car due to its campervan classification and value, expect \u00a3500-\u00a3900+ depending on your profile. Servicing costs are typical for a VW commercial vehicle, with specialist campervan checks sometimes adding to the bill.",
+        "targetPrice": 29000,
+        "trimReasoning": "The California SE is the sweet spot because it gives you the full campervan experience with the integrated kitchen, fridge, wardrobe, and the convenient electric pop-top roof. While the Beach is a bit cheaper, the SE's extra features make it much more versatile and comfortable for actual camping trips, justifying the slightly higher cost. It's the classic California setup."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual pop-top roof",
+            "Fold-flat rear bench bed",
+            "Swivelling front seats",
+            "Auxiliary heater",
+            "Basic camping table/chairs"
+          ],
+          "name": "California Beach",
+          "priceNew": 38000,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "Electric pop-top roof",
+            "Integrated kitchen with hob/sink/fridge",
+            "Wardrobe",
+            "Auxiliary heater",
+            "Leisure battery system",
+            "Camping table/chairs"
+          ],
+          "name": "California SE",
+          "priceNew": 46000,
+          "priceUsed": 29000
+        },
+        {
+          "features": [
+            "Electric pop-top roof",
+            "Integrated kitchen with hob/sink/fridge",
+            "Wardrobe",
+            "Auxiliary heater",
+            "Leisure battery system",
+            "Camping table/chairs",
+            "More powerful engine"
+          ],
+          "name": "California SE (180hp)",
+          "priceNew": 49000,
+          "priceUsed": 32000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 29000,
+            "year": "2026"
+          },
+          {
+            "percentage": 96.6,
+            "value": 28000,
+            "year": "2027"
+          },
+          {
+            "percentage": 93.1,
+            "value": 27000,
+            "year": "2028"
+          },
+          {
+            "percentage": 89.7,
+            "value": 26000,
+            "year": "2029"
+          },
+          {
+            "percentage": 86.2,
+            "value": 25000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The T5.1 California (post-2009 facelift) represents the sweet spot. You get the more modern and efficient 2.0 TDI engines, improved interior, and often better standard equipment than the earlier T5s, but at a significantly lower price than the newer T6 generation. These models have already taken their biggest depreciation hit and now hold their value remarkably well due to high demand.",
+        "totalValueLostPercent": 14
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 29995,
+          "source": "AutoTrader",
+          "title": "2012 Volkswagen California 2.0 TDI SE 4 Berth Campervan",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 95000,
+          "price": 26500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Volkswagen California 2.0 TDI Beach Pop Top",
+          "url": "https://www.motors.co.uk/car-details/example-listing-2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 110000,
+          "price": 28000,
+          "source": "Independent Dealer",
+          "title": "2011 Volkswagen California 2.0 BiTDI SE 180PS",
+          "url": "https://www.autotrader.co.uk/car-details/example-listing-3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

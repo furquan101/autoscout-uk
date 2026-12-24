@@ -1,0 +1,161 @@
+{
+  "carName": "Renault Grand Scenic",
+  "slug": "renault-grand-scenic",
+  "generatedAt": "2026-03-24T18:29:52.499Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Grand Scenic",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "110-130 hp",
+        "mpg": "50-60 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2016 model)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen Grand C4 Spacetourer",
+          "Volkswagen Touran",
+          "Ford S-Max"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues, especially with short journeys",
+          "Electrical gremlins and infotainment system glitches",
+          "Wear in suspension components (bushes, linkages)",
+          "Automatic EDC gearbox can be problematic on some higher mileage examples"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Iconic",
+        "maxOwners": 3,
+        "modelReasoning": "The Renault Grand Scenic is a fantastic choice if you need a practical, spacious, and comfortable 7-seater without breaking the bank. It offers a good balance of family-friendly features, decent fuel economy (especially the diesel models), and a comfortable ride. It's not the most exciting car, but it's honest and gets the job done for family duties, often at a very attractive price point on the used market.",
+        "priceAnalysis": "For a 2018 Renault Grand Scenic, you're looking at a sweet spot in its depreciation curve. Prices have softened considerably since new, making it a great value proposition. A well-maintained 2018 model with around 60,000 miles in a mid-range trim like Iconic should be available for around \u00a310,500. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "runningCosts": "Running a 2018 Grand Scenic 1.5 dCi will be fairly economical for a 7-seater. Fuel costs for the diesel engine should be around 12.8p per mile (based on 55 mpg and current diesel prices of \u00a31.55/litre), meaning about \u00a31,280 for 10,000 miles a year. Road tax (VED) for a 2018 diesel will be around \u00a3190 per year. Insurance will vary greatly by driver, but expect to pay roughly \u00a3650 annually. So, excluding servicing and unexpected repairs, you're looking at approximately \u00a32,120 per year for fuel, tax, and insurance.",
+        "targetPrice": 10500,
+        "trimReasoning": "The 'Iconic' trim offers the best balance of features and value. It typically comes with useful upgrades over the entry-level models, such as larger alloy wheels, a more advanced infotainment system with navigation, parking sensors, and often a panoramic sunroof. You get a much nicer interior feel and more convenience features without paying the premium for the top-spec 'Signature' trim, which often doesn't add enough to justify the extra cost on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "Rear parking sensors",
+            "17-inch alloy wheels"
+          ],
+          "name": "Dynamique Nav",
+          "priceNew": 25000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "8.7-inch R-Link 2 touchscreen with sat-nav",
+            "Front and rear parking sensors",
+            "Automatic headlights and wipers",
+            "Dual-zone climate control",
+            "18-inch alloy wheels"
+          ],
+          "name": "Iconic",
+          "priceNew": 27000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "Full leather upholstery",
+            "Heated front seats",
+            "Bose sound system",
+            "Head-up display",
+            "20-inch alloy wheels",
+            "Advanced park assist"
+          ],
+          "name": "Signature",
+          "priceNew": 30000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 866.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 10500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 9450,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 8505,
+            "year": "2028"
+          },
+          {
+            "percentage": 73.6,
+            "value": 7730,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 7034,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2018 Grand Scenic means you're past the steepest part of its depreciation curve. While it will continue to lose value, the percentage loss year-on-year will be much less significant than a newer car. You're essentially letting someone else take the biggest hit, making it a smart buy if you plan to keep it for a few years.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 10250,
+          "source": "AutoTrader",
+          "title": "2018 Renault Grand Scenic 1.5 dCi Iconic 7-Seater",
+          "url": "https://www.autotrader.co.uk/car-details/search?make=Renault&model=Grand%20Scenic&yearFrom=2018&yearTo=2018"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 10995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2018 Renault Grand Scenic 1.5 dCi Iconic Nav, Full Service History",
+          "url": "https://www.motors.co.uk/car-details/search?make=Renault&model=Grand%20Scenic&yearFrom=2018&yearTo=2018"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 70000,
+          "price": 9750,
+          "source": "Independent Dealer",
+          "title": "2018 Renault Grand Scenic 1.5 dCi Dynamique Nav 7-Seater",
+          "url": "https://www.autotrader.co.uk/car-details/search?make=Renault&model=Grand%20Scenic&yearFrom=2018&yearTo=2018"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

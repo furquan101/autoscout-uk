@@ -1,0 +1,1191 @@
+{
+  "generatedAt": "2026-04-22T16:11:48.741Z",
+  "source": "backend/data/ukRecallData.json (DVSA UK vehicle recalls since 1992)",
+  "coverage": {
+    "withData": 66,
+    "withoutData": 45,
+    "total": 111
+  },
+  "data": {
+    "nissan leaf": {
+      "recalls": 6,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 40122,
+      "latestRecall": "2024-06-17",
+      "yearRange": [
+        2013,
+        2023
+      ],
+      "topConcerns": [
+        "ENGINE PUSH START SWITCH MAY MALFUNCTION",
+        "LOSS OF STEERING CONTROL",
+        "HEADLAMP AUTO AIM FUNCTION MAY NOT OPERATE",
+        "A potential concern affecting the Vehicle Control Module (VCM) logic of some vehicles has been identified whereby in spe",
+        "THE WELDED JOINT ON THE ACTUATOR PLATE WITHIN THE REDUCER MAY BE OF POOR QUALITY AND THE PARK LOCK MAY NOT ENGAGE",
+        "Juke (F16) Qashqai (J12) and Leaf (ZE1) VIN Scan"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "renault zoe": {
+      "recalls": 6,
+      "physicalRecalls": 4,
+      "vehiclesAffected": 1920,
+      "latestRecall": "2023-01-26",
+      "yearRange": [
+        2012,
+        2022
+      ],
+      "topConcerns": [
+        "BRAKE EFFICIENCY MAY BE REDUCED",
+        "GEARBOX MAY FAIL TO HOLD IN PARK POSITION 'P' AND VEHICLE COULD ROLL AWAY",
+        "GEARBOX MAY FAIL TO HOLD IN PARK POSITION WHEN VEHICLE IS STATIONARY",
+        "INCORRECT THROTTLE PEDAL FITTED",
+        "RISK OF INTERNAL SHORT CURCUIT TO THE BATTERY",
+        "On affected vehicles the rear seat bench may not be locked into position securely.  This could result in injury to the o"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "dacia spring": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 886,
+      "latestRecall": "2025-11-17",
+      "yearRange": [
+        2024,
+        2024
+      ],
+      "topConcerns": [
+        "A risk of loss of Steering"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "bmw i3": {
+      "recalls": 7,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 2018,
+      "latestRecall": "2022-11-14",
+      "yearRange": [
+        2015,
+        2022
+      ],
+      "topConcerns": [
+        "STEERING MAY NOT BEHAVE AS DESIGNED",
+        "During supplier s production process of the battery cells a manufacturing defect occurred with the winding of cell-inter",
+        "THE ELECTRIC MOTOR ELECTRONICS PRINTED CIRCUIT BOARD WAS NOT MANUFACTURED ACCORDING TO THE SPECIFICATIONS",
+        "THE AIR BAG CONTROL UNIT MAY HAVE BEEN EQUIPPED WITH A DEFECTIVE SENSOR FOR THE ROLLOVER DETECTION",
+        "THE MATERIAL QUALITY OF THE SCREWS USED FOR SEAT BELTS AND REAR SEATS MAY NOT BE TO SPECIFICATIONS.",
+        "THE CONTROL RING OF THE BACKREST RECLINER IN THE SECOND SEAT ROW MAY BREAK"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volkswagen e-golf": {
+      "recalls": 17,
+      "physicalRecalls": 7,
+      "vehiclesAffected": 31620,
+      "latestRecall": "2025-08-22",
+      "yearRange": [
+        2012,
+        2024
+      ],
+      "topConcerns": [
+        "Takata Front airbag",
+        "Takata front drivers or passenger airbag replacement",
+        "THE HOUSING BOLTS ON THE CAMSHELF ADJUSTER MAY COME LOOSE",
+        "PASSENGER AIRBAG MAY NOT DEPLOY AS INTENDED",
+        "DIRECTIONAL CONTROL MAY BE COMPROMISED",
+        "CHILD LOCK MAY DISENGAGE"
+      ],
+      "aliasUsed": "volkswagen golf",
+      "inheritsICE": true
+    },
+    "honda e": {
+      "recalls": 1,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 785,
+      "latestRecall": "2021-03-16",
+      "yearRange": [
+        2019,
+        2020
+      ],
+      "topConcerns": [
+        "THE SEATBELT REMINDER IS NOT DISPLAYED"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "audi e-tron": {
+      "recalls": 6,
+      "physicalRecalls": 6,
+      "vehiclesAffected": 18593,
+      "latestRecall": "2024-09-06",
+      "yearRange": [
+        2019,
+        2021
+      ],
+      "topConcerns": [
+        "Replacing brake servo",
+        "Checking high-voltage battery",
+        "REAR AXLE SUSPENSION LINKS NUTS DO NOT MEET SPECIFICATIONS",
+        "A BRAKE SERVO WHICH HAS A MANUFACTURING DISCREPANCY MAY HAVE BEEN FITTED",
+        "COMPONENTS OF THE BRAKE PRESSURE UNIT MAY CORRODE DURING THE VEHICLES'S SERVICE LIFE",
+        "There may be a loss of power and the message  Safely stop vehicle  may appear."
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "audi e-tron gt": {
+      "recalls": 7,
+      "physicalRecalls": 6,
+      "vehiclesAffected": 8662,
+      "latestRecall": "2025-07-02",
+      "yearRange": [
+        2020,
+        2025
+      ],
+      "topConcerns": [
+        "Replacing brake hoses",
+        "THE ELECTRICAL WIRE FOR THE BELT- FASTENED SENSOR WAS NOT ROUTED ACCORDING TO SPECIFICATIONS AND CAN POTENTIALLY MAKE DI",
+        "There may have been a discrepancy in the manufacturing process for the air spring strut",
+        "Replace battery module",
+        "Checking high-voltage battery",
+        "Check high-voltage battery"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "audi q4 e-tron": {
+      "recalls": 2,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 17397,
+      "latestRecall": "2025-02-28",
+      "yearRange": [
+        2021,
+        2024
+      ],
+      "topConcerns": [
+        "Software update for brake electronics control unit",
+        "Checking hydraulic unit"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "audi q8 e-tron": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 37,
+      "latestRecall": "2024-06-18",
+      "yearRange": [
+        2023,
+        2024
+      ],
+      "topConcerns": [
+        "Checking brake lines"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "bmw i4": {
+      "recalls": 6,
+      "physicalRecalls": 5,
+      "vehiclesAffected": 595,
+      "latestRecall": "2025-07-23",
+      "yearRange": [
+        2021,
+        2024
+      ],
+      "topConcerns": [
+        "During the supplier s production process of the battery cells a manufacturing defect occurred. During assembly of the ce",
+        "CRASH PADS MAY NOT HAVE BEEN INSTALLED ON THE HIGH VOLTAGE BATTERY DURING VEHICLE ASSEMBLY",
+        "Replacing the Cell Module of the High-Voltage Battery",
+        "A cable bridge connection connecting two circuit boards within the cell supervision circuit (CSC) might not have been in",
+        "Replace cell module in high-voltage battery",
+        "Longitudinal Chassis Beam"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "bmw i5": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 1,
+      "latestRecall": "2024-02-29",
+      "yearRange": [
+        2023,
+        2023
+      ],
+      "topConcerns": [
+        "Replace cell module in high-voltage battery"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "bmw ix": {
+      "recalls": 6,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 7615,
+      "latestRecall": "2025-07-23",
+      "yearRange": [
+        2021,
+        2023
+      ],
+      "topConcerns": [
+        "IN THE EVENT OF A RESTRAINT SYSTEM FAULT THE AIRBAG WARNING LIGHT OR WARNING MESSAGE IS NOT DISPLAYED TO THE DRIVER DUE",
+        "IF A FAILURE IS DETECTED BY THE CONTROL UNIT THE AIR BAG WARNING LIGHT AND CHECK CONTROL MESSAGE WOULD NOT BE ILLUMINATE",
+        "THE A-PILLAR COVER HOLDER MAY NOT HAVE BEEN CORRECTLY FASTENED",
+        "On affected vehicles due to a supplier component production process error a damaged Combined Charging Unit may have been",
+        "Replacing the Cell Module of the High-Voltage Battery",
+        "A cable bridge connection connecting two circuit boards within the cell supervision circuit (CSC) might not have been in"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "bmw ix1": {
+      "recalls": 10,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 33505,
+      "latestRecall": "2025-10-23",
+      "yearRange": [
+        2021,
+        2025
+      ],
+      "topConcerns": [
+        "In rare cases the lower section of the outer seat belts may have been trapped behind the lower part of the C-pillar inte",
+        "THE MATERIAL QUALITY OF THE SCREWS USED FOR SEAT BELTS AND REAR SEATS MAY NOT BE TO SPECIFICATIONS.",
+        "The high-pressure fuel rail may not have been  produced according to specifications",
+        "THE MICRO GAS GENERATOR WITHIN THE FRONT SEATBELT'S RETRACTOR MAY HAVE BEEN DAMAGED",
+        "Integrated Braking System",
+        "Hydraulic Brake System Unit Replacement"
+      ],
+      "aliasUsed": "bmw x1",
+      "inheritsICE": true
+    },
+    "bmw ix3": {
+      "recalls": 12,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 363339,
+      "latestRecall": "2026-03-02",
+      "yearRange": [
+        2020,
+        2025
+      ],
+      "topConcerns": [
+        "Luggage Compartment Lashing Rail G01 F97",
+        "Replace VANOS bolts N51 N52 N55",
+        "Replace the Engine Starter Motor",
+        "On affected vehicles the bolted connection to the starter-generator may not have been tightened according to specificati",
+        "On affected vehicles the bolted connection for the starter-generator may not have been tightened onto the body (ground)",
+        "On affected vehicles the three screws connecting the electric motor to the steering gear are potentially not fastened co"
+      ],
+      "aliasUsed": "bmw x3",
+      "inheritsICE": true
+    },
+    "citroen e-c4": {
+      "recalls": 12,
+      "physicalRecalls": 8,
+      "vehiclesAffected": 13610,
+      "latestRecall": "2026-03-09",
+      "yearRange": [
+        2019,
+        2026
+      ],
+      "topConcerns": [
+        "Emission recall – On Board Diagnostics",
+        "Citroen DV5R Engines Camshaft Chain.",
+        "On affected vehicles the AC compressor stator wiring could develop a fault leading to current loss inside the AC compres",
+        "THE REAR HUB BEARING LOCATING BOLTS MAY BE INCORRECTLY TIGHTENED",
+        "Traction Battery software",
+        "Cross carline Engine software"
+      ],
+      "aliasUsed": "citroen c4",
+      "inheritsICE": true
+    },
+    "cupra born": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 2,
+      "latestRecall": "2026-02-04",
+      "yearRange": [
+        2023,
+        2023
+      ],
+      "topConcerns": [
+        "High-voltage modules replacement"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "fiat 500e": {
+      "recalls": 16,
+      "physicalRecalls": 11,
+      "vehiclesAffected": 94543,
+      "latestRecall": "2025-03-24",
+      "yearRange": [
+        2012,
+        2023
+      ],
+      "topConcerns": [
+        "INTERIOR AND EXTERIOR VEHICLE LIGHTING MAY FAIL",
+        "BRAKING EFFICIENCY MAY BE REDUCED",
+        "FUEL MAY LEAK LEADING IN EXTREME CASES TO FIRE",
+        "FRONT SEATBELTS MAY NOT FUNCTION AS INTENDED",
+        "SEAT MAY NOT PERFORM AS EXPECTED DURING A COLLISION",
+        "REDUCED BRAKE PERFORMANCE"
+      ],
+      "aliasUsed": "fiat 500",
+      "inheritsICE": true
+    },
+    "ford mustang mach-e": {
+      "recalls": 6,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 28548,
+      "latestRecall": "2025-09-03",
+      "yearRange": [
+        2020,
+        2025
+      ],
+      "topConcerns": [
+        "WIND NOISE AND WATER LEAKS AROUND THE PANORAMIC GLASS ROOF DUE TO ADHESION ISSUES.",
+        "INCORRECT LOCATION INFORMATION MAY BE SENT FROM THE  eCALL SYSTEM",
+        "IT IS POSSIBLE THAT THE HIGH VOLTAGE MAIN CONTACTORS MAY OVERHEAT",
+        "25S65 – Mustang Mach E – 12V Battery Discharge"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "genesis gv60": {
+      "recalls": 5,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 5466,
+      "latestRecall": "2026-01-19",
+      "yearRange": [
+        2021,
+        2024
+      ],
+      "topConcerns": [
+        "The vehicle windscreen upper moulding may partially detach",
+        "The Integrated Charging Control Unit (ICCU) may become defective and stop charging the 12-volt battery which can result",
+        "Front Seat Pre-tensioners may malfunction",
+        "The rear driveshafts could fail causing a loss of drive."
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "genesis gv70": {
+      "recalls": 3,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 1514,
+      "latestRecall": "2024-07-22",
+      "yearRange": [
+        2020,
+        2024
+      ],
+      "topConcerns": [
+        "Front Seat Pre-tensioners may malfunction",
+        "The Integrated Charging Control Unit (ICCU) may become defective and stop charging the 12-volt battery which can result",
+        "The rear driveshaft may develop noise resulting in a loss of drive"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "hyundai ioniq": {
+      "recalls": 3,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 5299,
+      "latestRecall": "2019-12-08",
+      "yearRange": [
+        2016,
+        2019
+      ],
+      "topConcerns": [
+        "HYBRID WARNING LAMP ELIMINATED ON INSTRUMENT CLUSTER MAY INDICATE THERMAL DAMAGE TO POWER RELAY ASSEMBLY AND POWER CABLE",
+        "COOLANT MAY LEAK INTO ELECTRIC POWER CONTROL UNIT",
+        "WHEEL NUTS NOT TIGHTENED TO CORRECT SPECIFICATION"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": true
+    },
+    "hyundai ioniq 5": {
+      "recalls": 5,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 23436,
+      "latestRecall": "2026-04-02",
+      "yearRange": [
+        2020,
+        2025
+      ],
+      "topConcerns": [
+        "THE ELECTRONIC PARKING PAWL ACTUATOR SYSTEM  MAY DISENGAGE THE PARK (P) POSITION",
+        "The Integrated Charging Control Unit (ICCU) may become defective and stop charging the 12-volt battery which can result",
+        "The vehicle identification number label may not have the correct maximum permissible laden mass printed on the VIN label",
+        "The rear inner driveshaft may develop noise resulting in a loss of drive",
+        "Some vehicles may have an instrument cluster operational concern whilst driving the vehicle"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "hyundai ioniq 6": {
+      "recalls": 3,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 6876,
+      "latestRecall": "2025-11-17",
+      "yearRange": [
+        2022,
+        2025
+      ],
+      "topConcerns": [
+        "The vehicle charge port door outer panel may detach",
+        "The Integrated Charging Control Unit (ICCU) may become defective and stop charging the 12-volt battery which can result",
+        "The rear inner driveshaft may develop noise resulting in a loss of drive"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "hyundai kona electric": {
+      "recalls": 3,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 1938,
+      "latestRecall": "2021-02-22",
+      "yearRange": [
+        2017,
+        2020
+      ],
+      "topConcerns": [
+        "BRAKE FLUID LINE AND A/C TUBE PIPES COULD BECOME DAMAGED AND LEAK",
+        "THE AIRBAG CONTROL UNIT MAY DETECT A CRASH SIGNAL AND COMMAND DEPLOYMENT OR NON DEPLOYMENT OF THE AIRBAG",
+        "IN THE EVENT OF eCALL TRIGGER THE VIN NUMBER INFORMATION MAY NOT BE SENT"
+      ],
+      "aliasUsed": "hyundai kona",
+      "inheritsICE": true
+    },
+    "jaguar i-pace": {
+      "recalls": 7,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 29889,
+      "latestRecall": "2024-04-15",
+      "yearRange": [
+        2017,
+        2024
+      ],
+      "topConcerns": [
+        "Jaguar I-PACE High Voltage Battery Pack Fire or Smoke - Incorrectly Repaired",
+        "On affected Jaguar I-PACE vehicles there is a risk of high voltage battery pack assembly thermal overload. A vehicle the",
+        "THE FRICTION BRAKING SYSTEM DOES NOT MEET THE REQUIREMENTS",
+        "I-PACE High Voltage battery loose busbar fixings",
+        "On affected I-PACE vehicles without heated front windscreen the High Voltage Coolant Heater (HVCH) can fail to operate a"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "kia e-niro": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 4530,
+      "latestRecall": "2025-03-02",
+      "yearRange": [
+        2017,
+        2022
+      ],
+      "topConcerns": [
+        "Kia Niro HCA Fuse Replacement"
+      ],
+      "aliasUsed": "kia niro",
+      "inheritsICE": true
+    },
+    "kia ev6": {
+      "recalls": 3,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 8304,
+      "latestRecall": "2024-05-20",
+      "yearRange": [
+        2021,
+        2024
+      ],
+      "topConcerns": [
+        "Kia EV6 Intergrated Charge Control Unit Recall",
+        "SHIFTER CONTROL UNIT (SCU) UPGRADE.",
+        "Kia EV6 and Niro SG2 Driveshaft Recall"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "kia ev9": {
+      "recalls": 3,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 173,
+      "latestRecall": "2025-04-01",
+      "yearRange": [
+        2023,
+        2024
+      ],
+      "topConcerns": [
+        "Kia EV9 and Niro SG2 Gear Drive Unit Recall",
+        "Kia EV9 Seat Mounting Bolts",
+        "Kia EV9 IEB Upgrade for RSPA Function"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "kia niro ev": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 4530,
+      "latestRecall": "2025-03-02",
+      "yearRange": [
+        2015,
+        2022
+      ],
+      "topConcerns": [
+        "Kia Niro HCA Fuse Replacement"
+      ],
+      "aliasUsed": "kia niro",
+      "inheritsICE": true
+    },
+    "kia soul ev": {
+      "recalls": 2,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 1132,
+      "latestRecall": "2023-05-05",
+      "yearRange": [
+        2014,
+        2020
+      ],
+      "topConcerns": [
+        "VEHICLE MAY ROLL AWAY IF  THE ELECTRONIC PARKING BRAKE IS NOT APPLIED WHEN SWITCHING OFF THE VEHICLE IN PARK.",
+        "A potential coolant leak in the Electric Power Control Unit (EPCU) could cause a loss of power whilst driving."
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "lexus ux 300e": {
+      "recalls": 3,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 5649,
+      "latestRecall": "2025-12-01",
+      "yearRange": [
+        2018,
+        2025
+      ],
+      "topConcerns": [
+        "THE EMERGENCY CALLING SYSTEM MAY NOT BE ENABLED",
+        "Parking Assist ECU reprogram on multiple models",
+        "Due to the software programming for the DCM memory capacity there is a possibility that the DCM may not complete the shu"
+      ],
+      "aliasUsed": "lexus ux",
+      "inheritsICE": true
+    },
+    "lexus rz": {
+      "recalls": 3,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 11211,
+      "latestRecall": "2025-12-01",
+      "yearRange": [
+        2022,
+        2025
+      ],
+      "topConcerns": [
+        "Parking Assist ECU reprogram on multiple models",
+        "Electric Compressor",
+        "Due to the software programming for the DCM memory capacity there is a possibility that the DCM may not complete the shu"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "mazda mx-30": {
+      "recalls": 2,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 1060,
+      "latestRecall": "2023-05-30",
+      "yearRange": [
+        2020,
+        2023
+      ],
+      "topConcerns": [
+        "THE FRONT  PASSENGER MAIN FRONTAL AIR BAG COULD SPLIT AT THE SEAM AND MAY NOT DEPLOY CORRECTLY WHEN ACTIVATED IN A COLLI",
+        "Affected vehicles cannot be driven due to an error within the on-board charger which causes the vehicle to wrongly detec"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "mercedes eqa": {
+      "recalls": 4,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 23523,
+      "latestRecall": "2025-11-13",
+      "yearRange": [
+        2020,
+        2025
+      ],
+      "topConcerns": [
+        "SRPC2404 – Backup function of steering software",
+        "CERTAIN VEHICLES MIGHT NOT HAVE BEEN EQUIPPED WITH THE PRINTED OWNER'S MANUAL",
+        "SRPC2500 – Update battery management system control unit software",
+        "SRPC2515 - Short-range sensor front"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "mercedes eqb": {
+      "recalls": 3,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 7894,
+      "latestRecall": "2025-04-17",
+      "yearRange": [
+        2021,
+        2024
+      ],
+      "topConcerns": [
+        "SRPC2404 – Backup function of steering software",
+        "On affected vehicles the material properties of the upper B-Pillar and the Beltline trim may not meet the specifications",
+        "SRPC2500 – Update battery management system control unit software"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "mercedes eqe": {
+      "recalls": 8,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 1299,
+      "latestRecall": "2025-09-08",
+      "yearRange": [
+        2021,
+        2025
+      ],
+      "topConcerns": [
+        "The thread of the towing device in the front or rear bumper of certain vehicles might not correspond to the specificatio",
+        "THE SOFTWARE OF THE COMMUNICATION MODULE MIGHT NOT MEET SPECIFICATIONS",
+        "SOFTWARE OF THE COMMUNICATION MODULE MAY NOT CORRESPOND WITH THE SPECIFICATIONS",
+        "The connection of the B-pillar trim to the structural inlay might not meet specifications",
+        "On affected vehicles software of the electric drivetrain might not meet specifications.",
+        "SRPC2512 - Bolting of Steering Coupling"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "mercedes eqs": {
+      "recalls": 13,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 3376,
+      "latestRecall": "2024-06-26",
+      "yearRange": [
+        2020,
+        2024
+      ],
+      "topConcerns": [
+        "THE CONFIGURATION OF THE MBUX SYSTEM MIGHT NOT MEET SPECIFICATIONS",
+        "THE CONFIGURATION OF THE MBUX SYSTEM MIGHT NOT MEET SPECIFICATIONS.",
+        "THE HANDS-OFF DETECTION MIGHT NOT DETECT WHEN THE DRIVER'S HANDS ARE AWAY FROM THE STEERING WHEEL",
+        "The thread of the towing device in the front or rear bumper of certain vehicles might not correspond to the specificatio",
+        "On certain vehicles the bolting of the rear seat belt buckles might be fastened with an insufficient tightening torque.",
+        "THE SOFTWARE OF THE COMMUNICATION MODULE MIGHT NOT MEET SPECIFICATIONS"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "mg zs ev": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 31387,
+      "latestRecall": "2025-11-01",
+      "yearRange": [
+        2020,
+        2024
+      ],
+      "topConcerns": [
+        "EMISSIONS DO NOT MEET REGULATORY REQUIREMENTS"
+      ],
+      "aliasUsed": "mg zs",
+      "inheritsICE": true
+    },
+    "nissan ariya": {
+      "recalls": 4,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 4582,
+      "latestRecall": "2025-11-20",
+      "yearRange": [
+        2022,
+        2025
+      ],
+      "topConcerns": [
+        "Ariya (FE0) Traction Motor",
+        "Ariya (FE0) Headlamp",
+        "On affected vehicles a potential software concern may result in the combination meter screen intermittently switching OF",
+        "On affected vehicles there is a potential for conductive fibrous shavings from the drive motors  slip ring assembly to m"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "peugeot e-208": {
+      "recalls": 17,
+      "physicalRecalls": 13,
+      "vehiclesAffected": 53624,
+      "latestRecall": "2026-03-09",
+      "yearRange": [
+        2019,
+        2026
+      ],
+      "topConcerns": [
+        "THE CALIBRATION OF THE ENGINE MANAGEMENT SOFTWARE COULD RESULT IN EMISSIONS OF NOx WHICH DO NOT COMPLY WITH REGULATORY L",
+        "THE FIXING OF THE FRONT WING WHEEL ARCH TRIM DOES NOT CONFORM TO SPECIFICATION",
+        "THE ROUTING OF THE REAR BRAKE PIPES MAY NOT CONFORM TO SPECIFICATION",
+        "THE STEERING GEOMETRY COULD BE INCORRECTLY SET",
+        "Peugeot 208- Evaporation test results on EB2FA engines.",
+        "Emission recall – On Board Diagnostics"
+      ],
+      "aliasUsed": "peugeot 208",
+      "inheritsICE": true
+    },
+    "peugeot e-2008": {
+      "recalls": 13,
+      "physicalRecalls": 9,
+      "vehiclesAffected": 52486,
+      "latestRecall": "2026-03-09",
+      "yearRange": [
+        2019,
+        2026
+      ],
+      "topConcerns": [
+        "On affected vehicles the AC compressor stator wiring could develop a fault leading to current loss inside the AC compres",
+        "THE UREA INJECTOR MAY BLOCK AND LEAD TO NOX EMISSIONS OUT OF REGULATORY LIMITS",
+        "THE CALIBRATION OF THE ENGINE MANAGEMENT SOFTWARE COULD RESULT IN EMISSIONS OF NOx WHICH DO NOT COMPLY WITH REGULATORY L",
+        "Emission recall – On Board Diagnostics",
+        "Peugeot DV5R Engines Camshaft Chain.",
+        "Traction Battery software"
+      ],
+      "aliasUsed": "peugeot 2008",
+      "inheritsICE": true
+    },
+    "polestar 2": {
+      "recalls": 3,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 3067,
+      "latestRecall": "2023-07-11",
+      "yearRange": [
+        2019,
+        2022
+      ],
+      "topConcerns": [
+        "HIGH VOLTAGE CONTACTORS IN THE BATTERY ENERGY CONTROL MODULE MAY OPEN DURING DRIVING",
+        "TIN PLATING ON BULK CAPACITOR TERMINALS COULD CAUSE SHORT CURCUIT AND STALLING WHILE DRIVING",
+        "A joint in the front suspension may have been incorrectly attached during the manufacturing process."
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "porsche taycan": {
+      "recalls": 12,
+      "physicalRecalls": 4,
+      "vehiclesAffected": 39451,
+      "latestRecall": "2025-07-08",
+      "yearRange": [
+        2018,
+        2025
+      ],
+      "topConcerns": [
+        "ARA5 - Checking high-voltage battery and replacing cell block module if necessary",
+        "THE FABRIC PROTECTIVE HOSE OF THE WIRING HARNESS OF THE FRONT SEATS CAN BE DAMAGED WHEN ADJUSTING THE SEAT IN THE LONGIT",
+        "ARB0 - Replacing brake hose on the left and right front axle",
+        "On affected vehicles due to insufficient sealing under certain circumstances liquid can enter the interior of the high-v",
+        "ARB6 recall campaign – Checking HVB cell modules and re-programming BMCe software",
+        "ASA6 - Check the air suspension strut on the front axle and rework if necessary"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "smart #1": {
+      "recalls": 1,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 2051,
+      "latestRecall": "2025-04-30",
+      "yearRange": [
+        2022,
+        2024
+      ],
+      "topConcerns": [
+        "Seat Belt Buckle"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "smart #3": {
+      "recalls": 1,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 443,
+      "latestRecall": "2025-04-30",
+      "yearRange": [
+        2023,
+        2024
+      ],
+      "topConcerns": [
+        "Seat Belt Buckle"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "tesla model 3": {
+      "recalls": 9,
+      "physicalRecalls": 7,
+      "vehiclesAffected": 94242,
+      "latestRecall": "2025-03-28",
+      "yearRange": [
+        2018,
+        2024
+      ],
+      "topConcerns": [
+        "SEAT BELT D RING",
+        "A LOSS OF LOW VOLTAGE SYSTEM SUPPORT MAY CAUSE THE AUDIO SUBSYSTEM TO BE UNAVAILABLE",
+        "THE BRAKE CALLIPER BOLTS MAY NOT BE SECURED TO THE CORRECT SPECIFICATION",
+        "THE FRONT SUSPENSION LATERAL LINK MAY BE INSUFFICIENTLY TORQUED",
+        "Update vehicle software to correct TPMS behaviour",
+        "THE UPPER STEERING COLUMN BOLT MAY NOT HAVE BEEN FITTED"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "tesla model s": {
+      "recalls": 7,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 28560,
+      "latestRecall": "2025-03-07",
+      "yearRange": [
+        2013,
+        2024
+      ],
+      "topConcerns": [
+        "LOSS OF POWER STEERING ASSISTANCE",
+        "PASSENGER AIRBAG MAY NOT DEPLOY AS INTENDED",
+        "WHEN THE eMMC REACHES ACCUMULATED LIFETIME WEAR THE CUSTOMER MAY EXPERIENCE A BLANK CENTRE DISPLAY",
+        "THE PROPELLANT IN THE FRONT PASSENGER AIRBAG INFLATOR MAY DEGRADE OVER TIME",
+        "PARKING BRAKE MAY NOT RELEASE CORRECTLY",
+        "MISALIGNMENT OF THE HOOD LATCH MAY PREVENT LATCHING OF THE SECONDARY LATCH"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "tesla model x": {
+      "recalls": 8,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 12856,
+      "latestRecall": "2025-03-28",
+      "yearRange": [
+        2015,
+        2024
+      ],
+      "topConcerns": [
+        "PASSENGER AIRBAG WILL NOT DEPLOY",
+        "WHEN THE eMMC REACHES ACCUMULATED LIFETIME WEAR THE CUSTOMER MAY EXPERIENCE A BLANK CENTRE DISPLAY",
+        "SEAT MAY NOT CORRECTLY LATCH",
+        "PARKING BRAKE MAY NOT RELEASE CORRECTLY",
+        "On certain MY 2021-2023 Model X vehicles the vehicle controller that detects the sensor voltage that indicates brake flu",
+        "Update Vehicle Firmware To Restore Post-Crash eCall Functionality"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "tesla model y": {
+      "recalls": 7,
+      "physicalRecalls": 3,
+      "vehiclesAffected": 83562,
+      "latestRecall": "2025-10-16",
+      "yearRange": [
+        2020,
+        2025
+      ],
+      "topConcerns": [
+        "THE FRONT SUSPENSION LATERAL LINK MAY BE INSUFFICIENTLY TORQUED",
+        "Update vehicle software to correct TPMS behaviour",
+        "A LOSS OF LOW VOLTAGE SYSTEM SUPPORT MAY CAUSE THE AUDIO SUBSYSTEM TO BE UNAVAILABLE",
+        "Update Vehicle Software To Rectify EPAS Functionality",
+        "Loss of Rearview Camera Display Recall",
+        "Update Vehicle Firmware to Remedy Anti Pinch Feature of Right Front Window"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "toyota bz4x": {
+      "recalls": 6,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 52486,
+      "latestRecall": "2025-12-01",
+      "yearRange": [
+        2021,
+        2025
+      ],
+      "topConcerns": [
+        "AFTER LOW MILEAGE USE ALL OF THE HUB BOLTS ON A WHEEL CAN LOOSEN TO THE POINT WHERE THE WHEEL CAN DETACH FROM THE VEHICL",
+        "LSS & TSS 3.0 Forward Recognition Camera on Multiple Models",
+        "Parking Assist ECU reprogram on multiple models",
+        "Camera Replacement on Multiple Models",
+        "On affected vehicles there is a possibility that the DCM may not complete the shutdown process within a specific period",
+        "Electric Compressor"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "vauxhall corsa-e": {
+      "recalls": 21,
+      "physicalRecalls": 19,
+      "vehiclesAffected": 1016567,
+      "latestRecall": "2026-03-09",
+      "yearRange": [
+        1999,
+        2026
+      ],
+      "topConcerns": [
+        "SEAT BELT LATCHING CONCERN",
+        "STEERING WHEEL CENTRE SCREW MAY NOT HAVE BEEN TIGHTENED CORRECTLY.",
+        "SEAT SECURITY CONCERN",
+        "WATER INGRESS INTO ABS  WIRING MAY CAUSE A SHORT CIRCUIT AND A FIRE",
+        "FRONT AIRBAG CONTROL UNIT CONCERN",
+        "STEERING MAY FAIL"
+      ],
+      "aliasUsed": "vauxhall corsa",
+      "inheritsICE": true
+    },
+    "vauxhall mokka-e": {
+      "recalls": 18,
+      "physicalRecalls": 11,
+      "vehiclesAffected": 35052,
+      "latestRecall": "2026-03-09",
+      "yearRange": [
+        2011,
+        2026
+      ],
+      "topConcerns": [
+        "FRONT SEAT LAP BELT PRE-TENSIONER MAY NOT FUNCTION AS INTENDED",
+        "TAIL LIGHTS MAY FAIL IF REAR BICYCLE CARRIER IS FOLDED BACK INCORRECTLY",
+        "STEERING WHEEL MAY DETACH",
+        "RISK OF FIRE",
+        "FRONT SEAT SIDE AIRBAG MAY DEPLOY INCORRECTLY",
+        "WINDSCREEN WIPERS MIGHT NOT FUNCTION CORRECTLY AT LOW TEMPERATURES"
+      ],
+      "aliasUsed": "vauxhall mokka",
+      "inheritsICE": true
+    },
+    "volkswagen id.3": {
+      "recalls": 4,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 2271,
+      "latestRecall": "2026-03-12",
+      "yearRange": [
+        2021,
+        2025
+      ],
+      "topConcerns": [
+        "POSSIBLE MISSING BEARING BUSH IN THE AREA OF THE STEERING WORM GEAR",
+        "Volkswagen AG has established that on a few ID.3 vehicles the front passenger airbag may not be securely bolted in place",
+        "Battery Check",
+        "Replace battery modules"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volkswagen id.4": {
+      "recalls": 3,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 23572,
+      "latestRecall": "2025-11-15",
+      "yearRange": [
+        2021,
+        2025
+      ],
+      "topConcerns": [
+        "POSSIBLE MISSING BEARING BUSH IN THE AREA OF THE STEERING WORM GEAR",
+        "Backrest bolted connection",
+        "Exterior door handle software update"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volkswagen id.5": {
+      "recalls": 1,
+      "physicalRecalls": 0,
+      "vehiclesAffected": 25031,
+      "latestRecall": "2025-11-15",
+      "yearRange": [
+        2023,
+        2024
+      ],
+      "topConcerns": [
+        "Exterior door handle software update"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volkswagen id.7": {
+      "recalls": 3,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 1630,
+      "latestRecall": "2025-11-15",
+      "yearRange": [
+        2023,
+        2025
+      ],
+      "topConcerns": [
+        "Backrest bolted connection",
+        "Exterior door handle software update",
+        "Replace front passenger airbag"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volkswagen id.buzz": {
+      "recalls": 1,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 312,
+      "latestRecall": "2025-06-09",
+      "yearRange": [
+        2022,
+        2025
+      ],
+      "topConcerns": [
+        "Replace front passenger airbag"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volvo c40": {
+      "recalls": 2,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 10285,
+      "latestRecall": "2025-06-23",
+      "yearRange": [
+        2021,
+        2025
+      ],
+      "topConcerns": [
+        "BCM2 SW – Safety Notice",
+        "There may be a potential software error in the brake control module."
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volvo ex30": {
+      "recalls": 3,
+      "physicalRecalls": 2,
+      "vehiclesAffected": 19639,
+      "latestRecall": "2026-02-10",
+      "yearRange": [
+        2023,
+        2025
+      ],
+      "topConcerns": [
+        "DHU Update",
+        "HV Battery",
+        "Seat Recliner"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volvo xc40 recharge": {
+      "recalls": 12,
+      "physicalRecalls": 6,
+      "vehiclesAffected": 65676,
+      "latestRecall": "2025-06-23",
+      "yearRange": [
+        2017,
+        2025
+      ],
+      "topConcerns": [
+        "POSSIBLE SOFTWARE ISSUE IN THE VEHICLE CONNECTIVITY MODULE (VCM)",
+        "THE STARTER MOTOR MAY ENGAGE INCORRECTLY",
+        "REAR SEAT BACK LOCK STRIKERS MAY BE MISSING ON BOTH SIDES OF THE SEAT",
+        "SOFTWARE ISSUE MEANS THAT AUTOMATIC EMERGENCY BRAKE SYSTEM MAY NOT ENGAGE",
+        "TWO NUTS ON THE BRAKE BOOSTER HAVE BEEN ASSEMBLED WITH INSUFFICIENT TORQUE",
+        "ONE OF THE NUTS SECURING THE BRAKE BOOSTER TO THE FIREWALL IS MISSING."
+      ],
+      "aliasUsed": "volvo xc40",
+      "inheritsICE": true
+    },
+    "mini aceman": {
+      "recalls": 6,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 1193,
+      "latestRecall": "2025-09-04",
+      "yearRange": [
+        2023,
+        2024
+      ],
+      "topConcerns": [
+        "Integrated Braking System",
+        "High-Voltage Battery Cell Module J01 J05",
+        "Replace the high-voltage battery cell module"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "ford explorer": {
+      "recalls": 13,
+      "physicalRecalls": 11,
+      "vehiclesAffected": 19722,
+      "latestRecall": "2026-02-24",
+      "yearRange": [
+        1995,
+        2025
+      ],
+      "topConcerns": [
+        "SPEED CONTROL DEACTIVATION SWITCH MAY OVERHEAT AND CATCH FIRE",
+        "FRONT STABILISER BAR LINKS.",
+        "ACCELERATOR PEDAL MAY JAM",
+        "THROTTLE MAY NOT RETURN TO IDLE WHEN CRUISE CONTROL IS DISENGAGED",
+        "DRIVERS SEAT MAY RECLINE UNEXPECTEDLY",
+        "23S55 - Explorer - Rear axle bolt potential fracture"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "genesis g80": {
+      "recalls": 2,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 995,
+      "latestRecall": "2024-07-22",
+      "yearRange": [
+        2020,
+        2024
+      ],
+      "topConcerns": [
+        "Front Seat Pre-tensioners may malfunction",
+        "The Integrated Charging Control Unit (ICCU) may become defective and stop charging the 12-volt battery which can result"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "toyota mirai": {
+      "recalls": 3,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 26575,
+      "latestRecall": "2025-12-01",
+      "yearRange": [
+        2015,
+        2025
+      ],
+      "topConcerns": [
+        "ELECTRIC FUEL CELL SYSTEM MAY STOP RUNNING",
+        "THE EMERGENCY CALLING SYSTEM (eCall) MAY NOT FUNCTION WHEN REQUIRED",
+        "Parking Assist ECU reprogram on multiple models"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    },
+    "volvo ex90": {
+      "recalls": 3,
+      "physicalRecalls": 1,
+      "vehiclesAffected": 370,
+      "latestRecall": "2025-10-31",
+      "yearRange": [
+        2023,
+        2025
+      ],
+      "topConcerns": [
+        "Headlamp SW",
+        "2nd Row Seat Bolts",
+        "POT Separation"
+      ],
+      "aliasUsed": null,
+      "inheritsICE": false
+    }
+  }
+}

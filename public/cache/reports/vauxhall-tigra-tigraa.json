@@ -1,0 +1,167 @@
+{
+  "carName": "Vauxhall Tigra",
+  "slug": "vauxhall-tigra-tigraa",
+  "generationContext": "Tigra Mk1 (1994\u20132000)",
+  "generatedAt": "2026-03-25T18:29:03.776Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Tigra",
+      "year": 1999,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "90-106 hp",
+        "mpg": "30-40 mpg",
+        "reliabilityScore": "Average for its age, based on Corsa B platform",
+        "safetyRating": "Not formally rated by modern standards; Corsa B base achieved 2 stars in 1997 Euro NCAP."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Puma (Mk1)",
+          "Fiat Coupe",
+          "Mazda MX-5 (NA/NB)"
+        ],
+        "bestValueYear": "1999",
+        "commonIssues": [
+          "Rust (sills, wheel arches, boot floor)",
+          "Head gasket failure (especially 1.6L engine)",
+          "Electrical gremlins (windows, central locking)",
+          "Worn suspension bushes",
+          "Water pump leaks"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "1.6 16v",
+        "maxOwners": 5,
+        "modelReasoning": "The Vauxhall Tigra Mk1 is a fantastic little coupe if you're looking for something fun, stylish, and incredibly affordable. It's based on the Corsa B, which means parts are generally cheap and easy to find, and many mechanics are familiar with them. It's not going to win any races, but it's nippy enough for city driving and B-roads, offering a surprisingly engaging drive for its price. Plus, its distinctive looks still turn heads today!",
+        "priceAnalysis": "These cars are now firmly in the 'cheap classic' or 'affordable fun car' category. You can find running examples for under \u00a31,000, but expect to pay between \u00a31,500 and \u00a32,500 for a well-maintained car with a decent MOT history. Prices are unlikely to drop much further, and exceptional examples might even start to appreciate slightly.",
+        "runningCosts": "Running costs are generally low. Fuel economy is decent for a petrol engine of its era (30-40 mpg). Road tax (VED) for a car of this age is typically around \u00a3200-\u00a3250 per year, depending on the exact year and engine size. Insurance can be surprisingly affordable, especially if you opt for classic car insurance, but always get quotes. Maintenance is cheap thanks to shared Corsa parts, but be prepared for age-related wear and tear.",
+        "targetPrice": 1800,
+        "trimReasoning": "The 1.6 16v engine is the one to go for. It offers a noticeable boost in performance over the 1.4L without a significant penalty in fuel economy or running costs. It makes the car feel much more lively and enjoyable, especially on twisty roads. Features didn't vary hugely between trims, so the engine is the main differentiator for driving pleasure."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric windows",
+            "Power steering",
+            "Central locking",
+            "Driver's airbag",
+            "Alloy wheels (optional)"
+          ],
+          "name": "1.4 16v",
+          "priceNew": 12000,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Electric windows",
+            "Power steering",
+            "Central locking",
+            "Driver's airbag",
+            "Front fog lights",
+            "Sport seats",
+            "Alloy wheels (standard)"
+          ],
+          "name": "1.6 16v",
+          "priceNew": 13500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Electric windows",
+            "Power steering",
+            "Central locking",
+            "Driver's airbag",
+            "Front fog lights",
+            "Sport seats",
+            "Unique alloy wheels",
+            "Leather steering wheel",
+            "CD player"
+          ],
+          "name": "Exclusiv 1.6 16v",
+          "priceNew": 14500,
+          "priceUsed": 2200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": -2.8,
+            "value": 1750,
+            "year": "2027"
+          },
+          {
+            "percentage": -2.8,
+            "value": 1750,
+            "year": "2028"
+          },
+          {
+            "percentage": 2.8,
+            "value": 1850,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.3,
+            "value": 1950,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its major depreciation curve. It's already at the bottom, meaning you're unlikely to lose much money on it, and a well-maintained example could even see a slight increase in value over the next few years as it becomes more of a recognised classic.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1750,
+          "source": "AutoTrader",
+          "title": "1999 Vauxhall Tigra 1.6 16v, FSH, Low Owners",
+          "url": "https://www.autotrader.co.uk/car-details/1999-vauxhall-tigra-1.6-16v-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1400,
+          "source": "Motors.co.uk Dealer",
+          "title": "1998 Vauxhall Tigra 1.4 16v, Good Runner",
+          "url": "https://www.motors.co.uk/car-details/1998-vauxhall-tigra-1.4-16v-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 2100,
+          "source": "Independent Dealer",
+          "title": "2000 Vauxhall Tigra 1.6 16v Exclusiv, Excellent Condition",
+          "url": "https://www.independentdealer.co.uk/car-details/2000-vauxhall-tigra-1.6-16v-exclusiv-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

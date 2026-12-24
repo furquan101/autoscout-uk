@@ -1,0 +1,164 @@
+{
+  "carName": "BMW M3",
+  "slug": "bmw-m3-f80",
+  "generationContext": "F80 M3 (2014\u20132018)",
+  "generatedAt": "2026-03-25T19:31:43.985Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M3",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "425-444 hp",
+        "mpg": "28-32 mpg (combined)",
+        "reliabilityScore": "Good, but requires diligent maintenance",
+        "safetyRating": "5-star Euro NCAP for the base 3 Series (F30) it's based on"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG C63",
+          "Audi RS4 Avant",
+          "Alfa Romeo Giulia Quadrifoglio"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Crank hub failure (rare but serious, often addressed by aftermarket solutions)",
+          "Charge pipe cracking (common failure point, often replaced with stronger aftermarket parts)",
+          "EDC (Electronic Damper Control) suspension issues (can lead to expensive repairs)",
+          "Differential leaks (check for fluid around the rear differential)",
+          "Rod bearing wear (less common on the S55 engine than its predecessor, but still a consideration for high mileage or tracked cars)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "M3 Competition",
+        "maxOwners": 2,
+        "modelReasoning": "The F80 generation BMW M3 is a fantastic performance saloon, offering a thrilling driving experience with its S55 twin-turbo inline-six engine. It's incredibly capable on track yet comfortable enough for daily driving. The 2017 model year is a sweet spot as it benefits from the LCI (Life Cycle Impulse) updates introduced in late 2015/early 2016, which included minor cosmetic tweaks and iDrive 5.0, while still being more affordable than the later 2018 models. It's a proper driver's car that delivers serious performance and a premium feel.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a well-maintained 2017 F80 M3 Competition with around 30,000-50,000 miles should sit comfortably in the \u00a335,000-\u00a340,000 range. Standard M3 models will be a bit less, typically \u00a332,000-\u00a336,000. This is a significant drop from its new price and offers excellent value for the performance.",
+        "runningCosts": "Running an M3 isn't cheap, but it's part of the performance car experience. Fuel costs for super unleaded will be around 22-25p per mile, so expect to spend roughly \u00a32,200-\u00a32,500 annually if you do 10,000 miles. Road tax for a 2017 model will be \u00a3190 per year (as the premium car tax surcharge would have expired). Insurance is highly variable but budget \u00a31,000-\u00a32,500+ annually depending on your driver profile and location. Maintenance requires specialist servicing, and performance tyres (\u00a3250-\u00a3400 each) and brake components will be significantly more expensive than a regular car. Budget \u00a31,000-\u00a32,000 annually for routine maintenance and potential wear items. Overall, expect annual running costs to be in the region of \u00a34,000-\u00a36,000+, excluding depreciation.",
+        "targetPrice": 38500,
+        "trimReasoning": "The M3 Competition trim is definitely the one to go for if your budget allows. It brings a power bump (from 425hp to 444hp), revised Adaptive M Suspension, a sportier exhaust system, and lighter M Sport seats, making an already brilliant car even sharper and more engaging. The subtle visual enhancements also give it a more aggressive stance, and it tends to hold its value slightly better than the standard M3."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.0L Twin-Turbo S55 Engine (425hp)",
+            "Adaptive M Suspension",
+            "M Differential",
+            "19-inch Alloy Wheels",
+            "Leather Upholstery",
+            "iDrive Infotainment System with Navigation"
+          ],
+          "name": "M3 (Standard)",
+          "priceNew": 56175,
+          "priceUsed": 34000
+        },
+        {
+          "features": [
+            "3.0L Twin-Turbo S55 Engine (444hp)",
+            "Revised Adaptive M Suspension",
+            "Sport Exhaust System",
+            "Lightweight M Sport Seats",
+            "20-inch Star-spoke Alloy Wheels",
+            "Enhanced M Differential Tuning"
+          ],
+          "name": "M3 Competition",
+          "priceNew": 60175,
+          "priceUsed": 38500
+        },
+        {
+          "features": [
+            "Heated Steering Wheel",
+            "Head-up Display",
+            "Rear Sunblinds",
+            "Adaptive LED Headlights",
+            "Comfort Access",
+            "Wireless Charging"
+          ],
+          "name": "M3 (Standard with Executive Pack)",
+          "priceNew": 59000,
+          "priceUsed": 36000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 38500,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.09,
+            "value": 35000,
+            "year": "2027"
+          },
+          {
+            "percentage": 8.57,
+            "value": 32000,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.81,
+            "value": 29500,
+            "year": "2029"
+          },
+          {
+            "percentage": 6.78,
+            "value": 27500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The F80 M3 has already gone through its steepest depreciation curve. Buying a 2017 model now means you're getting it at a point where its value is stabilising. While it will continue to depreciate, the rate will be much slower than a newer M3, making it a relatively strong hold for its segment. You're buying into a mature market for this generation.",
+        "totalValueLostPercent": 28.57
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38500,
+          "price": 39000,
+          "source": "AutoTrader",
+          "title": "2017 BMW M3 3.0 BiTurbo Competition DCT (s/s) 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45200,
+          "price": 34500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 BMW M3 3.0 BiTurbo DCT (s/s) 4dr",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 30100,
+          "price": 42000,
+          "source": "Independent Dealer",
+          "title": "2018 BMW M3 3.0 BiTurbo Competition DCT (s/s) 4dr",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

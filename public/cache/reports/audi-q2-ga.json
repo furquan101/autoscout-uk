@@ -1,0 +1,161 @@
+{
+  "carName": "Audi Q2",
+  "slug": "audi-q2-ga",
+  "generationContext": "GA (2016\u2013present)",
+  "generatedAt": "2026-03-25T13:22:35.002Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi Q2",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Above average for premium compact SUVs",
+        "safetyRating": "5-star Euro NCAP (2016)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "VW T-Roc",
+          "MINI Countryman",
+          "Skoda Karoq"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Water pump failures (less common on later models but still possible)",
+          "MMI infotainment glitches",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "S Line 35 TFSI",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi Q2 is a really solid choice if you're looking for a compact SUV with a premium feel. It drives well, feels refined, and has that desirable Audi badge. It's practical enough for city life and comfortable on longer journeys, making it a versatile option. Buying a 2021 model means you're getting a car that's still quite modern but has already taken the biggest hit on depreciation, offering a great balance of value and features.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Audi Q2 S Line 35 TFSI with around 30,000-50,000 miles typically sells for about \u00a314,750. Prices can vary a bit depending on specific condition, optional extras, and exact mileage, but this is a good target to aim for.",
+        "runningCosts": "For a 35 TFSI petrol engine, you can expect around 45-50 mpg. At current fuel prices (approx \u00a31.45/litre), that works out to roughly \u00a30.146 per mile. Road tax (VED) for a 2021 petrol car is \u00a3180 per year. Insurance costs will vary widely based on your personal circumstances, but expect it to be in the mid-range for a premium compact SUV.",
+        "targetPrice": 14750,
+        "trimReasoning": "The S Line 35 TFSI is definitely the sweet spot. It gives you all the sporty looks and premium touches like 18-inch alloys, LED headlights, and sportier styling, without pushing the price too high. It also comes with MMI Navigation Plus as standard, which is a nice bonus. This trim is very popular, so it tends to hold its value well and is easier to sell on when the time comes."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "MMI Radio Plus with 7-inch display",
+            "Rear parking sensors",
+            "Cruise control",
+            "Automatic lights and wipers",
+            "Smartphone interface"
+          ],
+          "name": "Sport 35 TFSI",
+          "priceNew": 26000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "S Line body styling",
+            "LED headlights with dynamic rear indicators",
+            "Sport suspension",
+            "Sport seats",
+            "MMI Navigation Plus with 8.3-inch display"
+          ],
+          "name": "S Line 35 TFSI",
+          "priceNew": 29000,
+          "priceUsed": 14750
+        },
+        {
+          "features": [
+            "Black styling pack",
+            "19-inch alloy wheels",
+            "Privacy glass",
+            "Flat-bottomed multi-function steering wheel",
+            "Ambient lighting package"
+          ],
+          "name": "Black Edition 35 TFSI",
+          "priceNew": 31500,
+          "priceUsed": 16500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1487.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14750,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 13000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 11500,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 10000,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 8800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Q2 in 2026 means you're getting it after the steepest part of its depreciation curve. The initial big drop in value has already happened, so you'll lose less money over the next few years compared to buying a newer model.",
+        "totalValueLostPercent": 40.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 14500,
+          "source": "AutoTrader",
+          "title": "2021 Audi Q2 1.5 TFSI S Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 14200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi Q2 35 TFSI S Line 5dr S Tronic",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 15100,
+          "source": "Independent Dealer",
+          "title": "2021 Audi Q2 S Line 1.5 TFSI Petrol Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

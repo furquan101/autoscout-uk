@@ -1,0 +1,163 @@
+{
+  "carName": "Seat Leon",
+  "slug": "seat-leon",
+  "generatedAt": "2026-03-24T15:39:06.198Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Leon",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "130-150 hp",
+        "mpg": "35\n\u201339 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Skoda Octavia",
+          "Ford Focus"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (often fixed with software updates)",
+          "Potential DSG gearbox issues on some models (check for smooth shifts)",
+          "Water pump failures (a known VW Group issue, though less common on newer models)"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "FR",
+        "maxOwners": 2,
+        "modelReasoning": "The Seat Leon is a fantastic choice if you're looking for something that's a bit more stylish and sporty than a VW Golf, but still offers that solid German engineering underneath. It's practical for everyday life, handles well, and generally has a good reputation for reliability. Plus, it tends to be a bit cheaper than a comparable Golf, offering great value.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old model with average mileage, you should aim to pay around \u00a312,720 for a 2021 Seat Leon FR. Prices can vary a bit depending on condition, exact mileage, and specific options, but this is a solid target. You might find SE models a bit cheaper and Xcellence trims slightly more expensive.",
+        "runningCosts": "For a 1.5 TSI petrol model, you're looking at roughly 18p per mile for fuel, based on current petrol prices and real-world MPG. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance costs will vary a lot depending on your age, location, and driving history, but expect to pay somewhere in the region of \u00a3450-\u00a3800 annually.",
+        "targetPrice": 12720,
+        "trimReasoning": "The FR trim is definitely the sweet spot for the Leon. It gives you a sportier look with bigger alloy wheels and more aggressive styling, plus you get a nicer interior with sports seats and a larger infotainment screen. It feels a bit more special than the entry-level SE without jumping up to the top-tier Xcellence, which often doesn't add enough extra value for the price difference. It's also a very popular trim, which helps with resale value down the line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "LED headlights",
+            "8.25-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control"
+          ],
+          "name": "SE",
+          "priceNew": 20000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sportier styling (bumpers, grille)",
+            "Sports suspension",
+            "Full LED headlights",
+            "10-inch touchscreen infotainment",
+            "Ambient interior lighting",
+            "Sport seats"
+          ],
+          "name": "FR",
+          "priceNew": 23000,
+          "priceUsed": 12720
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Chrome exterior accents",
+            "Keyless entry and start",
+            "Heated front seats",
+            "Adaptive cruise control",
+            "Rear view camera",
+            "Microsuede upholstery"
+          ],
+          "name": "Xcellence",
+          "priceNew": 24000,
+          "priceUsed": 13800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1005,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12720,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.4,
+            "value": 11500,
+            "year": "2027"
+          },
+          {
+            "percentage": 81.8,
+            "value": 10400,
+            "year": "2028"
+          },
+          {
+            "percentage": 74.7,
+            "value": 9500,
+            "year": "2029"
+          },
+          {
+            "percentage": 68.4,
+            "value": 8700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Seat Leon like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much more financially sensible purchase. You'll still see some depreciation, but it won't be as steep as buying new.",
+        "totalValueLostPercent": 31.6
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 41200,
+          "price": 12595,
+          "source": "AutoTrader",
+          "title": "2021 SEAT Leon 1.5 TSI EVO FR 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 46800,
+          "price": 11250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 SEAT Leon 1.0 TSI SE Dynamic 5dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 36500,
+          "price": 13799,
+          "source": "Independent Dealer",
+          "title": "2021 SEAT Leon 1.5 TSI EVO Xcellence 5dr DSG",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234568"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

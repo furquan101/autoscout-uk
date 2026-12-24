@@ -1,0 +1,163 @@
+{
+  "carName": "Seat Cordoba",
+  "slug": "seat-cordoba-6k",
+  "generationContext": "First Generation (1993\u20132002)",
+  "generatedAt": "2026-03-25T17:57:18.325Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Cordoba",
+      "year": 2000,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-100 hp",
+        "mpg": "35-45 mpg",
+        "reliabilityScore": "3/5 (Average for its age)",
+        "safetyRating": "Not rated by modern Euro NCAP standards"
+      },
+      "recommendation": {
+        "alternatives": [
+          "VW Polo (Mk3)",
+          "Skoda Fabia (Mk1)",
+          "Ford Fiesta (Mk4/Mk5)",
+          "Vauxhall Corsa (B/C)"
+        ],
+        "bestValueYear": "2000",
+        "commonIssues": [
+          "Rust (sills, wheel arches, fuel filler neck)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Suspension wear (bushes, shock absorbers)",
+          "Cooling system issues (radiator, water pump)",
+          "Power steering pump leaks",
+          "Ignition coil failures (on some engines)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "SX",
+        "maxOwners": 4,
+        "modelReasoning": "The Seat Cordoba from the late 90s/early 2000s is essentially a VW Polo with a boot, offering solid, no-frills motoring for very little money. It benefits from tried-and-tested VW Group mechanicals, meaning parts are generally easy to find and mechanics are familiar with them. It's a simple, honest car that's cheap to buy and run, making it a great budget option for a first car or a reliable second run-around. The 2000 model year is a sweet spot as it's late in the first generation, meaning it benefited from any mid-cycle improvements and fixes, but still retains the simple, robust engineering of the era.",
+        "priceAnalysis": "Prices for the Cordoba are very low, reflecting its age. You're looking at cars that are bought more on condition and service history than specific mileage or trim. Expect to pay a few hundred to a couple of thousand pounds. The market is very small, so finding a good, well-maintained one might take some searching. Don't be afraid to haggle, as these cars often sit on forecourts for a while.",
+        "runningCosts": "Fuel: Expect around 35-45 mpg, so at current petrol prices (around \u00a31.45/litre or \u00a36.59/gallon), that's roughly 15-18 pence per mile. Road Tax (VED): For cars registered before March 2001, it's usually based on engine size. For a 1.4L or 1.6L, expect around \u00a3180-\u00a3200 per year. Insurance: Groupings are low, but for younger drivers, it can still be a factor. Overall, it's one of the cheapest cars to run on a basic level, especially if you can do some minor maintenance yourself.",
+        "targetPrice": 1200,
+        "trimReasoning": "The SX trim often came with a slightly sportier feel and a few more creature comforts like alloy wheels, electric windows, and sometimes air conditioning, which were considered luxuries back then. It offers a bit more character and convenience than the basic models without significantly increasing the price or complexity, making it the best value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual windows",
+            "Basic radio/cassette",
+            "Steel wheels",
+            "Driver's airbag"
+          ],
+          "name": "CL",
+          "priceNew": 0,
+          "priceUsed": 700
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Power steering",
+            "Body-coloured bumpers",
+            "Passenger airbag (optional)"
+          ],
+          "name": "SE",
+          "priceNew": 0,
+          "priceUsed": 1000
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Sport seats",
+            "Electric windows (front/rear)",
+            "Air conditioning (optional)",
+            "Front fog lights",
+            "ABS"
+          ],
+          "name": "SX",
+          "priceNew": 0,
+          "priceUsed": 1300
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 8.3,
+            "value": 1100,
+            "year": "2027"
+          },
+          {
+            "percentage": 16.7,
+            "value": 1000,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 900,
+            "year": "2029"
+          },
+          {
+            "percentage": 33.3,
+            "value": 800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It's unlikely to lose significant value from your purchase price, assuming you maintain it well. In fact, a well-preserved example might even hold its value or slightly increase over time as fewer good examples remain, especially if it's a desirable trim or engine. The projected loss is minimal compared to newer cars.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 995,
+          "source": "Independent Dealer",
+          "title": "2000 Seat Cordoba 1.4 SE Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1250,
+          "source": "AutoTrader",
+          "title": "1999 Seat Cordoba 1.6 SX Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 125000,
+          "price": 750,
+          "source": "Motors.co.uk",
+          "title": "2001 Seat Cordoba 1.4 CL Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

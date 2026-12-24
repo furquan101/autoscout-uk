@@ -1,0 +1,161 @@
+{
+  "carName": "MG ZR",
+  "slug": "mg-zr-gen1",
+  "generationContext": "1st Generation (2001\u20132005)",
+  "generatedAt": "2026-03-25T17:16:53.026Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG ZR",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "160 bhp (for 160 trim)",
+        "mpg": "Around 32-38 MPG",
+        "reliabilityScore": "Mixed - known for specific issues",
+        "safetyRating": "3 Stars (Euro NCAP 2001 for Rover 25)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta ST (Mk5)",
+          "Vauxhall Corsa VXR (Corsa C GSI)",
+          "Renault Clio 172/182"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Head gasket failure (K-series engine)",
+          "Rust (sills, arches, subframes)",
+          "Electrical gremlins (windows, central locking)",
+          "Suspension bushes/components wear",
+          "Coolant leaks"
+        ],
+        "idealMileage": "70,000\n\u2013110,000 miles",
+        "idealTrim": "160",
+        "maxOwners": 4,
+        "modelReasoning": "The MG ZR, especially from the 2001-2005 generation, is a bit of a cult classic in the UK. It's essentially a sportier version of the Rover 25, offering a fun, engaging driving experience for very little money. It's lightweight, handles well, and the higher-powered versions can be surprisingly quick. It's a great choice if you're looking for a cheap, characterful hot hatch that's easy to work on, but you need to be aware of its quirks and common issues. The 2004 model year benefits from being later in the production run, potentially having some minor refinements over earlier models.",
+        "priceAnalysis": "Prices for the MG ZR are now at rock bottom, making it incredibly affordable to buy. You'll find most examples ranging from \u00a3800 for a runner with some issues, up to \u00a32,500-\u00a33,500 for a really clean, well-maintained 160 model. The key is condition and service history, not just the year or mileage. Don't expect to pay more than \u00a32,000 for a good, usable example.",
+        "runningCosts": "For a petrol engine, expect fuel costs of around 18-22 pence per mile (based on 35 MPG and \u00a31.45/litre petrol). Road tax (VED) for a 2004 1.8L ZR 160 would be around \u00a3325 per year. Insurance can be a bit higher, especially for younger drivers, due to its 'hot hatch' image, so always get quotes. Maintenance costs can be low if you're handy, but budget for potential head gasket work if it hasn't been done or upgraded, as this is a common and significant repair.",
+        "targetPrice": 1800,
+        "trimReasoning": "The ZR 160 is the one to go for if you want the full experience. It comes with the most powerful 1.8-litre VVC engine, giving it proper hot hatch performance. You also get better brakes, sportier suspension, and usually a nicer interior spec. While the 105 and 120 are still fun, the 160 truly embodies the ZR spirit and is becoming more sought after by enthusiasts, meaning it might hold its value better."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.4L K-Series engine (103bhp)",
+            "Sport suspension",
+            "16-inch alloy wheels",
+            "Electric front windows"
+          ],
+          "name": "MG ZR 105",
+          "priceNew": 0,
+          "priceUsed": 1000
+        },
+        {
+          "features": [
+            "1.8L K-Series engine (118bhp)",
+            "Sport suspension",
+            "17-inch alloy wheels",
+            "Half-leather sports seats",
+            "Electric front windows"
+          ],
+          "name": "MG ZR 120",
+          "priceNew": 0,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "1.8L VVC K-Series engine (158bhp)",
+            "Uprated brakes",
+            "Full leather sports seats",
+            "17-inch 'Straights' alloy wheels",
+            "Electric windows",
+            "Air conditioning"
+          ],
+          "name": "MG ZR 160",
+          "priceNew": 0,
+          "priceUsed": 2000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 94.4,
+            "value": 1700,
+            "year": "2027"
+          },
+          {
+            "percentage": 88.9,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 83.3,
+            "value": 1500,
+            "year": "2029"
+          },
+          {
+            "percentage": 77.8,
+            "value": 1400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "At this age, the car has largely bottomed out in depreciation. Its value will be heavily dependent on condition, service history, and originality. Well-maintained, low-owner examples, especially the 160, might even see a slight appreciation among enthusiasts, but for most, expect a very slow decline or stable value if kept in good order.",
+        "totalValueLostPercent": 88
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 95000,
+          "price": 1995,
+          "source": "Independent Dealer",
+          "title": "2004 MG ZR 160 1.8 VVC 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 80000,
+          "price": 1250,
+          "source": "Private Seller",
+          "title": "2003 MG ZR 105 1.4 3dr",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 1600,
+          "source": "Motors.co.uk Dealer",
+          "title": "2005 MG ZR 120 1.8 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

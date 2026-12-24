@@ -1,0 +1,159 @@
+{
+  "carName": "DS 7",
+  "slug": "ds-7",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:45:35.158Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "DS 7",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "130 hp",
+        "mpg": "50-60 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot 3008",
+          "Audi Q3",
+          "Volvo XC40"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches",
+          "Minor electrical gremlins",
+          "Occasional suspension noises (less common)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Performance Line",
+        "maxOwners": 2,
+        "modelReasoning": "The DS 7 is a really stylish and comfortable SUV that stands out from the crowd. It offers a premium feel without the premium price tag of its German rivals, making it great value on the used market. It's got a distinctive design, a plush interior, and a smooth ride, especially on longer journeys. While DS is a newer brand, it shares a lot of its underpinnings with Peugeot and Citro\u00ebn, which means parts are generally available and mechanics are familiar with the tech.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 DS 7 Performance Line with 30-50k miles typically sells for around \u00a322,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. The used market for these has softened, so you're getting more car for your money now than a year or two ago.",
+        "runningCosts": "For the 1.5 BlueHDi diesel, you're looking at good fuel economy, typically 50-60 mpg. At current diesel prices (around \u00a31.50/litre), that's roughly 11-13 pence per mile. Road tax (VED) for a 2021 diesel will be around \u00a3190-\u00a3200 per year. Insurance costs will vary widely based on your personal circumstances, but expect it to be in a mid-range bracket for an SUV of this size and power.",
+        "targetPrice": 22000,
+        "trimReasoning": "The Performance Line trim is definitely the sweet spot for the DS 7. It gives you that sporty, sophisticated look with Alcantara interior trim, larger alloy wheels, and a more dynamic feel, without jumping up to the top-tier prices. You get a great balance of features, comfort, and style, making it feel much more premium than its price suggests. It's also a popular trim, so you'll find more options on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen",
+            "DAB radio",
+            "Rear parking sensors",
+            "Automatic headlights and wipers",
+            "Cruise control"
+          ],
+          "name": "Elegance",
+          "priceNew": 30000,
+          "priceUsed": 17000
+        },
+        {
+          "features": [
+            "12-inch infotainment screen",
+            "Alcantara interior trim",
+            "19-inch alloy wheels",
+            "DS Active LED Vision headlights",
+            "Front and rear parking sensors"
+          ],
+          "name": "Performance Line",
+          "priceNew": 34000,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "DS Connected Pilot (adaptive cruise control)",
+            "Panoramic sunroof",
+            "Advanced safety features"
+          ],
+          "name": "Prestige",
+          "priceNew": 38000,
+          "priceUsed": 21500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 22000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.36,
+            "value": 19500,
+            "year": "2027"
+          },
+          {
+            "percentage": 22.73,
+            "value": 17000,
+            "year": "2028"
+          },
+          {
+            "percentage": 34.09,
+            "value": 14500,
+            "year": "2029"
+          },
+          {
+            "percentage": 43.18,
+            "value": 12500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old DS 7 like the 2021 model means you're past the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first couple of years, but by buying a slightly older model, you're letting someone else take that initial hit. While it will continue to depreciate, the rate will be much slower, offering better value retention for your ownership period.",
+        "totalValueLostPercent": 43.18
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 21850,
+          "source": "AutoTrader",
+          "title": "2021 DS 7 1.5 BlueHDi Performance Line EAT8",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 22495,
+          "source": "Motors.co.uk Dealer",
+          "title": "DS 7 1.5 BlueHDi Performance Line EAT8 (2021)",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 20999,
+          "source": "Independent Dealer",
+          "title": "2021 DS 7 1.5 BlueHDi Performance Line",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

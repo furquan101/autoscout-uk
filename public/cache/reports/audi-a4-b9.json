@@ -1,0 +1,166 @@
+{
+  "carName": "Audi A4",
+  "slug": "audi-a4-b9",
+  "generationContext": "B9 (2016\u2013present)",
+  "generatedAt": "2026-03-25T12:34:05.015Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A4",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "148 bhp",
+        "mpg": "30-34 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (G20)",
+          "Mercedes-Benz C-Class (W205)",
+          "Skoda Octavia vRS"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "S-Tronic (DSG) gearbox issues: Some early B9 models can have mechatronic unit failures or rough shifts. Listen for clunks or hesitation.",
+          "Water pump leaks: A known issue across many VAG engines, leading to coolant loss. Check coolant levels regularly.",
+          "MMI (infotainment) glitches: Freezing screens or connectivity problems. Test all functions thoroughly.",
+          "DPF (Diesel Particulate Filter) issues: If considering a diesel, ensure it's had regular longer runs to prevent blockages.",
+          "Suspension components: Check for knocking noises over bumps, indicating worn bushes or linkages, especially with sportier S Line suspension."
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi A4 (B9 generation) is a fantastic choice if you're after a premium saloon that blends comfort, technology, and a refined driving experience. It feels really well-built inside and out, making longer journeys a breeze. It's a step up from mainstream brands in terms of interior quality and road presence, and it holds its value reasonably well for a premium car once it's a few years old. The 2020 model is a sweet spot, having benefited from mid-cycle updates and having already taken its biggest depreciation hit.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Audi A4 S Line 35 TFSI with around 40,000-50,000 miles should be around \u00a318,375. Prices can vary by \u00a31,500-\u00a33,000 depending on exact mileage, condition, optional extras, and dealer. Always compare similar cars and don't be afraid to negotiate, especially if you find minor imperfections.",
+        "runningCosts": "For the 35 TFSI petrol, expect around 30-34 mpg in real-world mixed driving. At current UK petrol prices (approx. \u00a31.48/litre), that works out to roughly 20-25 pence per mile. Road Tax (VED) for a 2020 model with 163 g/km CO2 will be \u00a3190 per year. Insurance will vary widely based on your age, location, and driving history, but expect it to be in the mid-range for a premium car, likely \u00a3600-\u00a31,000+ annually. Audi servicing can be more expensive than mainstream brands; budget for around \u00a3250-\u00a3400 for a minor service and \u00a3450-\u00a3700 for a major service, plus potential costs for wear-and-tear items like tyres and brakes.",
+        "targetPrice": 18375,
+        "trimReasoning": "The S Line trim is definitely the sweet spot. It gives you that sporty look with more aggressive bumpers and bigger wheels, plus a sportier suspension (which can be firm for some, but many love it). Inside, you get sport seats and S Line badging, making it feel a bit more special than the entry-level trims, without jumping to the much higher running costs of the S4 or RS4. It's also very popular on the used market, making it easier to sell later."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "MMI Navigation Plus with 10.1-inch touchscreen",
+            "Audi Virtual Cockpit",
+            "Cruise control",
+            "Front and rear parking sensors",
+            "Heated front seats",
+            "3-zone climate control"
+          ],
+          "name": "Technik",
+          "priceNew": 32000,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "S Line exterior styling (sport bumpers, side skirts)",
+            "19-inch alloy wheels",
+            "Sport suspension",
+            "Sport seats with S Line embossing",
+            "Perforated leather steering wheel",
+            "Privacy glass",
+            "LED interior lighting pack"
+          ],
+          "name": "S Line",
+          "priceNew": 35500,
+          "priceUsed": 18375
+        },
+        {
+          "features": [
+            "Black styling pack (grille, window surrounds, door mirrors)",
+            "Titanium grey 19-inch alloy wheels",
+            "Flat-bottomed steering wheel",
+            "Piano black inlays",
+            "Bang & Olufsen 3D Sound System",
+            "Extended LED interior lighting pack"
+          ],
+          "name": "Black Edition",
+          "priceNew": 37500,
+          "priceUsed": 20500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1593,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18375,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 16500,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 14800,
+            "year": "2028"
+          },
+          {
+            "percentage": 72,
+            "value": 13300,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 12000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 Audi A4 now means you're getting a car that's already taken its biggest depreciation hit. The steepest part of the value curve is usually in the first 3-4 years. From here, the value loss will be more gradual, making it a smarter purchase for long-term ownership compared to buying new or nearly new.",
+        "totalValueLostPercent": 34.7
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 18750,
+          "source": "AutoTrader",
+          "title": "2020 Audi A4 35 TFSI S Line 4dr S Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/2020-audi-a4-s-line-petrol-birmingham"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 58000,
+          "price": 16995,
+          "source": "Motors.co.uk",
+          "title": "2020 Audi A4 35 TFSI Technik 4dr S Tronic",
+          "url": "https://www.motors.co.uk/car-details/2020-audi-a4-technik-petrol-manchester"
+        },
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 49000,
+          "price": 17999,
+          "source": "Independent Dealer",
+          "title": "2020 Audi A4 35 TFSI S Line Black Edition 4dr S Tronic",
+          "url": "https://www.independentdealer.co.uk/car-details/2020-audi-a4-s-line-black-edition-london"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

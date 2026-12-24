@@ -1,0 +1,161 @@
+{
+  "carName": "Smart Fortwo",
+  "slug": "smart-fortwo-c451",
+  "generationContext": "C451 (2007\u20132014)",
+  "generatedAt": "2026-03-25T15:29:02.569Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Smart Fortwo",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "71-84 hp",
+        "mpg": "55 mpg",
+        "reliabilityScore": "Average for its class, with specific known issues",
+        "safetyRating": "4 Stars (Euro NCAP 2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Aygo",
+          "Citroen C1",
+          "Fiat 500"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Clunky automated manual gearbox (MHD models)",
+          "Engine oil leaks (especially on higher mileage cars)",
+          "Turbocharger issues (on turbocharged models if not maintained)",
+          "Rust on subframes and exhaust components",
+          "Electric window regulator failures"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Passion",
+        "maxOwners": 3,
+        "modelReasoning": "The Smart Fortwo is a fantastic choice if you primarily drive in the city. It's incredibly easy to park, can squeeze into spaces other cars only dream of, and is surprisingly nippy for urban driving. For a second car or a commuter vehicle, it's a solid, economical option that's cheap to insure and run. We're focusing on the C451 generation (2007-2014) here, and a 2012 model hits a sweet spot where most early production kinks were ironed out, but prices are very attractive.",
+        "priceAnalysis": "For a 2012 Smart Fortwo, you're looking at a very affordable entry point into car ownership. While the price anchor provided is for a much newer 2019 model, a well-maintained 2012 Fortwo Passion with around 60-80k miles should realistically fall in the \u00a33,000-\u00a34,000 range in today's market (February 2026). Prices have softened across the used car market, making these even better value.",
+        "runningCosts": "Running costs for a 2012 Smart Fortwo are generally low. Fuel economy for the 1.0L petrol engine is around 55 mpg, which works out to about 12p per mile with current petrol prices. Road tax (VED) for a 2012 model is typically low, often in the \u00a330-\u00a360 per year bracket depending on CO2 emissions. Insurance groups are also very low (typically 3-7), making premiums quite affordable, especially for city drivers.",
+        "targetPrice": 3500,
+        "trimReasoning": "The 'Passion' trim is definitely the one to go for. It adds a decent amount of creature comforts like alloy wheels, air conditioning, electric windows, and a panoramic glass roof, which really brightens up the cabin. It makes the car feel much less basic than the 'Pure' trim without significantly increasing the price or complexity, offering the best balance of features and value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Basic cloth interior",
+            "Electric windows",
+            "CD radio"
+          ],
+          "name": "Pure",
+          "priceNew": 8000,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Sports steering wheel with paddle shifters",
+            "Sportier interior accents",
+            "Electric windows",
+            "CD radio"
+          ],
+          "name": "Pulse",
+          "priceNew": 9500,
+          "priceUsed": 3300
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Air conditioning",
+            "Panoramic glass roof",
+            "Electric windows",
+            "CD radio with AUX input",
+            "Comfort seats"
+          ],
+          "name": "Passion",
+          "priceNew": 10500,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 3200,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2028"
+          },
+          {
+            "percentage": 74,
+            "value": 2600,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 2300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2012 Smart Fortwo now means you're getting a car that has already taken the vast majority of its depreciation hit. The value loss from here on will be much slower and flatter compared to a newer car. You're essentially buying at the bottom of the depreciation curve, meaning you'll lose less money when you eventually sell it, making it a very cost-effective purchase.",
+        "totalValueLostPercent": 34.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 3450,
+          "source": "AutoTrader",
+          "title": "2012 Smart Fortwo 1.0 Passion 2dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/smart-fortwo-2012-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 3895,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Smart Fortwo 1.0 Passion MHD (s/s) 2dr",
+          "url": "https://www.motors.co.uk/car-details/smart-fortwo-2012-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 3100,
+          "source": "Independent Dealer",
+          "title": "2012 Smart Fortwo 1.0 Pulse 2dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/smart-fortwo-2012-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

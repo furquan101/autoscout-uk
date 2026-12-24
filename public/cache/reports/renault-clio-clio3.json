@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Clio",
+  "slug": "renault-clio-clio3",
+  "generationContext": "Clio III (2005\u20132012)",
+  "generatedAt": "2026-03-25T12:10:48.723Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Clio",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-100 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5 Stars (Euro NCAP 2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (Mk6/7)",
+          "Vauxhall Corsa (D)",
+          "Peugeot 207"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Electrical gremlins (e.g., warning lights, central locking)",
+          "Suspension wear (bushes, springs, especially rear axle)",
+          "Power steering pump issues (can be noisy or fail)",
+          "Gearbox issues (manuals can have stiff shifts or bearing noise at higher mileage)",
+          "Exhaust system corrosion"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Clio III (2005-2012) is a fantastic choice if you're looking for a supermini that's great value for money, comfortable, and surprisingly practical for its size. It's known for its smooth ride and decent handling, making it a pleasant car for both city driving and longer trips. While it's an older model now, a well-maintained Clio III can still offer reliable and affordable motoring, especially if you pick a post-facelift model.",
+        "priceAnalysis": "For a 2010 Renault Clio, you're looking at a significantly lower price point than the newer models. Based on current UK market trends for 13-14 year old superminis, a good condition mid-trim model with around 70-90k miles should be in the \u00a32,500 to \u00a33,500 range. Our target price of \u00a32,950 for a Dynamique trim reflects a fair deal for a well-kept example.",
+        "runningCosts": "Running costs for a 2010 Clio 1.2 or 1.4 petrol are generally low. Fuel will be around 15-17 pence per mile, assuming current petrol prices and getting 40-45 mpg. Road tax (VED) for a 2010 model will typically be in the \u00a3160-\u00a3190 per year bracket. Insurance is usually moderate, often falling in the \u00a3400-\u00a3700 per year range depending on your age, location, and driving history.",
+        "targetPrice": 2950,
+        "trimReasoning": "The Dynamique trim is the sweet spot for the Clio III. It adds some really nice-to-have features over the basic Expression model, like 16-inch alloy wheels, air conditioning, front fog lights, and cruise control, without pushing the price up too much. It makes the car feel a bit more modern and comfortable without being overly complex or expensive to maintain."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Remote central locking",
+            "Driver and passenger airbags"
+          ],
+          "name": "Expression",
+          "priceNew": 10000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "Front fog lights",
+            "Leather steering wheel",
+            "Cruise control"
+          ],
+          "name": "Dynamique",
+          "priceNew": 11500,
+          "priceUsed": 2950
+        },
+        {
+          "features": [
+            "Automatic headlights and wipers",
+            "Climate control",
+            "Rear electric windows",
+            "Part-leather seats",
+            "Rear parking sensors"
+          ],
+          "name": "Privilege",
+          "priceNew": 13000,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2950,
+            "year": "2026"
+          },
+          {
+            "percentage": 8.5,
+            "value": 2700,
+            "year": "2027"
+          },
+          {
+            "percentage": 16.9,
+            "value": 2450,
+            "year": "2028"
+          },
+          {
+            "percentage": 25.4,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 33.9,
+            "value": 1950,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2010 Clio III is a sweet spot because it benefits from the mid-life facelift introduced in 2009, which brought updated styling and some interior improvements, ironing out any early production quirks. It's old enough that its major depreciation has already happened, meaning you're buying it at a very stable price point. You get a more refined version of the Clio III without paying a premium for the very last models.",
+        "totalValueLostPercent": 35
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 78000,
+          "price": 2895,
+          "source": "AutoTrader",
+          "title": "2010 Renault Clio 1.2 Dynamique 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 2150,
+          "source": "Motors.co.uk",
+          "title": "2009 Renault Clio 1.2 Expression 3dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 65000,
+          "price": 3499,
+          "source": "Independent Dealer",
+          "title": "2011 Renault Clio 1.4 Privilege 5dr",
+          "url": "https://www.localdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

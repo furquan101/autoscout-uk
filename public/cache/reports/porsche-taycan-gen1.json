@@ -1,0 +1,161 @@
+{
+  "carName": "Porsche Taycan",
+  "slug": "porsche-taycan-gen1",
+  "generationContext": "1st Generation (2019\u2013present)",
+  "generatedAt": "2026-03-25T15:13:13.574Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Porsche Taycan",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "523 hp (Taycan 4S with overboost)",
+        "mpg": "2.9 mi/kWh (real-world efficiency)",
+        "reliabilityScore": "Generally good, but like many high-tech EVs, early models can have software quirks. Porsche build quality is typically excellent.",
+        "safetyRating": "5 stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW i4 M50",
+          "Audi e-tron GT",
+          "Tesla Model S Plaid"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Software glitches (often resolved with updates, check service history)",
+          "12V battery issues (can lead to unexpected shutdowns)",
+          "Charging port issues (some early models had problems, check for recalls)",
+          "Air suspension leaks (on models with adaptive air suspension, listen for compressor noise or uneven stance)",
+          "Check for any outstanding software recalls, especially those related to battery management or charging."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Taycan 4S",
+        "maxOwners": 2,
+        "modelReasoning": "The Porsche Taycan is a fantastic choice if you're looking for a high-performance electric car that blends luxury, cutting-edge technology, and Porsche's legendary driving dynamics. It was Porsche's first all-electric car and they really nailed the driving experience. It features an advanced 800V architecture, which means incredibly fast charging speeds if you can find a compatible rapid charger. The battery is liquid-cooled, which is great for longevity and performance, and expected degradation is low at around 1.8% per year. It's a proper driver's car that just happens to be electric.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, and the Taycan is no exception. While new prices were steep, a 2021 model has taken the brunt of its initial depreciation. Our target price of \u00a346,000 for a 2021 Taycan 4S with 30,000-50,000 miles reflects the current softening market for premium EVs, offering excellent value compared to its original cost. This is a significant saving compared to the \u00a349,999 anchor for a 2022-2023 model.",
+        "runningCosts": "Running an electric Porsche like the Taycan can be surprisingly affordable if you charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 8.3p/mile, which works out to roughly \u00a3832 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 3.1p/mile, or just \u00a3306 per year for 10,000 miles \u2013 a saving of \u00a3526 annually! Just be aware that public rapid chargers are much more expensive, typically 24.1-29.3p/mile. Road tax is free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance, however, will be on the higher side due to the car's performance and value.",
+        "targetPrice": 46000,
+        "trimReasoning": "The Taycan 4S is arguably the sweet spot in the range. It offers a substantial performance boost over the base Taycan, with 523 hp (with overboost) and quicker acceleration, without jumping to the much higher price tag of the Turbo or Turbo S models. You get a great balance of power, range, and standard features, making it excellent value on the used market. It's still incredibly fast and luxurious, providing that true Porsche experience without breaking the bank quite as much."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Performance Battery (79.2 kWh gross)",
+            "20-inch Taycan Aero wheels",
+            "Partial leather interior",
+            "Porsche Communication Management (PCM) with navigation",
+            "Adaptive air suspension (optional on early models)"
+          ],
+          "name": "Taycan (Base)",
+          "priceNew": 85000,
+          "priceUsed": 40000
+        },
+        {
+          "features": [
+            "Performance Battery Plus (93.4 kWh gross)",
+            "Larger brakes",
+            "20-inch Sport Aero wheels",
+            "Full leather interior options",
+            "Adaptive air suspension (standard on most 4S models)"
+          ],
+          "name": "Taycan 4S",
+          "priceNew": 95000,
+          "priceUsed": 47000
+        },
+        {
+          "features": [
+            "Performance Battery Plus (93.4 kWh gross)",
+            "Even more powerful motors",
+            "Porsche Ceramic Composite Brakes (PCCB) optional",
+            "20-inch Taycan Turbo Aero wheels",
+            "Advanced torque vectoring and chassis control systems"
+          ],
+          "name": "Taycan Turbo",
+          "priceNew": 120000,
+          "priceUsed": 58000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 5000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 46000,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 40000,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.1,
+            "value": 35000,
+            "year": "2028"
+          },
+          {
+            "percentage": 65.2,
+            "value": 30000,
+            "year": "2029"
+          },
+          {
+            "percentage": 56.5,
+            "value": 26000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Taycan means you're past the steepest part of its depreciation curve. Like many premium EVs, the initial drop in value from new is significant. By picking a 3-5 year old model, you get a fantastic car at a much more accessible price, and its future depreciation will be slower in percentage terms, making it a smarter long-term buy.",
+        "totalValueLostPercent": 43.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35500,
+          "price": 46500,
+          "source": "AutoTrader",
+          "title": "2021 Porsche Taycan 4S 93kWh Auto 4WD 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42100,
+          "price": 45995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Porsche Taycan 4S Performance Battery Plus",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48700,
+          "price": 44950,
+          "source": "Independent Dealer",
+          "title": "2021 Porsche Taycan 4S Electric Auto 4WD",
+          "url": "https://www.independentdealer.co.uk/car-details/2021XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

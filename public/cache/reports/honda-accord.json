@@ -1,0 +1,162 @@
+{
+  "carName": "Honda Accord",
+  "slug": "honda-accord",
+  "generatedAt": "2026-03-24T16:11:26.377Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Honda Accord",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "148-177 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda 6",
+          "Toyota Avensis",
+          "Volkswagen Passat"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Clutch and dual-mass flywheel wear (especially on diesels)",
+          "DPF issues if mainly city driven",
+          "Minor electrical glitches (e.g., parking sensors)",
+          "Rear brake caliper sticking",
+          "Some reports of rust around wheel arches on older, less cared for examples"
+        ],
+        "idealMileage": "90,000\u2013105,000 miles",
+        "idealTrim": "EX",
+        "maxOwners": 3,
+        "modelReasoning": "The Honda Accord is a fantastic choice if you're looking for a dependable, comfortable, and well-built family car. Hondas are renowned for their bulletproof reliability, and the Accord is no exception. It's a car that can easily handle high mileage if it's been looked after, offering a smooth ride and a practical interior. While it might not be the flashiest car on the road, its sensible nature and low running costs (for its class) make it a smart used buy.",
+        "priceAnalysis": "For a 2012 model, prices have largely stabilised, meaning you're buying into a car that has already taken its biggest depreciation hit. Expect to pay between \u00a34,500 and \u00a37,000 for a well-maintained example, depending on mileage and trim. Diesel models tend to hold their value slightly better due to their efficiency for longer journeys.",
+        "runningCosts": "Running costs for a 2.2 i-DTEC diesel Accord are pretty reasonable. You can expect around 45-50 mpg, which at current diesel prices (approx. \u00a31.55/litre or \u00a37.05/gallon) works out to about 14-16 pence per mile. Road tax (VED) for a 2012 2.2 i-DTEC will likely be in the \u00a3180-\u00a3250 per year bracket, depending on the exact CO2 emissions. Insurance will be moderate, typically in groups 20-25, so budget around \u00a3400-\u00a3700 annually depending on your personal circumstances.",
+        "targetPrice": 5500,
+        "trimReasoning": "The EX trim is definitely the one to go for. It comes loaded with features like leather upholstery, satellite navigation, a premium sound system, heated front seats, and a reversing camera, making it feel much more luxurious than its price suggests. You get a lot of car for your money without a significant jump in price over the lower trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Front and rear parking sensors",
+            "Bluetooth connectivity"
+          ],
+          "name": "ES",
+          "priceNew": 23000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Satellite navigation",
+            "Heated front seats",
+            "Premium sound system",
+            "Reversing camera",
+            "Electric driver's seat adjustment"
+          ],
+          "name": "EX",
+          "priceNew": 26000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "Sportier body kit",
+            "18-inch alloy wheels",
+            "Sports suspension",
+            "Alcantara/leather seats",
+            "Red interior stitching",
+            "Bi-HID headlights"
+          ],
+          "name": "Type S",
+          "priceNew": 27500,
+          "priceUsed": 6000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 475,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 4950,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 4450,
+            "year": "2028"
+          },
+          {
+            "percentage": 10,
+            "value": 4000,
+            "year": "2029"
+          },
+          {
+            "percentage": 10,
+            "value": 3600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Honda Accord of this age is a smart move for depreciation. The steepest drops in value have already happened, so you're buying at a point where the car holds its value relatively well. While it will continue to depreciate, the annual monetary loss will be much smaller compared to a newer car, making it a cost-effective long-term ownership proposition.",
+        "totalValueLostPercent": 34.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 5495,
+          "source": "AutoTrader",
+          "title": "2012 Honda Accord 2.2 i-DTEC EX Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 5999,
+          "source": "Motors.co.uk",
+          "title": "2012 Honda Accord 2.2 i-DTEC Type S Estate",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 4750,
+          "source": "AutoTrader",
+          "title": "2012 Honda Accord 2.2 i-DTEC ES Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

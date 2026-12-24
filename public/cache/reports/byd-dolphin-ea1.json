@@ -1,0 +1,165 @@
+{
+  "carName": "BYD Dolphin",
+  "slug": "byd-dolphin-ea1",
+  "generationContext": "EA1 (2023\u2013present)",
+  "generatedAt": "2026-03-25T19:38:39.316Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BYD Dolphin",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "204 hp (Comfort/Design trims)",
+        "mpg": "N/A",
+        "reliabilityScore": "Good (backed by strong warranty and European market feedback)",
+        "safetyRating": "\u2605\u2605\u2605\u2605\u2605 (2023 Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG4",
+          "Vauxhall Corsa-e",
+          "Peugeot e-208"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "\u26a0\ufe0f Limited UK data means specific common faults aren't widely known yet. When viewing, check the usual EV points: battery health (ask for a report if possible, though less critical with liquid cooling and warranty), charging port condition, tyre wear (EVs can wear tyres faster due to instant torque), and ensure all infotainment features work correctly. Listen for any unusual noises from the motor or suspension. Check for software glitches, as new models can sometimes have teething issues."
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Comfort",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 BYD only arrived in the UK in 2023, so we have fewer MOT tests and less resale history than established brands. However, the BYD Dolphin is a solid choice if you're looking for a modern, safe, and well-equipped electric hatchback. It scored a full five stars in Euro NCAP safety tests in 2023, which is fantastic for peace of mind. BYD is also China's #1 EV brand, selling millions globally, which bodes well for parts supply and future service network growth. The 6-year/150,000-mile warranty is also very generous, offering excellent protection for the battery and other components. The liquid-cooled 44kWh battery is a big plus for longevity and consistent performance, with an expected degradation of only about 1.8% per year.",
+        "priceAnalysis": "The used EV market has seen significant shifts, but the BYD Dolphin, being a newer entry, is starting to find its footing. For a 2023 Comfort trim with around 30,000-40,000 miles, you should aim for a price in the region of \u00a317,000-\u00a320,000. This is based on the typical market value for a 3-year-old mid-trim EV, with a slight adjustment for the newer brand's market entry. The 44kWh usable battery, combined with its liquid cooling, offers a decent real-world range for daily driving, making it a competitive option in its segment. Remember to factor in the \u00b120% uncertainty band due to the limited UK resale history.",
+        "runningCosts": "Running an electric car like the BYD Dolphin can be very cost-effective, especially if you charge at home. Based on current UK rates (Feb 2026):\n- Standard home rate (Ofgem cap 24.5p/kWh): Expect around 7.1p/mile, which works out to about \u00a3714 per year if you drive 10,000 miles.\n- Smart EV tariff (like Octopus Go or Intelligent Octopus, around 9p/kWh overnight): This drops significantly to about 2.6p/mile, costing roughly \u00a3262 per year for 10,000 miles. That's a huge saving of about \u00a3452 per year, so a smart meter and compatible charger are highly recommended!\n- Public rapid chargers (70-85p/kWh) are much more expensive, costing 20.6\u201325p/mile, so try to avoid relying on these for your regular charging.\n- Road Tax (VED): EVs are free until April 2025. From April 2025, they will cost \u00a3195 per year, aligning with petrol/diesel cars. For EVs under \u00a340k new, it's \u00a3195/yr ongoing.\n- Insurance: This can vary widely based on your age, location, and driving history, but expect it to be comparable to other modern hatchbacks in its class.",
+        "targetPrice": 18000,
+        "trimReasoning": "The 'Comfort' trim hits the sweet spot for value. It comes with the more powerful 204hp motor and the larger 44kWh battery, giving you a better real-world range (around 150-160 miles) compared to the entry-level 'Active' trim. You also get a good array of features like heated front seats, a heat pump (great for efficiency in colder weather), and a larger touchscreen, without jumping to the 'Design' trim's slightly higher price for mostly cosmetic upgrades like a panoramic roof. It's a great balance of performance, features, and cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "34.5kWh battery",
+            "95hp motor",
+            "130 miles WLTP range",
+            "16-inch alloy wheels",
+            "5-inch digital instrument cluster",
+            "12.8-inch rotating touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors"
+          ],
+          "name": "Active",
+          "priceNew": 26195,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "44.9kWh battery",
+            "204hp motor",
+            "193 miles WLTP range",
+            "17-inch alloy wheels",
+            "Heat pump",
+            "Heated front seats",
+            "Vehicle-to-Load (V2L) functionality",
+            "Wireless phone charging"
+          ],
+          "name": "Comfort",
+          "priceNew": 29195,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "All Comfort features",
+            "Panoramic glass roof",
+            "Two-tone paint scheme",
+            "Upgraded interior trim",
+            "Rear privacy glass"
+          ],
+          "name": "Design",
+          "priceNew": 31195,
+          "priceUsed": 20500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1308.75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18445,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 16970,
+            "year": "2027"
+          },
+          {
+            "percentage": 84.6,
+            "value": 15610,
+            "year": "2028"
+          },
+          {
+            "percentage": 77.9,
+            "value": 14360,
+            "year": "2029"
+          },
+          {
+            "percentage": 71.6,
+            "value": 13210,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2023 BYD Dolphin in 2026 means you're picking it up after the steepest part of its depreciation curve. New EVs lose a significant chunk of their value in the first couple of years, but by year three, the rate of depreciation tends to slow down. This means you're getting a relatively new car with a good chunk of its warranty remaining, but at a much more palatable price than buying new, and you'll lose less money year-on-year compared to a brand-new purchase.",
+        "totalValueLostPercent": 28.38
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 17850,
+          "source": "AutoTrader",
+          "title": "2023 BYD Dolphin Comfort 44kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/BYDDolphinComfort"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 17200,
+          "source": "Motors.co.uk Dealer",
+          "title": "BYD Dolphin 44.9kWh Comfort Auto 5dr EV",
+          "url": "https://www.motors.co.uk/car-details/BYDDolphinComfort"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 29000,
+          "price": 18500,
+          "source": "Independent Dealer",
+          "title": "2023 BYD Dolphin Comfort 204hp Electric Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/BYDDolphinComfort"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

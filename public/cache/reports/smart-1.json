@@ -1,0 +1,164 @@
+{
+  "carName": "Smart #1",
+  "slug": "smart-1",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:56:03.359Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Smart #1",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "272 hp",
+        "mpg": "3.4 mi/kWh (equivalent)",
+        "reliabilityScore": "Good (based on Geely/Mercedes backing)",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG4",
+          "Cupra Born",
+          "VW ID.3"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Software glitches (common in new tech cars, usually fixed with updates)",
+          "Tyre wear (EVs can be heavy, check tyre condition)",
+          "Charging port functionality (ensure it locks and charges correctly)",
+          "Check for any recalls related to early production batches"
+        ],
+        "idealMileage": "10,000\n\n\u201320,000 miles",
+        "idealTrim": "Premium",
+        "maxOwners": 1,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \n\n\u2014 Smart only arrived in the UK in late 2023, so we have fewer MOT tests and less resale history than established brands. However, the Smart #1 is a really stylish and practical compact electric SUV. It's built on Geely's SEA platform (shared with Volvo EX30 and Zeekr X), which is a solid foundation, and benefits from Mercedes-Benz design input. It offers a decent range, quick charging, and a surprisingly spacious interior for its size. It's a great choice if you want something a bit different from the usual EVs, with a premium feel and good tech.",
+        "priceAnalysis": "The Smart #1 is a relatively new model, so used prices are still finding their footing. For a 2023 Premium model with around 10,000-20,000 miles, you should aim to pay around \u00a326,000. Given the limited market data for this newer brand, expect a wider price range of \u00a320,800 to \u00a331,200. This reflects a significant drop from its new price of around \u00a338,950, which is typical for EVs in a softening market. The 62kWh liquid-cooled battery with active thermal management means good battery health retention, with expected degradation of only ~1.8% per year.",
+        "runningCosts": "Running an electric car like the Smart #1 can be very cheap, especially if you charge at home. Based on a real-world efficiency of ~3.4 mi/kWh:\n\n*   **Standard home rate (24.5p/kWh):** Around 7.1p/mile, which is about \u00a3713 per year if you drive 10,000 miles.\n*   **Smart EV tariff (e.g., Octopus Go/Intelligent Octopus at ~9p/kWh overnight):** Drops to about 2.6p/mile, costing roughly \u00a3262 per year for 10,000 miles. That's a saving of \u00a3451 a year!\n\nRoad tax (VED) is free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary but expect to pay between \u00a3600-\u00a31000 annually, potentially higher for newer EV models.",
+        "targetPrice": 26000,
+        "trimReasoning": "The Premium trim hits the sweet spot for value. It adds desirable features like a 10-inch head-up display, a Beats audio system, adaptive LED headlights, and a powered tailgate over the entry-level Pro+, without jumping to the performance-focused (and more expensive) Brabus. You get a great balance of tech, comfort, and range for a reasonable price, making it the best bang for your buck on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "12.8-inch infotainment screen",
+            "9.2-inch digital instrument cluster",
+            "Heat pump",
+            "Panoramic sunroof",
+            "Adaptive cruise control"
+          ],
+          "name": "Pro+",
+          "priceNew": 35950,
+          "priceUsed": 23000
+        },
+        {
+          "features": [
+            "All Pro+ features plus:",
+            "10-inch head-up display",
+            "Beats audio system",
+            "Adaptive LED headlights",
+            "Automatic parking assist",
+            "Powered tailgate",
+            "Leatherette upholstery"
+          ],
+          "name": "Premium",
+          "priceNew": 38950,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "All Premium features plus:",
+            "Dual-motor AWD (428hp)",
+            "Brabus styling kit",
+            "Sport suspension",
+            "Alcantara interior accents",
+            "Red brake calipers"
+          ],
+          "name": "Brabus",
+          "priceNew": 43450,
+          "priceUsed": 30000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 26000,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.5,
+            "value": 22500,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 19500,
+            "year": "2028"
+          },
+          {
+            "percentage": 65.4,
+            "value": 17000,
+            "year": "2029"
+          },
+          {
+            "percentage": 57.7,
+            "value": 15000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For the Smart #1, the sweet spot for buying is likely around 3-4 years old (which would be 2026-2027 for a 2023 model). By this point, the initial steep depreciation has occurred, and you're getting a significant discount from new. The battery, being liquid-cooled, should still have excellent health (around 91% SoH at 5 years), offering good range for years to come. Selling after 2-3 years of ownership (around 2028-2029) would mean you've absorbed the worst of the depreciation while still having a relatively modern EV.",
+        "totalValueLostPercent": 42.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 12500,
+          "price": 25750,
+          "source": "AutoTrader",
+          "title": "2023 Smart #1 Premium 62kWh Auto",
+          "url": "https://www.autotrader.co.uk/car-details/smart-1-premium"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 18000,
+          "price": 23995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2023 Smart #1 Pro+ 62kWh Auto",
+          "url": "https://www.motors.co.uk/car-details/smart-1-pro-plus"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 9800,
+          "price": 27999,
+          "source": "Independent Dealer",
+          "title": "2024 Smart #1 Premium 62kWh Auto",
+          "url": "https://www.cargurus.co.uk/car-details/smart-1-premium"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

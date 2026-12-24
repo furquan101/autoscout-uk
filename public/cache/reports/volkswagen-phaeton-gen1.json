@@ -1,0 +1,165 @@
+{
+  "carName": "Volkswagen Phaeton",
+  "slug": "volkswagen-phaeton-gen1",
+  "generationContext": "Generation 1 (2002\u20132016)",
+  "generatedAt": "2026-03-25T18:35:19.555Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Phaeton",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "240 hp",
+        "mpg": "32 mpg",
+        "reliabilityScore": "Average (due to complexity)",
+        "safetyRating": "Not rated"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A8",
+          "BMW 7 Series",
+          "Mercedes-Benz S-Class"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Air suspension leaks or compressor failure",
+          "Electrical gremlins (sensors, modules, infotainment)",
+          "DPF (Diesel Particulate Filter) blockages on diesel models",
+          "Power steering pump failure",
+          "Brake servo issues",
+          "Corrosion on underbody components"
+        ],
+        "idealMileage": "70,000\n\n\u2013100,000 miles",
+        "idealTrim": "3.0 V6 TDI",
+        "maxOwners": 3,
+        "modelReasoning": "The Volkswagen Phaeton is a fantastic choice if you're looking for incredible luxury and build quality for a fraction of its original price. It was VW's secret weapon, sharing its platform with the Bentley Continental GT, meaning it's packed with high-end materials and engineering. It's incredibly comfortable, quiet, and refined, making long journeys a breeze. It's a true 'sleeper' luxury car, offering a discreet yet opulent experience without the badge snobbery of its German rivals. However, be aware that its complexity means maintenance can be costly, so a thorough pre-purchase inspection is crucial.",
+        "priceAnalysis": "The Phaeton suffered massive depreciation from new, making it an absolute bargain on the used market today. You're getting a car that cost upwards of \u00a350,000-\u00a380,000 for under \u00a310,000. Prices have largely bottomed out, so while it will continue to lose some value, the steepest drops are long gone. This means you can enjoy luxury motoring without the fear of losing a huge chunk of money in the short term, provided you buy a well-maintained example.",
+        "runningCosts": "Running a Phaeton, even the V6 TDI, isn't cheap. Fuel will be around 19p per mile (based on \u00a31.50/litre diesel and 32 mpg). Road tax for a 2011 3.0 V6 TDI will be around \u00a3395 per year. Insurance can be surprisingly reasonable due to its low market value, but expect to pay \u00a3500-\u00a31000+ depending on your circumstances. The biggest cost will be maintenance and repairs; parts are expensive, and specialist labour is often required due to the car's complexity. Budget a healthy contingency fund for unexpected issues.",
+        "targetPrice": 7500,
+        "trimReasoning": "The 3.0 V6 TDI is the sweet spot for the Phaeton. It offers a good balance of performance and (relative) economy compared to the thirstier V8 and W12 petrol engines. It's also the most common engine, meaning more choice on the used market and potentially easier access to parts and expertise. The V6 TDI still provides ample power for comfortable cruising and is generally robust, though like all diesels, watch out for DPF issues if it's been used for short journeys."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Quad-zone climate control",
+            "Satellite navigation",
+            "Heated front seats",
+            "Bi-xenon headlights",
+            "Cruise control"
+          ],
+          "name": "3.0 V6 TDI",
+          "priceNew": 52000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "V8 engine",
+            "Premium sound system",
+            "Electric rear sunblind",
+            "Ventilated front seats",
+            "Keyless entry and start",
+            "Adaptive cruise control"
+          ],
+          "name": "4.2 V8",
+          "priceNew": 60000,
+          "priceUsed": 9000
+        },
+        {
+          "features": [
+            "W12 engine",
+            "Massage seats",
+            "Rear seat entertainment system",
+            "Fridge in rear armrest",
+            "Upgraded leather and wood trim",
+            "Air suspension with continuous damping control"
+          ],
+          "name": "6.0 W12",
+          "priceNew": 78000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 87,
+            "value": 6500,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 5800,
+            "year": "2028"
+          },
+          {
+            "percentage": 69,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 63,
+            "value": 4700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Phaeton has already taken its biggest depreciation hit. Buying a well-maintained example now means you're getting a huge amount of car for very little money, and the future depreciation will be much slower in percentage terms, though still noticeable in absolute pounds as it approaches its minimum value.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 7250,
+          "source": "AutoTrader",
+          "title": "2011 Volkswagen Phaeton 3.0 V6 TDI 4MOTION Saloon 4dr Diesel Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 6995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Volkswagen Phaeton 3.0 V6 TDI 4MOTION Executive Auto",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 75000,
+          "price": 8100,
+          "source": "Independent Dealer",
+          "title": "2012 Volkswagen Phaeton 3.0 V6 TDI 4MOTION LWB Saloon Auto",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "carName": "Kia Rio",
+  "slug": "kia-rio-dc",
+  "generationContext": "1st Generation (DC) (2000\u20132005)",
+  "generatedAt": "2026-03-25T14:21:18.433Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Rio",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "81-105 hp",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Generally fair for its age, but expect wear and tear. Simple mechanics aid repairs.",
+        "safetyRating": "Not rated by modern Euro NCAP standards; basic safety features only."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai Getz",
+          "Ford Fiesta (Mk5)",
+          "Vauxhall Corsa (C)",
+          "Daewoo Lanos"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Rust, especially on sills, wheel arches, and exhaust system",
+          "Suspension components (bushes, shock absorbers) wear out",
+          "Minor electrical gremlins (e.g., central locking, window motors)",
+          "Head gasket issues on some higher mileage 1.3L engines"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "LX",
+        "maxOwners": 4,
+        "modelReasoning": "The 1st generation Kia Rio is a no-frills, budget-friendly option if you need extremely cheap, basic transport. It's not fancy, but it's generally mechanically simple, making it relatively easy and inexpensive to maintain for its age. It's a step up from a truly ancient banger, offering a bit more refinement than some rivals from the early 2000s. It's a solid choice for someone needing reliable, low-cost motoring without modern complexities.",
+        "priceAnalysis": "Forget the prices for newer Rios; for a 1st generation model (2000-2005), you're looking at a completely different market. These cars are at the very bottom of the depreciation curve. You should expect to pay anywhere from \u00a3800 to \u00a32,500, depending heavily on condition, mileage, and service history. The \u00a310,700 anchor provided is for a much newer 2021 model and is not relevant here.",
+        "runningCosts": "Fuel costs for a 1.3L/1.5L petrol engine at around 40mpg would be approximately 17p per mile (based on petrol at \u00a31.50/litre). Road tax (VED) for a 2003 model is around \u00a3255 per year. Insurance is typically low, falling into groups 5-10, so expect to pay \u00a3300-\u00a3600 annually depending on your personal circumstances.",
+        "targetPrice": 1500,
+        "trimReasoning": "The LX trim offers a decent level of basic equipment for the era, often including electric front windows, central locking, and a CD player, without adding complexity or cost that you might find on a higher-spec model. It's the sweet spot for a cheap, functional car that still offers a few creature comforts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Radio/cassette player",
+            "Driver's airbag"
+          ],
+          "name": "S",
+          "priceNew": 8295,
+          "priceUsed": 850
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "CD player",
+            "Driver's airbag"
+          ],
+          "name": "LX",
+          "priceNew": 9495,
+          "priceUsed": 1300
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric rear windows",
+            "Passenger airbag",
+            "Front fog lights"
+          ],
+          "name": "SE",
+          "priceNew": 10995,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 6.7,
+            "value": 1400,
+            "year": "2027"
+          },
+          {
+            "percentage": 7.1,
+            "value": 1300,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.7,
+            "value": 1200,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.3,
+            "value": 1100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is already at the very bottom of its depreciation curve. You're buying it for minimal money, so you won't lose much more value in absolute terms. Any further depreciation will be very slow, mainly reflecting its age and condition rather than significant market shifts.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98500,
+          "price": 1395,
+          "source": "AutoTrader",
+          "title": "2003 Kia Rio 1.3 LX 5dr - Low Miles for Age",
+          "url": "https://www.autotrader.co.uk/car-details/2003/kia/rio/lx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 1650,
+          "source": "Motors.co.uk",
+          "title": "2004 Kia Rio 1.5 SE 5dr - Air Con, Alloys",
+          "url": "https://www.motors.co.uk/car-details/2004/kia/rio/se"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 995,
+          "source": "Independent Dealer",
+          "title": "2002 Kia Rio 1.3 S 5dr - Cheap Runaround",
+          "url": "https://www.autotrader.co.uk/car-details/2002/kia/rio/s"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

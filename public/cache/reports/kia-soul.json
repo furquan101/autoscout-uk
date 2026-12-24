@@ -1,0 +1,162 @@
+{
+  "carName": "Kia Soul",
+  "slug": "kia-soul",
+  "generatedAt": "2026-03-24T16:16:32.871Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Soul",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201 hp",
+        "mpg": "N/A (Equivalent: ~130 MPGe)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4/5 Stars (Euro NCAP 2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (40kWh/62kWh)",
+          "MG4 EV",
+          "Hyundai Kona Electric"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Slower DC rapid charging speeds compared to newer EVs (max 77kW)",
+          "Some owners report minor 12V battery issues (common in many EVs)",
+          "Infotainment glitches (less common, often fixed with software updates)",
+          "Always check battery health (SoH) if possible, though Kia's liquid-cooled system is robust."
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "EV Maxx",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia Soul EV is a fantastic choice if you're looking for a quirky, practical, and reliable electric car. It offers a decent real-world range for most daily driving and even longer trips, especially with the larger 64kWh battery. Kia's reputation for reliability and its excellent 7-year warranty (which is transferable to subsequent owners) makes it a very sensible used EV purchase. It stands out from the crowd with its unique styling, and it's surprisingly spacious inside for its footprint.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the Soul EV much more affordable than they once were. The \n\u00a315,000 target price for a 2020 model with 30-50k miles represents excellent value. Always check the battery health (SoH - State of Health) if possible, though Kia's liquid-cooled battery system is robust and degradation is typically low (~1.8% per year). The 64kWh battery should still offer around 58kWh usable capacity at 5 years old, which is very good.",
+        "runningCosts": "Running a Soul EV is very cheap, especially if you can charge at home on an off-peak smart tariff like Octopus Go or Intelligent Octopus. This brings your 'fuel' cost down to around 2.6p/mile, or about \n\u00a3264 a year for 10,000 miles. On a standard home rate (24.5p/kWh), it's still only about 7.2p/mile (\n\u00a3719/yr). Charging at public rapid chargers (70-85p/kWh) costs significantly more, around 20.6\n\u201325p/mile, so avoid relying on these for daily use. Road tax is free until April 2025, after which it will be \n\u00a3195 per year. Insurance costs are generally moderate for the Soul EV, comparable to other family hatchbacks.",
+        "targetPrice": 15000,
+        "trimReasoning": "The 'EV Maxx' trim (or 'First Edition' in earlier models, which is similar) is often the sweet spot. It comes packed with features like a larger 10.25-inch touchscreen with sat-nav, heated front seats, a heated steering wheel, and advanced driver-assistance systems, without pushing the price too high. You get a lot of car for your money, making it feel more premium than its price tag suggests, and it's much better equipped than the entry-level 'EV' trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "7-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Reversing camera",
+            "Automatic headlights"
+          ],
+          "name": "EV",
+          "priceNew": 34995,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "10.25-inch touchscreen with sat-nav",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Adaptive cruise control",
+            "Blind-spot monitoring"
+          ],
+          "name": "EV Maxx",
+          "priceNew": 37495,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "10.25-inch touchscreen with sat-nav",
+            "Heated front and rear seats",
+            "Ventilated front seats",
+            "Head-up display",
+            "Harman Kardon sound system",
+            "Leather upholstery"
+          ],
+          "name": "EV Explore",
+          "priceNew": 39995,
+          "priceUsed": 16500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1344.25,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 13200,
+            "year": "2027"
+          },
+          {
+            "percentage": 79.2,
+            "value": 11880,
+            "year": "2028"
+          },
+          {
+            "percentage": 71.28,
+            "value": 10692,
+            "year": "2029"
+          },
+          {
+            "percentage": 64.15,
+            "value": 9623,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Kia Soul EV at 3-4 years old is a smart move because the steepest part of its depreciation curve has already passed. EVs, in general, have seen significant value adjustments, and the Soul EV is no exception. This means you're getting a well-equipped, long-range EV at a much more accessible price point, and its value should stabilise more over the next few years compared to buying new.",
+        "totalValueLostPercent": 35.85
+      },
+      "listings": [
+        {
+          "condition": "Very Good",
+          "location": "London",
+          "mileage": 35000,
+          "price": 14800,
+          "source": "AutoTrader",
+          "title": "2020 Kia Soul EV Maxx 64kWh",
+          "url": "https://www.autotrader.co.uk/car-details/2020/kia/soul-ev/max/london"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 13950,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Kia Soul EV 64kWh",
+          "url": "https://www.motors.co.uk/car-details/2020/kia/soul-ev/manchester"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 15500,
+          "source": "Independent Dealer",
+          "title": "2019 Kia Soul EV Explore 64kWh",
+          "url": "https://www.autotrader.co.uk/car-details/2019/kia/soul-ev/explore/birmingham"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

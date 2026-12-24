@@ -1,0 +1,162 @@
+{
+  "carName": "Audi A1",
+  "slug": "audi-a1",
+  "generatedAt": "2026-03-24T21:51:26.233Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A1",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-110 hp (1.0 TFSI)",
+        "mpg": "50-55 mpg",
+        "reliabilityScore": "Good for its class, but some minor electrical quirks reported.",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Polo",
+          "Ford Fiesta",
+          "MINI Cooper"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (software updates often resolve)",
+          "Water pump failures (less common on later models)",
+          "Minor electrical gremlins (sensors, warning lights)",
+          "DSG gearbox issues (primarily on older models or higher-powered engines, less so on 1.0 TFSI S tronic)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi A1 is a fantastic choice if you're looking for a premium small car that feels a cut above its rivals. It's stylish, has a high-quality interior, and is genuinely fun to drive, especially around town or on twisty B-roads. It's also pretty economical, particularly with the 1.0 TFSI engine, making it a solid all-rounder for daily use.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Audi A1 Sport 1.0 TFSI with around 30-50k miles typically sells for about \u00a314,199. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Be prepared to negotiate a little, especially if the car has been on the forecourt for a while.",
+        "runningCosts": "Running an Audi A1 1.0 TFSI is pretty reasonable. Fuel costs will be around 13-14p per mile, assuming petrol at \u00a31.45/litre and 50mpg. Road tax (VED) for a 2021 model is typically \u00a3180 per year. Insurance can vary a lot based on your age and postcode, but expect it to be moderate for a premium supermini, likely in the \u00a3500-\u00a3800 range annually for a typical driver.",
+        "targetPrice": 14199,
+        "trimReasoning": "The 'Sport' trim hits the sweet spot for the A1. It adds some really useful features over the entry-level 'Technik' like sportier seats, cruise control, and rear parking sensors, without jumping to the higher price tag of the 'S Line'. You get a great balance of comfort, tech, and style for your money, making it the best value option."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "MMI Radio Plus with 8.8-inch touch display",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "LED headlights",
+            "Manual air conditioning"
+          ],
+          "name": "Technik",
+          "priceNew": 19500,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Sport seats",
+            "Cruise control",
+            "Rear parking sensors",
+            "MMI Navigation Plus with 10.1-inch touch display",
+            "Audi Virtual Cockpit"
+          ],
+          "name": "Sport",
+          "priceNew": 21500,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "S Line body styling",
+            "Sport suspension",
+            "Part-leather upholstery",
+            "LED rear lights with dynamic indicators",
+            "Privacy glass"
+          ],
+          "name": "S Line",
+          "priceNew": 23500,
+          "priceUsed": 14000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14199,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 12779,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 11629,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 10698,
+            "year": "2029"
+          },
+          {
+            "percentage": 70,
+            "value": 9949,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Audi A1 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From here, the depreciation curve flattens out significantly, meaning your car will hold its value much better over the next few years compared to buying new.",
+        "totalValueLostPercent": 30
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 13995,
+          "source": "AutoTrader",
+          "title": "2021 Audi A1 1.0 TFSI Sport 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 14250,
+          "source": "Motors.co.uk Dealer",
+          "title": "Audi A1 1.0 TFSI Sportback Sport (s/s) 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 35000,
+          "price": 14499,
+          "source": "Independent Dealer",
+          "title": "2021 Audi A1 30 TFSI Sport 5dr Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

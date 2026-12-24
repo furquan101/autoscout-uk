@@ -1,0 +1,163 @@
+{
+  "carName": "Peugeot 308",
+  "slug": "peugeot-308",
+  "generatedAt": "2026-03-24T21:57:20.001Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 308",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "130 hp",
+        "mpg": "35\u201339 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5 stars (Euro NCAP 2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf",
+          "Ford Focus",
+          "Vauxhall Astra"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "1.2 PureTech timing belt degradation (critical, check service history)",
+          "AdBlue system faults (on diesel models)",
+          "Minor electrical gremlins",
+          "Infotainment system glitches"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Peugeot 308 is a stylish and comfortable hatchback that offers a good balance of practicality and driving enjoyment. It's often overlooked compared to rivals like the Golf, which means you can get a lot of car for your money. The 1.2 PureTech petrol engine is surprisingly punchy and efficient, making it a solid choice for everyday driving.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Peugeot 308 GT Line 1.2 PureTech with around 30,000-50,000 miles typically sells for around \u00a312,847. Prices can vary by \u00a31,000-\u00a31,500 depending on exact mileage, condition, and optional extras, but aim for this figure.",
+        "runningCosts": "For a 1.2 PureTech petrol, expect fuel costs of around \u00a30.18 per mile (based on 37 mpg and \u00a31.45/litre petrol). Road tax (VED) for a 2021 petrol model is \u00a3180 per year. Insurance costs are generally competitive for a family hatchback, but will vary based on your personal circumstances.",
+        "targetPrice": 12847,
+        "trimReasoning": "The GT Line trim is definitely the one to go for. It adds a sportier look with bigger alloys, LED headlights, and a more aggressive body kit, making the 308 feel much more premium. Inside, you get a nicer interior with sports seats, a larger touchscreen with sat-nav, and generally more creature comforts than the lower trims, all without a huge jump in price on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Cruise control",
+            "Rear parking sensors",
+            "16-inch alloy wheels"
+          ],
+          "name": "Active Premium",
+          "priceNew": 22000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "Connected 3D navigation",
+            "Front parking sensors",
+            "Reversing camera",
+            "Electric folding door mirrors",
+            "17-inch alloy wheels",
+            "Privacy glass"
+          ],
+          "name": "Allure Premium",
+          "priceNew": 24500,
+          "priceUsed": 10000
+        },
+        {
+          "features": [
+            "Full LED headlights",
+            "Dynamic indicators",
+            "Sport front bumper",
+            "Alcantara/leather effect upholstery",
+            "Driver Sport Pack",
+            "18-inch alloy wheels",
+            "Panoramic glass roof (optional but common)"
+          ],
+          "name": "GT Line",
+          "priceNew": 27000,
+          "priceUsed": 11500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1136.75,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12847,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 11300,
+            "year": "2027"
+          },
+          {
+            "percentage": 21,
+            "value": 10100,
+            "year": "2028"
+          },
+          {
+            "percentage": 29,
+            "value": 9100,
+            "year": "2029"
+          },
+          {
+            "percentage": 35,
+            "value": 8300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-5 year old Peugeot 308 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will hold onto its value much better over the next few years compared to buying new.",
+        "totalValueLostPercent": 35.39
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 13495,
+          "source": "AutoTrader",
+          "title": "2021 Peugeot 308 1.2 PureTech GT Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 12800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Peugeot 308 1.2 PureTech GT Line EAT8",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 11995,
+          "source": "Independent Dealer",
+          "title": "2021 Peugeot 308 1.2 PureTech Allure Premium",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

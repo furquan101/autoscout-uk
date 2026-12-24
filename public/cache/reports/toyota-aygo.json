@@ -1,0 +1,159 @@
+{
+  "carName": "Toyota Aygo",
+  "slug": "toyota-aygo",
+  "generatedAt": "2026-03-24T21:59:30.864Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Aygo",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "71 bhp",
+        "mpg": "42-48 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "3-4 Stars (Euro NCAP, depending on safety pack)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Picanto",
+          "Hyundai i10",
+          "VW Up!"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Water pump leaks",
+          "Clutch wear (especially on MMT automatic models)",
+          "Exhaust system corrosion",
+          "Minor electrical glitches",
+          "Rear brake drums seizing if not used regularly"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "X-Play",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Aygo is a fantastic choice if you're looking for a super reliable, cheap-to-run city car. It's compact, easy to park, and surprisingly fun to drive around town. Toyota's reputation for bulletproof reliability means you'll likely have trouble-free motoring, and parts are readily available. It's perfect for first-time drivers or anyone needing a dependable daily commuter.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Aygo X-Play with 30,000-50,000 miles typically sells for around \u00a38,350. This represents excellent value, as you're getting a relatively modern, reliable car that has already taken the biggest hit on depreciation. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a solid benchmark.",
+        "runningCosts": "Running an Aygo is incredibly cheap. Fuel costs will be around 15p per mile, based on current petrol prices and its realistic 42-48 mpg. Road tax (VED) for a 2020 model is \u00a3190 per year. Insurance is typically very low as it falls into one of the lowest insurance groups, making it ideal for new drivers. Servicing is also affordable, and parts are reasonably priced.",
+        "targetPrice": 8350,
+        "trimReasoning": "The X-Play trim hits the sweet spot for value. It adds some nice-to-have features over the basic 'X' model, like air conditioning, a 7-inch touchscreen infotainment system with Apple CarPlay/Android Auto, and a reversing camera, without pushing the price up too much. You get a much more comfortable and connected driving experience for a relatively small premium, making it the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth",
+            "LED daytime running lights",
+            "Electric front windows"
+          ],
+          "name": "X",
+          "priceNew": 11500,
+          "priceUsed": 7200
+        },
+        {
+          "features": [
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
+            "Air conditioning",
+            "Reversing camera",
+            "Leather steering wheel",
+            "Electric heated door mirrors"
+          ],
+          "name": "X-Play",
+          "priceNew": 12800,
+          "priceUsed": 8350
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Automatic climate control",
+            "Keyless entry and start",
+            "Part-leather upholstery",
+            "Unique alloy wheels"
+          ],
+          "name": "X-Clusiv",
+          "priceNew": 14500,
+          "priceUsed": 9800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 600,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8350,
+            "year": "2026"
+          },
+          {
+            "percentage": 9,
+            "value": 7600,
+            "year": "2027"
+          },
+          {
+            "percentage": 16,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 23,
+            "value": 6450,
+            "year": "2029"
+          },
+          {
+            "percentage": 29,
+            "value": 5950,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Aygo like a 2020 model is the sweet spot. The initial steep depreciation from new has already occurred, meaning you're getting a car at a much lower price point. Toyota's strong resale values mean it will continue to hold its value better than many rivals, so you won't lose a huge amount when you eventually sell it on.",
+        "totalValueLostPercent": 29
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 8295,
+          "source": "AutoTrader",
+          "title": "2020 Toyota Aygo 1.0 VVT-i X-Play 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 7999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Toyota Aygo 1.0 VVT-i X-Play 3dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 8650,
+          "source": "Independent Dealer",
+          "title": "2020 Toyota Aygo 1.0 VVT-i X-Play (Nav) 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

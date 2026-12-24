@@ -1,0 +1,159 @@
+{
+  "carName": "Suzuki Baleno",
+  "slug": "suzuki-baleno-ew",
+  "generationContext": "2nd Generation (2016\u2013present)",
+  "generatedAt": "2026-03-25T15:38:59.711Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Suzuki Baleno",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "90-111 hp",
+        "mpg": "57-62 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "3/5 stars (4/5 with Safety Pack)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Dacia Sandero",
+          "Kia Picanto",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Minor interior rattles (not widespread)",
+          "Some owners report minor electrical glitches (e.g., infotainment freezing) but generally easily resolved."
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "SZ-T",
+        "maxOwners": 2,
+        "modelReasoning": "The Suzuki Baleno is a fantastic choice if you're after a no-nonsense, incredibly reliable, and super economical small car. It might not be the most exciting to look at or drive, but it excels at being a practical and cheap-to-run daily driver. Suzuki has a stellar reputation for reliability, and the Baleno is no exception. It's surprisingly spacious inside for its size, making it a good option for small families or those needing a bit more boot space than a typical city car. It had a relatively short run in the UK (2016-2019), which means fewer on the used market, but also that prices are very keen for what you get. The 2018 model is a sweet spot, having already taken its biggest depreciation hit, but still feeling modern enough.",
+        "priceAnalysis": "The Baleno offers excellent value for money on the used market. Because it wasn't as popular as rivals like the Ford Fiesta or Vauxhall Corsa, its prices are significantly lower, giving you more car for your cash. Expect to pay around \u00a36,000-\u00a38,500 for a good 2018-2019 model with average mileage, depending on the trim and engine. This is a bargain for a car with Suzuki's reliability credentials.",
+        "runningCosts": "Running costs for the Baleno are genuinely low. The 1.2 Dualjet petrol engine is very frugal, achieving around 60 mpg, which translates to roughly 10p per mile in fuel at current prices (\u00a31.45/litre). Road tax (VED) for a 2018 model will be around \u00a3180 per year. Insurance groups are low (typically 10-15), making premiums very affordable, especially for newer drivers or those with a good no-claims bonus. Servicing costs are also generally inexpensive.",
+        "targetPrice": 6800,
+        "trimReasoning": "The SZ-T trim is definitely the one to go for. It hits the sweet spot by adding some really useful features like satellite navigation, a reversing camera, and 16-inch alloy wheels, which make a big difference to daily usability and comfort. You also get DAB radio and Bluetooth as standard. The step up to the SZ5 is nice for things like adaptive cruise control and keyless entry, but the price jump isn't always worth it unless those features are essential for you. The SZ-T gives you the best bang for your buck without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "DAB radio",
+            "Bluetooth",
+            "Electric front windows",
+            "Steel wheels"
+          ],
+          "name": "SZ3 (1.2 Dualjet)",
+          "priceNew": 12000,
+          "priceUsed": 5800
+        },
+        {
+          "features": [
+            "All SZ3 features plus:",
+            "Satellite navigation",
+            "Reversing camera",
+            "16-inch alloy wheels",
+            "Rear privacy glass"
+          ],
+          "name": "SZ-T (1.2 Dualjet)",
+          "priceNew": 13000,
+          "priceUsed": 6800
+        },
+        {
+          "features": [
+            "All SZ-T features plus:",
+            "Automatic climate control",
+            "Adaptive cruise control",
+            "LED daytime running lights",
+            "Rear electric windows",
+            "Keyless entry and start"
+          ],
+          "name": "SZ5 (1.0 Boosterjet)",
+          "priceNew": 14500,
+          "priceUsed": 7800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 650,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6800,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.3,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 77.9,
+            "value": 5300,
+            "year": "2028"
+          },
+          {
+            "percentage": 69.1,
+            "value": 4700,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.8,
+            "value": 4200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Baleno has already taken its biggest depreciation hit, especially given its short UK market presence. Buying a 2018 model now means you're getting it at a point where its value loss will be much slower and more predictable. You'll lose a relatively small amount each year compared to buying a newer, more expensive car, making it a smart long-term purchase if you plan to keep it for a few years.",
+        "totalValueLostPercent": 47
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 6750,
+          "source": "AutoTrader",
+          "title": "2018 Suzuki Baleno 1.2 Dualjet SZ-T 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 7200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Suzuki Baleno 1.0 Boosterjet SZ5 5dr Auto Petrol Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 39000,
+          "price": 6995,
+          "source": "Independent Dealer",
+          "title": "2018 Suzuki Baleno 1.2 Dualjet SZ-T Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

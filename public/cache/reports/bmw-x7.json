@@ -1,0 +1,166 @@
+{
+  "carName": "BMW X7",
+  "slug": "bmw-x7",
+  "generatedAt": "2026-03-24T16:03:30.525Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW X7",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "265 hp (xDrive30d)",
+        "mpg": "35-38 mpg",
+        "reliabilityScore": "82%",
+        "safetyRating": "5-star Euro NCAP (based on X5 platform)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz GLS",
+          "Audi Q7",
+          "Range Rover Sport"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Air suspension problems (listen for compressor noise, check for uneven stance)",
+          "Electrical glitches (iDrive system, various sensors)",
+          "Brake wear (heavy car, check discs and pads)",
+          "DPF issues on diesel models if mainly used for short journeys",
+          "Tyre wear (large, heavy car, check inner and outer edges)"
+        ],
+        "idealMileage": "40,000\u201355,000 miles",
+        "idealTrim": "xDrive30d M Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW X7 is a fantastic choice if you're after a truly luxurious and spacious 7-seater SUV. It offers a commanding presence on the road, a beautifully crafted interior with high-quality materials, and a surprisingly comfortable ride thanks to its standard air suspension. The xDrive30d diesel engine provides a great balance of power and economy for such a large vehicle, making it a sensible option for longer journeys and family hauling. It's packed with technology and safety features, making it a very capable and refined family cruiser.",
+        "priceAnalysis": "For a 2020 BMW X7, you're looking at a significant saving compared to buying new, as these luxury SUVs depreciate quite a bit in their first few years. Prices for well-maintained 2020 models with around 40k-50k miles typically sit in the \u00a348,000-\u00a355,000 range. The market for large luxury SUVs has remained relatively stable, but you can find good deals if you're patient. Always compare prices across multiple platforms and be prepared to negotiate, especially with independent dealers.",
+        "runningCosts": "Running an X7 isn't cheap, but the xDrive30d diesel helps keep fuel costs reasonable for its size. Expect around 20p per mile for diesel at current prices. Road tax (VED) for a 2020 model will be \u00a3520 per year for the first 5 years from new (due to its high new price), then it drops to \u00a3190 per year. Insurance will be on the higher side, likely \u00a31,000-\u00a32,000+ annually depending on your personal circumstances. Servicing at a BMW main dealer can be \u00a3600-\u00a31,000+ per year, so consider independent specialists for better value.",
+        "targetPrice": 50000,
+        "trimReasoning": "The xDrive30d M Sport trim is generally the sweet spot for the X7. The 30d diesel engine offers plenty of torque for effortless cruising and decent fuel economy, which is crucial for a car this size. The M Sport trim adds a more aggressive and stylish exterior look, larger alloy wheels, and a sportier interior feel without compromising on comfort. It also comes with a generous list of standard features, including adaptive air suspension, professional navigation, and advanced parking assistance, making it a highly desirable and well-equipped package that holds its value better than entry-level trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "M Sport exterior styling",
+            "Adaptive 2-axle air suspension",
+            "Vernasca leather upholstery",
+            "Heated front seats",
+            "BMW Live Cockpit Professional",
+            "Parking Assistant Plus"
+          ],
+          "name": "xDrive30d M Sport",
+          "priceNew": 78000,
+          "priceUsed": 50000
+        },
+        {
+          "features": [
+            "21-inch alloy wheels",
+            "More powerful petrol engine",
+            "M Sport exterior styling",
+            "Adaptive 2-axle air suspension",
+            "Vernasca leather upholstery",
+            "Harman Kardon Surround Sound System",
+            "Head-up Display"
+          ],
+          "name": "xDrive40i M Sport",
+          "priceNew": 80000,
+          "priceUsed": 52000
+        },
+        {
+          "features": [
+            "21-inch alloy wheels",
+            "More powerful diesel engine",
+            "M Sport exterior styling",
+            "Adaptive 2-axle air suspension",
+            "Extended Merino leather upholstery",
+            "Comfort Access",
+            "Soft-close doors"
+          ],
+          "name": "xDrive40d M Sport",
+          "priceNew": 82000,
+          "priceUsed": 54000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 6500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 50000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 42500,
+            "year": "2027"
+          },
+          {
+            "percentage": 72,
+            "value": 36000,
+            "year": "2028"
+          },
+          {
+            "percentage": 61,
+            "value": 30500,
+            "year": "2029"
+          },
+          {
+            "percentage": 52,
+            "value": 26000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 X7 in 2026 means you're letting the first owner take the brunt of the steepest depreciation. Luxury cars like the X7 lose a significant chunk of their value in the first 3-4 years. By buying a 3-4 year old model, you're getting a car that's still relatively modern and well-equipped, but at a much more palatable price point. While it will continue to depreciate, the rate of loss will be slower than if you bought it new.",
+        "totalValueLostPercent": 66
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 49500,
+          "source": "AutoTrader",
+          "title": "2020 BMW X7 xDrive30d M Sport 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=bmw&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 52000,
+          "price": 48995,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW X7 3.0d M Sport Auto xDrive (s/s) 5dr",
+          "url": "https://www.motors.co.uk/search/?make=bmw"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 41000,
+          "price": 51500,
+          "source": "Independent Dealer",
+          "title": "2020 BMW X7 xDrive30d M Sport 7 Seat",
+          "url": "https://www.autotrader.co.uk/car-search?make=bmw&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

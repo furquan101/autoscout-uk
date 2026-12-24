@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-29T11:56:54.933Z",
+  "rows": {
+    "toyota-land-cruiser::mileage_range_wide": {
+      "slug": "toyota-land-cruiser",
+      "rule": "mileage_range_wide",
+      "carName": "Toyota Land Cruiser",
+      "message": "\"30,000–60,000 miles\" — span 30,000 miles (max 20,000 for modern car)",
+      "label": "unsure",
+      "labelSource": "claude-seed",
+      "notes": "mileage tolerance may be appropriate for workhorse Land Cruiser; rule 20k threshold may be too tight here",
+      "reviewedAt": "2026-04-29T11:56:54.936Z"
+    },
+    "mg-gs::mileage_range_wide": {
+      "slug": "mg-gs",
+      "rule": "mileage_range_wide",
+      "carName": "MG GS",
+      "message": "\"40,000–70,000 miles\" — span 30,000 miles (max 20,000 for modern car)",
+      "label": "unsure",
+      "labelSource": "claude-seed",
+      "notes": "MG GS is a discontinued budget SUV; mileage-tolerant",
+      "reviewedAt": "2026-04-29T11:56:54.936Z"
+    },
+    "toyota-previa-xr10::mileage_range_wide": {
+      "slug": "toyota-previa-xr10",
+      "rule": "mileage_range_wide",
+      "carName": "Toyota Previa",
+      "message": "\"100,000–150,000 miles\" — span 50,000 miles (max 40,000 for pre-2010 car)",
+      "label": "unsure",
+      "labelSource": "claude-seed",
+      "notes": "Toyota Previa is a 90s-2000s MPV; high-mileage examples are the norm",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "toyota-camry-xv50::mileage_range_wide": {
+      "slug": "toyota-camry-xv50",
+      "rule": "mileage_range_wide",
+      "carName": "Toyota Camry",
+      "message": "\"60,000–90,000 miles\" — span 30,000 miles (max 20,000 for modern car)",
+      "label": "unsure",
+      "labelSource": "claude-seed",
+      "notes": "Toyota Camry is famously reliable; wider mileage tolerance reflects buyer reality",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "toyota-hilux-mk8::mileage_range_wide": {
+      "slug": "toyota-hilux-mk8",
+      "rule": "mileage_range_wide",
+      "carName": "Toyota Hilux",
+      "message": "\"40,000–70,000 miles\" — span 30,000 miles (max 20,000 for modern car)",
+      "label": "unsure",
+      "labelSource": "claude-seed",
+      "notes": "Toyota Hilux is a workhorse regularly run to 200k+; wider tolerance reflects reality",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "ds-9::phev_wltp_mpg": {
+      "slug": "ds-9",
+      "rule": "phev_wltp_mpg",
+      "carName": "DS 9",
+      "message": "250 mpg — WLTP inflation, should be real-world ~40-60 mpg",
+      "label": "tp",
+      "labelSource": "claude-seed",
+      "notes": "DS 9 PHEV at 250 mpg is unambiguous WLTP inflation; real-world is ~40-60 mpg",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "mazda-cx-60::phev_wltp_mpg": {
+      "slug": "mazda-cx-60",
+      "rule": "phev_wltp_mpg",
+      "carName": "Mazda CX-60",
+      "message": "188 mpg — WLTP inflation, should be real-world ~40-60 mpg",
+      "label": "tp",
+      "labelSource": "claude-seed",
+      "notes": "Mazda CX-60 PHEV at 188 mpg is WLTP inflation",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "porsche-cayenne::phev_wltp_mpg": {
+      "slug": "porsche-cayenne",
+      "rule": "phev_wltp_mpg",
+      "carName": "Porsche Cayenne",
+      "message": "90 mpg — WLTP inflation, should be real-world ~40-60 mpg",
+      "label": "tp",
+      "labelSource": "claude-seed",
+      "notes": "Porsche Cayenne PHEV at 90 mpg just trips the 80-mpg threshold; rule fires correctly per its spec",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "toyota-prius-plug-in-xw30::phev_wltp_mpg": {
+      "slug": "toyota-prius-plug-in-xw30",
+      "rule": "phev_wltp_mpg",
+      "carName": "Toyota Prius Plug-in",
+      "message": "134 mpg — WLTP inflation, should be real-world ~40-60 mpg",
+      "label": "tp",
+      "labelSource": "claude-seed",
+      "notes": "Toyota Prius Plug-in at 134 mpg is WLTP",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "lexus-rx::phev_wltp_mpg": {
+      "slug": "lexus-rx",
+      "rule": "phev_wltp_mpg",
+      "carName": "Lexus RX",
+      "message": "100 mpg — WLTP inflation, should be real-world ~40-60 mpg",
+      "label": "tp",
+      "labelSource": "claude-seed",
+      "notes": "Lexus RX PHEV at 100 mpg is WLTP inflation",
+      "reviewedAt": "2026-04-29T11:56:54.937Z"
+    },
+    "porsche-911-992::depreciation_start_mismatch": {
+      "slug": "porsche-911-992",
+      "rule": "depreciation_start_mismatch",
+      "carName": "Porsche 911",
+      "message": "curve starts £90,100 but targetPrice is £950 (ratio 94.84)",
+      "label": "fp",
+      "labelSource": "claude-seed",
+      "notes": "budget-too-low UI affordance: targetPrice £950 is the user's budget not market price; idealTrim says 'N/A - not available in budget'; rule should skip these",
+      "reviewedAt": "2026-04-29T11:56:54.938Z"
+    },
+    "porsche-911-991::depreciation_start_mismatch": {
+      "slug": "porsche-911-991",
+      "rule": "depreciation_start_mismatch",
+      "carName": "Porsche 911",
+      "message": "curve starts £90,100 but targetPrice is £950 (ratio 94.84)",
+      "label": "fp",
+      "labelSource": "claude-seed",
+      "notes": "same budget-too-low affordance pattern as 991",
+      "reviewedAt": "2026-04-29T11:56:54.938Z"
+    }
+  }
+}

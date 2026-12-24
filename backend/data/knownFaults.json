@@ -1,0 +1,5119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "Known faults database with 120+ entries — cross-validated against NHTSA API, DVSA bulk MOT data (3.77M tests) and ADAC Pannenstatistik 2024",
+  "lastUpdated": "2026-04-23T10:00:00.000Z",
+  "version": "5.0",
+  "sources": [
+    "Honest John Good & Bad",
+    "Which? Car Reviews",
+    "DVSA Recall Database",
+    "AutoExpress Common Problems",
+    "Reddit r/CarTalkUK",
+    "UK Owner Forums",
+    "NHTSA Complaints API (api.nhtsa.gov) — 174 cars, 2018-2023",
+    "ADAC Pannenstatistik 2024 — 156 models, breakdown rates per 1000 vehicles"
+  ],
+  "faults": [
+    {
+      "make": "Ford",
+      "engine": "1.0 EcoBoost",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "Wet Belt Failure",
+      "penalty": -13,
+      "description": "Timing belt (wet belt) requires replacement every 5-6 years or engine failure risk. High cost repair if missed.",
+      "severity": "critical",
+      "estimatedRepairCost": 1200,
+      "affectedModels": [
+        "Fiesta",
+        "Focus",
+        "Puma"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 13,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "engine": "1.2 PureTech",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Wet Belt Failure and Oil Consumption",
+      "penalty": -11,
+      "description": "Wet timing belt deteriorates and shreds, causing catastrophic engine failure. Replacement every 5 years essential.",
+      "severity": "critical",
+      "estimatedRepairCost": 950,
+      "affectedModels": [
+        "208",
+        "2008",
+        "308",
+        "3008",
+        "5008"
+      ],
+      "sources": [
+        "Honest John",
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 11,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "engine": "1.2 PureTech",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Wet Belt Failure",
+      "penalty": -8,
+      "description": "Same PSA engine as Peugeot - wet timing belt failures common. Class action lawsuit in France.",
+      "severity": "critical",
+      "estimatedRepairCost": 950,
+      "affectedModels": [
+        "C3",
+        "C3 Aircross",
+        "C4",
+        "C5 Aircross",
+        "Berlingo"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "engine": "1.2 PureTech",
+      "years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "Wet Belt Failure",
+      "penalty": -12,
+      "description": "PSA engine used after merger - same wet belt issues.",
+      "severity": "critical",
+      "estimatedRepairCost": 950,
+      "affectedModels": [
+        "Corsa",
+        "Crossland"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 12,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "engine": "Easytronic",
+      "years": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Easytronic automated manual gearbox failures",
+      "penalty": -12,
+      "description": "Easytronic automated manual gearbox failures - jerky operation, loss of drive, expensive repairs",
+      "severity": "critical",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Corsa",
+        "Astra",
+        "Meriva"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?",
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 12,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "engine": "N47",
+      "years": [
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "issue": "Timing Chain Failure",
+      "penalty": -10,
+      "description": "Timing chain stretch and failure, particularly in 2.0 diesel engines. Very expensive repair.",
+      "severity": "critical",
+      "estimatedRepairCost": 2750,
+      "affectedModels": [
+        "1 Series",
+        "3 Series",
+        "5 Series",
+        "X1",
+        "X3"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "engine": "B47/B48",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Timing Chain Issues",
+      "penalty": -8,
+      "description": "Some early B-series engines have timing chain problems. Less severe than N47 but still expensive.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "1 Series",
+        "2 Series",
+        "3 Series",
+        "4 Series"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mini",
+      "engine": "1.6 Prince",
+      "years": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "issue": "Timing Chain Tensioner Failure",
+      "penalty": -7,
+      "description": "Timing chain tensioner failures in petrol engines. Expensive BMW/Mini repair. Catastrophic engine damage if not caught early.",
+      "severity": "high",
+      "estimatedRepairCost": 1600,
+      "affectedModels": [
+        "Cooper",
+        "Cooper S",
+        "Countryman",
+        "Clubman"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Range Rover",
+      "model": "Evoque",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Turbocharger and Gearbox Failures",
+      "penalty": -14,
+      "description": "2.0 TD4 turbo failures and 9-speed automatic gearbox failures common. Very expensive Land Rover dealer repair.",
+      "severity": "critical",
+      "estimatedRepairCost": 5000,
+      "affectedModels": [
+        "Evoque L538"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 14,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "CVT Transmission Issues",
+      "penalty": -13,
+      "description": "CVT transmission failures common, expensive to repair. Check service history carefully.",
+      "severity": "critical",
+      "estimatedRepairCost": 4000,
+      "affectedModels": [
+        "Qashqai"
+      ],
+      "sources": [
+        "Honest John",
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 13,
+      "engine": "1.2 DIG-T",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "model": "Juke",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "CVT Transmission Issues",
+      "penalty": -13,
+      "description": "Same CVT transmission as Qashqai - similar failure rates.",
+      "severity": "critical",
+      "estimatedRepairCost": 4000,
+      "affectedModels": [
+        "Juke"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 13,
+      "engine": "1.2 DIG-T",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "DSG Clutch Pack Failure",
+      "penalty": -11,
+      "description": "DSG dual-clutch gearbox clutch pack failures. Expensive VW dealer repair.",
+      "severity": "critical",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Tiguan"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 11,
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "DSG Transmission Mechatronic Failure",
+      "penalty": -9,
+      "description": "DSG gearbox mechatronic unit failures. Expensive VW dealer repair.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Golf"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9,
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "DSG Transmission Issues",
+      "penalty": -8,
+      "description": "DSG gearbox problems, particularly with 7-speed wet clutch variants.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Passat"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Giulietta",
+      "years": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Electrical Gremlins and DMF Failure",
+      "penalty": -8,
+      "description": "Widespread electrical faults and dual mass flywheel failures on diesel models. Expensive Alfa Romeo dealer parts.",
+      "severity": "high",
+      "estimatedRepairCost": 1150,
+      "affectedModels": [
+        "Giulietta"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 8,
+      "engine": "2.0 JTDm",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "model": "C4 Cactus",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "PureTech Engine Failures",
+      "penalty": -8,
+      "description": "PureTech engine wet belt and oil consumption issues. Same as other PSA models.",
+      "severity": "critical",
+      "estimatedRepairCost": 950,
+      "affectedModels": [
+        "C4 Cactus"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-5",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Diesel Particulate Filter Issues",
+      "penalty": -6,
+      "description": "DPF blocking issues if used mainly for short journeys. Expensive to replace.",
+      "severity": "medium",
+      "estimatedRepairCost": 1150,
+      "affectedModels": [
+        "CX-5"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 6,
+      "engine": "2.2 SkyActiv-D",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "model": "ix35",
+      "years": [
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "issue": "Engine Seizures",
+      "penalty": -15,
+      "description": "Catastrophic engine seizures due to manufacturing defect. Major recall issued.",
+      "severity": "critical",
+      "estimatedRepairCost": 8000,
+      "affectedModels": [
+        "ix35"
+      ],
+      "sources": [
+        "DVSA Recalls",
+        "Which?"
+      ],
+      "depreciationImpact": 15,
+      "engine": "2.0 CRDi"
+    },
+    {
+      "make": "Kia",
+      "model": "Sportage",
+      "years": [
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Engine Fires (Recall)",
+      "penalty": -15,
+      "description": "Engine fire risk due to manufacturing defect. Major recall issued.",
+      "severity": "critical",
+      "estimatedRepairCost": 0,
+      "affectedModels": [
+        "Sportage"
+      ],
+      "sources": [
+        "DVSA Recalls"
+      ],
+      "depreciationImpact": 15,
+      "engine": "2.0 CRDi"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "years": [
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Engine Fires (Recall)",
+      "penalty": -12,
+      "description": "Same engine as Kia Sportage - fire risk recall.",
+      "severity": "critical",
+      "estimatedRepairCost": 0,
+      "affectedModels": [
+        "Tucson"
+      ],
+      "sources": [
+        "DVSA Recalls"
+      ],
+      "depreciationImpact": 12,
+      "engine": "2.0 CRDi"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "years": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "issue": "Head Gasket Failures",
+      "penalty": -14,
+      "description": "External head gasket oil leaks and coolant leaks on non-turbo models. Very common, expensive repair.",
+      "severity": "critical",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "Forester",
+        "Impreza",
+        "Legacy"
+      ],
+      "sources": [
+        "Honest John",
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 14,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volvo",
+      "model": "XC60",
+      "years": [
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Diesel Emissions System Failures",
+      "penalty": -9,
+      "description": "D4 and D5 diesel engine failures - cracked EGR coolers and DPF issues.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "affectedModels": [
+        "XC60 II D4/D5"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Jeep",
+      "model": "Renegade",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "DDCT Dual-Clutch Transmission Failures",
+      "penalty": -11,
+      "description": "DDCT dual clutch gearbox problems. Expensive Jeep dealer repairs.",
+      "severity": "critical",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Renegade DDCT"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 11,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Fiat",
+      "model": "500",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Dualogic Gearbox Failures",
+      "penalty": -10,
+      "description": "Dualogic semi-automatic gearbox problems. Jerky operation and failures.",
+      "severity": "high",
+      "estimatedRepairCost": 1150,
+      "affectedModels": [
+        "500"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 10,
+      "engine": "1.4 Dualogic",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "DS",
+      "model": "DS3",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "PureTech Engine Full Range Issues",
+      "penalty": -10,
+      "description": "Full range of PureTech 1.2 engines affected by wet belt and oil consumption problems.",
+      "severity": "critical",
+      "estimatedRepairCost": 950,
+      "affectedModels": [
+        "DS3"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "DS",
+      "model": "DS4",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "PureTech Engine and Electrical Issues",
+      "penalty": -11,
+      "description": "PureTech engine problems combined with widespread electrical faults. DS has poor reliability record.",
+      "severity": "critical",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "DS4"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 11,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "model": "Zoe",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Battery Degradation",
+      "penalty": -14,
+      "description": "Early models suffer from rapid battery degradation. Range significantly reduced after 5-6 years.",
+      "severity": "high",
+      "estimatedRepairCost": 6500,
+      "affectedModels": [
+        "Zoe"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 14,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Nissan",
+      "model": "Leaf",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Battery Degradation",
+      "penalty": -9,
+      "description": "Early Leafs lose significant range after 5-7 years. Check battery health bars.",
+      "severity": "high",
+      "estimatedRepairCost": 8000,
+      "affectedModels": [
+        "Leaf (24kWh, 30kWh)"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Insignia",
+      "years": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "issue": "Dual Mass Flywheel Failure",
+      "penalty": -7,
+      "description": "Dual mass flywheel failures common in diesel models, expensive replacement.",
+      "severity": "medium",
+      "estimatedRepairCost": 1000,
+      "affectedModels": [
+        "Insignia"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "engine": "2.0 CDTi",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "model": "A4",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "S tronic Transmission Issues",
+      "penalty": -8,
+      "description": "S tronic (DSG) gearbox problems - same VAG group issue.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "A4"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "engine": "S tronic",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "engine": "3.0 TDI V6",
+      "years": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Excessive Oil Consumption and Turbo Failures",
+      "penalty": -8,
+      "description": "Excessive oil consumption, turbocharger failures. Very expensive repairs.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "affectedModels": [
+        "Q5",
+        "Q7",
+        "A6",
+        "A7"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Rust on Subframe",
+      "penalty": -7,
+      "description": "Subframe rust issues causing MOT failures. Mercedes recall but not all fixed.",
+      "severity": "medium",
+      "estimatedRepairCost": 1000,
+      "affectedModels": [
+        "C-Class W205"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "E-Class",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "AdBlue System Faults",
+      "penalty": -6,
+      "description": "AdBlue system errors preventing car from starting. Expensive sensor replacements.",
+      "severity": "medium",
+      "estimatedRepairCost": 600,
+      "affectedModels": [
+        "E-Class W213 Diesel"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Range Rover",
+      "model": "Sport",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Air Suspension Failures",
+      "penalty": -9,
+      "description": "Air suspension compressor and airbag failures. Very expensive repairs.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "affectedModels": [
+        "Range Rover Sport L494"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9
+    },
+    {
+      "make": "Jaguar",
+      "model": "XF",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "AdBlue System Faults",
+      "penalty": -6,
+      "description": "Same AdBlue issues as Mercedes (shared technology). Prevents starting.",
+      "severity": "medium",
+      "estimatedRepairCost": 600,
+      "affectedModels": [
+        "XF X260 Diesel"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 6",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "DPF Regeneration Issues",
+      "penalty": -6,
+      "description": "2.2 SkyActiv-D DPF problems on short journeys. Expensive replacement.",
+      "severity": "medium",
+      "estimatedRepairCost": 1400,
+      "affectedModels": [
+        "Mazda 6"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 6,
+      "engine": "2.2 SkyActiv-D",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-5",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Turbocharger Failures",
+      "penalty": -7,
+      "description": "2.2 diesel turbo failures, oil consumption issues.",
+      "severity": "medium",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "CX-5"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "engine": "2.2 SkyActiv-D",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "years": [
+        "2017",
+        "2018"
+      ],
+      "issue": "Diesel Engine Fuel Dilution",
+      "penalty": -8,
+      "description": "1.6 i-DTEC diesel fuel dilutes engine oil. Extended warranty offered by Honda.",
+      "severity": "high",
+      "estimatedRepairCost": 0,
+      "affectedModels": [
+        "Civic"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "engine": "1.6 i-DTEC",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "years": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "issue": "Petrol Engine Oil Dilution (1.0 VTEC Turbo)",
+      "penalty": -9,
+      "description": "1.0 VTEC Turbo (K10C) petrol engine suffers fuel dilution of engine oil during short cold-start journeys, degrading lubrication. Honda issued revised ECU mapping but the issue persists on many cars. Linked to premature engine wear.",
+      "severity": "high",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "Civic"
+      ],
+      "sources": [
+        "Honest John",
+        "Honda forums",
+        "Which?"
+      ],
+      "depreciationImpact": 9,
+      "engine": "1.0 VTEC Turbo",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-V",
+      "years": [
+        "2017",
+        "2018"
+      ],
+      "issue": "Diesel Engine Fuel Dilution",
+      "penalty": -8,
+      "description": "Same 1.6 i-DTEC engine issue as Civic. Extended warranty offered.",
+      "severity": "high",
+      "estimatedRepairCost": 0,
+      "affectedModels": [
+        "CR-V"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "engine": "1.6 i-DTEC",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Honda",
+      "model": "Jazz",
+      "years": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "CVT Transmission Judder",
+      "penalty": -5,
+      "description": "CVT transmission juddering at low speeds. Replacement very expensive.",
+      "severity": "medium",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Jazz"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 5,
+      "engine": "1.4 i-VTEC CVT",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Skoda",
+      "model": "Superb",
+      "years": [
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "DSG Transmission Issues",
+      "penalty": -7,
+      "description": "VAG group DSG gearbox problems (same as VW/Audi).",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Superb"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Seat",
+      "model": "Leon",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "DSG Transmission Issues",
+      "penalty": -7,
+      "description": "VAG group DSG gearbox problems (same as VW/Audi).",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Leon"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Seat",
+      "engine": "1.4 TSI",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Carbon Buildup and Timing Chain Issues",
+      "penalty": -10,
+      "description": "Carbon buildup in intake, timing chain problems. Shared VAG engine issue.",
+      "severity": "medium",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "Leon",
+        "Ateca"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Tesla",
+      "model": "Model S",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Drive Unit Failures",
+      "penalty": -10,
+      "description": "Early Model S drive unit failures common. Very expensive if out of warranty.",
+      "severity": "high",
+      "estimatedRepairCost": 10000,
+      "affectedModels": [
+        "Model S (early production)"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 10,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Tesla",
+      "model": "Model 3",
+      "years": [
+        "2019",
+        "2020"
+      ],
+      "issue": "Build Quality Issues",
+      "penalty": -4,
+      "description": "Early Model 3s have panel gaps, paint issues, trim problems. Quality improved from 2021.",
+      "severity": "low",
+      "estimatedRepairCost": 500,
+      "affectedModels": [
+        "Model 3 (early production)"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Peugeot",
+      "model": "3008",
+      "years": [
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "issue": "Diesel Particulate Filter Issues",
+      "penalty": -6,
+      "description": "DPF problems common. Expensive to replace if blocked.",
+      "severity": "medium",
+      "estimatedRepairCost": 1000,
+      "affectedModels": [
+        "3008"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 6,
+      "engine": "1.6 HDi",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "model": "C4 Picasso",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "AdBlue System Faults",
+      "penalty": -6,
+      "description": "AdBlue pump and sensor failures. Can prevent starting.",
+      "severity": "medium",
+      "estimatedRepairCost": 550,
+      "affectedModels": [
+        "C4 Picasso II Diesel"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "model": "Mondeo",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -8,
+      "description": "Powershift dual clutch gearbox failures. Class action lawsuits.",
+      "severity": "high",
+      "estimatedRepairCost": 2750,
+      "affectedModels": [
+        "Mondeo V Powershift"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -8,
+      "description": "Same Powershift gearbox as Mondeo - widespread failures.",
+      "severity": "high",
+      "estimatedRepairCost": 2750,
+      "affectedModels": [
+        "Focus III Powershift"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "model": "Captur",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -7,
+      "description": "EDC dual clutch gearbox problems - jerky operation and failures.",
+      "severity": "medium",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Captur I EDC"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "model": "Megane",
+      "years": [
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -7,
+      "description": "EDC gearbox problems persist in newer models.",
+      "severity": "medium",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Megane IV EDC"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Dacia",
+      "model": "Duster",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -7,
+      "description": "Renault EDC gearbox (Dacia is Renault budget brand).",
+      "severity": "medium",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Duster I EDC"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Jeep",
+      "model": "Compass",
+      "years": [
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "DDCT Transmission Issues",
+      "penalty": -8,
+      "description": "Same DDCT gearbox as Renegade.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Compass DDCT"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "MG",
+      "model": "ZS",
+      "years": [
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Software Bugs and Recalls",
+      "penalty": -5,
+      "description": "Multiple software recalls. Build quality concerns.",
+      "severity": "medium",
+      "estimatedRepairCost": 0,
+      "affectedModels": [
+        "ZS EV"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 5
+    },
+    {
+      "make": "MG",
+      "model": "MG4",
+      "years": [
+        "2022",
+        "2023"
+      ],
+      "issue": "Early Quality Issues",
+      "penalty": -4,
+      "description": "New model teething problems. Improving with updates.",
+      "severity": "low",
+      "estimatedRepairCost": 300,
+      "affectedModels": [
+        "MG4 EV"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 4
+    },
+    {
+      "make": "Suzuki",
+      "model": "Vitara",
+      "years": [
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Clutch Failures",
+      "penalty": -5,
+      "description": "Premature clutch wear on 1.4 Boosterjet models.",
+      "severity": "medium",
+      "estimatedRepairCost": 750,
+      "affectedModels": [
+        "Vitara"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 5,
+      "engine": "1.4 Boosterjet"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "years": [
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "CVT Transmission Issues",
+      "penalty": -7,
+      "description": "Lineartronic CVT gearbox failures. Expensive Subaru dealer repair.",
+      "severity": "medium",
+      "estimatedRepairCost": 3250,
+      "affectedModels": [
+        "Outback V CVT"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "engine": "2.0 D-4D / 2.2 D-4D",
+      "years": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Diesel Particulate Filter Issues",
+      "penalty": -13,
+      "description": "DPF blocking on short journeys. Common MOT failure. Expensive to replace.",
+      "severity": "medium",
+      "estimatedRepairCost": 1150,
+      "affectedModels": [
+        "Auris",
+        "Avensis",
+        "RAV4",
+        "Verso"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 13,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "engine": "1.0 VVT-i",
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "issue": "VVT-i Pulley Rattles",
+      "penalty": -13,
+      "description": "VVT-i pulley failures causing rattling noise. Annoying but not critical.",
+      "severity": "low",
+      "estimatedRepairCost": 300,
+      "affectedModels": [
+        "Aygo",
+        "Yaris"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 13,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Lexus",
+      "model": "IS220d",
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011"
+      ],
+      "issue": "Diesel Particulate Filter Issues",
+      "penalty": -13,
+      "description": "DPF blocking very common (same Toyota 2.2 D-4D engine). Short production run due to issues.",
+      "severity": "high",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "IS220d"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 13,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX",
+      "years": [
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Rear Suspension Arm Bush Failures",
+      "penalty": -15,
+      "description": "Lower suspension arm bush failures. Common MOT failure.",
+      "severity": "medium",
+      "estimatedRepairCost": 650,
+      "affectedModels": [
+        "RX300",
+        "RX400h",
+        "RX450h"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 15
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery",
+      "years": [
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Air Suspension Failures",
+      "penalty": -9,
+      "description": "Air suspension compressor failures, airbag leaks. Extremely common and very expensive.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "affectedModels": [
+        "Discovery 3",
+        "Discovery 4"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9
+    },
+    {
+      "make": "Land Rover",
+      "model": "Discovery Sport",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Turbocharger Failures",
+      "penalty": -8,
+      "description": "2.0 TD4 turbo failures due to oil contamination. Major reliability issue.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Discovery Sport"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "engine": "2.0 TD4",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "DS",
+      "model": "DS5",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Widespread Electrical Faults",
+      "penalty": -8,
+      "description": "Electrical issues common - sensors, ECU, infotainment. DS has poor reliability record.",
+      "severity": "medium",
+      "estimatedRepairCost": 800,
+      "affectedModels": [
+        "DS5"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8
+    },
+    {
+      "make": "Smart",
+      "model": "ForTwo",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -8,
+      "description": "Twinamic dual clutch transmission - jerky operation, failures common.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "ForTwo Twinamic",
+        "ForFour Twinamic"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "years": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ],
+      "issue": "Head Gasket Oil Leaks",
+      "penalty": -14,
+      "description": "External head gasket oil leaks on non-turbo models. Very common.",
+      "severity": "medium",
+      "estimatedRepairCost": 1150,
+      "affectedModels": [
+        "Impreza",
+        "Forester",
+        "Legacy"
+      ],
+      "sources": [
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 14,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Drive Battery Failures",
+      "penalty": -9,
+      "description": "Drive battery failures, battery management system faults. Very expensive.",
+      "severity": "high",
+      "estimatedRepairCost": 6500,
+      "affectedModels": [
+        "Outlander PHEV"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Opel",
+      "engine": "1.2 PureTech",
+      "years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "Wet Belt Failure",
+      "penalty": -12,
+      "description": "PSA engine (Opel is PSA group) - same wet belt issues as Peugeot/Citroen.",
+      "severity": "critical",
+      "estimatedRepairCost": 950,
+      "affectedModels": [
+        "Corsa",
+        "Mokka",
+        "Crossland"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 12,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "model": "5008",
+      "years": [
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "issue": "PureTech Engine and EAT8 Gearbox Issues",
+      "penalty": -12,
+      "description": "PureTech wet belt combined with EAT8 automatic gearbox judder issues.",
+      "severity": "critical",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "5008 II"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 12,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "model": "C5 Aircross",
+      "years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "PureTech Engine and EAT8 Gearbox Issues",
+      "penalty": -8,
+      "description": "PureTech wet belt combined with EAT8 automatic gearbox problems.",
+      "severity": "critical",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "C5 Aircross"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Polo",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "DSG Transmission Issues",
+      "penalty": -8,
+      "description": "7-speed DSG gearbox problems similar to Golf/Passat.",
+      "severity": "high",
+      "estimatedRepairCost": 1800,
+      "affectedModels": [
+        "Polo"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Skoda",
+      "model": "Octavia",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "DSG Transmission Issues",
+      "penalty": -8,
+      "description": "VAG group DSG gearbox problems (same as VW/Audi/Seat).",
+      "severity": "high",
+      "estimatedRepairCost": 1800,
+      "affectedModels": [
+        "Octavia III DSG"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "model": "Q5",
+      "years": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "issue": "Oil Consumption and Turbo Failures",
+      "penalty": -9,
+      "description": "2.0 TFSI excessive oil consumption and 3.0 TDI turbo failures.",
+      "severity": "high",
+      "estimatedRepairCost": 3500,
+      "affectedModels": [
+        "Q5 (8R)"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 9,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "engine": "1.4 TSI",
+      "years": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "issue": "Timing Chain Tensioner Failure",
+      "penalty": -11,
+      "description": "Timing chain tensioner failures on early 1.4 TSI engines. Can cause catastrophic engine damage.",
+      "severity": "high",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "Golf",
+        "Passat",
+        "Tiguan",
+        "Touran"
+      ],
+      "sources": [
+        "Honest John",
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 11,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "A-Class",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "Dual Clutch Transmission Issues",
+      "penalty": -8,
+      "description": "7-speed DCT transmission problems - jerky operation, Mechatronic failures.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "A-Class W176"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "years": [
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "issue": "Transfer Case Failure",
+      "penalty": -10,
+      "description": "Transfer case failures on xDrive models. Very expensive BMW dealer repair.",
+      "severity": "high",
+      "estimatedRepairCost": 3500,
+      "affectedModels": [
+        "X5 E70"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 10
+    },
+    {
+      "make": "Volvo",
+      "model": "V60",
+      "years": [
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "issue": "Diesel Engine and DPF Issues",
+      "penalty": -8,
+      "description": "D3/D4 diesel engine DPF regeneration problems and EGR cooler failures.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "V60 II D3/D4"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Jaguar",
+      "model": "F-Pace",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "Diesel Engine and Transmission Issues",
+      "penalty": -9,
+      "description": "2.0d Ingenium diesel engine failures and 8-speed ZF transmission problems.",
+      "severity": "high",
+      "estimatedRepairCost": 4000,
+      "affectedModels": [
+        "F-Pace"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 9,
+      "engine": "2.0d",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "model": "X-Trail",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "CVT Transmission Failures",
+      "penalty": -10,
+      "description": "CVT transmission failures similar to Qashqai. Very expensive replacement.",
+      "severity": "high",
+      "estimatedRepairCost": 4000,
+      "affectedModels": [
+        "X-Trail"
+      ],
+      "sources": [
+        "Honest John",
+        "Reddit r/CarTalkUK"
+      ],
+      "depreciationImpact": 10,
+      "engine": "1.6 DIG-T",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "model": "Clio",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "EDC Dual Clutch Transmission Issues",
+      "penalty": -8,
+      "description": "EDC gearbox problems - same as Captur/Megane.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Clio IV EDC"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Fiat",
+      "model": "Tipo",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "DDCT Dual Clutch and Diesel DPF Issues",
+      "penalty": -9,
+      "description": "DDCT transmission problems combined with diesel DPF regeneration failures.",
+      "severity": "high",
+      "estimatedRepairCost": 2200,
+      "affectedModels": [
+        "Tipo DDCT Diesel"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 9,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "model": "Sorento",
+      "years": [
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Diesel Engine Failures",
+      "penalty": -11,
+      "description": "2.2 CRDi diesel engine failures - same issue as Sportage. Potential fire risk.",
+      "severity": "critical",
+      "estimatedRepairCost": 5000,
+      "affectedModels": [
+        "Sorento"
+      ],
+      "sources": [
+        "DVSA Recalls",
+        "Honest John"
+      ],
+      "depreciationImpact": 11,
+      "engine": "2.2 CRDi",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "years": [
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Diesel Engine Failures",
+      "penalty": -11,
+      "description": "2.2 CRDi diesel engine failures - same as Tucson/Kia Sportage.",
+      "severity": "critical",
+      "estimatedRepairCost": 5000,
+      "affectedModels": [
+        "Santa Fe"
+      ],
+      "sources": [
+        "DVSA Recalls"
+      ],
+      "depreciationImpact": 11,
+      "engine": "2.2 CRDi",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Porsche",
+      "model": "Cayenne",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Coolant Pipe Failures",
+      "penalty": -7,
+      "description": "Plastic coolant pipes fail causing engine overheating. Expensive Porsche dealer repair.",
+      "severity": "medium",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "Cayenne 958"
+      ],
+      "sources": [
+        "Honest John"
+      ],
+      "depreciationImpact": 7
+    },
+    {
+      "make": "Mini",
+      "model": "Cooper",
+      "years": [
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Timing Chain Issues",
+      "penalty": -10,
+      "description": "B38/B48 engine timing chain problems. Expensive BMW/Mini repair.",
+      "severity": "high",
+      "estimatedRepairCost": 1800,
+      "affectedModels": [
+        "Cooper F56"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?"
+      ],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Chronic Steering Failures and Electrical Gremlins",
+      "penalty": -13,
+      "description": "2103 NHTSA steering complaints — death wobble at highway speed, steering gear failures. 4430 total complaints and 35 recalls. Electrical faults (1052 complaints) include TIPM failures causing random component behaviour. Worst-ranked vehicle in NHTSA complaint volume.",
+      "severity": "critical",
+      "estimatedRepairCost": 3500,
+      "affectedModels": [
+        "Wrangler JL",
+        "Wrangler 4xe"
+      ],
+      "sources": [
+        "NHTSA",
+        "ADAC"
+      ],
+      "depreciationImpact": 12
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Transmission Failures and Electrical System Faults",
+      "penalty": -12,
+      "description": "2377 NHTSA complaints and 39 recalls. Automatic transmission failures (recall-level), widespread electrical wiring faults (865 complaints). Engine failures (421 complaints). One of the highest recall counts of any vehicle in our database.",
+      "severity": "critical",
+      "estimatedRepairCost": 4500,
+      "affectedModels": [
+        "Grand Cherokee WL",
+        "Grand Cherokee L"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 11
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Transmission Failures and Structural Issues",
+      "penalty": -11,
+      "description": "2626 NHTSA complaints and 43 recalls — the highest recall count of any vehicle in our database. Transmission/powertrain issues account for 643 complaints. Body/structural problems (479 complaints). Rear seat recliner recall affects safety. Not sold in UK in this generation but EU Explorers share the same platform.",
+      "severity": "critical",
+      "estimatedRepairCost": 3000,
+      "affectedModels": [
+        "Explorer 6th gen"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 10
+    },
+    {
+      "make": "Hyundai",
+      "model": "Kona",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "issue": "Engine Failures and Battery Fire Risk (Electric)",
+      "penalty": -11,
+      "description": "606 NHTSA complaints with 338 in the Engine category alone. Kona Electric had a major battery fire recall globally (77,000+ vehicles). Combustion versions suffer engine seizures related to the Theta II engine recall (same issue as Tucson/Santa Fe). ADAC also flagged Kona reliability concerns.",
+      "severity": "critical",
+      "estimatedRepairCost": 6000,
+      "affectedModels": [
+        "Kona",
+        "Kona Electric (39kWh, 64kWh)"
+      ],
+      "sources": [
+        "NHTSA",
+        "DVSA Recalls"
+      ],
+      "depreciationImpact": 11,
+      "engine": "1.0T",
+      "fuelType": "EV"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "years": [
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Electrical/Software Failures and Steering Recall",
+      "penalty": -9,
+      "description": "821 NHTSA complaints and 23 recalls. Electrical and software issues dominate (402 complaints) — infotainment crashes, charging failures, phantom braking. Steering gear box recall (safety-critical). Body/structural issues (106 complaints). MEB platform software immaturity affects reliability vs ID.3 which has fewer complaints in European data.",
+      "severity": "high",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "ID.4 GTX",
+        "ID.4 Pro",
+        "ID.4 Pure"
+      ],
+      "sources": [
+        "NHTSA",
+        "ADAC"
+      ],
+      "depreciationImpact": 9,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Toyota",
+      "model": "C-HR",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "CVT Transmission Hesitation and Failures",
+      "penalty": -8,
+      "description": "382 NHTSA complaints with transmission/powertrain as the top category (225 complaints). CVT hesitation and surging under acceleration is the dominant complaint — especially on the 1.2T version. NHTSA parking brake recall also issued. Note: C-HR is well-rated by ADAC for European-spec hybrid models.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "C-HR",
+        "C-HR"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 7,
+      "engine": "1.2T",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Porsche",
+      "model": "Taycan",
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Electrical System Failures and Brake Recall",
+      "penalty": -9,
+      "description": "237 NHTSA complaints and 24 recalls — unusually high recall count for a premium EV. Electrical/software failures are the top issue (124 complaints) including charging system faults, infotainment failures, and 12V battery drain. Brake system recall (hydraulic foundation components). Porsche resolved many via OTA updates but early models are most affected.",
+      "severity": "high",
+      "estimatedRepairCost": 3500,
+      "affectedModels": [
+        "Taycan 4S",
+        "Taycan Turbo",
+        "Taycan Cross Turismo"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 8,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "years": [
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Electrical/Software Failures and Loss of Drive",
+      "penalty": -9,
+      "description": "443 NHTSA complaints with no completed recalls suggesting unresolved issues. Electrical/software issues account for 211 complaints — repeated 12V battery failures causing loss of drive and vehicle shutdown. Transmission/powertrain complaints (71) relate to unexpected power loss. Multiple incidents of vehicles becoming inoperable.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Mustang Mach-E Standard",
+        "Mustang Mach-E GT"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 8
+    },
+    {
+      "make": "Kia",
+      "model": "EV6",
+      "years": [
+        "2022",
+        "2023"
+      ],
+      "issue": "Electrical/Software Faults and Charging Issues",
+      "penalty": -6,
+      "description": "326 NHTSA complaints with electrical/software as the dominant category (242 complaints). Issues include charging failures, phantom braking (ADAS), software glitches, and 12V battery drain. Parking brake software recall issued. Many issues resolved via OTA updates but early production affected most.",
+      "severity": "medium",
+      "estimatedRepairCost": 800,
+      "affectedModels": [
+        "EV6 Standard Range",
+        "EV6 Long Range",
+        "EV6 GT"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 5,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Jaguar",
+      "model": "I-Pace",
+      "years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "High-Voltage Battery and Electrical Failures",
+      "penalty": -11,
+      "description": "172 NHTSA complaints and 13 recalls. Electrical/software failures dominate. Battery management system faults, 12V battery failures causing vehicle shutdown, and charging system issues. ADAC rates Land Rover/Jaguar group as least reliable brand family in Europe. High repair costs at Jaguar dealers.",
+      "severity": "critical",
+      "estimatedRepairCost": 5000,
+      "affectedModels": [
+        "I-Pace EV400"
+      ],
+      "sources": [
+        "NHTSA",
+        "ADAC"
+      ],
+      "depreciationImpact": 12,
+      "fuelType": "EV"
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Extensive Recall Programme and Electrical Issues",
+      "penalty": -8,
+      "description": "454 NHTSA complaints and 33 recalls — extremely high recall volume for BMW. Airbag/safety systems recalls (multiple), electrical system faults. Engine issues (cooling system). BMW X3 similarly affected (442 complaints, 30 recalls). Both share the B58 engine platform with known cooling and electrical vulnerabilities.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "X5 G05",
+        "X5 xDrive45e PHEV"
+      ],
+      "sources": [
+        "NHTSA"
+      ],
+      "depreciationImpact": 7
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Giulia",
+      "years": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "issue": "Fuel System Failures, Engine Faults and Electrical Issues",
+      "penalty": -10,
+      "description": "178 NHTSA complaints and 16 recalls. Fuel system issues are the top category (76 complaints) — fuel pump failures causing stalls. Engine failures (54 complaints) and electrical wiring faults. ADAC consistently rates Alfa Romeo in the bottom tier for European reliability. Stelvio similarly affected (136 complaints, 18 recalls).",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Giulia",
+        "Giulia"
+      ],
+      "sources": [
+        "NHTSA",
+        "ADAC",
+        "Honest John"
+      ],
+      "depreciationImpact": 10,
+      "engine": "2.0T"
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Stelvio",
+      "years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "issue": "Cooling System Failures and Engine/Electrical Issues",
+      "penalty": -10,
+      "description": "136 NHTSA complaints and 18 recalls. Cooling system recall (hoses/piping failures). Engine faults (51 complaints) and widespread electrical issues (46 complaints). ADAC rates Alfa Romeo/Stelvio among least reliable European SUVs. Expensive Alfa Romeo dealer repairs.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "affectedModels": [
+        "Stelvio",
+        "Stelvio"
+      ],
+      "sources": [
+        "NHTSA",
+        "ADAC"
+      ],
+      "depreciationImpact": 10,
+      "engine": "2.0T"
+    },
+    {
+      "make": "Renault",
+      "affectedModels": [
+        "Clio",
+        "Megane",
+        "Scenic",
+        "Laguna",
+        "Kangoo"
+      ],
+      "years": [
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "issue": "Electrical Faults and ECU Failures",
+      "penalty": -7,
+      "description": "Widespread electrical gremlins across Renault range — BSI/UCH body control module failures, immobiliser lockouts, random warning lights. Expensive to diagnose and fix.",
+      "severity": "high",
+      "estimatedRepairCost": 600,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Reddit r/CarTalkUK"
+      ]
+    },
+    {
+      "make": "Renault",
+      "affectedModels": [
+        "Megane",
+        "Scenic",
+        "Laguna",
+        "Espace"
+      ],
+      "years": [
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ],
+      "issue": "Key Card and Window Regulator Failures",
+      "penalty": -5,
+      "description": "Renault card key system unreliable — cards fail leaving owners locked out. Window regulators on all four doors commonly fail. Both are recurring and expensive.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "sources": [
+        "Honest John",
+        "Which?"
+      ]
+    },
+    {
+      "make": "Renault",
+      "affectedModels": [
+        "Clio",
+        "Megane",
+        "Zoe"
+      ],
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "issue": "Timing Chain Stretch and Oil Consumption",
+      "penalty": -8,
+      "description": "1.2 TCe and 1.6 engines suffer timing chain stretch at low mileage and excessive oil consumption. Chain rattle on cold start is the warning sign. Repair can reach £1,500.",
+      "severity": "high",
+      "estimatedRepairCost": 1200,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Which?"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "affectedModels": [
+        "Transporter",
+        "Caravelle",
+        "Multivan"
+      ],
+      "years": [
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "DSG/Automatic Gearbox and Injector Failures",
+      "penalty": -8,
+      "description": "T5 Transporters with DSG suffer mechatronic unit failures. 2.0 TDI injectors seize in the head — removal can cost £2,000+ if block damaged. Common and expensive.",
+      "severity": "high",
+      "estimatedRepairCost": 1800,
+      "sources": [
+        "Honest John",
+        "VW Transporter Forum",
+        "AutoExpress"
+      ],
+      "engine": "DSG",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "affectedModels": [
+        "Vectra",
+        "Signum",
+        "Zafira"
+      ],
+      "years": [
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "issue": "Front Suspension and Throttle Body Failures",
+      "penalty": -7,
+      "description": "Vectra-C front lower arm bushes and ball joints wear rapidly. Throttle bodies fail causing sudden power loss. Electric power steering pump failures also common.",
+      "severity": "high",
+      "estimatedRepairCost": 700,
+      "sources": [
+        "Honest John",
+        "Which?",
+        "AutoExpress"
+      ]
+    },
+    {
+      "make": "Vauxhall",
+      "affectedModels": [
+        "Vivaro"
+      ],
+      "years": [
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "issue": "Injector Seizure and Turbo Failures",
+      "penalty": -8,
+      "description": "2.0 CDTi injectors seize in the cylinder head — standard removal risks destroying the block. Turbos also fail prematurely. Shared with Renault Trafic and Nissan Primastar.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "sources": [
+        "Honest John",
+        "AutoExpress"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Land Rover",
+      "affectedModels": [
+        "Defender",
+        "Discovery",
+        "Range Rover"
+      ],
+      "years": [
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Chassis Corrosion and Electrical Failures",
+      "penalty": -9,
+      "description": "Older Land Rovers suffer severe chassis and bulkhead corrosion. Electrical systems are notoriously unreliable — multiple ECU failures and wiring loom issues are common. High ongoing maintenance cost.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "sources": [
+        "Honest John",
+        "Which?",
+        "Defender Forum"
+      ]
+    },
+    {
+      "make": "Land Rover",
+      "affectedModels": [
+        "Discovery",
+        "Range Rover Sport",
+        "Freelander"
+      ],
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "issue": "Air Suspension Compressor and Gearbox Failures",
+      "penalty": -9,
+      "description": "Air suspension compressors fail frequently — replacement £600–£1,200. Transfer box and auto gearbox failures also common and expensive. High parts and labour costs.",
+      "severity": "high",
+      "estimatedRepairCost": 1500,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Which?"
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "affectedModels": [
+        "307",
+        "407",
+        "607",
+        "807"
+      ],
+      "years": [
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010"
+      ],
+      "issue": "Electrical System and Gearbox Failures",
+      "penalty": -7,
+      "description": "307/407 suffer from BSI (Built-in Systems Interface) failures causing multiple electrical faults. Automatic gearboxes are fragile and expensive to rebuild.",
+      "severity": "high",
+      "estimatedRepairCost": 800,
+      "sources": [
+        "Honest John",
+        "AutoExpress"
+      ]
+    },
+    {
+      "make": "BMW",
+      "affectedModels": [
+        "316",
+        "318",
+        "320",
+        "325",
+        "330",
+        "X3",
+        "X5"
+      ],
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "issue": "Timing Chain and VANOS Failures",
+      "penalty": -8,
+      "description": "N47 diesel (1 and 3 series, X3) timing chain stretches and can break catastrophically — no warning. N54/N55 petrol VANOS and high-pressure fuel pump failures also common. Repair costs £1,500–£3,000.",
+      "severity": "critical",
+      "estimatedRepairCost": 2500,
+      "sources": [
+        "Honest John",
+        "Which?",
+        "AutoExpress",
+        "BMW Forums"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "affectedModels": [
+        "C-Class",
+        "E-Class",
+        "ML",
+        "GL",
+        "GLC"
+      ],
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "AdBlue System and 7-Speed Automatic Gearbox Failures",
+      "penalty": -7,
+      "description": "OM651 diesel AdBlue injector failures leave cars unable to start after 3 failed attempts. 7G-Tronic automatic gearbox mechatronic unit failures also common. Both are expensive dealer-only repairs.",
+      "severity": "high",
+      "estimatedRepairCost": 1200,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Which?",
+        "Mercedes-Benz Forums"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "affectedModels": [
+        "Dispatch",
+        "Jumpy",
+        "Relay"
+      ],
+      "years": [
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "issue": "Injector Seizure and Particle Filter Failures",
+      "penalty": -8,
+      "description": "HDi diesel injectors seize in the head — forced removal can split the block, writing off the engine. DPF blockage issues also very common. Expensive specialist intervention required.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "sources": [
+        "Honest John",
+        "AutoExpress"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "affectedModels": [
+        "Transit",
+        "Transit Connect",
+        "Transit Custom"
+      ],
+      "years": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "EGR Valve, DPF and Injector Failures",
+      "penalty": -7,
+      "description": "2.2 and 2.0 TDCi engines suffer frequent EGR valve blockage, DPF failures and injector faults. Transit is hard-worked and high-mileage examples need thorough checking. Repairs £400–£1,500.",
+      "severity": "moderate",
+      "estimatedRepairCost": 900,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Ford Transit Forum"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "affectedModels": [
+        "A4",
+        "A5",
+        "A6",
+        "Q5"
+      ],
+      "years": [
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Timing Chain, Oil Consumption and S-Tronic Failures",
+      "penalty": -8,
+      "description": "2.0 TFSI engines consume oil excessively and timing chains stretch. S-Tronic dual-clutch gearbox mechatronic failures common at 60-80k miles. Expensive to repair and parts costs are high.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "sources": [
+        "Honest John",
+        "Which?",
+        "AutoExpress",
+        "Audi Forums"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "affectedModels": [
+        "Land Cruiser",
+        "Hilux"
+      ],
+      "years": [
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Injector and Turbocharger Failures",
+      "penalty": -6,
+      "description": "D-4D diesel engines suffer injector return pipe seal failures causing diesel contamination in engine oil. Turbo failures on high-mileage examples. Expensive workshop time despite Toyota's overall reputation.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1200,
+      "sources": [
+        "Honest John",
+        "LandCruiserWorld",
+        "AutoExpress"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Range Rover",
+      "affectedModels": [
+        "Range Rover",
+        "Sport",
+        "Evoque",
+        "Velar"
+      ],
+      "years": [
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "issue": "Air Suspension, Electrical and Transfer Box Failures",
+      "penalty": -10,
+      "description": "Air suspension compressors and bags fail frequently. ERAD (rear electric axle drive) failures on Sport. Electrical gremlins widespread. Towing causes transfer box damage. Service costs are extreme.",
+      "severity": "critical",
+      "estimatedRepairCost": 3000,
+      "sources": [
+        "Honest John",
+        "Which?",
+        "AutoExpress",
+        "Range Rover Forums"
+      ]
+    },
+    {
+      "make": "Nissan",
+      "affectedModels": [
+        "Micra",
+        "Note",
+        "Juke",
+        "Qashqai"
+      ],
+      "years": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "CVT Transmission Failures",
+      "penalty": -8,
+      "description": "Nissan CVT (Xtronic) gearboxes fail prematurely — hesitation, juddering and eventual complete failure. Replacement costs £1,500–£3,000. Particularly bad on 1.2 DIG-T petrols.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Which?",
+        "Nissan Owners Club"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "affectedModels": [
+        "Sportage",
+        "Sorento",
+        "Ceed",
+        "Proceed"
+      ],
+      "years": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Engine Seizure and Timing Chain Issues",
+      "penalty": -7,
+      "description": "GDI and CRDi engines can seize if oil changes are missed — oil sludge buildup is a known issue. Timing chains stretch on 1.6 GDI. Full service history essential; skipped oil changes are a write-off risk.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Which?"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "affectedModels": [
+        "ix35",
+        "Tucson",
+        "Santa Fe"
+      ],
+      "years": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "Engine Seizure and Fuel Injector Failures",
+      "penalty": -7,
+      "description": "2.0 CRDi engines prone to seizure from oil sludge with irregular servicing. Fuel injector failures also reported. Same root cause as Kia — shared platform. Full service history is non-negotiable.",
+      "severity": "high",
+      "estimatedRepairCost": 3000,
+      "sources": [
+        "Honest John",
+        "AutoExpress",
+        "Which?"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Fiat",
+      "affectedModels": [
+        "Ducato"
+      ],
+      "years": [
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015"
+      ],
+      "issue": "Injector Seizure and Rust",
+      "penalty": -8,
+      "description": "JTD diesel injectors seize in the head — the classic Italian diesel problem. Body corrosion on older examples is severe, particularly wheel arches and sills. Bodywork repairs can cost more than the van.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "sources": [
+        "Honest John",
+        "AutoExpress"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mini",
+      "affectedModels": [
+        "Hatch",
+        "Convertible",
+        "Clubman",
+        "Countryman"
+      ],
+      "years": [
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "issue": "Timing Chain, Coolant Leak and Thermostat Failures",
+      "penalty": -8,
+      "description": "N14 and N18 engines suffer timing chain failure without warning. Coolant loss from plastic thermostat housing cracks leads to overheating. Very common — check timing chain history before buying.",
+      "severity": "critical",
+      "estimatedRepairCost": 2000,
+      "sources": [
+        "Honest John",
+        "Which?",
+        "AutoExpress",
+        "MiniCooperNet"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Skoda",
+      "affectedModels": [
+        "Superb",
+        "Octavia",
+        "Yeti",
+        "Fabia"
+      ],
+      "years": [
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "issue": "DSG Dual-Clutch and 1.2 TSI Chain Failures",
+      "penalty": -6,
+      "description": "DSG-equipped models suffer mechatronic failures (same as VW/Audi group). 1.2 TSI timing chain stretches at 70-80k miles. Both are common issues across the VAG group.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1500,
+      "sources": [
+        "Honest John",
+        "AutoExpress"
+      ],
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "model": "Fiesta",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "1.0 EcoBoost Coolant Loss and Cylinder Head Failure",
+      "penalty": -11,
+      "description": "1.0 EcoBoost engine (Fox) suffers coolant loss into cylinder head due to cracked head gasket and overheating. Can cause catastrophic engine failure. Widespread issue on UK's best-selling car for nearly a decade. Ford issued revised coolant hose but root cause remained.",
+      "severity": "high",
+      "estimatedRepairCost": 1800,
+      "affectedModels": [
+        "Fiesta"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?",
+        "Auto Express"
+      ],
+      "depreciationImpact": 9,
+      "engine": "1.0 EcoBoost",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "1.0 EcoBoost Coolant Loss and Head Gasket Failure",
+      "penalty": -10,
+      "description": "Same 1.0 EcoBoost (Fox engine) coolant dilution and cylinder head cracking issue as Fiesta. Short journeys accelerate the problem. Head gasket replacement required; engine can seize if coolant level ignored.",
+      "severity": "high",
+      "estimatedRepairCost": 1500,
+      "affectedModels": [
+        "Focus"
+      ],
+      "sources": [
+        "Honest John",
+        "Ford forums",
+        "Auto Express"
+      ],
+      "depreciationImpact": 8,
+      "engine": "1.0 EcoBoost",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "model": "Kuga",
+      "years": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "issue": "1.5 EcoBoost Coolant Leak and Engine Fire Risk",
+      "penalty": -13,
+      "description": "1.5 EcoBoost engine develops coolant leaks into the cylinder head leading to overheating and in some cases underbonnet fires. Ford issued DVSA safety recall R/2017/012 and temporarily suspended UK sales. Affects Mk2 Kuga with 1.5 EcoBoost engine (introduced 2016). Earlier Kuga with 1.6 EcoBoost has different characteristics.",
+      "severity": "critical",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Kuga"
+      ],
+      "sources": [
+        "DVSA recall database",
+        "BBC News",
+        "Honest John"
+      ],
+      "depreciationImpact": 12,
+      "engine": "1.5 EcoBoost",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Corsa",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "1.4 Turbo Timing Chain Stretch and Oil Consumption",
+      "penalty": -9,
+      "description": "1.4 Turbo (A14NET/B14NET) engine suffers timing chain stretch due to oil starvation, often from extended service intervals or low oil level. Causes rattling on cold start and eventual engine damage. Also prone to excessive oil consumption. A very common fault on one of the UK's highest-volume cars.",
+      "severity": "high",
+      "estimatedRepairCost": 1200,
+      "affectedModels": [
+        "Corsa"
+      ],
+      "sources": [
+        "Honest John",
+        "Vauxhall forums",
+        "Which?"
+      ],
+      "depreciationImpact": 8,
+      "engine": "1.4 Turbo",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Astra",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "1.4 Turbo Timing Chain Stretch and IntelliLink Electrical Faults",
+      "penalty": -8,
+      "description": "1.4 Turbo suffers same timing chain stretch as Corsa. Additionally IntelliLink infotainment system is prone to freezing, software glitches and failure. Diesel 2.0 CDTi models have water pump failures.",
+      "severity": "high",
+      "estimatedRepairCost": 1100,
+      "affectedModels": [
+        "Astra"
+      ],
+      "sources": [
+        "Honest John",
+        "Vauxhall Owners Network"
+      ],
+      "depreciationImpact": 7,
+      "engine": "1.4 Turbo",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Mokka",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019"
+      ],
+      "issue": "1.4 Turbo Timing Chain Stretch and Oil Consumption",
+      "penalty": -9,
+      "description": "1.4 Turbo (A14NET/B14NET) suffers same timing chain stretch and oil consumption issues as Corsa and Astra. Chain guide rail wears prematurely causing rattling on cold start and eventual engine failure. Well-documented design defect across the entire Vauxhall 1.4T range.",
+      "severity": "high",
+      "estimatedRepairCost": 1400,
+      "affectedModels": [
+        "Mokka"
+      ],
+      "sources": [
+        "Honest John",
+        "Vauxhall forums",
+        "Auto Express"
+      ],
+      "depreciationImpact": 8,
+      "engine": "1.4 Turbo",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "model": "208",
+      "years": [
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "PureTech 1.2 Petrol Timing Belt in Oil (Wet Belt) Failure",
+      "penalty": -11,
+      "description": "PureTech 1.2 three-cylinder petrol engine uses a timing belt submerged in engine oil rather than a chain or dry belt. The belt degrades rapidly in oil and can snap without warning, causing total engine destruction. Peugeot extended warranty to 10 years/150,000 miles but many owners outside warranty face £2,000+ bills. Subject to class action in France.",
+      "severity": "critical",
+      "estimatedRepairCost": 2200,
+      "affectedModels": [
+        "208"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?",
+        "BBC Watchdog",
+        "Peugeot owners forums"
+      ],
+      "depreciationImpact": 10,
+      "engine": "PureTech 1.2",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "model": "2008",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "PureTech 1.2 Petrol Timing Belt in Oil Failure",
+      "penalty": -10,
+      "description": "Same PureTech 1.2 wet belt issue as 208. Belt submerged in oil fails prematurely and can snap, causing catastrophic engine damage. Peugeot extended warranty coverage but many cars are now out of warranty.",
+      "severity": "critical",
+      "estimatedRepairCost": 2200,
+      "affectedModels": [
+        "2008"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?",
+        "Peugeot owners forums"
+      ],
+      "depreciationImpact": 9,
+      "engine": "PureTech 1.2",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "model": "308",
+      "years": [
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "issue": "PureTech 1.2 Petrol Wet Belt Failure and EAT6 Gearbox Issues",
+      "penalty": -10,
+      "description": "PureTech 1.2 wet belt failure as per 208/2008. Additionally EAT6 automatic gearbox versions reported for judder and harsh shifting from cold. Combined issues make this a higher-risk purchase in automatic guise.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "308"
+      ],
+      "sources": [
+        "Honest John",
+        "Which?",
+        "Auto Express"
+      ],
+      "depreciationImpact": 8,
+      "engine": "PureTech 1.2",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "model": "C3 Aircross",
+      "years": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "issue": "PureTech 1.2 Petrol Wet Belt Failure",
+      "penalty": -9,
+      "description": "PureTech 1.2 wet belt failure same as Peugeot 208/2008/308. The timing belt is immersed in engine oil and degrades quickly, causing catastrophic engine failure if it snaps. Stellantis extended warranty but post-warranty cars face major bills.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "C3 Aircross"
+      ],
+      "sources": [
+        "Honest John",
+        "Citroen forums",
+        "Which?"
+      ],
+      "depreciationImpact": 8,
+      "engine": "PureTech 1.2",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Crossland",
+      "years": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "issue": "PureTech 1.2 Petrol Wet Belt Failure (Stellantis platform)",
+      "penalty": -10,
+      "description": "Crossland X shares the PSA/Stellantis PureTech 1.2 engine with PureTech wet belt failure issues. Timing belt submerged in oil degrades and can cause catastrophic engine failure without warning.",
+      "severity": "high",
+      "estimatedRepairCost": 2000,
+      "affectedModels": [
+        "Crossland"
+      ],
+      "sources": [
+        "Honest John",
+        "Vauxhall forums"
+      ],
+      "depreciationImpact": 9,
+      "engine": "PureTech 1.2",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "model": "1 Series",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "N20 2.0 Petrol Timing Chain Guide Failure",
+      "penalty": -9,
+      "description": "N20 2.0 litre petrol engine (used in 118i, 120i) suffers timing chain guide and tensioner failure. Chain can slip or snap causing catastrophic engine damage. BMW extended warranty in some markets. Engines built before 2015 most affected.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "1 Series"
+      ],
+      "sources": [
+        "Honest John",
+        "BMW forums",
+        "Which?"
+      ],
+      "depreciationImpact": 9,
+      "engine": "N20 2.0 Turbo",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series",
+      "years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018"
+      ],
+      "issue": "N20 2.0 Petrol Timing Chain Guide Failure",
+      "penalty": -8,
+      "description": "N20 2.0 turbo petrol (320i, 328i) suffers timing chain guide rail cracking. Chain can slip, causing misfires and poor running; if snapped causes full engine destruction. Early cars (pre-2015 build) most at risk.",
+      "severity": "high",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "3 Series"
+      ],
+      "sources": [
+        "Honest John",
+        "BMW forums"
+      ],
+      "depreciationImpact": 8,
+      "engine": "N20 2.0 Turbo",
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Range Rover",
+      "engine": "2.0 Ingenium Diesel",
+      "years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "Ingenium 2.0 Diesel Oil Pump and Crank Belt Failures",
+      "penalty": -11,
+      "description": "Range Rover Evoque L551 and Discovery Sport L550 with the 2.0 Ingenium diesel (D150/D165/D180/D200/D240) suffer from oil pump timing belt (wet belt) degradation, leading to oil starvation and catastrophic engine failure. Typical repair £6,000-£10,000.",
+      "severity": "critical",
+      "estimatedRepairCost": 8000,
+      "affectedModels": [
+        "Evoque",
+        "Evoque L551",
+        "Discovery Sport"
+      ],
+      "sources": [
+        "Honest John",
+        "JLR technical bulletins"
+      ],
+      "depreciationImpact": 14,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Range Rover",
+      "engine": "",
+      "years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "issue": "Pivi Pro Infotainment Freezes and Connectivity Faults",
+      "penalty": -3,
+      "description": "Evoque L551 owners report Pivi Pro infotainment freezes, Bluetooth disconnects, navigation lag and over-the-air update failures. Rarely a safety issue but common enough to drag owner satisfaction.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": [
+        "Evoque",
+        "Evoque L551"
+      ],
+      "sources": [
+        "Parkers",
+        "Owner forums"
+      ],
+      "depreciationImpact": 3,
+      "fuelType": ""
+    },
+    {
+      "make": "Range Rover",
+      "engine": "",
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "48V MHEV Battery and Starter-Generator Failures",
+      "penalty": -6,
+      "description": "Mild-hybrid 48V system on Evoque L551 suffers premature MHEV battery failure and RSG (rear starter-generator) issues. Cars go into limp mode; repair requires dealer diagnosis and £1,500-£3,000 part.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": [
+        "Evoque",
+        "Evoque L551"
+      ],
+      "sources": [
+        "Honest John",
+        "JLR TSBs"
+      ],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Fiat",
+      "engine": "",
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "issue": "UConnect 5 Infotainment Freezes, Lost Phone Pairing, OTA Update Failures",
+      "penalty": -4,
+      "description": "Fiat 500 Electric owners report frequent infotainment freezes, Bluetooth dropouts, failed over-the-air updates and climate-control touchscreen lag. Dealer re-flashes often required.",
+      "severity": "moderate",
+      "estimatedRepairCost": 300,
+      "affectedModels": [
+        "500",
+        "500 Electric",
+        "500e",
+        "500 BEV"
+      ],
+      "sources": [
+        "Parkers",
+        "HonestJohn",
+        "Owner forums"
+      ],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Fiat",
+      "engine": "",
+      "years": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "issue": "12V Battery Drain, Cold-Weather Range Loss, Charging System Errors",
+      "penalty": -5,
+      "description": "Fiat 500 Electric suffers premature 12V auxiliary battery drain and documented winter range drop (advertised 115 mi can fall below 75 mi). Some cars show CCS charging errors needing dealer intervention.",
+      "severity": "major",
+      "estimatedRepairCost": 500,
+      "affectedModels": [
+        "500",
+        "500 Electric",
+        "500e",
+        "500 BEV"
+      ],
+      "sources": [
+        "HonestJohn",
+        "WhatCar long-term"
+      ],
+      "depreciationImpact": 5,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Mini",
+      "engine": "",
+      "years": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "issue": "OS 9 Infotainment Freezes, Navigation Lag, Over-the-Air Update Failures",
+      "penalty": -4,
+      "description": "Mini Hatch U25 (2024+, BMW-made) ships with the new OS 9 round-display infotainment. Early owners report system freezes, slow navigation rendering, Bluetooth disconnects and failed OTA updates requiring dealer reflash. Known issue across F65/F66/F67 siblings.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": [
+        "Hatch",
+        "Cooper",
+        "Cooper SE",
+        "Mini Hatch",
+        "Cooper Electric"
+      ],
+      "sources": [
+        "Parkers",
+        "What Car long-term",
+        "Owner forums"
+      ],
+      "depreciationImpact": 4,
+      "fuelType": ""
+    },
+    {
+      "make": "Mini",
+      "engine": "",
+      "years": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "issue": "Flush Door Handle Servo Failures, Paint Chipping Around Handle Recess",
+      "penalty": -3,
+      "description": "Mini Hatch U25 flush electric door handles have reports of servo motor failures (handle won't pop out) and paint damage around the recess from repeated use. Dealer-only repair.",
+      "severity": "moderate",
+      "estimatedRepairCost": 350,
+      "affectedModels": [
+        "Hatch",
+        "Cooper",
+        "Cooper SE",
+        "Mini Hatch",
+        "Cooper Electric"
+      ],
+      "sources": [
+        "Owner forums",
+        "What Car"
+      ],
+      "depreciationImpact": 3,
+      "fuelType": ""
+    },
+    {
+      "make": "Mini",
+      "engine": "",
+      "years": [
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "issue": "Cooper Electric: Cold-Weather Range Loss, Heat-Pump Missing on Base Trims",
+      "penalty": -5,
+      "description": "Mini Cooper Electric U25 base trims ship without a heat pump, causing documented winter range loss (advertised 190mi can fall to 120mi). Some charge-port door servo failures also reported on early U25 Electric cars.",
+      "severity": "major",
+      "estimatedRepairCost": 700,
+      "affectedModels": [
+        "Cooper SE",
+        "Cooper Electric",
+        "Mini Hatch"
+      ],
+      "sources": [
+        "What Car long-term",
+        "Electrifying.com"
+      ],
+      "depreciationImpact": 5,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "MBUX Infotainment Glitches and Head-Unit Crashes",
+      "penalty": -4,
+      "description": "C-Class W206 MBUX second-gen system shows blank-screen reboots, unresponsive touchscreens and navigation lag. Software updates fix some but not all; a subset needs head-unit replacement under warranty.",
+      "severity": "moderate",
+      "estimatedRepairCost": 500,
+      "affectedModels": ["C-Class", "C-Class W206", "W206"],
+      "sources": ["What Car long-term", "Parkers", "Mercedes-Benz Forums"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "48V Mild-Hybrid Starter-Generator Failures",
+      "penalty": -5,
+      "description": "C-Class W206 48V ISG (integrated starter-generator) units have failed prematurely on C200/C300 models, causing no-start and limp-mode. Dealer replacement of the belt-driven ISG is expensive and not covered out of warranty.",
+      "severity": "major",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["C-Class", "C-Class W206", "W206"],
+      "sources": ["Honest John", "Mercedes-Benz Forums"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Rear Multi-link Suspension Bushing Wear",
+      "penalty": -3,
+      "description": "W206 rear multi-link bushes wear early, causing clunks over speed bumps and failed MOT advisories on suspension joints. Mercedes dealer fix is bush kit replacement.",
+      "severity": "moderate",
+      "estimatedRepairCost": 650,
+      "affectedModels": ["C-Class", "C-Class W206", "W206"],
+      "sources": ["Honest John", "Parkers owner reviews"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "MBUX System Lag and Touchpad Failures",
+      "penalty": -4,
+      "description": "GLA H247 inherits the first-gen MBUX system with slow boot times, input lag and intermittent loss of Apple CarPlay/Android Auto. Touchpad console controller has reported failures requiring replacement.",
+      "severity": "moderate",
+      "estimatedRepairCost": 450,
+      "affectedModels": ["GLA", "GLA H247", "H247"],
+      "sources": ["What Car", "Parkers", "Honest John"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "DPF Regeneration and AdBlue Sensor Issues (GLA 200d)",
+      "penalty": -5,
+      "description": "GLA 200d diesel models show frequent DPF-regeneration warnings in city use and AdBlue NOx-sensor faults triggering limp-mode. Repeat failures and repeated dealer visits common.",
+      "severity": "major",
+      "estimatedRepairCost": 900,
+      "affectedModels": ["GLA", "GLA H247", "H247"],
+      "sources": ["Honest John", "Mercedes-Benz Forums"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Rear Tailgate Strut and Electric Boot Failures",
+      "penalty": -2,
+      "description": "GLA H247 rear hatch struts lose gas pressure early, causing the tailgate to drop or the electric boot mechanism to struggle on cold mornings. Not safety-critical but an annoying premature wear item.",
+      "severity": "moderate",
+      "estimatedRepairCost": 300,
+      "affectedModels": ["GLA", "GLA H247", "H247"],
+      "sources": ["Parkers owner reviews", "Owner forums"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "7G-DCT Dual-Clutch Judder and Mechatronic Issues",
+      "penalty": -5,
+      "description": "A-Class W177 and related GLA/GLB/CLA share the 7G-DCT dual-clutch gearbox which exhibits low-speed judder, delayed engagement and mechatronic unit failures. Repair is typically a mechatronic replacement.",
+      "severity": "major",
+      "estimatedRepairCost": 2200,
+      "affectedModels": ["A-Class", "A-Class W177", "W177"],
+      "sources": ["Honest John", "What Car", "Mercedes-Benz Forums"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "MBUX Touchpad Controller Failures and Voice-Control Bugs",
+      "penalty": -3,
+      "description": "A-Class W177 was the launch platform for MBUX: the centre-console touchpad and 'Hey Mercedes' voice assistant suffer intermittent failures and slow response. Some cars need software reflash or controller swap.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": ["A-Class", "A-Class W177", "W177"],
+      "sources": ["Parkers", "AutoExpress long-term"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Door Seal Water Ingress and Rear Footwell Dampness",
+      "penalty": -2,
+      "description": "W177 A-Class hatchback has documented rear door seal and tailgate drain issues leading to wet rear footwells and musty cabin smell after heavy rain. Fix is replacement seals and drain clearance.",
+      "severity": "moderate",
+      "estimatedRepairCost": 250,
+      "affectedModels": ["A-Class", "A-Class W177", "W177"],
+      "sources": ["Owner forums", "Honest John"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2019", "2020", "2021", "2022"],
+      "issue": "Airmatic Air Suspension Compressor and Bag Failures",
+      "penalty": -5,
+      "description": "GLC X253 models fitted with optional Airmatic air suspension show compressor failures and air-spring bag leaks — car sags on one corner overnight. Dealer-only repair is costly and common on higher-mileage facelift cars.",
+      "severity": "major",
+      "estimatedRepairCost": 1500,
+      "affectedModels": ["GLC", "GLC X253", "X253"],
+      "sources": ["Honest John", "What Car", "Mercedes-Benz Forums"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2019", "2020", "2021", "2022"],
+      "issue": "Panoramic Sunroof Drain Blockage and Water Ingress",
+      "penalty": -3,
+      "description": "GLC X253 panoramic sunroof drains are prone to blocking with leaf debris, causing water to pool in the headlining and drip into the cabin. Can short-circuit roof-mounted electrics if unresolved.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": ["GLC", "GLC X253", "X253"],
+      "sources": ["Owner forums", "Honest John"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "7-Speed DSG DQ381 Mechatronic Failures and Judder",
+      "penalty": -6,
+      "description": "T-Roc fitted with the DQ381 7-speed DSG on 1.5 TSI and 2.0 TSI models suffers mechatronic unit faults, hesitation off the line, and in some cases full gearbox replacement. Widely reported on Honest John and VWROC owner forums.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["T-Roc", "T-Roc 1st Generation"],
+      "sources": ["Honest John", "VWROC forum", "AutoExpress"],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "1.5 TSI EA211 Evo Low-Speed Kangarooing / Hesitation",
+      "penalty": -3,
+      "description": "The 1.5 TSI evo engine in T-Roc (and Golf/Tiguan siblings) shows kangarooing or jerky acceleration at low speeds, especially when cold. VW issued software updates but many owners still report symptoms. Documented by What Car and Parkers long-term reviews.",
+      "severity": "moderate",
+      "estimatedRepairCost": 300,
+      "affectedModels": ["T-Roc", "T-Roc 1st Generation"],
+      "sources": ["What Car", "Parkers", "Honest John"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Infotainment Freezes, Sat-Nav Lag, and Electronic Gremlins",
+      "penalty": -2,
+      "description": "T-Roc's Composition Media / Discover Nav infotainment system shows freezing, reboot loops, and Bluetooth disconnects. Combined with reports of dashboard warning lights (DSG, ESP, ABS) that clear on restart but return. Widely reported across early and mid-cycle cars.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": ["T-Roc", "T-Roc 1st Generation"],
+      "sources": ["Parkers owner reviews", "VWROC forum"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "engine": "B38",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "B38 3-Cylinder Timing Chain Tensioner Wear",
+      "penalty": -5,
+      "description": "B38 1.5-litre 3-cylinder petrol in the F40 1 Series 118i develops timing chain tensioner wear, producing a rattle on cold start and risking engine damage if ignored. Documented by Car Checker and owner forums; similar to earlier N13/B38 issues.",
+      "severity": "major",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["1 Series", "1 Series F40", "F40"],
+      "sources": ["Car Checker", "PistonHeads", "Honest John"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "engine": "B47",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "EGR Cooler Leaks and Coolant Loss on B47 Diesel",
+      "penalty": -5,
+      "description": "F40 118d/120d with the B47 diesel inherits the EGR cooler leak issue from earlier gens. Coolant leaks into the intake manifold, causing rough running, white smoke, and in rare cases thermal incidents. BMW issued recalls; some cars still affected post-repair.",
+      "severity": "major",
+      "estimatedRepairCost": 1400,
+      "affectedModels": ["1 Series", "1 Series F40", "F40"],
+      "sources": ["AutoExpress", "BMW Owners Club forum", "Honest John"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "iDrive 7 Freezes and Electronic Parking Brake Faults",
+      "penalty": -3,
+      "description": "F40 1 Series owners report iDrive 7 head unit freezes, reboots, and CarPlay dropouts. Electronic parking brake intermittent faults also reported, triggering dashboard warnings. Dealer-reflash fixes some cases.",
+      "severity": "moderate",
+      "estimatedRepairCost": 500,
+      "affectedModels": ["1 Series", "1 Series F40", "F40"],
+      "sources": ["Parkers", "BMW Owners Club forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "engine": "2.0 TFSI",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "2.0 TFSI Excessive Oil Consumption",
+      "penalty": -4,
+      "description": "Q3 F3 with the 2.0 TFSI EA888 engine (early build years especially) consumes oil at up to 1L per 1000 miles. Audi acknowledged the issue; piston ring updates mitigate but don't fully fix. Buyers should check service history for oil top-ups.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["Q3", "Q3 2nd Generation", "F3"],
+      "sources": ["Honest John", "AutoExpress", "Audi-Sport forum"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "S-Tronic DQ381 Mechatronic Unit Failures",
+      "penalty": -4,
+      "description": "Q3 F3 fitted with the 7-speed DQ381 S-Tronic (shared with VW) shows mechatronic failures, jerky shifts, and in extreme cases gearbox replacement. Shared architecture with VW T-Roc's DSG issues.",
+      "severity": "major",
+      "estimatedRepairCost": 2400,
+      "affectedModels": ["Q3", "Q3 2nd Generation", "F3"],
+      "sources": ["Honest John", "Audi-Sport forum", "What Car"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Audi",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "MMI Infotainment Glitches and Virtual Cockpit Failures",
+      "penalty": -2,
+      "description": "Q3 F3 MMI Touch Response system shows blank screens, CarPlay dropouts, and Virtual Cockpit reboots. Dealer reflash helps; some head units need replacement.",
+      "severity": "moderate",
+      "estimatedRepairCost": 600,
+      "affectedModels": ["Q3", "Q3 2nd Generation", "F3"],
+      "sources": ["Parkers", "AutoExpress long-term"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "engine": "1.6 GDI Hybrid",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "Gamma II 1.6 GDI Head Gasket and Coolant Loss",
+      "penalty": -5,
+      "description": "Niro 1st-gen hybrids (2016-2018 early builds) have documented Gamma II 1.6 GDI head gasket failures and coolant loss leading to overheating. Kia extended warranty coverage on affected VINs; later builds largely fixed.",
+      "severity": "major",
+      "estimatedRepairCost": 2200,
+      "affectedModels": ["Niro", "Niro 1st Generation"],
+      "sources": ["Honest John", "Kia Owners Club forum"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "6-Speed DCT Judder and Hesitation",
+      "penalty": -4,
+      "description": "Niro 1st-gen hybrid DCT gearbox exhibits low-speed judder, hesitation off the line, and in some cases clutch-pack replacement required. Parkers long-term and Honest John both document the pattern.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["Niro", "Niro 1st Generation"],
+      "sources": ["Honest John", "Parkers long-term"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "Hybrid 12V Battery and Electrical Gremlin Issues",
+      "penalty": -2,
+      "description": "Niro 1st-gen owners report 12V aux battery drain after short trips, random warning lights, and occasional no-starts that clear after a jump or reset. Widespread enough to be a known pattern on KiaNiroOwners.",
+      "severity": "moderate",
+      "estimatedRepairCost": 300,
+      "affectedModels": ["Niro", "Niro 1st Generation"],
+      "sources": ["Parkers owner reviews", "Kia Owners Club forum"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "12V Auxiliary Battery Drain on Hybrid Short Trips",
+      "penalty": -2,
+      "description": "Yaris 4th-gen hybrid 12V aux battery drains flat on infrequent use or short stop-start trips, causing no-start. Toyota issued a technical bulletin; battery replacement usually resolves. Common on cars used mainly for city driving.",
+      "severity": "moderate",
+      "estimatedRepairCost": 250,
+      "affectedModels": ["Yaris", "Yaris 4th Generation"],
+      "sources": ["Honest John", "Toyota Owners Club forum", "What Car"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Infotainment Lag and Apple CarPlay / Android Auto Dropouts",
+      "penalty": -2,
+      "description": "Yaris 4th-gen (pre-2023 facelift especially) ships with a dated infotainment unit prone to slow boot, laggy menus, and intermittent CarPlay/Android Auto disconnects. Often cited as the car's weakest area in reviews.",
+      "severity": "low",
+      "estimatedRepairCost": 150,
+      "affectedModels": ["Yaris", "Yaris 4th Generation"],
+      "sources": ["What Car", "AutoExpress", "Parkers"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2020", "2021"],
+      "issue": "Golf Mk8 MIB3 Infotainment Freezes and Capacitive Control Usability",
+      "penalty": -4,
+      "description": "2020–2021 Golf Mk8 ships with an immature MIB3 infotainment unit prone to freezes, reboots, slow boot and laggy menus. Capacitive-touch steering-wheel and climate sliders are an ergonomic regression unfixable on pre-2022 cars. Software v3.0 OTA (winter 2022) and later dealer updates materially improve pre-2022 cars but do not fully resolve the UX. Not safety-critical. Check software version before buying.",
+      "severity": "moderate",
+      "estimatedRepairCost": 0,
+      "affectedModels": ["Golf", "Golf Mk8"],
+      "sources": ["Autocar", "Carscoops", "What Car", "Parkers"],
+      "depreciationImpact": 3
+    },
+    {
+      "make": "Hyundai",
+      "engine": "1.6 T-GDI",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "1.6 T-GDI Theta-family Engine Seizures (pre-facelift)",
+      "penalty": -5,
+      "description": "Kona OS first-gen with 1.6 T-GDI engine shares the Theta-II family issues: premature bearing wear, knock, and in severe cases engine seizure. Hyundai extended warranty on affected VINs and issued a service campaign.",
+      "severity": "major",
+      "estimatedRepairCost": 4500,
+      "affectedModels": ["Kona", "Kona OS"],
+      "sources": ["Honest John", "AutoExpress", "Hyundai UK service bulletins"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "Paint Quality - Thin Clear Coat and Stone Chip Damage",
+      "penalty": -2,
+      "description": "Kona OS owners report unusually thin paint / clear coat that chips easily, especially on bonnet and front bumper. Widely reported on Parkers owner reviews and Hyundai Owners Club.",
+      "severity": "low",
+      "estimatedRepairCost": 400,
+      "affectedModels": ["Kona", "Kona OS"],
+      "sources": ["Parkers owner reviews", "Hyundai Owners Club"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Dacia",
+      "engine": "1.0 TCe",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "1.0 TCe Timing Belt 5-Year / 60,000-Mile Replacement Interval",
+      "penalty": -3,
+      "description": "Sandero Gen3 1.0 TCe petrol (shared with Clio, Captur) requires belt replacement every 5 years or 60,000 miles — much shorter than typical. Missing the interval risks engine damage. Often missed by private buyers who expect a chain.",
+      "severity": "moderate",
+      "estimatedRepairCost": 650,
+      "affectedModels": ["Sandero", "Sandero Gen3"],
+      "sources": ["Honest John", "Which?", "AutoExpress"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Dacia",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Interior Trim Durability and Infotainment Glitches",
+      "penalty": -2,
+      "description": "Sandero Gen3 interior plastics and seat fabrics wear faster than premium rivals; Media Nav Evolution infotainment freezes and occasional touchscreen failures. Expected at this price point but still a real ownership caveat.",
+      "severity": "low",
+      "estimatedRepairCost": 200,
+      "affectedModels": ["Sandero", "Sandero Gen3"],
+      "sources": ["What Car", "Parkers owner reviews"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Mild-Hybrid 48V Battery and BISG Failures",
+      "penalty": -3,
+      "description": "Puma mHEV (48V mild-hybrid) models have reports of BISG (belt-integrated starter-generator) and 48V battery failures, triggering limp-mode and warning lights. Puma-specific Ford service action exists for some VINs.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1200,
+      "affectedModels": ["Puma", "Puma First Generation"],
+      "sources": ["Honest John", "Ford Owners Club forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Megabox Boot Floor Drain Blockage and Water Ingress",
+      "penalty": -2,
+      "description": "Puma's Megabox (under-floor boot compartment) drain plug can block with debris, causing water to pool under the boot floor after car washes or heavy rain. Can short-circuit spare-wheel area electronics if unchecked.",
+      "severity": "moderate",
+      "estimatedRepairCost": 150,
+      "affectedModels": ["Puma", "Puma First Generation"],
+      "sources": ["Parkers owner reviews", "Ford Owners Club forum"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Corolla E210 Hybrid 12V Battery Drain and Transmission Whine",
+      "penalty": -3,
+      "description": "E210 Corolla hybrid 12V aux battery drains on short-trip use, causing no-start. eCVT transmission can develop a whine at higher mileage that Toyota usually rectifies with fluid change under warranty.",
+      "severity": "moderate",
+      "estimatedRepairCost": 350,
+      "affectedModels": ["Corolla", "Corolla E210"],
+      "sources": ["Honest John", "Toyota Owners Club forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "C-HR 1.2T CHR Turbo Oil Consumption and eCVT Whine",
+      "penalty": -4,
+      "description": "1st-gen C-HR with 1.2 Turbo petrol reports oil consumption >500ml/1000mi on some builds. Hybrid eCVT whines under load, usually benign but can mask planetary gear wear. Infotainment famously dated on pre-2020 cars.",
+      "severity": "moderate",
+      "estimatedRepairCost": 450,
+      "affectedModels": ["C-HR", "C-HR 1st Generation"],
+      "sources": ["Honest John", "What Car long-term"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "RAV4 XA50 High-Voltage Cable Corrosion (AWD Hybrid/PHEV)",
+      "penalty": -5,
+      "description": "Rear-motor high-voltage cable on RAV4 AWD hybrid/PHEV suffers corrosion from road salt ingress, triggering warning lights and in worst cases loss of rear drive. Toyota service bulletin covers inspection and resealing.",
+      "severity": "major",
+      "estimatedRepairCost": 1200,
+      "affectedModels": ["RAV4", "RAV4 XA50"],
+      "sources": ["Honest John", "Autocar long-term", "Toyota Owners Club"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "CVT Transmission Failures (Jatco JF016/JF017)",
+      "penalty": -10,
+      "description": "T32 X-Trail and related Qashqai J11 CVT is Jatco JF016/JF017 — notorious for juddering, overheating, and full failure (especially with AWD, higher mileage, or towing). Replacement typically £3-5k. Nissan extended warranty on some VINs but many affected.",
+      "severity": "critical",
+      "estimatedRepairCost": 4500,
+      "affectedModels": ["X-Trail", "X-Trail Gen 3", "X-Trail T32", "Qashqai", "Qashqai J11"],
+      "sources": ["Honest John", "Which?", "Nissan Owners Club forum"],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Juke F16 DCT Judder and 1.0 DIG-T Hesitation",
+      "penalty": -4,
+      "description": "2nd-gen Juke's 7-speed DCT (Getrag-derived) shows low-speed judder and delayed engagement, plus the 1.0 DIG-T 3-cylinder turbo has reported hesitation and stalls cold. Dealer updates help but not resolve in all cases.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1600,
+      "affectedModels": ["Juke", "Juke F16"],
+      "sources": ["Honest John", "AutoExpress"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Leaf ZE1 Battery Degradation and CHAdeMO Rapid-Charge Limitations",
+      "penalty": -4,
+      "description": "Gen2 Leaf (40/62 kWh) lacks active battery cooling; rapid-charging in hot weather triggers 'rapidgate' taper after a few DC sessions. Capacity typically drops 10-20% by 60k miles. CHAdeMO port is increasingly rare at UK public chargers.",
+      "severity": "major",
+      "estimatedRepairCost": 6000,
+      "affectedModels": ["Leaf", "Leaf ZE1"],
+      "sources": ["Honest John", "Electrifying.com", "Speak EV forum"],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Mazda",
+      "engine": "2.2 Skyactiv-D",
+      "years": ["2017", "2018", "2019", "2020", "2021"],
+      "issue": "CX-5 2.2 Skyactiv-D DPF and Fuel-Dilution Issues",
+      "penalty": -7,
+      "description": "CX-5 2nd-gen 2.2 Skyactiv-D diesel is prone to DPF clogging on short trips, leading to fuel dilution of engine oil, ring wear, and in severe cases engine failure. Mazda extended warranty covered some; later builds improved. Short-journey owners suffer most.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["CX-5", "CX-5 2nd Generation"],
+      "sources": ["Honest John", "Which?", "Mazda UK forum"],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mazda",
+      "engine": "2.5 Skyactiv-G",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "CX-5 2.5 Skyactiv-G Cylinder-Head Cracking (cylinder deactivation)",
+      "penalty": -6,
+      "description": "CX-5 2nd-gen 2.5 Skyactiv-G with cylinder deactivation has documented cracked cylinder-head cases, especially on early 2019-2021 builds. Mazda extended warranty on affected VINs. Engine oil top-ups should be monitored.",
+      "severity": "major",
+      "estimatedRepairCost": 3500,
+      "affectedModels": ["CX-5", "CX-5 2nd Generation"],
+      "sources": ["Mazda3 Revolution forum", "Mazda UK forum", "Honest John"],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Corsa F / Mokka B PureTech 1.2 Wet Timing Belt Failure",
+      "penalty": -10,
+      "description": "Stellantis-era Corsa F and Mokka B use the PSA PureTech 1.2 with a wet timing belt running in oil. Belt degrades, sheds material into the oil pump screen, causes oil-starvation and engine failure — sometimes before 60k miles. Stellantis issued a service campaign; early replacement strongly advised.",
+      "severity": "critical",
+      "estimatedRepairCost": 4500,
+      "affectedModels": ["Corsa", "Corsa F", "Mokka", "Mokka B"],
+      "sources": ["Honest John", "Which?", "BBC Watchdog"],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021"],
+      "issue": "Astra K Timing Chain Stretch on 1.4 Turbo",
+      "penalty": -6,
+      "description": "Astra K 1.4 Turbo petrol develops timing chain stretch producing a rattle on cold start. Caught early, tensioner + chain replacement fixes it. Ignored, risks timing skip and valve damage.",
+      "severity": "major",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["Astra", "Astra K"],
+      "sources": ["Honest John", "AutoExpress"],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "engine": "PureTech 1.2",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "PureTech 1.2 Wet Belt Failure (Peugeot 208/308/2008/3008)",
+      "penalty": -10,
+      "description": "PSA PureTech 1.2 with wet timing belt running in oil suffers belt degradation and oil-pump-screen blockage, causing oil starvation and engine damage. Affects 208, 308, 2008, 3008, 5008. Shorten belt interval to 60k miles / 5 years strongly advised.",
+      "severity": "critical",
+      "estimatedRepairCost": 4000,
+      "affectedModels": ["208", "308", "2008", "3008", "5008"],
+      "sources": ["Honest John", "Which?", "BBC Watchdog"],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Peugeot",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "EAT8 8-Speed Automatic Harshness and Software Issues",
+      "penalty": -4,
+      "description": "Aisin-sourced EAT8 automatic in 3008, 5008, and 508 shows harsh downshifts, hesitation, and occasional limp-mode. Multiple dealer software updates issued; some owners need TCU replacement.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1500,
+      "affectedModels": ["3008", "5008", "508"],
+      "sources": ["Honest John", "Parkers owner reviews"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Citroen",
+      "engine": "PureTech 1.2",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "PureTech 1.2 Wet Belt Failure (Citroen C3/C4/Berlingo)",
+      "penalty": -10,
+      "description": "Same PSA PureTech 1.2 wet-belt issue as Peugeot/Vauxhall siblings — belt sheds material, blocks oil pump screen, engine failure. Covers C3, C4 Cactus, C4, Berlingo, C3 Aircross. Service belt at 60k miles / 5 years.",
+      "severity": "critical",
+      "estimatedRepairCost": 4000,
+      "affectedModels": ["C3", "C4", "C4 Cactus", "Berlingo", "C3 Aircross", "C5 Aircross"],
+      "sources": ["Honest John", "Which?", "BBC Watchdog"],
+      "depreciationImpact": 10,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "engine": "1.3 TCe",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "1.3 TCe Wet Timing Belt Service Interval and Oil Consumption",
+      "penalty": -6,
+      "description": "Renault-Nissan-Daimler 1.3 TCe (Clio V, Captur II, Megane IV, Arkana, Kadjar) has a wet belt that requires 60k-mile / 5-year replacement. Some owners report higher-than-expected oil consumption. Missing belt interval risks expensive engine damage.",
+      "severity": "major",
+      "estimatedRepairCost": 2200,
+      "affectedModels": ["Clio", "Captur", "Megane", "Arkana", "Kadjar"],
+      "sources": ["Honest John", "Which?"],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "EDC Dual-Clutch Gearbox Shudder and Mechatronic Failures",
+      "penalty": -5,
+      "description": "Renault EDC (Efficient Dual Clutch, Getrag-sourced) in Clio V, Captur II, and Megane IV shows low-speed shudder, clutch pack wear, and in worst cases mechatronic replacement. Hesitation when pulling away is the early warning.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["Clio", "Captur", "Megane"],
+      "sources": ["Honest John", "Renault forum UK"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "SEAT",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Leon Mk4 / Ateca DSG DQ381 Mechatronic Failures",
+      "penalty": -5,
+      "description": "MQB-platform Leon Mk4, Ateca, Arona, and Tarraco share VW's DQ381 7-speed DSG — same mechatronic failure pattern as Golf Mk8 / T-Roc / Q3. Hesitation, juddering, and occasional full replacement.",
+      "severity": "major",
+      "estimatedRepairCost": 2400,
+      "affectedModels": ["Leon", "Ateca", "Arona", "Tarraco"],
+      "sources": ["Honest John", "VWROC forum"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Skoda",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Octavia Mk4 / Superb / Kodiaq DSG DQ381 and 1.5 TSI Kangarooing",
+      "penalty": -5,
+      "description": "Octavia Mk4, Superb, Kodiaq, and Karoq with 1.5 TSI + DQ381 DSG inherit the MQB platform issues — low-speed DSG judder, 1.5 TSI kangarooing, MIB3 infotainment freezes.",
+      "severity": "major",
+      "estimatedRepairCost": 2400,
+      "affectedModels": ["Octavia", "Superb", "Kodiaq", "Karoq", "Scala"],
+      "sources": ["Honest John", "BriskOda forum"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "engine": "B48",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "G20 3 Series / G01 X3 B48 Timing Chain and Oil Filter Housing Leaks",
+      "penalty": -4,
+      "description": "G20 3 Series and G01 X3 with B48 2.0 turbo have reported timing chain guide wear and oil filter housing gasket leaks. Not catastrophic but expensive dealer repairs. Check service history for evidence of oil weeps.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1500,
+      "affectedModels": ["3 Series", "3 Series G20", "G20", "X3", "X3 G01"],
+      "sources": ["BMW Owners Club forum", "PistonHeads"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "BMW",
+      "years": ["2022", "2023", "2024", "2025", "2026"],
+      "issue": "X1 U11 / iX1 Early-Build QC Issues and Software Bugs",
+      "penalty": -3,
+      "description": "U11 X1 and iX1 early-build cars have reports of misaligned interior trim, iDrive 9 freezes, and occasional electrical-system warnings (EPB, AWD) that clear after reset. Multiple dealer reflashes typically needed.",
+      "severity": "moderate",
+      "estimatedRepairCost": 600,
+      "affectedModels": ["X1", "X1 U11", "iX1"],
+      "sources": ["Parkers owner reviews", "BMW Owners Club forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volvo",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Sensus / Google Built-In Infotainment Freezes and 12V Drain",
+      "penalty": -3,
+      "description": "XC40, XC60, V60, V90 with Sensus (pre-2022) or Google Built-in (2022+) infotainment show system freezes, slow boot, and CarPlay dropouts. 12V battery drain on short trips common across the range; hardware-accessory replacements often required.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": ["XC40", "XC60", "V60", "V90", "S60", "S90"],
+      "sources": ["Honest John", "Volvo Owners Club forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Jaguar",
+      "engine": "2.0 Ingenium",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021"],
+      "issue": "2.0 Ingenium Diesel Timing Chain Stretch and Oil Dilution",
+      "penalty": -8,
+      "description": "JLR's 2.0 Ingenium diesel (XE, XF, F-Pace, E-Pace, Range Rover Evoque L551, Discovery Sport L550) has documented timing-chain stretch, fuel-in-oil dilution on short trips, and turbocharger failures. Service every 8-10k miles with synthetic oil essential.",
+      "severity": "major",
+      "estimatedRepairCost": 3200,
+      "affectedModels": ["XE", "XF", "F-Pace", "E-Pace", "Evoque", "Discovery Sport"],
+      "sources": ["Honest John", "Which?", "JLR owner forums"],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Land Rover",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Evoque L551 / Discovery Sport L550 Pivi Pro Infotainment and PHEV Battery",
+      "penalty": -4,
+      "description": "L551 Evoque and Discovery Sport L550 Pivi Pro infotainment freezes and reboot loops are widely documented. P300e PHEV models have reported high-voltage battery cooling issues and reduced EV range. Multiple dealer updates needed.",
+      "severity": "moderate",
+      "estimatedRepairCost": 900,
+      "affectedModels": ["Evoque", "Range Rover Evoque", "Discovery Sport"],
+      "sources": ["Honest John", "AutoExpress long-term", "What Car"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Range Rover",
+      "years": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "L494 Sport / L405 Air Suspension Compressor and Bag Failures",
+      "penalty": -7,
+      "description": "Range Rover Sport L494 and Range Rover L405 air suspension is a known weak point — compressor fatigue, height-sensor faults, and air-spring bag leaks cause the car to sag overnight or fail to raise. Dealer repairs £2-4k.",
+      "severity": "major",
+      "estimatedRepairCost": 3000,
+      "affectedModels": ["Range Rover", "Range Rover Sport", "Range Rover Sport L494"],
+      "sources": ["Honest John", "Which?", "Full Fat RR forum"],
+      "depreciationImpact": 7,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Tesla",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Model 3 / Model Y Rear Subframe Bushing Wear and Panel Gaps",
+      "penalty": -3,
+      "description": "Model 3 and Model Y have reports of premature rear subframe/trailing-arm bushing wear causing clunks at low speed. Early-build panel gaps, paint imperfections, and infotainment occasional reboots also widely documented. Most covered under warranty.",
+      "severity": "moderate",
+      "estimatedRepairCost": 700,
+      "affectedModels": ["Model 3", "Model Y"],
+      "sources": ["Tesla Motors Club forum", "What Car long-term"],
+      "depreciationImpact": 3,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Hyundai",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "IONIQ 5 / Kona Electric ICCU (Integrated Charging Control Unit) Failures",
+      "penalty": -7,
+      "description": "Hyundai-Kia E-GMP platform (IONIQ 5, Kona Electric 2nd gen, plus Kia EV6/Niro EV) has a documented ICCU failure mode: 12V fails to charge from main battery, car bricks, requires ICCU replacement. Covered by extended warranty + software updates but repeat failures reported.",
+      "severity": "major",
+      "estimatedRepairCost": 4000,
+      "affectedModels": ["Ioniq 5", "IONIQ 5", "Kona", "Kona Electric"],
+      "sources": ["Honest John", "SpeakEV forum", "Hyundai service bulletin"],
+      "depreciationImpact": 7,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Kia",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "EV6 / Niro EV 2nd Gen ICCU Failures",
+      "penalty": -7,
+      "description": "Shared E-GMP ICCU failure — same as IONIQ 5 / Kona Electric. 12V doesn't charge, car immobilised. Kia extended warranty and software updates issued; replacement ICCU typically under warranty but some out-of-warranty cases reported.",
+      "severity": "major",
+      "estimatedRepairCost": 4000,
+      "affectedModels": ["EV6", "Niro EV", "Niro 2nd Generation"],
+      "sources": ["Honest John", "SpeakEV forum", "Kia service bulletin"],
+      "depreciationImpact": 7,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Honda",
+      "engine": "1.5 VTEC Turbo",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "Civic 10th Gen 1.5T Oil Dilution and Cold-Weather Stalling",
+      "penalty": -8,
+      "description": "10th-gen Civic (and CR-V 5th-gen sibling) 1.5 VTEC Turbo has documented fuel-in-oil dilution on short cold trips. Engine can stall, check-engine lights, and in severe cases bearing damage. Honda's service-bulletin tune mitigates but does not fully fix.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["Civic", "Civic 10th Generation"],
+      "sources": ["Honest John", "Which?", "CivicX forum"],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Honda",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Jazz 4th Gen e:HEV Hybrid Inverter and 12V Battery Issues",
+      "penalty": -3,
+      "description": "4th-gen Jazz e:HEV hybrid-only range reports occasional hybrid-inverter software fault triggering limp mode, plus 12V battery drain on infrequent use. Dealer reflash resolves most cases.",
+      "severity": "moderate",
+      "estimatedRepairCost": 500,
+      "affectedModels": ["Jazz", "Jazz 4th Generation"],
+      "sources": ["Honest John", "What Car"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "engine": "1.5 EcoBlue",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Focus Mk4 / Kuga Mk3 1.5 EcoBlue DPF and Injector Failures",
+      "penalty": -6,
+      "description": "Focus Mk4 and Kuga Mk3 1.5 EcoBlue diesel suffers DPF clogging on short trips, plus documented fuel injector failures causing misfires and limp-mode. Regens required weekly on urban use.",
+      "severity": "major",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["Focus", "Focus Mk4", "Kuga", "Kuga Mk3"],
+      "sources": ["Honest John", "Which?"],
+      "depreciationImpact": 6,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Kuga Mk3 PHEV High-Voltage Battery Fire Recall",
+      "penalty": -5,
+      "description": "Kuga Mk3 PHEV subject to UK safety recall (2020-2021 builds) for high-voltage battery cell overheating risk. Ford issued software update and replaced affected packs. Confirmed-complete recall essential before buying used.",
+      "severity": "major",
+      "estimatedRepairCost": 0,
+      "affectedModels": ["Kuga", "Kuga Mk3"],
+      "sources": ["DVSA recall", "Honest John", "BBC News"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Suzuki",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021"],
+      "issue": "Vitara 4th Gen CVT and 1.4 Boosterjet Timing Chain",
+      "penalty": -4,
+      "description": "Vitara 4th-gen CVT auto shows shudder and hesitation; 1.4 Boosterjet turbo develops timing-chain stretch at higher mileage producing cold-start rattle. Manual cars largely unaffected.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1200,
+      "affectedModels": ["Vitara", "Vitara 4th Generation"],
+      "sources": ["Honest John", "Suzuki Owners Club forum"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "MG",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "ZS / ZS EV / MG4 Infotainment Freezes and Electrical Glitches",
+      "penalty": -3,
+      "description": "MG ZS, ZS EV, HS, and MG4 all share iSmart infotainment platform that shows freezes, reboot loops, and CarPlay dropouts. Plus occasional CAN-bus electrical glitches triggering warning lights that clear on restart.",
+      "severity": "moderate",
+      "estimatedRepairCost": 450,
+      "affectedModels": ["ZS", "ZS EV", "HS", "MG4", "MG3"],
+      "sources": ["Honest John", "MG Owners Club forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Toyota",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Prius 4th/5th Gen Hybrid 12V Aux Battery Drain",
+      "penalty": -2,
+      "description": "XW50 and XW60 Prius report 12V aux battery flat after short trips; fix is a Toyota service update plus replacement battery if degraded. Hybrid traction battery generally robust.",
+      "severity": "moderate",
+      "estimatedRepairCost": 250,
+      "affectedModels": ["Prius", "Prius Plug-in", "Prius+"],
+      "sources": ["Honest John", "Toyota Owners Club forum"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Honda",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "HR-V 2nd/3rd Gen CVT Noise and e:HEV Software Glitches",
+      "penalty": -3,
+      "description": "Second-gen HR-V (2015-2021) CVT known for drone under load; third-gen e:HEV hybrid has reported hybrid-inverter software faults and occasional infotainment freezes.",
+      "severity": "moderate",
+      "estimatedRepairCost": 500,
+      "affectedModels": ["HR-V"],
+      "sources": ["Honest John", "Parkers owner reviews"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "i10/i20/i30 Minor Electrical and Infotainment Complaints",
+      "penalty": -2,
+      "description": "Current i10 (AI3), i20 (BC3), and i30 (PD) petrol models show minor infotainment freezes and sporadic electrical warning lights. Mechanically robust overall — Kappa / Gamma engines well-proven.",
+      "severity": "low",
+      "estimatedRepairCost": 300,
+      "affectedModels": ["i10", "i20", "i30"],
+      "sources": ["Parkers", "Hyundai Owners Club"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022"],
+      "issue": "IONIQ (1st Gen) Hybrid Clutch and Electrical Issues",
+      "penalty": -3,
+      "description": "Original IONIQ (AE) hybrid/PHEV/EV reports clutch-pack judder on DCT hybrids, occasional 12V drain, and charging system faults on EV variants. EV variants also share early-LG-battery minor issues.",
+      "severity": "moderate",
+      "estimatedRepairCost": 800,
+      "affectedModels": ["IONIQ", "Ioniq"],
+      "sources": ["Honest John", "SpeakEV forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Hyundai",
+      "years": ["2022", "2023", "2024", "2025", "2026"],
+      "issue": "IONIQ 6 ICCU Failures (E-GMP platform)",
+      "penalty": -7,
+      "description": "IONIQ 6 shares E-GMP platform ICCU failure with IONIQ 5: 12V battery doesn't charge from main pack, car immobilised. Extended warranty and software updates issued.",
+      "severity": "major",
+      "estimatedRepairCost": 4000,
+      "affectedModels": ["IONIQ 6", "Ioniq 6"],
+      "sources": ["Honest John", "SpeakEV forum"],
+      "depreciationImpact": 7,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Kia",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Picanto/Rio/Stonic Minor Faults and 12V Drain",
+      "penalty": -2,
+      "description": "Current Picanto (JA), Rio (YB), and Stonic (YB) suffer minor 12V battery drain on short-trip urban use and infotainment CarPlay dropouts. Mechanically very reliable.",
+      "severity": "low",
+      "estimatedRepairCost": 250,
+      "affectedModels": ["Picanto", "Rio", "Stonic"],
+      "sources": ["Honest John", "Kia Owners Club"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Ceed/ProCeed/XCeed 1.4 T-GDI Timing Chain and 1.6 CRDi Issues",
+      "penalty": -4,
+      "description": "3rd-gen Ceed family with 1.4 T-GDI Gamma II shares the head-gasket/coolant-loss risk of earlier Hyundai-Kia units; 1.6 CRDi diesel reports DPF clogging on short urban trips.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["Ceed", "ProCeed", "XCeed"],
+      "sources": ["Honest John", "Kia Owners Club"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Kia",
+      "years": ["2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Sportage NQ5 / Sorento MQ4 DCT and Infotainment Issues",
+      "penalty": -4,
+      "description": "Current Sportage NQ5 and Sorento MQ4 with 7-speed DCT report low-speed judder; dual-screen infotainment shows freezes and CarPlay dropouts. Diesel models subject to DPF regen issues on urban use.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1400,
+      "affectedModels": ["Sportage", "Sportage NQ5", "Sorento", "Sorento MQ4"],
+      "sources": ["Honest John", "Kia Owners Club"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "B-Class W247 / GLB X247 / CLA C118 Shared 7G-DCT and MBUX Issues",
+      "penalty": -5,
+      "description": "B-Class W247, GLB X247, and CLA C118 share the A-Class W177 platform — same 7G-DCT dual-clutch judder, MBUX touchpad failures, and door-seal water ingress patterns.",
+      "severity": "major",
+      "estimatedRepairCost": 2200,
+      "affectedModels": ["B-Class", "GLB", "CLA"],
+      "sources": ["Honest John", "Mercedes-Benz Forums"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "E-Class W213 Air Suspension and 9G-Tronic Issues",
+      "penalty": -5,
+      "description": "W213 E-Class with optional Airmatic air suspension has compressor and air-bag failures over £1500 to repair. 9G-Tronic 9-speed auto reports harsh downshifts and occasional limp-mode on higher-mileage cars.",
+      "severity": "major",
+      "estimatedRepairCost": 2000,
+      "affectedModels": ["E-Class", "E-Class W213"],
+      "sources": ["Honest John", "Mercedes-Benz Forums"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "S-Class W223 MBUX Second-Gen Bugs and 48V ISG Issues",
+      "penalty": -4,
+      "description": "W223 S-Class MBUX second-gen infotainment had extensive software bugs at launch (multiple OTA updates issued). Mild-hybrid 48V ISG similar to C-Class W206 — premature starter-generator failures reported.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["S-Class", "S-Class W223"],
+      "sources": ["Honest John", "What Car", "Mercedes-Benz Forums"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "years": ["2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "EQC/EQA/EQB/EQE/EQS MBUX and Charging Electronics Issues",
+      "penalty": -4,
+      "description": "Mercedes EQ range (EQC N293, EQA, EQB, EQE V295, EQS V297) shares MBUX infotainment faults and occasional charging-electronics issues triggering limp mode. EQS/EQE have reported rear-wheel-steering actuator faults.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["EQC", "EQA", "EQB", "EQE", "EQS"],
+      "sources": ["Honest John", "What Car", "SpeakEV forum"],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Lexus",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "NX/RX/UX/ES Hybrid 12V Battery and Infotainment Usability",
+      "penalty": -2,
+      "description": "Lexus NX (AZ10/AZ20), RX (AL20/AL30), UX (ZA10), and ES (AZ10) hybrid lineup share Toyota-derived hybrid system. Main complaints: 12V aux battery drain on short trips, older Remote Touch infotainment is clunky (pre-2022 cars).",
+      "severity": "low",
+      "estimatedRepairCost": 300,
+      "affectedModels": ["NX", "RX", "UX", "ES", "IS", "CT"],
+      "sources": ["Honest John", "Lexus Owners Club"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mazda",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Mazda 2/3/CX-3/CX-30/MX-5 Rust and Minor Electrical",
+      "penalty": -3,
+      "description": "Mazda 2 (DJ), Mazda 3 (BM/BP), CX-3 (DK), CX-30 (DM), and MX-5 (ND) show rust risk on rear wheel arches and suspension components after 5+ years; occasional infotainment freezes. Skyactiv petrol engines generally reliable if serviced.",
+      "severity": "moderate",
+      "estimatedRepairCost": 600,
+      "affectedModels": ["Mazda 2", "Mazda 3", "CX-3", "CX-30", "MX-5"],
+      "sources": ["Honest John", "Mazda UK forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Mazda",
+      "years": ["2022", "2023", "2024", "2025", "2026"],
+      "issue": "CX-60 Early-Build Powertrain and Suspension Complaints",
+      "penalty": -4,
+      "description": "CX-60 (KH) early builds reported harsh 8-speed auto shifts, suspension complaints (firm, noisy), and mild-hybrid/PHEV powertrain glitches. Software updates address some; ride quality revised mid-cycle.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1200,
+      "affectedModels": ["CX-60"],
+      "sources": ["Honest John", "What Car", "AutoExpress"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Nissan",
+      "years": ["2022", "2023", "2024", "2025", "2026"],
+      "issue": "Ariya Infotainment and Charging System Issues",
+      "penalty": -3,
+      "description": "Ariya early builds report infotainment freezes, occasional CCS charging handshake failures, and software glitches clearing on restart. Multiple OTA updates issued.",
+      "severity": "moderate",
+      "estimatedRepairCost": 600,
+      "affectedModels": ["Ariya"],
+      "sources": ["Honest John", "SpeakEV forum"],
+      "depreciationImpact": 3,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Peugeot",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "508 II EAT8 Harshness and 1.6 Hybrid Complaints",
+      "penalty": -4,
+      "description": "508 II shares EAT8 automatic with 3008/5008 — harsh downshifts, hesitation. 1.6 PHEV versions report charging-system glitches and reduced EV range on older packs.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1500,
+      "affectedModels": ["508"],
+      "sources": ["Honest John", "Parkers"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Twingo III and Koleos II Minor Electrical Issues",
+      "penalty": -2,
+      "description": "Twingo III (rear-engine city car) and Koleos II share group infotainment. Minor: 12V drain on short trips, infotainment freezes, paint chipping on front bumpers.",
+      "severity": "low",
+      "estimatedRepairCost": 300,
+      "affectedModels": ["Twingo", "Koleos"],
+      "sources": ["Honest John", "Renault forum UK"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Renault",
+      "years": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024"],
+      "issue": "Zoe Battery Lease Legacy and Charging System Glitches",
+      "penalty": -4,
+      "description": "Zoe (Ph1/Ph2) historically had battery-lease scheme that complicates used-car value. Occasional CCS/Type 2 charging handshake issues and OBC (on-board charger) failures reported. Recent Ph2 improved.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1500,
+      "affectedModels": ["Zoe"],
+      "sources": ["Honest John", "SpeakEV forum"],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "SEAT",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Ibiza 6F / Arona Minor DSG and Infotainment Issues",
+      "penalty": -3,
+      "description": "Ibiza 6F and Arona share MQB-A0 platform with Polo/Fabia. Minor DSG DQ200 judder on 1.0 TSI, infotainment freezes. Less severe than DQ381 larger-car cases but same family.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1200,
+      "affectedModels": ["Ibiza", "Arona"],
+      "sources": ["Honest John", "VWROC forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Skoda",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Enyaq iV Infotainment Freezes and Heat Pump Issues",
+      "penalty": -3,
+      "description": "Enyaq iV (MEB platform, shared with VW ID.4) shows infotainment freezes, navigation lag, and occasional heat-pump refrigerant faults. Multiple software updates issued.",
+      "severity": "moderate",
+      "estimatedRepairCost": 800,
+      "affectedModels": ["Enyaq", "Enyaq iV"],
+      "sources": ["Honest John", "SpeakEV forum", "BriskOda forum"],
+      "depreciationImpact": 3,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Skoda",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Fabia Mk4 / Kamiq Minor DSG and Infotainment Issues",
+      "penalty": -3,
+      "description": "Fabia Mk4 (PQ-based), Kamiq (MQB-A0) share group infotainment freezes and minor DSG judder on 1.0/1.5 TSI dual-clutch cars. Less severe than DQ381 pattern.",
+      "severity": "moderate",
+      "estimatedRepairCost": 900,
+      "affectedModels": ["Fabia", "Kamiq", "Scala"],
+      "sources": ["Honest John", "BriskOda forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Suzuki",
+      "years": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Ignis/S-Cross/Jimny Minor Faults — Drone, Rust, ISG",
+      "penalty": -2,
+      "description": "Ignis (MF), S-Cross (JY), and Jimny (JB) report mild-hybrid ISG (belt-integrated starter-generator) failures, rust on wheel arches after 5+ years, and road-noise intrusion. Mechanically straightforward, cheap to fix.",
+      "severity": "low",
+      "estimatedRepairCost": 500,
+      "affectedModels": ["Ignis", "S-Cross", "Jimny", "Baleno"],
+      "sources": ["Honest John", "Suzuki Owners Club"],
+      "depreciationImpact": 2,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Vauxhall",
+      "years": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Grandland X / Combo Life PureTech Wet Belt and EAT8 Issues",
+      "penalty": -8,
+      "description": "Grandland X and Combo Life use Stellantis PureTech 1.2 wet-belt engine (same fault mode as Corsa F / Mokka B — oil-pump-screen blockage, engine failure). Diesel automatics share EAT8 harshness.",
+      "severity": "critical",
+      "estimatedRepairCost": 4000,
+      "affectedModels": ["Grandland", "Grandland X", "Combo Life", "Combo"],
+      "sources": ["Honest John", "Which?"],
+      "depreciationImpact": 8,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "ID.3 / ID.4 / ID.5 / ID.Buzz MEB Infotainment and Charging Bugs",
+      "penalty": -4,
+      "description": "MEB-platform ID.3, ID.4, ID.5, ID.Buzz share infotainment freezes, reboot loops, and occasional CCS charging handshake failures. Early ID.3 (2020) had severe software issues; multiple OTA updates issued since.",
+      "severity": "moderate",
+      "estimatedRepairCost": 800,
+      "affectedModels": ["ID.3", "ID.4", "ID.5", "ID.Buzz"],
+      "sources": ["Honest John", "SpeakEV forum", "VWROC forum"],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Touareg / Arteon / Passat B8 DSG and Sensor Issues",
+      "penalty": -4,
+      "description": "Touareg CR, Arteon (3H), and Passat B8 share MQB Evo group DSG (DQ500/DQ381) and sensor suite. Mechatronic failures similar to smaller MQB cars plus occasional air-suspension compressor failures on Touareg.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["Touareg", "Arteon", "Passat"],
+      "sources": ["Honest John", "VWROC forum"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volkswagen",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "T-Cross / Taigo Minor DQ200 DSG and Infotainment Issues",
+      "penalty": -3,
+      "description": "T-Cross and Taigo share MQB-A0 platform with SEAT Arona — DQ200 dry-clutch DSG on 1.0 TSI shows low-speed judder, group infotainment freezes. Less severe than larger DQ381 cases.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1000,
+      "affectedModels": ["T-Cross", "Taigo"],
+      "sources": ["Honest John", "VWROC forum"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Volvo",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "XC90 II Air Suspension and 2.0 D5/T8 Issues",
+      "penalty": -4,
+      "description": "XC90 II (SPA platform) with optional air suspension shows compressor failures; 2.0 D5 diesel reports AdBlue/DPF issues, and T8 PHEV variants have had battery-cooling-loop failures.",
+      "severity": "major",
+      "estimatedRepairCost": 2000,
+      "affectedModels": ["XC90"],
+      "sources": ["Honest John", "Volvo Owners Club"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Dacia",
+      "years": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Duster / Jogger / Spring Economy-Build Trade-offs",
+      "penalty": -3,
+      "description": "Duster (HJD/HM), Jogger, and Spring are built to a price point — widespread reports of rust on wheel arches, interior plastic wear, infotainment freezes. Spring EV has a small battery with noticeable degradation.",
+      "severity": "moderate",
+      "estimatedRepairCost": 400,
+      "affectedModels": ["Duster", "Jogger", "Spring"],
+      "sources": ["Honest John", "What Car"],
+      "depreciationImpact": 3,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Jaguar",
+      "years": ["2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "I-Pace Battery Fire Recall and 12V Drain",
+      "penalty": -5,
+      "description": "I-Pace subject to LG-battery-related fire-risk recall (some VINs require pack replacement). Separately, widespread 12V auxiliary battery drain reported after infrequent use.",
+      "severity": "major",
+      "estimatedRepairCost": 2000,
+      "affectedModels": ["I-Pace"],
+      "sources": ["DVSA recall", "Honest John", "SpeakEV forum"],
+      "depreciationImpact": 5,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Ford",
+      "years": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Mondeo / S-Max / Galaxy / EcoSport Shared Powertrain Issues",
+      "penalty": -4,
+      "description": "Mondeo Mk5, S-Max Mk2, Galaxy Mk4, and EcoSport share 1.5/2.0 EcoBoost/EcoBlue engines — same wet-belt (EcoBoost) and DPF (EcoBlue) issues as Fiesta/Focus/Puma, plus PowerShift dual-clutch automatic reliability concerns on older 6DCT cars.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["Mondeo", "S-Max", "Galaxy", "EcoSport"],
+      "sources": ["Honest John", "Which?", "Ford Owners Club"],
+      "depreciationImpact": 4,
+      "fuelType": "ICE"
+    },
+    {
+      "make": "Ford",
+      "years": ["2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Mustang Mach-E Charging System and Infotainment Issues",
+      "penalty": -3,
+      "description": "Mustang Mach-E reports occasional HV contactor failures causing charging faults, plus Sync 4 infotainment freezes. Multiple OTA updates and contactor-replacement service action issued.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1500,
+      "affectedModels": ["Mustang Mach-E", "Mach-E"],
+      "sources": ["Honest John", "SpeakEV forum"],
+      "depreciationImpact": 3,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Tesla",
+      "years": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+      "issue": "Model S / Model X MCU Failures, Door Handle Faults, Air Suspension",
+      "penalty": -5,
+      "description": "Model S and Model X (pre-2020) suffer MCU1 eMMC flash memory failure (blank centre screen), door-handle motor failures, and air-suspension compressor/spring issues. Post-2020 MCU2/3 largely fixes infotainment; mechanical issues continue on higher-mileage cars.",
+      "severity": "major",
+      "estimatedRepairCost": 2500,
+      "affectedModels": ["Model S", "Model X"],
+      "sources": ["Tesla Motors Club forum", "Honest John"],
+      "depreciationImpact": 5,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Kia",
+      "years": ["2023", "2024", "2025", "2026"],
+      "issue": "EV9 Early-Build Software and ICCU Teething",
+      "penalty": -4,
+      "description": "EV9 (MV) is the third E-GMP vehicle — same ICCU failure pattern as IONIQ 5 / EV6 though mitigated in production. Early-build cars report infotainment freezes and charging handshake issues.",
+      "severity": "moderate",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["EV9"],
+      "sources": ["Honest John", "SpeakEV forum"],
+      "depreciationImpact": 4,
+      "fuelType": "EV"
+    },
+    {
+      "make": "Mini",
+      "years": ["2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
+      "issue": "Mini (F-platform) Hatch / Countryman Timing Chain and Cooling",
+      "penalty": -5,
+      "description": "F55/F56 Mini Hatch and F60 Countryman with B38/B48 engines show timing chain guide wear on early builds, plus coolant leaks from plastic housing. Pre-facelift F56 (2014-2018) most affected.",
+      "severity": "major",
+      "estimatedRepairCost": 1800,
+      "affectedModels": ["Hatch", "Mini Hatch", "Countryman", "Clubman"],
+      "sources": ["Honest John", "Mini Torque forum"],
+      "depreciationImpact": 5,
+      "fuelType": "ICE"
+    }
+  ]
+}

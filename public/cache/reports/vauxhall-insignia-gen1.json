@@ -1,0 +1,162 @@
+{
+  "carName": "Vauxhall Insignia",
+  "slug": "vauxhall-insignia-gen1",
+  "generationContext": "1st Generation (2008\u20132017)",
+  "generatedAt": "2026-03-25T15:58:46.141Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Insignia",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "130-160 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "2/5",
+        "safetyRating": "5-star Euro NCAP (2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (2015-2018)",
+          "Mazda 6 (2014-2017)",
+          "Skoda Octavia (2015-2018)"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "M32 gearbox failure (listen for whining noises in 1st, 2nd, 5th, 6th gears, check for excessive gear lever play in neutral)",
+          "EGR valve issues (check for rough idling, loss of power, engine management light illuminated)",
+          "DPF blockages (check for warning lights, excessive smoke from exhaust, reduced performance, failed regeneration attempts)",
+          "Turbocharger failure (listen for whistling/whining noises, check for blue/black smoke from exhaust, significant lack of power)",
+          "Electrical faults (test all infotainment functions, electric windows, central locking, check for any persistent dashboard warning lights)",
+          "Suspension bush wear (listen for clunks/creaks over bumps, check for uneven tyre wear, especially at the front)",
+          "Power steering pump issues (check for heavy steering, a whining noise when turning the wheel)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "SRi Nav",
+        "maxOwners": 2,
+        "modelReasoning": "Look, I need to be straight with you: the Vauxhall Insignia, especially the first generation (2008-2017), is a car I'd strongly advise you to AVOID. While they look decent and can be cheap to buy, they are notorious for significant reliability problems that will quickly eat into any savings you make. Common issues like the M32 gearbox failing, expensive diesel particulate filter (DPF) and EGR valve problems, and turbocharger failures are widespread. These aren't minor fixes; they're often thousands of pounds to repair. Owners frequently report electrical gremlins and suspension components wearing out prematurely. The depreciation is also much worse than average, meaning you'll lose a lot more money when you try to sell it on. It's a false economy, and you'll likely spend more time and money at the garage than enjoying the car.",
+        "priceAnalysis": "Given its poor reliability and high depreciation, you should aim to pay significantly less than the asking price. For a 2015 SRi Nav with around 60-80k miles, a fair price would be around \u00a34,500. Don't pay more, as you'll need a substantial contingency fund for inevitable repairs. Any car at this price point will have some wear and tear, but the Insignia's known faults make it a particularly risky purchase.",
+        "runningCosts": "Expect higher-than-average running costs due to frequent and expensive repairs. While fuel economy can be decent for the diesels, maintenance and repair bills for common faults like the gearbox, DPF, and turbo will quickly offset any savings. Insurance and road tax are fairly standard for its class, but the unpredictable repair costs are the real financial drain.",
+        "targetPrice": 4500,
+        "trimReasoning": "If you absolutely *must* buy an Insignia, the SRi Nav trim from 2015 offers a decent balance. It's post-facelift (2013 onwards), so some early niggles might have been addressed, and the SRi trim provides good features like sat-nav, sports seats, and decent alloys without the added complexity and potential failure points of the higher-end Elite models. Avoid the very early models (pre-2013 facelift) as they had more teething problems and are even more prone to issues."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "CD/MP3 player",
+            "Cruise control"
+          ],
+          "name": "Design",
+          "priceNew": 18000,
+          "priceUsed": 3800
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Sports seats",
+            "17-inch alloy wheels",
+            "Bluetooth connectivity",
+            "DAB radio"
+          ],
+          "name": "SRi Nav",
+          "priceNew": 22000,
+          "priceUsed": 4800
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Dual-zone climate control",
+            "Front and rear parking sensors",
+            "Bi-Xenon headlights"
+          ],
+          "name": "Elite Nav",
+          "priceNew": 26000,
+          "priceUsed": 5800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 600,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 15.6,
+            "value": 3800,
+            "year": "2027"
+          },
+          {
+            "percentage": 15.8,
+            "value": 3200,
+            "year": "2028"
+          },
+          {
+            "percentage": 15.6,
+            "value": 2700,
+            "year": "2029"
+          },
+          {
+            "percentage": 18.5,
+            "value": 2200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 'sweet spot' for buying an Insignia has long passed. You're buying it at the bottom of its depreciation curve, meaning it won't lose a huge *percentage* of its remaining value each year, but the *actual cash value* will continue to drop steadily. The real cost here isn't depreciation, it's the inevitable and expensive repair bills that will make it a financial burden.",
+        "totalValueLostPercent": 79.5
+      },
+      "listings": [
+        {
+          "condition": "Fair",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 4200,
+          "source": "AutoTrader",
+          "title": "2015 Vauxhall Insignia 2.0 CDTi SRi Nav",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 4750,
+          "source": "Motors.co.uk",
+          "title": "Vauxhall Insignia 2.0 CDTi SRi Nav 5dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Average",
+          "location": "Glasgow",
+          "mileage": 82000,
+          "price": 3995,
+          "source": "Independent Dealer",
+          "title": "2015 Vauxhall Insignia 2.0 CDTi SRi Nav Estate",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

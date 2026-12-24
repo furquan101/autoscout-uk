@@ -1,0 +1,160 @@
+{
+  "carName": "Opel Corsa",
+  "slug": "opel-corsa-corsa-c",
+  "generationContext": "Corsa C (2000\u20132006)",
+  "generatedAt": "2026-03-25T17:33:26.411Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Corsa",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "58-90 hp",
+        "mpg": "38-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 stars (Euro NCAP 2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (Mk5)",
+          "Renault Clio (Mk2)",
+          "Peugeot 206"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Steering column issues (can feel notchy or heavy)",
+          "ECU failures (can cause misfires or starting problems)",
+          "Coil pack failures (leading to misfires)",
+          "Rust around wheel arches and sills (check carefully)",
+          "Water leaks into the cabin (check carpets for dampness)",
+          "Timing chain wear on 1.0 and 1.2 engines (listen for rattles on startup)"
+        ],
+        "idealMileage": "60,000\n\n\u201390,000 miles",
+        "idealTrim": "SXi",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Corsa C (2000-2006) is a fantastic choice if you're looking for a super affordable, reliable, and easy-to-drive first car or a cheap runaround. It's known for being quite robust, simple to maintain, and parts are plentiful and inexpensive. While it's an older model, a well-looked-after Corsa C from around 2004-2005 has often had its early issues sorted and still offers great value for money.",
+        "priceAnalysis": "For a 2004-2005 Corsa C, prices are at the very bottom of the market. You're looking at a car that has already taken its major depreciation hit. The price will depend heavily on condition, mileage, and service history, but good examples can be found for under \u00a32,000. Be wary of anything too cheap, as it might hide significant issues.",
+        "runningCosts": "Running costs are generally low. Fuel for a 1.2 or 1.4 petrol engine will be around 15-18 pence per mile at current prices. Road tax (VED) for a 2004 model will be in the \u00a3160-\u00a3200 range per year, depending on CO2 emissions. Insurance is typically very cheap, especially for younger drivers, making it a popular choice.",
+        "targetPrice": 1800,
+        "trimReasoning": "The SXi trim is a great balance. It adds a bit of sporty styling with alloy wheels, front fog lights, and a slightly nicer interior than the basic models, without significantly increasing the price or running costs. It feels a bit more modern and desirable than the entry-level Life or Club trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual windows",
+            "Radio/CD player",
+            "Driver's airbag"
+          ],
+          "name": "Life",
+          "priceNew": 0,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Body-coloured bumpers",
+            "Passenger airbag"
+          ],
+          "name": "Club",
+          "priceNew": 0,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Sport seats",
+            "Leather steering wheel",
+            "Electric mirrors"
+          ],
+          "name": "SXi",
+          "priceNew": 0,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.5,
+            "value": 1700,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.1,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 16.7,
+            "value": 1500,
+            "year": "2029"
+          },
+          {
+            "percentage": 22.2,
+            "value": 1400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at its depreciation sweet spot. It's already lost almost all of its value from new, so any further depreciation will be minimal in absolute terms. You're unlikely to lose much money on it if you keep it for a few years, assuming it remains in good condition.",
+        "totalValueLostPercent": 22.2
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "London",
+          "mileage": 78000,
+          "price": 1750,
+          "source": "AutoTrader",
+          "title": "2004 Vauxhall Corsa 1.2 SXi 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 1900,
+          "source": "Motors.co.uk",
+          "title": "2005 Vauxhall Corsa 1.4 Design 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 65000,
+          "price": 1300,
+          "source": "Independent Dealer",
+          "title": "2003 Vauxhall Corsa 1.0 Life 3dr",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

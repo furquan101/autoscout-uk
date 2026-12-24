@@ -1,0 +1,157 @@
+{
+  "carName": "Mitsubishi Colt",
+  "slug": "mitsubishi-colt",
+  "generatedAt": "2026-03-24T18:15:16.210Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mitsubishi Colt",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95 hp (1.3L)",
+        "mpg": "47 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4/5 stars (Euro NCAP 2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Toyota Yaris"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Minor electrical faults (e.g., central locking)",
+          "Suspension bush wear (can cause knocking noises)",
+          "Exhaust corrosion (common on older cars)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "CZ2",
+        "maxOwners": 4,
+        "modelReasoning": "The Mitsubishi Colt (2004-2012 generation) is a fantastic choice if you're looking for a super reliable, no-frills small car that's incredibly cheap to buy and run. It's often overlooked, but these little cars are built like tanks and just keep going. They're surprisingly spacious for their size and perfect for city driving or as a second car.",
+        "priceAnalysis": "For a 2010-2011 model, you should aim to pay between \u00a32,000 and \u00a32,800 for a well-maintained CZ2 or Juro trim. Prices are very stable at this age, so you won't lose much more money on depreciation.",
+        "runningCosts": "Running costs are very low. Fuel economy for the 1.3L petrol is around 47 mpg, which at current petrol prices (approx. \u00a31.45/litre or \u00a36.59/gallon) works out to about 14p per mile. Road tax (VED) for a 2010 1.3L model is typically around \u00a3160-\u00a3190 per year, depending on the exact CO2 emissions. Insurance is generally cheap, falling into lower groups (e.g., Group 6-10).",
+        "targetPrice": 2500,
+        "trimReasoning": "The CZ2 trim hits the sweet spot. It adds a few nice-to-haves like alloy wheels, air conditioning, and electric windows all round, without pushing the price up too much. It feels a bit more modern than the basic CZ1 but still keeps running costs low and remains excellent value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Electric front windows",
+            "Central locking",
+            "Driver and passenger airbags"
+          ],
+          "name": "CZ1",
+          "priceNew": 9000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric front and rear windows",
+            "Front fog lights",
+            "Remote central locking"
+          ],
+          "name": "CZ2",
+          "priceNew": 11000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Automatic lights and wipers",
+            "Bluetooth connectivity",
+            "Rear parking sensors",
+            "Cruise control",
+            "Privacy glass"
+          ],
+          "name": "Juro",
+          "priceNew": 12000,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 2200,
+            "year": "2027"
+          },
+          {
+            "percentage": 24,
+            "value": 1900,
+            "year": "2028"
+          },
+          {
+            "percentage": 36,
+            "value": 1600,
+            "year": "2029"
+          },
+          {
+            "percentage": 48,
+            "value": 1300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this Colt well past its main depreciation curve. The biggest drops in value have already happened, so you'll lose very little money on it each year. It's a fantastic car for minimal depreciation if you keep it for a few years, making it a very cost-effective choice.",
+        "totalValueLostPercent": 78
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 2395,
+          "source": "AutoTrader",
+          "title": "2010 Mitsubishi Colt 1.3 CZ2 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 68000,
+          "price": 2650,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 Mitsubishi Colt 1.3 Juro 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 1999,
+          "source": "Independent Dealer",
+          "title": "2010 Mitsubishi Colt 1.1 CZ1 3dr Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

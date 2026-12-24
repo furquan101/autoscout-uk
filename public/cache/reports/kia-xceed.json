@@ -1,0 +1,158 @@
+{
+  "carName": "Kia XCeed",
+  "slug": "kia-xceed",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:50:08.386Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia XCeed",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "118 bhp",
+        "mpg": "48 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Puma",
+          "Skoda Kamiq",
+          "Hyundai Kona"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Minor infotainment glitches",
+          "Occasional brake squeal"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT-Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia XCeed is a fantastic choice if you're looking for a stylish, practical, and reliable crossover that stands out from the crowd. It offers a comfortable ride, a well-built interior with plenty of tech, and Kia's excellent 7-year warranty often transfers to subsequent owners, giving you great peace of mind. It's a solid all-rounder for daily driving and longer trips.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Kia XCeed 1.0 T-GDi GT-Line with around 30-50k miles typically fetches around \u00a312,600. This price reflects its strong features, good looks, and Kia's reputation for reliability. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a good benchmark.",
+        "runningCosts": "For the 1.0 T-GDi petrol engine, fuel costs will be around 14p per mile based on current petrol prices and its 48 mpg. Road tax (VED) is \u00a3190 per year. Insurance typically ranges from \u00a3400-\u00a3700 annually, depending on your personal details and no-claims bonus.",
+        "targetPrice": 12600,
+        "trimReasoning": "The GT-Line trim is definitely the one to go for if you want the best value and looks. It adds a sportier exterior styling package, unique 18-inch alloy wheels, and often includes more premium interior touches like a black headlining and better seats. You get a lot more visual appeal and features without a huge jump in price compared to the '3' trim, making it feel much more special for your money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "Apple CarPlay & Android Auto",
+            "Rear parking sensors",
+            "Reversing camera",
+            "16-inch alloy wheels"
+          ],
+          "name": "2",
+          "priceNew": 20795,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen with navigation",
+            "Heated front seats & steering wheel",
+            "Dual-zone climate control",
+            "18-inch alloy wheels",
+            "Privacy glass"
+          ],
+          "name": "3",
+          "priceNew": 23295,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "Sporty GT-Line exterior styling",
+            "Unique 18-inch alloy wheels",
+            "Black headlining",
+            "Smart entry system",
+            "LED headlights"
+          ],
+          "name": "GT-Line",
+          "priceNew": 25595,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 975,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12600,
+            "year": "2026"
+          },
+          {
+            "percentage": 91.3,
+            "value": 11500,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.3,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 76.2,
+            "value": 9600,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 8700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Kia XCeed now means you're getting a car that has already taken its biggest depreciation hit. From this point, the value loss slows down considerably, making it a smart purchase if you plan to keep it for a few years. You're essentially buying into the 'sweet spot' of the depreciation curve.",
+        "totalValueLostPercent": 30.95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 12800,
+          "source": "AutoTrader",
+          "title": "2021 Kia XCeed 1.0 T-GDi GT-Line 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2021-kia-xceed-gtline"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 40100,
+          "price": 11900,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Kia XCeed 1.0 T-GDi '3' 5dr",
+          "url": "https://www.motors.co.uk/car-details/2021-kia-xceed-3"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48700,
+          "price": 12200,
+          "source": "Independent Dealer",
+          "title": "2020 Kia XCeed 1.4 T-GDi GT-Line 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2020-kia-xceed-gtline"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

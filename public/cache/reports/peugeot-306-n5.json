@@ -1,0 +1,158 @@
+{
+  "carName": "Peugeot 306",
+  "slug": "peugeot-306-n5",
+  "generationContext": "Phase 2 (1997\u20132002)",
+  "generatedAt": "2026-03-25T17:37:21.491Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 306",
+      "year": 2000,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "90 hp (1.6L engine)",
+        "mpg": "38 MPG",
+        "reliabilityScore": "Average for its era, requires regular maintenance",
+        "safetyRating": "2/5 stars (Euro NCAP 1998)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk1)",
+          "Vauxhall Astra (G)",
+          "Volkswagen Golf (Mk4)"
+        ],
+        "bestValueYear": "2000",
+        "commonIssues": [
+          "Rear axle beam wear (can be costly to repair)",
+          "Electrical gremlins (windows, central locking)",
+          "Head gasket failure (especially on 1.4/1.6 engines if neglected)",
+          "Rust on sills, wheel arches, and boot floor",
+          "Worn suspension bushes"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Meridian",
+        "maxOwners": 5,
+        "modelReasoning": "The Peugeot 306, especially the Phase 2 (1997-2002), is a bit of a cult classic in the UK. It's known for its fantastic handling and comfortable ride, making it genuinely fun to drive even today. For a car of its age, it offers decent practicality and a charming French character. The 2000 model year is a sweet spot because it benefits from the Phase 2 styling updates and mechanical refinements that ironed out some early build issues, without being at the very end of the production run when parts might become trickier. It's a solid choice if you're looking for an affordable, engaging car with a bit of personality.",
+        "priceAnalysis": "Given its age, the Peugeot 306 is now firmly in the 'cheap and cheerful' category, with prices reflecting its classic status rather than modern depreciation curves. You're looking at very low prices, meaning you get a lot of car for your money. The market for these is driven by enthusiasts and those seeking very affordable transport. Prices are stable at this low level, with well-maintained examples holding their value better.",
+        "runningCosts": "Running costs for a 2000 Peugeot 306 are generally low for fuel and insurance, but maintenance is key. Fuel will be around 17 pence per mile for a 1.6L petrol engine (based on 38 MPG and current UK petrol prices). Road tax (VED) for a 2000 1.6L car is around \u00a3240 per year. Insurance groups are low, but premiums will vary significantly based on your age, driving history, and location. Be prepared for potential repair costs due to its age, especially for the common issues mentioned.",
+        "targetPrice": 1200,
+        "trimReasoning": "The Meridian trim is a great choice because it offers a good balance of comfort and features without being overly complex. You'll typically find it with air conditioning, alloy wheels, electric windows, and a slightly nicer interior than the basic models. It makes daily driving much more pleasant than the entry-level 'L' or 'LX' trims, and it's still widely available. While the GTI-6 is the performance king, the Meridian offers a more practical and affordable package for everyday use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver's airbag",
+            "Basic cloth interior"
+          ],
+          "name": "L",
+          "priceNew": 10000,
+          "priceUsed": 700
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Body-coloured bumpers",
+            "Passenger airbag"
+          ],
+          "name": "LX",
+          "priceNew": 12000,
+          "priceUsed": 1000
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Front fog lights",
+            "Sport seats",
+            "Electric rear windows (on 5-door)"
+          ],
+          "name": "Meridian",
+          "priceNew": 14000,
+          "priceUsed": 1300
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1200,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 1100,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 1000,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 900,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the depreciation curve has flattened out significantly. You're buying it at or very near its minimum value. The 'sweet spot' is now, as you'll lose very little money in depreciation over the next few years, assuming you buy a well-maintained example. Any further value loss will be minimal, and a well-preserved example might even see its value stabilise or slightly increase as a future classic.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 1150,
+          "source": "AutoTrader",
+          "title": "2000 Peugeot 306 LX 1.6 Petrol 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2000/peugeot/306/lx"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 1395,
+          "source": "Motors.co.uk",
+          "title": "1999 Peugeot 306 Meridian 1.8 Petrol 3dr",
+          "url": "https://www.motors.co.uk/car-details/1999/peugeot/306/meridian"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 895,
+          "source": "Independent Dealer",
+          "title": "2001 Peugeot 306 L 1.4 Petrol 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2001/peugeot/306/l"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

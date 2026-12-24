@@ -1,0 +1,850 @@
+{
+  "metadata": {
+    "source": "EEA CO2 Monitoring + UK Type Approval Data",
+    "lastUpdated": "2025-01-01",
+    "totalModels": 88,
+    "notes": "WLTP combined figures (UK market). MPG in UK mpg (miles per imperial gallon). CO2 in g/km. Petrol unless fuelType specified."
+  },
+  "models": {
+    "Ford Fiesta": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 136,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 ecoboost 95", "wltpMPG": 49.6, "co2Gkm": 130 },
+        { "engine": "1.0 ecoboost 125", "wltpMPG": 47.9, "co2Gkm": 136 },
+        { "engine": "1.5 tdci", "wltpMPG": 72.4, "co2Gkm": 103, "fuelType": "diesel" },
+        { "engine": "1.5 ecoblue", "wltpMPG": 72.4, "co2Gkm": 103, "fuelType": "diesel" }
+      ]
+    },
+    "Ford Focus": {
+      "defaultWltpMPG": 50.4,
+      "defaultCo2Gkm": 126,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 ecoboost mhev 125", "wltpMPG": 50.4, "co2Gkm": 126 },
+        { "engine": "1.0 ecoboost mhev 155", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.5 ecoblue 120", "wltpMPG": 57.6, "co2Gkm": 128, "fuelType": "diesel" }
+      ]
+    },
+    "Ford Puma": {
+      "defaultWltpMPG": 52.3,
+      "defaultCo2Gkm": 122,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 ecoboost mhev 125", "wltpMPG": 52.3, "co2Gkm": 122 },
+        { "engine": "1.0 ecoboost mhev 155", "wltpMPG": 50.4, "co2Gkm": 126 }
+      ]
+    },
+    "Ford Kuga": {
+      "defaultWltpMPG": 38.7,
+      "defaultCo2Gkm": 166,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.5 ecoboost 150", "wltpMPG": 38.7, "co2Gkm": 166 },
+        { "engine": "1.5 ecoblue 120", "wltpMPG": 51.4, "co2Gkm": 144, "fuelType": "diesel" },
+        { "engine": "phev 225", "wltpMPG": 201.8, "co2Gkm": 32, "fuelType": "phev" }
+      ]
+    },
+    "Ford Ranger": {
+      "defaultWltpMPG": 35.8,
+      "defaultCo2Gkm": 177,
+      "defaultFuelType": "diesel",
+      "variants": [
+        { "engine": "2.0 ecoblue 170", "wltpMPG": 35.8, "co2Gkm": 177, "fuelType": "diesel" },
+        { "engine": "2.0 ecoblue 205", "wltpMPG": 33.6, "co2Gkm": 188, "fuelType": "diesel" }
+      ]
+    },
+    "Ford Mustang Mach-E": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Vauxhall Corsa": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 134,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 turbo 100", "wltpMPG": 47.9, "co2Gkm": 134 },
+        { "engine": "1.5 diesel 102", "wltpMPG": 65.7, "co2Gkm": 113, "fuelType": "diesel" }
+      ]
+    },
+    "Vauxhall Astra": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 142,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 turbo 110", "wltpMPG": 44.8, "co2Gkm": 142 },
+        { "engine": "1.5 diesel 130", "wltpMPG": 58.9, "co2Gkm": 126, "fuelType": "diesel" },
+        { "engine": "phev 180", "wltpMPG": 264.2, "co2Gkm": 26, "fuelType": "phev" }
+      ]
+    },
+    "Vauxhall Mokka": {
+      "defaultWltpMPG": 40.4,
+      "defaultCo2Gkm": 156,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 turbo 100", "wltpMPG": 40.4, "co2Gkm": 156 },
+        { "engine": "1.5 diesel 110", "wltpMPG": 52.3, "co2Gkm": 142, "fuelType": "diesel" }
+      ]
+    },
+    "Volkswagen Golf": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 110", "wltpMPG": 50.4, "co2Gkm": 127 },
+        { "engine": "1.5 tsi 130", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.5 etsi 150", "wltpMPG": 50.4, "co2Gkm": 127 },
+        { "engine": "2.0 tdi 115", "wltpMPG": 62.8, "co2Gkm": 119, "fuelType": "diesel" },
+        { "engine": "ehybrid 245", "wltpMPG": 256.8, "co2Gkm": 26, "fuelType": "phev" }
+      ]
+    },
+    "Volkswagen Polo": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 mpi 80", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tsi 95", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tsi 115", "wltpMPG": 44.8, "co2Gkm": 140 }
+      ]
+    },
+    "Volkswagen Tiguan": {
+      "defaultWltpMPG": 37.7,
+      "defaultCo2Gkm": 169,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.5 tsi 130", "wltpMPG": 37.7, "co2Gkm": 169 },
+        { "engine": "2.0 tdi 150", "wltpMPG": 44.8, "co2Gkm": 166, "fuelType": "diesel" },
+        { "engine": "ehybrid 245", "wltpMPG": 188.3, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "Volkswagen T-Roc": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 115", "wltpMPG": 44.8, "co2Gkm": 143 },
+        { "engine": "1.5 tsi 150", "wltpMPG": 40.4, "co2Gkm": 157 },
+        { "engine": "2.0 tdi 150", "wltpMPG": 50.4, "co2Gkm": 148, "fuelType": "diesel" }
+      ]
+    },
+    "Volkswagen T-Cross": {
+      "defaultWltpMPG": 44.1,
+      "defaultCo2Gkm": 144,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 95", "wltpMPG": 44.1, "co2Gkm": 144 },
+        { "engine": "1.0 tsi 115", "wltpMPG": 44.1, "co2Gkm": 144 }
+      ]
+    },
+    "Volkswagen Passat": {
+      "defaultWltpMPG": 44.1,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.5 tsi 150", "wltpMPG": 44.1, "co2Gkm": 143 },
+        { "engine": "2.0 tdi 150", "wltpMPG": 52.3, "co2Gkm": 141, "fuelType": "diesel" },
+        { "engine": "ehybrid", "wltpMPG": 282.5, "co2Gkm": 22, "fuelType": "phev" }
+      ]
+    },
+    "Volkswagen ID.3": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Volkswagen ID.4": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Toyota Yaris": {
+      "defaultWltpMPG": 68.9,
+      "defaultCo2Gkm": 92,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.5 vvt-ih hybrid 116", "wltpMPG": 68.9, "co2Gkm": 92, "fuelType": "hybrid" },
+        { "engine": "1.0 vvt-ie", "wltpMPG": 52.3, "co2Gkm": 122, "fuelType": "petrol" }
+      ]
+    },
+    "Toyota Yaris Cross": {
+      "defaultWltpMPG": 56.5,
+      "defaultCo2Gkm": 113,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.5 vvt-ih hybrid 116", "wltpMPG": 56.5, "co2Gkm": 113, "fuelType": "hybrid" }
+      ]
+    },
+    "Toyota Corolla": {
+      "defaultWltpMPG": 62.8,
+      "defaultCo2Gkm": 102,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.8 vvt-ih hybrid 122", "wltpMPG": 62.8, "co2Gkm": 102, "fuelType": "hybrid" },
+        { "engine": "2.0 vvt-ih hybrid 180", "wltpMPG": 58.9, "co2Gkm": 109, "fuelType": "hybrid" }
+      ]
+    },
+    "Toyota RAV4": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "2.5 vvt-ih hybrid 218 2wd", "wltpMPG": 47.9, "co2Gkm": 133, "fuelType": "hybrid" },
+        { "engine": "2.5 phev 306", "wltpMPG": 282.5, "co2Gkm": 22, "fuelType": "phev" }
+      ]
+    },
+    "Toyota C-HR": {
+      "defaultWltpMPG": 60.1,
+      "defaultCo2Gkm": 106,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.8 vvt-ih hybrid 122", "wltpMPG": 60.1, "co2Gkm": 106, "fuelType": "hybrid" },
+        { "engine": "2.0 vvt-ih hybrid 184", "wltpMPG": 56.5, "co2Gkm": 111, "fuelType": "hybrid" }
+      ]
+    },
+    "Toyota Camry": {
+      "defaultWltpMPG": 54.3,
+      "defaultCo2Gkm": 116,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "2.5 vvt-ih hybrid 218", "wltpMPG": 54.3, "co2Gkm": 116, "fuelType": "hybrid" }
+      ]
+    },
+    "Toyota Aygo": {
+      "defaultWltpMPG": 54.3,
+      "defaultCo2Gkm": 118,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 vvt-i 72", "wltpMPG": 54.3, "co2Gkm": 118 }
+      ]
+    },
+    "Toyota Aygo X": {
+      "defaultWltpMPG": 54.3,
+      "defaultCo2Gkm": 118,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 vvt-i 72", "wltpMPG": 54.3, "co2Gkm": 118 }
+      ]
+    },
+    "Nissan Juke": {
+      "defaultWltpMPG": 43.5,
+      "defaultCo2Gkm": 149,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 dig-t 114", "wltpMPG": 43.5, "co2Gkm": 149 },
+        { "engine": "1.6 hybrid 143", "wltpMPG": 52.3, "co2Gkm": 122, "fuelType": "hybrid" }
+      ]
+    },
+    "Nissan Qashqai": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 154,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.3 dig-t 140 mhev", "wltpMPG": 40.9, "co2Gkm": 154 },
+        { "engine": "1.3 dig-t 158 mhev", "wltpMPG": 42.2, "co2Gkm": 148 },
+        { "engine": "e-power 190", "wltpMPG": 54.3, "co2Gkm": 116, "fuelType": "hybrid" }
+      ]
+    },
+    "Nissan Micra": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 ig-t 92", "wltpMPG": 47.9, "co2Gkm": 133 }
+      ]
+    },
+    "Nissan Leaf": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Hyundai Tucson": {
+      "defaultWltpMPG": 35.3,
+      "defaultCo2Gkm": 180,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.6 t-gdi 150 2wd", "wltpMPG": 35.3, "co2Gkm": 180 },
+        { "engine": "1.6 crdi 115", "wltpMPG": 45.6, "co2Gkm": 162, "fuelType": "diesel" },
+        { "engine": "1.6 t-gdi hybrid 230", "wltpMPG": 44.1, "co2Gkm": 148, "fuelType": "hybrid" },
+        { "engine": "1.6 t-gdi phev 265", "wltpMPG": 201.8, "co2Gkm": 33, "fuelType": "phev" }
+      ]
+    },
+    "Hyundai i10": {
+      "defaultWltpMPG": 52.3,
+      "defaultCo2Gkm": 122,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 mpi 67", "wltpMPG": 52.3, "co2Gkm": 122 },
+        { "engine": "1.2 mpi 84", "wltpMPG": 47.9, "co2Gkm": 132 }
+      ]
+    },
+    "Hyundai i20": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 142,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 t-gdi 100", "wltpMPG": 44.8, "co2Gkm": 142 },
+        { "engine": "1.2 mpi 84", "wltpMPG": 47.9, "co2Gkm": 131 },
+        { "engine": "1.0 t-gdi 48v mhev 100", "wltpMPG": 47.9, "co2Gkm": 119 }
+      ]
+    },
+    "Hyundai Kona": {
+      "defaultWltpMPG": 40.4,
+      "defaultCo2Gkm": 156,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 t-gdi 120", "wltpMPG": 40.4, "co2Gkm": 156 },
+        { "engine": "1.6 crdi 136", "wltpMPG": 50.4, "co2Gkm": 148, "fuelType": "diesel" },
+        { "engine": "hybrid 141", "wltpMPG": 52.3, "co2Gkm": 120, "fuelType": "hybrid" }
+      ]
+    },
+    "Hyundai Ioniq 5": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Hyundai Ioniq": {
+      "defaultWltpMPG": 54.3,
+      "defaultCo2Gkm": 118,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.6 gdi hybrid 141", "wltpMPG": 54.3, "co2Gkm": 118, "fuelType": "hybrid" },
+        { "engine": "1.6 gdi phev", "wltpMPG": 256.8, "co2Gkm": 26, "fuelType": "phev" }
+      ]
+    },
+    "Kia Sportage": {
+      "defaultWltpMPG": 36.2,
+      "defaultCo2Gkm": 177,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.6 t-gdi 150", "wltpMPG": 36.2, "co2Gkm": 177 },
+        { "engine": "1.6 crdi 136", "wltpMPG": 47.9, "co2Gkm": 156, "fuelType": "diesel" },
+        { "engine": "1.6 t-gdi hev 230", "wltpMPG": 52.3, "co2Gkm": 122, "fuelType": "hybrid" },
+        { "engine": "1.6 t-gdi phev 265", "wltpMPG": 201.8, "co2Gkm": 32, "fuelType": "phev" }
+      ]
+    },
+    "Kia Niro": {
+      "defaultWltpMPG": 64.2,
+      "defaultCo2Gkm": 102,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "hev 141", "wltpMPG": 64.2, "co2Gkm": 102, "fuelType": "hybrid" },
+        { "engine": "phev 183", "wltpMPG": 282.5, "co2Gkm": 26, "fuelType": "phev" }
+      ]
+    },
+    "Kia Ceed": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 140,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 t-gdi 120", "wltpMPG": 44.8, "co2Gkm": 140 },
+        { "engine": "1.4 t-gdi 140", "wltpMPG": 40.9, "co2Gkm": 155 },
+        { "engine": "1.6 crdi 136", "wltpMPG": 54.3, "co2Gkm": 136, "fuelType": "diesel" }
+      ]
+    },
+    "Kia Stonic": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 119,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 t-gdi 100 mhev", "wltpMPG": 47.9, "co2Gkm": 119 },
+        { "engine": "1.0 t-gdi 120", "wltpMPG": 44.1, "co2Gkm": 142 }
+      ]
+    },
+    "Kia EV6": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "BMW 1 Series": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 157,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "116i", "wltpMPG": 40.9, "co2Gkm": 157 },
+        { "engine": "118i", "wltpMPG": 40.9, "co2Gkm": 157 },
+        { "engine": "120i", "wltpMPG": 38.7, "co2Gkm": 164 },
+        { "engine": "118d", "wltpMPG": 52.3, "co2Gkm": 142, "fuelType": "diesel" },
+        { "engine": "m135i", "wltpMPG": 32.5, "co2Gkm": 196 }
+      ]
+    },
+    "BMW 3 Series": {
+      "defaultWltpMPG": 37.7,
+      "defaultCo2Gkm": 168,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "318i", "wltpMPG": 37.7, "co2Gkm": 168 },
+        { "engine": "320i", "wltpMPG": 37.2, "co2Gkm": 172 },
+        { "engine": "320d", "wltpMPG": 52.3, "co2Gkm": 141, "fuelType": "diesel" },
+        { "engine": "330e", "wltpMPG": 188.3, "co2Gkm": 37, "fuelType": "phev" }
+      ]
+    },
+    "BMW 5 Series": {
+      "defaultWltpMPG": 35.8,
+      "defaultCo2Gkm": 178,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "520i", "wltpMPG": 35.8, "co2Gkm": 178 },
+        { "engine": "520d", "wltpMPG": 47.9, "co2Gkm": 155, "fuelType": "diesel" },
+        { "engine": "530e", "wltpMPG": 188.3, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "BMW X1": {
+      "defaultWltpMPG": 38.7,
+      "defaultCo2Gkm": 163,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "sdrive18i", "wltpMPG": 38.7, "co2Gkm": 163 },
+        { "engine": "sdrive18d", "wltpMPG": 50.4, "co2Gkm": 148, "fuelType": "diesel" },
+        { "engine": "xdrive25e", "wltpMPG": 188.3, "co2Gkm": 35, "fuelType": "phev" }
+      ]
+    },
+    "BMW X3": {
+      "defaultWltpMPG": 32.5,
+      "defaultCo2Gkm": 194,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "sdrive20i", "wltpMPG": 32.5, "co2Gkm": 194 },
+        { "engine": "xdrive20d", "wltpMPG": 40.9, "co2Gkm": 181, "fuelType": "diesel" },
+        { "engine": "xdrive30e", "wltpMPG": 188.3, "co2Gkm": 36, "fuelType": "phev" }
+      ]
+    },
+    "MINI Hatch": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 142,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "cooper 1.5t 136", "wltpMPG": 44.8, "co2Gkm": 142 },
+        { "engine": "cooper s 2.0t 178", "wltpMPG": 37.2, "co2Gkm": 171 },
+        { "engine": "cooper d", "wltpMPG": 64.2, "co2Gkm": 115, "fuelType": "diesel" }
+      ]
+    },
+    "Audi A3": {
+      "defaultWltpMPG": 40.4,
+      "defaultCo2Gkm": 157,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "30 tfsi 1.0 tsi 110", "wltpMPG": 44.8, "co2Gkm": 143 },
+        { "engine": "35 tfsi 1.5 tfsi 150", "wltpMPG": 40.4, "co2Gkm": 157 },
+        { "engine": "30 tdi 2.0 tdi 116", "wltpMPG": 54.3, "co2Gkm": 136, "fuelType": "diesel" },
+        { "engine": "45 tfsie phev", "wltpMPG": 188.3, "co2Gkm": 37, "fuelType": "phev" }
+      ]
+    },
+    "Audi A4": {
+      "defaultWltpMPG": 38.7,
+      "defaultCo2Gkm": 163,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "35 tfsi 2.0 tfsi 150", "wltpMPG": 38.7, "co2Gkm": 163 },
+        { "engine": "40 tfsi 2.0 tfsi 190", "wltpMPG": 37.7, "co2Gkm": 166 },
+        { "engine": "35 tdi 2.0 tdi 163", "wltpMPG": 52.3, "co2Gkm": 142, "fuelType": "diesel" },
+        { "engine": "45 tfsie phev", "wltpMPG": 201.8, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "Audi Q3": {
+      "defaultWltpMPG": 38.7,
+      "defaultCo2Gkm": 163,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "35 tfsi 1.5 tfsi 150", "wltpMPG": 38.7, "co2Gkm": 163 },
+        { "engine": "35 tdi 2.0 tdi 150", "wltpMPG": 44.8, "co2Gkm": 166, "fuelType": "diesel" },
+        { "engine": "45 tfsie phev", "wltpMPG": 201.8, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "Audi Q5": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 183,
+      "defaultFuelType": "diesel",
+      "variants": [
+        { "engine": "40 tdi 2.0 tdi 204", "wltpMPG": 40.9, "co2Gkm": 183, "fuelType": "diesel" },
+        { "engine": "45 tfsi 2.0 tfsi 265", "wltpMPG": 32.5, "co2Gkm": 196 },
+        { "engine": "55 tfsie phev", "wltpMPG": 201.8, "co2Gkm": 35, "fuelType": "phev" }
+      ]
+    },
+    "Mercedes-Benz A-Class": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 156,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "a180 1.3t 136", "wltpMPG": 40.9, "co2Gkm": 156 },
+        { "engine": "a200 1.3t 163", "wltpMPG": 38.7, "co2Gkm": 163 },
+        { "engine": "a220d 2.0d 190", "wltpMPG": 54.3, "co2Gkm": 138, "fuelType": "diesel" },
+        { "engine": "a250e phev", "wltpMPG": 188.3, "co2Gkm": 37, "fuelType": "phev" }
+      ]
+    },
+    "Mercedes-Benz C-Class": {
+      "defaultWltpMPG": 35.3,
+      "defaultCo2Gkm": 180,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "c200 1.5t 204", "wltpMPG": 35.3, "co2Gkm": 180 },
+        { "engine": "c220d 2.0d 200", "wltpMPG": 52.3, "co2Gkm": 142, "fuelType": "diesel" },
+        { "engine": "c300e phev", "wltpMPG": 201.8, "co2Gkm": 31, "fuelType": "phev" }
+      ]
+    },
+    "Mercedes-Benz E-Class": {
+      "defaultWltpMPG": 50.4,
+      "defaultCo2Gkm": 148,
+      "defaultFuelType": "diesel",
+      "variants": [
+        { "engine": "e220d 2.0d 197", "wltpMPG": 50.4, "co2Gkm": 148, "fuelType": "diesel" },
+        { "engine": "e200 2.0t 197", "wltpMPG": 35.8, "co2Gkm": 178 },
+        { "engine": "e300e phev", "wltpMPG": 201.8, "co2Gkm": 31, "fuelType": "phev" }
+      ]
+    },
+    "Seat Ibiza": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 mpi 80", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tsi 95", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tsi 110", "wltpMPG": 44.8, "co2Gkm": 140 }
+      ]
+    },
+    "Seat Arona": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 95", "wltpMPG": 44.8, "co2Gkm": 143 },
+        { "engine": "1.0 tsi 110", "wltpMPG": 44.1, "co2Gkm": 145 }
+      ]
+    },
+    "Seat Leon": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 141,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 110", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.5 tsi 150", "wltpMPG": 44.8, "co2Gkm": 141 },
+        { "engine": "2.0 tdi 115", "wltpMPG": 56.5, "co2Gkm": 131, "fuelType": "diesel" },
+        { "engine": "1.4 tsi ehybrid 204", "wltpMPG": 282.5, "co2Gkm": 26, "fuelType": "phev" }
+      ]
+    },
+    "Skoda Fabia": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 mpi 65", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tsi 95", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.5 tsi 150", "wltpMPG": 40.9, "co2Gkm": 154 }
+      ]
+    },
+    "Skoda Octavia": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 141,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 110", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.5 tsi 150", "wltpMPG": 44.8, "co2Gkm": 141 },
+        { "engine": "2.0 tdi 116", "wltpMPG": 57.6, "co2Gkm": 129, "fuelType": "diesel" },
+        { "engine": "iv phev", "wltpMPG": 282.5, "co2Gkm": 22, "fuelType": "phev" }
+      ]
+    },
+    "Skoda Karoq": {
+      "defaultWltpMPG": 44.1,
+      "defaultCo2Gkm": 146,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tsi 115", "wltpMPG": 44.1, "co2Gkm": 146 },
+        { "engine": "1.5 tsi 150", "wltpMPG": 40.9, "co2Gkm": 155 },
+        { "engine": "2.0 tdi 115", "wltpMPG": 50.4, "co2Gkm": 148, "fuelType": "diesel" }
+      ]
+    },
+    "Skoda Superb": {
+      "defaultWltpMPG": 44.1,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.5 tsi 150", "wltpMPG": 44.1, "co2Gkm": 143 },
+        { "engine": "2.0 tdi 150", "wltpMPG": 52.3, "co2Gkm": 141, "fuelType": "diesel" }
+      ]
+    },
+    "Peugeot 208": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 puretech 75", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.2 puretech 100", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.5 bluehdi 102", "wltpMPG": 60.1, "co2Gkm": 124, "fuelType": "diesel" }
+      ]
+    },
+    "Peugeot 2008": {
+      "defaultWltpMPG": 44.1,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 puretech 100", "wltpMPG": 44.1, "co2Gkm": 143 },
+        { "engine": "1.2 puretech 130", "wltpMPG": 40.9, "co2Gkm": 154 },
+        { "engine": "1.5 bluehdi 110", "wltpMPG": 54.3, "co2Gkm": 136, "fuelType": "diesel" }
+      ]
+    },
+    "Peugeot 308": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 puretech 130", "wltpMPG": 44.8, "co2Gkm": 143 },
+        { "engine": "1.5 bluehdi 130", "wltpMPG": 57.6, "co2Gkm": 130, "fuelType": "diesel" },
+        { "engine": "hybrid 180", "wltpMPG": 201.8, "co2Gkm": 27, "fuelType": "phev" }
+      ]
+    },
+    "Peugeot 3008": {
+      "defaultWltpMPG": 38.7,
+      "defaultCo2Gkm": 163,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 puretech 130", "wltpMPG": 38.7, "co2Gkm": 163 },
+        { "engine": "1.5 bluehdi 130", "wltpMPG": 52.3, "co2Gkm": 143, "fuelType": "diesel" },
+        { "engine": "hybrid 225", "wltpMPG": 201.8, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "Renault Clio": {
+      "defaultWltpMPG": 50.4,
+      "defaultCo2Gkm": 126,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tce 90", "wltpMPG": 50.4, "co2Gkm": 126 },
+        { "engine": "1.0 tce 100", "wltpMPG": 50.4, "co2Gkm": 126 },
+        { "engine": "e-tech hybrid 140", "wltpMPG": 60.1, "co2Gkm": 104, "fuelType": "hybrid" }
+      ]
+    },
+    "Renault Captur": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tce 90", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.3 tce 130", "wltpMPG": 44.1, "co2Gkm": 143 },
+        { "engine": "e-tech hybrid 145", "wltpMPG": 54.3, "co2Gkm": 117, "fuelType": "hybrid" }
+      ]
+    },
+    "Citroen C3": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 puretech 83", "wltpMPG": 44.8, "co2Gkm": 144 },
+        { "engine": "1.2 puretech 110", "wltpMPG": 44.8, "co2Gkm": 143 },
+        { "engine": "1.5 bluehdi 102", "wltpMPG": 54.3, "co2Gkm": 137, "fuelType": "diesel" }
+      ]
+    },
+    "Citroen C5 Aircross": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 155,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 puretech 130", "wltpMPG": 40.9, "co2Gkm": 155 },
+        { "engine": "1.5 bluehdi 130", "wltpMPG": 52.3, "co2Gkm": 143, "fuelType": "diesel" },
+        { "engine": "hybrid 225", "wltpMPG": 201.8, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "Honda Civic": {
+      "defaultWltpMPG": 54.3,
+      "defaultCo2Gkm": 118,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "2.0 i-mmd hybrid 184", "wltpMPG": 54.3, "co2Gkm": 118, "fuelType": "hybrid" },
+        { "engine": "1.5 vtec turbo 182", "wltpMPG": 38.7, "co2Gkm": 163 }
+      ]
+    },
+    "Honda Jazz": {
+      "defaultWltpMPG": 62.8,
+      "defaultCo2Gkm": 103,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.5 i-mmd hybrid 109", "wltpMPG": 62.8, "co2Gkm": 103, "fuelType": "hybrid" }
+      ]
+    },
+    "Honda HR-V": {
+      "defaultWltpMPG": 52.3,
+      "defaultCo2Gkm": 122,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "1.5 i-mmd hybrid 131", "wltpMPG": 52.3, "co2Gkm": 122, "fuelType": "hybrid" }
+      ]
+    },
+    "Mazda CX-5": {
+      "defaultWltpMPG": 34.9,
+      "defaultCo2Gkm": 187,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "2.0 skyactiv-g 165 2wd", "wltpMPG": 34.9, "co2Gkm": 187 },
+        { "engine": "2.0 skyactiv-g 165 awd", "wltpMPG": 32.5, "co2Gkm": 196 },
+        { "engine": "2.2 skyactiv-d 150 2wd", "wltpMPG": 44.8, "co2Gkm": 166, "fuelType": "diesel" }
+      ]
+    },
+    "Dacia Sandero": {
+      "defaultWltpMPG": 47.9,
+      "defaultCo2Gkm": 133,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 sce 65", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tce 90", "wltpMPG": 47.9, "co2Gkm": 133 },
+        { "engine": "1.0 tce 100 lpg", "wltpMPG": 44.8, "co2Gkm": 128 }
+      ]
+    },
+    "Dacia Duster": {
+      "defaultWltpMPG": 40.4,
+      "defaultCo2Gkm": 157,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 tce 90 2wd", "wltpMPG": 40.4, "co2Gkm": 157 },
+        { "engine": "1.3 tce 150 4x4", "wltpMPG": 34.4, "co2Gkm": 186 },
+        { "engine": "1.5 blue dci 115 2wd", "wltpMPG": 52.3, "co2Gkm": 141, "fuelType": "diesel" }
+      ]
+    },
+    "Volvo XC40": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 155,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "b3 mild hybrid 163", "wltpMPG": 40.9, "co2Gkm": 155 },
+        { "engine": "b4 mild hybrid petrol 197", "wltpMPG": 38.7, "co2Gkm": 165 },
+        { "engine": "b4 diesel 197", "wltpMPG": 47.9, "co2Gkm": 155, "fuelType": "diesel" },
+        { "engine": "recharge phev", "wltpMPG": 188.3, "co2Gkm": 37, "fuelType": "phev" }
+      ]
+    },
+    "Volvo XC60": {
+      "defaultWltpMPG": 33.2,
+      "defaultCo2Gkm": 190,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "b4 mild hybrid petrol 197", "wltpMPG": 33.2, "co2Gkm": 190 },
+        { "engine": "b4 mild hybrid diesel 197", "wltpMPG": 41.5, "co2Gkm": 179, "fuelType": "diesel" },
+        { "engine": "t6 recharge phev", "wltpMPG": 188.3, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    },
+    "Suzuki Swift": {
+      "defaultWltpMPG": 55.4,
+      "defaultCo2Gkm": 115,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.2 dualjet shvs 90", "wltpMPG": 55.4, "co2Gkm": 115 },
+        { "engine": "1.4 boosterjet 140", "wltpMPG": 43.5, "co2Gkm": 148 }
+      ]
+    },
+    "Suzuki Vitara": {
+      "defaultWltpMPG": 44.8,
+      "defaultCo2Gkm": 143,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.4 boosterjet 2wd 129", "wltpMPG": 44.8, "co2Gkm": 143 },
+        { "engine": "1.4 boosterjet allgrip 129", "wltpMPG": 41.5, "co2Gkm": 152 },
+        { "engine": "1.5 mhev 102", "wltpMPG": 47.9, "co2Gkm": 124 }
+      ]
+    },
+    "MG ZS": {
+      "defaultWltpMPG": 40.4,
+      "defaultCo2Gkm": 159,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0t-gdi 111", "wltpMPG": 40.4, "co2Gkm": 159 }
+      ]
+    },
+    "MG4": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Tesla Model 3": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Tesla Model Y": {
+      "defaultWltpMPG": 0,
+      "defaultCo2Gkm": 0,
+      "defaultFuelType": "electric",
+      "variants": []
+    },
+    "Land Rover Discovery Sport": {
+      "defaultWltpMPG": 40.9,
+      "defaultCo2Gkm": 181,
+      "defaultFuelType": "diesel",
+      "variants": [
+        { "engine": "d150 2.0d 150", "wltpMPG": 40.9, "co2Gkm": 181, "fuelType": "diesel" },
+        { "engine": "d200 2.0d 204", "wltpMPG": 40.4, "co2Gkm": 184, "fuelType": "diesel" },
+        { "engine": "p200 2.0t 200", "wltpMPG": 29.4, "co2Gkm": 217 },
+        { "engine": "p300e phev", "wltpMPG": 201.8, "co2Gkm": 33, "fuelType": "phev" }
+      ]
+    },
+    "Range Rover Evoque": {
+      "defaultWltpMPG": 32.5,
+      "defaultCo2Gkm": 196,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "p200 1.5t 200", "wltpMPG": 32.5, "co2Gkm": 196 },
+        { "engine": "d165 2.0d 165", "wltpMPG": 40.9, "co2Gkm": 181, "fuelType": "diesel" },
+        { "engine": "p300e phev", "wltpMPG": 201.8, "co2Gkm": 38, "fuelType": "phev" }
+      ]
+    },
+    "Jaguar F-Pace": {
+      "defaultWltpMPG": 30.4,
+      "defaultCo2Gkm": 208,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "p250 2.0t 250 rwd", "wltpMPG": 30.4, "co2Gkm": 208 },
+        { "engine": "d200 2.0d 204", "wltpMPG": 38.7, "co2Gkm": 190, "fuelType": "diesel" },
+        { "engine": "p400e phev", "wltpMPG": 188.3, "co2Gkm": 37, "fuelType": "phev" }
+      ]
+    },
+    "Alfa Romeo Giulia": {
+      "defaultWltpMPG": 33.6,
+      "defaultCo2Gkm": 190,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "2.0 turbo 200", "wltpMPG": 33.6, "co2Gkm": 190 },
+        { "engine": "2.0 turbo 280", "wltpMPG": 33.6, "co2Gkm": 190 },
+        { "engine": "2.2 jtd 210", "wltpMPG": 47.9, "co2Gkm": 154, "fuelType": "diesel" }
+      ]
+    },
+    "Fiat 500": {
+      "defaultWltpMPG": 52.3,
+      "defaultCo2Gkm": 122,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.0 mild hybrid 70", "wltpMPG": 52.3, "co2Gkm": 122 },
+        { "engine": "1.2 69", "wltpMPG": 47.9, "co2Gkm": 133 }
+      ]
+    },
+    "Lexus UX": {
+      "defaultWltpMPG": 57.6,
+      "defaultCo2Gkm": 112,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "250h hybrid 184", "wltpMPG": 57.6, "co2Gkm": 112, "fuelType": "hybrid" }
+      ]
+    },
+    "Lexus RX": {
+      "defaultWltpMPG": 40.4,
+      "defaultCo2Gkm": 159,
+      "defaultFuelType": "hybrid",
+      "variants": [
+        { "engine": "500h hybrid 371", "wltpMPG": 40.4, "co2Gkm": 159, "fuelType": "hybrid" },
+        { "engine": "450h+ phev", "wltpMPG": 282.5, "co2Gkm": 22, "fuelType": "phev" }
+      ]
+    },
+    "Jeep Compass": {
+      "defaultWltpMPG": 37.7,
+      "defaultCo2Gkm": 169,
+      "defaultFuelType": "petrol",
+      "variants": [
+        { "engine": "1.3 t4 150 2wd", "wltpMPG": 37.7, "co2Gkm": 169 },
+        { "engine": "4xe phev 190", "wltpMPG": 201.8, "co2Gkm": 34, "fuelType": "phev" }
+      ]
+    }
+  }
+}

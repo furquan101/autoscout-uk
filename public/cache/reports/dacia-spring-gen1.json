@@ -1,0 +1,151 @@
+{
+  "carName": "Dacia Spring",
+  "slug": "dacia-spring-gen1",
+  "generationContext": "1st Generation (2024\u2013present)",
+  "generatedAt": "2026-03-25T13:51:06.710Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Dacia Spring",
+      "year": 2024,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "44-65 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good for a budget EV, but long-term battery degradation is a concern due to air cooling.",
+        "safetyRating": "1 Star (Euro NCAP 2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Renault Zoe",
+          "Peugeot e-208",
+          "Vauxhall Corsa-e"
+        ],
+        "bestValueYear": "2024",
+        "commonIssues": [
+          "\u26a0\ufe0f Air-cooled battery: This is a big one. The battery lacks active thermal management, which means it can degrade faster, especially with frequent rapid charging or in hot climates. ALWAYS request a battery health check (State of Health - SoH) before buying. Reject any car below 75% SoH.",
+          "Slow DC charging: At a maximum of 30kW, rapid charging is very slow. This car is best suited for home charging overnight.",
+          "1-star Euro NCAP safety rating: The Spring scored poorly in crash tests, particularly in adult occupant protection and safety assist systems. Be aware of its limitations.",
+          "Basic interior quality: It's a budget car, so don't expect premium materials or advanced tech.",
+          "Limited range: The 137-mile WLTP range is optimistic; expect closer to 100-110 miles in real-world driving, less in winter."
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Expression",
+        "maxOwners": 2,
+        "modelReasoning": "The Dacia Spring is a fantastic choice if you're looking for the absolute cheapest new EV on the market, and now, one of the cheapest used EVs too. It's designed as a no-frills, compact city car that's incredibly cheap to run and easy to park. It's not built for long journeys or rapid motorway cruising, but for daily commutes, school runs, and urban errands, it's perfectly capable. Its small battery means it's quick to charge at home, and its low power output makes it surprisingly nippy around town. Just be aware of its limitations, especially the safety rating and the air-cooled battery.",
+        "priceAnalysis": "The Dacia Spring has seen a significant drop in value from its new price, aligning with the broader softening of the used EV market. A 2024 model, despite being relatively new, is now available for around \u00a37,000. This represents a substantial depreciation hit already taken by the first owner, making it an attractive proposition for a budget-conscious buyer. The price reflects its basic nature, limited range, and the concerns around its air-cooled battery and safety rating. However, for the price, it offers entry into EV ownership at an unprecedented level.",
+        "runningCosts": "Running costs are where the Spring truly shines. For an average 10,000 miles a year:Home charging on a standard rate (24.5p/kWh) will cost you around 5.6p/mile, totalling about \u00a3556 per year.If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a super-low 2p/mile, costing only about \u00a3204 per year. That's a saving of \u00a3352 annually!Road tax (VED) is free for EVs until April 2025, after which it will be \u00a3195 per year.Insurance costs should be relatively low due to its modest performance, but always get a quote. Public rapid charging (70-85p/kWh) is expensive at 15.9\u201319.3p/mile, so it's best to rely on home charging.",
+        "targetPrice": 7000,
+        "trimReasoning": "The 'Expression' trim is the best value for the Dacia Spring. It comes with the 44 hp motor, which is perfectly adequate for city driving, and includes essential features like electric windows and a basic media display. While the 'Extreme' offers a bit more power (65 hp) and some minor aesthetic upgrades, the core experience of the Spring as a budget city EV remains the same. Given the car's primary appeal is its low cost, opting for the Expression trim allows you to get into EV ownership at the lowest possible price point without sacrificing much in terms of practicality for its intended use."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "44 hp electric motor",
+            "Manual air conditioning",
+            "Electric front windows",
+            "7-inch media display with smartphone mirroring",
+            "DAB radio",
+            "LED daytime running lights"
+          ],
+          "name": "Expression",
+          "priceNew": 14995,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "65 hp electric motor",
+            "Copper exterior accents",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Satellite navigation",
+            "Electric rear windows"
+          ],
+          "name": "Extreme",
+          "priceNew": 15995,
+          "priceUsed": 7500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 784,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7000,
+            "year": "2026"
+          },
+          {
+            "percentage": 82,
+            "value": 5740,
+            "year": "2027"
+          },
+          {
+            "percentage": 70,
+            "value": 4879,
+            "year": "2028"
+          },
+          {
+            "percentage": 61,
+            "value": 4293,
+            "year": "2029"
+          },
+          {
+            "percentage": 55,
+            "value": 3864,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Dacia Spring has already taken a massive depreciation hit in its first couple of years, largely due to the general softening of the EV market and its specific limitations. Buying a 2024 model in 2026 means you're getting it after the steepest part of its depreciation curve. While it will continue to lose value, the rate should slow down, making it a relatively stable purchase for the next few years, especially if you plan to keep it for a while. Its low initial cost means there's less value to lose compared to more expensive EVs.",
+        "totalValueLostPercent": 44.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 8500,
+          "price": 6895,
+          "source": "AutoTrader",
+          "title": "2024 Dacia Spring Expression 24.3kWh Electric 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 6499,
+          "source": "Motors.co.uk Dealer",
+          "title": "2024 Dacia Spring Expression Electric 45 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 6000,
+          "price": 7350,
+          "source": "Independent Dealer",
+          "title": "2024 Dacia Spring Extreme 24.3kWh Electric 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

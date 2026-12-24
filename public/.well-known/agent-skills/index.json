@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "autoscout-used-car-guides",
+      "type": "skill-md",
+      "description": "Find and use AutoScout's UK used-car buying guides and model reports.",
+      "url": "https://autoscout.fyi/.well-known/agent-skills/autoscout-used-car-guides/SKILL.md",
+      "digest": "sha256:3aa600226993bcc790eb0f1bf6c4dc4ef0e2637ca4f133248a3df2a072077ae0"
+    }
+  ]
+}

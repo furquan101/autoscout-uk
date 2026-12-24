@@ -1,0 +1,162 @@
+{
+  "carName": "Range Rover",
+  "slug": "range-rover-l405",
+  "generationContext": "L405 (2012\u20132021)",
+  "generatedAt": "2026-03-25T12:54:51.231Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Range Rover",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "300-340 hp",
+        "mpg": "32-35 mpg",
+        "reliabilityScore": "Average (known for complex electronics)",
+        "safetyRating": "5-star Euro NCAP (2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X5",
+          "Mercedes-Benz GLS",
+          "Audi Q7"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Air suspension faults (compressor, airbags, sensors)",
+          "Electrical gremlins (infotainment, various sensors)",
+          "DPF issues on diesel models if not driven on long runs regularly",
+          "Oil leaks (especially from V8 engines, but can occur on others)",
+          "Brake wear (due to vehicle weight)",
+          "Panoramic roof mechanism issues"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "HSE D300/D340",
+        "maxOwners": 2,
+        "modelReasoning": "The L405 generation Range Rover, especially a 2019 model, offers an incredible blend of luxury, comfort, and genuine off-road capability. By this year, many of the earlier generation's kinks were ironed out, and you benefit from the 2018 facelift which brought in a much-improved Touch Pro Duo infotainment system and updated LED lighting. You get all the prestige and comfort of a Range Rover at a significantly depreciated price, making it a fantastic used buy if you're prepared for the running costs.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Range Rover HSE D350 with 30-50k miles typically sells for around \u00a334,498. For a 2019 HSE D300/D340 with similar mileage, you're looking at a sweet spot around \u00a330,000. This represents excellent value, as the car has taken its biggest depreciation hit but still feels modern and luxurious.",
+        "runningCosts": "Running a Range Rover isn't cheap, but for a 2019 diesel, it's manageable for a luxury SUV. Fuel costs will be around 10.7 pence per mile (based on 33 mpg and \u00a31.50/litre diesel). Vehicle Excise Duty (road tax) for a 2019 diesel will be around \u00a3255 per year, as the 'premium car tax' surcharge would have expired. Insurance can be high, typically ranging from \u00a31,000 to \u00a32,000+ annually depending on your personal circumstances. Servicing and parts are also on the premium side, so factor in a healthy maintenance budget.",
+        "targetPrice": 30000,
+        "trimReasoning": "The HSE trim is definitely the one to go for. It strikes the perfect balance between luxury features and value. You get essentials like the Meridian sound system, panoramic roof, heated and cooled seats, and a host of driver assistance features. While the Autobiography adds more bespoke options and higher-grade materials, the price jump on the used market often doesn't justify the extra cost, as the HSE already feels incredibly premium and well-equipped."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Touch Pro Duo infotainment",
+            "LED headlights",
+            "Air suspension"
+          ],
+          "name": "Vogue D300",
+          "priceNew": 85000,
+          "priceUsed": 27000
+        },
+        {
+          "features": [
+            "Perforated Windsor leather",
+            "Heated and cooled front seats",
+            "Panoramic sliding roof",
+            "Meridian sound system",
+            "Matrix LED headlights"
+          ],
+          "name": "HSE D300/D340",
+          "priceNew": 90000,
+          "priceUsed": 30000
+        },
+        {
+          "features": [
+            "Semi-aniline leather",
+            "24-way heated/cooled massage front seats",
+            "Rear Executive Class seating",
+            "Pixel LED headlights",
+            "Rear seat entertainment"
+          ],
+          "name": "Autobiography D340/D400",
+          "priceNew": 105000,
+          "priceUsed": 35000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 30000,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 26700,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 23700,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 21000,
+            "year": "2029"
+          },
+          {
+            "percentage": 62,
+            "value": 18500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2019 model year is a sweet spot because it's already taken a significant depreciation hit, meaning you're buying it at a much lower price point than its original value. It also benefits from the mid-cycle updates, making it feel more modern than earlier L405 models, but without the premium price tag of the very last models in the generation.",
+        "totalValueLostPercent": 38.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 29500,
+          "source": "AutoTrader",
+          "title": "2019 Land Rover Range Rover 3.0 SDV6 HSE Auto 4WD Euro 6 (s/s) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 31000,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Land Rover Range Rover 3.0 SDV6 HSE Auto 4WD (340bhp)",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 59000,
+          "price": 28995,
+          "source": "Independent Dealer",
+          "title": "2019 Land Rover Range Rover 3.0 SDV6 Vogue Auto 4WD (300bhp)",
+          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

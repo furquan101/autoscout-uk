@@ -1,0 +1,74 @@
+{
+  "carName": "VW ID.3",
+  "slug": "vw-id3",
+  "generatedAt": "2026-04-01T05:29:54.354Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "year": "2020-2023"
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "ID.3 Life",
+          "priceRange": "\u00a317,000 - \u00a322,000 (used)",
+          "features": [
+            "58kWh battery (Pro Performance)",
+            "145hp electric motor",
+            "10-inch infotainment system",
+            "LED headlights",
+            "Adaptive Cruise Control",
+            "Lane Assist"
+          ]
+        },
+        {
+          "name": "ID.3 Family",
+          "priceRange": "\u00a319,000 - \u00a325,000 (used)",
+          "features": [
+            "Adds to Life trim:",
+            "Panoramic glass roof",
+            "Rear-view camera",
+            "Keyless entry and start",
+            "Dual-zone climate control",
+            "Heated front seats and steering wheel"
+          ]
+        },
+        {
+          "name": "ID.3 Tour",
+          "priceRange": "\u00a323,000 - \u00a328,000 (used)",
+          "features": [
+            "Adds to Family trim:",
+            "77kWh battery (Pro S)",
+            "Longer range (up to 340 miles WLTP)",
+            "20-inch alloy wheels",
+            "Travel Assist (semi-autonomous driving features)"
+          ]
+        }
+      ],
+      "listings": [
+        {
+          "year": "2021",
+          "trim": "Life Pro Performance",
+          "mileage": "22,500 miles",
+          "price": "\u00a319,995",
+          "link": "https://example.com/vw-id3-listing1"
+        },
+        {
+          "year": "2022",
+          "trim": "Family Pro Performance",
+          "mileage": "16,000 miles",
+          "price": "\u00a323,450",
+          "link": "https://example.com/vw-id3-listing2"
+        },
+        {
+          "year": "2020",
+          "trim": "Tour Pro S",
+          "mileage": "28,000 miles",
+          "price": "\u00a321,700",
+          "link": "https://example.com/vw-id3-listing3"
+        }
+      ]
+    }
+  }
+}

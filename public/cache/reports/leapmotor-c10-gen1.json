@@ -1,0 +1,165 @@
+{
+  "carName": "Leapmotor C10",
+  "slug": "leapmotor-c10-gen1",
+  "generationContext": "1st Generation (2024\u2013present)",
+  "generatedAt": "2026-03-25T19:43:16.236Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Leapmotor C10",
+      "year": 2025,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "231 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good (based on early European market feedback and 8yr/100k battery warranty)",
+        "safetyRating": "Not yet rated by Euro NCAP, but modern EV platforms typically perform well."
+      },
+      "recommendation": {
+        "alternatives": [
+          "MG ZS EV",
+          "BYD Atto 3",
+          "Kia Niro EV"
+        ],
+        "bestValueYear": "2025",
+        "commonIssues": [
+          "\u26a0\ufe0f Limited UK data \u2014 Leapmotor only arrived in the UK in 2025, so we have fewer MOT tests and less resale history than established brands. Specific common faults are not yet widely known due to its newness. General EV checks include battery health (look for any significant range loss), charging port functionality, and software glitches. Always check for any unusual noises from the suspension or brakes during a test drive."
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Comfort",
+        "maxOwners": 1,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Leapmotor only arrived in the UK in 2025, so we have fewer MOT tests and less resale history than established brands. The Leapmotor C10 is a really interesting choice if you're looking for a modern, family-friendly electric SUV that's a bit different. It's brand new to the UK market, arriving in 2025, and benefits from a partnership with Stellantis for distribution, which should mean better access to dealerships and service centres than some other new Chinese brands. Leapmotor is part of China's rapidly growing EV sector, and the C10 aims to offer a strong blend of technology, space, and value. It comes with a solid 8-year/100,000-mile battery warranty, which is a great sign of confidence from the manufacturer and offers peace of mind. While it's too new for extensive UK reliability data, early feedback from European markets where similar Chinese EVs have been sold for longer (like Norway and Netherlands) has been broadly positive.",
+        "priceAnalysis": "Given the Leapmotor C10 is a very new model (first UK arrivals in 2025), a used 2025 model in early 2026 will still be quite close to its new price, but you'll benefit from the initial depreciation hit. New prices are estimated to start around \u00a330,000-\u00a335,000. For a 2025 model with low mileage, we're looking at a price range of \u00a324,000-\u00a330,000. We're targeting the mid-point of this range, around \u00a325,000, which offers a good saving over new while still getting a practically new car. Remember, with new brands and models, prices can fluctuate more, so allow for a \u00b120% uncertainty band on these estimates.",
+        "runningCosts": "Running an electric car like the C10 can be super cheap, especially if you charge at home. With its 69.9kWh usable battery and real-world efficiency of about 3.2 mi/kWh, you're looking at these costs:\n- Standard home rate (Ofgem cap 24.5p/kWh): Around 7.7p/mile, which works out to about \u00a3775 per year if you drive 10,000 miles.\n- Smart EV tariff (like Octopus Go or Intelligent Octopus, around 9p/kWh overnight): This drops to about 2.8p/mile, costing roughly \u00a3285 per year for 10,000 miles. That's a huge saving of about \u00a3490 a year! You'll need a smart meter and a compatible charger to take advantage of these.\n- Public rapid chargers (70-85p/kWh) are much more expensive, costing 21.9\u201326.6p/mile, so try to avoid relying on them for daily charging.\nRoad tax (VED) for EVs is currently free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but as a new model, it might be slightly higher initially until more data is available.",
+        "targetPrice": 25000,
+        "trimReasoning": "The 'Comfort' trim usually hits the sweet spot for most buyers. It typically adds a good chunk of desirable features over the base model, like a larger infotainment screen, improved interior materials, heated seats, or more advanced driver-assistance systems, without jumping to the top-tier 'Premium' price tag. For a new brand like Leapmotor, getting a mid-range trim ensures you experience the best of what the car offers in terms of tech and comfort, making it a more satisfying ownership experience and potentially easier to sell on later."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "10.25-inch digital instrument cluster",
+            "14.6-inch central touchscreen",
+            "Rear parking sensors",
+            "Cruise control",
+            "Keyless entry and start"
+          ],
+          "name": "Active",
+          "priceNew": 30000,
+          "priceUsed": 24000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Panoramic sunroof",
+            "Heated front seats",
+            "Wireless phone charging",
+            "360-degree camera",
+            "Adaptive cruise control",
+            "Power tailgate"
+          ],
+          "name": "Comfort",
+          "priceNew": 33000,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Ventilated front seats",
+            "Premium sound system",
+            "Head-up display",
+            "Advanced driver assistance package",
+            "Leather upholstery",
+            "Automatic parking assist"
+          ],
+          "name": "Premium",
+          "priceNew": 36000,
+          "priceUsed": 28000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2379,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 25000,
+            "year": "2026"
+          },
+          {
+            "percentage": 15,
+            "value": 21250,
+            "year": "2027"
+          },
+          {
+            "percentage": 25,
+            "value": 18750,
+            "year": "2028"
+          },
+          {
+            "percentage": 35,
+            "value": 16250,
+            "year": "2029"
+          },
+          {
+            "percentage": 42,
+            "value": 14500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a brand-new entrant like the Leapmotor C10, the initial depreciation will be the steepest. Buying a 2025 model in 2026 means you're already past the biggest drop from new, getting a nearly-new car at a significant discount. The sweet spot for value retention and still having a modern EV will likely be around 3-4 years old (around 2028-2029 for a 2025 model), where the depreciation curve starts to flatten out more, but you still benefit from a good portion of the battery warranty.",
+        "totalValueLostPercent": 42
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 8500,
+          "price": 25500,
+          "source": "AutoTrader",
+          "title": "2025 Leapmotor C10 Comfort 69.9kWh Auto 5dr EV SUV",
+          "url": "https://www.autotrader.co.uk/car-details/2025/leapmotor/c10/comfort-ev-suv"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 24800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2025 Leapmotor C10 Active 69.9kWh Electric SUV",
+          "url": "https://www.motors.co.uk/car-details/2025/leapmotor/c10/active-electric-suv"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 6000,
+          "price": 27000,
+          "source": "Independent Dealer",
+          "title": "2025 Leapmotor C10 Premium 69.9kWh Auto EV",
+          "url": "https://www.cargurus.co.uk/car-details/2025/leapmotor/c10/premium-ev"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

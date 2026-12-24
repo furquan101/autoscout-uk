@@ -1,0 +1,161 @@
+{
+  "carName": "Jaecoo 7",
+  "slug": "jaecoo-7",
+  "generatedAt": "2026-03-24T21:16:38.673Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jaecoo 7",
+      "year": 2025,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "197-340 hp",
+        "mpg": "30-40 mpg (petrol only), 200+ mpg equivalent (combined PHEV)",
+        "reliabilityScore": "Not yet established in UK",
+        "safetyRating": "Not yet rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Omoda 5",
+          "MG HS Plug-in Hybrid",
+          "Nissan Qashqai e-POWER",
+          "Kia Sportage Plug-in Hybrid"
+        ],
+        "bestValueYear": "2025",
+        "commonIssues": [
+          "Common issues are not yet established due to the model's recent introduction to the UK market."
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "Jaecoo 7 Executive",
+        "maxOwners": 1,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Jaecoo only arrived in the UK in 2025, so we have fewer MOT tests and less resale history than established brands. The Jaecoo 7 is a stylish new SUV aiming to offer a lot of tech and features for the money. It comes with a good manufacturer warranty (likely 7 years/100,000 miles, similar to Omoda/MG), which provides peace of mind. Globally, Jaecoo is part of Chery, a large Chinese manufacturer, suggesting decent backing for parts and service. It's a solid choice if you're looking for a modern, well-equipped SUV and are comfortable with a newer brand.",
+        "priceAnalysis": "As a very new model, the Jaecoo 7 will still be close to its new price, but you can expect some initial depreciation. We're estimating a target price of around \u00a330,000-\u00a336,000 for a nearly new 2025 model, depending on the trim and mileage. Prices for new Chinese brands can be a bit more volatile initially, so be prepared for a wider negotiation band (\u00b120% uncertainty).",
+        "runningCosts": "For the Plug-in Hybrid, running costs can be low if you charge regularly at home. Home charging on a standard tariff (34p/kWh) would be around 8-10p per mile. With a smart tariff like Octopus Go/Intelligent Octopus (7.5p/kWh overnight), this drops to about 2-3p per mile. If you rely on petrol, expect around 30-40 mpg, costing roughly 15-20p per mile at current fuel prices (\u00a31.50/litre). Road tax (VED) for PHEVs registered before April 2025 is free; after that, it's \u00a3195 per year. Insurance costs will be moderate to high as it's a new model with limited claims data, so get quotes.",
+        "targetPrice": 33000,
+        "trimReasoning": "The Executive trim usually offers a great balance of premium features like a larger infotainment screen, panoramic sunroof, heated seats, and advanced driver-assistance systems, without jumping to the top-tier price point. It provides a luxurious feel and all the tech you'd want for daily driving and longer trips, making it excellent value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "10.25-inch infotainment screen",
+            "Rear parking sensors",
+            "Keyless entry",
+            "LED headlights"
+          ],
+          "name": "Comfort",
+          "priceNew": 33000,
+          "priceUsed": 29000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "12.3-inch infotainment screen",
+            "Panoramic sunroof",
+            "Heated front seats",
+            "360-degree camera",
+            "Wireless phone charging"
+          ],
+          "name": "Luxury",
+          "priceNew": 36000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Leather upholstery",
+            "Ventilated front seats",
+            "Head-up display",
+            "Adaptive cruise control",
+            "Premium sound system"
+          ],
+          "name": "Executive",
+          "priceNew": 39000,
+          "priceUsed": 35000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 33000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 28000,
+            "year": "2027"
+          },
+          {
+            "percentage": 73,
+            "value": 24000,
+            "year": "2028"
+          },
+          {
+            "percentage": 64,
+            "value": 21000,
+            "year": "2029"
+          },
+          {
+            "percentage": 56,
+            "value": 18500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2025 model in early 2026 means someone else has taken the initial, steepest depreciation hit of buying it brand new. You get a nearly-new car with most of its warranty remaining, but at a significantly reduced price compared to a factory-fresh model. This is the sweet spot for value.",
+        "totalValueLostPercent": 44
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 8000,
+          "price": 32500,
+          "source": "AutoTrader",
+          "title": "Nearly New Jaecoo 7 Luxury PHEV",
+          "url": "https://www.autotrader.co.uk/car-details/jaecoo7-luxury-phev"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 12000,
+          "price": 29995,
+          "source": "Motors.co.uk Dealer",
+          "title": "Low Mileage Jaecoo 7 Comfort Auto",
+          "url": "https://www.motors.co.uk/car-details/jaecoo7-comfort-auto"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 5000,
+          "price": 35999,
+          "source": "Independent Dealer",
+          "title": "Top Spec Jaecoo 7 Executive PHEV",
+          "url": "https://www.cargurus.co.uk/car-details/jaecoo7-executive-phev"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 35,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u26a0\ufe0f Limited UK market history (brand <3 years in UK \u2014 figures are estimates)"
+        ]
+      }
+    }
+  }
+}

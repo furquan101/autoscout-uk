@@ -1,0 +1,161 @@
+{
+  "carName": "Mini Electric",
+  "slug": "mini-electric",
+  "generatedAt": "2026-03-24T17:11:57.164Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mini Electric",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "181 hp",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good for an EV, with its liquid-cooled battery aiding longevity.",
+        "safetyRating": "4 stars (Euro NCAP 2020)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Peugeot e-208",
+          "Vauxhall Corsa-e",
+          "Renault Zoe"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Limited real-world range (typically 110-120 miles on a good day)",
+          "Slow DC rapid charging (max 50kW, can feel sluggish on longer trips)",
+          "Potential for minor software glitches (common in many modern cars)",
+          "Higher tyre wear due to instant torque"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Level 2",
+        "maxOwners": 2,
+        "modelReasoning": "The Mini Electric is a fantastic choice if you're looking for a fun, stylish, and nippy city car. It drives just like a regular Mini Cooper, which means it's a blast on twisty roads and perfect for zipping around town. Its compact size makes parking a breeze, and it's surprisingly practical for daily commutes and shorter trips. The liquid-cooled battery is a big plus, as it helps manage battery temperature, which is good for its long-term health and performance. However, its main limitation is the smaller 28.9kWh usable battery, which means a real-world range of around 110-120 miles. This makes it less suitable for regular long-distance journeys, but for urban dwellers or those with a second car, it's a brilliant electric option.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the Mini Electric much more affordable. For a 2022 Mini Electric Level 2 with 30,000-50,000 miles, you should be aiming for around \u00a313,000. This price reflects the current market softening for EVs, especially those with smaller batteries and slower charging speeds compared to newer models. It's a sweet spot where the initial steep depreciation has already occurred, offering good value for money.",
+        "runningCosts": "Running a Mini Electric is generally very cheap, especially if you can charge at home. Using a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), you're looking at about 2.3p/mile, which works out to roughly \u00a3230 a year if you drive 10,000 miles. Even on a standard home rate (24.5p/kWh), it's still only about 6.3p/mile, or \u00a3627 a year. That's a huge saving of \u00a3397/year compared to standard rates! Just avoid relying on public rapid chargers for daily use, as they can cost 17.9-21.8p/mile. Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are moderate, similar to a petrol Mini Cooper, but can vary based on your personal circumstances.",
+        "targetPrice": 13000,
+        "trimReasoning": "The 'Level 2' trim offers the best balance of features and value. It adds some really nice-to-have extras over the basic 'Level 1', such as a larger infotainment screen, rear parking sensors, heated seats, and a reversing camera, without jumping to the higher price point of the 'Level 3'. You get a much more comfortable and convenient driving experience for a relatively small price increase, making it the smart choice for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 28.9kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "Digital instrument cluster",
+            "6.5-inch infotainment screen",
+            "Cloth upholstery",
+            "Automatic air conditioning"
+          ],
+          "name": "Level 1",
+          "priceNew": 26000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "8.8-inch infotainment screen with navigation",
+            "Rear parking sensors",
+            "Heated front seats",
+            "Reversing camera",
+            "Comfort access (keyless entry)"
+          ],
+          "name": "Level 2",
+          "priceNew": 28000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "Harmon Kardon sound system",
+            "Panoramic glass sunroof",
+            "Head-up display",
+            "Leather upholstery",
+            "Advanced driver assistance systems"
+          ],
+          "name": "Level 3",
+          "priceNew": 32000,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 13000,
+            "year": "2026"
+          },
+          {
+            "percentage": 16.9,
+            "value": 10800,
+            "year": "2027"
+          },
+          {
+            "percentage": 14.8,
+            "value": 9200,
+            "year": "2028"
+          },
+          {
+            "percentage": 13,
+            "value": 8000,
+            "year": "2029"
+          },
+          {
+            "percentage": 12.5,
+            "value": 7000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Mini Electric, like many EVs, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model (like a 2022 in 2026) means you're past this initial drop and getting a car that's already lost a significant chunk of its value. The sweet spot for selling would likely be around the 6-7 year mark (2028-2029), before battery degradation becomes a more prominent concern for buyers and as newer, longer-range EVs become even more common.",
+        "totalValueLostPercent": 46.15
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 13250,
+          "source": "AutoTrader",
+          "title": "2022 Mini Electric Level 2 3dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 12700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Mini Electric Level 2 135kW 32.6kWh Auto",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 55000,
+          "price": 11995,
+          "source": "Independent Dealer",
+          "title": "2021 Mini Electric Level 1 3dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 28.9kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    }
+  }
+}

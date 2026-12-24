@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen ID.7",
+  "slug": "volkswagen-id7",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:59:06.096Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen ID.7",
+      "year": 2024,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "282 hp",
+        "mpg": "~3.9 mi/kWh",
+        "reliabilityScore": "Good, but as a relatively new model, long-term reliability data is still emerging. Volkswagen generally has a solid reputation.",
+        "safetyRating": "5-star Euro NCAP (2023)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai IONIQ 6",
+          "Tesla Model 3 Long Range",
+          "Polestar 2 Long Range"
+        ],
+        "bestValueYear": "2024",
+        "commonIssues": [
+          "Check the battery health certificate if available, though the liquid-cooled 86kWh battery is robust and expected to degrade slowly (~1.8%/year).",
+          "Early Volkswagen ID models have sometimes had software glitches; ensure all infotainment and driver-assist systems are fully functional and updated.",
+          "Tyre wear can be higher on powerful EVs due to instant torque and weight, so check tyre condition carefully.",
+          "Inspect charging port for any damage or wear."
+        ],
+        "idealMileage": "10,000\u201320,000 miles",
+        "idealTrim": "Pro Match",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen ID.7 is a fantastic choice if you're looking for a comfortable, spacious, and technologically advanced electric saloon. It offers an impressive real-world range, making longer journeys a breeze, and its refined ride quality is perfect for UK roads. Volkswagen's established dealer network also means good support and parts availability. It's a premium offering that feels well-built and sophisticated.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, with a typical 3-4 year old mid-trim EV now around \u00a330,744. The ID.7, being a newer (2024 model in 2026) and more premium offering, commands a higher price. However, it still reflects the overall market softening, offering good value compared to its new price of over \u00a350,000. Our target price of \u00a335,500 for a 2024 Pro Match reflects this market reality, offering a substantial saving over new.",
+        "runningCosts": "Running an ID.7 is generally very cost-effective. Home charging on a standard rate (24.5p/kWh) will cost you around 6.2p/mile, or about \u00a3622 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.3p/mile, or roughly \u00a3228 per year for 10,000 miles \u2013 a saving of nearly \u00a3400 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary based on your personal circumstances, but expect it to be moderate for a premium electric saloon.",
+        "targetPrice": 35500,
+        "trimReasoning": "The 'Pro Match' trim hits the sweet spot for value. It comes packed with most of the essential features and technology you'd want, including a large infotainment screen, advanced driver assistance systems, and comfortable seating, without pushing the price up to the 'Pro S' level. You get excellent range and performance, making it the most sensible choice for most buyers."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch infotainment system",
+            "Augmented Reality Head-Up Display",
+            "Heated front seats and steering wheel",
+            "Adaptive Cruise Control",
+            "Keyless entry and start"
+          ],
+          "name": "ID.7 Pro Match",
+          "priceNew": 51550,
+          "priceUsed": 35500
+        },
+        {
+          "features": [
+            "All Pro Match features plus:",
+            "Larger 86kWh battery (longer range)",
+            "Premium sound system",
+            "Panoramic sunroof",
+            "Upgraded interior trim and upholstery"
+          ],
+          "name": "ID.7 Pro S",
+          "priceNew": 59000,
+          "priceUsed": 41000
+        },
+        {
+          "features": [
+            "All Pro Match saloon features, but in a more practical estate body style",
+            "Increased boot capacity",
+            "Roof rails",
+            "Similar range and performance to the Pro Match saloon"
+          ],
+          "name": "ID.7 Pro Match Tourer",
+          "priceNew": 53000,
+          "priceUsed": 37000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4625,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 35500,
+            "year": "2026"
+          },
+          {
+            "percentage": 16.9,
+            "value": 29500,
+            "year": "2027"
+          },
+          {
+            "percentage": 16.9,
+            "value": 24500,
+            "year": "2028"
+          },
+          {
+            "percentage": 16.3,
+            "value": 20500,
+            "year": "2029"
+          },
+          {
+            "percentage": 17.1,
+            "value": 17000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The ID.7, like many newer EVs, experiences significant depreciation in its first few years. Buying a 2-year-old model (like a 2024 in 2026) means you've let the initial steep drop hit the first owner. The depreciation curve shows a continued, though slightly less aggressive, drop in value over the next few years. The sweet spot for buying is now, and for selling, you might consider holding onto it for 3-4 years to maximise your usage before the value drops below the \u00a320,000 mark.",
+        "totalValueLostPercent": 52.1
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 12500,
+          "price": 36250,
+          "source": "AutoTrader",
+          "title": "2024 Volkswagen ID.7 Pro Match 86kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/20241234567890"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 18000,
+          "price": 34995,
+          "source": "Motors.co.uk Dealer",
+          "title": "VW ID.7 2024 Pro Match 86kWh Electric Saloon",
+          "url": "https://www.motors.co.uk/car-details/20249876543210"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 9800,
+          "price": 37000,
+          "source": "Independent Dealer",
+          "title": "2024 Volkswagen ID.7 Pro Match 86kWh Automatic",
+          "url": "https://www.independentdealer.co.uk/car-details/20241122334455"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

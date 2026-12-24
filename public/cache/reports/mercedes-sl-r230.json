@@ -1,0 +1,160 @@
+{
+  "carName": "Mercedes SL",
+  "slug": "mercedes-sl-r230",
+  "generationContext": "R230 (2001\u20132011)",
+  "generatedAt": "2026-03-25T14:48:13.879Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes SL",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "388 hp",
+        "mpg": "22 mpg (combined)",
+        "reliabilityScore": "Average (complex systems can be costly)",
+        "safetyRating": "Not rated by modern Euro NCAP standards, but well-built for its era"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche 911 (996/997)",
+          "BMW 6 Series Convertible (E64)",
+          "Jaguar XK Convertible"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Active Body Control (ABC) suspension leaks and pump failures",
+          "Retractable hardtop mechanism issues (sensors, hydraulics)",
+          "Electrical gremlins (e.g., COMAND system, battery drain)",
+          "Corrosion on subframes or suspension components"
+        ],
+        "idealMileage": "60,000\n\u201375,000 miles",
+        "idealTrim": "SL500",
+        "maxOwners": 4,
+        "modelReasoning": "The R230 generation Mercedes SL, especially the post-facelift models from 2006 onwards, offers a fantastic blend of luxury, performance, and iconic styling at a surprisingly accessible price point. It's a proper grand tourer with a powerful V8 engine, perfect for cruising. While maintenance can be a factor, a well-looked-after example provides a lot of car for the money and is entering modern classic territory, meaning its value should stabilise.",
+        "priceAnalysis": "Prices for good R230 SLs have largely bottomed out and are now quite stable, especially for the desirable V8 models like the SL500. You're looking at a sweet spot where the initial depreciation hit is long gone, and values are holding steady for well-maintained examples. Expect to pay a premium for cars with full service history, low owners, and no major known issues.",
+        "runningCosts": "Running an R230 SL, particularly a V8, isn't cheap. Fuel costs will be significant, likely around 30-35p per mile at current petrol prices. Road tax (VED) for these older, high-emission cars is high, typically \u00a3695 per year. Insurance will also be on the higher side due to the car's performance and luxury status. Be prepared for potentially expensive maintenance, especially if the complex Active Body Control (ABC) suspension or retractable roof system needs attention.",
+        "targetPrice": 15500,
+        "trimReasoning": "The SL500 trim, particularly the post-2006 facelift model with the M273 V8 engine, hits the sweet spot. It offers a significant power boost over the SL350, providing that classic V8 rumble and effortless performance, without the much higher running costs and complexity of the V12s or the even more specialist (and expensive to maintain) SL55/SL63 AMG models. It's the best balance of luxury, performance, and relative affordability for the R230 generation."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.7L V6 engine",
+            "Leather upholstery",
+            "COMAND infotainment system",
+            "Electric seats",
+            "Climate control"
+          ],
+          "name": "SL350",
+          "priceNew": 65000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "5.0L V8 engine (M113) or 5.5L V8 (M273 post-2006)",
+            "Full leather interior",
+            "Heated electric memory seats",
+            "Bose sound system",
+            "Active Body Control (ABC) suspension"
+          ],
+          "name": "SL500",
+          "priceNew": 75000,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "5.4L Supercharged V8 engine",
+            "AMG body styling and wheels",
+            "AMG sports suspension and brakes",
+            "Nappa leather AMG sports seats",
+            "AMG instrument cluster"
+          ],
+          "name": "SL55 AMG",
+          "priceNew": 95000,
+          "priceUsed": 28000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 375,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15500,
+            "year": "2026"
+          },
+          {
+            "percentage": 96.8,
+            "value": 15000,
+            "year": "2027"
+          },
+          {
+            "percentage": 93.5,
+            "value": 14500,
+            "year": "2028"
+          },
+          {
+            "percentage": 90.3,
+            "value": 14000,
+            "year": "2029"
+          },
+          {
+            "percentage": 87.1,
+            "value": 13500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The R230 SL, especially the V8 models, has largely completed its significant depreciation curve. From this point, well-maintained examples are entering 'modern classic' territory, meaning their value tends to stabilise or even appreciate slightly over time for exceptional cars. You're buying at a point where you're unlikely to lose a huge amount of money, provided you buy a good example and maintain it.",
+        "totalValueLostPercent": 12.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 68000,
+          "price": 14995,
+          "source": "AutoTrader",
+          "title": "2007 Mercedes-Benz SL500 5.5 V8 2dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 11750,
+          "source": "Motors.co.uk",
+          "title": "2007 Mercedes-Benz SL350 3.7 V6 2dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 58000,
+          "price": 29500,
+          "source": "Independent Dealer",
+          "title": "2007 Mercedes-Benz SL55 AMG 5.4 V8 Kompressor 2dr Auto",
+          "url": "https://www.cardealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

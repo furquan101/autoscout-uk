@@ -1,0 +1,160 @@
+{
+  "carName": "Kia e-Niro",
+  "slug": "kia-e-niro",
+  "generatedAt": "2026-03-24T16:15:29.158Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia e-Niro",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "201 bhp",
+        "mpg": "3.4 mi/kWh (real-world equivalent)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai Kona Electric",
+          "MG ZS EV",
+          "Nissan Leaf (62kWh)"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "12V battery drain (common EV issue, often due to infotainment staying on)",
+          "Slower DC rapid charging speeds (max 77kW is not as fast as newer EVs)",
+          "Tyre wear (due to instant torque and vehicle weight, check tyre condition carefully)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "3",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia e-Niro is a fantastic choice for a used EV in the UK. It offers a great balance of practical range (thanks to its 64kWh liquid-cooled battery), a comfortable ride, and Kia's renowned reliability, backed by a long warranty. It's a solid family car that's easy to live with and now represents excellent value on the used market after recent EV price adjustments.",
+        "priceAnalysis": "The used EV market has softened considerably, making the e-Niro a real bargain. For a 3-4 year old model with 30,000-50,000 miles, you should be aiming for around \u00a316,000. This price point reflects the significant depreciation from new, meaning you're buying after the steepest drop. The 64kWh battery with its active liquid cooling system is a big plus for longevity and consistent performance, making it a smart long-term purchase.",
+        "runningCosts": "Running an e-Niro is very cost-effective. Home charging at a standard rate (around 24.5p/kWh) works out to about 7.1p per mile, costing roughly \u00a3713 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to an incredible 2.6p per mile, or about \u00a3262 per year for 10,000 miles \u2013 saving you around \u00a3451 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally moderate for an EV of this size, but always get a quote.",
+        "targetPrice": 16000,
+        "trimReasoning": "The '3' trim (64kWh) is the sweet spot for value. It comes with the larger, more desirable 64kWh battery and adds crucial features over the '2' trim, such as a larger 10.25-inch touchscreen with built-in sat-nav, heated front seats, and a heated steering wheel. These additions significantly enhance comfort and convenience without pushing the price up too much, making it the best balance of features and affordability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8\" touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Reversing camera",
+            "Adaptive cruise control",
+            "Lane follow assist"
+          ],
+          "name": "2",
+          "priceNew": 34000,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "10.25\" touchscreen with sat-nav",
+            "Heated front seats",
+            "Heated steering wheel",
+            "Part-leather upholstery",
+            "Front parking sensors",
+            "Wireless phone charger"
+          ],
+          "name": "3",
+          "priceNew": 36000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "Full leather upholstery",
+            "Ventilated front seats",
+            "Electric driver's seat",
+            "JBL premium sound system",
+            "Sunroof",
+            "Blind-spot collision warning"
+          ],
+          "name": "4",
+          "priceNew": 38000,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1625,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 16000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 14000,
+            "year": "2027"
+          },
+          {
+            "percentage": 21.9,
+            "value": 12500,
+            "year": "2028"
+          },
+          {
+            "percentage": 31.3,
+            "value": 11000,
+            "year": "2029"
+          },
+          {
+            "percentage": 40.6,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the e-Niro at a great time. The steepest part of its depreciation curve has already happened, especially with the recent market adjustments for EVs. This means you're getting a lot of car for your money, and while it will continue to depreciate, the rate should be slower than if you bought it new. It's a sweet spot for value retention from this point forward.",
+        "totalValueLostPercent": 55.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 15850,
+          "source": "AutoTrader",
+          "title": "2020 Kia e-Niro 64kWh '3' Auto 5dr Electric Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/2020-kia-e-niro-64kwh-3-auto"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 16200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Kia e-Niro 64kWh '3' Electric 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2021-kia-e-niro-64kwh-3-electric"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 51000,
+          "price": 14995,
+          "source": "Independent Dealer",
+          "title": "2019 Kia e-Niro 64kWh '2' Auto 5dr Electric",
+          "url": "https://www.independentdealer.co.uk/car-details/2019-kia-e-niro-64kwh-2-auto"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

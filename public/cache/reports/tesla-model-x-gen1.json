@@ -1,0 +1,168 @@
+{
+  "carName": "Tesla Model X",
+  "slug": "tesla-model-x-gen1",
+  "generationContext": "1st Generation (2016\u2013present)",
+  "generatedAt": "2026-03-25T15:44:05.730Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Tesla Model X",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "500-778 hp (depending on trim)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Mixed, with some common issues reported but generally robust powertrain.",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi e-tron",
+          "Mercedes-Benz EQC",
+          "Jaguar I-Pace"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Falcon Wing Doors: Sensors can be temperamental, leading to slow operation or occasional failure to close/open fully. Check for alignment issues and water ingress.",
+          "Air Suspension: Listen for compressor noise, check for uneven ride height when parked, and test different height settings. Failures can be costly.",
+          "Infotainment Screen (MCU1): Older models (pre-2021 refresh) can suffer from yellowing around the edges or delamination. Check screen responsiveness.",
+          "Drive Unit Noise: While less common on 'Raven' models (2019 onwards), listen for any unusual whirring or grinding noises during acceleration or deceleration.",
+          "Door Handles: Check that the flush door handles present reliably when approached."
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Long Range",
+        "maxOwners": 2,
+        "modelReasoning": "The Tesla Model X, especially a 2019 'Raven' model, is a fantastic choice if you're looking for a large, practical, and high-tech electric SUV. It offers impressive range, blistering performance, and a spacious interior with the unique Falcon Wing Doors that make access to the rear seats surprisingly easy. Tesla's Supercharger network is a huge plus for longer journeys, making it a very usable EV. While early models had some build quality quirks, the 2019 'Raven' update brought significant improvements to the powertrain, range, and efficiency, making it a much more refined and reliable package. The recent softening of the used EV market means you can now get a lot of car for your money.",
+        "priceAnalysis": "Used Tesla Model X prices have seen significant adjustments in the UK market, particularly following Tesla's new car price cuts. A 2019 Model X Long Range, which is 7 years old in 2026, represents excellent value. While a 3-4 year old Model X might typically sit around \u00a328,855, an older 2019 model will be considerably less. We're targeting a price point that reflects its age, mileage, and the current market trends, offering a substantial saving over its original price. The 95kWh usable battery, with liquid cooling, is expected to retain around 91% State of Health (SoH) at 5 years, meaning a 2019 model should still offer excellent usable range.",
+        "runningCosts": "Running an electric car like the Model X can be very cost-effective, especially if you charge at home. With a smart EV tariff like Octopus Go or Intelligent Octopus, you could be paying around 3.2p/mile, equating to roughly \u00a3315 per year for 10,000 miles. On a standard home rate (24.5p/kWh), it's about 8.6p/mile, or \u00a3859 per year. This is a significant saving of around \u00a3544 annually compared to standard rates. Public rapid chargers are much more expensive (24.1-29.3p/mile), so try to avoid relying on them for daily charging. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance for a Model X can be on the higher side, typically ranging from \u00a31,000 to \u00a32,000+ per year depending on your personal circumstances and location.",
+        "targetPrice": 26000,
+        "trimReasoning": "The 'Long Range' trim from 2019 offers the best balance of range, performance, and value. It benefits from the 'Raven' powertrain update, which brought improved efficiency and a longer WLTP range of 348 miles compared to earlier models. While the 'Performance' trim offers exhilarating acceleration, the 'Long Range' is still incredibly quick and provides more than enough power for most drivers, while being more affordable on the used market. You get all the core Tesla technology and practicality without the premium price tag of the top-tier performance models."
+      },
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 95kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "All-Wheel Drive",
+            "Adaptive Air Suspension",
+            "Autopilot (basic)",
+            "Premium Interior",
+            "Heated Seats (all)",
+            "95kWh Battery (usable)"
+          ],
+          "name": "Long Range (2019 'Raven')",
+          "priceNew": 88000,
+          "priceUsed": 27500
+        },
+        {
+          "features": [
+            "All-Wheel Drive",
+            "Adaptive Air Suspension",
+            "Autopilot (basic)",
+            "Premium Interior",
+            "Heated Seats (all)",
+            "95kWh Battery (usable)",
+            "Ludicrous Mode",
+            "Enhanced Performance Drive Units"
+          ],
+          "name": "Performance (2019 'Raven')",
+          "priceNew": 98000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "All-Wheel Drive",
+            "Air Suspension",
+            "Autopilot (basic)",
+            "Standard Interior",
+            "Heated Front Seats",
+            "75kWh Battery (usable)"
+          ],
+          "name": "75D (2018-2019)",
+          "priceNew": 78000,
+          "priceUsed": 23500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2250,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 26000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.5,
+            "value": 23000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78.8,
+            "value": 20500,
+            "year": "2028"
+          },
+          {
+            "percentage": 71.2,
+            "value": 18500,
+            "year": "2029"
+          },
+          {
+            "percentage": 65.4,
+            "value": 17000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2019 Model X, specifically the 'Raven' update, is the sweet spot because it incorporates significant improvements over earlier models (better range, efficiency, and powertrain reliability) while having already absorbed a large portion of its initial depreciation. This means you're getting a more refined and capable vehicle at a much more accessible price point, and the depreciation curve is starting to flatten out, offering better long-term value retention compared to buying a newer model.",
+        "totalValueLostPercent": 34.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 26995,
+          "source": "AutoTrader",
+          "title": "2019 Tesla Model X Long Range AWD 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 25500,
+          "source": "Motors.co.uk",
+          "title": "2019 Tesla Model X Long Range 95kWh Auto 4WD",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 71000,
+          "price": 24999,
+          "source": "Independent Dealer",
+          "title": "2019 Tesla Model X Long Range AWD Electric 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/2026XXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Medium",
+        "score": 60,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 95kWh, liquid-cooled, 1.8%/yr degradation"
+        ]
+      }
+    }
+  }
+}

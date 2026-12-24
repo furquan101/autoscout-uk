@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Lupo",
+  "slug": "volkswagen-lupo",
+  "generatedAt": "2026-03-24T18:53:24.911Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Lupo",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "50-75 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Good for its age, but expect age-related wear",
+        "safetyRating": "Basic by modern standards (likely 3-star Euro NCAP if tested in its era)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ka (Mk1)",
+          "Fiat Seicento",
+          "Toyota Yaris (Mk1)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Rust (especially sills, wheel arches, boot lid)",
+          "Electrical gremlins (central locking, dashboard lights)",
+          "Suspension wear (bushes, shock absorbers)",
+          "Exhaust system corrosion",
+          "Water leaks (door seals, boot seal)",
+          "Power steering pump failure (on models with power steering)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "S or SE",
+        "maxOwners": 5,
+        "modelReasoning": "The Volkswagen Lupo is a fantastic little city car if you're looking for something super compact, easy to park, and incredibly cheap to buy. It's got that classic VW build quality feel, even for a small car, making it feel a bit more solid than some rivals. It's simple mechanically, which means fewer complex things to go wrong, and parts are generally affordable and easy to find. It's a great first car or a cheap second runabout for nipping around town.",
+        "priceAnalysis": "Prices for a Lupo are very low, reflecting its age. You'll find a wide range depending on condition, mileage, and service history. Don't expect pristine, but a well-looked-after example can be a real bargain. The market is driven by condition rather than specific year at this point.",
+        "runningCosts": "Running costs are very low. Fuel economy for the 1.0L and 1.4L petrol engines is decent, around 45-55 mpg, which at current petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon) works out to about 12-15 pence per mile. Road tax (VED) will be low, likely in the \u00a3150-\u00a3200 per year bracket depending on CO2 emissions. Insurance will be very cheap, especially for younger drivers, as it's in a low insurance group. Maintenance is generally inexpensive due to simple mechanics and readily available parts.",
+        "targetPrice": 1800,
+        "trimReasoning": "The 'S' or 'SE' trims offer the best balance of basic features and value. The entry-level 'E' can feel a bit too sparse, while the 'GTI' is a rare, performance-focused model that commands a much higher premium and isn't really what most people are looking for in a cheap city car. The S/SE will likely come with central locking, electric windows, and a few other creature comforts that make daily driving more pleasant without adding unnecessary complexity or cost."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic cloth interior",
+            "Manual windows",
+            "No central locking",
+            "Steel wheels"
+          ],
+          "name": "E",
+          "priceNew": 0,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Central locking",
+            "Electric front windows",
+            "Body-coloured bumpers",
+            "Power steering (on most models)"
+          ],
+          "name": "S",
+          "priceNew": 0,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Central locking",
+            "Electric front windows",
+            "Power steering",
+            "Alloy wheels (optional, but common)",
+            "Front fog lights"
+          ],
+          "name": "SE",
+          "priceNew": 0,
+          "priceUsed": 2200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1800,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 1650,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 1500,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 1350,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 1200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its main depreciation curve. It's already lost most of its value, so any further monetary loss will be minimal in absolute terms. The value will largely depend on its condition and MOT history rather than its age in the coming years.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 1995,
+          "source": "AutoTrader",
+          "title": "2003 Volkswagen Lupo 1.4 S 3dr Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202301011234567"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 1450,
+          "source": "Motors.co.uk",
+          "title": "2002 VW Lupo 1.0 E 3dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202301011234567"
+        },
+        {
+          "condition": "Excellent for age",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 2300,
+          "source": "Independent Dealer",
+          "title": "2004 Volkswagen Lupo 1.4 SE Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/202301011234568"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

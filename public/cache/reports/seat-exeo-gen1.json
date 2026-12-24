@@ -1,0 +1,160 @@
+{
+  "carName": "Seat Exeo",
+  "slug": "seat-exeo-gen1",
+  "generationContext": "Generation 1 (2009\u20132013)",
+  "generatedAt": "2026-03-25T17:58:16.207Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Exeo",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "143 PS",
+        "mpg": "50.4 MPG (combined)",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "4 Stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A4 (B7 generation)",
+          "Volkswagen Passat (B6/B7 generation)",
+          "Skoda Octavia"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) blockages, especially if used for short trips.",
+          "EGR valve issues.",
+          "Suspension bushes and components can wear, leading to knocking noises.",
+          "Check for timing belt replacement history on diesel models (every 75k-100k miles or 5 years).",
+          "Minor electrical gremlins (e.g., window regulators, infotainment glitches)."
+        ],
+        "idealMileage": "70,000\n\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 3,
+        "modelReasoning": "The Seat Exeo is a bit of a hidden gem! It's essentially a rebadged Audi A4 (B7 generation) but with a Seat badge and a much more attractive price tag. This means you get Audi's solid build quality, comfortable ride, and reliable engines without the premium cost. It's a fantastic option if you're looking for a well-built, spacious, and comfortable family saloon or estate that's cheap to buy and still decent to run. It might not be the most exciting car, but it's a sensible, dependable choice for everyday driving.",
+        "priceAnalysis": "Given its age and the fact it's been off the market for a while, the Exeo has already taken the brunt of its depreciation. Prices are very low now, making it excellent value for money. You're essentially getting a lot of car for not much cash. Expect to pay a bit more for lower mileage examples or the more practical ST (estate) version, but overall, it's a bargain.",
+        "runningCosts": "For a 2.0 TDI diesel, you can expect around 13-14 pence per mile for fuel, based on current diesel prices and its average 50 MPG. Road tax (VED) for a 2011 2.0 TDI will likely be around \u00a3180-\u00a3200 per year, depending on the specific CO2 emissions. Insurance costs will vary greatly depending on your age, location, and driving history, but for a car of this type and age, it should be relatively affordable, likely in the \u00a3400-\u00a3800 range annually for a typical driver.",
+        "targetPrice": 4000,
+        "trimReasoning": "The SE trim hits the sweet spot for the Exeo. It adds a good amount of extra kit over the basic 'S' model, like nicer alloy wheels, climate control, cruise control, and better interior trim, without pushing the price up too much. It offers a great balance of comfort, features, and value, making it the most sensible choice for a used buy. The 'Sport' trim is also good if you prefer a slightly firmer ride and sportier looks, but the SE is generally more comfortable for daily driving."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch steel wheels",
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD/MP3 player with AUX input"
+          ],
+          "name": "S",
+          "priceNew": 19000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Dual-zone climate control",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 21000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "Sports seats",
+            "Bluetooth connectivity",
+            "Bi-xenon headlights (optional on some models)"
+          ],
+          "name": "Sport",
+          "priceNew": 23000,
+          "priceUsed": 4500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 3500,
+            "year": "2027"
+          },
+          {
+            "percentage": 14.3,
+            "value": 3000,
+            "year": "2028"
+          },
+          {
+            "percentage": 16.7,
+            "value": 2500,
+            "year": "2029"
+          },
+          {
+            "percentage": 20,
+            "value": 2000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its major depreciation curve. Most of its value has already been lost, meaning you'll experience a much slower rate of depreciation compared to buying a newer car. While it will continue to lose value, the absolute monetary loss each year will be relatively small, making it a financially sound purchase if you plan to keep it for a few years.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 3850,
+          "source": "AutoTrader",
+          "title": "2011 Seat Exeo 2.0 TDI SE Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 3495,
+          "source": "Motors.co.uk",
+          "title": "2010 Seat Exeo 2.0 TDI Sport ST (Estate)",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 78000,
+          "price": 4200,
+          "source": "Independent Dealer",
+          "title": "2012 Seat Exeo 2.0 TDI SE Tech Saloon",
+          "url": "https://www.cardealerwebsite.co.uk/listing/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

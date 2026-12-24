@@ -1,0 +1,158 @@
+{
+  "carName": "Volkswagen Golf R",
+  "slug": "volkswagen-golf-r-mk7",
+  "generationContext": "Mk7 (2014\u20132019)",
+  "generatedAt": "2026-03-25T16:09:42.091Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Golf R",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "300-310 PS",
+        "mpg": "30-38 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi S3",
+          "Honda Civic Type R",
+          "Mercedes-AMG A35"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Water pump/thermostat housing leaks",
+          "Haldex AWD system pump failure (if not serviced)",
+          "DCC suspension issues (if fitted)",
+          "Carbon build-up on intake valves"
+        ],
+        "idealMileage": "40,000\n\u201360,000 miles",
+        "idealTrim": "Golf R with DSG and optional Performance Pack",
+        "maxOwners": 3,
+        "modelReasoning": "The Mk7 Volkswagen Golf R is a fantastic choice if you're after a seriously quick and capable hot hatch that can be used every day. It's got a powerful 2.0-litre turbo engine, intelligent all-wheel drive for amazing grip, and it's surprisingly practical with a decent boot and rear seats. It also flies under the radar a bit compared to some flashier rivals, which many people love. The 2017 model year is a sweet spot because it benefits from the Mk7.5 facelift, bringing a slight power bump, updated infotainment, and LED lights, but you'll avoid the steepest initial depreciation of newer models.",
+        "priceAnalysis": "Based on current UK market data for a 2017 Golf R with average mileage (around 50,000 miles), you should aim to pay in the region of \u00a319,000 to \u00a321,000. While a 2021 model might be around \u00a332,000, the 2017 model offers significantly better value after more depreciation has occurred. Prices will vary based on condition, mileage, and specific options like the DSG gearbox or Performance Pack.",
+        "runningCosts": "Running a Golf R isn't super cheap, but it's manageable for a performance car. Fuel costs will be around 20p per mile based on current petrol prices and a realistic 34 mpg. Road tax for a 2017 model will be \u00a3190 per year, assuming its new price was under \u00a340,000. If it was over \u00a340,000 new (which many were with options), it would have paid \u00a3520 for the first five years, then reverted to \u00a3190 from year six onwards. Insurance will likely be in the \u00a3800-\u00a31,500 range, depending on your age, postcode, and driving history. Servicing costs are typical for a performance VW, with specialist attention needed for the Haldex system every 3 years/30,000 miles.",
+        "targetPrice": 20000,
+        "trimReasoning": "The standard Golf R is already well-equipped, but the DSG automatic gearbox is highly recommended for its lightning-fast shifts and ease of use in traffic. It really suits the car's character. If you can find one with the optional Performance Pack, that's a bonus \u2013 it adds bigger brakes and a slightly higher top speed, making it even more capable on a B-road or track day, though it's not essential for everyday enjoyment. These options tend to hold their value better too."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "Adaptive Cruise Control",
+            "8-inch touchscreen infotainment",
+            "Sports suspension",
+            "All-wheel drive"
+          ],
+          "name": "Golf R (Manual)",
+          "priceNew": 34500,
+          "priceUsed": 23000
+        },
+        {
+          "features": [
+            "All standard R features",
+            "DSG automatic gearbox",
+            "Paddle shifters"
+          ],
+          "name": "Golf R (DSG)",
+          "priceNew": 36000,
+          "priceUsed": 24500
+        },
+        {
+          "features": [
+            "All DSG features",
+            "Uprated brakes",
+            "Rear spoiler",
+            "Increased top speed limiter"
+          ],
+          "name": "Golf R (DSG with Performance Pack)",
+          "priceNew": 38500,
+          "priceUsed": 26000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1625,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 20000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 18000,
+            "year": "2027"
+          },
+          {
+            "percentage": 17.5,
+            "value": 16500,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 15000,
+            "year": "2029"
+          },
+          {
+            "percentage": 32.5,
+            "value": 13500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2017 Golf R now means you're past the steepest part of its depreciation curve. While it will continue to lose value, the rate of loss will be much slower than a newer model. This makes it a smart buy for retaining more of your investment over the next few years.",
+        "totalValueLostPercent": 32.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55400,
+          "price": 19495,
+          "source": "AutoTrader",
+          "title": "2017 Volkswagen Golf 2.0 TSI R DSG 4MOTION (s/s) 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48100,
+          "price": 20990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2018 Volkswagen Golf 2.0 TSI R DSG 4MOTION (s/s) 5dr",
+          "url": "https://www.motors.co.uk/car-details/202402012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 35200,
+          "price": 23995,
+          "source": "Independent Dealer",
+          "title": "2019 Volkswagen Golf 2.0 TSI R DSG 4MOTION Performance Pack 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202403012345678"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

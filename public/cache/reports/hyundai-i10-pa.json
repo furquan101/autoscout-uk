@@ -1,0 +1,156 @@
+{
+  "carName": "Hyundai i10",
+  "slug": "hyundai-i10-pa",
+  "generationContext": "First Generation (2008\u20132013)",
+  "generatedAt": "2026-03-25T14:04:19.144Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai i10",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "77-85 hp (1.25L engine)",
+        "mpg": "45-55 mpg (real-world combined)",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "4 Stars (Euro NCAP 2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Picanto (1st Gen)",
+          "Toyota Aygo (1st Gen)",
+          "Suzuki Alto"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Occasional minor electrical gremlins (e.g., central locking)",
+          "Clutch wear on manual models (check for slipping or heavy pedal)",
+          "Rear brake calipers can stick on older models",
+          "Minor rust on sills or wheel arches (check thoroughly)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Comfort or Active",
+        "maxOwners": 3,
+        "modelReasoning": "The Hyundai i10 from the first generation (2008-2013) is a fantastic little city car if you're on a tight budget. It's known for being incredibly reliable, cheap to run, and surprisingly spacious for its size. It's a no-frills car that just gets the job done, perfect for urban driving or as a first car. We're focusing on the first generation as requested, and while the price anchor provided was for a much newer model, a 1st gen i10 offers incredible value for money in the current used market.",
+        "priceAnalysis": "For a 1st generation Hyundai i10, the market is very different from the newer models. You're looking at a car that's already depreciated significantly, meaning you can pick one up for a bargain. A well-maintained 2011-2012 model with reasonable mileage (60k-90k) should fall comfortably within our target price range. Prices for these older models are much lower than the \u00a310,999 anchor provided, which refers to a 2021 model. We've adjusted our target price to reflect the actual market for the 1st generation.",
+        "runningCosts": "Running costs for a 1st gen i10 are very low. Fuel will be around 13-15 pence per mile, assuming 45-55 mpg and petrol at \u00a31.50/litre. Road tax (VED) for a 2011 1.25L model is typically between \u00a335 and \u00a3150 per year, depending on the exact CO2 emissions (check specific car's V5C). Insurance is usually very cheap, often in groups 1-5, making it ideal for new drivers. Servicing is also inexpensive due to readily available parts and simple mechanics.",
+        "targetPrice": 3250,
+        "trimReasoning": "For the first generation i10, the 'Comfort' or 'Active' trims offer the best balance of features and value. They typically come with air conditioning, electric front windows, and a decent stereo, which are all you really need in a city car. The 'Classic' trim can feel a bit basic, while the 'Style' trim might add a few luxuries but often isn't worth the extra cost on such an old car. The 1.25L engine is definitely the one to go for, as it offers a bit more pep than the 1.1L without a significant hit to fuel economy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "CD player with AUX input",
+            "Driver and passenger airbags"
+          ],
+          "name": "Classic",
+          "priceNew": 7995,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "Body-coloured bumpers"
+          ],
+          "name": "Comfort (or Active)",
+          "priceNew": 8995,
+          "priceUsed": 3250
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Electric rear windows",
+            "Leather steering wheel and gear knob"
+          ],
+          "name": "Style",
+          "priceNew": 9995,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3250,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 2750,
+            "year": "2027"
+          },
+          {
+            "percentage": 70,
+            "value": 2250,
+            "year": "2028"
+          },
+          {
+            "percentage": 60,
+            "value": 1950,
+            "year": "2029"
+          },
+          {
+            "percentage": 50,
+            "value": 1600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2011-2012 i10 means you're getting a car that's already at the very bottom of its depreciation curve. It's an older car, so it won't lose much more in absolute monetary value. You'll likely lose a few hundred pounds a year, but the percentage loss might look higher because the starting price is so low. This makes it a fantastic budget buy where you won't be hit hard by future depreciation.",
+        "totalValueLostPercent": 50
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2995,
+          "source": "AutoTrader",
+          "title": "2011 Hyundai i10 1.2 Comfort 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 3495,
+          "source": "Motors.co.uk",
+          "title": "2012 Hyundai i10 1.2 Active 5dr",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 2750,
+          "source": "Independent Dealer",
+          "title": "2010 Hyundai i10 1.2 Classic 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

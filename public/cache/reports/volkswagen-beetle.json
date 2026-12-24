@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Beetle",
+  "slug": "volkswagen-beetle",
+  "generatedAt": "2026-03-24T17:36:19.570Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Beetle",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "105-150 hp (depending on engine)",
+        "mpg": "40-50 MPG (1.2 TSI)",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (2011 Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "MINI Cooper",
+          "Fiat 500",
+          "Audi A1"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Water pump failures (especially on TSI engines)",
+          "Electrical gremlins (e.g., window regulators, infotainment issues)",
+          "Suspension bush wear (can lead to knocking noises)",
+          "DSG gearbox issues (if applicable, less common on smaller engines)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Design",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Beetle is a fantastic choice if you're looking for a car with bags of personality and iconic styling that stands out from the crowd. It offers a more comfortable and practical experience than some of its retro rivals, with decent build quality and a surprisingly spacious interior for a car of its type. While it's no longer in production, its VW underpinnings mean parts are readily available, and it generally offers a reliable ownership experience, making it a fun and distinctive daily driver.",
+        "priceAnalysis": "For a 2019 model, the Beetle holds its value reasonably well due to its unique appeal and the fact it's a discontinued model. You're past the steepest part of its depreciation curve, meaning your initial outlay should be more stable. Prices for well-maintained 2019 models with average mileage typically range from \u00a314,000 to \u00a317,000, depending on the engine and trim level. Our target price of \u00a315,500 is for a good condition Design trim with around 40,000 miles.",
+        "runningCosts": "Running costs for a 1.2 TSI petrol Beetle are pretty reasonable. Fuel economy is around 40-50 MPG, which at current petrol prices (around \u00a31.45/litre) works out to roughly 14-16 pence per mile. Road tax (VED) for a 2019 model is \u00a3160 per year. Insurance costs will be mid-range, typically \u00a3400-\u00a3800 annually, depending on your personal circumstances like age, location, and driving history.",
+        "targetPrice": 15500,
+        "trimReasoning": "The 'Design' trim hits the sweet spot for the Beetle. It offers a great balance of style and features without pushing the price too high. You get those distinctive alloy wheels, body-coloured dashboard inserts, and a good infotainment system, making it feel special without needing to jump to the pricier R-Line. It's comfortable, well-equipped for daily driving, and represents excellent value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Composition Media infotainment system",
+            "DAB radio",
+            "Bluetooth connectivity",
+            "Air conditioning"
+          ],
+          "name": "S",
+          "priceNew": 20000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Body-coloured dashboard",
+            "Front fog lights",
+            "Cruise control",
+            "Parking sensors (front and rear)"
+          ],
+          "name": "Design",
+          "priceNew": 22000,
+          "priceUsed": 15500
+        },
+        {
+          "features": [
+            "18-inch 'Ravenna' alloy wheels",
+            "R-Line body styling",
+            "Sports suspension",
+            "Leather multifunction steering wheel",
+            "Sport seats"
+          ],
+          "name": "R-Line",
+          "priceNew": 26000,
+          "priceUsed": 17500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 15500,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.7,
+            "value": 14000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10.7,
+            "value": 12500,
+            "year": "2028"
+          },
+          {
+            "percentage": 12,
+            "value": 11000,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.6,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Volkswagen Beetle now means you're acquiring a car that has already experienced its most significant depreciation. As a discontinued model with a strong enthusiast following, its value tends to stabilise more than a mainstream car. You're buying into a relatively flat part of the depreciation curve, meaning you should lose less money over the next few years compared to buying a newer, still-depreciating model.",
+        "totalValueLostPercent": 38.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 15250,
+          "source": "AutoTrader",
+          "title": "2019 Volkswagen Beetle 1.2 TSI Design 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/2019-vw-beetle-design-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 15995,
+          "source": "Motors.co.uk",
+          "title": "2019 Volkswagen Beetle 1.2 TSI Design",
+          "url": "https://www.motors.co.uk/car-details/2019-vw-beetle-design-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 14750,
+          "source": "Independent Dealer",
+          "title": "2019 Volkswagen Beetle 1.2 TSI Design",
+          "url": "https://www.independentdealer.co.uk/car-details/2019-vw-beetle-design-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

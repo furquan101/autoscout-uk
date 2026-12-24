@@ -1,0 +1,163 @@
+{
+  "carName": "Jeep Cherokee",
+  "slug": "jeep-cherokee-kk",
+  "generationContext": "KK (2008\u20132013)",
+  "generatedAt": "2026-03-25T16:39:49.023Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Cherokee",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "177-200 hp",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "3/5 Stars (Euro NCAP 2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan X-Trail (T31 generation)",
+          "Land Rover Freelander 2",
+          "Hyundai Santa Fe (CM generation)"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Automatic gearbox issues (shuddering, slow shifts)",
+          "DPF problems on diesel models (especially with short journeys)",
+          "Suspension wear (bushes, ball joints)",
+          "Electrical gremlins (windows, sensors)",
+          "Rust on chassis/underbody"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Limited",
+        "maxOwners": 4,
+        "modelReasoning": "The Jeep Cherokee KK (2008-2013) is a rugged, capable 4x4 that offers genuine off-road ability for its price. It's a bit of a throwback compared to modern SUVs, focusing more on utility than refinement. While it might not be the most economical or sophisticated choice, it's a solid option if you need a tough workhorse or something for light off-roading without breaking the bank. Just be prepared for its older tech and higher running costs compared to newer cars. The 2011 model is a good sweet spot, being towards the end of the KK generation, potentially having ironed out some earlier kinks, and still very affordable.",
+        "priceAnalysis": "For a 2011 Jeep Cherokee KK, you're looking at prices typically between \u00a34,000 and \u00a37,000, depending heavily on condition, mileage, and service history. The market for these older, more utilitarian 4x4s is quite stable, as most of their depreciation has already occurred. A well-maintained example will hold its value reasonably well from here on.",
+        "runningCosts": "Running a 2.8 CRD Diesel Cherokee will involve fuel costs around 20-25 pence per mile, assuming diesel at \u00a31.50/litre and 30 mpg. Road tax (VED) for a 2011 model will be in the higher bands, likely \u00a3320-\u00a3395 per year. Insurance will vary but expect it to be moderate for a car of this age and engine size. Maintenance costs can be higher due to specialist parts and potential for issues common to older 4x4s.",
+        "targetPrice": 5500,
+        "trimReasoning": "The Limited trim offers the best balance of comfort and features without pushing the price too high. You'll typically get leather seats, automatic climate control, and a slightly better infotainment system than the basic Sport model, making it a more pleasant daily driver while retaining all the rugged capability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth seats",
+            "Manual air conditioning",
+            "CD player with MP3",
+            "16-inch steel wheels",
+            "Electric windows"
+          ],
+          "name": "Sport",
+          "priceNew": 21000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Automatic climate control",
+            "Cruise control",
+            "17-inch alloy wheels",
+            "UConnect infotainment system",
+            "Heated front seats"
+          ],
+          "name": "Limited",
+          "priceNew": 25000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "Off-road suspension",
+            "Skid plates",
+            "Unique exterior styling",
+            "Roof rails",
+            "16-inch alloy wheels (different design)",
+            "Fog lamps"
+          ],
+          "name": "Renegade",
+          "priceNew": 26500,
+          "priceUsed": 6500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 96.36,
+            "value": 5300,
+            "year": "2027"
+          },
+          {
+            "percentage": 92.73,
+            "value": 5100,
+            "year": "2028"
+          },
+          {
+            "percentage": 89.09,
+            "value": 4900,
+            "year": "2029"
+          },
+          {
+            "percentage": 85.45,
+            "value": 4700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Jeep Cherokee KK is well past its main depreciation curve. You're buying it at or near its lowest value point, meaning future losses will be minimal, primarily driven by condition and mileage rather than age. It's a good buy if you plan to keep it for several years, as it won't lose much more money.",
+        "totalValueLostPercent": 14.55
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 5250,
+          "source": "AutoTrader",
+          "title": "2011 Jeep Cherokee 2.8 CRD Limited Auto, Full Service History",
+          "url": "https://www.autotrader.co.uk/car-details/2011/jeep/cherokee/limited/auto/98000"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 4500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Jeep Cherokee 2.8 CRD Sport, Tow Bar, Recent MOT",
+          "url": "https://www.motors.co.uk/car-details/2010/jeep/cherokee/sport/manual/115000"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 6800,
+          "source": "Independent Dealer",
+          "title": "2012 Jeep Cherokee 2.8 CRD Renegade Auto, Low Miles for Year",
+          "url": "https://www.autotrader.co.uk/car-details/2012/jeep/cherokee/renegade/auto/85000"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

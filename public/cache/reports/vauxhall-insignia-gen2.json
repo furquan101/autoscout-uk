@@ -1,0 +1,162 @@
+{
+  "carName": "Vauxhall Insignia",
+  "slug": "vauxhall-insignia-gen2",
+  "generationContext": "2nd Generation (2017\u20132022)",
+  "generatedAt": "2026-03-25T15:59:10.212Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Insignia",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "136-170 hp",
+        "mpg": "45-60 MPG",
+        "reliabilityScore": "Poor",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia",
+          "Mazda 6",
+          "Toyota Corolla"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "DPF blockages (diesel models) - often \u00a3500-\u00a31500 to resolve, sometimes more for full replacement.",
+          "Electrical gremlins (infotainment freezing, sensor failures, warning lights) - can be intermittent and costly to diagnose, \u00a3200-\u00a3800 per incident.",
+          "Manual gearbox and clutch/flywheel issues - clutch/flywheel replacement \u00a3800-\u00a31500, gearbox rebuilds \u00a31000-\u00a33000+.",
+          "Automatic gearbox failures (mechatronics unit, shifting issues) - often \u00a31500-\u00a34000+.",
+          "Suspension component wear (bushes, springs, dampers) - leads to knocking noises and poor handling, \u00a3300-\u00a31000 per axle.",
+          "EGR valve failure - causes rough running and DPF issues, \u00a3300-\u00a3700."
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "SRi Nav",
+        "maxOwners": 2,
+        "modelReasoning": "Honestly, you should seriously AVOID the Vauxhall Insignia, especially the 2nd generation (2017-2022). While it might look like a bargain, it's notorious for serious reliability issues that will quickly turn that 'bargain' into a money pit. Owners frequently report problems with the diesel particulate filter (DPF) system, leading to expensive blockages, and a host of electrical gremlins that affect everything from the infotainment system to various sensors, causing frustrating warning lights and breakdowns. Both manual and automatic gearboxes are known weak points, with clutch and flywheel failures common in manuals, and costly mechatronics issues in automatics. Suspension components also wear out prematurely. These aren't minor fixes; they're often major, expensive repairs that can easily cost thousands, quickly exceeding the car's value. The depreciation is also worse than average, meaning you'll lose a significant chunk of money when you try to sell it on. It's a car that will likely go wrong, and when it does, it will cost you a fortune.",
+        "priceAnalysis": "The Insignia suffers from rapid depreciation, meaning its value drops much faster than more reliable alternatives. While the initial purchase price might seem low, the high likelihood of expensive repairs means your total cost of ownership will be significantly higher. You'll struggle to sell it for a good price later on, as its reputation for unreliability is well-known in the used market. Expect to lose a substantial amount of money over just a few years of ownership, not just in repairs but also in lost resale value.",
+        "runningCosts": "Running costs for the Insignia are higher than average due to the frequent need for repairs, especially for DPF issues in diesel models and general electrical faults. Fuel economy is decent for diesel, but maintenance and repair bills will quickly negate any savings.",
+        "targetPrice": 9500,
+        "trimReasoning": "If you absolutely must buy an Insignia, the 2019 SRi Nav is the 'least bad' option. It's past the very earliest production kinks of 2017-2018 models but still offers significant depreciation savings over newer versions. The SRi Nav trim provides a good balance of features like sat-nav and sportier styling without the added complexity and potential failure points of the top-spec Elite models, which can have more advanced electronics that are prone to failure."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen infotainment",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Automatic headlights"
+          ],
+          "name": "Design Nav",
+          "priceNew": 22000,
+          "priceUsed": 8000
+        },
+        {
+          "features": [
+            "8-inch touchscreen infotainment with sat-nav",
+            "Sport seats",
+            "Sport styling kit",
+            "Dual-zone climate control",
+            "Front and rear parking sensors"
+          ],
+          "name": "SRi Nav",
+          "priceNew": 25000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Matrix LED headlights",
+            "Keyless entry and start",
+            "Bose sound system (optional)"
+          ],
+          "name": "Elite Nav",
+          "priceNew": 28500,
+          "priceUsed": 11000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1425,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 21,
+            "value": 7500,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 6000,
+            "year": "2028"
+          },
+          {
+            "percentage": 20,
+            "value": 4800,
+            "year": "2029"
+          },
+          {
+            "percentage": 20,
+            "value": 3800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Insignia has already depreciated heavily, but its poor reliability and brand perception mean it will continue to lose value rapidly. There isn't really a 'sweet spot' for depreciation with this model, as its value will continue to plummet due to the high risk of expensive repairs. You'll likely face significant losses even after buying it at a low price.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 9250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Vauxhall Insignia 1.6 CDTi SRi Nav Hatchback Diesel",
+          "url": "https://www.motors.co.uk/search/vauxhall/insignia/2019/sri-nav"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 9800,
+          "source": "AutoTrader",
+          "title": "2019 Vauxhall Insignia 2.0 CDTi SRi Nav Grand Sport Diesel",
+          "url": "https://www.autotrader.co.uk/car-details/2019/vauxhall/insignia/sri-nav"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 8700,
+          "source": "Independent Dealer",
+          "title": "2019 Vauxhall Insignia 1.6 CDTi Design Nav Hatchback Diesel",
+          "url": "https://www.autotrader.co.uk/car-details/2019/vauxhall/insignia/design-nav"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

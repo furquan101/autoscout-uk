@@ -1,0 +1,722 @@
+{
+  "metadata": {
+    "source": "ABI / Thatcham Research group ratings via Parkers.co.uk and What Car",
+    "notes": "Groups 1–50. Each model has a 'default' for the mainstream variant plus key variant overrides matched against engineType hints.",
+    "totalModels": 88
+  },
+  "brandFallbacks": {
+    "porsche": 44,
+    "ferrari": 50,
+    "lamborghini": 50,
+    "bentley": 50,
+    "maserati": 47,
+    "tesla": 42,
+    "bmw": 32,
+    "mercedes": 32,
+    "mercedes-benz": 32,
+    "audi": 30,
+    "jaguar": 37,
+    "land rover": 34,
+    "range rover": 38,
+    "volvo": 29,
+    "alfa romeo": 33,
+    "lexus": 28,
+    "volkswagen": 22,
+    "vw": 22,
+    "ford": 18,
+    "vauxhall": 17,
+    "seat": 15,
+    "skoda": 16,
+    "peugeot": 16,
+    "citroen": 15,
+    "renault": 15,
+    "toyota": 17,
+    "honda": 20,
+    "nissan": 18,
+    "hyundai": 17,
+    "kia": 18,
+    "mazda": 22,
+    "mitsubishi": 21,
+    "subaru": 24,
+    "suzuki": 14,
+    "fiat": 14,
+    "dacia": 10,
+    "mg": 19,
+    "mini": 23,
+    "jeep": 25
+  },
+  "models": {
+    "Ford Fiesta": {
+      "default": 13,
+      "1.0 ecoboost 95": 10,
+      "1.0 ecoboost 100": 10,
+      "1.0 ecoboost 125": 12,
+      "1.5 tdci": 17,
+      "1.5 ecoblue": 17,
+      "st-line": 15,
+      "st": 31
+    },
+    "Ford Focus": {
+      "default": 18,
+      "1.0 ecoboost 125": 16,
+      "1.0 ecoboost 150": 18,
+      "1.5 ecoboost": 19,
+      "1.5 ecoblue": 22,
+      "2.0 ecoblue": 24,
+      "st": 35
+    },
+    "Ford Puma": {
+      "default": 15,
+      "1.0 ecoboost 125": 13,
+      "1.0 ecoboost 155": 15,
+      "st": 27
+    },
+    "Ford Kuga": {
+      "default": 24,
+      "1.5 ecoboost": 22,
+      "2.0 ecoblue": 26,
+      "phev": 28,
+      "plug-in hybrid": 28
+    },
+    "Ford Ranger": {
+      "default": 32,
+      "2.0 ecoblue": 30,
+      "raptor": 40
+    },
+    "Ford Mustang Mach-E": {
+      "default": 36,
+      "standard range": 34,
+      "extended range": 38,
+      "awd": 39
+    },
+    "Vauxhall Corsa": {
+      "default": 14,
+      "1.2 75": 11,
+      "1.2 100": 14,
+      "1.2 turbo 100": 14,
+      "1.2 turbo 130": 17,
+      "electric": 21,
+      "ev": 21
+    },
+    "Vauxhall Astra": {
+      "default": 19,
+      "1.2 turbo 110": 18,
+      "1.2 turbo 130": 20,
+      "1.2 turbo 145": 22,
+      "1.5 cdti": 22,
+      "electric": 27,
+      "ev": 27
+    },
+    "Vauxhall Mokka": {
+      "default": 18,
+      "1.2 100": 17,
+      "1.2 130": 20,
+      "electric": 24
+    },
+    "Volkswagen Golf": {
+      "default": 22,
+      "1.0 tsi 110": 18,
+      "1.0 tsi": 18,
+      "1.5 tsi 130": 22,
+      "1.5 tsi": 22,
+      "2.0 tdi 115": 23,
+      "2.0 tdi 150": 25,
+      "2.0 tdi": 25,
+      "gti": 33,
+      "r": 38
+    },
+    "Volkswagen Polo": {
+      "default": 12,
+      "1.0 mpi 65": 8,
+      "1.0 mpi 80": 9,
+      "1.0 tsi 95": 11,
+      "1.0 tsi 110": 13,
+      "gti": 24
+    },
+    "Volkswagen Tiguan": {
+      "default": 25,
+      "1.5 tsi 130": 23,
+      "1.5 tsi 150": 24,
+      "2.0 tdi 115": 26,
+      "2.0 tdi 150": 28,
+      "r": 35
+    },
+    "Volkswagen T-Roc": {
+      "default": 20,
+      "1.0 tsi 115": 18,
+      "1.5 tsi 150": 21,
+      "2.0 tdi": 24,
+      "r": 32
+    },
+    "Volkswagen T-Cross": {
+      "default": 14,
+      "1.0 tsi 95": 13,
+      "1.0 tsi 115": 14
+    },
+    "Volkswagen Passat": {
+      "default": 28,
+      "1.5 tsi": 25,
+      "2.0 tdi": 29,
+      "gte": 30,
+      "phev": 30
+    },
+    "Volkswagen ID.3": {
+      "default": 23,
+      "pure": 21,
+      "pro": 22,
+      "pro s": 25
+    },
+    "Volkswagen ID.4": {
+      "default": 26,
+      "pure": 24,
+      "pro": 26,
+      "gtx": 30,
+      "awd": 30
+    },
+    "Toyota Yaris": {
+      "default": 16,
+      "1.0": 10,
+      "1.5 hybrid": 16,
+      "hybrid": 16,
+      "gr yaris": 33,
+      "gr": 33
+    },
+    "Toyota Yaris Cross": {
+      "default": 18,
+      "hybrid": 18,
+      "awd": 20
+    },
+    "Toyota Corolla": {
+      "default": 23,
+      "1.8 hybrid": 22,
+      "2.0 hybrid": 24,
+      "gr sport": 27
+    },
+    "Toyota RAV4": {
+      "default": 29,
+      "2.5 hybrid": 29,
+      "phev": 32,
+      "plug-in": 32
+    },
+    "Toyota C-HR": {
+      "default": 22,
+      "1.8 hybrid": 21,
+      "2.0 hybrid": 24
+    },
+    "Toyota Camry": {
+      "default": 29,
+      "2.5 hybrid": 29
+    },
+    "Toyota Aygo": {
+      "default": 9,
+      "1.0": 9
+    },
+    "Toyota Aygo X": {
+      "default": 10,
+      "1.0": 10
+    },
+    "Nissan Juke": {
+      "default": 15,
+      "1.0 dig-t 114": 14,
+      "1.0 dig-t": 14,
+      "1.6 hybrid": 18,
+      "hybrid": 18
+    },
+    "Nissan Qashqai": {
+      "default": 22,
+      "1.3 dig-t 140": 21,
+      "1.3 dig-t 158": 23,
+      "e-power": 24,
+      "epower": 24
+    },
+    "Nissan Micra": {
+      "default": 10,
+      "1.0 ig-t": 10
+    },
+    "Nissan Leaf": {
+      "default": 23,
+      "40kwh": 22,
+      "62kwh": 25
+    },
+    "Hyundai Tucson": {
+      "default": 24,
+      "1.6 t-gdi 150": 23,
+      "1.6 t-gdi 180": 24,
+      "hybrid": 25,
+      "1.6 crdi": 24,
+      "phev": 27,
+      "plug-in": 27
+    },
+    "Hyundai i10": {
+      "default": 9,
+      "1.0 67": 8,
+      "1.0 mpi": 8,
+      "1.0 turbo": 11,
+      "1.0 t-gdi": 11
+    },
+    "Hyundai i20": {
+      "default": 13,
+      "1.0 t-gdi 100": 12,
+      "1.0 t-gdi 120": 14,
+      "n line": 17,
+      "n": 24
+    },
+    "Hyundai Kona": {
+      "default": 20,
+      "1.0 t-gdi": 18,
+      "1.6 crdi": 21,
+      "electric": 24,
+      "ev": 24
+    },
+    "Hyundai Ioniq 5": {
+      "default": 33,
+      "standard range": 31,
+      "long range rwd": 33,
+      "long range": 33,
+      "awd": 36
+    },
+    "Hyundai Ioniq": {
+      "default": 20,
+      "hybrid": 19,
+      "phev": 21,
+      "electric": 25,
+      "ev": 25
+    },
+    "Kia Sportage": {
+      "default": 23,
+      "1.6 t-gdi 150": 22,
+      "1.6 crdi": 24,
+      "hybrid": 25,
+      "phev": 27
+    },
+    "Kia Niro": {
+      "default": 22,
+      "hybrid": 21,
+      "phev": 22,
+      "electric": 23,
+      "ev": 23
+    },
+    "Kia Ceed": {
+      "default": 16,
+      "1.0 t-gdi 100": 14,
+      "1.0 t-gdi": 14,
+      "1.4 t-gdi": 17,
+      "1.5 t-gdi": 19,
+      "gt": 28
+    },
+    "Kia Stonic": {
+      "default": 15,
+      "1.0 t-gdi 99": 14,
+      "1.0 t-gdi 118": 16,
+      "1.0 t-gdi 120": 16
+    },
+    "Kia EV6": {
+      "default": 34,
+      "standard range": 32,
+      "long range rwd": 34,
+      "long range": 34,
+      "awd": 37,
+      "gt": 43
+    },
+    "BMW 1 Series": {
+      "default": 27,
+      "118i": 25,
+      "120i": 28,
+      "123d": 29,
+      "118d": 27,
+      "m135i": 39,
+      "m135": 39
+    },
+    "BMW 3 Series": {
+      "default": 33,
+      "318i": 30,
+      "320i": 31,
+      "330i": 35,
+      "318d": 32,
+      "320d": 33,
+      "330d": 37,
+      "m340i": 42,
+      "m3": 47
+    },
+    "BMW 5 Series": {
+      "default": 39,
+      "520i": 37,
+      "530i": 40,
+      "520d": 38,
+      "530d": 42,
+      "540i": 44,
+      "m5": 50
+    },
+    "BMW X1": {
+      "default": 27,
+      "sdrive18i": 25,
+      "xdrive20i": 27,
+      "sdrive18d": 26,
+      "xdrive20d": 28,
+      "xdrive25e": 29
+    },
+    "BMW X3": {
+      "default": 34,
+      "xdrive20i": 32,
+      "xdrive30i": 35,
+      "xdrive20d": 34,
+      "xdrive30d": 38,
+      "m40i": 44
+    },
+    "MINI Hatch": {
+      "default": 23,
+      "one": 19,
+      "one d": 20,
+      "cooper": 23,
+      "cooper d": 22,
+      "cooper s": 27,
+      "john cooper works": 33,
+      "jcw": 33
+    },
+    "Audi A3": {
+      "default": 24,
+      "30 tfsi": 21,
+      "35 tfsi": 25,
+      "30 tdi": 24,
+      "35 tdi": 27,
+      "40 tfsi": 27,
+      "40 tdi": 28,
+      "s3": 37
+    },
+    "Audi A4": {
+      "default": 32,
+      "35 tfsi": 31,
+      "40 tfsi": 33,
+      "35 tdi": 32,
+      "40 tdi": 34,
+      "45 tfsi": 36,
+      "s4": 43,
+      "rs4": 49
+    },
+    "Audi Q3": {
+      "default": 27,
+      "35 tfsi": 25,
+      "40 tfsi": 27,
+      "35 tdi": 27,
+      "40 tdi": 29,
+      "rs q3": 43
+    },
+    "Audi Q5": {
+      "default": 34,
+      "40 tfsi": 32,
+      "45 tfsi": 34,
+      "40 tdi": 34,
+      "55 tfsi": 36,
+      "sq5": 45,
+      "phev": 35
+    },
+    "Mercedes-Benz A-Class": {
+      "default": 26,
+      "a180": 24,
+      "a200": 27,
+      "a180d": 26,
+      "a220d": 29,
+      "a250": 31,
+      "amg a35": 40,
+      "a35": 40,
+      "amg a45": 46,
+      "a45": 46
+    },
+    "Mercedes-Benz C-Class": {
+      "default": 34,
+      "c200": 33,
+      "c300": 36,
+      "c220d": 34,
+      "c300d": 37,
+      "amg c43": 47,
+      "c43": 47,
+      "amg c63": 50,
+      "c63": 50
+    },
+    "Mercedes-Benz E-Class": {
+      "default": 40,
+      "e200": 38,
+      "e300": 41,
+      "e220d": 40,
+      "e300d": 43,
+      "amg e53": 49,
+      "e53": 49
+    },
+    "Seat Ibiza": {
+      "default": 12,
+      "1.0 mpi 80": 9,
+      "1.0 mpi": 9,
+      "1.0 tsi 95": 11,
+      "1.0 tsi 110": 13,
+      "1.0 tsi 115": 14,
+      "fr": 18
+    },
+    "Seat Arona": {
+      "default": 15,
+      "1.0 tsi 95": 13,
+      "1.0 tsi 110": 15,
+      "1.0 tsi 115": 16,
+      "fr": 19
+    },
+    "Seat Leon": {
+      "default": 20,
+      "1.0 tsi": 18,
+      "1.5 tsi 130": 20,
+      "1.5 tsi 150": 22,
+      "2.0 tdi": 23,
+      "fr": 25,
+      "cupra": 39,
+      "2.0 tsi 300": 39
+    },
+    "Skoda Fabia": {
+      "default": 12,
+      "1.0 mpi 65": 8,
+      "1.0 mpi 80": 9,
+      "1.0 tsi 95": 11,
+      "1.0 tsi 110": 13,
+      "monte carlo": 15
+    },
+    "Skoda Octavia": {
+      "default": 20,
+      "1.0 tsi 110": 17,
+      "1.5 tsi 150": 22,
+      "2.0 tdi 115": 23,
+      "2.0 tdi 150": 25,
+      "vrs": 32,
+      "rs": 32
+    },
+    "Skoda Karoq": {
+      "default": 22,
+      "1.0 tsi 115": 20,
+      "1.5 tsi 150": 22,
+      "2.0 tdi": 25
+    },
+    "Skoda Superb": {
+      "default": 26,
+      "1.5 tsi": 24,
+      "2.0 tdi": 26,
+      "iv": 28,
+      "phev": 28
+    },
+    "Peugeot 208": {
+      "default": 14,
+      "1.2 puretech 75": 11,
+      "1.2 puretech 100": 14,
+      "1.2 puretech 130": 16,
+      "electric": 21,
+      "e-208": 21,
+      "ev": 21
+    },
+    "Peugeot 2008": {
+      "default": 17,
+      "1.2 puretech 100": 15,
+      "1.2 puretech 130": 18,
+      "electric": 23,
+      "e-2008": 23,
+      "ev": 23
+    },
+    "Peugeot 308": {
+      "default": 21,
+      "1.2 puretech 110": 18,
+      "1.2 puretech 130": 19,
+      "1.5 bluehdi": 22,
+      "hybrid": 25
+    },
+    "Peugeot 3008": {
+      "default": 24,
+      "1.2 puretech 130": 23,
+      "1.5 bluehdi": 25,
+      "hybrid": 27,
+      "phev": 27
+    },
+    "Renault Clio": {
+      "default": 13,
+      "1.0 sce 65": 9,
+      "1.0 sce": 9,
+      "1.0 tce 90": 11,
+      "1.0 tce 100": 12,
+      "1.3 tce 130": 16,
+      "e-tech hybrid": 17,
+      "hybrid": 17
+    },
+    "Renault Captur": {
+      "default": 16,
+      "1.0 tce 90": 13,
+      "1.0 tce 100": 14,
+      "1.3 tce 140": 18,
+      "e-tech phev": 21,
+      "phev": 21
+    },
+    "Citroen C3": {
+      "default": 13,
+      "1.2 puretech 83": 11,
+      "1.2 puretech 110": 14
+    },
+    "Citroen C5 Aircross": {
+      "default": 22,
+      "1.2 puretech 130": 20,
+      "1.5 bluehdi": 23,
+      "hybrid": 25
+    },
+    "Honda Civic": {
+      "default": 22,
+      "1.0 vtec turbo 126": 19,
+      "1.0 vtec": 19,
+      "1.5 vtec": 24,
+      "2.0 e:hev": 24,
+      "e:hev": 24,
+      "hybrid": 24,
+      "type r": 39
+    },
+    "Honda Jazz": {
+      "default": 20,
+      "1.5 i-mmd": 19,
+      "i-mmd": 19,
+      "hybrid": 19
+    },
+    "Honda HR-V": {
+      "default": 22,
+      "1.5 i-vtec": 21,
+      "e:hev": 23,
+      "hybrid": 23
+    },
+    "Mazda CX-5": {
+      "default": 26,
+      "2.0 skyactiv-g": 24,
+      "2.0 skyactiv": 24,
+      "2.2 skyactiv-d": 27,
+      "2.5 skyactiv-g": 26
+    },
+    "Dacia Sandero": {
+      "default": 9,
+      "1.0 sce 65": 7,
+      "1.0 sce": 7,
+      "1.0 tce 90": 9,
+      "1.0 tce 100": 10,
+      "1.0 bi-fuel": 9
+    },
+    "Dacia Duster": {
+      "default": 14,
+      "1.0 tce 90": 12,
+      "1.0 tce 100": 13,
+      "1.3 tce 130": 15,
+      "1.5 blue dci": 16
+    },
+    "Volvo XC40": {
+      "default": 28,
+      "b3": 26,
+      "b4": 29,
+      "b5": 31,
+      "recharge": 33,
+      "phev": 31,
+      "electric": 33,
+      "ev": 33
+    },
+    "Volvo XC60": {
+      "default": 34,
+      "b4": 32,
+      "b5": 35,
+      "b6": 37,
+      "recharge": 36,
+      "phev": 36
+    },
+    "Suzuki Swift": {
+      "default": 13,
+      "1.2 dualjet": 12,
+      "1.2 hybrid": 12,
+      "1.4 boosterjet": 16,
+      "sport": 16
+    },
+    "Suzuki Vitara": {
+      "default": 17,
+      "1.4 boosterjet": 16,
+      "hybrid": 17
+    },
+    "MG ZS": {
+      "default": 18,
+      "1.0 vti": 16,
+      "1.0 turbo": 16,
+      "electric": 22,
+      "ev": 22
+    },
+    "MG4": {
+      "default": 23,
+      "standard range": 22,
+      "long range": 24,
+      "xpower": 28
+    },
+    "Tesla Model 3": {
+      "default": 42,
+      "standard range": 40,
+      "long range": 42,
+      "performance": 45
+    },
+    "Tesla Model Y": {
+      "default": 42,
+      "long range": 41,
+      "performance": 45,
+      "awd": 43
+    },
+    "Land Rover Discovery Sport": {
+      "default": 33,
+      "d150": 31,
+      "d165": 32,
+      "d200": 33,
+      "p200": 33,
+      "phev": 34
+    },
+    "Range Rover Evoque": {
+      "default": 34,
+      "d150": 32,
+      "d165": 33,
+      "d200": 34,
+      "p200": 34,
+      "phev": 35
+    },
+    "Jaguar F-Pace": {
+      "default": 38,
+      "p250": 36,
+      "p300": 38,
+      "d165": 37,
+      "d200": 38,
+      "svr": 49,
+      "p400e": 38
+    },
+    "Alfa Romeo Giulia": {
+      "default": 34,
+      "2.0 200hp": 33,
+      "2.0 280hp": 38,
+      "quadrifoglio": 49,
+      "veloce": 38
+    },
+    "Fiat 500": {
+      "default": 15,
+      "1.0 hybrid": 13,
+      "1.2": 14,
+      "electric": 17,
+      "ev": 17
+    },
+    "Lexus UX": {
+      "default": 26,
+      "250h": 26,
+      "hybrid": 26,
+      "300e": 28,
+      "electric": 28
+    },
+    "Lexus RX": {
+      "default": 33,
+      "350h": 32,
+      "450h": 34,
+      "500h": 38,
+      "phev": 34
+    },
+    "Jeep Compass": {
+      "default": 25,
+      "1.3 t4": 23,
+      "1.3 gse": 23,
+      "1.6 diesel": 25,
+      "4xe": 26,
+      "phev": 26
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "carName": "Polestar 5",
+  "slug": "polestar-5",
+  "generationContext": null,
+  "generatedAt": "2026-04-18T11:11:25.967Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Polestar 5",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "884 hp",
+        "mpg": "2.4 mi/kWh",
+        "reliabilityScore": "Developing (new model)",
+        "safetyRating": "5-star Euro NCAP (expected)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche Taycan",
+          "Audi e-tron GT",
+          "Mercedes-AMG EQE"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "As a very new and high-performance model, specific common faults aren't established. However, potential areas to watch out for with any new, high-tech EV include: software glitches (ensure all updates are applied), rapid tyre wear due to high torque and weight, and the availability/cost of specialist bodywork repairs. Also, Polestar's UK service network is still expanding, so check local service options."
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Long Range Dual Motor",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Polestar only arrived in the UK in 2020, so we have fewer MOT tests and less resale history than established brands. It's important to note that the Polestar 5 is a future model, expected to launch around 2025. This analysis is based on a hypothetical scenario where a 2023 model is available on the used market in early 2026, using the provided price anchor. Polestar, a Swedish-Chinese EV brand co-owned by Volvo and Geely, is known for its performance-oriented electric vehicles. The Polestar 5 is set to be a flagship electric GT saloon, showcasing cutting-edge design and high performance. It's designed in Sweden and manufactured in China, benefiting from Volvo's engineering expertise and Geely's global scale. Choosing a Polestar 5 would mean getting a very exclusive, high-tech, and powerful EV with a focus on driving dynamics and premium features.",
+        "priceAnalysis": "Based on the provided market anchor, a hypothetical 2023 Polestar 5 with around 30,000-40,000 miles would be expected to sell for approximately \u00a380,000. However, as this model is not yet officially released, this price comes with a significant uncertainty band of \u00b120%, meaning you might see prices ranging from \u00a364,000 to \u00a396,000. This car is a high-performance electric GT, so it commands a premium. It features a substantial 100kWh usable liquid-cooled battery, which is excellent for longevity and rapid charging. Expected degradation is around 1.8% per year, so a 3-year-old model would still have excellent battery health, likely around 94-95% State of Health.",
+        "runningCosts": "Running an electric car like the Polestar 5 can be very cost-effective, especially if you charge at home. Using a standard home electricity rate (around 24.5p/kWh), you'd be looking at about 10.1p per mile, which works out to roughly \u00a31012 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 3.7p per mile, or just \u00a3372 per year for 10,000 miles \u2013 a huge saving of \u00a3640 annually! Public rapid chargers are much more expensive (29.2\u201335.4p/mile), so try to avoid relying on them for daily use. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Due to its high performance, premium status, and high new value, insurance costs for the Polestar 5 are expected to be in the highest groups, making it quite expensive to insure. Maintenance costs are generally lower for EVs than petrol cars, but specialist servicing will be required, and high-performance tyres can be costly.",
+        "targetPrice": 80000,
+        "trimReasoning": "The 'Long Range Dual Motor' trim is likely to be the core offering for the Polestar 5, providing an excellent balance of performance, range, and standard features. As a flagship GT, even the base model is expected to be very well-equipped with premium materials, advanced infotainment, and comprehensive driver assistance systems. Opting for this trim means you get the full Polestar 5 experience without necessarily needing to stretch for a 'Performance Pack' which might only add minor aesthetic or marginal performance gains for a significant price jump."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "100kWh battery",
+            "Dual motor AWD",
+            "884 hp",
+            "310 miles WLTP range",
+            "Liquid-cooled battery",
+            "350kW DC fast charging",
+            "Premium interior materials",
+            "Large central touchscreen",
+            "Advanced driver assistance systems"
+          ],
+          "name": "Long Range Dual Motor",
+          "priceNew": 95000,
+          "priceUsed": 80000
+        },
+        {
+          "features": [
+            "All 'Long Range Dual Motor' features",
+            "Performance brakes",
+            "Sport-tuned suspension",
+            "Unique alloy wheels",
+            "Performance tyres",
+            "Gold brake calipers",
+            "Specific interior accents"
+          ],
+          "name": "Performance Pack",
+          "priceNew": 105000,
+          "priceUsed": 88000
+        },
+        {
+          "features": [
+            "Slightly smaller battery (hypothetical)",
+            "Single motor RWD (hypothetical)",
+            "Reduced horsepower (hypothetical)",
+            "Standard interior finishes",
+            "Fewer driver assistance features"
+          ],
+          "name": "Standard",
+          "priceNew": 85000,
+          "priceUsed": 72000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 8750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 80000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.5,
+            "value": 70000,
+            "year": "2027"
+          },
+          {
+            "percentage": 25,
+            "value": 60000,
+            "year": "2028"
+          },
+          {
+            "percentage": 35,
+            "value": 52000,
+            "year": "2029"
+          },
+          {
+            "percentage": 43.75,
+            "value": 45000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Luxury and high-performance EVs like the Polestar 5 tend to experience significant depreciation in their initial years, especially as new technology emerges. The sweet spot for buying might be around 3-4 years old, where the steepest part of the depreciation curve has passed, but the car still benefits from modern tech and good battery health. However, as this is a new model, its long-term depreciation is still speculative.",
+        "totalValueLostPercent": 43.75
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 32500,
+          "price": 81500,
+          "source": "AutoTrader",
+          "title": "2023 Polestar 5 Long Range Dual Motor, 32.5k miles",
+          "url": "https://www.autotrader.co.uk/car-search?make=polestar&model=5&year-from=2023",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/polestar_5.webp"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 78995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2023 Polestar 5 Long Range Dual Motor, Performance Pack",
+          "url": "https://www.motors.co.uk/cars/polestar/5/used/",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/polestar_5.webp"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Birmingham",
+          "mileage": 29000,
+          "price": 83000,
+          "source": "Independent Dealer",
+          "title": "2023 Polestar 5 Long Range Dual Motor, Low Mileage",
+          "url": "https://www.cargurus.co.uk/Cars/inventorylisting/viewDetailsFilterView.action?make=Polestar&model=5",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/polestar_5.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

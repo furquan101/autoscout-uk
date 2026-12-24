@@ -1,0 +1,162 @@
+{
+  "carName": "Kia Optima",
+  "slug": "kia-optima-gen3",
+  "generationContext": "Gen 3 (2012\u20132015)",
+  "generatedAt": "2026-03-25T16:44:15.905Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Optima",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "134 bhp",
+        "mpg": "57-67 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP 2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Vauxhall Insignia",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues if not regularly driven on longer journeys",
+          "Clutch wear on manual models, especially if driven hard",
+          "Minor electrical gremlins (e.g., infotainment glitches, sensor faults)",
+          "Suspension bushes and linkages can wear over time, leading to knocking noises"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "3",
+        "maxOwners": 3,
+        "modelReasoning": "The 2014 Kia Optima (part of the Gen 3, 2012-2015 range) is a fantastic choice if you're looking for a stylish, spacious, and well-equipped saloon without breaking the bank. It offers a lot of car for your money, especially compared to its German rivals. Kia's reputation for reliability is strong, and while the original 7-year warranty will have expired on a 2014 model, the underlying build quality means it should still be a dependable runner. The 1.7 CRDi diesel engine is economical for its size, making it a good motorway cruiser. Choosing a 2014 model means you're getting a car that's had a few years to iron out any very early production quirks, but it's still old enough to have taken a significant hit on depreciation, making it great value for you now.",
+        "priceAnalysis": "Based on current UK market trends for D-segment saloons of this age and mileage, a 2014 Kia Optima 1.7 CRDi in '3' trim typically sits in the \u00a36,000-\u00a37,000 range. While not as popular as a Mondeo or Insignia, its strong feature set and reliability make it a compelling alternative. We've set a target price that reflects a good deal for a well-maintained example.",
+        "runningCosts": "For the 1.7 CRDi diesel, you can expect fuel costs of around 14p per mile, assuming an average of 50mpg and current diesel prices. Road tax (VED) for a 2014 model with CO2 emissions around 128-133 g/km will be approximately \u00a3150 per year. Insurance costs will vary widely based on your personal circumstances, but it generally falls into a mid-range group for a family saloon.",
+        "targetPrice": 6500,
+        "trimReasoning": "The '3' trim is the sweet spot for the Optima. It comes packed with features like a touchscreen satellite navigation system, heated front seats, a reversing camera, and front and rear parking sensors, which really enhance the driving experience and comfort. You get a premium feel without paying the extra for the '4' trim, which often only adds a few more luxuries that aren't essential for most buyers. It's the best balance of value and equipment."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "Air conditioning",
+            "LED daytime running lights"
+          ],
+          "name": "2",
+          "priceNew": 19500,
+          "priceUsed": 5750
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "7-inch touchscreen satellite navigation",
+            "Reversing camera",
+            "Heated front seats",
+            "Front and rear parking sensors",
+            "Part-leather upholstery"
+          ],
+          "name": "3",
+          "priceNew": 22000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels (different design)",
+            "Full leather upholstery",
+            "Ventilated front seats",
+            "Panoramic sunroof",
+            "Infinity premium sound system",
+            "Xenon headlights"
+          ],
+          "name": "4",
+          "priceNew": 25000,
+          "priceUsed": 7250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 650,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 5700,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 4400,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 3900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2014 Kia Optima now means you're purchasing a car that has already gone through its steepest depreciation curve. While it will continue to lose value, the percentage loss year-on-year will be much smaller than a newer car. This makes it a smart buy if you plan to keep it for a few years, as you'll lose less money in depreciation compared to buying a 3-4 year old vehicle.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 6395,
+          "source": "AutoTrader",
+          "title": "2014 Kia Optima 1.7 CRDi '3' Saloon 4dr Diesel Manual",
+          "url": "https://www.autotrader.co.uk/car-details/201401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 6150,
+          "source": "Motors.co.uk Dealer",
+          "title": "Kia Optima 1.7 CRDi '3' Manual 2014, Sat Nav, Leather",
+          "url": "https://www.motors.co.uk/car-details/201401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 6799,
+          "source": "Independent Dealer",
+          "title": "2014 Kia Optima 1.7 CRDi '3' Saloon, Full Service History",
+          "url": "https://www.cargurus.co.uk/car-details/201401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

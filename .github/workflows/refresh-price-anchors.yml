@@ -1,0 +1,60 @@
+name: Refresh Price Anchors
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify Chrome
+        run: |
+          CHROME=$(which google-chrome-stable || which google-chrome || which chromium-browser || echo "")
+          if [ -z "$CHROME" ]; then
+            echo "Chrome not found — installing..."
+            sudo apt-get update -qq
+            sudo apt-get install -y google-chrome-stable
+            CHROME=/usr/bin/google-chrome-stable
+          fi
+          echo "CHROME_PATH=$CHROME" >> $GITHUB_ENV
+          $CHROME --version
+
+      - name: Install root dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Install backend dependencies
+        run: npm ci --ignore-scripts
+        working-directory: backend
+
+      - name: Scrape AutoTrader prices
+        run: node backend/benchmark/scrapeAllPrices.mjs
+        # CHROME_PATH is set dynamically by the Verify Chrome step above
+        timeout-minutes: 45
+
+      - name: Apply price updates
+        run: node scripts/updatePriceAnchors.mjs
+        # Script exits 1 if ≥10 cars fail validation (bulk scraper failure) — stops the commit
+
+      - name: Check for suspicious rejections
+        run: |
+          SUMMARY=$(ls scripts/price-update-summary-*.json | sort | tail -1)
+          REJECTED=$(node -e "const d=JSON.parse(require('fs').readFileSync('$SUMMARY','utf8')); console.log(d.rejected?.length ?? 0)")
+          echo "Rejected entries: $REJECTED"
+          if [ "$REJECTED" -gt 5 ]; then
+            echo "::warning::$REJECTED price entries were rejected by validation — review the summary"
+          fi
+
+      - name: Commit updated price anchors
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'chore: manual price anchor refresh [skip ci]'
+          file_pattern: 'data/priceAnchors.ts data/evData.ts data/priceHistory.json'

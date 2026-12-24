@@ -1,0 +1,177 @@
+{
+  "carName": "BMW M5",
+  "slug": "bmw-m5",
+  "generatedAt": "2026-03-24T21:10:07.806Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M5",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "600-625 hp",
+        "mpg": "20-25 mpg (combined)",
+        "reliabilityScore": "7/10 (Above average for a high-performance car)",
+        "safetyRating": "5-star Euro NCAP (based on BMW 5 Series G30/F90)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG E63 S",
+          "Audi RS6 Avant",
+          "Porsche Panamera Turbo"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Rapid tyre wear due to high power and weight",
+          "Brake wear (especially on ceramic options, which are expensive to replace)",
+          "Potential for minor electrical gremlins (infotainment, sensors)",
+          "High running costs (fuel, insurance, servicing)",
+          "Oil leaks can occur on older, higher mileage examples"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "M5 Competition",
+        "maxOwners": 3,
+        "modelReasoning": "The BMW M5 (F90 generation) is an absolute beast of a car, blending supercar performance with executive saloon practicality. It's a fantastic choice if you want blistering speed, luxurious comfort, and the ability to carry four adults and their luggage. The xDrive all-wheel-drive system means it's much more usable in all weather conditions than previous M5s, and the V8 engine is a masterpiece. Buying a used one from around 2019 means you've let someone else take the biggest hit on depreciation, making it a surprisingly good value for the performance on offer.",
+        "priceAnalysis": "Used M5s, especially the F90 generation, have taken a significant depreciation hit from new, making them much more accessible. Prices for a 2019 model have settled, offering a sweet spot where you get a relatively modern car with advanced tech and immense performance for a fraction of its original cost. While still a premium purchase, the value for money in terms of performance and luxury is outstanding compared to buying new.",
+        "runningCosts": "Running an M5 is not for the faint of heart, budget-wise. Fuel costs will be high; expect around 20-25 mpg on a good run, meaning petrol could cost you 40-50p per mile. Road tax (VED) for cars that cost over \u00a340,000 new is \u00a3520 per year for the first five years after the first registration, then it drops to \u00a3190 per year. Insurance will be very expensive, likely in the thousands per year, depending on your age, location, and driving history. Servicing and maintenance are also premium-priced, with specialist parts and labour. Tyres and brakes are performance-grade and wear quickly, costing a significant amount to replace.",
+        "targetPrice": 52000,
+        "trimReasoning": "The M5 Competition is definitely the one to go for if your budget allows. For a relatively small premium on the used market, you get an extra 25 horsepower (625hp total), a sportier suspension setup, a more aggressive exhaust note, and subtle styling tweaks. These enhancements make an already incredible car even more engaging to drive, without sacrificing much in terms of daily usability. It holds its value slightly better than the standard M5 too, and buyers looking for an M5 often want the ultimate version, making it easier to sell down the line. It's the best blend of performance and value in the F90 range on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "600hp Twin-Turbo V8",
+            "M xDrive AWD system",
+            "M Sport differential",
+            "Adaptive M suspension",
+            "20-inch alloy wheels",
+            "Full leather interior",
+            "Heated front seats",
+            "Harman Kardon surround sound system",
+            "BMW Professional Navigation"
+          ],
+          "name": "M5",
+          "priceNew": 90000,
+          "priceUsed": 47000
+        },
+        {
+          "features": [
+            "625hp Twin-Turbo V8",
+            "Stiffer engine mounts",
+            "Lowered suspension (7mm)",
+            "Revised chassis tuning",
+            "Sport exhaust system",
+            "Unique 20-inch M light alloy wheels",
+            "M Sport seats",
+            "Full leather interior",
+            "Heated front seats",
+            "Harman Kardon surround sound system",
+            "BMW Professional Navigation"
+          ],
+          "name": "M5 Competition",
+          "priceNew": 100000,
+          "priceUsed": 53000
+        },
+        {
+          "features": [
+            "625hp Twin-Turbo V8",
+            "M xDrive AWD system",
+            "M Sport differential",
+            "Adaptive M suspension",
+            "20-inch alloy wheels",
+            "Full leather interior",
+            "Heated front seats",
+            "Harman Kardon surround sound system",
+            "BMW Professional Navigation",
+            "M Carbon Ceramic Brakes (optional extra)",
+            "Comfort Access (keyless entry)",
+            "Driving Assistant Plus (adaptive cruise control, lane keep assist)"
+          ],
+          "name": "M5 Competition (with key options)",
+          "priceNew": 110000,
+          "priceUsed": 58000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4000,
+        "curve": [
+          {
+            "percentage": 53,
+            "value": 53000,
+            "year": "2026"
+          },
+          {
+            "percentage": 45,
+            "value": 45000,
+            "year": "2027"
+          },
+          {
+            "percentage": 39,
+            "value": 39000,
+            "year": "2028"
+          },
+          {
+            "percentage": 34,
+            "value": 34000,
+            "year": "2029"
+          },
+          {
+            "percentage": 30,
+            "value": 30000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The M5, like most high-performance luxury cars, suffers significant depreciation in its first few years. Buying a 2019 model in 2026 means the initial, steepest drop in value has already occurred. While it will continue to depreciate, the rate slows down considerably, offering a much better value proposition for the buyer. You get a relatively modern car with most of its tech and performance intact, having avoided the largest financial hit.",
+        "totalValueLostPercent": 47
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 51995,
+          "source": "AutoTrader",
+          "title": "2019 BMW M5 Competition 4.4 V8 BiTurbo Steptronic xDrive Euro 6 (s/s) 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 49950,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 BMW M5 4.4 V8 BiTurbo Steptronic xDrive Euro 6 (s/s) 4dr",
+          "url": "https://www.motors.co.uk/car-details/2019XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 54999,
+          "source": "Independent Dealer",
+          "title": "2020 BMW M5 Competition 4.4 V8 BiTurbo Steptronic xDrive Euro 6 (s/s) 4dr",
+          "url": "https://www.cargurus.co.uk/Cars/listing/XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

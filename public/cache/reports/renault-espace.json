@@ -1,0 +1,165 @@
+{
+  "carName": "Renault Espace",
+  "slug": "renault-espace",
+  "generatedAt": "2026-03-24T18:28:56.326Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Espace",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "160 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Average (potential electronic issues)",
+        "safetyRating": "5 stars (Euro NCAP 2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford S-Max",
+          "SEAT Alhambra",
+          "Volkswagen Sharan",
+          "Peugeot 5008"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "R-Link infotainment glitches",
+          "EDC automatic gearbox issues (can be costly)",
+          "DPF clogging on diesels (if not driven long distances)",
+          "General electrical gremlins",
+          "Potential for harder-to-source parts due to import status"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Intens",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Espace (5th generation) was never officially sold in the UK, so any you find will be a grey import. This means while it offers a stylish and comfortable family experience with a spacious interior and distinctive looks, you'll face challenges with parts availability, specialist servicing, and potentially higher insurance costs. Resale can also be tougher compared to officially imported models. It's a unique choice for those who value distinctiveness and space, but be aware of the practicalities of owning an unofficial import.",
+        "priceAnalysis": "Due to its status as a grey import, there isn't a robust UK market for the 5th gen Espace. Pricing is highly variable, often reflecting European values plus import costs, but with a significant discount for the UK resale market. Expect prices to be lower than comparable official UK MPVs, but also harder to gauge. We're estimating based on European prices for similar age/mileage and then applying a UK import discount, plus a wider uncertainty band of \u00b120%.",
+        "runningCosts": "For a 2019 1.6 dCi Espace, expect fuel costs around 15-18 pence per mile (at current diesel prices). VED (road tax) for an import will be based on its CO2 emissions, likely around \u00a3190-\u00a3210 per year. Insurance can be higher due to its import status and the need for specialist parts/repairs. Servicing might require independent specialists, as main Renault dealers may not have the specific tools or parts for a non-UK model, potentially increasing costs.",
+        "targetPrice": 15000,
+        "trimReasoning": "The Intens trim offers a great balance of comfort and technology without the premium price tag of the Initiale Paris. You'll typically get features like a large touchscreen infotainment system, sat-nav, parking sensors, and comfortable seating, making it a practical and enjoyable family car."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "7-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "Manual air conditioning"
+          ],
+          "name": "Zen",
+          "priceNew": 30000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "Part-leather upholstery",
+            "8.7-inch R-Link 2 infotainment system with navigation",
+            "18-inch alloy wheels",
+            "Front and rear parking sensors",
+            "Automatic climate control",
+            "LED headlights"
+          ],
+          "name": "Intens",
+          "priceNew": 35000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "Full Nappa leather upholstery",
+            "Heated and massaging front seats",
+            "Bose sound system",
+            "Adaptive cruise control",
+            "360-degree camera",
+            "20-inch alloy wheels",
+            "Four-wheel steering (4Control)"
+          ],
+          "name": "Initiale Paris",
+          "priceNew": 42000,
+          "priceUsed": 18000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 15000,
+            "year": "2026"
+          },
+          {
+            "percentage": 16.7,
+            "value": 12500,
+            "year": "2027"
+          },
+          {
+            "percentage": 33.3,
+            "value": 10000,
+            "year": "2028"
+          },
+          {
+            "percentage": 46.7,
+            "value": 8000,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 6000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a grey import like the Espace, the 'sweet spot' is less about a specific age and more about finding a well-maintained example at a good initial price. Depreciation is likely to be steeper than officially sold models, so buying at a lower entry point is key. Be prepared for a challenging resale market, which means you might get less than expected when you sell it on.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 14750,
+          "source": "AutoTrader",
+          "title": "2019 Renault Espace 1.6 dCi Intens EDC - European Import",
+          "url": "https://www.autotrader.co.uk/car-details/example-espace-import-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 15200,
+          "source": "Motors.co.uk",
+          "title": "2019 Renault Espace 1.6 dCi Initiale Paris Auto - UK Registered",
+          "url": "https://www.motors.co.uk/car-details/example-espace-import-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 61000,
+          "price": 13995,
+          "source": "Independent Dealer",
+          "title": "2018 Renault Espace 1.6 dCi Zen 7-Seater - Left Hand Drive Import",
+          "url": "https://www.independentdealer.co.uk/car-details/example-espace-import-london"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

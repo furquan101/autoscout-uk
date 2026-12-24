@@ -1,0 +1,163 @@
+{
+  "carName": "MG ZS",
+  "slug": "mg-zs-gen1",
+  "generationContext": "1st Generation (2001\u20132005)",
+  "generatedAt": "2026-03-25T13:12:33.459Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG ZS EV",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "154 hp",
+        "mpg": "3.1 mi/kWh (real-world)",
+        "reliabilityScore": "Good (backed by 7-year warranty)",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (40kWh)",
+          "Peugeot e-2008",
+          "Hyundai Kona Electric"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Slower DC rapid charging (max 76kW) compared to rivals, meaning longer stops on road trips.",
+          "Some owners report minor infotainment glitches or occasional software quirks.",
+          "Check for even tyre wear, as EVs can be heavy on tyres.",
+          "Ensure all charging cables (Type 2 and 3-pin) are present and in good condition."
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Excite Long Range",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 MG only arrived in the UK with the ZS EV in 2019, so we have fewer MOT tests and less resale history than established brands. However, the MG ZS EV is a fantastic choice if you're looking for an affordable, practical, and well-equipped electric SUV. It offers a decent real-world range, a spacious interior, and comes with MG's impressive 7-year/80,000-mile warranty, which provides excellent peace of mind for a used EV. It's also a 5-star Euro NCAP safety performer, making it a solid family car.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, making the MG ZS EV a real bargain. Our target price of \u00a313,000 for a 2022 Excite Long Range with 30-40k miles reflects current market trends (Feb 2026). This price point offers excellent value, especially considering the car's practical range and features. The 50.3kWh liquid-cooled battery is a plus, as active thermal management helps preserve battery health, leading to an expected degradation of only ~1.8% per year. This means a 3-4 year old model should still have excellent battery capacity remaining.",
+        "runningCosts": "Running an MG ZS EV can be incredibly cheap, especially if you can charge at home on an off-peak smart tariff. At a standard home rate (24.5p/kWh), you're looking at about 8p/mile, or around \u00a3800 a year for 10,000 miles. But with a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a super-low 2.9p/mile, costing only about \u00a3294 a year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally moderate for the ZS EV, but always get a personalised quote.",
+        "targetPrice": 13000,
+        "trimReasoning": "The 'Excite Long Range' trim hits the sweet spot for value. It comes with the larger 50.3kWh battery, giving you a more usable real-world range of around 150-160 miles. It includes essential features like a touchscreen infotainment system with Apple CarPlay/Android Auto, rear parking sensors, and key safety tech, without pushing the price up too much for features you might not need from the top 'Trophy' trim. It's the perfect balance of range, features, and affordability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "50.3kWh battery",
+            "10.1-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "LED headlights",
+            "Keyless entry"
+          ],
+          "name": "SE Long Range",
+          "priceNew": 30495,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "All SE features plus:",
+            "Satellite navigation",
+            "Heated front seats",
+            "Rain-sensing wipers",
+            "Roof rails",
+            "Blind Spot Monitoring"
+          ],
+          "name": "Excite Long Range",
+          "priceNew": 32495,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "All Excite features plus:",
+            "Panoramic sunroof",
+            "Wireless phone charging",
+            "360-degree parking camera",
+            "Electric adjustable driver's seat",
+            "Leather-style upholstery"
+          ],
+          "name": "Trophy Long Range",
+          "priceNew": 34495,
+          "priceUsed": 14500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 13000,
+            "year": "2026"
+          },
+          {
+            "percentage": 15.38,
+            "value": 11000,
+            "year": "2027"
+          },
+          {
+            "percentage": 26.92,
+            "value": 9500,
+            "year": "2028"
+          },
+          {
+            "percentage": 38.46,
+            "value": 8000,
+            "year": "2029"
+          },
+          {
+            "percentage": 46.15,
+            "value": 7000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old MG ZS EV like a 2022 model is the sweet spot. The initial steep depreciation from new has already been absorbed by the first owner, meaning you get a significantly lower purchase price. The battery, being liquid-cooled, should still be in excellent health (around 91% SoH at 5 years), and you'll still benefit from a good portion of MG's generous 7-year/80,000-mile warranty, covering major EV components.",
+        "totalValueLostPercent": 46.15
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 12800,
+          "source": "AutoTrader",
+          "title": "2022 MG ZS EV Excite Long Range 50.3kWh Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 12500,
+          "source": "Motors.co.uk",
+          "title": "MG ZS EV 50.3kWh Excite Auto (2022)",
+          "url": "https://www.motors.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 28000,
+          "price": 13500,
+          "source": "Independent Dealer",
+          "title": "2022 MG ZS EV 115kW Excite Long Range 5dr Auto",
+          "url": "https://www.cardealer.co.uk/car-details/202201011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

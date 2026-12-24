@@ -1,0 +1,159 @@
+{
+  "carName": "Ford Ranger",
+  "slug": "ford-ranger-pj",
+  "generationContext": "PJ (2006\u20132009)",
+  "generatedAt": "2026-03-25T14:00:32.724Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Ranger",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "143-156 hp",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "3 Stars (Euro NCAP 2008)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Navara (D40)",
+          "Mitsubishi L200 (Mk4)",
+          "Toyota Hilux (Mk6)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rust on chassis and bodywork (especially rear arches/bed)",
+          "Rear leaf spring issues",
+          "Clutch wear (especially on manual gearboxes with heavy use)",
+          "Injector issues on some higher mileage diesels",
+          "Minor electrical gremlins"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "XLT",
+        "maxOwners": 3,
+        "modelReasoning": "The Ford Ranger PJ generation (2006-2009) is a proper workhorse, known for its rugged build and reliability. It's a no-nonsense pickup that's great if you need something tough for towing, carrying loads, or just want that classic pickup feel without breaking the bank. While it's an older model, a well-maintained one from this era still has plenty of life left and offers fantastic value for money compared to newer, more expensive trucks.",
+        "priceAnalysis": "For a 2008 Ford Ranger, you're looking at a significantly lower price point than the newer models. The market for these older pickups is stable, driven by demand for affordable utility vehicles. Expect to pay around \u00a36,500-\u00a38,500 for a decent XLT or Limited model with average mileage. Prices will vary based on condition, service history, and specific trim, but aiming for the middle of this range should get you a solid example.",
+        "runningCosts": "Fuel costs around 23p per mile (based on 30 mpg and current diesel prices). Road tax (VED) will be approximately \u00a3340 per year for a 2008 diesel. Insurance can vary widely but expect to pay \u00a3400-\u00a3800 annually depending on your circumstances.",
+        "targetPrice": 7500,
+        "trimReasoning": "The XLT trim is often the sweet spot for the PJ Ranger. it adds some creature comforts like air conditioning, electric windows, and alloy wheels over the basic XL, making it much more liveable for daily use, without pushing the price up too much like the top-spec Wildtrak. You get the rugged capability without feeling too basic."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual windows",
+            "Basic radio",
+            "Steel wheels"
+          ],
+          "name": "XL",
+          "priceNew": 14000,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "Alloy wheels",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "XLT",
+          "priceNew": 16500,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Leather seats",
+            "Unique styling",
+            "Side steps",
+            "Upgraded audio",
+            "Climate control"
+          ],
+          "name": "Wildtrak",
+          "priceNew": 19000,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.7,
+            "value": 6800,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.7,
+            "value": 6200,
+            "year": "2028"
+          },
+          {
+            "percentage": 76,
+            "value": 5700,
+            "year": "2029"
+          },
+          {
+            "percentage": 69.3,
+            "value": 5200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2008 Ranger now means you're getting it after the steepest part of its depreciation curve. These older pickups tend to hold their value quite well from this point onwards, especially if they're in good condition, as they fill a niche for affordable, robust utility vehicles. You're unlikely to lose a huge amount of money in absolute terms over the next few years.",
+        "totalValueLostPercent": 30.7
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 7250,
+          "source": "AutoTrader",
+          "title": "2008 Ford Ranger 2.5 TDCi XLT Double Cab Pickup",
+          "url": "https://www.autotrader.co.uk/car-details/2008/ford/ranger/xlt"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 6800,
+          "source": "Motors.co.uk",
+          "title": "Ford Ranger 2.5 Limited 4x4 Diesel Manual",
+          "url": "https://www.motors.co.uk/car-details/2008/ford/ranger/limited"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 8900,
+          "source": "Independent Dealer",
+          "title": "2008 Ford Ranger Wildtrak Double Cab - Low Miles for Age",
+          "url": "https://www.autotrader.co.uk/car-details/2008/ford/ranger/wildtrak"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

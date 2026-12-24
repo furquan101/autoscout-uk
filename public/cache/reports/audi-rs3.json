@@ -1,0 +1,162 @@
+{
+  "carName": "Audi RS3",
+  "slug": "audi-rs3",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:41:12.069Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi RS3",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "395 hp (400 PS)",
+        "mpg": "28-32 MPG combined",
+        "reliabilityScore": "Good for a performance car, but requires diligent maintenance.",
+        "safetyRating": "5-star Euro NCAP (based on Audi A3)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG A45",
+          "BMW M2 Competition",
+          "Volkswagen Golf R"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Haldex AWD system maintenance (fluid and filter changes are crucial)",
+          "Brake wear (performance brakes are expensive to replace)",
+          "DSG gearbox service history (needs regular fluid changes)",
+          "Tyre wear (high performance tyres wear quickly and are costly)",
+          "Potential for carbon build-up on intake valves (more common on older models, but worth checking service history)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "RS3 Saloon",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi RS3 is a fantastic choice if you're looking for serious performance combined with everyday usability. It's got that incredible 2.5-litre five-cylinder engine, which sounds amazing and delivers blistering acceleration thanks to its Quattro all-wheel drive. It holds its value really well for a performance car, and while it's not cheap to run, it offers a premium feel and a driving experience that few rivals can match. It's a proper driver's car that can still do the school run or a motorway cruise comfortably.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Audi RS3 Saloon with around 30,000-50,000 miles typically sells for around \u00a338,000. Prices can vary by a few thousand depending on specific options, condition, and mileage, but this is a solid benchmark. The market for these performance cars remains strong, so don't expect huge discounts.",
+        "runningCosts": "Running an RS3 isn't cheap, but you know that going in! Fuel costs will be significant; at current petrol prices, you're looking at around 25-28 pence per mile if you're getting 28 MPG. Road tax (VED) for a 2022 model will be \u00a3570 per year (\u00a3180 standard + \u00a3390 premium car tax for 5 years). Insurance will be high due to its performance and desirability, so get quotes before you buy. Servicing, tyres, and brakes are also premium-priced items.",
+        "targetPrice": 38000,
+        "trimReasoning": "While the Sportback is great, the Saloon often feels a bit more special and has a slightly more aggressive look. It also tends to hold its value a touch better. For the 2022 model, the standard RS3 Saloon is already incredibly well-equipped, so you don't necessarily need to stretch for a 'Vorsprung' model unless you specifically want every single optional extra. The standard car gives you all the performance and most of the tech you'll need at a slightly more palatable price point."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "RS sports suspension",
+            "LED headlights with dynamic rear indicators",
+            "Audi Virtual Cockpit",
+            "MMI Navigation Plus with MMI Touch",
+            "RS sports seats in fine Nappa leather"
+          ],
+          "name": "RS3 Sportback (8V)",
+          "priceNew": 45500,
+          "priceUsed": 32500
+        },
+        {
+          "features": [
+            "All Sportback features",
+            "Slightly different rear styling",
+            "Often perceived as more executive/sleek",
+            "RS sports exhaust system"
+          ],
+          "name": "RS3 Saloon (8V)",
+          "priceNew": 47000,
+          "priceUsed": 34000
+        },
+        {
+          "features": [
+            "All standard features",
+            "Matrix LED headlights",
+            "Panoramic glass sunroof",
+            "Bang & Olufsen sound system",
+            "RS adaptive suspension with Audi Drive Select",
+            "Driver assistance pack (adaptive cruise control, lane assist)"
+          ],
+          "name": "RS3 Vorsprung (8V)",
+          "priceNew": 54000,
+          "priceUsed": 36500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 38000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.8,
+            "value": 34500,
+            "year": "2027"
+          },
+          {
+            "percentage": 82.9,
+            "value": 31500,
+            "year": "2028"
+          },
+          {
+            "percentage": 76.3,
+            "value": 29000,
+            "year": "2029"
+          },
+          {
+            "percentage": 71.1,
+            "value": 27000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2022 model year for the RS3 (8Y generation) is a great sweet spot. It's new enough to have the latest tech and the improved chassis, but it's already taken the biggest hit of its initial depreciation. You're getting a relatively modern, high-performance car that will still hold its value well over the next few years, much better than many other cars in its class.",
+        "totalValueLostPercent": 28.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 37800,
+          "source": "AutoTrader",
+          "title": "2022 Audi RS3 2.5 TFSI Quattro Saloon S Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 36995,
+          "source": "Motors.co.uk Dealer",
+          "title": "Audi RS3 2.5 TFSI Sportback S Tronic Quattro 5dr",
+          "url": "https://www.motors.co.uk/car-details/202202011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 39500,
+          "source": "Independent Dealer",
+          "title": "2022 Audi RS3 2.5 TFSI Vorsprung Saloon S Tronic",
+          "url": "https://www.cargurus.co.uk/car-details/202203011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

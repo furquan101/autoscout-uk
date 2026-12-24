@@ -1,0 +1,159 @@
+{
+  "carName": "Peugeot 207",
+  "slug": "peugeot-207",
+  "generatedAt": "2026-03-24T18:22:27.659Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 207",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-120 hp",
+        "mpg": "42-50 mpg",
+        "reliabilityScore": "Average to below average",
+        "safetyRating": "5-star Euro NCAP (2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Renault Clio"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Timing chain wear (VTi engines)",
+          "Water pump leaks",
+          "Suspension bush wear",
+          "Electrical gremlins (windows, central locking)",
+          "Power steering pump failure"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The Peugeot 207 is a stylish and comfortable supermini that offers a good driving experience for its class. It's now very affordable on the used market, making it a budget-friendly option for a first car or a second family run-around. While not the most reliable car ever made, well-maintained examples can still offer decent service, and parts are generally inexpensive.",
+        "priceAnalysis": "Prices for a 2010 Peugeot 207 are now very low, typically ranging from \u00a31,500 to \u00a33,000 depending on condition, mileage, and trim. This makes it an excellent value proposition if you're looking for cheap transport. Be prepared for some variation, but don't pay over the odds.",
+        "runningCosts": "For a 1.4L petrol model, expect fuel costs of around 12p per mile. Road tax (VED) for a 2010 model will be approximately \u00a3160-\u00a3190 per year. Insurance groups are generally low (9-15), making it affordable for new drivers. Budget for regular servicing and potential repairs, as it's an older car.",
+        "targetPrice": 2250,
+        "trimReasoning": "The Sport trim offers a great balance of features and value. You get nicer alloy wheels, front fog lights, and often sportier interior touches compared to the basic 'S' model, without a significant jump in price or complexity like the 'GT' trim. It feels a bit more special without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "CD player"
+          ],
+          "name": "S",
+          "priceNew": 11500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Front fog lights",
+            "Sport seats",
+            "Leather steering wheel",
+            "Electric heated door mirrors"
+          ],
+          "name": "Sport",
+          "priceNew": 12800,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Panoramic glass roof",
+            "Dual-zone climate control",
+            "Automatic headlights and wipers",
+            "Half-leather interior"
+          ],
+          "name": "GT",
+          "priceNew": 14500,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 75,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2250,
+            "year": "2026"
+          },
+          {
+            "percentage": 96.7,
+            "value": 2175,
+            "year": "2027"
+          },
+          {
+            "percentage": 93.3,
+            "value": 2100,
+            "year": "2028"
+          },
+          {
+            "percentage": 90,
+            "value": 2025,
+            "year": "2029"
+          },
+          {
+            "percentage": 86.7,
+            "value": 1950,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Peugeot 207 from this era has already gone through its major depreciation. Buying now means you're getting a car at the bottom of its value curve, so you'll lose very little money in depreciation over the next few years, making it a financially sound choice for short-term ownership.",
+        "totalValueLostPercent": 15
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 78500,
+          "price": 2395,
+          "source": "Independent Dealer",
+          "title": "2010 Peugeot 207 1.4 Sport 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 89000,
+          "price": 1850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Peugeot 207 1.4 S 3dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 65000,
+          "price": 2995,
+          "source": "AutoTrader",
+          "title": "2010 Peugeot 207 1.6 GT 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Fiat Tipo",
+  "slug": "fiat-tipo-gen2",
+  "generationContext": "Gen 2 (2016\u2013present)",
+  "generatedAt": "2026-03-25T13:54:41.957Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Fiat Tipo",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100 hp (1.0 FireFly Turbo)",
+        "mpg": "48-52 mpg combined",
+        "reliabilityScore": "Average",
+        "safetyRating": "4/5 stars (Euro NCAP 2016 with Safety Pack)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Vauxhall Astra",
+          "Skoda Octavia"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment system glitches (Uconnect)",
+          "Minor electrical gremlins (sensors, warning lights)",
+          "Interior trim rattles or quality concerns",
+          "Premature clutch wear on some manual models"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Life",
+        "maxOwners": 2,
+        "modelReasoning": "The Fiat Tipo (Gen 2, 2016-present) is a really sensible choice if you're after a practical, no-frills family car that won't break the bank. It offers a surprising amount of space for its size, especially in the boot, making it great for families or anyone needing to haul a fair bit of gear. While it might not have the flashiest interior or the most dynamic driving experience, it's comfortable enough for daily use and generally reliable for the price point. The 2021 models, especially with the 1.0 FireFly Turbo engine, benefit from a facelift that brought improved tech and a more efficient engine, making it a sweet spot for value.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Fiat Tipo Life Hatchback 1.0 with around 30-50k miles typically sells for about \u00a39,198. This makes it a very affordable option compared to rivals like the Focus or Astra, offering a lot of car for your money. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this figure gives you a solid benchmark.",
+        "runningCosts": "Running a 2021 Fiat Tipo 1.0 FireFly Petrol is pretty economical. Fuel costs will be around 6 pence per mile, assuming an average of 48-52 mpg and petrol at \u00a31.45/litre. Road tax (VED) for a 2021 model is typically \u00a3180 per year. Insurance groups are generally low, often in groups 10-15, meaning premiums should be quite reasonable for most drivers.",
+        "targetPrice": 9198,
+        "trimReasoning": "The 'Life' trim is often the best value for the Tipo. It strikes a great balance between essential features and affordability. You usually get things like a touchscreen infotainment system with Apple CarPlay/Android Auto, alloy wheels, rear parking sensors, and climate control, which significantly improve the daily driving experience without pushing the price up too much. Higher trims like 'Cross' add more rugged styling and a few extra comforts, but the 'Life' gives you the most bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "Manual air conditioning",
+            "DAB radio with Bluetooth",
+            "Electric front windows"
+          ],
+          "name": "Street",
+          "priceNew": 17000,
+          "priceUsed": 7250
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "7-inch Uconnect touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Climate control",
+            "Cruise control"
+          ],
+          "name": "Life",
+          "priceNew": 19000,
+          "priceUsed": 8250
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Roof rails (hatchback/estate)",
+            "LED headlights",
+            "Keyless entry and start",
+            "Reversing camera"
+          ],
+          "name": "Cross",
+          "priceNew": 21000,
+          "priceUsed": 9250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 9198,
+            "year": "2026"
+          },
+          {
+            "percentage": 13,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 24,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 33,
+            "value": 6200,
+            "year": "2029"
+          },
+          {
+            "percentage": 40,
+            "value": 5500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Fiat Tipo like the 2021 model means you've let the first owner take the biggest hit on depreciation. Fiat models tend to lose value quite quickly in their early years, but once they hit this age and price point, the depreciation curve flattens out significantly. This means you're getting a car that's still relatively modern and reliable, but at a much more affordable price, and it won't lose a huge chunk of its value in the next few years.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 8995,
+          "source": "AutoTrader",
+          "title": "2021 Fiat Tipo 1.0 Life Hatchback Petrol 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 9250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Fiat Tipo 1.0 Life (Comfort Pack) Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 8700,
+          "source": "Independent Dealer",
+          "title": "2021 Fiat Tipo 1.0 Life 5dr Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

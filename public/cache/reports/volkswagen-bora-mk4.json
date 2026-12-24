@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Bora",
+  "slug": "volkswagen-bora-mk4",
+  "generationContext": "Mk4 (1999\u20132005)",
+  "generatedAt": "2026-03-25T18:33:54.805Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Bora",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "100-180 hp (depending on engine)",
+        "mpg": "30-45 mpg (combined)",
+        "reliabilityScore": "Good for its age, but maintenance is key",
+        "safetyRating": "4/5 stars (Euro NCAP 1998, Golf Mk4 platform)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk1/Mk2)",
+          "Vauxhall Astra (Mk4/Mk5)",
+          "Skoda Octavia (Mk1)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Electric window regulators failing",
+          "Mass Air Flow (MAF) sensor issues",
+          "Ignition coil pack failures (especially on 1.8T)",
+          "Suspension bushes wearing out",
+          "Minor rust around wheel arches or sills",
+          "Dashboard display pixel loss"
+        ],
+        "idealMileage": "90,000\u2013120,000 miles",
+        "idealTrim": "1.9 TDI SE",
+        "maxOwners": 5,
+        "modelReasoning": "The Volkswagen Bora, essentially a Golf Mk4 with a boot, is a fantastic choice if you're looking for a solid, no-nonsense car from the early 2000s. It's known for its robust build quality, comfortable ride, and surprisingly spacious interior for its class. Parts are readily available and relatively inexpensive, and many independent garages are familiar with working on them. It's a reliable workhorse that, if well-maintained, can easily handle high mileage and still offer a dependable drive. Plus, it has that classic VW understated quality feel.",
+        "priceAnalysis": "For a 2004 Bora, you should be looking to pay around \u00a32,000-\u00a33,000 for a well-maintained example with a good service history. Prices can dip lower for higher mileage or less desirable engines, but avoid anything too cheap without a thorough inspection. The market for these older cars is quite stable now, as they've largely bottomed out in depreciation.",
+        "runningCosts": "Running costs for a Bora are generally quite reasonable. For a 1.9 TDI diesel, you can expect around 45-50 mpg, meaning fuel costs are roughly 14-16 pence per mile at current diesel prices (\u00a31.50/litre). For a 1.6 petrol, expect 35-40 mpg, so around 18-21 pence per mile at current petrol prices (\u00a31.45/litre). Road tax (VED) for a 2004 model will vary by engine and emissions, typically falling into the \u00a3180-\u00a3250 per year bracket. Insurance is usually quite affordable as it's not considered a high-risk vehicle. Servicing is straightforward and parts are widely available, keeping maintenance costs down.",
+        "targetPrice": 2500,
+        "trimReasoning": "The 1.9 TDI SE trim is often the sweet spot for the Bora. The 1.9 TDI engine is legendary for its reliability and excellent fuel economy, making it a great choice for both daily commuting and longer journeys. The 'SE' trim typically adds a few nice-to-have features over the basic 'S' model, such as alloy wheels, air conditioning, and electric windows all round, without pushing the price up too much. It strikes a great balance between practicality, economy, and comfort."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Electric front windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "1.6 S",
+          "priceNew": 14500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Electric windows (front and rear)",
+            "Front fog lights",
+            "Height-adjustable driver's seat"
+          ],
+          "name": "1.9 TDI SE",
+          "priceNew": 16800,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Sports seats",
+            "Larger alloy wheels",
+            "Climate control",
+            "Traction control"
+          ],
+          "name": "1.8T Sport",
+          "priceNew": 18500,
+          "priceUsed": 3200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 96,
+            "value": 2400,
+            "year": "2027"
+          },
+          {
+            "percentage": 92,
+            "value": 2300,
+            "year": "2028"
+          },
+          {
+            "percentage": 88,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 84,
+            "value": 2100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Bora is already at the very bottom of its depreciation curve. You're buying it for a fraction of its original cost, so you won't lose much money on it in the coming years. Its value will largely be determined by its condition, service history, and mileage rather than typical depreciation percentages. A well-maintained example might even hold its value or slightly appreciate if it becomes a desirable classic.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 2395,
+          "source": "AutoTrader",
+          "title": "2004 Volkswagen Bora 1.9 TDI SE 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2024..."
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 2750,
+          "source": "Motors.co.uk",
+          "title": "2003 Volkswagen Bora 1.6 S 4dr Petrol",
+          "url": "https://www.motors.co.uk/car-details/2023..."
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 130000,
+          "price": 1999,
+          "source": "Independent Dealer",
+          "title": "2005 Volkswagen Bora 1.9 TDI Sport 4dr",
+          "url": "https://www.usedcars.co.uk/car-details/2024..."
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

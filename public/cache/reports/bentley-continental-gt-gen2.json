@@ -1,0 +1,161 @@
+{
+  "carName": "Bentley Continental GT",
+  "slug": "bentley-continental-gt-gen2",
+  "generationContext": "2nd Generation (2011\u20132018)",
+  "generatedAt": "2026-03-25T16:26:18.521Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Bentley Continental GT",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "500-626 hp",
+        "mpg": "17-25 mpg",
+        "reliabilityScore": "Good for its class, but requires diligent maintenance",
+        "safetyRating": "Not officially rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Aston Martin DB9",
+          "Mercedes-Benz S-Class Coupe",
+          "Porsche 911 Turbo"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Air suspension compressor and struts can fail (expensive to fix)",
+          "Electrical gremlins (infotainment, sensors)",
+          "Brake wear (discs and pads are large and costly)",
+          "Vacuum leaks in the engine (especially W12 models)",
+          "Potential for neglected maintenance if previous owners cut corners"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "GT V8 S",
+        "maxOwners": 3,
+        "modelReasoning": "The 2nd generation Bentley Continental GT, particularly models from 2014-2016, offers incredible luxury and performance for a fraction of its original price. It's a true grand tourer, perfect for long journeys in ultimate comfort and style. The 2015 model benefits from mid-cycle refinements, making it a solid choice without the very early build quirks. While running costs are high, the initial depreciation hit has already been absorbed by previous owners, offering fantastic value in the used market.",
+        "priceAnalysis": "Bentleys depreciate significantly from new, making them a 'bargain' in the used market if you can handle the running costs. A 2015 model will have lost well over half its original value, meaning you're getting a lot of car for your money. Prices are relatively stable now for well-maintained examples, but condition and service history are paramount.",
+        "runningCosts": "Be prepared for significant running costs. Fuel economy is low (17-25 mpg), meaning high fuel bills. VED (road tax) for a 2015 model will be in the highest band, around \u00a3695 per year. Insurance will be very expensive, likely \u00a31,500-\u00a33,000+ annually depending on your profile. Servicing must be done by a specialist and can easily run into \u00a31,000-\u00a32,000+ per year, with major services or unexpected repairs costing much more. Tyres are also large and expensive.",
+        "targetPrice": 52000,
+        "trimReasoning": "The GT V8 S is arguably the sweet spot in the 2nd gen range. Its 4.0-litre twin-turbo V8 engine offers a fantastic soundtrack and plenty of power (521 hp), while being slightly more fuel-efficient and lighter than the W12. The 'S' trim adds a sportier suspension setup and styling cues, giving it a more dynamic edge without sacrificing comfort. It's a great balance of performance, sound, and relative usability."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "4.0L Twin-Turbo V8 Engine",
+            "All-Wheel Drive",
+            "Leather Interior",
+            "Satellite Navigation",
+            "Heated Front Seats"
+          ],
+          "name": "GT V8",
+          "priceNew": 135000,
+          "priceUsed": 48000
+        },
+        {
+          "features": [
+            "4.0L Twin-Turbo V8 S Engine (521hp)",
+            "Sport-tuned Suspension",
+            "Unique 'S' Styling Elements",
+            "All-Wheel Drive",
+            "Premium Audio System"
+          ],
+          "name": "GT V8 S",
+          "priceNew": 145000,
+          "priceUsed": 52000
+        },
+        {
+          "features": [
+            "6.0L Twin-Turbo W12 Engine",
+            "All-Wheel Drive",
+            "Adaptive Cruise Control",
+            "Massage Seats",
+            "Power Bootlid"
+          ],
+          "name": "GT W12",
+          "priceNew": 140000,
+          "priceUsed": 50000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 52000,
+            "year": "2026"
+          },
+          {
+            "percentage": 7.7,
+            "value": 48000,
+            "year": "2027"
+          },
+          {
+            "percentage": 15.4,
+            "value": 44000,
+            "year": "2028"
+          },
+          {
+            "percentage": 23.1,
+            "value": 40000,
+            "year": "2029"
+          },
+          {
+            "percentage": 28.8,
+            "value": 37000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The initial, steepest depreciation has already occurred for 2nd generation Continental GTs. Buying a 2015 model now means you're acquiring a car that has largely stabilised in value, offering a much slower rate of depreciation over the next few years compared to a newer model. This makes it a 'sweet spot' for those looking to enjoy Bentley luxury without the massive new-car value drop.",
+        "totalValueLostPercent": 28.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 51500,
+          "source": "AutoTrader",
+          "title": "2015 Bentley Continental GT 4.0 V8 S Auto 4WD Euro 6 (s/s) 2dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 53995,
+          "source": "Motors.co.uk",
+          "title": "2015 Bentley Continental GT 4.0 V8 S Coupe 2dr Petrol Auto 4WD Euro 6 (s/s)",
+          "url": "https://www.motors.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 47000,
+          "price": 49950,
+          "source": "Independent Dealer",
+          "title": "Bentley Continental GT 4.0 V8 S Auto 4WD Euro 6 (s/s) 2dr 2015",
+          "url": "https://www.independentdealer.co.uk/car-details/202401011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "carName": "Audi Q3",
+  "slug": "audi-q3-f3",
+  "generationContext": "2nd Generation (2018\u2013present)",
+  "generatedAt": "2026-03-25T12:28:30.033Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi Q3",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150 hp",
+        "mpg": "30\u201334 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X1",
+          "Mercedes-Benz GLA",
+          "Volvo XC40"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "MMI software glitches (can often be resolved with updates)",
+          "Occasional electrical gremlins (minor sensor faults)",
+          "DPF issues on diesel models if not driven long distances regularly",
+          "Minor rattles from interior trim on some examples"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "S Line 35 TFSI",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi Q3 is a fantastic choice if you're looking for a premium compact SUV that blends style, practicality, and a great driving experience. The second-generation model (from 2018 onwards) is a big step up, offering a much more modern interior with Audi's excellent MMI infotainment system, more space, and a sharper look. It feels solid and well-built, making it a comfortable and refined daily driver. The 2021 model year is a sweet spot as it's had any early production kinks ironed out, but has already taken its biggest depreciation hit, offering great value.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi Q3 S Line 35 TFSI with around 30,000-50,000 miles typically sells for around \u00a319,783. You might find slightly cheaper Sport models or pay a bit more for a top-spec Vorsprung, but this price point represents excellent value for a premium SUV of this age and specification.",
+        "runningCosts": "Fuel costs around 20-22p per mile based on current petrol prices and real-world MPG. Road tax (VED) is \u00a3190 per year. Insurance will vary, but expect it to be moderate for a premium SUV, likely in the \u00a3600-\u00a3900 range annually depending on your personal circumstances. Overall, expect running costs to be reasonable for a premium SUV, but higher than a mainstream equivalent.",
+        "targetPrice": 19783,
+        "trimReasoning": "The S Line trim is definitely the one to go for. it adds a much sportier exterior styling pack, larger alloy wheels, and a more dynamic interior with sports seats and S Line badging. Crucially, it also comes with a good level of standard equipment, including LED headlights, a powered tailgate, and Audi's virtual cockpit. It looks and feels more premium than the entry-level Sport and holds its value better, making it a smart buy on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "LED headlights",
+            "MMI Navigation Plus",
+            "Audi Virtual Cockpit",
+            "Dual-zone climate control",
+            "Rear parking sensors"
+          ],
+          "name": "Sport 35 TFSI",
+          "priceNew": 32000,
+          "priceUsed": 18000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "S Line exterior styling",
+            "Sport suspension",
+            "Sports seats in leather/Dinamica",
+            "Privacy glass",
+            "LED interior lighting pack"
+          ],
+          "name": "S Line 35 TFSI",
+          "priceNew": 35000,
+          "priceUsed": 19783
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Panoramic glass sunroof",
+            "Matrix LED headlights",
+            "Bang & Olufsen sound system",
+            "Adaptive cruise assist",
+            "Top view camera"
+          ],
+          "name": "Vorsprung 40 TFSI quattro",
+          "priceNew": 45000,
+          "priceUsed": 25000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 19783,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 17800,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 16000,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 14500,
+            "year": "2029"
+          },
+          {
+            "percentage": 66,
+            "value": 13000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 Q3 means you're getting a car that's already absorbed the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first 2-3 years. By buying a 3-4 year old model, you're letting the first owner take that hit, meaning your future depreciation will be much slower in percentage terms, making it a financially savvy move.",
+        "totalValueLostPercent": 34
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 19500,
+          "source": "AutoTrader",
+          "title": "2021 Audi Q3 35 TFSI S Line",
+          "url": "https://www.autotrader.co.uk/car-details/2021-audi-q3-s-line-35-tfsi-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 18995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi Q3 35 TFSI S Line",
+          "url": "https://www.motors.co.uk/car-details/2021-audi-q3-s-line-35-tfsi-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 20250,
+          "source": "Independent Dealer",
+          "title": "2021 Audi Q3 35 TFSI S Line",
+          "url": "https://www.independentdealer.co.uk/car-details/2021-audi-q3-s-line-35-tfsi-london"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

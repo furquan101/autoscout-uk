@@ -1,0 +1,162 @@
+{
+  "carName": "Jeep Grand Cherokee",
+  "slug": "jeep-grand-cherokee-wk",
+  "generationContext": "WK (2005\u20132010)",
+  "generatedAt": "2026-03-25T16:41:37.215Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Jeep Grand Cherokee",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "218 hp",
+        "mpg": "26-28 MPG",
+        "reliabilityScore": "Average",
+        "safetyRating": "4/5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Land Rover Discovery 3",
+          "BMW X5 (E70)",
+          "Mercedes-Benz ML-Class (W164)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Air suspension failures (if fitted)",
+          "Transmission issues (especially on higher mileage examples)",
+          "Electrical gremlins",
+          "Rust on chassis and bodywork",
+          "EGR valve problems on diesel engines"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "Limited",
+        "maxOwners": 4,
+        "modelReasoning": "The Jeep Grand Cherokee WK generation (2005-2010) is a proper old-school 4x4, offering serious off-road capability and a comfortable, commanding driving position. While it's an older vehicle, the 3.0 CRD diesel engine, co-developed with Mercedes-Benz, is generally robust if well-maintained. It's a great choice if you need a strong towing vehicle or something capable of handling rough terrain, and you're not afraid of higher running costs associated with a large, older SUV. You're buying into its character and utility rather than cutting-edge tech.",
+        "priceAnalysis": "For a 2008 model, prices are well past their main depreciation curve, making them very affordable. You'll find a decent 3.0 CRD Limited for around \u00a34,500-\u00a35,500. Condition and service history are far more important than small mileage differences at this age. Be wary of anything significantly cheaper without a clear reason, as it might hide costly issues.",
+        "runningCosts": "Running a WK Grand Cherokee, especially the 3.0 CRD diesel, isn't cheap. Fuel costs will be around 25p per mile, based on current diesel prices and its 26-28 MPG. Road tax (VED) for a 2008 3.0L diesel is in the highest band, currently \u00a3695 per year. Insurance will likely be in the \u00a3600-\u00a31000 range annually, depending on your personal circumstances. Budget at least \u00a3500-\u00a31000 per year for maintenance and potential repairs, as parts can be expensive and specialist knowledge might be required.",
+        "targetPrice": 5000,
+        "trimReasoning": "The Limited trim hits the sweet spot for the WK Grand Cherokee. It gives you a good level of comfort and features like leather seats, heated front seats, and dual-zone climate control, without necessarily having the more complex and potentially costly air suspension that was often standard on the top-spec Overland models. It's a great balance of luxury and practicality for the money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "Basic audio system",
+            "17-inch alloy wheels"
+          ],
+          "name": "Laredo",
+          "priceNew": 28000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Dual-zone automatic climate control",
+            "Parking sensors",
+            "Upgraded audio system",
+            "17-inch or 18-inch alloy wheels"
+          ],
+          "name": "Limited",
+          "priceNew": 33000,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "Premium leather upholstery",
+            "Satellite navigation",
+            "Sunroof",
+            "Chrome exterior accents",
+            "Optional/standard air suspension",
+            "18-inch or 19-inch alloy wheels"
+          ],
+          "name": "Overland",
+          "priceNew": 38000,
+          "priceUsed": 6500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 4500,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 4000,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 3500,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 3000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The WK Grand Cherokee is already at the very bottom of its depreciation curve. You're buying a car where the bulk of its value has already been lost. Any further depreciation will be minimal in absolute terms, making it a relatively stable purchase if you plan to keep it for a few years. You're essentially paying for its utility and character, not its resale potential.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 95000,
+          "price": 5200,
+          "source": "Independent Dealer",
+          "title": "2008 Jeep Grand Cherokee 3.0 CRD Limited Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 6000,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 Jeep Grand Cherokee 3.0 CRD Overland Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 120000,
+          "price": 3800,
+          "source": "Private Seller",
+          "title": "2007 Jeep Grand Cherokee 3.0 CRD Laredo Auto",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

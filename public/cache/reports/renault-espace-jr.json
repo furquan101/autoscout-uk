@@ -1,0 +1,168 @@
+{
+  "carName": "Renault Espace",
+  "slug": "renault-espace-jr",
+  "generationContext": "Mk5 (2015\u20132023)",
+  "generatedAt": "2026-03-25T17:45:12.471Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Espace",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "130-160 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Average (3/5)",
+        "safetyRating": "5 stars (Euro NCAP 2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford S-Max",
+          "SEAT Alhambra",
+          "Volkswagen Sharan"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Electrical glitches (infotainment system)",
+          "Automatic gearbox (EDC) issues",
+          "Minor interior trim rattles",
+          "DPF issues on diesels if not driven regularly on longer journeys"
+        ],
+        "idealMileage": "50,000\n\u201370,000 miles",
+        "idealTrim": "Intens",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Espace Mk5 is a fantastic choice if you're looking for a stylish, comfortable, and spacious family car that stands out from the crowd. It moved away from the traditional boxy MPV look to a more crossover-SUV style, offering a great blend of practicality and modern design. It's known for its comfortable ride, innovative interior, and decent fuel economy, especially with the diesel engines. It's a solid alternative to the usual SUVs and MPVs, offering a unique blend of French flair and family utility.",
+        "priceAnalysis": "For a 2018 Espace Intens with around 50,000-70,000 miles, you should aim to pay in the region of \u00a312,500-\u00a314,500. Prices have stabilised after initial depreciation, making it a good time to buy. Be wary of significantly cheaper models, as they might have hidden issues or unusually high mileage for the year.",
+        "runningCosts": "Fuel: Expect around 14p per mile for diesel, based on current UK prices and typical Espace MPG.VED (Road Tax): For a 2018 diesel model, expect to pay around \u00a3180 per year.Insurance: Average insurance group, so expect around \u00a3600-\u00a3900 per year depending on your driver profile, postcode, and no-claims bonus.Overall: Expect annual running costs (fuel, tax, insurance, and basic maintenance) to be in the region of \u00a32,000-\u00a32,500.",
+        "targetPrice": 13500,
+        "trimReasoning": "The Intens trim hits the sweet spot. It comes with a lot of great features as standard, like the R-Link 2 infotainment system with a large portrait-oriented touchscreen and satellite navigation, front and rear parking sensors, a reversing camera, and stylish alloy wheels. It offers excellent value for money and most of the tech you'd want, without pushing the price up too much like the top-spec Initiale Paris."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "R-Link 2 infotainment with 7-inch touchscreen",
+            "DAB radio",
+            "Bluetooth",
+            "Dual-zone climate control",
+            "Automatic headlights and wipers",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "Zen",
+          "priceNew": 28000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "R-Link 2 with 8.7-inch portrait touchscreen and sat-nav",
+            "Reversing camera",
+            "Front and rear parking sensors",
+            "Electric folding door mirrors",
+            "Ambient lighting",
+            "Multi-Sense driving modes"
+          ],
+          "name": "Intens",
+          "priceNew": 31000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Nappa leather upholstery",
+            "Heated and massaging front seats",
+            "Bose sound system",
+            "Adaptive cruise control",
+            "Four-wheel steering (4Control)",
+            "Panoramic sunroof",
+            "Full LED headlights"
+          ],
+          "name": "Initiale Paris",
+          "priceNew": 36000,
+          "priceUsed": 16000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1200,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 13500,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.1,
+            "value": 12000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 10800,
+            "year": "2028"
+          },
+          {
+            "percentage": 9.2,
+            "value": 9800,
+            "year": "2029"
+          },
+          {
+            "percentage": 9.2,
+            "value": 8900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2018 model means you're past the steepest part of the depreciation curve. The initial big drops in value have already happened, so while it will continue to lose value, it won't be as dramatic as a newer car. This makes it a smart buy for long-term ownership, as your annual loss will be much lower.",
+        "totalValueLostPercent": 56
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 60000,
+          "price": 13495,
+          "source": "AutoTrader",
+          "title": "2018 Renault Espace 1.6 dCi Intens EDC",
+          "url": "https://www.autotrader.co.uk/car-details/1234567890"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 13990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2018 Renault Espace 1.6 dCi Intens",
+          "url": "https://www.motors.co.uk/car-details/0987654321"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 65000,
+          "price": 15999,
+          "source": "Independent Dealer",
+          "title": "2018 Renault Espace 1.6 dCi Initiale Paris",
+          "url": "https://www.carwow.co.uk/car-details/1122334455"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

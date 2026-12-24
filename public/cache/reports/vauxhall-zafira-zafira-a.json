@@ -1,0 +1,160 @@
+{
+  "carName": "Vauxhall Zafira",
+  "slug": "vauxhall-zafira-zafira-a",
+  "generationContext": "Zafira A (1999\u20132005)",
+  "generatedAt": "2026-03-25T18:31:06.175Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Zafira",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "125 hp (1.8 16v)",
+        "mpg": "35-38 mpg (combined)",
+        "reliabilityScore": "Average for its age, some common issues",
+        "safetyRating": "3 stars (Euro NCAP 2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus C-Max (2003-2010)",
+          "Renault Scenic (2003-2009)",
+          "Citroen Xsara Picasso (1999-2010)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "EGR valve failures (especially on 2.0 DTi diesel models)",
+          "Ignition coil pack failures (petrol models)",
+          "Rust on sills, wheel arches, and tailgate",
+          "Suspension bushes and anti-roll bar links wearing out",
+          "Central locking system malfunctions",
+          "Instrument cluster display fading or failing",
+          "Power steering pump issues (some models)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Design",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Zafira A (1999-2005) is a fantastic budget option if you need a practical 7-seater without breaking the bank. It's incredibly versatile, with those clever Flex7 seats that fold flat into the floor, making it great for families or anyone needing extra space for cargo. While it's an older car, well-maintained examples can still offer reliable transport for very little money. The Zafira A received a facelift in 2003, which brought minor styling updates and some refinements, making the later 2004-2005 models the sweet spot for a used purchase as they often have had initial kinks ironed out.",
+        "priceAnalysis": "Prices for Zafira A models are very low now, reflecting their age. You're looking at a car that has already taken its major depreciation hit, meaning you can pick one up for a bargain. Condition and service history are far more important than mileage at this price point, as even a low-mileage example can have issues if neglected. Expect to pay a few hundred to just over a thousand pounds for a decent runner.",
+        "runningCosts": "Running costs for a Zafira A are generally low for parts and servicing due to its age and widespread availability. Fuel for a 1.8L petrol at current prices (~\u00a31.45/litre) and 35mpg works out to roughly 18-20p per mile. Road tax (VED) for a 2004 1.8L petrol model would be around \u00a3290-\u00a3340 per year, depending on its specific CO2 emissions. Insurance groups are typically low (around 10-15), making it relatively cheap to insure for experienced drivers.",
+        "targetPrice": 1000,
+        "trimReasoning": "The 'Design' trim offers a good balance of features like air conditioning, alloy wheels, electric front and rear windows, and sometimes even climate control, without pushing the price up too much. It feels a bit more comfortable and less basic than the entry-level 'Expression' or 'Club' models, providing better value for money in the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual windows",
+            "Basic radio/cassette player"
+          ],
+          "name": "Expression",
+          "priceNew": 14000,
+          "priceUsed": 700
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "Club",
+          "priceNew": 15500,
+          "priceUsed": 900
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Climate control",
+            "Electric front and rear windows",
+            "Front fog lights",
+            "Body-coloured door handles/mirrors"
+          ],
+          "name": "Design",
+          "priceNew": 17000,
+          "priceUsed": 1200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 900,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 800,
+            "year": "2028"
+          },
+          {
+            "percentage": 30,
+            "value": 700,
+            "year": "2029"
+          },
+          {
+            "percentage": 40,
+            "value": 600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying at the absolute bottom of the depreciation curve. The car has already lost almost all its value from new, so any further depreciation will be minimal, likely just a few hundred pounds over several years. This makes it a very cheap car to own in terms of value retention, as you're unlikely to lose much more money on its value.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 950,
+          "source": "AutoTrader",
+          "title": "2004 Vauxhall Zafira 1.8 Design 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/example-zafira-2004-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 1100,
+          "source": "Motors.co.uk Dealer",
+          "title": "2005 Vauxhall Zafira 1.6 Club 5dr Petrol",
+          "url": "https://www.motors.co.uk/car-details/example-zafira-2005-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 132000,
+          "price": 750,
+          "source": "Independent Dealer",
+          "title": "2003 Vauxhall Zafira 2.0 DTi Elegance 5dr Diesel",
+          "url": "https://www.cargurus.co.uk/car-details/example-zafira-2003-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Megane",
+  "slug": "renault-megane-x84",
+  "generationContext": "Megane II (2002\u20132008)",
+  "generatedAt": "2026-03-25T15:15:37.951Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Megane",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "110 hp (1.6L)",
+        "mpg": "38-42 mpg (1.6L)",
+        "reliabilityScore": "Average (known for electrical quirks)",
+        "safetyRating": "5-star Euro NCAP (2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk2)",
+          "Vauxhall Astra (H)",
+          "Peugeot 307"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Keycard reader failures (can be costly)",
+          "Electric window regulators failing",
+          "Dashboard display issues (pixel loss)",
+          "Coil pack failures (petrol engines)",
+          "Suspension bushes wearing out",
+          "Turbo issues on some diesel models"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Megane II (2002-2008) was quite a distinctive car for its time, known for its comfortable ride and decent practicality. While it had a reputation for some electrical gremlins, later models, especially post-2005 facelift, saw improvements. We're looking at a 2007 model as a sweet spot because it benefits from these later refinements, making it a more reliable choice than earlier cars in this generation. It's a very affordable way to get a car with a good safety rating for its age.",
+        "priceAnalysis": "For a 2007 Renault Megane II, prices are very low, typically ranging from \u00a31,500 to \u00a32,500 for a well-maintained example with reasonable mileage. This is a car that has largely finished its major depreciation, so you're buying at the bottom of the curve. The provided price anchor of \u00a310,999 is for a much newer 2021 Megane, which is a completely different generation and not relevant to this older model.",
+        "runningCosts": "For a 1.6L petrol engine, you can expect fuel costs of around 16p per mile, based on current petrol prices and its average MPG. This would be about \u00a31,600 a year if you drive 10,000 miles. Road tax (VED) for a 2007 1.6L petrol Megane would typically be around \u00a3200-\u00a3250 per year. Insurance will vary depending on your personal circumstances but generally falls into lower groups, making it quite affordable.",
+        "targetPrice": 2200,
+        "trimReasoning": "The Dynamique trim offers a great balance of features without being overly complex or expensive. You'll usually get alloy wheels, air conditioning, electric windows all round, and a sportier interior feel compared to the basic Expression. It makes the car feel a bit more special without adding much to the purchase price or running costs, and they're quite common on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD radio",
+            "Remote central locking"
+          ],
+          "name": "Expression",
+          "priceNew": 13500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Alloy wheels",
+            "Electric rear windows",
+            "Front fog lights",
+            "Sport seats"
+          ],
+          "name": "Dynamique",
+          "priceNew": 15000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Automatic headlights and wipers",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "Privilege",
+          "priceNew": 16800,
+          "priceUsed": 2500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 95,
+            "value": 2090,
+            "year": "2027"
+          },
+          {
+            "percentage": 90,
+            "value": 1980,
+            "year": "2028"
+          },
+          {
+            "percentage": 85,
+            "value": 1870,
+            "year": "2029"
+          },
+          {
+            "percentage": 80,
+            "value": 1760,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the depreciation curve is very flat. You're buying it at a point where it's already lost the vast majority of its value. While it will continue to lose a small amount each year, the absolute monetary loss is minimal. The biggest risk isn't depreciation, but rather unexpected repair costs, which can quickly outweigh the car's value.",
+        "totalValueLostPercent": 20
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1995,
+          "source": "AutoTrader",
+          "title": "2007 Renault Megane 1.6 VVT Dynamique 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1650,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Renault Megane 1.6 VVT Expression 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 2399,
+          "source": "Independent Dealer",
+          "title": "2007 Renault Megane 2.0 VVT Privilege 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

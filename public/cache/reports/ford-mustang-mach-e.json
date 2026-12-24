@@ -1,0 +1,161 @@
+{
+  "carName": "Ford Mustang Mach-E",
+  "slug": "ford-mustang-mach-e",
+  "generatedAt": "2026-03-24T21:53:29.448Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Mustang Mach-E",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "269-487 hp (depending on trim)",
+        "mpg": "N/A (Electric)",
+        "reliabilityScore": "Good for an EV, some early software quirks reported but often fixed via updates.",
+        "safetyRating": "5-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Tesla Model Y",
+          "Hyundai IONIQ 5",
+          "Kia EV6"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "12V battery drain (can prevent car from starting, especially if left unused or after updates)",
+          "Software glitches (early models had infotainment and charging schedule bugs, mostly fixed via OTA updates)",
+          "Charging issues (some reports of slow charging or failures with specific public chargers)",
+          "Tyre wear (due to weight and instant torque, tyres can wear faster)"
+        ],
+        "idealMileage": "20,000\u201340,000 miles",
+        "idealTrim": "Premium Extended Range RWD",
+        "maxOwners": 2,
+        "modelReasoning": "The Ford Mustang Mach-E is a fantastic choice if you're looking for an electric SUV with a bit of flair and a decent range. It's got that iconic Mustang styling cues, but in a practical, family-friendly package. The driving experience is engaging, it's packed with tech, and the Extended Range models offer plenty of miles on a single charge, making it great for longer journeys. Plus, as an EV, running costs can be super low if you charge at home.",
+        "priceAnalysis": "Used EV prices have seen significant adjustments recently, meaning you can get a lot of car for your money. A 2022 Mach-E Premium Extended Range RWD, which would have been around \u00a355,000 new, is now available for a much more palatable price. We're seeing these models typically in the \u00a328,000-\u00a332,000 range. This represents a substantial depreciation hit already absorbed by the first owner, making it a smart buy now. The 70kWh usable battery is liquid-cooled, which helps maintain its health, and with an expected degradation of only ~1.8% per year, a 2022 model should still have excellent battery capacity.",
+        "runningCosts": "Running an electric Ford Mustang Mach-E can be very economical. Home charging at a standard UK rate (24.5p/kWh) works out to about 6.9p per mile, costing around \u00a3689 a year if you drive 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a brilliant 2.5p per mile, costing only about \u00a3253 a year for 10,000 miles \u2013 a saving of \u00a3436 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs can be moderate to high, depending on your driver profile and the specific trim, with GT models generally being more expensive.",
+        "targetPrice": 30000,
+        "trimReasoning": "The 'Premium Extended Range RWD' trim hits the sweet spot for value and features. You get the larger 91kWh (88kWh usable) battery for an impressive real-world range (around 250 miles), a fantastic B&O sound system, a panoramic glass roof, and a 360-degree camera system, all without the significant price jump of the performance-focused GT. The rear-wheel-drive setup still offers plenty of power and a fun driving experience, and it's generally more efficient than the AWD versions."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15.5-inch SYNC 4A touchscreen",
+            "Ford Co-Pilot360 Assist 2.0",
+            "LED headlights",
+            "Wireless phone charging",
+            "Heated front seats and steering wheel"
+          ],
+          "name": "Select (Standard Range RWD)",
+          "priceNew": 47500,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "B&O Sound System",
+            "Panoramic fixed-glass roof",
+            "360-degree camera",
+            "Power-folding mirrors",
+            "Extended Range battery (88kWh usable)",
+            "Faster DC charging capability"
+          ],
+          "name": "Premium (Extended Range RWD)",
+          "priceNew": 55000,
+          "priceUsed": 30000
+        },
+        {
+          "features": [
+            "Magneride adaptive suspension",
+            "Ford Performance front seats",
+            "Unique GT styling",
+            "Brembo brakes",
+            "Dual-motor All-Wheel Drive",
+            "Much higher horsepower and torque"
+          ],
+          "name": "GT (Extended Range AWD)",
+          "priceNew": 68000,
+          "priceUsed": 40000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2875,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 30000,
+            "year": "2026"
+          },
+          {
+            "percentage": 86.7,
+            "value": 26000,
+            "year": "2027"
+          },
+          {
+            "percentage": 76.7,
+            "value": 23000,
+            "year": "2028"
+          },
+          {
+            "percentage": 68.3,
+            "value": 20500,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.7,
+            "value": 18500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Mach-E has already experienced its steepest depreciation curve, especially with the general softening of the used EV market. Buying a 2-3 year old model now means you're getting it at a point where the initial value loss has been absorbed by the first owner, offering a much better value proposition for long-term ownership. The depreciation rate is projected to slow down considerably from here.",
+        "totalValueLostPercent": 38.33
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28500,
+          "price": 29800,
+          "source": "AutoTrader",
+          "title": "2022 Ford Mustang Mach-E Premium Extended Range RWD",
+          "url": "https://www.autotrader.co.uk/car-details/2022/ford/mustang-mach-e/premium-extended-range-rwd"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 27995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Ford Mustang Mach-E Premium 88kWh RWD",
+          "url": "https://www.motors.co.uk/car-details/2022/ford/mustang-mach-e/premium-88kwh-rwd"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 21000,
+          "price": 31500,
+          "source": "Independent Dealer",
+          "title": "2022 Ford Mustang Mach-E Premium Extended Range RWD (Low Mileage)",
+          "url": "https://www.autotrader.co.uk/car-details/2022/ford/mustang-mach-e/premium-extended-range-rwd-low-mileage"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

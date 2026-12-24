@@ -1,0 +1,159 @@
+{
+  "carName": "Volkswagen Bora",
+  "slug": "volkswagen-bora",
+  "generatedAt": "2026-03-24T18:52:16.524Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Bora",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "100-130 hp (1.9 TDI)",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Good for its age, known for robust engines",
+        "safetyRating": "4/5 stars (Euro NCAP 1999, comparable to contemporary rivals)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Octavia (Mk1)",
+          "Ford Focus Saloon (Mk1)",
+          "Vauxhall Astra Saloon (Mk4)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Window regulators failing (a common VW issue of this era)",
+          "ABS pump/module failure",
+          "Rust on front wings, sills, and rear arches",
+          "Suspension bushes and ball joints wearing out",
+          "MAF sensor issues (can cause power loss)"
+        ],
+        "idealMileage": "100,000\u2013140,000 miles",
+        "idealTrim": "Highline",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Bora, especially the 1.9 TDI diesel models, is a solid choice if you're looking for a very affordable, robust, and relatively comfortable car from the early 2000s. It's essentially a Golf Mk4 with a boot, offering good build quality for its era and a reputation for being a workhorse. While it's an older car, a well-maintained Bora can still offer reliable, economical transport.",
+        "priceAnalysis": "Given its age, the Bora is at the very bottom of its depreciation curve. Prices are extremely low, meaning you're buying into a segment where condition and service history matter far more than the exact year. Expect to pay a few thousand pounds for a decent runner with a good MOT. Be wary of anything too cheap, as it might hide significant issues.",
+        "runningCosts": "For a 1.9 TDI diesel, fuel costs will be around 15-18 pence per mile (based on 50 mpg and diesel at ~\u00a31.50/litre). Road tax (VED) for a 2004 model will be around \u00a3200-\u00a3255 per year depending on CO2 emissions. Insurance will vary greatly by driver, but generally, older, less powerful cars like the Bora are in lower insurance groups. Maintenance costs can be reasonable if you find a good independent specialist, but parts for older VWs are generally plentiful.",
+        "targetPrice": 2500,
+        "trimReasoning": "The Highline trim offers the best balance of features and value for the Bora. It typically includes niceties like climate control, alloy wheels, and better interior trim materials, making it a more pleasant place to be without significantly increasing the purchase price compared to lower trims. Given the low overall cost of these cars, opting for the top trim makes sense for comfort and convenience without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Electric front windows",
+            "Central locking",
+            "Driver and passenger airbags"
+          ],
+          "name": "S",
+          "priceNew": 15000,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric rear windows",
+            "Alloy wheels",
+            "Front fog lights",
+            "CD player"
+          ],
+          "name": "SE",
+          "priceNew": 16500,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Climate control",
+            "Sports seats",
+            "Larger alloy wheels",
+            "Leather steering wheel",
+            "On-board computer"
+          ],
+          "name": "Highline",
+          "priceNew": 18000,
+          "priceUsed": 2500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 20,
+            "value": 2000,
+            "year": "2027"
+          },
+          {
+            "percentage": 32,
+            "value": 1700,
+            "year": "2028"
+          },
+          {
+            "percentage": 40,
+            "value": 1500,
+            "year": "2029"
+          },
+          {
+            "percentage": 52,
+            "value": 1200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car like the Bora, which is already at the very bottom of its value curve, the 'sweet spot' isn't about avoiding a big drop. It's about finding a well-maintained example that has already lost almost all its value. Any further depreciation will be minimal in absolute terms, making it a very cheap car to own in terms of capital loss, provided you buy a good one.",
+        "totalValueLostPercent": 52
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 135000,
+          "price": 2250,
+          "source": "AutoTrader",
+          "title": "2004 Volkswagen Bora 1.9 TDI Highline 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2024xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 118000,
+          "price": 2700,
+          "source": "Motors.co.uk",
+          "title": "2004 VW Bora 1.9 TDI SE Saloon",
+          "url": "https://www.motors.co.uk/car-details/2024xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 155000,
+          "price": 1800,
+          "source": "Independent Dealer",
+          "title": "2003 Volkswagen Bora 1.9 TDI S Manual",
+          "url": "https://www.autotrader.co.uk/car-details/2024xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

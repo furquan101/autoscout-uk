@@ -1,0 +1,139 @@
+{
+  "carName": "Toyota Mirai",
+  "slug": "toyota-mirai-jpd10",
+  "generationContext": "JPD10 (2015\u20132020)",
+  "generatedAt": "2026-03-25T15:53:53.883Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Mirai",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "151 hp",
+        "mpg": "250-300 miles range",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai Ioniq 5",
+          "Tesla Model 3",
+          "BMW i4"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Limited hydrogen refuelling infrastructure",
+          "High cost of hydrogen fuel",
+          "Specialist servicing requirements",
+          "Potential for fuel cell system checks/maintenance"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Standard (often the only trim)",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Mirai (first generation, JPD10) is a truly unique car, running on hydrogen fuel cells to produce electricity, meaning zero tailpipe emissions. It offers a smooth, quiet, and comfortable ride with Toyota's renowned reliability. The main draw is its innovative technology and environmental credentials. However, its biggest challenge in the UK is the extremely limited hydrogen refuelling infrastructure, making it impractical for most buyers. It was primarily leased to fleets in specific areas, often around London or the M4 corridor where hydrogen stations existed.",
+        "priceAnalysis": "Pricing a used Mirai is very difficult due to its extreme rarity in the UK market. Most were leased, and very few appear for sale. Expect a significant drop from its new price, but finding one is the main hurdle. If you do find one, its value is heavily impacted by the lack of hydrogen infrastructure, making it a niche purchase for a very specific buyer. A 2018 model might fetch around \u00a312,000-\u00a318,000, but this is highly speculative due to its unique nature and limited demand.",
+        "runningCosts": "Running costs are dominated by hydrogen fuel. Hydrogen currently costs around \u00a310-\u00a315 per kg in the UK. With a 5kg tank, a full tank costs \u00a350-\u00a375 for a real-world range of 250-300 miles. This translates to roughly 20-30p per mile, making it significantly more expensive per mile than most home-charged EVs (which can be 5-10p/mile on smart tariffs like Octopus Go/Intelligent Octopus). Road tax is free until April 2025, then \u00a3195 per year. Insurance might be higher due to the specialized technology and limited repair network.",
+        "targetPrice": 15000,
+        "trimReasoning": "The Mirai was generally offered in a single, well-equipped trim level in the UK, so there isn't much choice to be made here. The standard specification is comprehensive, including advanced safety features, a comfortable interior, and modern tech for its era. There might have been optional 'Premium Packs' but the core offering remained consistent."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Heated front and rear seats",
+            "Toyota Touch 2 with Go Navigation",
+            "JBL Premium Sound System",
+            "Dual-zone climate control",
+            "LED headlights",
+            "Adaptive Cruise Control",
+            "Lane Departure Alert",
+            "Blind Spot Monitor"
+          ],
+          "name": "Mirai",
+          "priceNew": 66000,
+          "priceUsed": 15000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 15000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 13500,
+            "year": "2027"
+          },
+          {
+            "percentage": 20,
+            "value": 12000,
+            "year": "2028"
+          },
+          {
+            "percentage": 30,
+            "value": 10500,
+            "year": "2029"
+          },
+          {
+            "percentage": 40,
+            "value": 9000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Mirai's depreciation curve is highly unusual. It suffered massive depreciation from its new price due to its niche nature and the severe lack of hydrogen infrastructure. The 'sweet spot' for buying is now, as it's already lost most of its value. However, its future value will remain heavily dependent on the development of hydrogen infrastructure in the UK, which is currently very slow. Don't expect significant appreciation.",
+        "totalValueLostPercent": 77
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 52000,
+          "price": 14995,
+          "source": "AutoTrader",
+          "title": "2018 Toyota Mirai FCEV, 52k Miles, Full Toyota Service History",
+          "url": "https://www.autotrader.co.uk/car-details/example-mirai-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 61000,
+          "price": 13750,
+          "source": "Motors.co.uk Dealer",
+          "title": "Toyota Mirai 2018, Hydrogen Fuel Cell, Rare Opportunity",
+          "url": "https://www.motors.co.uk/car-details/example-mirai-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Oxford",
+          "mileage": 48000,
+          "price": 16200,
+          "source": "Independent Dealer",
+          "title": "2019 Toyota Mirai, Low Mileage, Zero Emissions",
+          "url": "https://www.cargurus.co.uk/car-details/example-mirai-oxford"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

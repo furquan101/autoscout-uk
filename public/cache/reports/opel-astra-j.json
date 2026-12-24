@@ -1,0 +1,161 @@
+{
+  "carName": "Opel Astra",
+  "slug": "opel-astra-j",
+  "generationContext": "J (2009\u20132015)",
+  "generatedAt": "2026-03-25T17:32:22.076Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Astra J",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "140 hp (1.4T)",
+        "mpg": "48 mpg",
+        "reliabilityScore": "3/5 (Average)",
+        "safetyRating": "5 Stars (Euro NCAP 2009)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus (Mk3)",
+          "VW Golf (Mk6/Mk7)",
+          "Kia Ceed (Mk2)"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "M32 manual gearbox issues (worn bearings, especially on higher torque engines or if driven hard)",
+          "Water pump leaks (particularly on 1.4T engines)",
+          "Rear suspension bushes can wear, leading to knocking noises",
+          "Coil pack failures (1.4T engines)",
+          "Minor electrical gremlins (e.g., infotainment glitches, central locking issues)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "SRi",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Astra J (2009-2015 generation) is a solid, no-nonsense hatchback that's a fantastic value on the used market. It's practical, comfortable enough for daily driving, and generally handles well. We're looking at the 2013 model year because it benefits from the late-2012 facelift. This update brought some subtle styling tweaks, improved interior materials in places, and some engine refinements, ironing out a few early production kinks without significantly increasing the price over earlier models. It's a sensible choice if you need reliable, affordable transport without too many frills.",
+        "priceAnalysis": "For a 2013 Vauxhall Astra J in good condition with average mileage, you should aim to pay around \u00a34,800. Prices can vary quite a bit based on trim, engine, and overall condition, but this figure represents a well-maintained mid-range model. Don't be afraid to haggle, especially if you find a car that needs a bit of TLC or has been on the forecourt for a while.",
+        "runningCosts": "Running costs for a 1.4T petrol Astra J are pretty reasonable. Fuel will be your biggest expense, costing around 14-15p per mile based on current petrol prices and its average 48 mpg. Road tax (VED) for a 2013 model will typically be in the region of \u00a3160-\u00a3190 per year, depending on its specific CO2 emissions. Insurance is generally moderate, usually falling into Group 10-15, making it affordable for most drivers. Servicing costs are also on the lower side, as parts are widely available and mechanics are familiar with the model.",
+        "targetPrice": 4800,
+        "trimReasoning": "The SRi trim is our top pick for the Astra J. It strikes a great balance between features, looks, and value. You get sportier styling with larger alloy wheels, a more comfortable sports seat design, and often a better infotainment system compared to the entry-level models. It feels a bit more special than the Exclusiv or SE without a huge jump in price, making it a really smart buy on the used market. It's also generally easier to resell than the very basic trims."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Air conditioning",
+            "CD/MP3 player with aux-in",
+            "Electric front windows",
+            "Cruise control"
+          ],
+          "name": "Exclusiv",
+          "priceNew": 18500,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports seats",
+            "Leather-trimmed steering wheel",
+            "Front fog lights",
+            "Lowered sports suspension"
+          ],
+          "name": "SRi",
+          "priceNew": 20000,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Dual-zone climate control",
+            "Automatic lights and wipers",
+            "Front and rear parking sensors",
+            "Electrically folding door mirrors"
+          ],
+          "name": "SE",
+          "priceNew": 19500,
+          "priceUsed": 4000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4800,
+            "year": "2026"
+          },
+          {
+            "percentage": 89.6,
+            "value": 4300,
+            "year": "2027"
+          },
+          {
+            "percentage": 81.3,
+            "value": 3900,
+            "year": "2028"
+          },
+          {
+            "percentage": 72.9,
+            "value": 3500,
+            "year": "2029"
+          },
+          {
+            "percentage": 66.7,
+            "value": 3200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying an older car like a 2013 Astra J means you've already let the first owner take the biggest hit on depreciation. The car has already lost the vast majority of its value, so your annual percentage loss will be much smaller compared to buying a newer vehicle. While it will continue to lose value, the curve flattens out significantly, making it a financially smart move if you plan to keep it for a few years.",
+        "totalValueLostPercent": 33.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 4695,
+          "source": "AutoTrader",
+          "title": "2013 Vauxhall Astra 1.4T SRi 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 4250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Vauxhall Astra 1.6 Exclusiv 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 69000,
+          "price": 5100,
+          "source": "Independent Dealer",
+          "title": "2014 Vauxhall Astra 1.4T SRi VX-Line 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

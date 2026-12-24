@@ -1,0 +1,162 @@
+{
+  "carName": "Audi e-tron",
+  "slug": "audi-e-tron-ge",
+  "generationContext": "Gen 1 (GE) (2018\u20132023)",
+  "generatedAt": "2026-03-25T13:23:42.349Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi e-tron",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "402 hp (e-tron 55 quattro)",
+        "mpg": "N/A (approx. 200-240 miles real-world range)",
+        "reliabilityScore": "Good, but check for software and air suspension issues on early models.",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Jaguar I-Pace",
+          "Mercedes-Benz EQC",
+          "BMW iX3"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Software glitches (infotainment, charging logic)",
+          "12V battery drain issues",
+          "Air suspension problems (can be costly out of warranty)",
+          "Charging port issues (sometimes sticky or failing to lock)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi e-tron (Gen 1, 2018\u20132023) is a fantastic luxury electric SUV, especially now it's hit the used market sweet spot. It offers a super comfortable ride, a beautifully built interior with top-notch materials, and that reassuring quattro all-wheel drive, making it great in all weather. It might not have the longest range compared to some newer EVs, but for most daily driving and even longer trips with its rapid charging capability, it's perfectly capable. The 2020 model year is great because it's had its initial big depreciation hit, but it's still modern enough with good tech and has likely had any early software kinks ironed out. It's a proper premium EV experience without the brand-new price tag.",
+        "priceAnalysis": "Used Audi e-tron prices have softened significantly, aligning with the broader used EV market trend. A 2020 model, especially the popular 55 quattro, now sits around the \u00a326,000 mark. This represents excellent value for a luxury SUV that cost over \u00a370,000 new. Prices can vary by trim, mileage, and condition, but this is a sweet spot for a well-equipped example.",
+        "runningCosts": "Running an e-tron can be very cost-effective, especially if you can charge at home on a smart tariff. Home charging on a standard rate (around 34p/kWh) would cost about 16.15p per mile. However, with a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a fantastic 4.27p per mile. For 10,000 miles a year, that's roughly \u00a31615 on a standard tariff or just \u00a3427 on a smart tariff. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance will be on the higher side due to it being a premium EV, likely ranging from \u00a3800 to \u00a31500+ depending on your circumstances.",
+        "targetPrice": 26000,
+        "trimReasoning": "The S Line trim is definitely the one to go for if your budget allows. It really elevates the e-tron's presence with sportier styling, bigger wheels (often 21-inch), and typically includes adaptive air suspension as standard, which makes the ride even smoother and more comfortable. You also get upgraded Matrix LED headlights and a more luxurious Alcantara/leather interior feel. It's the most desirable trim and tends to hold its value better than the lower Technik or Sport models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "MMI Navigation Plus with MMI Touch Response",
+            "Audi Virtual Cockpit",
+            "Heated front seats",
+            "Front and rear parking sensors with rearview camera",
+            "20-inch alloy wheels"
+          ],
+          "name": "Technik",
+          "priceNew": 62000,
+          "priceUsed": 24000
+        },
+        {
+          "features": [
+            "All Technik features plus:",
+            "Sport styling (bumpers, side skirts)",
+            "Sport seats",
+            "Privacy glass",
+            "Sport suspension"
+          ],
+          "name": "Sport",
+          "priceNew": 67000,
+          "priceUsed": 26000
+        },
+        {
+          "features": [
+            "All Sport features plus:",
+            "S Line specific body styling",
+            "21-inch alloy wheels",
+            "Adaptive air suspension",
+            "Matrix LED headlights with dynamic indicators",
+            "Alcantara/leather interior upholstery"
+          ],
+          "name": "S Line",
+          "priceNew": 72000,
+          "priceUsed": 28000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 26000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88.5,
+            "value": 23000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78.8,
+            "value": 20500,
+            "year": "2028"
+          },
+          {
+            "percentage": 71.2,
+            "value": 18500,
+            "year": "2029"
+          },
+          {
+            "percentage": 64.6,
+            "value": 16800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Audi e-tron has already taken its biggest depreciation hit, especially the early models. Buying a 2020 model now means you're getting it after the steepest part of its value curve, offering excellent value for money. While it will continue to depreciate, the rate will be slower than a new EV, making it a smart purchase for retaining value over the next few years.",
+        "totalValueLostPercent": 35.4
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 25750,
+          "source": "AutoTrader",
+          "title": "2020 Audi e-tron 55 Quattro Sport 95kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=audi&model=e+tron+ge&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 27995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Audi e-tron 55 Quattro S Line 95kWh 5dr Auto",
+          "url": "https://www.motors.co.uk/search/?make=audi&model=e+tron+ge"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 24950,
+          "source": "Independent Dealer",
+          "title": "2020 Audi e-tron 55 Quattro Technik 95kWh 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=audi&model=e+tron+ge&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

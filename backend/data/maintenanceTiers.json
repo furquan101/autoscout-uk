@@ -1,0 +1,43 @@
+{
+  "tier1": {
+    "name": "Low Cost",
+    "brands": ["Ford", "Vauxhall", "Toyota", "Hyundai", "Kia", "Suzuki", "Dacia"],
+    "annualCost": {
+      "min": 170,
+      "max": 300,
+      "average": 235
+    },
+    "description": "Budget-friendly brands with cheap parts and widespread availability"
+  },
+  "tier2": {
+    "name": "Mid Cost",
+    "brands": ["Volkswagen", "Nissan", "Mazda", "Honda", "Skoda", "Seat", "Peugeot", "Citroen", "Renault", "MG", "BYD", "Jaecoo", "Omoda", "Leapmotor", "Xpeng", "Chery", "Deepal", "Cupra"],
+    "annualCost": {
+      "min": 280,
+      "max": 360,
+      "average": 320
+    },
+    "description": "Mainstream brands with moderate maintenance costs"
+  },
+  "tier3": {
+    "name": "High Cost",
+    "brands": ["BMW", "Mercedes", "Audi", "Lexus", "Jaguar", "Land Rover", "Range Rover", "Porsche", "Volvo", "Polestar"],
+    "annualCost": {
+      "min": 400,
+      "max": 900,
+      "average": 650
+    },
+    "description": "Premium brands with higher labor rates and expensive parts"
+  },
+  "evTier": {
+    "name": "Electric Vehicle",
+    "brands": ["Tesla", "Nissan", "BMW", "Mercedes", "Audi", "Hyundai", "Kia", "BYD", "Polestar", "MG", "Omoda", "Leapmotor", "Xpeng", "Deepal"],
+    "annualCost": {
+      "min": 100,
+      "max": 400,
+      "average": 250
+    },
+    "description": "Lower mechanical maintenance but higher insurance and potential battery costs",
+    "note": "EVs have lower mechanical maintenance but may have higher insurance groups and battery replacement costs after warranty"
+  }
+}

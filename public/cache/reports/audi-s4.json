@@ -1,0 +1,171 @@
+{
+  "carName": "Audi S4",
+  "slug": "audi-s4",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:40:14.148Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi S4",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "342 PS (335 bhp)",
+        "mpg": "39.2 mpg (combined)",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (2015 Euro NCAP for A4/S4)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW M340d xDrive",
+          "Mercedes-AMG C43",
+          "Volkswagen Golf R Estate"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "AdBlue system faults (sensors, heaters)",
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys",
+          "MMI (infotainment) software glitches",
+          "Suspension components wear (bushes, linkages) on higher mileage cars",
+          "Water pump leaks (less common on TDI than older TFSI, but still possible)"
+        ],
+        "idealMileage": "30,000\n\u201350,000 miles",
+        "idealTrim": "Black Edition",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi S4 is a fantastic choice if you're after a performance car that's also practical and comfortable for everyday use. It's got a powerful 3.0-litre V6 TDI engine that delivers serious grunt while still being reasonably economical for its class. Plus, with Audi's Quattro all-wheel drive, it handles brilliantly in all conditions, making it a safe and engaging drive. It's a premium car with a high-quality interior, so you'll feel special every time you get in.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Audi S4 Avant 3.0 TDI with around 30-50k miles typically sells for around \u00a327,600. Prices can vary by a few thousand pounds depending on the exact trim, optional extras, and overall condition. Our target price reflects a well-maintained example of the popular S4 trim.",
+        "runningCosts": "Running an S4 isn't cheap, but it's manageable for a performance car. Fuel will be around 18-20p per mile for diesel, assuming current prices and mixed driving. Road tax (VED) for a 2020 model will be \u00a3580 per year (\u00a3190 standard rate + \u00a3390 luxury car supplement for 5 years from year 2, as it was over \u00a340k new). Insurance will be higher than a standard A4 due to its performance, so expect to pay a premium. Servicing and parts can also be more expensive than a regular car, so factor that into your budget.",
+        "targetPrice": 27600,
+        "trimReasoning": "The 'Black Edition' trim is often the sweet spot for the S4. It adds a sportier look with black styling elements, larger alloy wheels, and usually comes with a good level of standard equipment like upgraded sound systems and privacy glass. It gives you that extra visual appeal and desirable features without the significant price jump of the top-tier 'Vorsprung' trim, making it excellent value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "LED headlights",
+            "Sports suspension",
+            "Heated front S Super Sport seats",
+            "MMI Navigation Plus with MMI Touch",
+            "Audi Virtual Cockpit",
+            "DAB radio",
+            "Bluetooth interface",
+            "Cruise control",
+            "Parking system plus (front and rear sensors)"
+          ],
+          "name": "S4",
+          "priceNew": 48000,
+          "priceUsed": 27600
+        },
+        {
+          "features": [
+            "All S4 features plus:",
+            "20-inch '5-V-spoke' design alloy wheels in matt titanium look",
+            "Black styling pack (grille, window surrounds, door mirrors)",
+            "Privacy glass",
+            "Flat-bottomed 3-spoke leather high multi-function steering wheel",
+            "Bang & Olufsen 3D Sound System"
+          ],
+          "name": "Black Edition",
+          "priceNew": 52000,
+          "priceUsed": 30100
+        },
+        {
+          "features": [
+            "All Black Edition features plus:",
+            "Matrix LED headlights with dynamic indicators",
+            "Head-up display",
+            "Panoramic glass sunroof",
+            "Advanced Key (keyless entry and start)",
+            "Parking Assist with Parking System Plus",
+            "360-degree cameras",
+            "Adaptive cruise control with Stop&Go",
+            "Traffic Jam Assist"
+          ],
+          "name": "Vorsprung",
+          "priceNew": 58000,
+          "priceUsed": 32600
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 10,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 27600,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 24840,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 22356,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 20090,
+            "year": "2029"
+          },
+          {
+            "percentage": 65.7,
+            "value": 18081,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 S4 means you're getting a car that's already taken the biggest hit in depreciation. It's typically 3-4 years old, so the initial steep drop in value from new has already occurred. From this point, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying a newer model, making it a smart financial move.",
+        "totalValueLostPercent": 34.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 27495,
+          "source": "AutoTrader",
+          "title": "2020 Audi S4 3.0 TDI Quattro Black Edition 5dr Tiptronic",
+          "url": "https://www.autotrader.co.uk/car-search?make=audi&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 28990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Audi S4 3.0 TDI Quattro Vorsprung 5dr Tiptronic",
+          "url": "https://www.motors.co.uk/search/?make=audi"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 51000,
+          "price": 26500,
+          "source": "Independent Dealer",
+          "title": "2020 Audi S4 3.0 TDI Quattro 4dr Tiptronic",
+          "url": "https://www.autotrader.co.uk/car-search?make=audi&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

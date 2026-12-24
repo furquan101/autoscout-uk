@@ -1,0 +1,160 @@
+{
+  "carName": "Volvo C30",
+  "slug": "volvo-c30-gen1",
+  "generationContext": "1st Generation (2006\u20132013)",
+  "generatedAt": "2026-03-25T19:14:24.872Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo C30",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-177 hp (2.0D/D3/D4 engines)",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A3 (2008-2012)",
+          "BMW 1 Series (E81/E87 2007-2011)",
+          "Alfa Romeo Giulietta (2010-2013)"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Diesel Particulate Filter (DPF) issues if mainly used for short journeys",
+          "Suspension bushes and springs can wear, leading to knocking noises",
+          "Minor electrical gremlins (e.g., central locking, infotainment glitches)",
+          "Air conditioning compressor failures on older models"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "R-Design",
+        "maxOwners": 4,
+        "modelReasoning": "The Volvo C30, especially models from the 2006-2013 generation, is a fantastic choice if you're looking for something a bit different from the usual hatchbacks. It stands out with its unique, stylish looks and offers that renowned Volvo safety and build quality. For this generation, the 2010 model year is a sweet spot. By then, any early production kinks would have been ironed out, and it benefits from a mid-cycle refresh that brought some subtle styling tweaks and interior improvements. It's also at a point in its life where the steepest depreciation has already happened, meaning you get a lot of car for your money.",
+        "priceAnalysis": "Prices for the C30 are now very affordable, reflecting its age. You're looking at a car that offers a premium feel and strong safety credentials for the price of a much smaller, less equipped supermini. The market for these has stabilised, so while it won't appreciate, you won't lose a huge amount more either.",
+        "runningCosts": "For a 2.0D diesel C30, you can expect decent fuel economy of around 45-55 mpg. At current diesel prices (approx. \u00a31.50/litre), that works out to about 13-16 pence per mile. Road tax (VED) for a 2010 2.0D will likely be in Band E or F, costing around \u00a3180-\u00a3220 per year. Insurance groups typically range from 18-25, so expect annual premiums to be in the \u00a3400-\u00a3700 range, depending on your personal circumstances.",
+        "targetPrice": 4200,
+        "trimReasoning": "The R-Design trim is definitely the one to go for. It takes the C30's already distinctive looks and adds a sporty edge with a body kit, larger alloy wheels, and a more dynamic interior with R-Design specific seats and trim. It also usually comes with a good level of standard equipment, making it feel more special without a significant jump in running costs compared to lower trims. It's the most popular and desirable trim, which helps with resale too."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "CD player with AUX input",
+            "Electric windows",
+            "Remote central locking",
+            "Safety features (ABS, ESP, multiple airbags)"
+          ],
+          "name": "S",
+          "priceNew": 15500,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "Climate control",
+            "Cruise control",
+            "Automatic wipers and headlights",
+            "Leather upholstery",
+            "Upgraded sound system"
+          ],
+          "name": "SE Lux",
+          "priceNew": 19000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Full R-Design body kit",
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "R-Design leather/T-Tec upholstery",
+            "Aluminium interior trim"
+          ],
+          "name": "R-Design",
+          "priceNew": 20500,
+          "priceUsed": 4200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 4200,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.5,
+            "value": 3800,
+            "year": "2027"
+          },
+          {
+            "percentage": 19,
+            "value": 3400,
+            "year": "2028"
+          },
+          {
+            "percentage": 28.5,
+            "value": 3000,
+            "year": "2029"
+          },
+          {
+            "percentage": 38.1,
+            "value": 2600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The C30 has already gone through its major depreciation curve. Buying a 2010 model now means you're getting it at a point where its value loss will be much slower in absolute terms. You'll lose a relatively small amount of money over the next few years compared to buying a newer car.",
+        "totalValueLostPercent": 38.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 92000,
+          "price": 3995,
+          "source": "AutoTrader",
+          "title": "2010 Volvo C30 2.0D R-Design 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 4350,
+          "source": "Motors.co.uk Dealer",
+          "title": "2011 Volvo C30 2.0D R-Design (150bhp) Hatchback Diesel Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 3699,
+          "source": "Independent Dealer",
+          "title": "2010 Volvo C30 1.6D R-Design 3dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

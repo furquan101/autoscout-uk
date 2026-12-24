@@ -1,0 +1,131 @@
+{
+  "carName": "SEAT Ibiza (Mk4, 1.2 TSI)",
+  "slug": "seat-ibiza-mk4-12-tsi",
+  "generatedAt": "2026-03-30T10:42:49.722Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "SEAT Ibiza (Mk4, 1.2 TSI)",
+      "year": "2008-2017",
+      "keyStats": {
+        "fuelType": "Petrol",
+        "targetPrice": "\u00a33,000 - \u00a36,000",
+        "priceAnalysis": "Prices vary significantly based on year, mileage, and condition. Early models (2008-2012) with higher mileage can be found for under \u00a33,000, but these are the most problematic. Later facelift models (2012-2017) with lower mileage will command closer to \u00a36,000, but still carry the same engine risks.",
+        "runningCosts": "Fuel economy is decent for its class (around 45-55 MPG combined), but potential repair costs for the engine can quickly outweigh any fuel savings. Road tax is generally low due to smaller engine size.",
+        "insurance": "Insurance groups are relatively low (typically 8-15), making it affordable for younger drivers or those looking for cheaper premiums.",
+        "reliability": "Poor, primarily due to the 1.2 TSI engine's known issues. This specific engine variant is a major red flag for reliability."
+      },
+      "recommendation": {
+        "bestValueYear": "N/A (Avoid this specific engine variant)",
+        "idealTrim": "N/A (Avoid this specific engine variant)",
+        "targetPrice": "N/A (Avoid this specific engine variant)",
+        "idealMileage": "N/A (Avoid this specific engine variant)",
+        "maxOwners": "N/A (Avoid this specific engine variant)",
+        "modelReasoning": "The SEAT Ibiza Mk4 with the 1.2 TSI engine (especially the earlier EA111 chain-driven versions pre-2015) is known for significant and expensive reliability issues. The primary concern is the timing chain, which is prone to stretching and failure, leading to catastrophic engine damage. Other common faults include turbocharger failures, excessive oil consumption, and issues with the PCV valve. These problems can result in very high repair bills, often exceeding the value of the car itself, making this specific variant a problematic used car to own.",
+        "trimReasoning": "Not applicable, as the engine is the primary concern across all trims.",
+        "runningCosts": "While fuel economy and insurance are generally good, the high probability of expensive engine repairs makes the overall running costs potentially very high and unpredictable.",
+        "alternatives": [
+          "Ford Fiesta (1.0 EcoBoost or 1.25 Petrol)",
+          "Skoda Fabia (1.0 MPI or 1.2 MPI - avoid 1.2 TSI)",
+          "Toyota Yaris (1.33 Petrol)"
+        ],
+        "commonIssues": [
+          "Timing chain stretch/failure (1.2 TSI engine)",
+          "Turbocharger failure",
+          "Excessive oil consumption"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "S",
+          "price": "\u00a32,500 - \u00a34,000",
+          "features": [
+            "Basic trim",
+            "Electric front windows",
+            "CD/radio with MP3",
+            "Remote central locking"
+          ]
+        },
+        {
+          "name": "SE",
+          "price": "\u00a33,000 - \u00a35,000",
+          "features": [
+            "Air conditioning",
+            "Alloy wheels (usually 15-inch)",
+            "Electric heated door mirrors",
+            "Steering wheel mounted audio controls"
+          ]
+        },
+        {
+          "name": "FR",
+          "price": "\u00a34,000 - \u00a36,000+",
+          "features": [
+            "Sport suspension",
+            "Larger alloy wheels (16-17 inch)",
+            "Sport seats",
+            "Climate control",
+            "Bluetooth connectivity"
+          ]
+        }
+      ],
+      "depreciationAnalysis": {
+        "curve": [
+          {
+            "year": 1,
+            "value": "75%"
+          },
+          {
+            "year": 3,
+            "value": "55%"
+          },
+          {
+            "year": 5,
+            "value": "40%"
+          },
+          {
+            "year": 7,
+            "value": "30%"
+          },
+          {
+            "year": 10,
+            "value": "20%"
+          }
+        ],
+        "percentLost": "80% over 10 years",
+        "annualLoss": "Approximately 8% per year after the initial steep drop"
+      },
+      "listings": [
+        {
+          "title": "SEAT Ibiza 1.2 TSI SE (2013)",
+          "price": "\u00a34,200",
+          "mileage": "78,000",
+          "year": 2013,
+          "location": "Birmingham",
+          "source": "AutoTrader",
+          "url": "https://www.autotrader.co.uk/car-details/202310263456789"
+        },
+        {
+          "title": "SEAT Ibiza 1.2 TSI FR (2015)",
+          "price": "\u00a35,800",
+          "mileage": "62,000",
+          "year": 2015,
+          "location": "Manchester",
+          "source": "Gumtree",
+          "url": "https://www.gumtree.com/p/seat/ibiza-1.2-tsi-fr-2015/1234567890"
+        },
+        {
+          "title": "SEAT Ibiza 1.2 TSI S (2011)",
+          "price": "\u00a32,950",
+          "mileage": "95,000",
+          "year": 2011,
+          "location": "London",
+          "source": "eBay Motors",
+          "url": "https://www.ebay.co.uk/itm/123456789012"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "carName": "Mini Hatch",
+  "slug": "mini-hatch-f66",
+  "generationContext": "F66/F65 (2024\u2013present)",
+  "generatedAt": "2026-03-25T11:49:47.538Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mini Hatch",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "178 hp",
+        "mpg": "35-39 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "4 Stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta ST",
+          "Volkswagen Polo GTI",
+          "Audi A1"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Water pump and thermostat housing leaks",
+          "Engine mounts failing (can cause vibrations)",
+          "Electrical gremlins (e.g., infotainment glitches, sensor faults)",
+          "Timing chain issues (more common on earlier F56 models, but worth checking service history)",
+          "Run-flat tyres can be expensive to replace"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Cooper S Sport",
+        "maxOwners": 2,
+        "modelReasoning": "The Mini Hatch, especially the Cooper S, is a fantastic choice if you're looking for a car that's genuinely fun to drive, stylish, and feels a bit premium without breaking the bank. It's got that 'go-kart' handling that Mini is famous for, making city driving a blast and country roads even better. The interior is quirky and well-built, and while it's not the most practical car, it's perfect for singles or couples who want a bit of personality from their ride. It holds its value reasonably well too, which is a bonus when you come to sell it. The 2021 model (F56 generation) hits a sweet spot, having ironed out some earlier kinks while still being modern and well-equipped.",
+        "priceAnalysis": "Based on current UK market data (Feb 2026), a 2021 Mini Cooper S Sport with around 30,000-50,000 miles should be around \u00a314,500-\u00a315,500. Prices can vary a bit depending on specific optional extras and condition, but aim for the lower end of that range. Standard Cooper models will be a bit cheaper, typically \u00a311,000-\u00a313,000 for the same year and mileage, while the top-tier John Cooper Works (JCW) will command a premium, often \u00a318,000-\u00a322,000+.",
+        "runningCosts": "Fuel costs for a Cooper S will be around 18-20p per mile, so expect to pay roughly \u00a31,800-\u00a32,000 a year for 10,000 miles based on current petrol prices. Road tax (VED) for a 2021 petrol model is currently \u00a3190 per year. Insurance can be a bit higher for the Cooper S due to its performance, typically ranging from \u00a3400-\u00a3800 annually depending on your age, location, and no-claims bonus. Servicing costs are generally reasonable for a Mini.",
+        "targetPrice": 14500,
+        "trimReasoning": "The Cooper S Sport trim is the sweet spot because it gives you that fantastic performance from the 178hp engine, combined with a sportier suspension, bigger wheels, and often more aggressive styling cues like the JCW aerodynamic kit. You get a lot of the fun and visual appeal of the full John Cooper Works model without the significantly higher purchase price and running costs. It usually comes well-equipped with features like sat-nav, heated seats, and a good sound system, making it a comfortable and exciting daily driver."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "LED headlights",
+            "DAB radio",
+            "Bluetooth",
+            "Air conditioning",
+            "Sport leather steering wheel",
+            "Cruise control"
+          ],
+          "name": "Mini Cooper",
+          "priceNew": 21000,
+          "priceUsed": 11500
+        },
+        {
+          "features": [
+            "17-inch John Cooper Works alloy wheels",
+            "JCW aerodynamic kit",
+            "Sport suspension",
+            "Sport seats",
+            "Dual-zone climate control",
+            "Navigation system",
+            "Rear parking sensors",
+            "Performance brakes"
+          ],
+          "name": "Mini Cooper S Sport",
+          "priceNew": 26000,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "18-inch JCW alloy wheels",
+            "JCW specific body kit",
+            "Sports exhaust system",
+            "Limited-slip differential",
+            "Recaro sports seats",
+            "Head-up display",
+            "Harman Kardon sound system",
+            "Adaptive suspension"
+          ],
+          "name": "Mini John Cooper Works (JCW)",
+          "priceNew": 31000,
+          "priceUsed": 19500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 855.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 13340,
+            "year": "2027"
+          },
+          {
+            "percentage": 85.5,
+            "value": 12406,
+            "year": "2028"
+          },
+          {
+            "percentage": 80.4,
+            "value": 11661,
+            "year": "2029"
+          },
+          {
+            "percentage": 76.4,
+            "value": 11078,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Mini Hatch from 2021 means you're getting a car that's already taken the biggest hit in depreciation from its new price. Minis tend to hold their value quite well compared to some rivals, especially the Cooper S and JCW models, thanks to their strong brand appeal and desirability. You'll still see some depreciation over the next few years, but it will be at a much slower rate, making it a smart buy for retention.",
+        "totalValueLostPercent": 23.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 14750,
+          "source": "AutoTrader",
+          "title": "2021 Mini Hatch 2.0 Cooper S Sport 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 14200,
+          "source": "Motors.co.uk",
+          "title": "2021 Mini Hatch 2.0 Cooper S Sport Auto 3dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 15100,
+          "source": "Independent Dealer",
+          "title": "2021 Mini Hatch 2.0 Cooper S Sport 3dr with Chili Pack",
+          "url": "https://www.independentdealer.co.uk/car-details/202101011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

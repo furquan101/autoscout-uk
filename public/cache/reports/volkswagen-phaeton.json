@@ -1,0 +1,163 @@
+{
+  "carName": "Volkswagen Phaeton",
+  "slug": "volkswagen-phaeton",
+  "generatedAt": "2026-03-24T18:53:50.491Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Phaeton",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "240-245 hp",
+        "mpg": "30-35 mpg",
+        "reliabilityScore": "6/10 - Complex systems can lead to expensive repairs, despite solid build quality.",
+        "safetyRating": "Not Euro NCAP tested, but its substantial size and robust construction provide excellent passive safety for its era."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A8 (D3/D4)",
+          "Mercedes-Benz S-Class (W221)",
+          "BMW 7 Series (F01/F02)"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Air suspension failures (leaks, compressor issues)",
+          "Electrical gremlins (infotainment, sensors)",
+          "DPF (Diesel Particulate Filter) blockages on diesel models if not driven long distances regularly",
+          "Brake wear (heavy car)",
+          "Corrosion on some underbody components"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "3.0 V6 TDI",
+        "maxOwners": 4,
+        "modelReasoning": "The Volkswagen Phaeton is a true 'sleeper' luxury car. It offers incredible comfort, refinement, and a build quality that rivals Bentley (it shared a platform with the Continental GT!) for a fraction of the price. It's incredibly well-equipped, quiet, and a fantastic long-distance cruiser. You're getting a lot of car for your money, but be prepared for potentially higher running costs due to its complexity and luxury car parts prices.",
+        "priceAnalysis": "The Phaeton has suffered massive depreciation, making it an absolute bargain on the used market. You can pick up a well-maintained example for the price of a much smaller, less luxurious car. However, this low purchase price is offset by potentially high maintenance costs, especially if the complex air suspension or electronics go wrong. Factor in a significant contingency fund.",
+        "runningCosts": "For the 3.0 V6 TDI: Fuel costs will be around 18-20p per mile (based on 32mpg and \u00a31.50/litre diesel). VED (road tax) for a 2012 model will be around \u00a3320-\u00a3395 per year. Insurance can be moderate to high due to its luxury status and parts cost. Servicing and parts are where it gets expensive; expect specialist labour rates and premium component prices. A major air suspension repair could easily run into four figures.",
+        "targetPrice": 8500,
+        "trimReasoning": "The 3.0 V6 TDI is by far the most sensible choice. It offers a good balance of power and (relative) fuel economy, making it much more palatable for daily driving than the thirsty petrol V8 or the notoriously complex and expensive-to-maintain W12. The diesel engine is robust, but ensure the DPF system is healthy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front and rear seats",
+            "Four-zone climate control",
+            "Satellite navigation",
+            "Bi-xenon headlights",
+            "Air suspension",
+            "Electric memory seats",
+            "Cruise control"
+          ],
+          "name": "3.0 V6 TDI",
+          "priceNew": 55000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "V8 engine",
+            "Upgraded sound system",
+            "Sunroof",
+            "Rear privacy glass",
+            "All V6 TDI features"
+          ],
+          "name": "4.2 V8 Petrol",
+          "priceNew": 65000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "W12 engine",
+            "Massage seats",
+            "Rear entertainment system",
+            "Premium leather",
+            "All V8 features"
+          ],
+          "name": "6.0 W12 Petrol",
+          "priceNew": 85000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 7800,
+            "year": "2027"
+          },
+          {
+            "percentage": 82,
+            "value": 7000,
+            "year": "2028"
+          },
+          {
+            "percentage": 73,
+            "value": 6200,
+            "year": "2029"
+          },
+          {
+            "percentage": 65,
+            "value": 5500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Phaeton has already taken its massive depreciation hit. You're buying it at the bottom of its curve, meaning future losses in absolute terms will be relatively small. The sweet spot for buying was probably 5-7 years ago when prices first bottomed out, but even now, you're getting incredible value for money, provided you can handle the running costs.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 8250,
+          "source": "AutoTrader",
+          "title": "2012 Volkswagen Phaeton 3.0 V6 TDI 4Motion Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/2012XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 7500,
+          "source": "Motors.co.uk Dealer",
+          "title": "VW Phaeton 3.0 V6 TDI Executive Auto",
+          "url": "https://www.motors.co.uk/car-details/2012XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 9200,
+          "source": "Independent Dealer",
+          "title": "2012 VW Phaeton 3.0 V6 TDI with Full Service History",
+          "url": "https://www.independentdealer.co.uk/car-details/2012XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

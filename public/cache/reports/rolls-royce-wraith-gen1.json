@@ -1,0 +1,163 @@
+{
+  "carName": "Rolls-Royce Wraith",
+  "slug": "rolls-royce-wraith-gen1",
+  "generationContext": "RR501 (2013\u2013present)",
+  "generatedAt": "2026-03-25T17:52:45.584Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rolls-Royce Wraith",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "624 bhp",
+        "mpg": "15-18 mpg (real-world combined)",
+        "reliabilityScore": "Generally reliable for an ultra-luxury car, but complex systems mean high repair costs if issues arise.",
+        "safetyRating": "Not rated by Euro NCAP due to low volume and high cost."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Bentley Continental GT",
+          "Mercedes-AMG S63 Coupe",
+          "Aston Martin DB11"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Air suspension components can fail, leading to expensive repairs.",
+          "Electrical gremlins, particularly with the infotainment system or sensors.",
+          "Power-assisted door mechanisms can develop faults.",
+          "Brake wear is significant due to the car's weight and performance."
+        ],
+        "idealMileage": "20,000\u201340,000 miles",
+        "idealTrim": "Standard Wraith (with desirable bespoke options)",
+        "maxOwners": 2,
+        "modelReasoning": "The Rolls-Royce Wraith is an unparalleled grand tourer, offering immense luxury, effortless performance from its V12 engine, and an incredibly refined driving experience. Buying a used model means you've bypassed the steepest part of its depreciation curve, making it a 'relative' bargain compared to its new price. It's a statement car that provides a truly special ownership experience.",
+        "priceAnalysis": "While still a significant investment, a used Wraith from around 2018 has already shed a substantial portion of its initial value. Prices have stabilised somewhat, offering a more accessible entry point into ultra-luxury motoring. Expect to pay a premium for cars with extensive bespoke options or very low mileage.",
+        "runningCosts": "Running a Wraith is expensive. Fuel costs will be high due to its low MPG (expect around 45p per mile at current petrol prices). Road tax (VED) is \u00a3585 per year due to its luxury car status. Insurance will be extremely high, likely several thousand pounds annually. Servicing must be done by a Rolls-Royce specialist, and parts are very costly.",
+        "targetPrice": 150000,
+        "trimReasoning": "Rolls-Royce doesn't have traditional 'trims' like other brands; instead, each car is highly customisable. The 'standard' Wraith is already incredibly well-equipped. Focus on finding a car with a specification that appeals to you, as bespoke options can significantly enhance the ownership experience and resale value. The Black Badge offers a sportier, darker aesthetic and enhanced performance, but comes at a premium."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "6.6L Twin-Turbo V12 engine",
+            "Satellite Aided Transmission",
+            "Full leather interior",
+            "Starlight Headliner (often optional, but highly desired)",
+            "Adaptive air suspension",
+            "20-inch alloy wheels"
+          ],
+          "name": "Wraith (Standard)",
+          "priceNew": 250000,
+          "priceUsed": 180000
+        },
+        {
+          "features": [
+            "Uprated 6.6L Twin-Turbo V12 (more torque)",
+            "Darkened chrome exterior accents",
+            "Carbon fibre interior trim",
+            "Sportier suspension tuning",
+            "Unique 21-inch carbon alloy composite wheels",
+            "Black Badge specific interior details"
+          ],
+          "name": "Wraith Black Badge",
+          "priceNew": 290000,
+          "priceUsed": 220000
+        },
+        {
+          "features": [
+            "Unique paint finish (e.g., two-tone)",
+            "Custom interior colours and materials",
+            "Personalised embroidery or marquetry",
+            "Bespoke audio system",
+            "Rear theatre configuration",
+            "Driver assistance package"
+          ],
+          "name": "Wraith (Highly Bespoke)",
+          "priceNew": 320000,
+          "priceUsed": 200000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 10000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 150000,
+            "year": "2026"
+          },
+          {
+            "percentage": 6.7,
+            "value": 140000,
+            "year": "2027"
+          },
+          {
+            "percentage": 13.3,
+            "value": 130000,
+            "year": "2028"
+          },
+          {
+            "percentage": 20,
+            "value": 120000,
+            "year": "2029"
+          },
+          {
+            "percentage": 26.7,
+            "value": 110000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Wraith experiences significant depreciation in its early years. By targeting a 2018 model in 2026, you're buying a car that has already absorbed the steepest part of this value loss. While it will continue to depreciate, the rate is much slower, offering better value retention for your ownership period.",
+        "totalValueLostPercent": 26.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28500,
+          "price": 155000,
+          "source": "AutoTrader",
+          "title": "2018 Rolls-Royce Wraith 6.6 V12 Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2018-rolls-royce-wraith-example"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 148000,
+          "source": "Motors.co.uk",
+          "title": "Rolls-Royce Wraith 6.6 V12 Coupe Automatic",
+          "url": "https://www.motors.co.uk/car-details/2018-rolls-royce-wraith-example"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 22000,
+          "price": 162000,
+          "source": "Independent Dealer",
+          "title": "2018 Rolls-Royce Wraith Bespoke Spec",
+          "url": "https://www.independentdealer.co.uk/car-details/2018-rolls-royce-wraith-example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

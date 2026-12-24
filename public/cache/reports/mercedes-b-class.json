@@ -1,0 +1,159 @@
+{
+  "carName": "Mercedes B-Class",
+  "slug": "mercedes-b-class",
+  "generatedAt": "2026-03-24T16:22:44.450Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes B-Class",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150 hp",
+        "mpg": "50-55 mpg",
+        "reliabilityScore": "Good (7/10)",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 2 Series Active Tourer",
+          "Volkswagen Golf SV",
+          "Kia Ceed Sportswagon"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Infotainment glitches (software updates often resolve)",
+          "DPF issues if mainly used for short city drives (common for diesels)",
+          "AdBlue system faults (diesel specific)",
+          "Minor suspension noises on some older models"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes B-Class is a really practical and comfortable family car, often overlooked but offering a lot of space in a relatively compact footprint. It's got that premium Mercedes feel inside, with a high-quality interior and a good level of tech, especially on the 2021 models. The diesel engines, like the B200d, are known for being quite economical on longer runs, making it a solid choice if you do a fair bit of motorway driving. It's a great blend of practicality, comfort, and a touch of luxury without being overly flashy.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mercedes B200d SE with around 30,000-50,000 miles typically sits around \u00a319,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. You might find slightly cheaper ones with higher mileage or more owners, but this price point offers a good balance of age, condition, and remaining life.",
+        "runningCosts": "For a B200d diesel, you're looking at decent fuel economy, typically around 50-55 mpg. At current diesel prices (around 160p/litre), that works out to roughly 14.5p per mile for fuel. Road tax (VED) for a 2021 model will be around \u00a3180 per year. Insurance costs are moderate, usually in the \u00a3500-\u00a3800 range annually, depending on your personal details. Servicing costs for a Mercedes can be a bit higher than a mainstream brand, so budget around \u00a3300-\u00a3500 a year for routine maintenance, especially if you use a main dealer.",
+        "targetPrice": 19000,
+        "trimReasoning": "The 'SE' trim is often the sweet spot for the B-Class. While it's the entry-level, it still comes with a good amount of standard equipment, including the excellent MBUX infotainment system, comfortable seats, and practical features. It avoids the stiffer ride that can come with the larger wheels and sportier suspension of the AMG Line, making it more comfortable for everyday driving, especially on UK roads. You get the premium feel without paying extra for features you might not need or for a firmer ride."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "MBUX infotainment system with 7-inch touchscreen",
+            "Comfort seats",
+            "LED headlights",
+            "Reversing camera",
+            "17-inch alloy wheels"
+          ],
+          "name": "B180 SE (Petrol)",
+          "priceNew": 27000,
+          "priceUsed": 14000
+        },
+        {
+          "features": [
+            "MBUX infotainment system with 10.25-inch touchscreen",
+            "Sport seats",
+            "Dual-zone climate control",
+            "18-inch alloy wheels",
+            "Dynamic Select driving modes"
+          ],
+          "name": "B200d Sport (Diesel)",
+          "priceNew": 30000,
+          "priceUsed": 16000
+        },
+        {
+          "features": [
+            "AMG body styling",
+            "Sports suspension",
+            "Artico leather/Dinamica microfibre upholstery",
+            "Heated front seats",
+            "18-inch AMG alloy wheels"
+          ],
+          "name": "B200 AMG Line (Petrol)",
+          "priceNew": 32000,
+          "priceUsed": 18500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1458.5,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 19000,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 16910,
+            "year": "2027"
+          },
+          {
+            "percentage": 81,
+            "value": 15388,
+            "year": "2028"
+          },
+          {
+            "percentage": 75,
+            "value": 14157,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 13166,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The B-Class, like many premium compacts, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model (like a 2021 in 2026) means someone else has taken the biggest hit. You'll still see a steady decline in value, but it's much slower. The sweet spot for selling would likely be around the 6-8 year mark, before major components might need replacing and while it still feels relatively modern.",
+        "totalValueLostPercent": 30.7
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 18750,
+          "source": "AutoTrader",
+          "title": "2021 Mercedes-Benz B-Class B200d SE 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/mercedes-b-class-b200d-se-2021-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 19200,
+          "source": "Motors.co.uk",
+          "title": "2021 Mercedes-Benz B-Class B200d SE Premium 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/mercedes-b-class-b200d-se-premium-2021-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 17995,
+          "source": "Independent Dealer",
+          "title": "2020 Mercedes-Benz B-Class B200d Sport 5dr Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/mercedes-b-class-b200d-sport-2020-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

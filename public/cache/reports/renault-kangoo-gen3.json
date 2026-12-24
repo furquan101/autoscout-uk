@@ -1,0 +1,158 @@
+{
+  "carName": "Renault Kangoo",
+  "slug": "renault-kangoo-gen3",
+  "generationContext": "3rd Generation (2021\u2013present)",
+  "generatedAt": "2026-03-25T15:15:10.597Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Kangoo",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "130hp",
+        "mpg": "42-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen Berlingo",
+          "Peugeot Rifter",
+          "Vauxhall Combo Life"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Minor electrical glitches (infotainment, sensors)",
+          "Wear and tear on interior plastics (especially in family use)",
+          "Potential for DPF issues on diesel models if not driven long distances regularly"
+        ],
+        "idealMileage": "20,000\u201335,000 miles",
+        "idealTrim": "Equilibre",
+        "maxOwners": 2,
+        "modelReasoning": "The 3rd generation Renault Kangoo, launched in 2021, is a fantastic choice if you need a practical, spacious, and versatile family car without breaking the bank. It's essentially a van with windows, which means a huge boot, sliding rear doors for easy access in tight spaces, and plenty of headroom. It drives surprisingly well for its size, offering a comfortable ride, and the 1.3 TCe petrol engine provides a good balance of performance and economy. It's a solid, no-nonsense option for families or anyone needing serious cargo space.",
+        "priceAnalysis": "For a 2022 Renault Kangoo, we're looking at a sweet spot in the used market. The initial depreciation hit from new has already occurred, but it's still new enough to feel modern and have plenty of life left. Prices are fairly stable for these practical vehicles. We've targeted a price that reflects a well-maintained, mid-trim model with average mileage, based on current UK listings for similar vehicles.",
+        "runningCosts": "For the 1.3 TCe petrol model, you can expect decent running costs. Fuel economy is around 42-45 mpg, which at current petrol prices (approx. \u00a31.45/litre) works out to about 13 pence per mile. Road tax (VED) for a 2022 petrol model is \u00a3180 per year. Insurance groups are generally low to moderate, so expect to pay around \u00a3400-\u00a3700 annually depending on your personal circumstances. Servicing costs are reasonable for a Renault.",
+        "targetPrice": 18250,
+        "trimReasoning": "The 'Equilibre' trim hits the sweet spot for value. It adds some really useful features over the basic 'Authentic' trim, like an 8-inch touchscreen with smartphone integration (Apple CarPlay/Android Auto), rear parking sensors, and nicer interior finishes, without jumping to the 'Techno' trim's higher price tag. You get a good balance of comfort, tech, and practicality without overspending on features you might not need."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "DAB radio with Bluetooth",
+            "Electric front windows",
+            "Automatic headlights"
+          ],
+          "name": "Authentic",
+          "priceNew": 23000,
+          "priceUsed": 16500
+        },
+        {
+          "features": [
+            "8-inch Easy Link touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Automatic climate control",
+            "Electric rear windows",
+            "Keyless entry"
+          ],
+          "name": "Equilibre",
+          "priceNew": 25500,
+          "priceUsed": 18250
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Front and rear parking sensors with reversing camera",
+            "Wireless phone charger",
+            "LED headlights",
+            "Advanced driver assistance systems"
+          ],
+          "name": "Techno",
+          "priceNew": 28000,
+          "priceUsed": 19750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 18250,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 17150,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 16050,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 15150,
+            "year": "2029"
+          },
+          {
+            "percentage": 78,
+            "value": 14250,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 model in 2026 means you're getting a car that's already absorbed the steepest part of its depreciation curve. From this point, the value loss will be more gradual, making it a smart purchase if you plan to keep it for a few years. It's still modern enough to have good features and reliability, but without the 'new car' price tag.",
+        "totalValueLostPercent": 22
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 28500,
+          "price": 17995,
+          "source": "AutoTrader",
+          "title": "2022 Renault Kangoo 1.3 TCe Equilibre 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 32100,
+          "price": 17450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Renault Kangoo 1.3 TCe Equilibre MPV",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 25000,
+          "price": 18690,
+          "source": "Independent Dealer",
+          "title": "2022 Renault Kangoo 1.3 TCe Techno 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

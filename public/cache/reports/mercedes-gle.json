@@ -1,0 +1,159 @@
+{
+  "carName": "Mercedes GLE",
+  "slug": "mercedes-gle",
+  "generatedAt": "2026-03-24T15:47:51.382Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes GLE",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "272 hp (GLE 350d)",
+        "mpg": "38-42 mpg combined",
+        "reliabilityScore": "Mercedes-Benz generally offers good build quality, but complex electronics can sometimes lead to issues. The GLE is considered average to good for reliability in its class.",
+        "safetyRating": "5-star Euro NCAP (2019 for this generation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X5",
+          "Audi Q7",
+          "Volvo XC90"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Air suspension problems (can be costly to fix)",
+          "MBUX infotainment glitches (software updates often resolve these)",
+          "DPF (Diesel Particulate Filter) issues on diesel models if not driven on longer runs regularly",
+          "Minor electrical gremlins (sensors, warning lights)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "AMG Line (GLE 350d)",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes GLE is a fantastic choice if you're looking for a luxurious, comfortable, and spacious SUV. It offers a commanding driving position, a high-quality interior with cutting-edge tech like the MBUX system, and a smooth ride, especially with the optional air suspension. It's a proper premium SUV that feels special, and the diesel engines offer a good balance of power and economy for its size, making it great for longer journeys or family trips.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mercedes GLE 350d AMG Line with around 30-50k miles is typically selling for around \u00a334,995. This represents a significant saving over new price and offers excellent value for a premium SUV that's only 3-4 years old. Prices can vary slightly based on specific options, mileage, and condition, but this is a solid benchmark.",
+        "runningCosts": "For a 2021 GLE 350d, expect fuel costs of around 18-20 pence per mile, assuming diesel at \u00a31.50/litre and 38-42 MPG. Road tax (VED) will be \u00a3580 per year until April 2026 (as it's still within the 5-year luxury car surcharge period for cars over \u00a340k new), dropping to \u00a3190 per year thereafter. Insurance will be on the higher side due to its premium status and performance, so get quotes specific to your circumstances.",
+        "targetPrice": 34995,
+        "trimReasoning": "The AMG Line trim is definitely the sweet spot for the GLE. It gives you that sporty, aggressive look with larger alloy wheels and AMG styling cues, which really enhances the car's presence. Inside, you get a fantastic blend of luxury and tech, with the impressive MBUX infotainment system and comfortable, supportive seats. The 350d engine offers a great balance of power and efficiency, making it a strong performer without being overly thirsty. It's the most popular trim for a reason, offering the best blend of features, looks, and resale value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "20-inch AMG alloy wheels",
+            "MBUX infotainment system with two 12.3-inch screens",
+            "Heated front seats",
+            "Artico leather upholstery",
+            "Parking Package with reversing camera",
+            "LED High Performance headlamps"
+          ],
+          "name": "GLE 300d AMG Line",
+          "priceNew": 62000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "All features of 300d AMG Line",
+            "More powerful 3.0L V6 diesel engine",
+            "Often includes additional optional extras as standard or frequently chosen by original buyers"
+          ],
+          "name": "GLE 350d AMG Line",
+          "priceNew": 67000,
+          "priceUsed": 34995
+        },
+        {
+          "features": [
+            "All features of AMG Line",
+            "Burmester surround sound system",
+            "Multibeam LED headlights",
+            "Panoramic sliding sunroof",
+            "360-degree camera",
+            "Augmented reality for navigation"
+          ],
+          "name": "GLE 350de AMG Line Premium (Plug-in Hybrid)",
+          "priceNew": 72000,
+          "priceUsed": 39000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2611.25,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 34995,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 31500,
+            "year": "2027"
+          },
+          {
+            "percentage": 18,
+            "value": 28700,
+            "year": "2028"
+          },
+          {
+            "percentage": 25,
+            "value": 26400,
+            "year": "2029"
+          },
+          {
+            "percentage": 30,
+            "value": 24550,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Mercedes GLE at 3-5 years old, like a 2021 model in 2026, is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, offering better value retention for your ownership period compared to buying new or nearly new.",
+        "totalValueLostPercent": 29.85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 34500,
+          "source": "AutoTrader",
+          "title": "2021 Mercedes-Benz GLE 350d AMG Line 4MATIC",
+          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 33995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Mercedes GLE 350d AMG Line Premium Auto",
+          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 39000,
+          "price": 36000,
+          "source": "Independent Dealer",
+          "title": "2021 Mercedes-Benz GLE 350d AMG Line 4MATIC",
+          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

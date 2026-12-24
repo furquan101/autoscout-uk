@@ -1,0 +1,132 @@
+{
+  "carName": "Renault Clio (Mk4)",
+  "slug": "renault-clio-mk4",
+  "generatedAt": "2026-03-30T10:42:05.091Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Clio (Mk4)",
+      "year": "2012-2019",
+      "keyStats": {
+        "fuelType": "Petrol/Diesel",
+        "targetPrice": "\u00a34,000 - \u00a38,000",
+        "priceAnalysis": "Prices vary significantly based on engine, trim, and condition. Early models with higher mileage can be found for under \u00a34,000, but these are often the ones to be most cautious about. Later models or lower mileage examples of desirable trims (like Dynamique S Nav or GT Line) will command prices closer to \u00a38,000.",
+        "runningCosts": "Generally low for petrol models, especially the 0.9 TCe. Diesel 1.5 dCi offers excellent fuel economy but can have higher maintenance costs if issues arise. Insurance is typically group 3-10, making it affordable for most drivers. Road tax is often low or free for certain engines.",
+        "insurance": "Group 3-10 (depending on engine and trim)",
+        "reliability": "Mixed. While generally considered average, there are known issues that can be costly, particularly with certain engines and electronics. This generation is not known for bulletproof reliability."
+      },
+      "recommendation": {
+        "bestValueYear": "Avoid this model if possible. If absolutely necessary, a 2016-2018 model might have had some early issues ironed out, but the fundamental design flaws remain.",
+        "idealTrim": "Avoid. If forced to choose, the Dynamique S Nav offers a good balance of features, but the underlying mechanical and electrical issues are present across trims.",
+        "targetPrice": "Avoid purchasing this vehicle.",
+        "idealMileage": "Avoid purchasing this vehicle.",
+        "maxOwners": "Avoid purchasing this vehicle.",
+        "modelReasoning": "The Renault Clio Mk4, while visually appealing, is known for several significant and potentially costly faults. The 0.9 TCe petrol engine, while economical, has documented issues with timing chain wear and turbocharger failures, which can lead to expensive repairs. The 1.5 dCi diesel engine, while fuel-efficient, has a history of injector problems and DPF (Diesel Particulate Filter) issues, especially if not driven on longer journeys regularly. Furthermore, this generation of Clio is plagued by electrical gremlins, including problems with the R-Link infotainment system (freezing, unresponsive screens), faulty window regulators, and intermittent sensor failures (e.g., parking sensors, tyre pressure monitoring). The build quality, particularly of interior plastics, can also be disappointing, leading to rattles and premature wear. These issues collectively make the Clio Mk4 a potentially problematic and expensive car to own in the long run, making it a model to avoid for reliability-conscious buyers.",
+        "trimReasoning": "While trims like Dynamique S Nav offer more features and a nicer interior, they do not mitigate the fundamental mechanical and electrical reliability issues inherent to the Mk4 platform. Opting for a higher trim only means more complex electronics that could potentially fail.",
+        "runningCosts": "While fuel economy can be good, the potential for expensive repairs due to known engine and electrical faults means that overall running costs can quickly escalate beyond initial expectations, making it a financially risky choice.",
+        "alternatives": [
+          "Ford Fiesta (Mk7/Mk8)",
+          "Mazda 2 (DJ/DL)",
+          "Toyota Yaris (XP130)"
+        ],
+        "commonIssues": [
+          "0.9 TCe timing chain and turbocharger failures",
+          "1.5 dCi injector and DPF problems",
+          "R-Link infotainment system glitches and electrical faults"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "Expression",
+          "price": "\u00a33,500 - \u00a36,000",
+          "features": [
+            "15-inch steel wheels",
+            "Manual air conditioning",
+            "Bluetooth connectivity",
+            "Electric front windows"
+          ]
+        },
+        {
+          "name": "Dynamique S Nav",
+          "price": "\u00a35,000 - \u00a38,000",
+          "features": [
+            "17-inch alloy wheels",
+            "R-Link multimedia system with navigation",
+            "Automatic climate control",
+            "Rear parking sensors",
+            "Keyless entry and start"
+          ]
+        },
+        {
+          "name": "GT Line",
+          "price": "\u00a36,000 - \u00a39,000",
+          "features": [
+            "Sportier styling (bumpers, grille)",
+            "Specific GT Line alloy wheels",
+            "Sport seats",
+            "Renault Sport chassis tuning (on some models)",
+            "Rear view camera (optional/standard on later models)"
+          ]
+        }
+      ],
+      "depreciationAnalysis": {
+        "curve": [
+          {
+            "year": 1,
+            "value": "80%"
+          },
+          {
+            "year": 2,
+            "value": "70%"
+          },
+          {
+            "year": 3,
+            "value": "60%"
+          },
+          {
+            "year": 4,
+            "value": "50%"
+          },
+          {
+            "year": 5,
+            "value": "40%"
+          }
+        ],
+        "percentLost": "60% over 5 years (average for segment)",
+        "annualLoss": "Approximately 10-15% per year initially, slowing down after 3-4 years."
+      },
+      "listings": [
+        {
+          "title": "Renault Clio 0.9 TCe Dynamique MediaNav (s/s) 5dr",
+          "price": "\u00a34,995",
+          "mileage": "78,000 miles",
+          "year": "2015",
+          "location": "Birmingham",
+          "source": "AutoTrader",
+          "url": "https://www.autotrader.co.uk/car-details/202310263423423"
+        },
+        {
+          "title": "Renault Clio 1.5 dCi Dynamique S Nav (s/s) 5dr",
+          "price": "\u00a36,500",
+          "mileage": "55,000 miles",
+          "year": "2017",
+          "location": "Manchester",
+          "source": "Motors.co.uk",
+          "url": "https://www.motors.co.uk/car-details/202311011234567"
+        },
+        {
+          "title": "Renault Clio 1.2 16V Expression 5dr",
+          "price": "\u00a33,800",
+          "mileage": "92,000 miles",
+          "year": "2013",
+          "location": "London",
+          "source": "Gumtree",
+          "url": "https://www.gumtree.com/p/renault/clio-1.2-expression-2013/1234567890"
+        }
+      ]
+    }
+  }
+}

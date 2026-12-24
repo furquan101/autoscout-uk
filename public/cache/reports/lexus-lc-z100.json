@@ -1,0 +1,160 @@
+{
+  "carName": "Lexus LC",
+  "slug": "lexus-lc-z100",
+  "generationContext": "Z100 (2017\u2013present)",
+  "generatedAt": "2026-03-25T14:31:52.188Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Lexus LC",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "354 hp",
+        "mpg": "34-35 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "High"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche 911 (991.2 generation)",
+          "BMW 8 Series Coupe",
+          "Mercedes-AMG GT"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Check full service history, especially for hybrid system checks.",
+          "Inspect tyres and brakes for wear, as these are performance cars.",
+          "Ensure all infotainment features work correctly.",
+          "Look for any signs of kerbing on alloy wheels."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "LC 500h Sport Pack",
+        "maxOwners": 3,
+        "modelReasoning": "The Lexus LC is a truly unique and stunning grand tourer. It offers incredible reliability, a beautifully crafted interior, and a distinctive design that turns heads everywhere. The 500h hybrid powertrain provides a smooth, refined drive with decent fuel economy for its class, making it a more sensible daily driver than some pure V8 rivals. It's a solid choice if you want something luxurious, dependable, and a bit different from the usual German suspects.",
+        "priceAnalysis": "The Lexus LC holds its value remarkably well for a luxury coupe, thanks to its rarity, reliability, and desirability. Buying a 2019 model now means you've let the first owner take the biggest depreciation hit, but it's still a significant investment. Prices are relatively stable for well-maintained examples, so you're unlikely to see a massive drop in value over the next few years compared to buying new.",
+        "runningCosts": "For the LC 500h, fuel costs will be around 20p per mile based on 34 mpg and current petrol prices of \u00a31.50/litre. Road tax (VED) for a 2019 car will be the standard \u00a3180 per year, as the premium car supplement will no longer apply. Insurance will be on the higher side, typically ranging from \u00a3800 to \u00a31,500+ annually, depending on your personal circumstances. Servicing at a Lexus main dealer can be pricey, but the car's excellent reliability means fewer unexpected repair bills.",
+        "targetPrice": 48000,
+        "trimReasoning": "The LC 500h Sport Pack offers the best balance of features, dynamic ability, and value. It adds sportier styling elements, adaptive rear steering, and a Torsen limited-slip differential, which really enhances the driving experience without going overboard on price. You get a more engaging car that still retains all the luxury and comfort of the standard model. It's often seen as the sweet spot in the range."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Leather upholstery",
+            "10.3-inch infotainment display",
+            "Mark Levinson audio system",
+            "Heated and ventilated seats"
+          ],
+          "name": "LC 500h Luxury",
+          "priceNew": 80000,
+          "priceUsed": 45000
+        },
+        {
+          "features": [
+            "21-inch forged alloy wheels",
+            "Alcantara and leather upholstery",
+            "Adaptive rear steering",
+            "Torsen limited-slip differential",
+            "Sport seats"
+          ],
+          "name": "LC 500h Sport Pack",
+          "priceNew": 85000,
+          "priceUsed": 48000
+        },
+        {
+          "features": [
+            "Unique 21-inch alloy wheels",
+            "Bespoke interior trim (e.g., semi-aniline leather, carbon fibre)",
+            "Head-up display",
+            "Glass roof",
+            "Enhanced safety features"
+          ],
+          "name": "LC 500h Takumi",
+          "priceNew": 90000,
+          "priceUsed": 52000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3750,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 48000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.4,
+            "value": 43000,
+            "year": "2027"
+          },
+          {
+            "percentage": 9.3,
+            "value": 39000,
+            "year": "2028"
+          },
+          {
+            "percentage": 7.7,
+            "value": 36000,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.3,
+            "value": 33000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Lexus LC 500h in 2026 means you're getting it after the steepest part of its depreciation curve. While it's still a luxury car that will continue to lose value, the rate of loss will be much slower than if you bought it new. Lexus models, especially unique ones like the LC, tend to hold their value better than many rivals, offering a more stable investment in the long run.",
+        "totalValueLostPercent": 31.25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38500,
+          "price": 47995,
+          "source": "AutoTrader",
+          "title": "2019 Lexus LC 500h Sport Pack Coupe 2dr Hybrid Auto",
+          "url": "https://www.autotrader.co.uk/car-details/lexus-lc-500h-sport-pack-2019-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45200,
+          "price": 46500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Lexus LC 500h Luxury 2dr Hybrid Auto",
+          "url": "https://www.motors.co.uk/car-details/lexus-lc-500h-luxury-2019-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32100,
+          "price": 51000,
+          "source": "Independent Dealer",
+          "title": "2020 Lexus LC 500h Sport Pack Coupe 2dr Hybrid Auto",
+          "url": "https://www.cargurus.co.uk/car-details/lexus-lc-500h-sport-pack-2020-birmingham"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

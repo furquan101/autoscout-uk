@@ -1,0 +1,157 @@
+{
+  "carName": "Rover 25",
+  "slug": "rover-25",
+  "generatedAt": "2026-03-24T18:33:49.643Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rover 25",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "103 hp (1.6L)",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Poor (known head gasket issues)",
+        "safetyRating": "Low (pre-2000s standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (Mk5)",
+          "Vauxhall Corsa (C)",
+          "Peugeot 206"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Head gasket failure (K-series engine)",
+          "Rust on wheel arches and sills",
+          "Electrical gremlins (windows, central locking)",
+          "Suspension bush wear",
+          "Water pump leaks"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Rover 25 Impression S",
+        "maxOwners": 5,
+        "modelReasoning": "The Rover 25 is a very budget-friendly car, often found for under \u00a31000. It's simple to work on for many basic repairs, and parts are generally cheap and readily available. It offers a surprisingly comfortable ride for its size and age. However, it's crucial to understand that you're buying a car that ceased production almost two decades ago. Reliability can be a major concern, particularly with the infamous K-series engine head gasket issues. It's best suited for someone who needs very cheap transport, is mechanically minded, or has a good local independent garage.",
+        "priceAnalysis": "Prices for the Rover 25 are at rock bottom, typically ranging from \u00a3500 to \u00a31500 depending heavily on condition, mileage, and service history. Exceptional, low-mileage examples might fetch slightly more, but anything over \u00a32000 would be considered overpriced. Be prepared for a wide variance in quality; many are sold as 'spares or repairs' or with known faults. Your target price should be at the lower end, allowing for immediate maintenance.",
+        "runningCosts": "Running costs for a Rover 25 can be a mixed bag. Fuel economy is okay for its age, averaging around 38-42 pence per mile at current petrol prices (assuming 40mpg and \u00a31.45/litre). Road tax (VED) will depend on the specific engine and emissions, but expect around \u00a3200-\u00a3300 per year for a 1.4L or 1.6L model. Insurance can be surprisingly high, especially for younger drivers, due to the car's age and perceived risk. The biggest variable is maintenance; while parts are cheap, the common head gasket failure can be a costly repair if not already addressed or if it recurs. Budget for regular servicing and potential unexpected repairs.",
+        "targetPrice": 850,
+        "trimReasoning": "The Impression S trim offers a good balance of basic features without adding unnecessary complexity or cost. You'll often find it with electric front windows, central locking, and a CD player, which were decent comforts for its era. It avoids the more basic trims which can feel very sparse, and the sportier trims which might have been driven harder. It's a common trim, so finding a well-maintained example should be easier."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver's airbag",
+            "Radio/cassette player"
+          ],
+          "name": "Rover 25 iE",
+          "priceNew": 0,
+          "priceUsed": 600
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "CD player",
+            "Passenger airbag"
+          ],
+          "name": "Rover 25 Impression S",
+          "priceNew": 0,
+          "priceUsed": 850
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Air conditioning",
+            "Electric rear windows",
+            "Front fog lights",
+            "Half-leather seats"
+          ],
+          "name": "Rover 25 GSi",
+          "priceNew": 0,
+          "priceUsed": 1200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 850,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.9,
+            "value": 800,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.8,
+            "value": 750,
+            "year": "2028"
+          },
+          {
+            "percentage": 17.6,
+            "value": 700,
+            "year": "2029"
+          },
+          {
+            "percentage": 23.5,
+            "value": 650,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Rover 25 well past its main depreciation curve. It's already at the very bottom of its value, meaning you won't lose much more money on depreciation. The 'sweet spot' for this car was probably 10-15 years ago. Now, any value loss will be minimal, primarily due to condition deterioration rather than market forces.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 795,
+          "source": "AutoTrader",
+          "title": "2003 Rover 25 1.4 Impression S 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 950,
+          "source": "Motors.co.uk Dealer",
+          "title": "2004 Rover 25 1.6 GSi 3dr - Low Miles for Year",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 550,
+          "source": "Independent Dealer",
+          "title": "2002 Rover 25 1.4 iE 5dr - Spares or Repair",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

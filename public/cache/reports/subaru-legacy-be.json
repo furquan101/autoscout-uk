@@ -1,0 +1,163 @@
+{
+  "carName": "Subaru Legacy",
+  "slug": "subaru-legacy-be",
+  "generationContext": "BE/BH (3rd Generation) (2000\u20132003)",
+  "generatedAt": "2026-03-25T18:10:24.327Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Subaru Legacy",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "156 hp (2.5L engine)",
+        "mpg": "25-30 MPG",
+        "reliabilityScore": "Good (with proper maintenance)",
+        "safetyRating": "Older safety tech, not comparable to modern Euro NCAP ratings."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda CR-V (1st/2nd Gen)",
+          "Toyota RAV4 (1st/2nd Gen)",
+          "Volvo V70 (2nd Gen)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Head gasket failure (especially on 2.5L EJ25 engines)",
+          "Rust on sills, wheel arches, and subframe",
+          "Suspension bush wear",
+          "Power steering pump leaks",
+          "Catalytic converter issues"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "2.5 GX",
+        "maxOwners": 4,
+        "modelReasoning": "The Subaru Legacy from this era (3rd Gen BE/BH, 2000-2003) is a bit of a hidden gem if you're looking for a robust, reliable, and practical estate car with permanent all-wheel drive. It's built like a tank, handles well in all weathers, and the boxer engine gives it a unique character. While it's an older car, a well-maintained example can still offer many years of dependable service, making it a solid choice for someone needing a workhorse that won't break the bank to buy.",
+        "priceAnalysis": "For a car of this age, prices are very low, meaning most of its depreciation has already happened. You're looking at a few thousand pounds for a good example, which is excellent value for the capability and build quality you get. The market for these is driven more by condition and service history than by specific year within the generation.",
+        "runningCosts": "Running costs for a 2.5L petrol AWD car from this era will be moderate. Fuel economy is around 25-30 MPG, so at current petrol prices (around \u00a31.45/litre), you're looking at roughly 23-26 pence per mile. Road tax (VED) for a 2003 model will be in the higher band, typically around \u00a3340 per year. Insurance will vary but should be reasonable for an older, less desirable car to thieves. Factor in potential maintenance for an older vehicle, especially if the common issues haven't been addressed.",
+        "targetPrice": 2800,
+        "trimReasoning": "The 2.5 GX trim offers the best balance of features, power, and availability. It typically comes with a decent level of equipment like air conditioning, electric windows, and often a sunroof, without the added complexity or rarity of the GT or the slightly higher purchase price of the Outback. The 2.5L engine provides ample power for daily driving and motorway cruising, though you'll need to be vigilant about its known head gasket issues, ensuring any potential purchase has had this addressed or is in good health."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "2.0L Boxer Engine",
+            "Manual or Automatic Gearbox",
+            "Permanent All-Wheel Drive",
+            "Electric Windows",
+            "Air Conditioning"
+          ],
+          "name": "2.0 GL",
+          "priceNew": 18500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "2.5L Boxer Engine",
+            "Manual or Automatic Gearbox",
+            "Permanent All-Wheel Drive",
+            "Climate Control",
+            "Alloy Wheels",
+            "CD Player"
+          ],
+          "name": "2.5 GX",
+          "priceNew": 21500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "3.0L H6 Boxer Engine",
+            "Automatic Gearbox",
+            "Increased Ground Clearance",
+            "Leather Interior (often)",
+            "Cruise Control",
+            "Roof Rails"
+          ],
+          "name": "3.0 Outback H6",
+          "priceNew": 26000,
+          "priceUsed": 3200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2800,
+            "year": "2026"
+          },
+          {
+            "percentage": 89,
+            "value": 2500,
+            "year": "2027"
+          },
+          {
+            "percentage": 79,
+            "value": 2200,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 1900,
+            "year": "2029"
+          },
+          {
+            "percentage": 57,
+            "value": 1600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car this old, the vast majority of its depreciation has already occurred. You're buying it at or very near its floor value. Any further loss will be minimal in absolute terms, making it a very cost-effective purchase if you plan to keep it for a few years. The 'sweet spot' is now, as long as you find a well-maintained example.",
+        "totalValueLostPercent": 43
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 115000,
+          "price": 2495,
+          "source": "AutoTrader",
+          "title": "2003 Subaru Legacy 2.5 GX Estate AWD",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Glasgow",
+          "mileage": 130000,
+          "price": 1999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Subaru Legacy 2.0 GL Estate Manual",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 3150,
+          "source": "Independent Dealer",
+          "title": "2003 Subaru Legacy 3.0 Outback H6 Auto",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

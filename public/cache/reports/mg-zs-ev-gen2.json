@@ -1,0 +1,158 @@
+{
+  "carName": "MG ZS EV",
+  "slug": "mg-zs-ev-gen2",
+  "generationContext": "2nd Generation (2021\u2013present)",
+  "generatedAt": "2026-03-25T14:51:35.150Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG ZS EV",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "156 hp",
+        "mpg": "3.1 mi/kWh (real-world)",
+        "reliabilityScore": "Good (backed by 7yr/80k mile warranty)",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (40kWh/62kWh)",
+          "Vauxhall Corsa-e",
+          "MG4 EV"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment system can be a bit slow or glitchy sometimes.",
+          "DC rapid charging speed (max 76kW) is slower than some newer rivals.",
+          "Real-world range can drop noticeably in very cold weather or at sustained motorway speeds.",
+          "Some minor interior trim rattles have been reported by a few owners."
+        ],
+        "idealMileage": "30,000\n\n\u201350,000 miles",
+        "idealTrim": "Trophy (50.3kWh)",
+        "maxOwners": 2,
+        "modelReasoning": "The MG ZS EV is a fantastic choice if you're looking for an affordable, practical, and well-equipped electric SUV. It's a solid family car with a decent boot and good passenger space. MG's generous 7-year/80,000-mile warranty gives great peace of mind, especially for an EV, covering the battery too. The 2nd generation (from 2021 onwards) brought a bigger 50.3kWh battery and faster charging, making it much more usable than the earlier model. It's liquid-cooled, which is great for battery longevity and health.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the ZS EV excellent value. For a 2022 mid-trim 50.3kWh model with 30-50k miles, you should be looking to pay around \u00a313,000. This price reflects the general softening of the used EV market. The 50.3kWh battery, being liquid-cooled, shows good health retention, with typical 3-4 year old models still having over 90% State of Health (SoH). This means you're getting most of the original usable capacity.",
+        "runningCosts": "Running an MG ZS EV is very cost-effective, especially if you can charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 8p per mile, which works out to roughly \u00a3800 a year for 10,000 miles. However, if you have a smart meter and use an off-peak EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 2.9p per mile, or just \u00a3294 a year for 10,000 miles. That's a saving of over \u00a3500 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, so always get a few quotes.",
+        "targetPrice": 13000,
+        "trimReasoning": "The Trophy trim offers the best balance of features and value. It adds some nice-to-haves over the entry-level SE, like a 360-degree parking camera, heated front seats, a panoramic sunroof, and a more advanced infotainment system, without jumping to the higher price point of the Long Range battery models. For most daily driving and occasional longer trips, the 50.3kWh battery in the Trophy is perfectly adequate, and you'll save a fair bit compared to the 72.6kWh Long Range version."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "10.1-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "LED headlights",
+            "Adaptive cruise control"
+          ],
+          "name": "SE (50.3kWh)",
+          "priceNew": 29000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "360-degree parking camera",
+            "Heated front seats",
+            "Panoramic sunroof",
+            "Wireless phone charging",
+            "Blind spot monitoring"
+          ],
+          "name": "Trophy (50.3kWh)",
+          "priceNew": 31000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "Larger 72.6kWh battery",
+            "Longer WLTP range (273 miles)",
+            "All Trophy features"
+          ],
+          "name": "Trophy Long Range (72.6kWh)",
+          "priceNew": 34000,
+          "priceUsed": 15500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 13000,
+            "year": "2026"
+          },
+          {
+            "percentage": 11.54,
+            "value": 11500,
+            "year": "2027"
+          },
+          {
+            "percentage": 21.46,
+            "value": 10200,
+            "year": "2028"
+          },
+          {
+            "percentage": 30.77,
+            "value": 9000,
+            "year": "2029"
+          },
+          {
+            "percentage": 38.46,
+            "value": 8000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old MG ZS EV means you've let the first owner take the biggest hit of depreciation. EVs tend to depreciate quite quickly in their early years, so by buying a 2022 model now, you're getting it at a much more stable point in its value curve. While it will continue to depreciate, the rate should be more predictable and less severe than buying new.",
+        "totalValueLostPercent": 38.46
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 12850,
+          "source": "AutoTrader",
+          "title": "2022 MG ZS EV 50.3kWh Trophy Auto 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 12100,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 MG ZS EV 50.3kWh SE Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/202201011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 13500,
+          "source": "Independent Dealer",
+          "title": "2022 MG ZS EV 50.3kWh Trophy Connect Auto 5dr",
+          "url": "https://www.cardealer.co.uk/car-details/202201011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

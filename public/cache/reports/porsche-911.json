@@ -1,0 +1,167 @@
+{
+  "carName": "Porsche 911",
+  "slug": "porsche-911",
+  "generatedAt": "2026-03-24T17:17:38.145Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Porsche 911",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "380 bhp",
+        "mpg": "28-30 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "Not rated by Euro NCAP (typical for high-end sports cars)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi R8",
+          "Mercedes-AMG GT",
+          "Aston Martin Vantage"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "PDK gearbox issues (rare, but can be costly)",
+          "Brake wear (especially on cars driven hard)",
+          "Tyre wear (high performance tyres are expensive)",
+          "Minor electrical gremlins (infotainment, sensors)",
+          "Stone chips and paint imperfections (due to low stance)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Carrera 3.0 PDK",
+        "maxOwners": 2,
+        "modelReasoning": "The Porsche 911 is an absolute icon for a reason. It offers an incredible blend of performance, everyday usability, and surprisingly strong residual values. It's a driver's car through and through, with precise steering, powerful engines, and a chassis that inspires confidence. While running costs are higher than average, its legendary reliability and desirability mean it holds its value exceptionally well, making it a smart long-term investment for enthusiasts.",
+        "priceAnalysis": "The Porsche 911, especially the 992 generation (2019 onwards), defies typical depreciation curves. Used prices for well-maintained examples often hover near or even above their original RRP, particularly for desirable specs. The \u00a390,100 anchor for a 2021 Carrera 3.0 PDK with 30-50k miles is a realistic starting point. Expect to pay a premium for lower mileage, higher specification, or 'S' and 'GTS' models. Prices are relatively stable for these cars, so don't expect huge bargains, but a well-negotiated deal might save you a few thousand.",
+        "runningCosts": "Running a 911 isn't cheap! Fuel costs for a 28-30 mpg petrol car at current UK prices (around \u00a31.50/litre for Super Unleaded) would be roughly 23-25 pence per mile. Road tax (VED) for a car registered after April 2017 is \u00a3190 per year, plus an additional 'luxury car' supplement of \u00a3390 for five years (from the second year of registration) if the car was over \u00a340,000 new, making it \u00a3580 for years 2-6. Insurance will be significant, likely \u00a31,000-\u00a33,000+ per year depending on age, location, and no-claims bonus. Servicing is also premium-priced, with major services potentially costing over \u00a31,000.",
+        "targetPrice": 90100,
+        "trimReasoning": "The Carrera 3.0 PDK is often considered the sweet spot in the 911 range for many. It offers fantastic performance with its 380 bhp twin-turbo flat-six, the superb PDK automatic gearbox, and all the essential Porsche driving dynamics without the significant price jump of the 'S' or 'GTS' models. It's still incredibly fast and engaging, but slightly more comfortable and less overtly track-focused than its more powerful siblings, making it a brilliant everyday sports car that retains its value exceptionally well."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.0L Twin-Turbo Flat-Six (380 bhp)",
+            "PDK Automatic Gearbox",
+            "Porsche Active Suspension Management (PASM)",
+            "19-inch Front / 20-inch Rear Alloy Wheels",
+            "LED Headlights",
+            "Porsche Communication Management (PCM) with Navigation",
+            "Partial Leather Interior"
+          ],
+          "name": "Carrera 3.0 PDK",
+          "priceNew": 85000,
+          "priceUsed": 85000
+        },
+        {
+          "features": [
+            "3.0L Twin-Turbo Flat-Six (444 bhp)",
+            "PDK Automatic Gearbox",
+            "Porsche Active Suspension Management (PASM)",
+            "20-inch Front / 21-inch Rear Alloy Wheels",
+            "Sport Chrono Package (optional but common)",
+            "Larger Brakes",
+            "Full Leather Interior (optional but common)"
+          ],
+          "name": "Carrera S 3.0 PDK",
+          "priceNew": 95000,
+          "priceUsed": 98000
+        },
+        {
+          "features": [
+            "3.0L Twin-Turbo Flat-Six (444 bhp)",
+            "PDK Automatic Gearbox",
+            "All-Wheel Drive",
+            "Porsche Active Suspension Management (PASM)",
+            "20-inch Front / 21-inch Rear Alloy Wheels",
+            "Wider Rear Track",
+            "Larger Brakes",
+            "Full Leather Interior (optional but common)"
+          ],
+          "name": "Carrera 4S 3.0 PDK",
+          "priceNew": 100000,
+          "priceUsed": 102000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3025,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 90100,
+            "year": "2026"
+          },
+          {
+            "percentage": 2.33,
+            "value": 88000,
+            "year": "2027"
+          },
+          {
+            "percentage": 4.99,
+            "value": 85500,
+            "year": "2028"
+          },
+          {
+            "percentage": 8.99,
+            "value": 82000,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.43,
+            "value": 78000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 911's depreciation curve is remarkably flat, especially for well-maintained examples of the current 992 generation. Buying a 3-5 year old model like a 2021 Carrera means the initial steep drop from new has already occurred, but the car is still modern and highly desirable. You'll likely experience minimal further depreciation over the next few years, making it a very strong investment compared to most other cars.",
+        "totalValueLostPercent": 13.43
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 32000,
+          "price": 91500,
+          "source": "AutoTrader",
+          "title": "2021 Porsche 911 Carrera 3.0 PDK - Sports Chrono",
+          "url": "https://www.autotrader.co.uk/car-details/2021/porsche/911/carrera/pdk"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Manchester",
+          "mileage": 40000,
+          "price": 89900,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Porsche 911 992 Carrera 3.0 PDK - Full Porsche History",
+          "url": "https://www.motors.co.uk/car-details/2021/porsche/911/carrera/pdk"
+        },
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 87950,
+          "source": "Independent Dealer",
+          "title": "2021 Porsche 911 Carrera 3.0 Auto - Low Owners",
+          "url": "https://www.cargurus.co.uk/car-details/2021/porsche/911/carrera/pdk"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

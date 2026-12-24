@@ -1,0 +1,325 @@
+{
+  "Volkswagen T-Roc (1st Generation)::a11": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Volkswagen T-Roc (1st Generation)",
+      "genCode": "a11",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Electric parking brake can be unintentionally released.",
+          "source": "DVSA",
+          "url": "https://www.gov.uk/check-vehicle-recall/recall-information?recall_number=R/2018/301"
+        },
+        {
+          "issue": "Rear seat bench welded connection may not be correctly performed.",
+          "source": "DVSA",
+          "url": "https://www.gov.uk/check-vehicle-recall/recall-information?recall_number=R/2018/352"
+        }
+      ],
+      "reasoning": "Multiple open safety recalls for critical components such as the electric parking brake, rear seat bench welding, engine compartment covers with potential fire risk, and faulty seatbelt retractors affect various model years within the first generation.",
+      "citationsCount": 2
+    }
+  },
+  "Kia Niro (1st Generation)::de": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Kia Niro (1st Generation)",
+      "genCode": "de",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "The Kia Niro (1st Generation, 2016-2022) is subject to an open NHTSA recall (23V-534) for a hydraulic clutch actuator defect that can lead to an engine compartment fire, affecting model years 2017-2022, and is also the subject of an ongoing class-action lawsuit for the same issue.",
+      "citationsCount": 0
+    }
+  },
+  "Honda CR-V (5th Generation)::gen5": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Honda CR-V (5th Generation)",
+      "genCode": "gen5",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "The 5th generation Honda CR-V is subject to documented international recalls for fuel pump failures that can cause engine stalling, a US class-action settlement for severe oil dilution issues in its 1.5L turbocharged engine leading to premature wear and potential failure, and a class-action lawsuit regarding malfunctioning automatic emergency braking systems, all of which pose significant safety and reliability risks.",
+      "citationsCount": 0
+    }
+  },
+  "Toyota C-HR (1st Generation)::gen1": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Toyota C-HR (1st Generation)",
+      "genCode": "gen1",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "No documented, authoritative, UK-specific major issues leading to an explicit 'do not buy' verdict or a currently open, dangerous DVSA recall for the entire 1st generation (2016-2023) were found from the specified authoritative sources.",
+      "citationsCount": 0
+    }
+  },
+  "Toyota Corolla (E210)::e210": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Toyota Corolla (E210)",
+      "genCode": "e210",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Brake actuator Skid control ECU reprogram (Recall R/2024/463)",
+          "source": "GOV.UK (DVSA)",
+          "url": "https://www.gov.uk/check-vehicle-recall"
+        },
+        {
+          "issue": "DCM may not complete shutdown process, making e-Call function unavailable (Recall R/2023/279)",
+          "source": "GOV.UK (DVSA)",
+          "url": "https://www.gov.uk/check-vehicle-recall"
+        }
+      ],
+      "reasoning": "The Toyota Corolla (E210) 2023 model year has open DVSA safety recalls concerning the brake actuator/skid control ECU and the e-Call system, which are critical safety functions.",
+      "citationsCount": 2
+    }
+  },
+  "Toyota Yaris (4th Generation)::mk4": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Toyota Yaris (4th Generation)",
+      "genCode": "mk4",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "Authoritative UK sources and recall databases do not indicate any currently open, genuinely disqualifying major safety or reliability issues specific to the 4th generation Toyota Yaris (2020-current) that would warrant blocking it from a 'Best Buys' list.",
+      "citationsCount": 0
+    }
+  },
+  "Suzuki Swift (Mk3 (ZC/ZD))::zc33s": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Suzuki Swift (Mk3 (ZC/ZD))",
+      "genCode": "zc33s",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Diesel NOx Emissions Group Litigation (defeat devices)",
+          "source": "Pogust Goodhead, GOV.UK",
+          "url": "https://mydieselclaim.com, https://www.gov.uk/guidance/group-litigation-orders"
+        }
+      ],
+      "reasoning": "The Suzuki Swift (Mk3 (ZC/ZD)) is subject to a UK class action lawsuit concerning diesel NOx emissions defeat devices, representing a significant, authoritative issue impacting the vehicle's compliance and potential value.",
+      "citationsCount": 1
+    }
+  },
+  "Toyota RAV4 (XA50)::xa50": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Toyota RAV4 (XA50)",
+      "genCode": "xa50",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "High-voltage cable corrosion on AWD models leading to catastrophic failure and repair costs exceeding £10,000, with inconsistent warranty coverage.",
+          "source": "Autocar",
+          "url": "https://www.autocar.co.uk/car-review/toyota/rav4/reliability-common-problems"
+        }
+      ],
+      "reasoning": "The Toyota RAV4 XA50 AWD models have a documented issue with high-voltage cable corrosion leading to catastrophic failure and repair costs exceeding £10,000, with inconsistent warranty coverage, as reported by Autocar.",
+      "citationsCount": 1
+    }
+  },
+  "Mazda CX-5 (2nd Generation)::kf": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Mazda CX-5 (2nd Generation)",
+      "genCode": "kf",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "Despite some reported issues with the diesel engine variant and US-based recalls for specific model years, there is no documented, authoritative, UK-specific major issue that warrants blocking the entire second generation of the Mazda CX-5.",
+      "citationsCount": 0
+    }
+  },
+  "Mercedes GLA (X156)::x156": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Mercedes GLA (X156)",
+      "genCode": "x156",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "While there are ongoing UK class-action lawsuits regarding Mercedes-Benz diesel emissions, these do not meet the criteria for a genuinely disqualifying issue such as an ongoing safety risk or catastrophic powertrain failure rate for the entire GLA (X156) generation, and no explicit 'do not buy' verdicts from specified UK authoritative sources were found.",
+      "citationsCount": 0
+    }
+  },
+  "BMW 1 Series (F40)::f40": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "BMW 1 Series (F40)",
+      "genCode": "f40",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "While some recalls and potential issues like timing chain wear have been noted for specific model years or engine variants within the BMW 1 Series (F40) generation, there is no documented, authoritative, UK-specific 'Don't Buy' ruling or currently open DVSA recall that broadly disqualifies the entire generation based on the strict criteria provided.",
+      "citationsCount": 0
+    }
+  },
+  "Audi Q5 (2nd Generation (FY))::fy": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Audi Q5 (2nd Generation (FY))",
+      "genCode": "fy",
+      "verdict": "recommend",
+      "confidence": 0,
+      "blockingIssues": [],
+      "reasoning": "No unambiguous, authoritative, UK-specific evidence of a major disqualifying issue or open DVSA recall was found for the Audi Q5 (2nd Generation (FY) 2017-current) that meets the strict blocking criteria.",
+      "citationsCount": 0
+    }
+  },
+  "Audi Q3 (2nd Generation)::f3": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Audi Q3 (2nd Generation)",
+      "genCode": "f3",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "While some common issues like sunroof leaks and water pump failures have been reported for specific model years, and several DVSA recalls exist, there is no documented, authoritative, UK-specific 'Don't Buy' ruling or currently open and dangerous recall for the entire 2nd generation Audi Q3 that meets the strict blocking criteria.",
+      "citationsCount": 0
+    }
+  },
+  "Nissan X-Trail (Gen 3 (T32))::t32": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Nissan X-Trail (Gen 3 (T32))",
+      "genCode": "t32",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Diesel NOx emissions 'defeat devices' leading to a UK class-action lawsuit.",
+          "source": "Pogust Goodhead / Leigh Day (Lead Solicitors in Group Action), Autocar",
+          "url": "https://mydieselclaim.com/nissan-renault-diesel-nox-emissions-group-litigation/, https://www.autocar.co.uk/car-news/industry/13-million-renault-nissan-diesels-cheat-emissions-says-uk-law-firm"
+        }
+      ],
+      "reasoning": "The Nissan X-Trail (T32, 2014-2018 models) is implicated in a UK class-action lawsuit concerning illegal diesel NOx emissions 'defeat devices' which the manufacturer allegedly refused to fix, posing a significant legal and environmental issue for owners.",
+      "citationsCount": 1
+    }
+  },
+  "Hyundai Kona (OS)::os": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Hyundai Kona (OS)",
+      "genCode": "os",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Potential electrical short in the battery leading to fire risk for Kona EV models (2018-2023).",
+          "source": "UK Recalls & Problems (DVSA)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy4A8l-5c_Iye76ocm6C-ztZR6tp0ZF72zChCeWJWf9sesLcCh0AinecNi2NFts2il6Ukp4IU9s_s15nyfHJfvcOgImWZ_BOUZ-iTV2WxzTCxRX9QSaCtyPcNOuCp6oQWa1IMNWvAGMixHDgUNxA=="
+        },
+        {
+          "issue": "Loss of braking assistance (2018-2020 models).",
+          "source": "UK Recalls & Problems (DVSA)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy4A8l-5c_Iye76ocm6C-ztZR6tp0ZF72zChCeWJWf9sesLcCh0AinecNi2NFts2il6Ukp4IU9s_s15nyfHJfvcOgImWZ_BOUZ-iTV2WxzTCxRX9QSaCtyPcNOuCp6oQWa1IMNWvAGMixHDgUNxA=="
+        }
+      ],
+      "reasoning": "The Hyundai Kona (OS) generation is subject to multiple significant safety recalls, including a fire risk for EV models due to battery defects, engine seizing and fire risk for 2.0L petrol models, and loss of braking assistance, affecting a broad range of model years within the specified generation.",
+      "citationsCount": 2
+    }
+  },
+  "Dacia Sandero (Gen3)::bjb": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Dacia Sandero (Gen3)",
+      "genCode": "bjb",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "The Dacia Sandero Gen3 (2021-current) is subject to documented UK-specific safety recalls for a defective high-pressure fuel system with fire risk and a faulty bonnet lock, both of which are genuinely disqualifying safety issues affecting models within the specified generation.",
+      "citationsCount": 0
+    }
+  },
+  "Volkswagen Golf (Mk8)::mk8": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Volkswagen Golf (Mk8)",
+      "genCode": "mk8",
+      "verdict": "recommend",
+      "confidence": 0.9,
+      "blockingIssues": [],
+      "reasoning": "While early Volkswagen Golf Mk8 models faced widespread criticism for infotainment and software glitches, and some mechanical issues have been reported, there is no unambiguous, authoritative evidence from UK-specific sources like an open DVSA recall, a 'Don't Buy' ruling from Which?, or an explicit 'avoid' verdict from major UK automotive publications that meets the strict blocking criteria.",
+      "citationsCount": 0
+    }
+  },
+  "Vauxhall Astra (L)::l": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Vauxhall Astra (L)",
+      "genCode": "l",
+      "verdict": "recommend",
+      "confidence": 1,
+      "blockingIssues": [],
+      "reasoning": "The Vauxhall Astra L (2021-current) is subject to an ongoing DVSA recall for premature camshaft chain wear in 1.5 BlueHDi diesel engines, which can lead to engine failure and loss of vehicle control across multiple model years.",
+      "citationsCount": 0
+    }
+  },
+  "Skoda Octavia (Fourth Generation (Typ NX))::nx": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "Skoda Octavia (Fourth Generation (Typ NX))",
+      "genCode": "nx",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Risk of brake fluid leak and potential vehicle fire due to an incorrectly fitted heat shield between the brake master cylinder and exhaust.",
+          "source": "DVSA (Driver and Vehicle Standards Agency)",
+          "url": "https://www.gov.uk/check-vehicle-recall"
+        },
+        {
+          "issue": "Fuse in the high-voltage system of plug-in hybrid vehicles was partly produced with insufficient fire extinguishing sand, posing a fire risk.",
+          "source": "DVSA (Driver and Vehicle Standards Agency)",
+          "url": "https://www.gov.uk/check-vehicle-recall"
+        },
+        {
+          "issue": "eCall emergency service may not always be functional, hindering emergency response in the event of an accident.",
+          "source": "DVSA (Driver and Vehicle Standards Agency)",
+          "url": "https://www.gov.uk/check-vehicle-recall"
+        }
+      ],
+      "reasoning": "Multiple open DVSA safety recalls for the Skoda Octavia (Fourth Generation (Typ NX)) (2020-current) indicate significant safety risks, including potential brake fluid leaks leading to fire, high-voltage system fire risk, and eCall system failure, which are not limited to a single model year.",
+      "citationsCount": 3
+    }
+  },
+  "SEAT Leon (4th Generation)::kl": {
+    "timestamp": 1776894850328,
+    "verdict": {
+      "name": "SEAT Leon (4th Generation)",
+      "genCode": "kl",
+      "verdict": "avoid",
+      "confidence": 0.9,
+      "blockingIssues": [
+        {
+          "issue": "Risk of fire due to faulty fuse in high-voltage system (R/2022/088).",
+          "source": "DVSA (gov.uk)",
+          "url": "https://www.gov.uk/check-vehicle-recall/seat-leon-2020"
+        },
+        {
+          "issue": "Airbag control unit wiring harness may be caught by clutch pedal, affecting airbag function (R/2022/185).",
+          "source": "DVSA (gov.uk)",
+          "url": "https://www.gov.uk/check-vehicle-recall/seat-leon-2020"
+        },
+        {
+          "issue": "Engine support component may have incorrect heat treatment, affecting structural integrity (R/2023/294).",
+          "source": "DVSA (gov.uk)",
+          "url": "https://www.gov.uk/check-vehicle-recall/seat-leon-2020"
+        }
+      ],
+      "reasoning": "Multiple open DVSA safety recalls for the SEAT Leon (4th Generation) indicate genuinely disqualifying issues including fire risk, airbag malfunction, and structural integrity concerns across several model years.",
+      "citationsCount": 3
+    }
+  }
+}

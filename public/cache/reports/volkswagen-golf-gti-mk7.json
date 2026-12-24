@@ -1,0 +1,161 @@
+{
+  "carName": "Volkswagen Golf GTI",
+  "slug": "volkswagen-golf-gti-mk7",
+  "generationContext": "Mk7 (2013\u20132019)",
+  "generatedAt": "2026-03-25T16:07:51.275Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Golf GTI",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "220-245 hp",
+        "mpg": "38-42 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2012 for Mk7 Golf)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus ST",
+          "Honda Civic Type R (FN2/FK2)",
+          "Skoda Octavia vRS"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Water pump/thermostat housing leaks",
+          "DSG mechatronic unit issues (if DSG)",
+          "Turbo wastegate rattle",
+          "PCV valve failure",
+          "Carbon build-up on intake valves"
+        ],
+        "idealMileage": "50,000\u201365,000 miles",
+        "idealTrim": "GTI Performance Pack",
+        "maxOwners": 3,
+        "modelReasoning": "The Mk7.5 Golf GTI (the facelifted version of the Mk7, from 2017 onwards) is a fantastic choice if you're looking for a hot hatch that does it all. It's quick, handles brilliantly, but is also comfortable and practical enough for daily driving. It still feels modern inside and out, and it's got a great reputation for being a solid all-rounder. Plus, it holds its value pretty well for a performance car, so you're not going to lose a fortune when you eventually sell it on.",
+        "priceAnalysis": "The market for Mk7.5 GTIs has settled nicely. While the newer Mk8 is out, the Mk7.5 offers a huge amount of fun and capability for significantly less money. Prices are fairly stable now, meaning you're buying into a good value proposition without the immediate hit of massive depreciation you'd get with a brand-new car.",
+        "runningCosts": "Expect around 16-17 pence per mile for fuel, based on current petrol prices and realistic MPG. Road tax for a 2017 model is \u00a3190 per year. Insurance will vary a lot depending on your age, location, and no-claims bonus, but budget for \u00a3600-\u00a31200+ annually. All in, you're probably looking at roughly \u00a31,500-\u00a32,500+ per year for fuel, tax, and insurance, not including servicing and maintenance.",
+        "targetPrice": 15500,
+        "trimReasoning": "The GTI Performance Pack is definitely the sweet spot. It adds an electronically controlled limited-slip differential, bigger brakes, and a slight power bump over the standard GTI. These upgrades make a noticeable difference to how the car drives, especially if you enjoy spirited driving, and it doesn't usually come with a huge price premium over the standard model. It's the best balance of performance and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch 'Parker' alloy wheels",
+            "LED headlights",
+            "8-inch 'Composition Media' touchscreen infotainment",
+            "Adaptive Cruise Control (ACC)",
+            "Sports seats with 'Clark' tartan upholstery"
+          ],
+          "name": "GTI (Standard)",
+          "priceNew": 29000,
+          "priceUsed": 18000
+        },
+        {
+          "features": [
+            "All standard GTI features",
+            "Electronically controlled limited-slip differential (VAQ)",
+            "Larger front brake discs with red calipers",
+            "Increased power output (245 hp vs 230 hp)"
+          ],
+          "name": "GTI Performance Pack",
+          "priceNew": 30500,
+          "priceUsed": 19500
+        },
+        {
+          "features": [
+            "Performance Pack upgrades",
+            "Unique styling (bumpers, side skirts)",
+            "19-inch 'Reifnitz' alloy wheels",
+            "Alcantara interior accents",
+            "290 hp engine",
+            "Optional Akrapovic exhaust"
+          ],
+          "name": "GTI TCR",
+          "priceNew": 35000,
+          "priceUsed": 23000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1150,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 15500,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.7,
+            "value": 14000,
+            "year": "2027"
+          },
+          {
+            "percentage": 17.4,
+            "value": 12800,
+            "year": "2028"
+          },
+          {
+            "percentage": 23.9,
+            "value": 11800,
+            "year": "2029"
+          },
+          {
+            "percentage": 29.6,
+            "value": 10900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2017 Mk7.5 GTI in 2026 means you're getting a car that's already taken its biggest depreciation hit. Its value will continue to fall, but at a much slower rate than a newer car, making it a really good long-term value proposition. You're past the steepest part of the depreciation curve.",
+        "totalValueLostPercent": 29.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 58000,
+          "price": 15995,
+          "source": "AutoTrader",
+          "title": "2017 Volkswagen Golf 2.0 TSI GTI Performance Pack DSG 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 62500,
+          "price": 14800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2017 Volkswagen Golf 2.0 TSI GTI 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48500,
+          "price": 16500,
+          "source": "Independent Dealer",
+          "title": "2018 Volkswagen Golf 2.0 TSI GTI Performance Pack 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

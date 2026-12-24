@@ -1,0 +1,161 @@
+{
+  "carName": "Renault Fluence",
+  "slug": "renault-fluence-l38",
+  "generationContext": "1st Generation (2010\u20132013)",
+  "generatedAt": "2026-03-25T17:46:06.657Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Fluence Z.E.",
+      "year": 2012,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "94 hp",
+        "mpg": "Approx. 60-80 miles real-world range",
+        "reliabilityScore": "Average (for Renault, with early EV tech considerations)",
+        "safetyRating": "4-star Euro NCAP (conventional Fluence, 2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Leaf (1st Gen)",
+          "Renault Zoe (early models)",
+          "Skoda Octavia (ICE)",
+          "Ford Focus Saloon (ICE)"
+        ],
+        "bestValueYear": "2012",
+        "commonIssues": [
+          "Battery degradation (significant for early EVs)",
+          "Battery lease agreements (can be complex and costly)",
+          "Limited real-world range (especially in colder weather)",
+          "Slow AC charging (no rapid charging capability)",
+          "General electrical gremlins (common with older Renaults)",
+          "Suspension wear and tear"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Fluence Z.E. is a bit of a rare bird in the UK, an early attempt by Renault to bring an affordable electric saloon to market. It's a very quiet and smooth car to drive, offering a relaxed experience, especially around town. Running costs for electricity can be incredibly low if you charge at home on a smart tariff like Octopus Go or Intelligent Octopus. However, it's crucial to understand its limitations: the range is very modest by today's standards, charging is slow, and most importantly, many were sold with a mandatory battery lease. This lease adds a significant monthly cost, which can quickly outweigh the savings on electricity. It's a choice for someone who needs a very cheap second car for short, predictable journeys and is comfortable with the battery lease model.",
+        "priceAnalysis": "The Fluence Z.E. has already depreciated massively due to its age, limited range, and the battery lease model. Prices are at rock bottom, making it one of the cheapest EVs you can buy. However, this low purchase price is often offset by the ongoing battery lease payments. Finding one for sale is also quite rare, so prices can vary wildly based on condition and whether the battery is leased or owned (owned batteries are very uncommon).",
+        "runningCosts": "Running an electric Fluence Z.E. can be cheap for 'fuel' if you charge at home. On a smart tariff (e.g., Octopus Go/Intelligent Octopus), you could pay around 4-5p per mile, equating to roughly \u00a3200-\u00a3400 per year for 10,000 miles. On a standard tariff, it's more like 15-20p per mile. Road tax is free until April 2025, then it will be \u00a3195 per year. Insurance should be relatively low due to the car's low value, but parts availability might be a concern. The biggest running cost will likely be the battery lease, which can be anywhere from \u00a350 to over \u00a3100 per month depending on mileage allowance. Factor this into your budget carefully.",
+        "targetPrice": 3000,
+        "trimReasoning": "The 'Dynamique' trim typically offered a few more creature comforts and features over the basic 'Expression' model, such as alloy wheels, automatic headlights, and wipers, without a significant price jump in the used market. Given the already low prices, opting for the slightly better-equipped Dynamique makes sense for a marginal increase in comfort and convenience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "CD player with MP3 compatibility",
+            "Bluetooth connectivity"
+          ],
+          "name": "Expression",
+          "priceNew": 22000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Automatic headlights and wipers",
+            "Rear parking sensors",
+            "16-inch alloy wheels",
+            "Cruise control",
+            "Keyless entry and start"
+          ],
+          "name": "Dynamique",
+          "priceNew": 23500,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Upgraded sound system",
+            "Satellite navigation"
+          ],
+          "name": "Privilege",
+          "priceNew": 25000,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 250,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 2700,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 2400,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 2100,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 1800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Fluence Z.E. has already gone through its massive depreciation curve. You're buying it at or very near its absolute lowest value. While it will continue to lose a small amount of value each year, the percentage loss on its current low price is minimal in real terms. The sweet spot for buying was probably a few years ago when prices first bottomed out, but buying now means you're unlikely to lose much more money on the purchase price itself.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 2995,
+          "source": "Independent Dealer",
+          "title": "2012 Renault Fluence Z.E. Dynamique - Battery Lease",
+          "url": "https://www.autotrader.co.uk/car-details/example-fluence-ze-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 3250,
+          "source": "Motors.co.uk Dealer",
+          "title": "2013 Renault Fluence Z.E. Expression - Low Mileage EV",
+          "url": "https://www.motors.co.uk/car-details/example-fluence-ze-manchester"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 2700,
+          "source": "Private Seller",
+          "title": "2012 Renault Fluence Z.E. Dynamique - Battery Lease Required",
+          "url": "https://www.gumtree.com/car-details/example-fluence-ze-bristol"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

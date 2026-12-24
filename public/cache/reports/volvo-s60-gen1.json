@@ -1,0 +1,160 @@
+{
+  "carName": "Volvo S60",
+  "slug": "volvo-s60-gen1",
+  "generationContext": "1st Generation (2000\u20132009)",
+  "generatedAt": "2026-03-25T16:16:45.789Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo S60",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "163-185 hp (D5 engine)",
+        "mpg": "35-42 mpg",
+        "reliabilityScore": "Good for its age, especially D5 engine",
+        "safetyRating": "4/5 stars (Euro NCAP 2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (E46/E90)",
+          "Audi A4 (B6/B7)",
+          "Mercedes-Benz C-Class (W203)"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "ABS module failure (can cause warning lights and speedometer issues)",
+          "Electronic Throttle Module (ETM) issues (more common on earlier petrol models, but worth checking)",
+          "Suspension components (bushes, control arms) wear leading to knocking noises",
+          "Power steering pump leaks",
+          "Minor electrical gremlins (e.g., central locking, electric windows)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "D5 SE",
+        "maxOwners": 4,
+        "modelReasoning": "The 1st generation Volvo S60, particularly models from the mid-2000s, is a fantastic choice if you're looking for a comfortable, safe, and robust executive saloon on a budget. Volvos of this era are renowned for their build quality and ability to rack up high mileages with proper maintenance. It offers a refined driving experience, excellent long-distance comfort, and a strong safety record for its time. The D5 diesel engine is particularly well-regarded for its blend of power, economy, and legendary reliability.",
+        "priceAnalysis": "Please note: The provided price anchor of \u00a319,884 is for a much newer generation Volvo S60 (2021 model). For a 1st generation S60 (2000-2009), especially a 2006 model, prices are significantly lower due to its age. You should expect to pay between \u00a32,500 and \u00a34,500 for a well-maintained D5 SE from this period, depending on condition and mileage. Our target price reflects a good example in the current UK used market (February 2026).",
+        "runningCosts": "Running costs for a 2006 Volvo S60 D5 will include: Fuel: Expect around 35-42 mpg. At current diesel prices (approx. \u00a31.60/litre), this works out to roughly 20-23 pence per mile. Road Tax (VED): For a 2006 D5, VED will likely be in the \u00a3300-\u00a3360 per year range, depending on its specific CO2 emissions band. Insurance: This will vary based on your personal circumstances, but for an older, well-regarded executive car, it should be moderate. Maintenance: As with any older car, budget for routine servicing and potential repairs, especially for wear-and-tear items like suspension components.",
+        "targetPrice": 3250,
+        "trimReasoning": "The D5 SE trim offers the best balance of features, performance, and economy for the 1st generation S60. The D5 engine is the standout choice, providing strong torque, decent fuel economy for its size, and a reputation for longevity. The 'SE' trim adds desirable features like leather upholstery, climate control, and better audio systems without pushing the price too high, making it a comfortable and well-equipped daily driver."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "CD player",
+            "Electric front windows"
+          ],
+          "name": "2.4 S",
+          "priceNew": 21000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Dual-zone climate control",
+            "Cruise control",
+            "Alloy wheels",
+            "Electric rear windows"
+          ],
+          "name": "D5 SE",
+          "priceNew": 26500,
+          "priceUsed": 3250
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Unique alloy wheels",
+            "Sport seats",
+            "Body kit",
+            "Premium sound system"
+          ],
+          "name": "2.5T Sport",
+          "priceNew": 28000,
+          "priceUsed": 3700
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 3250,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.2,
+            "value": 2950,
+            "year": "2027"
+          },
+          {
+            "percentage": 10.2,
+            "value": 2650,
+            "year": "2028"
+          },
+          {
+            "percentage": 11.3,
+            "value": 2350,
+            "year": "2029"
+          },
+          {
+            "percentage": 12.8,
+            "value": 2050,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the majority of its significant depreciation has already occurred. The 'sweet spot' for buying is now, as you're purchasing it at a very low price point. While it will continue to lose value, the absolute monetary loss each year will be relatively small compared to newer vehicles. The depreciation curve is very flat, meaning you won't lose a huge amount of money if you keep it for a few years, provided you maintain it well.",
+        "totalValueLostPercent": 36.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 2995,
+          "source": "AutoTrader",
+          "title": "2006 Volvo S60 2.4 D5 SE Geartronic 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 98000,
+          "price": 3450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Volvo S60 2.4 D5 Sport Manual",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 130000,
+          "price": 2700,
+          "source": "Independent Dealer",
+          "title": "2005 Volvo S60 2.4 D5 S 4dr",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

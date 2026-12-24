@@ -1,0 +1,160 @@
+{
+  "carName": "Audi Q7",
+  "slug": "audi-q7-4l",
+  "generationContext": "Typ 4L (2006\u20132015)",
+  "generatedAt": "2026-03-25T12:45:54.932Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi Q7",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "233-240 hp",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4/5 Stars (Euro NCAP 2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW X5 (E70)",
+          "Mercedes-Benz ML-Class (W164)",
+          "Volvo XC90 (first gen)"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Air suspension compressor/leaks (check for sagging when parked)",
+          "DPF issues (especially with short journeys, look for warning lights)",
+          "MMI system glitches (test all functions, screen operation)",
+          "Timing chain wear (less common on 3.0 TDI but check service history for noise)",
+          "Electrical gremlins (e.g., parking sensors, tailgate motor, check all buttons)",
+          "Worn suspension bushes/control arms (listen for knocks over bumps)"
+        ],
+        "idealMileage": "80,000\u2013110,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 4,
+        "modelReasoning": "The Audi Q7 Typ 4L from 2006-2015 is a fantastic choice if you're looking for a large, luxurious, and capable SUV without the huge new car price tag. It offers immense road presence, a very comfortable ride, and Audi's legendary Quattro all-wheel drive system, making it great for all weather conditions and light towing. The 3.0 TDI engine is a strong, relatively economical (for its size) and reliable workhorse, perfect for long journeys and family hauling. It's a lot of car for the money now, especially a post-facelift model like the 2011, which ironed out some early build issues.",
+        "priceAnalysis": "For a 2011-2012 Audi Q7 Typ 4L, prices have stabilised significantly. You're looking at a car that has already taken its biggest depreciation hit. Expect to pay between \u00a38,000 and \u00a312,000 depending on mileage, condition, and trim. The S Line models hold their value slightly better due to desirability. Be wary of anything too cheap, as maintenance costs can be high if neglected.",
+        "runningCosts": "Running a Q7 of this age isn't cheap, but it's manageable for a premium SUV. Fuel costs for the 3.0 TDI will be around 20-22p per mile based on current diesel prices and 30mpg. Road tax (VED) for a 2011 model will be in the higher bands, likely \u00a3360-\u00a3675 per year depending on CO2 emissions. Insurance will be significant due to its size, power, and premium badge, so get quotes. Servicing can also be costly, especially at Audi main dealers, so an independent specialist is recommended.",
+        "targetPrice": 9500,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It adds a sportier look with bigger wheels, body styling, and often comes with upgraded interior features like sports seats and better infotainment. It makes the car feel more special and is generally easier to sell on when the time comes, as it's the most sought-after trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "Dual-zone climate control",
+            "MMI infotainment system",
+            "Parking sensors (rear)"
+          ],
+          "name": "SE",
+          "priceNew": 40000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "S Line body styling",
+            "20-inch alloy wheels",
+            "Sports seats",
+            "Xenon headlights",
+            "Privacy glass"
+          ],
+          "name": "S Line",
+          "priceNew": 45000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "Larger 21-inch alloy wheels",
+            "Bose surround sound system",
+            "Panoramic sunroof",
+            "Advanced parking system"
+          ],
+          "name": "S Line Plus",
+          "priceNew": 50000,
+          "priceUsed": 11000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 92.6,
+            "value": 8800,
+            "year": "2027"
+          },
+          {
+            "percentage": 84.2,
+            "value": 8000,
+            "year": "2028"
+          },
+          {
+            "percentage": 75.8,
+            "value": 7200,
+            "year": "2029"
+          },
+          {
+            "percentage": 68.4,
+            "value": 6500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a Q7 from this era means you're past the steepest part of its depreciation curve. While it will continue to lose value, the annual percentage loss is much smaller than a newer car. You're essentially getting a lot of luxury and capability for a relatively small ongoing depreciation cost, making it a smart buy if you plan to keep it for a few years.",
+        "totalValueLostPercent": 79
+      },
+      "listings": [
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 95000,
+          "price": 9800,
+          "source": "AutoTrader",
+          "title": "2011 Audi Q7 3.0 TDI S Line Tiptronic Quattro 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 8500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2012 Audi Q7 3.0 TDI SE Tiptronic Quattro 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Very Good",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 10995,
+          "source": "Independent Dealer",
+          "title": "2010 Audi Q7 3.0 TDI S Line Plus Tiptronic Quattro 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

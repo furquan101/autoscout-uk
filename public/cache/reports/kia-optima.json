@@ -1,0 +1,160 @@
+{
+  "carName": "Kia Optima",
+  "slug": "kia-optima",
+  "generatedAt": "2026-03-24T17:58:44.545Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Optima",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "202 bhp (combined)",
+        "mpg": "Up to 33 miles electric range, then ~40-50mpg combined petrol",
+        "reliabilityScore": "Good (4/5 stars)",
+        "safetyRating": "5-star Euro NCAP (2015)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Superb iV",
+          "Volkswagen Passat GTE",
+          "Ford Mondeo Hybrid"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "12V battery drain (especially if not charged regularly)",
+          "Infotainment system glitches (minor software issues)",
+          "Brake wear (can be higher due to regenerative braking system)",
+          "DPF issues on diesel models (less common on PHEV)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "3",
+        "maxOwners": 2,
+        "modelReasoning": "The Kia Optima PHEV is a fantastic choice if you're looking for a spacious, well-equipped, and economical family car. It offers a great blend of electric-only driving for your daily commute and a petrol engine for longer journeys, giving you the best of both worlds without range anxiety. Kia's 7-year warranty (from new) means many used models still have some manufacturer warranty remaining, which is a huge peace of mind. It's also known for its comfortable ride and generous standard features.",
+        "priceAnalysis": "For a 2019 Kia Optima PHEV, prices have settled nicely. You'll find that the initial depreciation hit has already been absorbed by the first owner, making it a much more affordable proposition now. We're seeing good examples of the '3' trim around the \u00a315,000 mark, which offers excellent value for money considering its original price and the technology packed in.",
+        "runningCosts": "Running costs for the Optima PHEV can be very low if you charge it regularly. Home charging on a smart tariff like Octopus Go/Intelligent Octopus could cost around 7.5p per mile, meaning 10,000 miles a year would be about \u00a3750. On a standard tariff (around 20p/mile), it would be closer to \u00a32,000. Road tax (VED) for a 2019 PHEV is currently low or even free, but from April 2025, it will be \u00a3190 per year. Insurance will be mid-range, depending on your personal circumstances, likely in the \u00a3400-\u00a3700 per year bracket.",
+        "targetPrice": 15000,
+        "trimReasoning": "The '3' trim is our top pick for value. It strikes a perfect balance between features and price. You get a lot of premium kit like a larger touchscreen with sat-nav, heated seats, a reversing camera, and advanced safety features, without jumping to the 'GT-Line S' which can be a bit pricier without adding essential functionality for most buyers. It feels premium without the premium price tag on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "Reversing camera",
+            "Dual-zone climate control",
+            "Cruise control"
+          ],
+          "name": "2",
+          "priceNew": 32000,
+          "priceUsed": 13000
+        },
+        {
+          "features": [
+            "10.25-inch touchscreen with sat-nav",
+            "Heated front seats",
+            "Electric driver's seat adjustment",
+            "Front and rear parking sensors",
+            "Lane Keep Assist"
+          ],
+          "name": "3",
+          "priceNew": 34000,
+          "priceUsed": 15000
+        },
+        {
+          "features": [
+            "Panoramic sunroof",
+            "Ventilated front seats",
+            "Heated rear seats",
+            "Wireless phone charger",
+            "Harmon Kardon sound system",
+            "360-degree camera"
+          ],
+          "name": "GT-Line S",
+          "priceNew": 36000,
+          "priceUsed": 17000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1501.25,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15000,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 13200,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 11616,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 10222,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 8995,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2019 Optima PHEV has already taken its biggest depreciation hit. Buying now means you're getting a lot of car for your money, and while it will continue to depreciate, the rate will be much slower than if you bought it new. It's a great time to pick one up without losing a huge chunk of value in the short term.",
+        "totalValueLostPercent": 40.03
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 14750,
+          "source": "AutoTrader",
+          "title": "2019 Kia Optima 2.0 GDi PHEV '3' 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 15200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Kia Optima 2.0 GDi PHEV '3' Sportswagon Auto",
+          "url": "https://www.motors.co.uk/car-details/201901011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 48000,
+          "price": 13995,
+          "source": "Independent Dealer",
+          "title": "2019 Kia Optima 2.0 GDi PHEV '2' 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/201901011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

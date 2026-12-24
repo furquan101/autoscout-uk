@@ -1,0 +1,163 @@
+{
+  "carName": "Rover 75",
+  "slug": "rover-75-mk1",
+  "generationContext": "Mk1 (1998\u20132005)",
+  "generatedAt": "2026-03-25T17:54:26.950Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rover 75",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "131 hp",
+        "mpg": "42 mpg (combined)",
+        "reliabilityScore": "Average for its age, good for the BMW diesel engine",
+        "safetyRating": "3/5 stars (Euro NCAP 2001)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk3)",
+          "Vauxhall Vectra (C)",
+          "Saab 9-3",
+          "BMW 3 Series (E46)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Head gasket failure (K-series petrol engines only)",
+          "Cooling system leaks (radiator, thermostat housing)",
+          "Electrical gremlins (windows, central locking, instrument cluster)",
+          "Front suspension bushes and lower arms",
+          "Rust on sills and wheel arches",
+          "Diesel fuel pump issues (on 2.0 CDT/CDTi models)"
+        ],
+        "idealMileage": "80,000\n\u2013120,000 miles",
+        "idealTrim": "Connoisseur SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Rover 75, especially the later Mk1 models from 2003-2005, offers a unique blend of classic British luxury and comfort at a bargain price. It's incredibly comfortable for long journeys, with a plush interior that feels a cut above its price point. The key is to go for the 2.0 CDTi diesel engine, which is actually a robust BMW unit (M47R) and generally much more reliable than the K-series petrol engines. It's a charming car that stands out from the crowd, perfect if you appreciate a bit of character and don't mind the quirks of an older vehicle.",
+        "priceAnalysis": "Prices for the Rover 75 are now very low, making it an absolute steal for the comfort and style it offers. The market is driven by condition and service history rather than age or mileage. You'll find a wide range from project cars for a few hundred pounds to pristine, low-mileage examples fetching \u00a33,000-\u00a36,000. For a good, usable example, expect to pay in the low thousands.",
+        "runningCosts": "Running costs for a 2.0 CDTi diesel Rover 75 are reasonable for its size. Fuel economy is around 40-45 mpg, which at current diesel prices (approx. \u00a31.50/litre) works out to about 17 pence per mile. Road tax (VED) for a 2003 2.0L diesel is typically in the \u00a3200-\u00a3300 per year range, depending on its exact CO2 band. Insurance is generally affordable as it's not considered a high-risk vehicle. However, maintenance can be a factor \u2013 while the BMW engine is solid, other components are old, and finding specialist parts or mechanics can sometimes be a challenge. Budget for potential age-related repairs.",
+        "targetPrice": 2500,
+        "trimReasoning": "The Connoisseur SE trim is the one to go for if you want the full Rover 75 experience. It comes loaded with features like leather seats, climate control, cruise control, and often a better sound system, making it feel truly luxurious. It offers the best value because the price difference between a basic Classic and a top-spec Connoisseur SE is minimal in the used market, but the comfort and features are significantly better. It's the most refined and well-equipped version, giving you the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "Electric front windows",
+            "Basic stereo system"
+          ],
+          "name": "Classic",
+          "priceNew": 18000,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Part-leather seats",
+            "Climate control",
+            "Electric rear windows",
+            "Alloy wheels",
+            "CD player"
+          ],
+          "name": "Club",
+          "priceNew": 20500,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Full leather upholstery",
+            "Automatic climate control",
+            "Cruise control",
+            "Wood trim accents",
+            "Upgraded sound system",
+            "Parking sensors"
+          ],
+          "name": "Connoisseur SE",
+          "priceNew": 23000,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 96,
+            "value": 2400,
+            "year": "2027"
+          },
+          {
+            "percentage": 92,
+            "value": 2300,
+            "year": "2028"
+          },
+          {
+            "percentage": 88,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 84,
+            "value": 2100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For the Rover 75, the 'sweet spot' for depreciation passed many years ago. It's now at its floor value, meaning depreciation is minimal. The focus shifts to finding a well-maintained example that will hold its value due to its condition and classic appeal, rather than losing significant money. Exceptional examples may even see slight appreciation over time.",
+        "totalValueLostPercent": 4
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 105000,
+          "price": 2250,
+          "source": "AutoTrader",
+          "title": "2003 Rover 75 2.0 CDTi Connoisseur SE Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202310263456789"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 130000,
+          "price": 1700,
+          "source": "Motors.co.uk",
+          "title": "2004 Rover 75 2.0 CDTi Club Estate",
+          "url": "https://www.motors.co.uk/car-details/202311159876543"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 3100,
+          "source": "Independent Dealer",
+          "title": "2003 Rover 75 2.0 CDTi Connoisseur Saloon - FSH",
+          "url": "https://www.autotrader.co.uk/car-details/202312011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

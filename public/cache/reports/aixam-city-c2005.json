@@ -1,0 +1,161 @@
+{
+  "carName": "Aixam City",
+  "slug": "aixam-city-c2005",
+  "generationContext": "Aixam City (2005) (2005\u20132008)",
+  "generatedAt": "2026-03-25T19:20:42.818Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Aixam City",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "5.4 hp",
+        "mpg": "80+ mpg",
+        "reliabilityScore": "Variable \u2013 the Kubota engine is generally robust, but other components like the CVT and electrics can be fragile. Specialist parts can be costly.",
+        "safetyRating": "Not rated by Euro NCAP as a car; offers minimal crash protection compared to conventional cars due to its light quadricycle classification."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ligier JS50",
+          "Microcar M.Go",
+          "Smart Fortwo (older petrol models)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "CVT transmission belt wear and jerky operation",
+          "Electrical gremlins (e.g., lights, wipers, dashboard displays)",
+          "Body panel damage/cracks (due to plastic construction)",
+          "Engine mounts failing, leading to excessive vibration",
+          "Exhaust system corrosion",
+          "Suspension bush wear, affecting handling"
+        ],
+        "idealMileage": "20,000\u201340,000 miles",
+        "idealTrim": "Aixam City Pack",
+        "maxOwners": 3,
+        "modelReasoning": "The Aixam City is a very specific type of vehicle, often called a 'microcar' or 'light quadricycle'. It's a good choice if you're looking for extremely compact transport, need something that can be driven on a moped license (AM category from 16, or B1 from 17), or simply want the absolute lowest running costs for urban driving. It's tiny, easy to park, and sips fuel. However, it's important to remember it's not a car in terms of speed (limited to 28 mph / 45 km/h) or crash safety, so it's best suited for low-speed city environments.",
+        "priceAnalysis": "Aixam City models from this 2005-2008 generation are at the very bottom of their depreciation curve. Prices are generally low, typically ranging from \u00a32,000 to \u00a34,500. The price depends heavily on the car's condition, service history, and mileage rather than just the year. You'll pay more for a well-maintained example, but even then, it's a very affordable entry into personal transport.",
+        "runningCosts": "Running costs are a major strong point for the Aixam City. Fuel economy is excellent, often exceeding 80 mpg, which means your fuel costs will be around 9p per mile for diesel. Road tax (VED) is typically very low or even exempt for these light quadricycles. Insurance can be surprisingly high for younger drivers due to the niche nature and potential for claims, so always get a quote. Maintenance can be specialist, but the Kubota engine is generally reliable.",
+        "targetPrice": 3500,
+        "trimReasoning": "The 'Pack' trim usually offers a few more creature comforts and cosmetic upgrades over the basic 'S' model, such as alloy wheels, electric windows, or a slightly better stereo. These small additions make the daily driving experience a bit more pleasant without significantly increasing the purchase price, making it the best value option."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Basic interior",
+            "Steel wheels",
+            "Manual windows",
+            "Basic heating and ventilation"
+          ],
+          "name": "Aixam City S",
+          "priceNew": 8000,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Electric windows",
+            "Improved stereo system",
+            "Colour-coded bumpers",
+            "Remote central locking"
+          ],
+          "name": "Aixam City Pack",
+          "priceNew": 9500,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Sporty exterior styling (decals, specific bumpers)",
+            "Sport seats",
+            "Alloy wheels",
+            "Electric windows",
+            "Fog lights"
+          ],
+          "name": "Aixam City Sport",
+          "priceNew": 10500,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 97,
+            "value": 3400,
+            "year": "2027"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2028"
+          },
+          {
+            "percentage": 91,
+            "value": 3200,
+            "year": "2029"
+          },
+          {
+            "percentage": 88,
+            "value": 3100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The sweet spot for buying an Aixam City from this generation is right now. These vehicles have already lost the vast majority of their initial value. Their depreciation curve has flattened out significantly, meaning you'll lose very little in absolute terms over the next few years, assuming you buy a well-maintained example at a fair market price.",
+        "totalValueLostPercent": 85
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 3300,
+          "source": "AutoTrader",
+          "title": "2007 Aixam City Pack Diesel Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28000,
+          "price": 3750,
+          "source": "Motors.co.uk",
+          "title": "2008 Aixam City Sport 400cc Diesel",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 41000,
+          "price": 2995,
+          "source": "Independent Dealer",
+          "title": "2006 Aixam City S Diesel Microcar",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "carName": "Renault Laguna",
+  "slug": "renault-laguna-x91",
+  "generationContext": "Laguna III (2007\u20132015)",
+  "generatedAt": "2026-03-25T17:48:54.152Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Laguna",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150-180 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "3/5",
+        "safetyRating": "5-star Euro NCAP (2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo",
+          "Vauxhall Insignia",
+          "Mazda 6"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking, key card reader)",
+          "DPF issues on diesels if not driven regularly on longer runs",
+          "Turbocharger issues (less common but expensive)",
+          "Suspension wear (bushes, ball joints)",
+          "Power steering pump leaks",
+          "Timing belt replacement is crucial on diesels \u2013 check service history"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Dynamique TomTom",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Laguna III (2007-2015) is a bit of a hidden gem if you're looking for a lot of car for not much money. It's super comfortable, especially on longer journeys, and offers a really spacious interior and boot. While Renaults of this era weren't known for bulletproof reliability, the Laguna III was a significant step up from its predecessor. It's a solid choice if you prioritise comfort and value, but you'll need to be diligent with maintenance and check for common issues.",
+        "priceAnalysis": "Given its age and the general depreciation of French cars, the Laguna III is now at the very bottom of its value curve. This means you can pick one up for a bargain. Prices are very low, making it an attractive option for budget-conscious buyers, but don't expect it to hold much value going forward.",
+        "runningCosts": "For a 2.0 dCi diesel, you can expect fuel costs of around 14-16p per mile, based on current diesel prices and typical MPG. Road tax (VED) for a 2011 model will likely be in the region of \u00a3180-\u00a3220 per year, depending on the exact CO2 emissions. Insurance costs are variable but expect to pay \u00a3400-\u00a3800 annually, depending on your personal circumstances and no-claims bonus.",
+        "targetPrice": 2000,
+        "trimReasoning": "The Dynamique TomTom trim from 2011 offers the best balance of features, comfort, and value. It typically includes integrated satellite navigation (TomTom system), automatic lights and wipers, climate control, and decent alloy wheels, making it feel much more modern and comfortable than the entry-level Expression, without the higher price tag or complexity of the top-spec GT Line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD radio with MP3",
+            "16-inch steel wheels"
+          ],
+          "name": "Expression",
+          "priceNew": 19000,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Integrated TomTom satellite navigation",
+            "Dual-zone climate control",
+            "Automatic lights and wipers",
+            "Half-leather upholstery",
+            "17-inch alloy wheels"
+          ],
+          "name": "Dynamique TomTom",
+          "priceNew": 21000,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Full leather upholstery",
+            "Sport seats",
+            "Bose sound system",
+            "18-inch alloy wheels",
+            "Sportier exterior styling"
+          ],
+          "name": "GT Line",
+          "priceNew": 23000,
+          "priceUsed": 2500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 1800,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 1400,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 1200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Laguna III is already at the very bottom of its depreciation curve. This means that while it will continue to lose value, the actual cash amount lost each year will be minimal. You're buying it at a point where most of its value has already been shed, making it a very cost-effective purchase in terms of future depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1950,
+          "source": "AutoTrader",
+          "title": "2011 Renault Laguna 2.0 dCi Dynamique TomTom 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2010 Renault Laguna 1.5 dCi Expression 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 2400,
+          "source": "Independent Dealer",
+          "title": "2012 Renault Laguna 2.0 dCi GT Line 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

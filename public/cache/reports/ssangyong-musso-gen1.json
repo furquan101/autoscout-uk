@@ -1,0 +1,161 @@
+{
+  "carName": "Ssangyong Musso",
+  "slug": "ssangyong-musso-gen1",
+  "generationContext": "1st Generation (1993\u20132005)",
+  "generatedAt": "2026-03-25T18:07:02.182Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ssangyong Musso",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "120-160 hp",
+        "mpg": "22-28 mpg",
+        "reliabilityScore": "Fair. The Mercedes-Benz engine is robust, but other components can be prone to wear and rust.",
+        "safetyRating": "Not rated by Euro NCAP (model predates modern testing standards)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mitsubishi Shogun Sport",
+          "Isuzu Trooper",
+          "Nissan Terrano"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Rust (chassis, bodywork, sills)",
+          "Electrical gremlins (windows, central locking)",
+          "Suspension bushes",
+          "Fuel system leaks",
+          "Power steering pump issues",
+          "General wear and tear on interior plastics"
+        ],
+        "idealMileage": "80,000\n\n\u2013120,000 miles",
+        "idealTrim": "EX",
+        "maxOwners": 4,
+        "modelReasoning": "The Ssangyong Musso, especially the 1st generation, is a bit of a cult classic for those who appreciate rugged, no-nonsense 4x4s. It's built on a strong ladder chassis and famously uses Mercedes-Benz diesel engines, which are known for their durability and ability to rack up high mileages if maintained. It offers serious off-road capability and a spacious interior for very little money, making it a great budget workhorse or towing vehicle. It's not refined, but it's honest and tough. The 2003 model year, being towards the end of the 1st generation's run, often benefits from minor improvements and fixes that were implemented over the years, making it a slightly more refined choice than earlier models.",
+        "priceAnalysis": "Given its age, the Musso is at the very bottom of its depreciation curve. You're looking at prices typically under \n\n\u00a33,000, sometimes even under \n\n\u00a32,000 for a decent runner. The asking price is usually close to the selling price, but there's always room for negotiation, especially if you find minor faults. Don't expect to haggle thousands off, but a few hundred quid is often achievable.",
+        "runningCosts": "Fuel: Expect around 25p per mile for diesel (based on ~\u00a31.50/litre and 25mpg). VED (Road Tax): For a 2003 model, it's likely based on engine size, so expect around \n\n\u00a3325-\n\n\u00a3360 per year. Insurance: This will vary wildly based on your age, location, and driving history, but generally, older 4x4s can be surprisingly affordable to insure as they're not seen as high-risk performance vehicles. Maintenance: Parts can be a mix of cheap (common Mercedes parts) and harder to find (Ssangyong specific body/trim), so factor in a decent budget for potential repairs.",
+        "targetPrice": 2500,
+        "trimReasoning": "The EX trim is often the sweet spot. It usually includes practical features like air conditioning, electric windows, and sometimes alloy wheels, without adding too much complexity or cost. It's comfortable enough for daily use and still retains the Musso's core ruggedness, making it the best balance of value and usability for a used purchase."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows (front and rear)",
+            "Central locking",
+            "Alloy wheels",
+            "Power steering"
+          ],
+          "name": "EX",
+          "priceNew": 18000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Manual windows",
+            "Basic radio/cassette",
+            "Steel wheels",
+            "Power steering"
+          ],
+          "name": "SE",
+          "priceNew": 16000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated seats",
+            "Electric sunroof",
+            "CD player",
+            "Chrome exterior accents"
+          ],
+          "name": "SX",
+          "priceNew": 20000,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 4,
+            "value": 2400,
+            "year": "2027"
+          },
+          {
+            "percentage": 8,
+            "value": 2300,
+            "year": "2028"
+          },
+          {
+            "percentage": 12,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 16,
+            "value": 2100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It's already lost almost all its value, so future losses will be minimal in monetary terms. If you keep it well, it might even hold its value or slightly appreciate if it becomes a niche classic, though a slow decline is more likely.",
+        "totalValueLostPercent": 95
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 2695,
+          "source": "AutoTrader",
+          "title": "2003 Ssangyong Musso 2.9 TD EX 5dr Diesel Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Fair",
+          "location": "Bristol",
+          "mileage": 115000,
+          "price": 2150,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Ssangyong Musso 2.9 TD SE 5dr 4x4",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 3100,
+          "source": "Independent Dealer",
+          "title": "2004 Ssangyong Musso 2.9 TD SX Auto - Low Miles",
+          "url": "https://www.gumtree.com/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

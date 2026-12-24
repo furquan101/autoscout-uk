@@ -1,0 +1,81 @@
+{
+  "carName": "VW Golf",
+  "slug": "vw-golf",
+  "generatedAt": "2026-04-01T05:29:33.856Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "year": 2018
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "Match Edition (Mk7.5) / Life (Mk8)",
+          "priceRangeUsed": "\u00a313,000 - \u00a316,000 (2018-2020 models)",
+          "features": [
+            "Adaptive Cruise Control",
+            "Front & Rear Parking Sensors",
+            "Discover Navigation system",
+            "Automatic lights and wipers",
+            "16-inch alloy wheels"
+          ]
+        },
+        {
+          "name": "R-Line (Mk7.5) / Style (Mk8)",
+          "priceRangeUsed": "\u00a315,000 - \u00a319,000 (2018-2020 models)",
+          "features": [
+            "R-Line specific body styling (bumpers, side skirts)",
+            "Sports suspension",
+            "17-inch or 18-inch alloy wheels",
+            "Sports seats",
+            "LED headlights"
+          ]
+        },
+        {
+          "name": "GTI",
+          "priceRangeUsed": "\u00a318,000 - \u00a325,000 (2018-2020 models)",
+          "features": [
+            "2.0 TSI turbocharged engine (230-245hp)",
+            "Performance brakes",
+            "GTI specific styling (red accents, honeycomb grille)",
+            "Sports exhaust",
+            "Clark plaid upholstery (classic GTI feature)"
+          ]
+        }
+      ],
+      "listings": [
+        {
+          "id": "UKGOLF001",
+          "year": 2018,
+          "trim": "1.5 TSI Match Edition",
+          "mileage": "42,000 miles",
+          "price": "\u00a315,200",
+          "colour": "Deep Black Pearl",
+          "transmission": "Manual",
+          "description": "Immaculate condition, full VW service history, recent MOT. Features include sat-nav, adaptive cruise, front/rear parking sensors."
+        },
+        {
+          "id": "UKGOLF002",
+          "year": 2018,
+          "trim": "1.5 TSI R-Line",
+          "mileage": "55,000 miles",
+          "price": "\u00a316,800",
+          "colour": "Pure White",
+          "transmission": "DSG Automatic",
+          "description": "Sporty R-Line with DSG gearbox. Comes with 18-inch alloys, LED headlights, and heated seats. Minor cosmetic wear consistent with age."
+        },
+        {
+          "id": "UKGOLF003",
+          "year": 2017,
+          "trim": "1.4 TSI SE Nav",
+          "mileage": "68,000 miles",
+          "price": "\u00a312,950",
+          "colour": "Tungsten Silver Metallic",
+          "transmission": "Manual",
+          "description": "Well-maintained higher mileage example. Includes navigation, Bluetooth, and alloy wheels. Ideal for a budget-conscious buyer seeking Golf quality."
+        }
+      ]
+    }
+  }
+}

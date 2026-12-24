@@ -1,0 +1,157 @@
+{
+  "carName": "Toyota Corolla",
+  "slug": "toyota-corolla-e150",
+  "generationContext": "E150 (2006\u20132013)",
+  "generatedAt": "2026-03-25T12:23:04.534Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Corolla",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "122 bhp",
+        "mpg": "38-45 mpg",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "5-star Euro NCAP (2007)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Civic (2006-2011)",
+          "Mazda 3 (2009-2013)",
+          "Ford Focus (2008-2011)"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Minor suspension wear (bushes, shock absorbers) due to age",
+          "Exhaust system corrosion",
+          "Potential for older electrical component issues (e.g., window motors, central locking)"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "TR",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Corolla E150 generation (2006-2013) is a fantastic choice if you're looking for a no-nonsense, incredibly reliable, and affordable used car. It might not be the flashiest, but it's built to last, cheap to maintain, and just keeps going. For a car of this age, reliability is absolutely key, and the Corolla consistently delivers. Choosing a 2010 model means you're getting a post-facelift version, which often benefits from minor improvements and fixes made during the model run.",
+        "priceAnalysis": "For a 2010 model, prices are very stable now, having already depreciated significantly. You're looking at a sweet spot where you get maximum value for money. Expect to pay between \u00a33,500 and \u00a35,500 depending on condition, mileage, and service history. Don't be afraid of higher mileage on these \u2013 Toyotas are known to easily hit 150,000+ miles with proper care.",
+        "runningCosts": "Running costs for a 1.6 petrol E150 Corolla are generally low. Fuel will be around 15-18 pence per mile (based on 40 mpg and \u00a31.45/litre petrol). Road tax (VED) for a 2010 1.6 petrol is typically around \u00a3180-\u00a3220 per year. Insurance is usually very reasonable, falling into lower groups. Maintenance is straightforward and parts are readily available and affordable.",
+        "targetPrice": 4500,
+        "trimReasoning": "The TR trim offers a great balance of features without pushing the price too high. You'll typically get air conditioning, alloy wheels, electric windows all round, and a decent stereo system, making it a comfortable and practical daily driver without unnecessary complexities that can go wrong on older cars."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player"
+          ],
+          "name": "T2",
+          "priceNew": 15500,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "16-inch alloy wheels",
+            "Electric windows all round",
+            "Front fog lights",
+            "CD player with MP3 compatibility"
+          ],
+          "name": "TR",
+          "priceNew": 17000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "17-inch alloy wheels",
+            "Sport seats",
+            "Leather steering wheel",
+            "Keyless entry and start"
+          ],
+          "name": "SR",
+          "priceNew": 18500,
+          "priceUsed": 5000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4500,
+            "year": "2026"
+          },
+          {
+            "percentage": 96,
+            "value": 4300,
+            "year": "2027"
+          },
+          {
+            "percentage": 89,
+            "value": 4000,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 3700,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 3400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car has already gone through its major depreciation. You're buying it at a point where its value will only decline very slowly, meaning you won't lose much money when you eventually sell it, assuming it's well-maintained. It's effectively at the bottom of its depreciation curve.",
+        "totalValueLostPercent": 75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 92000,
+          "price": 4250,
+          "source": "AutoTrader",
+          "title": "2010 Toyota Corolla 1.6 VVT-i TR 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 4700,
+          "source": "Motors.co.uk",
+          "title": "2010 Toyota Corolla 1.6 VVT-i SR 5dr",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 3800,
+          "source": "Independent Dealer",
+          "title": "2010 Toyota Corolla 1.4 VVT-i T2 5dr",
+          "url": "https://www.independentdealer.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

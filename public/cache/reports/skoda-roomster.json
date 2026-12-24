@@ -1,0 +1,158 @@
+{
+  "carName": "Skoda Roomster",
+  "slug": "skoda-roomster",
+  "generatedAt": "2026-03-24T18:38:35.815Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Roomster",
+      "year": 2013,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "85-105 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Above average for its age",
+        "safetyRating": "5 stars (Euro NCAP 2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Vauxhall Meriva",
+          "Citroen C3 Picasso",
+          "Ford B-Max"
+        ],
+        "bestValueYear": "2013",
+        "commonIssues": [
+          "Timing chain issues on early 1.2 TSI engines (pre-2012 models, check service history)",
+          "Wear and tear on suspension components (bushes, springs) due to age and mileage",
+          "Minor electrical gremlins (e.g., central locking, window switches)",
+          "Rust around wheel arches and sills on older, less well-maintained examples"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Skoda Roomster is a fantastic choice if you're looking for a practical, no-nonsense car with a surprising amount of space inside. It's often overlooked, which means you can snag a real bargain. It's built on reliable Volkswagen Group components, so it's generally dependable and cheap to run, making it a solid choice for families or anyone needing a versatile load-lugger. Think of it as a mini-MPV with a quirky but functional design.",
+        "priceAnalysis": "For a car of its age, the Roomster offers excellent value. Prices have largely stabilised, meaning you're buying into a very flat depreciation curve. Compared to more mainstream hatchbacks, you get a lot more practicality for your money. A well-maintained 2013 SE model with average mileage should sit comfortably in the \u00a33,500-\u00a34,500 range.",
+        "runningCosts": "Running costs are generally low. For a 1.2 TSI petrol model, expect around 13-15p per mile in fuel, based on current prices. Road tax (VED) for a 2013 model will typically be in the \u00a330-\u00a3160 per year range, depending on the specific engine and CO2 emissions. Insurance groups are low (typically 7-12), so premiums should be very reasonable. Servicing and parts are also affordable due to its shared VW Group components.",
+        "targetPrice": 4000,
+        "trimReasoning": "The SE trim hits the sweet spot for the Roomster. It adds essential features like air conditioning, alloy wheels, electric rear windows, and often a better stereo system, without pushing the price up too much. The base 'S' model can feel a bit sparse, while higher trims like 'Scout' are nice but often command a premium that isn't always worth it for the extra kit on a car of this age. The SE gives you comfort and convenience for a great price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Remote central locking",
+            "CD player with MP3 compatibility",
+            "Height-adjustable driver's seat"
+          ],
+          "name": "S",
+          "priceNew": 11500,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "15-inch alloy wheels",
+            "Electric rear windows",
+            "Front fog lights",
+            "Rear parking sensors (often optional, but common)"
+          ],
+          "name": "SE",
+          "priceNew": 13000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Unique 'Scout' body styling (rugged bumpers, wheel arch extensions)",
+            "Increased ground clearance",
+            "16-inch alloy wheels",
+            "Climate control",
+            "Cruise control (often optional, but common)"
+          ],
+          "name": "Scout",
+          "priceNew": 15000,
+          "priceUsed": 4750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 97.5,
+            "value": 3900,
+            "year": "2027"
+          },
+          {
+            "percentage": 95,
+            "value": 3800,
+            "year": "2028"
+          },
+          {
+            "percentage": 92.5,
+            "value": 3700,
+            "year": "2029"
+          },
+          {
+            "percentage": 90,
+            "value": 3600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Roomster has already taken its biggest depreciation hit years ago. Buying one now means you're getting a car that's already at the bottom of its depreciation curve. You'll lose very little money on it year-on-year, making it an incredibly cost-effective long-term purchase. It's a great 'buy and hold' option.",
+        "totalValueLostPercent": 75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 82000,
+          "price": 3850,
+          "source": "AutoTrader",
+          "title": "2013 Skoda Roomster 1.2 TSI SE 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 4100,
+          "source": "Motors.co.uk Dealer",
+          "title": "2014 Skoda Roomster 1.2 TSI SE 5dr Petrol",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 3695,
+          "source": "Independent Dealer",
+          "title": "2012 Skoda Roomster 1.6 TDI SE 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

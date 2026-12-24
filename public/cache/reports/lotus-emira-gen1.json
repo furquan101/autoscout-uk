@@ -1,0 +1,165 @@
+{
+  "carName": "Lotus Emira",
+  "slug": "lotus-emira-gen1",
+  "generationContext": "Gen 1 (2022\u2013present)",
+  "generatedAt": "2026-03-25T16:51:45.367Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Lotus Emira",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "400 hp (V6 Supercharged)",
+        "mpg": "27 mpg (combined)",
+        "reliabilityScore": "Good for a sports car, especially the robust Toyota-sourced V6 engine.",
+        "safetyRating": "Not rated by Euro NCAP (common for low-volume sports cars)."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche 718 Cayman",
+          "Alpine A110",
+          "Toyota GR Supra"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Early build cars might have minor infotainment glitches or interior trim rattles, as is sometimes the case with new models from smaller manufacturers. Check all electronics thoroughly.",
+          "Ensure all recalls (if any) have been addressed.",
+          "Check for any signs of track use or hard driving, such as excessive tyre wear, brake disc condition, or stone chips."
+        ],
+        "idealMileage": "5,000\u201315,000 miles",
+        "idealTrim": "V6 First Edition",
+        "maxOwners": 2,
+        "modelReasoning": "The Lotus Emira is a truly special car, representing the 'last hurrah' for petrol-powered Lotus models before they go all-electric. It combines stunning exotic looks with a fantastic driving experience that's pure Lotus \u2013 agile, communicative, and incredibly engaging. Unlike older Lotuses, the Emira also offers a much more refined and modern interior, making it a more comfortable daily driver or weekend toy. The V6 engine, sourced from Toyota, is known for its reliability and provides a fantastic soundtrack and strong performance. It's a solid choice if you want a proper driver's car that also feels a bit special and exclusive.",
+        "priceAnalysis": "As a relatively new and highly desirable model, the Emira has held its value remarkably well. Early 2022 models have taken the initial depreciation hit, but demand remains strong, especially for the V6 First Edition. Expect to pay close to original list price for low-mileage, well-specced examples. Prices are likely to remain firm due to its 'last petrol Lotus' status.",
+        "runningCosts": "Running an Emira isn't cheap, but it's manageable for a performance car. Fuel costs will be around 27p per mile, assuming premium unleaded at \u00a31.60/litre and 27 mpg. For 10,000 miles a year, that's roughly \u00a32,690. Road tax (VED) will be \u00a3585 per year for the first five years (standard rate plus the 'premium car tax' supplement for cars over \u00a340k new), then \u00a3195 per year. Insurance will be high, likely ranging from \u00a31,000 to \u00a33,000+ annually depending on your age, location, and no-claims bonus. Servicing will require specialist attention, budgeting \u00a3500-\u00a31000+ per year for routine maintenance.",
+        "targetPrice": 75000,
+        "trimReasoning": "The V6 First Edition is the sweet spot. It was the launch model and came loaded with almost all the desirable options as standard, including the Driver's Pack, Design Pack, and Convenience Pack. This means you get a fantastic specification without having to hunt for individual options, and it typically represents better value on the used market compared to trying to spec a 'base' car up. The V6 engine is also the more traditional Lotus choice, offering a great supercharged soundtrack and plenty of power."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "3.5L Supercharged V6 Engine",
+            "6-speed Manual or Automatic Transmission",
+            "Driver's Pack (Tour or Sport suspension, Goodyear Eagle F1 Supersport or Michelin Pilot Sport Cup 2 tyres)",
+            "Design Pack (20-inch ultra-lightweight V-spoke forged alloy wheels, two-piece brake discs, black brake calipers, privacy glass)",
+            "Convenience Pack (front parking sensors, rear-view camera, rain-sensing wipers, auto-dimming mirrors, storage net)",
+            "Heated seats",
+            "10.25-inch touchscreen infotainment with Apple CarPlay/Android Auto",
+            "12.3-inch digital driver display"
+          ],
+          "name": "V6 First Edition",
+          "priceNew": 75995,
+          "priceUsed": 78000
+        },
+        {
+          "features": [
+            "2.0L Turbocharged i4 Engine (AMG-sourced)",
+            "8-speed Dual-Clutch Transmission (DCT)",
+            "Driver's Pack (Tour or Sport suspension, Goodyear Eagle F1 Supersport or Michelin Pilot Sport Cup 2 tyres)",
+            "Design Pack (20-inch ultra-lightweight V-spoke forged alloy wheels, two-piece brake discs, black brake calipers, privacy glass)",
+            "Convenience Pack (front parking sensors, rear-view camera, rain-sensing wipers, auto-dimming mirrors, storage net)",
+            "Heated seats",
+            "10.25-inch touchscreen infotainment with Apple CarPlay/Android Auto",
+            "12.3-inch digital driver display"
+          ],
+          "name": "i4 First Edition",
+          "priceNew": 71995,
+          "priceUsed": 73500
+        },
+        {
+          "features": [
+            "3.5L Supercharged V6 Engine",
+            "6-speed Manual or Automatic Transmission",
+            "Standard 19-inch alloy wheels",
+            "Basic infotainment system",
+            "Less extensive interior trim options"
+          ],
+          "name": "V6 Base (Post-First Edition)",
+          "priceNew": 69995,
+          "priceUsed": 71000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 4000,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 78000,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.1,
+            "value": 74000,
+            "year": "2027"
+          },
+          {
+            "percentage": 10.3,
+            "value": 70000,
+            "year": "2028"
+          },
+          {
+            "percentage": 15.4,
+            "value": 66000,
+            "year": "2029"
+          },
+          {
+            "percentage": 20.5,
+            "value": 62000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2022 models have already absorbed the initial depreciation hit that new cars experience, making them a better value than buying new. Given the Emira's status as the last petrol Lotus, its depreciation curve is expected to be shallower than many other sports cars, especially for well-maintained V6 First Edition models. Buying now allows you to enjoy the car while its value remains relatively strong.",
+        "totalValueLostPercent": 20.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 8500,
+          "price": 77995,
+          "source": "AutoTrader",
+          "title": "2022 Lotus Emira 3.5 V6 First Edition Manual",
+          "url": "https://www.autotrader.co.uk/car-details/example-lotus-emira-v6-first-edition-manual"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 12000,
+          "price": 74995,
+          "source": "Motors.co.uk",
+          "title": "2022 Lotus Emira 3.5 V6 First Edition Auto",
+          "url": "https://www.motors.co.uk/car-details/example-lotus-emira-v6-first-edition-auto"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 6000,
+          "price": 79995,
+          "source": "Independent Dealer",
+          "title": "2023 Lotus Emira 3.5 V6 First Edition Manual - Low Miles",
+          "url": "https://www.independentdealer.co.uk/car-details/example-lotus-emira-v6-first-edition-manual-low-miles"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

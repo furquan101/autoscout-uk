@@ -1,0 +1,162 @@
+{
+  "carName": "Mercedes S-Class",
+  "slug": "mercedes-s-class",
+  "generationContext": null,
+  "generatedAt": "2026-04-18T11:06:33.643Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes S-Class",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Mild Hybrid",
+        "horsepower": "429 hp",
+        "mpg": "45.6 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 7 Series",
+          "Audi A8",
+          "Lexus LS"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Processor Starter/Generator issue (affecting some 2022 models)",
+          "Touchscreen controls can take time to get used to",
+          "Driver assistance systems can sometimes feel intrusive"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "S500L AMG Line",
+        "maxOwners": 2,
+        "modelReasoning": "The Mercedes S-Class is the epitome of luxury, offering an incredibly comfortable ride, a supremely quiet cabin, and cutting-edge technology. Buying a 3-4 year old model like the 2021 S500L AMG Line means you get all that prestige and performance for a fraction of its new price, making it fantastic value. It's built for long-distance cruising in ultimate comfort, making every journey feel special.",
+        "priceAnalysis": "Based on current UK market data for a 2021 S500L AMG Line with 30-50k miles, you should aim to pay around \u00a355,000. This is a significant saving from new, as the S-Class takes a big hit in depreciation early on. Prices can vary by specification and condition, but this figure represents a strong market average for a well-maintained example.",
+        "runningCosts": "Running an S-Class is never going to be cheap, but the S500L's mild-hybrid system helps a bit with fuel economy, offering around 45.6 mpg in real-world driving. Road tax is \u00a3200 per year. Insurance is in the highest group, 50, so expect substantial premiums. Servicing and parts will also be premium-priced, reflecting the car's luxury status and advanced technology.",
+        "targetPrice": 55000,
+        "trimReasoning": "The S500L AMG Line is the sweet spot for a used S-Class. The 'L' denotes the long-wheelbase, giving you incredible rear legroom, perfect for passengers or just stretching out. The S500 engine provides ample power with the benefit of mild-hybrid assistance for better efficiency than pure petrol models. The AMG Line trim adds sportier styling elements, larger wheels, and often more luxurious interior touches, making it look and feel even more special without going overboard on running costs compared to the higher-performance AMG models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Burmester surround sound system",
+            "Heated front seats",
+            "360-degree camera",
+            "Active Lane Keeping Assist",
+            "Digital Light headlights"
+          ],
+          "name": "S350d AMG Line",
+          "priceNew": 85000,
+          "priceUsed": 48000
+        },
+        {
+          "features": [
+            "AIRMATIC air suspension",
+            "MBUX infotainment system with augmented reality navigation",
+            "Soft-close doors",
+            "Wireless charging",
+            "Multicontour front seats with massage function"
+          ],
+          "name": "S450 AMG Line",
+          "priceNew": 95000,
+          "priceUsed": 52000
+        },
+        {
+          "features": [
+            "Long wheelbase for enhanced rear legroom",
+            "Rear Executive package options (e.g., reclining seats, rear tablets)",
+            "Nappa leather upholstery",
+            "Head-up display",
+            "Driving Assistance Package Plus"
+          ],
+          "name": "S500L AMG Line",
+          "priceNew": 105000,
+          "priceUsed": 55000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 5500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 55000,
+            "year": "2026"
+          },
+          {
+            "percentage": 12.73,
+            "value": 48000,
+            "year": "2027"
+          },
+          {
+            "percentage": 12.5,
+            "value": 42000,
+            "year": "2028"
+          },
+          {
+            "percentage": 11.9,
+            "value": 37000,
+            "year": "2029"
+          },
+          {
+            "percentage": 10.81,
+            "value": 33000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The S-Class takes a massive hit in value during its first few years. By buying a 2021 model in 2026, you're letting the first owner absorb the steepest part of that depreciation curve. While it will continue to depreciate, the rate slows down considerably, offering a more stable ownership proposition for a luxury car.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 54500,
+          "source": "AutoTrader",
+          "title": "2021 Mercedes-Benz S-Class S500L AMG Line 4dr 3.0 Petrol/Electric Auto",
+          "url": "https://www.autotrader.co.uk/car-search?make=mercedes-benz&model=s-class&year-from=2021&year-to=2021",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/mercedes_s-class.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 53995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Mercedes S-Class S500L AMG Line Premium Plus Executive",
+          "url": "https://www.motors.co.uk/car-search?make=mercedes-benz&model=s-class&year-from=2021&year-to=2021",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/mercedes_s-class.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32000,
+          "price": 56500,
+          "source": "Independent Dealer",
+          "title": "2021 Mercedes S500L AMG Line (Premium) Long Wheelbase",
+          "url": "https://www.autotrader.co.uk/car-search?make=mercedes-benz&model=s-class&year-from=2021&year-to=2021",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/mercedes_s-class.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

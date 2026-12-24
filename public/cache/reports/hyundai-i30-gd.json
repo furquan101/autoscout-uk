@@ -1,0 +1,162 @@
+{
+  "carName": "Hyundai i30",
+  "slug": "hyundai-i30-gd",
+  "generationContext": "GD (Second Generation) (2012\u20132017)",
+  "generatedAt": "2026-03-25T12:16:12.271Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Hyundai i30",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "120-135 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5-star Euro NCAP (2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Ceed",
+          "Ford Focus",
+          "Vauxhall Astra"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Steering rack issues (some early GD models, often resolved by 2016)",
+          "Minor electrical glitches (e.g., infotainment system freezing)",
+          "Rear suspension bushes wearing out (listen for knocking over bumps)",
+          "Clutch wear on manual models (check for slipping or high biting point)"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "SE Nav",
+        "maxOwners": 3,
+        "modelReasoning": "The Hyundai i30 from the 2012-2017 'GD' generation is a really solid choice if you're looking for a dependable, practical, and well-equipped family hatchback without breaking the bank. It's known for being reliable and generally cheap to run, making it a sensible daily driver. The 2016 model year is a sweet spot because it benefits from the mid-cycle facelift introduced in 2015, which brought some styling tweaks, updated engines, and improved infotainment options, ironing out any early build issues. It's also old enough to have taken a significant hit on depreciation, meaning you get a lot of car for your money.",
+        "priceAnalysis": "For a 2016 Hyundai i30, you're looking at a sweet spot in its depreciation curve. Prices have stabilised nicely, meaning you won't lose a huge amount of money over the next few years compared to buying a newer car. Our target price of around \u00a38,000-\u00a38,500 for a well-maintained SE Nav with average mileage reflects the current UK market for this generation, offering excellent value.",
+        "runningCosts": "Running costs for a 2016 1.6 GDi Petrol i30 are quite reasonable. Fuel will be around 14p per mile based on current petrol prices (\u00a31.45/litre) and its 45-50 mpg. Road tax (VED) for a 2016 model will likely be around \u00a3160-\u00a3190 per year, depending on the exact CO2 emissions. Insurance is generally competitive for the i30, placing it in a lower-to-mid insurance group, making it an affordable option for many drivers.",
+        "targetPrice": 8250,
+        "trimReasoning": "The 'SE Nav' trim is definitely the one to go for. It hits that perfect balance between features and value. You get essentials like satellite navigation, rear parking sensors, Bluetooth connectivity, and alloy wheels, which really enhance the driving experience and make it feel more modern than the basic 'S' trim. It's also much easier to resell than the entry-level models, and you don't pay a huge premium over the 'Premium' trim, which often just adds a few luxuries like leather seats or a panoramic roof that aren't essential for everyone."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio",
+            "Bluetooth connectivity",
+            "Air conditioning",
+            "Electric windows",
+            "15-inch steel wheels"
+          ],
+          "name": "S",
+          "priceNew": 16295,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Rear parking sensors",
+            "Cruise control",
+            "16-inch alloy wheels",
+            "Dual-zone climate control",
+            "Automatic headlights"
+          ],
+          "name": "SE Nav",
+          "priceNew": 18495,
+          "priceUsed": 8250
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Keyless entry and start",
+            "Panoramic sunroof (optional)",
+            "17-inch alloy wheels",
+            "Front parking sensors"
+          ],
+          "name": "Premium",
+          "priceNew": 20995,
+          "priceUsed": 9750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8250,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.9,
+            "value": 7250,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 6350,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.3,
+            "value": 5550,
+            "year": "2029"
+          },
+          {
+            "percentage": 59.4,
+            "value": 4900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2016 Hyundai i30 now means you're getting it well past its steepest depreciation phase. The initial big drops in value have already happened. While it will continue to depreciate, the annual percentage loss will be much smaller, making it a financially sound purchase if you plan to keep it for a few years. You're buying into a stable part of its value curve.",
+        "totalValueLostPercent": 40.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 62000,
+          "price": 7995,
+          "source": "AutoTrader",
+          "title": "2016 Hyundai i30 1.6 GDi SE Nav 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 8495,
+          "source": "Motors.co.uk",
+          "title": "2016 Hyundai i30 1.6 GDi SE Nav Hatchback 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 7650,
+          "source": "Independent Dealer",
+          "title": "2016 Hyundai i30 1.6 GDi SE Nav 5dr Hatchback",
+          "url": "https://www.cardealer.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

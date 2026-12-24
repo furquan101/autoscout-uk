@@ -1,0 +1,164 @@
+{
+  "carName": "Mercedes E-Class",
+  "slug": "mercedes-e-class-w211",
+  "generationContext": "W211 (2002\u20132009)",
+  "generatedAt": "2026-03-25T12:50:22.736Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes E-Class",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "170 hp (E220 CDI)",
+        "mpg": "42 mpg (combined)",
+        "reliabilityScore": "Good for its age, but check service history",
+        "safetyRating": "5 stars (Euro NCAP 2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 5 Series (E60)",
+          "Audi A6 (C6)",
+          "Lexus GS (S190)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Rust (wheel arches, boot lid, door bottoms)",
+          "Airmatic air suspension failure (if fitted)",
+          "SBC brake system issues (pre-2006 models, check if replaced)",
+          "Electrical gremlins (sensors, COMAND unit)",
+          "Automatic gearbox conductor plate failure",
+          "DPF issues on diesel models if not driven long distances"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Avantgarde",
+        "maxOwners": 4,
+        "modelReasoning": "The Mercedes E-Class W211 (2002-2009) is a fantastic executive saloon that offers incredible comfort, a smooth ride, and a sense of occasion for very little money these days. It's built like a tank, especially the post-facelift models, and the diesel engines are known for their longevity if well-maintained. We're focusing on the 2007 model year because it benefits from the significant facelift introduced in late 2006, which addressed many of the earlier W211's known issues, such as the problematic SBC brake system and improved rust prevention. This makes it a much more reliable and less costly ownership proposition than the earlier cars.",
+        "priceAnalysis": "The provided price anchor of \u00a328,000 is for a much newer 2020 E-Class. For the W211 generation, specifically a 2007 model, prices are significantly lower. You're looking at a car that has already taken its major depreciation hit. A well-maintained 2007 E-Class will typically fall into the \u00a34,500 to \u00a36,500 range, depending on mileage, condition, and service history. This makes it an absolute bargain for the amount of car you get.",
+        "runningCosts": "Running an older premium diesel like the E220 CDI involves a few costs. Fuel will be around 16-17 pence per mile based on current diesel prices and its typical 42 mpg. Road tax (VED) for a 2007 E220 CDI will likely be in the region of \u00a3320-\u00a3365 per year due to its CO2 emissions. Insurance costs can vary wildly, but expect to pay \u00a3500-\u00a31000 annually. Maintenance is the biggest variable; while parts are readily available, labour for a Mercedes can be higher, and older cars will inevitably need more attention. Budget for potential larger bills, especially if the Airmatic suspension is fitted.",
+        "targetPrice": 5500,
+        "trimReasoning": "The Avantgarde trim is our top pick for the W211. it strikes a great balance between luxury and a slightly sportier feel. You get features like larger alloy wheels, bi-xenon headlights (often standard), a slightly firmer suspension setup (though still very comfortable), and more modern interior trim compared to the Elegance or Classic. It generally looks a bit more contemporary and desirable on the used market without being overly harsh on ride quality."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Automatic climate control",
+            "CD player",
+            "Electric windows",
+            "16-inch alloy wheels"
+          ],
+          "name": "Classic",
+          "priceNew": 28000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Wood interior trim",
+            "Comfort suspension",
+            "Heated front seats",
+            "Parking sensors",
+            "17-inch alloy wheels"
+          ],
+          "name": "Elegance",
+          "priceNew": 31000,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "Artico leather/fabric upholstery (or full leather option)",
+            "Aluminium interior trim",
+            "Sportier suspension",
+            "Bi-xenon headlights",
+            "18-inch alloy wheels",
+            "Electric folding mirrors"
+          ],
+          "name": "Avantgarde",
+          "priceNew": 33500,
+          "priceUsed": 5800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 5500,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 5000,
+            "year": "2027"
+          },
+          {
+            "percentage": 85,
+            "value": 4700,
+            "year": "2028"
+          },
+          {
+            "percentage": 82,
+            "value": 4500,
+            "year": "2029"
+          },
+          {
+            "percentage": 76,
+            "value": 4200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the 'sweet spot' for depreciation has long passed. You're buying it at or near its lowest point. Any further depreciation will be minimal in absolute terms, and a well-maintained, low-mileage example might even see its value stabilise or slightly increase as a future classic. The main 'loss' will be from potential maintenance costs rather than value depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 5250,
+          "source": "AutoTrader",
+          "title": "2007 Mercedes-Benz E220 CDI Avantgarde Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2007/mercedes-e-class/e220-cdi-avantgarde"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 4700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Mercedes-Benz E280 CDI Elegance Automatic",
+          "url": "https://www.motors.co.uk/car-details/2007/mercedes-e-class/e280-cdi-elegance"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 6100,
+          "source": "Independent Dealer",
+          "title": "2008 Mercedes-Benz E320 CDI Avantgarde Auto (Low Mileage)",
+          "url": "https://www.cargurus.co.uk/car-details/2008/mercedes-e-class/e320-cdi-avantgarde"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

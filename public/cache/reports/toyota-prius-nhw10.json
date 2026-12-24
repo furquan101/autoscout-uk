@@ -1,0 +1,157 @@
+{
+  "carName": "Toyota Prius",
+  "slug": "toyota-prius-nhw10",
+  "generationContext": "XW10 (2000\u20132003)",
+  "generatedAt": "2026-03-25T13:07:06.448Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Prius",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "70 hp (combined)",
+        "mpg": "Around 55 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "Not rated by Euro NCAP (era)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Insight (1st Gen)",
+          "Toyota Yaris (1.0/1.3 Petrol)",
+          "Honda Jazz (1.2/1.4 Petrol)"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Hybrid battery degradation (check health, replacements are costly but aftermarket options exist)",
+          "ABS actuator failure (can be expensive to fix)",
+          "Multi-Function Display (MFD) issues (screen fading or failure)",
+          "12V auxiliary battery issues (often overlooked, affects starting)"
+        ],
+        "idealMileage": "100,000\u2013150,000 miles",
+        "idealTrim": "Prius T3",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Prius (XW10 generation, 2000-2003) is a pioneering hybrid and a testament to Toyota's engineering. While it's an older car now, it's a solid choice if you're looking for a very affordable, reliable, and incredibly fuel-efficient vehicle. It's known for its robust powertrain and low running costs, making it a great option for someone who wants to save on fuel without breaking the bank on the purchase price. Toyota's reputation for building cars that last well over 100,000 miles holds true here, provided it's been maintained.",
+        "priceAnalysis": "The VERIFIED USED PRICE anchor provided (\u00a313,247 for a 2020 Excel model) is for a much newer, third or fourth-generation Prius. The XW10 generation (2000-2003) is significantly older and therefore much more affordable. You should expect to pay in the low thousands for a well-maintained example, typically between \u00a31,500 and \u00a33,000, depending heavily on condition, mileage, and hybrid battery health. Prices can vary by \u00b115% based on these factors.",
+        "runningCosts": "Running costs for an XW10 Prius are generally low. Fuel economy is excellent for its age, averaging around 55 mpg. At current petrol prices (approx. \u00a31.50/litre), that's about 12.4 pence per mile. Road tax (VED) for a 2003 model with a 1.5L engine would be in the \u00a3200-\u00a3250 per year range. Insurance will vary greatly but is typically affordable for a Prius. Maintenance costs can be low if the hybrid battery is healthy, but a replacement can be a significant expense.",
+        "targetPrice": 2250,
+        "trimReasoning": "For the XW10 generation, distinct trim levels were less common than in later models, often just being 'Prius' with optional packages. However, if you can find a 'Prius T3' (or equivalent mid-range specification if available in the UK), it would offer a slightly better equipment level without a significant price jump. Look for features like air conditioning, electric windows, and a decent stereo. The key is finding one in good overall condition, regardless of the exact 'trim' name."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Automatic climate control",
+            "Electric windows (front)",
+            "Radio/cassette player"
+          ],
+          "name": "Prius (Base)",
+          "priceNew": 15995,
+          "priceUsed": 1750
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Electric windows (front and rear)",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "Prius T3",
+          "priceNew": 16995,
+          "priceUsed": 2250
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Electric windows (front and rear)",
+            "CD changer",
+            "Remote central locking",
+            "Alloy wheels"
+          ],
+          "name": "Prius T Spirit",
+          "priceNew": 17995,
+          "priceUsed": 2750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 50,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2250,
+            "year": "2026"
+          },
+          {
+            "percentage": 98,
+            "value": 2200,
+            "year": "2027"
+          },
+          {
+            "percentage": 96,
+            "value": 2150,
+            "year": "2028"
+          },
+          {
+            "percentage": 94,
+            "value": 2100,
+            "year": "2029"
+          },
+          {
+            "percentage": 92,
+            "value": 2050,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2003 model year represents the final iteration of the XW10 generation. By this point, any minor manufacturing quirks from the earlier 2000-2001 models would have been addressed, offering the most refined version of this pioneering hybrid. Given its age, depreciation from its current value is minimal; you're buying a car that has largely hit its depreciation floor, meaning you won't lose much money on it if you keep it in good condition.",
+        "totalValueLostPercent": 10
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 145000,
+          "price": 1995,
+          "source": "AutoTrader",
+          "title": "2003 Toyota Prius 1.5 T3 Hybrid 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 128000,
+          "price": 2450,
+          "source": "Motors.co.uk",
+          "title": "2002 Toyota Prius 1.5 Hybrid 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 160000,
+          "price": 1700,
+          "source": "Independent Dealer",
+          "title": "2003 Toyota Prius 1.5 VVTi Hybrid Auto",
+          "url": "https://www.localdealer.co.uk/car-details/2026XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

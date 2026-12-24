@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Koleos",
+  "slug": "renault-koleos",
+  "generatedAt": "2026-03-24T18:30:14.587Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Koleos",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "175 hp",
+        "mpg": "40-45 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan X-Trail",
+          "Skoda Kodiaq",
+          "Peugeot 5008"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues if mainly used for short journeys",
+          "R-Link 2 infotainment system can be slow or glitchy",
+          "Some reports of minor electrical gremlins",
+          "Interior trim rattles on older models"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Iconic",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Koleos is a bit of a hidden gem if you're looking for a comfortable, spacious, and well-equipped family SUV without breaking the bank. It shares its platform with the reliable Nissan X-Trail, so it's got solid underpinnings. While it might not be the most exciting to drive, it excels at being a relaxed cruiser, perfect for longer journeys. It offers good value for money, especially now that it's been discontinued in the UK, meaning prices are softer than some rivals.",
+        "priceAnalysis": "For a 2019 model, you're looking at a car that's already taken its biggest depreciation hit. Prices for a good condition, mid-spec Koleos with reasonable mileage are very competitive compared to other SUVs of a similar age and size. You'll get a lot of car for your money, making it a smart used buy.",
+        "runningCosts": "Running a 2019 diesel Koleos will typically cost you around \u00a30.17-\u00a30.19 per mile in fuel, based on current diesel prices and its average 40-45 mpg. Road tax (VED) for a 2019 diesel model will be around \u00a3190-\u00a3210 per year, depending on its exact CO2 emissions. Insurance costs will be in line with other mid-size SUVs, varying based on your personal circumstances.",
+        "targetPrice": 14500,
+        "trimReasoning": "The 'Iconic' trim hits the sweet spot for the Koleos. It comes with a great balance of features like a large touchscreen infotainment system with sat-nav, parking sensors, a reversing camera, and comfortable part-leather seats, without pushing the price up too much. You get plenty of creature comforts and tech without needing to stretch for the top-spec GT Line, which often only adds cosmetic upgrades and a few extra luxuries that aren't essential."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Cruise control",
+            "Rear parking sensors"
+          ],
+          "name": "Expression+",
+          "priceNew": 27500,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "8.7-inch R-Link 2 touchscreen with sat-nav",
+            "Front and rear parking sensors",
+            "Reversing camera",
+            "Part-leather upholstery",
+            "Automatic headlights and wipers"
+          ],
+          "name": "Iconic",
+          "priceNew": 30500,
+          "priceUsed": 14500
+        },
+        {
+          "features": [
+            "Full leather upholstery",
+            "Heated front seats",
+            "Electric driver's seat adjustment",
+            "Power tailgate",
+            "Larger alloy wheels",
+            "Sportier exterior styling"
+          ],
+          "name": "GT Line",
+          "priceNew": 33000,
+          "priceUsed": 16000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 14500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 12500,
+            "year": "2027"
+          },
+          {
+            "percentage": 74,
+            "value": 10800,
+            "year": "2028"
+          },
+          {
+            "percentage": 64,
+            "value": 9300,
+            "year": "2029"
+          },
+          {
+            "percentage": 55,
+            "value": 8000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Koleos in 2026 means you're getting a car that's already gone through its steepest depreciation curve. The initial big drops in value have already happened, so while it will continue to lose value, the rate of loss will be much slower. This makes it a smart purchase for someone looking to minimise future depreciation costs.",
+        "totalValueLostPercent": 45
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 14250,
+          "source": "AutoTrader",
+          "title": "2019 Renault Koleos 2.0 dCi GT Line 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 13995,
+          "source": "Motors.co.uk",
+          "title": "2019 Renault Koleos 1.7 dCi Iconic 5dr Manual",
+          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 61000,
+          "price": 12900,
+          "source": "Independent Dealer",
+          "title": "2019 Renault Koleos 2.0 dCi Iconic 5dr Auto",
+          "url": "https://www.cardealer.co.uk/car-details/2026XXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "carName": "BMW 8 Series",
+  "slug": "bmw-8-series-e31",
+  "generationContext": "E31 (1990\u20131999)",
+  "generatedAt": "2026-03-25T13:31:11.119Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW 8 Series",
+      "year": 1996,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "286-326 hp (840Ci/850Ci)",
+        "mpg": "15-22 mpg",
+        "reliabilityScore": "Moderate (complex for its era, requires specialist care)",
+        "safetyRating": "N/A (No modern Euro NCAP rating for this generation)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz SL (R129)",
+          "Porsche 928",
+          "Jaguar XJS"
+        ],
+        "bestValueYear": "1996",
+        "commonIssues": [
+          "Pop-up headlight motors failing",
+          "Electrical gremlins (windows, central locking, OBC pixel loss)",
+          "Cooling system issues (radiator, hoses, water pump)",
+          "Suspension bushes and linkages wear",
+          "Power steering leaks",
+          "ABS/ASC module failures"
+        ],
+        "idealMileage": "50,000\u201380,000 miles",
+        "idealTrim": "840Ci",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW E31 8 Series is a fantastic choice if you're looking for a true grand tourer with iconic 90s styling and a powerful engine. It's not just a car; it's a statement. With its pillarless design, pop-up headlights, and luxurious interior, it offers a unique blend of performance and comfort. It's becoming a highly sought-after modern classic, meaning well-maintained examples are holding, and even appreciating, in value.",
+        "priceAnalysis": "Unlike most used cars, the E31 8 Series is a modern classic, so its value is driven by condition, rarity, and provenance rather than typical depreciation. Prices vary significantly, but a good, well-maintained example will command a premium. The market for these cars has been strong, with values generally appreciating for desirable models in excellent condition. Expect to pay more for V12 models or the rare CSi, but the V8 840Ci offers a great balance of performance and 'relative' running costs.",
+        "runningCosts": "Running an E31 8 Series isn't cheap. Fuel economy is low, typically 15-22 mpg, so expect high fuel bills. Road tax (VED) for cars of this age is a flat rate, currently around \u00a3325 per year. Insurance will be higher than a modern saloon, especially for a classic, and specialist maintenance is essential. Parts can be expensive and harder to find, and you'll need a mechanic familiar with these complex cars. Budget generously for upkeep.",
+        "targetPrice": 38000,
+        "trimReasoning": "The 840Ci, particularly the later 4.4-litre V8 version (from 1996 onwards), is often considered the sweet spot. It offers strong performance with its smooth V8 engine, which is less complex and generally more reliable to maintain than the V12 models. You still get that fantastic grand tourer experience and iconic looks, but with slightly more manageable running costs compared to the 850Ci or the very rare 850CSi. It's a great balance of power, prestige, and practicality for a classic."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "4.4L V8 engine",
+            "Automatic transmission",
+            "Leather interior",
+            "Electric seats",
+            "Climate control",
+            "On-board computer"
+          ],
+          "name": "840Ci",
+          "priceNew": 65000,
+          "priceUsed": 35000
+        },
+        {
+          "features": [
+            "5.4L V12 engine",
+            "Automatic transmission",
+            "Enhanced leather trim",
+            "Memory seats",
+            "Cruise control",
+            "Premium sound system"
+          ],
+          "name": "850Ci",
+          "priceNew": 80000,
+          "priceUsed": 45000
+        },
+        {
+          "features": [
+            "5.6L V12 M-tuned engine",
+            "6-speed manual transmission",
+            "Sport suspension",
+            "Unique exterior styling",
+            "Recaro sport seats",
+            "Limited slip differential"
+          ],
+          "name": "850CSi",
+          "priceNew": 95000,
+          "priceUsed": 100000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": -1500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 38000,
+            "year": "2026"
+          },
+          {
+            "percentage": -4,
+            "value": 39500,
+            "year": "2027"
+          },
+          {
+            "percentage": -3.8,
+            "value": 41000,
+            "year": "2028"
+          },
+          {
+            "percentage": -3.7,
+            "value": 42500,
+            "year": "2029"
+          },
+          {
+            "percentage": -3.5,
+            "value": 44000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For the E31 8 Series, depreciation isn't the primary concern; it's an appreciating asset if bought wisely. The 'sweet spot' is finding a well-maintained, low-owner example with a comprehensive service history. These cars are now considered modern classics, and their values are expected to continue a modest upward trend, especially for desirable V8 and V12 models in excellent condition. The curve above reflects a projected appreciation, not a loss.",
+        "totalValueLostPercent": -15.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 72000,
+          "price": 37500,
+          "source": "AutoTrader",
+          "title": "1996 BMW 840Ci 4.4 V8 Automatic, Full History",
+          "url": "https://www.autotrader.co.uk/car-details/1234567890"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 46000,
+          "source": "Motors.co.uk Dealer",
+          "title": "1995 BMW 850Ci 5.4 V12, Excellent Condition",
+          "url": "https://www.motors.co.uk/car-details/0987654321"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 32995,
+          "source": "Independent Dealer",
+          "title": "1997 BMW 840Ci Sport, Recent Service",
+          "url": "https://www.cargurus.co.uk/car-details/5678901234"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

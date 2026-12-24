@@ -1,0 +1,157 @@
+{
+  "carName": "Vauxhall Agila",
+  "slug": "vauxhall-agila-gen1",
+  "generationContext": "Generation 1 (2000\u20132007)",
+  "generatedAt": "2026-03-25T18:25:36.719Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Agila",
+      "year": 2005,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "60-80 hp",
+        "mpg": "45-50 mpg",
+        "reliabilityScore": "Good for its age, simple mechanics",
+        "safetyRating": "3-star Euro NCAP (2000)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Suzuki Wagon R+",
+          "Hyundai Amica",
+          "Fiat Panda"
+        ],
+        "bestValueYear": "2005",
+        "commonIssues": [
+          "Rust (especially sills and arches)",
+          "Exhaust system corrosion",
+          "Suspension bushes and springs wear",
+          "Occasional electrical gremlins (central locking, dashboard lights)",
+          "Rear wheel bearing noise"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Club",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Agila, especially a 2005 model from its first generation, is a fantastic little city car if you're on a tight budget and need something incredibly practical and cheap to run. It's surprisingly spacious inside for its small footprint, making it easy to park and manoeuvre in tight urban spaces. The 2005 model is a sweet spot because it's late enough in the first generation to have had any early production issues ironed out, but still old enough to be very affordable. It's a simple, honest car that does exactly what it says on the tin.",
+        "priceAnalysis": "Prices for a first-generation Agila are very low, typically ranging from \u00a3800 to \u00a32,000. Condition and mileage are key, but you're firmly in the budget end of the market. Don't expect perfection, but a well-maintained example can be a real bargain.",
+        "runningCosts": "Running costs are a major strong point. Fuel economy is decent for a petrol car of its era, averaging 45-50 mpg, which works out to about 13p per mile at current petrol prices. Road tax (VED) for a 2005 model will likely be around \u00a3150-\u00a3190 per year, depending on the exact engine and CO2 emissions. Insurance is very cheap, typically in groups 2-5, making it ideal for new drivers or those looking to minimise outgoings.",
+        "targetPrice": 1500,
+        "trimReasoning": "The 'Club' trim offers the best balance of features and value. It usually includes essentials like central locking and electric front windows, which make daily life a bit easier without pushing the price up significantly. The 'Expression' can feel a bit too basic, and while 'Design' adds things like air conditioning and alloy wheels, these aren't always worth the extra cost on such an old, budget-focused car, and can sometimes lead to more maintenance issues (e.g., AC repairs)."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver airbag",
+            "Radio/CD player"
+          ],
+          "name": "Expression",
+          "priceNew": 7500,
+          "priceUsed": 900
+        },
+        {
+          "features": [
+            "Central locking",
+            "Electric front windows",
+            "Passenger airbag",
+            "Body-coloured bumpers"
+          ],
+          "name": "Club",
+          "priceNew": 8500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Front fog lights",
+            "Electric mirrors"
+          ],
+          "name": "Design",
+          "priceNew": 9500,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 1400,
+            "year": "2027"
+          },
+          {
+            "percentage": 87,
+            "value": 1300,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 1200,
+            "year": "2029"
+          },
+          {
+            "percentage": 67,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is already well past its major depreciation curve. You're buying it at or near its absolute lowest value, meaning you won't lose much money in depreciation over the next few years. Any loss will be minimal, mostly reflecting wear and tear or market fluctuations for very old vehicles.",
+        "totalValueLostPercent": 33
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 1495,
+          "source": "AutoTrader",
+          "title": "2005 Vauxhall Agila 1.2 Club 5dr Petrol",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 92000,
+          "price": 995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2004 Vauxhall Agila 1.0 Expression 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 1850,
+          "source": "Independent Dealer",
+          "title": "2006 Vauxhall Agila 1.2 Design 5dr with A/C",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Renault Kangoo",
+  "slug": "renault-kangoo",
+  "generatedAt": "2026-03-24T17:20:32.488Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Kangoo",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "95-115 hp",
+        "mpg": "50-60 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen Berlingo",
+          "Peugeot Rifter",
+          "Ford Tourneo Connect"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues on diesel models, especially with short journeys",
+          "Electrical gremlins (e.g., dashboard warnings, sensor failures)",
+          "Suspension wear (bushes, shock absorbers), particularly on models used for heavier loads",
+          "Sliding door mechanisms can become stiff or noisy over time",
+          "Turbocharger issues on higher mileage diesel engines"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Dynamique Nav",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Kangoo is a fantastic choice if you need a practical, versatile, and budget-friendly vehicle. It's essentially a van with windows, which means you get a huge amount of space for passengers and cargo, making it perfect for families, dog owners, or anyone who regularly carries bulky items. It's generally reliable for its class, and the diesel engines offer excellent fuel economy, keeping running costs down. It might not be the most stylish car on the road, but for sheer utility and value, it's hard to beat.",
+        "priceAnalysis": "For a 2020 Renault Kangoo, you should aim to pay around \u00a310,500-\u00a311,500 for a well-maintained Dynamique Nav model with average mileage. Prices have stabilised after a period of fluctuation, and the Kangoo offers a lot of car for the money compared to traditional hatchbacks or SUVs. Be wary of significantly cheaper examples, as they might have hidden issues or very high mileage.",
+        "runningCosts": "Running a 2020 diesel Kangoo is quite economical. Fuel costs will be around 13-14 pence per mile, assuming current diesel prices of \u00a31.50/litre and 55 mpg. Road tax (VED) for a 2020 model is typically \u00a3180 per year. Insurance will vary based on your personal circumstances, but expect it to be in line with other compact MPVs, likely in insurance group 10-15. Servicing costs are generally reasonable for a Renault.",
+        "targetPrice": 11000,
+        "trimReasoning": "The 'Dynamique Nav' trim is the sweet spot for the Kangoo. It adds some really useful features over the basic 'Play' model, like satellite navigation (hence the 'Nav'), air conditioning, electric rear windows, and often nicer interior finishes. These additions make a big difference to daily usability and comfort without pushing the price up too much. It feels less like a basic commercial vehicle and more like a proper family car, offering the best blend of practicality and creature comforts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "DAB radio with Bluetooth",
+            "Electric front windows",
+            "Sliding side doors",
+            "Remote central locking"
+          ],
+          "name": "Play",
+          "priceNew": 17500,
+          "priceUsed": 9800
+        },
+        {
+          "features": [
+            "Satellite navigation",
+            "Air conditioning",
+            "Electric rear windows",
+            "Body-coloured bumpers",
+            "Cruise control"
+          ],
+          "name": "Dynamique Nav",
+          "priceNew": 19000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "DAB radio with Bluetooth",
+            "Electric front windows",
+            "Steel wheels",
+            "Bulkhead (if van-derived)",
+            "Basic interior trim"
+          ],
+          "name": "Business",
+          "priceNew": 16500,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 800,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 11000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10,
+            "value": 9900,
+            "year": "2027"
+          },
+          {
+            "percentage": 10,
+            "value": 8910,
+            "year": "2028"
+          },
+          {
+            "percentage": 11,
+            "value": 7930,
+            "year": "2029"
+          },
+          {
+            "percentage": 10,
+            "value": 7130,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 Kangoo in 2026 means you're getting a car that's already taken its biggest depreciation hit. It's past the initial steep drop but still modern enough to have good features and plenty of life left. The depreciation curve shows a more gradual decline from this point, meaning you'll lose less money year-on-year compared to buying a newer model.",
+        "totalValueLostPercent": 35
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 10895,
+          "source": "AutoTrader",
+          "title": "2020 Renault Kangoo 1.5 dCi Dynamique Nav 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 9999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Renault Kangoo 1.5 dCi Play 5dr Diesel",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 42000,
+          "price": 11450,
+          "source": "Independent Dealer",
+          "title": "2020 Renault Kangoo 1.5 dCi Dynamique Nav MPV",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

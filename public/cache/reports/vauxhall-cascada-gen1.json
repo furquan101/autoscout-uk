@@ -1,0 +1,162 @@
+{
+  "carName": "Vauxhall Cascada",
+  "slug": "vauxhall-cascada-gen1",
+  "generationContext": "1st Generation (2013\u20132019)",
+  "generatedAt": "2026-03-25T18:27:20.496Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Cascada",
+      "year": 2017,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "170 hp",
+        "mpg": "38 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5 Stars (Euro NCAP 2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A3 Cabriolet",
+          "BMW 2 Series Convertible",
+          "Mazda MX-5"
+        ],
+        "bestValueYear": "2017",
+        "commonIssues": [
+          "Electric roof mechanism faults (leaks, motor failure)",
+          "Water ingress into boot/cabin",
+          "Suspension bush wear",
+          "Infotainment system glitches"
+        ],
+        "idealMileage": "40,000\n\n60,000 miles",
+        "idealTrim": "Elite",
+        "maxOwners": 3,
+        "modelReasoning": "The Vauxhall Cascada, produced from 2013 to 2019, is a stylish and often overlooked convertible that offers a lot of car for the money. It's based on the robust Astra platform, providing a comfortable ride and decent handling for a car of its size. For a used buy in 2026, a 2017 model hits a sweet spot. It's late enough in the production run that any early build issues would have been addressed, and it has already taken its major depreciation hit, making it a relatively affordable way into open-top motoring without breaking the bank. It's a solid choice if you want a comfortable cruiser with a bit of flair.",
+        "priceAnalysis": "Based on current UK market trends for 9-year-old convertibles, a well-maintained 2017 Cascada Elite with around 50,000 miles should be available for a target price of around \n\n8,500. Prices can vary by a few hundred pounds depending on condition, service history, and specific optional extras, but aim for this figure for a good example. Don't be afraid to negotiate, especially if you find a car that's been on the forecourt for a while.",
+        "runningCosts": "Running a 1.6T petrol Cascada will cost you roughly 18p per mile in fuel, assuming petrol at \n\n1.50/litre and 38 mpg. Road tax (VED) for a 2017 model will be around \n\n200 per year, depending on its specific CO2 emissions. Insurance costs will vary widely based on your age, location, and driving history, but expect to pay between \n\n400-\n\n800 annually for a comprehensive policy. Servicing and maintenance are generally reasonable for a Vauxhall, but be mindful of potential convertible roof issues which can be costly if they arise.",
+        "targetPrice": 8500,
+        "trimReasoning": "The Elite trim is definitely the one to go for. It comes with a much better standard specification than the entry-level SE, including things like leather upholstery, heated front seats, dual-zone climate control, and larger alloy wheels. These features significantly enhance the comfort and luxury feel, which is what you want in a convertible like the Cascada. The price difference on the used market between an SE and an Elite is often not huge, making the Elite much better value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "DAB radio",
+            "Cruise control",
+            "LED daytime running lights",
+            "Electric parking brake"
+          ],
+          "name": "SE",
+          "priceNew": 23995,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "19-inch alloy wheels",
+            "Leather upholstery",
+            "Heated front seats",
+            "Dual-zone climate control",
+            "Front and rear parking sensors",
+            "Satellite navigation"
+          ],
+          "name": "Elite",
+          "priceNew": 26995,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Nappa leather seats",
+            "Ventilated front seats",
+            "Premium sound system",
+            "Adaptive forward lighting",
+            "Unique exterior styling elements"
+          ],
+          "name": "Limited Edition",
+          "priceNew": 28995,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 95.3,
+            "value": 8100,
+            "year": "2027"
+          },
+          {
+            "percentage": 90.6,
+            "value": 7700,
+            "year": "2028"
+          },
+          {
+            "percentage": 85.9,
+            "value": 7300,
+            "year": "2029"
+          },
+          {
+            "percentage": 81.2,
+            "value": 6900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Cascada has already taken its biggest depreciation hit. Buying a 2017 model now means you're getting it at a point where its value loss will be much slower and more predictable. It's unlikely to plummet further, making it a relatively stable investment for a few years, especially if you keep it well-maintained.",
+        "totalValueLostPercent": 18.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 48000,
+          "price": 8750,
+          "source": "Independent Dealer",
+          "title": "2017 Vauxhall Cascada 1.6T Elite",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 7200,
+          "source": "Motors.co.uk Dealer",
+          "title": "2016 Vauxhall Cascada 1.4T SE",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 9600,
+          "source": "AutoTrader",
+          "title": "2017 Vauxhall Cascada 1.6T Limited Edition",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "carName": "Rover 75",
+  "slug": "rover-75",
+  "generatedAt": "2026-03-24T18:34:37.449Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Rover 75",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "150 hp (2.5 V6)",
+        "mpg": "28-32 mpg",
+        "reliabilityScore": "Below Average (due to age and known issues)",
+        "safetyRating": "Not rated by Euro NCAP in modern tests"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Jaguar S-Type",
+          "BMW 3 Series (E46)",
+          "Saab 9-5"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Head gasket failure (especially on 1.8 K-Series engines)",
+          "Cooling system leaks and failures (radiator, hoses, thermostat)",
+          "Electrical gremlins (windows, central locking, dashboard lights)",
+          "Suspension bush wear (leading to knocking noises)",
+          "Rust on sills and wheel arches (check carefully)"
+        ],
+        "idealMileage": "60,000\u2013100,000 miles",
+        "idealTrim": "Connoisseur SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Rover 75 is a truly distinctive car, offering a blend of classic British luxury and comfort that's hard to find in modern vehicles. It's known for its incredibly smooth ride, quiet cabin, and a sense of occasion every time you get in. While it's an older car, a well-maintained example can be a fantastic, characterful daily driver or a weekend cruiser. It's a car that evokes nostalgia and stands out from the crowd, perfect if you appreciate a bit of classic charm.",
+        "priceAnalysis": "Prices for the Rover 75 are generally very low, making it an affordable entry into classic car ownership. However, the real cost comes in maintenance. Pristine, low-mileage examples, especially V6 or diesel automatics, can command a slight premium, but most are in the \u00a31,500-\u00a33,000 range. Be wary of anything too cheap, as it likely needs significant work to bring it up to a reliable standard.",
+        "runningCosts": "Running a Rover 75 involves a few considerations. Fuel costs for the petrol models will be around 28-32 mpg, so expect roughly 18-20 pence per mile at current petrol prices. Road tax (VED) will depend on the engine size and emissions; for a 2004 2.5 V6, it's likely in the higher band, around \u00a3340-\u00a3395 per year. Insurance can be surprisingly reasonable for classic policies, but standard policies might be higher due to age. The biggest factor will be maintenance; parts are generally available, but specialist knowledge is often required, and some repairs can be costly.",
+        "targetPrice": 2500,
+        "trimReasoning": "The Connoisseur SE trim offers the best blend of luxury and features without being overly complex. You get lovely leather seats, dual-zone climate control, and often wood trim, making the interior a really pleasant place to be. It feels more premium than the entry-level models and is generally well-equipped for comfortable cruising, giving you that true Rover luxury experience."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth upholstery",
+            "Manual air conditioning",
+            "Electric front windows"
+          ],
+          "name": "Classic",
+          "priceNew": 0,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Dual-zone climate control",
+            "Electric rear windows",
+            "Cruise control",
+            "Wood trim accents"
+          ],
+          "name": "Connoisseur SE",
+          "priceNew": 0,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Half-leather sports seats",
+            "Sportier interior trim",
+            "17-inch alloy wheels",
+            "Climate control"
+          ],
+          "name": "Contemporary SE",
+          "priceNew": 0,
+          "priceUsed": 2200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": -4,
+            "value": 2400,
+            "year": "2027"
+          },
+          {
+            "percentage": -8,
+            "value": 2300,
+            "year": "2028"
+          },
+          {
+            "percentage": -12,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": -16,
+            "value": 2100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car like the Rover 75, the 'sweet spot' isn't about depreciation curves in the traditional sense. Its main depreciation has long since occurred. The value now largely depends on condition, service history, and originality. A well-maintained example will hold its value, and potentially even appreciate slightly over time as a classic, especially rarer models or those in exceptional condition. The key is buying a good one to begin with, as restoration costs can quickly outweigh the car's value.",
+        "totalValueLostPercent": 16
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 2750,
+          "source": "AutoTrader",
+          "title": "2004 Rover 75 2.5 V6 Connoisseur SE - Excellent condition, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/rover-75-2004-petrol-london"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1800,
+          "source": "Motors.co.uk Dealer",
+          "title": "2003 Rover 75 1.8 Club SE - Good runner, new head gasket",
+          "url": "https://www.motors.co.uk/car-details/rover-75-2003-petrol-birmingham"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 2200,
+          "source": "Private Seller",
+          "title": "2005 Rover 75 2.0 CDTi Connoisseur - Diesel economy, long MOT",
+          "url": "https://www.gumtree.com/car-details/rover-75-2005-diesel-manchester"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

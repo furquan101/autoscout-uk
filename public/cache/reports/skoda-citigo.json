@@ -1,0 +1,160 @@
+{
+  "carName": "Skoda Citigo",
+  "slug": "skoda-citigo",
+  "generatedAt": "2026-03-24T17:23:20.926Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Skoda Citigo",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "60-75 hp",
+        "mpg": "60-68 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Up!",
+          "SEAT Mii",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Minor electrical glitches (e.g., infotainment, central locking)",
+          "Water ingress into the boot (check spare wheel well)",
+          "Worn clutch on manual models, especially if driven mostly in stop-start city traffic",
+          "Rear brake drums can seize if not used regularly"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SE L",
+        "maxOwners": 3,
+        "modelReasoning": "The Skoda Citigo is a brilliant little city car that's super cheap to run and surprisingly practical. It shares its platform with the VW Up! and SEAT Mii, meaning it's well-engineered and very reliable. It's nippy enough for urban driving, easy to park, and has a decent boot for its size. It's a solid choice if you're looking for a no-frills, dependable small car.",
+        "priceAnalysis": "The used car market for city cars like the Citigo remains strong due to their low running costs and practicality. While the official anchor was for a slightly newer model (2021), a well-maintained 2019 Citigo SE L with around 30,000-50,000 miles should realistically be found for around \u00a37,800-\u00a38,800 in the current UK market (Feb 2026). Prices can vary based on condition, exact mileage, and optional extras, but aim for the lower end of this range for a good deal.",
+        "runningCosts": "Running costs for the Citigo are incredibly low. Expect around 10.5p per mile for fuel based on 62.8 mpg and current petrol prices (approx. \u00a31.45/litre). Road tax is \u00a3190 a year for models registered after April 2017. Insurance is also very affordable, typically falling into the lowest groups, so budget around \u00a3300-\u00a3600 annually depending on your personal circumstances.",
+        "targetPrice": 8200,
+        "trimReasoning": "The SE L trim is definitely the one to go for. It adds some nice creature comforts like air conditioning, 15-inch alloy wheels, a more advanced infotainment system with smartphone integration (via the 'Move&Fun' app), heated front seats, and rear parking sensors, making it feel a bit more modern and comfortable without a significant price jump over the SE model."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "14-inch steel wheels",
+            "CD player with AUX-in",
+            "Daytime running lights",
+            "Remote central locking"
+          ],
+          "name": "1.0 MPI S",
+          "priceNew": 9000,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "14-inch steel wheels",
+            "Air conditioning",
+            "Electric front windows",
+            "Body-coloured bumpers",
+            "Radio with USB"
+          ],
+          "name": "1.0 MPI SE",
+          "priceNew": 10000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Air conditioning",
+            "Electric front windows",
+            "Heated front seats",
+            "Rear parking sensors",
+            "Smartphone integration (Move&Fun app)",
+            "Leather steering wheel"
+          ],
+          "name": "1.0 MPI SE L",
+          "priceNew": 11500,
+          "priceUsed": 8200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 750,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 8200,
+            "year": "2026"
+          },
+          {
+            "percentage": 87.8,
+            "value": 7200,
+            "year": "2027"
+          },
+          {
+            "percentage": 78,
+            "value": 6400,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.7,
+            "value": 5800,
+            "year": "2029"
+          },
+          {
+            "percentage": 63.4,
+            "value": 5200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Citigo has already taken its biggest depreciation hit. Buying a 2019 model now means you're getting it at a point where its value loss will be much slower compared to a newer car. It's a great time to buy if you plan to keep it for a few years, as it will hold a good percentage of its remaining value.",
+        "totalValueLostPercent": 36.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 8100,
+          "source": "AutoTrader",
+          "title": "2019 Skoda Citigo 1.0 MPI SE L 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 55000,
+          "price": 7450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Skoda Citigo 1.0 MPI SE 3dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 31000,
+          "price": 8700,
+          "source": "Independent Dealer",
+          "title": "2019 Skoda Citigo 1.0 MPI SE L 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

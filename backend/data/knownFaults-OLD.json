@@ -1,0 +1,49 @@
+{
+  "faults": [
+    {
+      "make": "Ford",
+      "engine": "1.0 EcoBoost",
+      "years": ["2018", "2019", "2020", "2021"],
+      "issue": "Wet Belt Failure",
+      "penalty": -15,
+      "description": "Timing belt (wet belt) requires replacement every 5-6 years or engine failure risk. High cost repair if missed.",
+      "severity": "critical"
+    },
+    {
+      "make": "Renault",
+      "model": "Zoe",
+      "years": ["2013", "2014", "2015", "2016", "2017", "2018", "2019"],
+      "issue": "Battery Degradation",
+      "penalty": -10,
+      "description": "Early models suffer from rapid battery degradation. Range significantly reduced after 5-6 years.",
+      "severity": "high"
+    },
+    {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "years": ["2014", "2015", "2016", "2017", "2018"],
+      "issue": "CVT Transmission Issues",
+      "penalty": -8,
+      "description": "CVT transmission failures common, expensive to repair. Check service history carefully.",
+      "severity": "high"
+    },
+    {
+      "make": "BMW",
+      "engine": "N47",
+      "years": ["2007", "2008", "2009", "2010", "2011", "2012", "2013"],
+      "issue": "Timing Chain Failure",
+      "penalty": -12,
+      "description": "Timing chain stretch and failure, particularly in 2.0 diesel engines. Very expensive repair.",
+      "severity": "critical"
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Insignia",
+      "years": ["2008", "2009", "2010", "2011", "2012"],
+      "issue": "Dual Mass Flywheel Failure",
+      "penalty": -7,
+      "description": "Dual mass flywheel failures common in diesel models, expensive replacement.",
+      "severity": "medium"
+    }
+  ]
+}

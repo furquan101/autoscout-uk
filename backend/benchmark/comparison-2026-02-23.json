@@ -1,0 +1,323 @@
+{
+  "generated": "2026-02-23T12:23:24.604Z",
+  "source": "autotrader-prices-2026-02-23.json",
+  "metrics": {
+    "mape": 11.312929658502869,
+    "medianAbsErr": 7.493061979648474,
+    "within10pct": 15,
+    "within20pct": 19,
+    "bias": -1.3867608859155858,
+    "totalCars": 23
+  },
+  "byTier": {
+    "A": [
+      {
+        "car": "Toyota Yaris",
+        "tier": "A",
+        "note": null,
+        "algoPrice": 11200,
+        "msrp": 20000,
+        "deprPct": 44,
+        "faultAdj": 9,
+        "atMedian": 12495,
+        "atP25": 10991,
+        "atP75": 21499,
+        "errPct": -10.4
+      },
+      {
+        "car": "Toyota Corolla",
+        "tier": "A",
+        "note": null,
+        "algoPrice": 13440,
+        "msrp": 24000,
+        "deprPct": 44,
+        "faultAdj": 9,
+        "atMedian": 12045,
+        "atP25": 11090,
+        "atP75": 12999,
+        "errPct": 11.6
+      },
+      {
+        "car": "Honda Jazz",
+        "tier": "A",
+        "note": null,
+        "algoPrice": 12980,
+        "msrp": 22000,
+        "deprPct": 41,
+        "faultAdj": 5,
+        "atMedian": 12699,
+        "atP25": 11995,
+        "atP75": 13495,
+        "errPct": 2.2
+      },
+      {
+        "car": "Skoda Octavia",
+        "tier": "A",
+        "note": null,
+        "algoPrice": 10800,
+        "msrp": 20000,
+        "deprPct": 46,
+        "faultAdj": 8,
+        "atMedian": 11699,
+        "atP25": 9995,
+        "atP75": 12350,
+        "errPct": -7.7
+      }
+    ],
+    "B": [
+      {
+        "car": "Ford Focus",
+        "tier": "B",
+        "note": null,
+        "algoPrice": 9680,
+        "msrp": 22000,
+        "deprPct": 56,
+        "faultAdj": 10,
+        "atMedian": 9880,
+        "atP25": 8808,
+        "atP75": 11399,
+        "errPct": -2
+      },
+      {
+        "car": "Volkswagen Golf",
+        "tier": "B",
+        "note": null,
+        "algoPrice": 13000,
+        "msrp": 26000,
+        "deprPct": 50,
+        "faultAdj": 10,
+        "atMedian": 14053,
+        "atP25": 12861,
+        "atP75": 15056,
+        "errPct": -7.5
+      },
+      {
+        "car": "BMW 3 Series",
+        "tier": "B",
+        "note": null,
+        "algoPrice": 19000,
+        "msrp": 38000,
+        "deprPct": 50,
+        "faultAdj": 10,
+        "atMedian": 18995,
+        "atP25": 16500,
+        "atP75": 23995,
+        "errPct": 0
+      },
+      {
+        "car": "Hyundai Tucson",
+        "tier": "B",
+        "note": null,
+        "algoPrice": 15080,
+        "msrp": 29000,
+        "deprPct": 48,
+        "faultAdj": 10,
+        "atMedian": 15750,
+        "atP25": 14375,
+        "atP75": 16628,
+        "errPct": -4.3
+      },
+      {
+        "car": "Kia Sportage",
+        "tier": "B",
+        "note": null,
+        "algoPrice": 14560,
+        "msrp": 28000,
+        "deprPct": 48,
+        "faultAdj": 10,
+        "atMedian": 14999,
+        "atP25": 12961,
+        "atP75": 17075,
+        "errPct": -2.9
+      }
+    ],
+    "C": [
+      {
+        "car": "Alfa Romeo Giulia",
+        "tier": "C",
+        "note": null,
+        "algoPrice": 15170,
+        "msrp": 37000,
+        "deprPct": 59,
+        "faultAdj": 10,
+        "atMedian": 19997,
+        "atP25": 17594,
+        "atP75": 22313,
+        "errPct": -24.1
+      },
+      {
+        "car": "Land Rover Discovery Sport",
+        "tier": "C",
+        "note": null,
+        "algoPrice": 14760,
+        "msrp": 36000,
+        "deprPct": 59,
+        "faultAdj": 10,
+        "atMedian": 16399,
+        "atP25": 13750,
+        "atP75": 19000,
+        "errPct": -10
+      },
+      {
+        "car": "Range Rover Evoque",
+        "tier": "C",
+        "note": null,
+        "algoPrice": 15580,
+        "msrp": 38000,
+        "deprPct": 59,
+        "faultAdj": 10,
+        "atMedian": 15990,
+        "atP25": 14111,
+        "atP75": 17075,
+        "errPct": -2.6
+      },
+      {
+        "car": "Jeep Renegade",
+        "tier": "C",
+        "note": null,
+        "algoPrice": 9020,
+        "msrp": 22000,
+        "deprPct": 59,
+        "faultAdj": 10,
+        "atMedian": 13090,
+        "atP25": 10399,
+        "atP75": 14300,
+        "errPct": -31.1
+      },
+      {
+        "car": "Renault Captur",
+        "tier": "C",
+        "note": null,
+        "algoPrice": 10340,
+        "msrp": 22000,
+        "deprPct": 53,
+        "faultAdj": 7,
+        "atMedian": 10325,
+        "atP25": 8500,
+        "atP75": 11299,
+        "errPct": 0.1
+      }
+    ],
+    "D": [
+      {
+        "car": "Tesla Model 3",
+        "tier": "D",
+        "note": null,
+        "algoPrice": 15600,
+        "msrp": 40000,
+        "deprPct": 61,
+        "faultAdj": 4,
+        "atMedian": 16300,
+        "atP25": 14524,
+        "atP75": 17499,
+        "errPct": -4.3
+      },
+      {
+        "car": "Volkswagen ID.3",
+        "tier": "D",
+        "note": null,
+        "algoPrice": 11700,
+        "msrp": 30000,
+        "deprPct": 61,
+        "faultAdj": 10,
+        "atMedian": 13539,
+        "atP25": 12242,
+        "atP75": 15386,
+        "errPct": -13.6
+      },
+      {
+        "car": "Kia EV6",
+        "tier": "D",
+        "note": null,
+        "algoPrice": 22260,
+        "msrp": 42000,
+        "deprPct": 47,
+        "faultAdj": 5,
+        "atMedian": 21875,
+        "atP25": 19939,
+        "atP75": 23819,
+        "errPct": 1.8
+      },
+      {
+        "car": "Nissan Leaf",
+        "tier": "D",
+        "note": null,
+        "algoPrice": 8840,
+        "msrp": 26000,
+        "deprPct": 66,
+        "faultAdj": 9,
+        "atMedian": 9150,
+        "atP25": 7649,
+        "atP75": 10345,
+        "errPct": -3.4
+      },
+      {
+        "car": "Hyundai IONIQ 5",
+        "tier": "D",
+        "note": null,
+        "algoPrice": 23200,
+        "msrp": 40000,
+        "deprPct": 42,
+        "faultAdj": 0,
+        "atMedian": 17415,
+        "atP25": 15300,
+        "atP75": 19826,
+        "errPct": 33.2
+      }
+    ],
+    "FAULT_TEST": [
+      {
+        "car": "Volkswagen Golf 2017",
+        "tier": "FAULT_TEST",
+        "note": "DSG fault years",
+        "algoPrice": 9100,
+        "msrp": 26000,
+        "deprPct": 65,
+        "faultAdj": 10,
+        "atMedian": 9855,
+        "atP25": 8335,
+        "atP75": 13226,
+        "errPct": -7.7
+      },
+      {
+        "car": "Volkswagen Golf 2021",
+        "tier": "FAULT_TEST",
+        "note": "Clean gen",
+        "algoPrice": 13000,
+        "msrp": 26000,
+        "deprPct": 50,
+        "faultAdj": 10,
+        "atMedian": 14490,
+        "atP25": 13340,
+        "atP75": 15250,
+        "errPct": -10.3
+      },
+      {
+        "car": "Ford Focus 2015",
+        "tier": "FAULT_TEST",
+        "note": "EcoBoost wet belt era",
+        "algoPrice": 6600,
+        "msrp": 22000,
+        "deprPct": 70,
+        "faultAdj": 10,
+        "atMedian": 3995,
+        "atP25": 3209,
+        "atP75": 4998,
+        "errPct": 65.2
+      },
+      {
+        "car": "Ford Focus 2020",
+        "tier": "FAULT_TEST",
+        "note": "Post-fix gen",
+        "algoPrice": 9680,
+        "msrp": 22000,
+        "deprPct": 56,
+        "faultAdj": 10,
+        "atMedian": 10115,
+        "atP25": 8870,
+        "atP75": 11563,
+        "errPct": -4.3
+      }
+    ]
+  }
+}

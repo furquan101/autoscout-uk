@@ -1,0 +1,166 @@
+{
+  "carName": "Volkswagen Golf R",
+  "slug": "volkswagen-golf-r",
+  "generatedAt": "2026-03-24T17:38:32.354Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Golf R",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "316 hp",
+        "mpg": "37\n\n42 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi S3",
+          "Mercedes-AMG A35",
+          "BMW M135i"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Water pump failures (especially on Mk7/7.5, less common on Mk8 but still possible)",
+          "DSG gearbox mechatronics issues (check service history)",
+          "Infotainment glitches (Mk8 models have had software issues)",
+          "Accelerated brake and tyre wear (due to performance driving)",
+          "Haldex AWD system maintenance (requires regular oil changes)"
+        ],
+        "idealMileage": "30,000\n\n45,000 miles",
+        "idealTrim": "Golf R (Standard or with Performance Pack)",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen Golf R is a fantastic choice if you're after a seriously quick and capable hot hatch that can also handle daily life with ease. It's got a powerful engine, grippy all-wheel drive, and a surprisingly practical interior, making it a brilliant all-rounder. It holds its value pretty well too, which is always a bonus when it comes to selling it on.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Golf R with around 30,000-45,000 miles should be around the \u00a332,000 mark. Prices have softened a bit since the peak, so you might find some good deals. Always be ready to negotiate a little, especially if the car has slightly higher mileage or isn't in perfect condition.",
+        "runningCosts": "Running a Golf R isn't super cheap, but it's manageable for a performance car. Fuel will be your biggest cost, expect around 17p per mile with current petrol prices and realistic driving (37-42 mpg). Road tax for a 2021 model will be \u00a3580 per year for the first five years after the first year (due to its new price likely exceeding \u00a340k), then \u00a3190 annually. Insurance can be hefty, typically \u00a3800-\u00a31,500+ per year depending on your age, location, and driving history. Servicing will be around \u00a3250-\u00a3500 annually, more if you use a main dealer.",
+        "targetPrice": 32000,
+        "trimReasoning": "For the best value, a standard 2021 Golf R is brilliant. It comes packed with features like adaptive cruise control, digital cockpit, and dynamic chassis control as standard. If you can find one with the optional Performance Pack, it's definitely worth it for the Akrapovi\u010d exhaust, larger rear spoiler, and increased top speed \u2013 it really enhances the driving experience without a huge jump in price on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Discover Navigation Pro",
+            "Adaptive Cruise Control",
+            "DCC (Dynamic Chassis Control)",
+            "LED Headlights",
+            "Heated Front Seats",
+            "Front and Rear Parking Sensors"
+          ],
+          "name": "Golf R (Mk7.5)",
+          "priceNew": 35000,
+          "priceUsed": 25000
+        },
+        {
+          "features": [
+            "Akrapovi\u010d Exhaust System",
+            "Larger Rear Spoiler",
+            "Increased Top Speed Limit",
+            "Performance Brakes",
+            "Discover Navigation Pro",
+            "Adaptive Cruise Control",
+            "DCC (Dynamic Chassis Control)",
+            "Front and Rear Parking Sensors"
+          ],
+          "name": "Golf R with Performance Pack (Mk7.5)",
+          "priceNew": 38000,
+          "priceUsed": 27500
+        },
+        {
+          "features": [
+            "Increased Boot Space",
+            "Discover Navigation Pro",
+            "Adaptive Cruise Control",
+            "DCC (Dynamic Chassis Control)",
+            "LED Headlights",
+            "Heated Front Seats",
+            "Front and Rear Parking Sensors"
+          ],
+          "name": "Golf R Estate (Mk7.5)",
+          "priceNew": 37000,
+          "priceUsed": 26500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2925,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 32000,
+            "year": "2026"
+          },
+          {
+            "percentage": 10.94,
+            "value": 28500,
+            "year": "2027"
+          },
+          {
+            "percentage": 10.53,
+            "value": 25500,
+            "year": "2028"
+          },
+          {
+            "percentage": 10.59,
+            "value": 22800,
+            "year": "2029"
+          },
+          {
+            "percentage": 10.96,
+            "value": 20300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 3-4 year old Golf R, like a 2021 model, is a smart move for depreciation. The steepest drop in value happens in the first few years, so by picking one up now, you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money each year compared to buying new.",
+        "totalValueLostPercent": 36.56
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 35000,
+          "price": 32500,
+          "source": "AutoTrader",
+          "title": "2021 Volkswagen Golf R 2.0 TSI 320PS DSG 4MOTION",
+          "url": "https://www.autotrader.co.uk/cars/volkswagen/golf-r/2021"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 31000,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 VW Golf R 2.0 TSI DSG 4MOTION Hatchback",
+          "url": "https://www.motors.co.uk/cars/volkswagen/golf-r/2021"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 26995,
+          "source": "Independent Dealer",
+          "title": "2020 Volkswagen Golf R 2.0 TSI 300PS DSG 4MOTION (Mk7.5)",
+          "url": "https://www.autotrader.co.uk/cars/volkswagen/golf-r/2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

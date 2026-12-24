@@ -1,0 +1,161 @@
+{
+  "carName": "Volvo V70",
+  "slug": "volvo-v70-p26",
+  "generationContext": "2nd Generation (2000\u20132007)",
+  "generatedAt": "2026-03-25T19:15:50.767Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volvo V70",
+      "year": 2005,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "163-185 hp (D5 engine)",
+        "mpg": "40-45 mpg (combined)",
+        "reliabilityScore": "Good for its age, but maintenance is key",
+        "safetyRating": "Excellent for its era (reputation for strong safety)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Audi A6 Avant (C5/C6 generation)",
+          "BMW 5 Series Touring (E39/E61 generation)",
+          "Mercedes-Benz E-Class Estate (W211 generation)"
+        ],
+        "bestValueYear": "2005",
+        "commonIssues": [
+          "ABS module failure (can cause warning lights and speedometer issues)",
+          "Electronic Throttle Module (ETM) faults (especially on earlier models, but worth checking)",
+          "Suspension components (bushes, drop links) wear, leading to knocking noises",
+          "Automatic gearbox issues (jerking, slipping) if fluid hasn't been regularly changed",
+          "Power steering pump leaks or noisy operation",
+          "D5 engine swirl flap issues (can cause reduced performance and DPF issues on later models)"
+        ],
+        "idealMileage": "100,000\u2013130,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The 2nd generation Volvo V70 (2000-2007) is a fantastic choice if you need a practical, safe, and comfortable estate car on a budget. It's built like a tank, especially the D5 diesel engine, and is known for its ability to munch miles effortlessly. It's a proper workhorse that's great for families, hauling gear, or just cruising on the motorway. The 2005 model is a sweet spot because it benefits from the mid-cycle facelift, which brought some minor styling updates and interior refinements, without being significantly more expensive than earlier models. Most of the major depreciation has already happened, making it a very affordable buy.",
+        "priceAnalysis": "For a 2005 Volvo V70 D5 SE in good condition with reasonable mileage for its age, you should aim to pay between \u00a32,500 and \u00a33,500. Prices can vary significantly based on condition, service history, and specific engine/trim, but anything above \u00a34,000 for this year would need to be an exceptionally low-mileage or pristine example. Don't be afraid to haggle, especially if you find minor imperfections.",
+        "runningCosts": "Running a 2005 Volvo V70 D5 involves a few costs. Fuel will be around 17-18 pence per mile (based on 40-45 mpg and diesel at \u00a31.50/litre). Road tax (VED) for a 2005 D5 will likely be in the \u00a3300-\u00a3400 per year range, depending on its exact CO2 emissions. Insurance will vary based on your personal circumstances, but expect it to be moderate for an older, less powerful car. Maintenance costs can be higher if you don't find one with good service history, as parts for older premium cars can add up, but many independent Volvo specialists offer good value.",
+        "targetPrice": 3000,
+        "trimReasoning": "The 'SE' trim is generally the best value for the V70. It comes with a good level of standard equipment, including climate control, alloy wheels, and comfortable seats, without pushing the price up too much for features you might not need. It strikes a great balance between comfort, practicality, and affordability. 'S' models can feel a bit basic, while 'SE Lux' or 'Sport' trims might be slightly harder to find or command a small premium that isn't always worth it for a car of this age."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Steel wheels with hubcaps"
+          ],
+          "name": "S",
+          "priceNew": 22000,
+          "priceUsed": 2000
+        },
+        {
+          "features": [
+            "Dual-zone climate control",
+            "Alloy wheels",
+            "Cruise control",
+            "Electric rear windows",
+            "Roof rails"
+          ],
+          "name": "SE",
+          "priceNew": 25000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Premium sound system",
+            "Xenon headlights",
+            "Larger alloy wheels"
+          ],
+          "name": "SE Lux",
+          "priceNew": 28500,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3000,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 2800,
+            "year": "2027"
+          },
+          {
+            "percentage": 87,
+            "value": 2600,
+            "year": "2028"
+          },
+          {
+            "percentage": 80,
+            "value": 2400,
+            "year": "2029"
+          },
+          {
+            "percentage": 73,
+            "value": 2200,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this V70 well past its main depreciation curve. The biggest drops in value happened years ago. From here on, the depreciation will be much slower in absolute terms, meaning you won't lose a huge amount of money if you keep it for a few years. Its value will largely depend on its condition and mileage rather than its age.",
+        "totalValueLostPercent": 88
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 3250,
+          "source": "AutoTrader",
+          "title": "2005 Volvo V70 2.4 D5 SE Geartronic 5dr Estate",
+          "url": "https://www.autotrader.co.uk/car-details/2005/volvo/v70/d5-se-geartronic"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 145000,
+          "price": 2495,
+          "source": "Motors.co.uk",
+          "title": "2005 Volvo V70 2.4 D5 S Manual Estate",
+          "url": "https://www.motors.co.uk/car-details/2005/volvo/v70/d5-s-manual"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 3800,
+          "source": "Independent Dealer",
+          "title": "2005 Volvo V70 2.4 D5 SE Lux Auto Estate - Full History",
+          "url": "https://www.independentdealer.co.uk/car-details/2005/volvo/v70/d5-se-lux-auto"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

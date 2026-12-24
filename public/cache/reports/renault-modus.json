@@ -1,0 +1,160 @@
+{
+  "carName": "Renault Modus",
+  "slug": "renault-modus",
+  "generatedAt": "2026-03-24T18:31:24.605Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Modus",
+      "year": 2010,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "75-110 hp",
+        "mpg": "40-50 mpg",
+        "reliabilityScore": "3/5",
+        "safetyRating": "5-star Euro NCAP (2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Vauxhall Meriva",
+          "Nissan Note",
+          "Ford Fusion"
+        ],
+        "bestValueYear": "2010",
+        "commonIssues": [
+          "Electrical faults (windows, central locking, dashboard lights)",
+          "Suspension wear (bushes, springs, shock absorbers)",
+          "Power steering pump issues (can be noisy or fail)",
+          "Exhaust system corrosion",
+          "Window regulators failing",
+          "General age-related wear and tear on interior plastics and trim"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Modus is a surprisingly practical and compact MPV, perfect for city driving or as a second family car. It offers a good amount of interior space for its small footprint, with a versatile sliding rear bench seat that can increase boot space or rear legroom. It's very affordable to buy now, making it a budget-friendly option for someone needing basic, reliable transport. Just be aware it's an older car, so expect some wear and tear and factor in potential maintenance costs.",
+        "priceAnalysis": "The Modus is now at the very bottom of its depreciation curve, meaning you can pick one up for a very low price. Expect to pay between \u00a31,800 and \u00a33,000 for a decent 2008-2012 model with average mileage. Prices are stable at this low level, so you won't lose much more money on it, but don't expect it to gain value either. Focus on condition and service history over chasing the absolute lowest price.",
+        "runningCosts": "For a 1.2L petrol engine, you're looking at around 15-18 pence per mile for fuel, based on current petrol prices and 45 mpg. Road tax (VED) will be around \u00a3150-\u00a3190 per year depending on the specific engine and CO2 emissions. Insurance is generally low, falling into groups 5-10, so expect \u00a3300-\u00a3600 per year for a typical driver, but always get a personalised quote. Maintenance will be the biggest variable due to its age, so a good service history is key.",
+        "targetPrice": 2200,
+        "trimReasoning": "The Dynamique trim offers a great balance of features without pushing the price up too much. You'll typically get alloy wheels, air conditioning, electric windows all round, and a better stereo system compared to the basic Expression models, making it a more comfortable and enjoyable car to live with day-to-day. It's the sweet spot for value and equipment."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Remote central locking",
+            "Height-adjustable driver's seat"
+          ],
+          "name": "Expression",
+          "priceNew": 10500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Air conditioning",
+            "Electric rear windows",
+            "Front fog lights",
+            "Leather steering wheel"
+          ],
+          "name": "Dynamique",
+          "priceNew": 12000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Part-leather upholstery",
+            "Automatic headlights and wipers",
+            "Rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "Initiale",
+          "priceNew": 14000,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 150,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.6,
+            "value": 1900,
+            "year": "2027"
+          },
+          {
+            "percentage": 15.8,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 18.8,
+            "value": 1300,
+            "year": "2029"
+          },
+          {
+            "percentage": 23.1,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Modus has already lost the vast majority of its value. You're buying it at or near the absolute bottom of its depreciation curve. This means while it will continue to lose a small amount of value each year, the actual cash amount you lose will be minimal compared to a newer car. You're essentially buying a car for its utility until it's no longer economical to repair, rather than as an investment.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 78000,
+          "price": 2195,
+          "source": "Independent Dealer",
+          "title": "2010 Renault Modus 1.2 Dynamique, Recent MOT",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 1750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2009 Renault Modus 1.4 Expression, Economical",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 2499,
+          "source": "AutoTrader Dealer",
+          "title": "2011 Renault Modus 1.2 Dynamique, Low Mileage",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

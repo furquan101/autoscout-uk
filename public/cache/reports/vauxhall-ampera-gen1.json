@@ -1,0 +1,152 @@
+{
+  "carName": "Vauxhall Ampera",
+  "slug": "vauxhall-ampera-gen1",
+  "generationContext": "Gen 1 (2012\u20132015)",
+  "generatedAt": "2026-03-25T18:26:29.603Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Ampera",
+      "year": 2014,
+      "keyStats": {
+        "fuelType": "Plug-in Hybrid",
+        "horsepower": "150 hp (electric motor)",
+        "mpg": "235 mpg (official combined), 40-50 mpg (petrol only)",
+        "reliabilityScore": "Above average for its class, but specific PHEV components need checking.",
+        "safetyRating": "5 stars (Euro NCAP 2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Toyota Prius Plug-in (2012-2016)",
+          "Mitsubishi Outlander PHEV (2014-2018)",
+          "Volkswagen Golf GTE (2015-2018)"
+        ],
+        "bestValueYear": "2014",
+        "commonIssues": [
+          "12V battery failure (can prevent car from starting)",
+          "Range extender generator issues (can be costly to repair)",
+          "Charging port problems (check for damage or intermittent charging)",
+          "Degradation of the main drive battery over time (reduced electric range)",
+          "HVAC system faults"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Electron",
+        "maxOwners": 3,
+        "modelReasoning": "The Vauxhall Ampera, from its Gen 1 run (2012-2015), was a pioneering plug-in hybrid in the UK, essentially a rebadged Chevrolet Volt. It offers a decent electric-only range (around 25-50 miles when new, expect less now) for daily commutes, with the petrol range extender kicking in for longer journeys, eliminating range anxiety. It's comfortable, well-equipped, and surprisingly refined for its age. While it's an older PHEV, its unique setup still makes it an interesting and potentially very economical choice if you can charge it regularly. We're focusing on the 2014 model year as it's late enough in the Gen 1 production to have ironed out any very early kinks, but still offers excellent value due to depreciation.",
+        "priceAnalysis": "The Ampera has depreciated significantly since new, making it a bargain on the used market, especially compared to newer EVs and PHEVs. Its niche status and the rapid advancement of EV technology mean prices are very attractive. Expect to pay around \u00a36,000-\u00a38,000 for a well-maintained 2014-2015 model with moderate mileage in early 2026. Prices will vary based on battery health and overall condition.",
+        "runningCosts": "Running costs can be very low if you primarily use it for short trips and charge at home. Using a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh), an electric mile could cost as little as 3-4p. If you rely on petrol, expect around 13-17p per mile, depending on driving style and battery charge. For 10,000 miles a year, with 50% electric on a smart tariff and 50% petrol, you might pay around \u00a3900-\u00a31,000 in fuel/electricity. Road tax is \u00a30 until April 2025, then \u00a3195 per year. Insurance costs are moderate for a car of this type and age, typically \u00a3400-\u00a3700 annually depending on driver profile.",
+        "targetPrice": 7500,
+        "trimReasoning": "The 'Electron' trim is the one to go for. On the used market, the price difference between the 'Positiv' (entry-level) and 'Electron' (top-spec) is minimal, often just a few hundred pounds. For that small premium, you get desirable features like leather upholstery, a better infotainment system with navigation, a rear-view camera, and a premium Bose sound system. It significantly enhances the ownership experience without breaking the bank."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "DAB radio with CD/MP3 player",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "Climate control",
+            "Heated front seats",
+            "Front and rear parking sensors"
+          ],
+          "name": "Positiv",
+          "priceNew": 30000,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "All Positiv features plus:",
+            "Leather upholstery",
+            "Integrated satellite navigation",
+            "Rear-view camera",
+            "Bose premium sound system",
+            "Hard drive for music storage"
+          ],
+          "name": "Electron",
+          "priceNew": 32000,
+          "priceUsed": 7500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 80,
+            "value": 6000,
+            "year": "2027"
+          },
+          {
+            "percentage": 66.7,
+            "value": 5000,
+            "year": "2028"
+          },
+          {
+            "percentage": 56,
+            "value": 4200,
+            "year": "2029"
+          },
+          {
+            "percentage": 46.7,
+            "value": 3500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Ampera has already taken its biggest depreciation hit, especially as an early PHEV. Buying a 2014 model in 2026 means you're getting it at a very low point in its depreciation curve. While it will continue to lose value, the percentage loss will be smaller than if you bought it a few years ago. The sweet spot is now, as the initial steep drop is over, and you can enjoy the benefits of cheap running costs for a relatively low purchase price.",
+        "totalValueLostPercent": 53.3
+      },
+      "listings": [
+        {
+          "condition": "Very Good",
+          "location": "Birmingham",
+          "mileage": 52000,
+          "price": 7850,
+          "source": "AutoTrader",
+          "title": "2014 Vauxhall Ampera 1.4 Electron E-REV 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2014/vauxhall/ampera/electron/52000miles"
+        },
+        {
+          "condition": "Good",
+          "location": "Manchester",
+          "mileage": 61000,
+          "price": 6995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2014 Vauxhall Ampera 1.4 Positiv E-REV 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/2014/vauxhall/ampera/positiv/61000miles"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 45000,
+          "price": 8200,
+          "source": "Independent Dealer",
+          "title": "2015 Vauxhall Ampera 1.4 Electron E-REV 5dr Auto Low Miles",
+          "url": "https://www.independentdealer.co.uk/car-details/2015/vauxhall/ampera/electron/45000miles"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

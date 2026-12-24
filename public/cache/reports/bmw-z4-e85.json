@@ -1,0 +1,166 @@
+{
+  "carName": "BMW Z4",
+  "slug": "bmw-z4-e85",
+  "generationContext": "E85 (2002\u20132008)",
+  "generatedAt": "2026-03-25T19:36:22.172Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW Z4",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "265 hp (3.0si)",
+        "mpg": "30-32 MPG",
+        "reliabilityScore": "Good (7/10)",
+        "safetyRating": "Not rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Porsche Boxster (986/987)",
+          "Audi TT Roadster (Mk1/Mk2)",
+          "Mercedes-Benz SLK (R171)"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "Electric power steering pump failure (check for heavy steering at low speeds)",
+          "Soft top roof motor failure (often due to water ingress in the boot, check roof operation and for dampness)",
+          "Cooling system components (water pump, thermostat, expansion tank can fail with age)",
+          "VANOS unit issues (listen for rattling noises on startup or under load)",
+          "Suspension bushes and components (listen for knocks over bumps)",
+          "Ignition coils/spark plugs (check for misfires or rough idling)"
+        ],
+        "idealMileage": "60,000\n\u201390,000 miles",
+        "idealTrim": "3.0si Sport",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW Z4 (E85 generation, 2002-2008) is a fantastic choice if you're looking for a classic front-engined, rear-wheel-drive roadster experience without breaking the bank. It offers a great blend of engaging driving dynamics, a premium feel, and that iconic BMW straight-six engine sound. It's a proper driver's car that feels special every time you get behind the wheel, and it's now reached a point where depreciation has largely flattened out, making it a smart buy for enthusiasts.",
+        "priceAnalysis": "For a 2006 BMW Z4 3.0si Sport with around 70,000-90,000 miles, you should be looking to pay in the region of \u00a38,000-\u00a39,000. While the newer generation Z4s are significantly more expensive, this E85 generation offers incredible value for money for a true sports car experience. Prices can vary based on condition, service history, and specific options, but aim for a well-maintained example at the higher end of this range.",
+        "runningCosts": "Running costs for a 3.0si will be moderate. Fuel will be around 15 pence per mile based on current petrol prices (~\u00a31.50/litre) and 30 MPG. Road tax (VED) for a 2006 3.0si will be around \u00a3365-\u00a3415 per year, depending on its exact CO2 emissions. Insurance can be higher for a sports car, typically ranging from \u00a3500 to \u00a31,000+ per year depending on your age, location, and driving history. Maintenance costs can be higher than average due to it being a BMW, so factor in a budget for servicing and potential repairs.",
+        "targetPrice": 8500,
+        "trimReasoning": "The 2006 3.0si Sport trim is the sweet spot for the E85 Z4. It benefits from the facelift (LCI) updates, which brought improved engines and minor styling tweaks. The 3.0-litre straight-six engine (N52) is a gem, offering 265 hp, which is plenty of power for spirited driving, and it sounds fantastic. It's more powerful than the 2.0i/2.2i/2.5i models but more affordable to buy and run than the full-fat Z4 M, making it the best balance of performance, features, and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Manual soft-top roof",
+            "Air conditioning",
+            "CD player",
+            "Electric windows",
+            "Sports seats"
+          ],
+          "name": "2.0i SE",
+          "priceNew": 25500,
+          "priceUsed": 6000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Electric soft-top roof",
+            "Climate control",
+            "Leather upholstery",
+            "Sports suspension",
+            "Xenon headlights (optional)"
+          ],
+          "name": "2.5i SE",
+          "priceNew": 28000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "M Sport suspension",
+            "Electric soft-top roof",
+            "Full leather sports seats",
+            "Climate control",
+            "Xenon headlights",
+            "Multi-function steering wheel"
+          ],
+          "name": "3.0si Sport",
+          "priceNew": 35000,
+          "priceUsed": 9000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 375,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.9,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 5,
+            "value": 7600,
+            "year": "2028"
+          },
+          {
+            "percentage": 3.9,
+            "value": 7300,
+            "year": "2029"
+          },
+          {
+            "percentage": 4.1,
+            "value": 7000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2006 model year is the sweet spot because it's the first year of the E85's facelift (LCI), meaning you get the updated engines (like the excellent 3.0si) and minor refinements without paying a premium for the very last models. These cars have already taken their biggest depreciation hit, so you're buying at a point where value loss will be much slower, making it a great long-term ownership proposition for an enthusiast.",
+        "totalValueLostPercent": 17.6
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 78500,
+          "price": 8295,
+          "source": "AutoTrader",
+          "title": "2006 BMW Z4 3.0si Sport Roadster 2dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 8990,
+          "source": "Motors.co.uk",
+          "title": "2007 BMW Z4 3.0si Sport Automatic Convertible",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 92000,
+          "price": 7800,
+          "source": "Independent Dealer",
+          "title": "2006 BMW Z4 2.5i SE Roadster Manual",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

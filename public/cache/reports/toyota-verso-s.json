@@ -1,0 +1,158 @@
+{
+  "carName": "Toyota Verso-S",
+  "slug": "toyota-verso-s",
+  "generatedAt": "2026-03-24T18:47:45.894Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Verso-S",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "98 bhp",
+        "mpg": "51-54 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP (2010, good for its time)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Jazz",
+          "Nissan Note",
+          "Kia Venga"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Age-related wear on suspension components (bushes, shock absorbers)",
+          "Exhaust system corrosion (check for rust)",
+          "Air conditioning system efficiency (may need re-gassing on older models)",
+          "Minor interior rattles"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Icon",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota Verso-S is a fantastic choice if you're looking for a super practical, incredibly reliable, and economical small MPV. It's essentially a stretched Yaris, offering surprising interior space and flexibility for its compact footprint. It's cheap to run, easy to drive, and Toyotas are known for just keeping going and going, making it a sensible used buy.",
+        "priceAnalysis": "Prices for the Verso-S have largely stabilised due to its age and reputation for reliability. You're looking at a car that's already taken its biggest depreciation hit, so what you pay now should hold its value relatively well for a few more years. It's a budget-friendly option that offers a lot of car for the money compared to newer, smaller hatchbacks.",
+        "runningCosts": "Running costs are low. The 1.33-litre petrol engine is very fuel-efficient, typically achieving 50-55 mpg in mixed driving, which at current UK petrol prices (around \u00a31.45/litre or \u00a36.60/gallon) works out to about 12-13 pence per mile. Road tax (VED) for models registered before April 2017 would typically be in the \u00a330-\u00a3135/year range, depending on the exact CO2 emissions. Insurance is generally group 8-12, making it affordable for most drivers.",
+        "targetPrice": 6250,
+        "trimReasoning": "The Icon trim hits a sweet spot. It adds some nice-to-have features like alloy wheels, a touchscreen infotainment system with Bluetooth, and a reversing camera over the basic T2, without pushing the price up too much. It feels a bit more modern and comfortable without sacrificing the core practicality and economy."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player with AUX input"
+          ],
+          "name": "T2",
+          "priceNew": 14500,
+          "priceUsed": 5000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Touchscreen infotainment system",
+            "Bluetooth connectivity",
+            "Reversing camera",
+            "Electric rear windows"
+          ],
+          "name": "Icon",
+          "priceNew": 15500,
+          "priceUsed": 6250
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Keyless entry and start",
+            "Panoramic glass roof (optional)",
+            "Cruise control",
+            "Part-leather upholstery"
+          ],
+          "name": "T Spirit",
+          "priceNew": 16500,
+          "priceUsed": 7000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 380,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 6250,
+            "year": "2026"
+          },
+          {
+            "percentage": 94.4,
+            "value": 5900,
+            "year": "2027"
+          },
+          {
+            "percentage": 88,
+            "value": 5500,
+            "year": "2028"
+          },
+          {
+            "percentage": 81.6,
+            "value": 5100,
+            "year": "2029"
+          },
+          {
+            "percentage": 75.2,
+            "value": 4700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying the Verso-S well past its steepest depreciation curve. It's now in a phase where it loses value much more slowly, mainly due to age and mileage rather than initial market value drops. This means you'll likely retain a good percentage of your purchase price when you come to sell it in a few years, making it a smart financial move.",
+        "totalValueLostPercent": 25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 72000,
+          "price": 6495,
+          "source": "AutoTrader",
+          "title": "2015 Toyota Verso-S 1.33 VVT-i Icon 5dr Petrol Manual",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 5999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2016 Toyota Verso-S 1.33 VVT-i T2 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 85000,
+          "price": 5750,
+          "source": "Independent Dealer",
+          "title": "2014 Toyota Verso-S 1.33 VVT-i T Spirit 5dr Petrol Manual",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

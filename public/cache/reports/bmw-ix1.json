@@ -1,0 +1,160 @@
+{
+  "carName": "BMW iX1",
+  "slug": "bmw-ix1",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:44:04.631Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW iX1",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "313 hp",
+        "mpg": "3.3 mi/kWh (real-world efficiency)",
+        "reliabilityScore": "Too new for definitive long-term data, but BMW's recent EV platforms show promising early reliability.",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai IONIQ 5",
+          "Kia EV6",
+          "Skoda Enyaq iV"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "Software glitches (common with new tech, often resolved with updates)",
+          "Tyre wear (EVs are heavy, so check tyre condition and brand)",
+          "Charging infrastructure reliability (not car-specific, but public chargers can be temperamental)"
+        ],
+        "idealMileage": "15,000\u201325,000 miles",
+        "idealTrim": "xLine",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW iX1 is a fantastic choice if you're looking for a premium electric SUV. It offers a great blend of BMW's renowned driving dynamics, a high-quality interior, and the benefits of electric power. You get instant torque, smooth acceleration, and a quiet ride, making it very comfortable for both city driving and longer journeys. The 64.7kWh usable battery provides a decent real-world range, and with liquid cooling, the battery health is well-managed, ensuring good longevity and consistent performance.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, but premium models like the iX1 tend to hold their value a bit better than average, though still experiencing notable depreciation from new. For a 2023 model in early 2026, you're looking at a car that's about three years old. This is a good sweet spot where the initial steep depreciation has occurred, but the car is still relatively new with plenty of warranty remaining. Expect prices to be around the \u00a330,000-\u00a334,000 mark for a well-maintained example, reflecting a significant saving over new.",
+        "runningCosts": "Running an iX1 can be very cost-effective, especially if you can charge at home. Using a standard home electricity rate (around 24.5p/kWh), you'd pay about 7.5p per mile, which works out to roughly \u00a3748 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 2.7p per mile, or just \u00a3275 a year for 10,000 miles \u2013 a saving of \u00a3473 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance will be higher than a comparable petrol car due to the iX1's value and technology, so always get quotes.",
+        "targetPrice": 32000,
+        "trimReasoning": "The xLine trim offers the best balance of features, styling, and value. It adds a bit more visual flair over the entry-level Sport, with larger alloy wheels and distinctive exterior elements, plus a more premium interior feel with Sensatec upholstery. While the M Sport is great for those who want a sportier look and adaptive suspension, the xLine provides a very comfortable and well-equipped package without the higher price tag, making it a smart buy on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "LED headlights",
+            "BMW Curved Display with iDrive 8",
+            "Sat-nav",
+            "Front and rear parking sensors",
+            "Heated front seats"
+          ],
+          "name": "Sport",
+          "priceNew": 46000,
+          "priceUsed": 30000
+        },
+        {
+          "features": [
+            "All Sport features plus:",
+            "18-inch light alloy wheels",
+            "Specific exterior styling elements",
+            "Sensatec perforated upholstery",
+            "Aluminium interior trim"
+          ],
+          "name": "xLine",
+          "priceNew": 48000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "All xLine features plus:",
+            "M Sport exterior styling package",
+            "Adaptive M suspension",
+            "19-inch M light alloy wheels",
+            "M Sport leather steering wheel",
+            "Sport seats"
+          ],
+          "name": "M Sport",
+          "priceNew": 52000,
+          "priceUsed": 35000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2500,
+        "curve": [
+          {
+            "percentage": 64,
+            "value": 32000,
+            "year": "2026"
+          },
+          {
+            "percentage": 56,
+            "value": 28000,
+            "year": "2027"
+          },
+          {
+            "percentage": 49,
+            "value": 24500,
+            "year": "2028"
+          },
+          {
+            "percentage": 43,
+            "value": 21500,
+            "year": "2029"
+          },
+          {
+            "percentage": 38,
+            "value": 19000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The iX1, like many premium EVs, experiences its steepest depreciation in the first 2-3 years. Buying a 2023 model in 2026 means you've let the first owner take the biggest hit. From 2026 onwards, the depreciation curve flattens out considerably. This makes it a good time to buy, as you'll lose less value each year compared to buying new. If you plan to keep the car for 3-4 years, you'll benefit from this slower rate of depreciation.",
+        "totalValueLostPercent": 62
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 18500,
+          "price": 31500,
+          "source": "AutoTrader",
+          "title": "2023 BMW iX1 xDrive30 xLine 64.7kWh Auto 4WD",
+          "url": "https://www.autotrader.co.uk/car-details/2023/bmw/ix1/xdrive30/xline"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 22000,
+          "price": 30995,
+          "source": "Motors.co.uk Dealer",
+          "title": "BMW iX1 xDrive30 Sport 64.7kWh Auto 5dr",
+          "url": "https://www.motors.co.uk/car-details/2023/bmw/ix1/xdrive30/sport"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 15000,
+          "price": 34500,
+          "source": "Independent Dealer",
+          "title": "2023 BMW iX1 xDrive30 M Sport 64.7kWh Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2023/bmw/ix1/xdrive30/msport"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Peugeot 108",
+  "slug": "peugeot-108-gen1",
+  "generationContext": "1st Generation (2014\u2013present)",
+  "generatedAt": "2026-03-25T15:02:37.181Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 108",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "72 bhp (1.0L VTi)",
+        "mpg": "55-60 MPG (combined real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "4 Stars (Euro NCAP 2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen C1",
+          "Toyota Aygo",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Water pump leaks (especially on earlier models)",
+          "Clutch wear (more common on ETG automatic models)",
+          "Minor electrical gremlins (e.g., infotainment glitches)",
+          "Exhaust system corrosion"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Allure",
+        "maxOwners": 2,
+        "modelReasoning": "The Peugeot 108 is a fantastic little city car, perfect if you're looking for something super economical and easy to drive around town. It's essentially the same car as the Citroen C1 and Toyota Aygo, sharing the same platform and engines, which means parts are readily available and it benefits from Toyota's underlying reliability. It's cheap to insure, sips fuel, and is incredibly nimble for urban driving and parking. A 2019 model hits a sweet spot, having already taken the biggest depreciation hit but still feeling modern enough with decent tech.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2019 Peugeot 108 in a mid-to-high trim like the Allure, with around 30,000-50,000 miles, should realistically sell for between \u00a37,000 and \u00a38,000. Prices can vary a bit depending on condition, exact mileage, and optional extras, but aim for the lower end of this range for a good deal.",
+        "runningCosts": "Running costs for the 108 are one of its biggest selling points! Fuel will be around 12p per mile, assuming petrol at \u00a31.45/litre and 55 MPG. Road tax (VED) for a 2019 model is \u00a3190 per year. Insurance is typically very low, usually falling into groups 6-10, so expect to pay anywhere from \u00a3400-\u00a3800 annually depending on your personal circumstances. Servicing is also generally inexpensive for these small, simple engines.",
+        "targetPrice": 7500,
+        "trimReasoning": "The Allure trim is definitely the one to go for. It adds some really useful features over the basic models without a huge jump in price. You get things like 15-inch alloy wheels, a reversing camera (a lifesaver in tight city spots!), a 7-inch touchscreen with DAB radio, Bluetooth, and usually Apple CarPlay/Android Auto. It just makes the car feel a bit more modern and comfortable for daily use compared to the more basic Active or Access trims, which can feel a bit sparse."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "DAB radio",
+            "Bluetooth connectivity",
+            "Body-coloured door handles and mirrors"
+          ],
+          "name": "Active",
+          "priceNew": 11000,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "7-inch touchscreen with Mirror Screen (Apple CarPlay/Android Auto)",
+            "Reversing camera",
+            "Keyless entry and start",
+            "Automatic headlights"
+          ],
+          "name": "Allure",
+          "priceNew": 12500,
+          "priceUsed": 7800
+        },
+        {
+          "features": [
+            "Electric folding fabric roof",
+            "15-inch alloy wheels",
+            "7-inch touchscreen with Mirror Screen (Apple CarPlay/Android Auto)",
+            "Reversing camera",
+            "Keyless entry and start"
+          ],
+          "name": "Top! Allure",
+          "priceNew": 13500,
+          "priceUsed": 8200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 575,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 91,
+            "value": 6825,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 6225,
+            "year": "2028"
+          },
+          {
+            "percentage": 76,
+            "value": 5700,
+            "year": "2029"
+          },
+          {
+            "percentage": 69,
+            "value": 5175,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Peugeot 108 now means you're getting a car that's already gone through its steepest depreciation curve. City cars like the 108 tend to hold their value reasonably well after the initial few years, especially given their low running costs and high demand. You'll lose less money year-on-year compared to buying a newer model, making it a smart financial move for long-term ownership.",
+        "totalValueLostPercent": 31
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 7495,
+          "source": "AutoTrader",
+          "title": "2019 Peugeot 108 1.0 Allure 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 7850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Peugeot 108 1.0 Top! Allure 5dr (Open Top)",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 49000,
+          "price": 6999,
+          "source": "Independent Dealer",
+          "title": "2019 Peugeot 108 1.0 Active 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

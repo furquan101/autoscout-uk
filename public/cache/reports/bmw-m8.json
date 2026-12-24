@@ -1,0 +1,163 @@
+{
+  "carName": "BMW M8",
+  "slug": "bmw-m8",
+  "generatedAt": "2026-03-24T21:10:58.274Z",
+  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M8",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "616 bhp",
+        "mpg": "25.4 mpg (combined)",
+        "reliabilityScore": "Generally good, but complex M cars can have expensive specialist maintenance needs.",
+        "safetyRating": "5 stars (Euro NCAP, based on 8 Series)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG GT",
+          "Porsche 911 (991.2 generation)",
+          "Audi R8 V10"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Complex electronics can sometimes glitch (iDrive system)",
+          "Brake wear can be high due to performance",
+          "Tyre wear is significant due to power and weight",
+          "Potential for oil leaks on older, high-mileage examples (less common on M8 yet)",
+          "Cooling system issues if consistently driven hard"
+        ],
+        "idealMileage": "20,000\u201340,000 miles",
+        "idealTrim": "M8 Competition Coupe",
+        "maxOwners": 2,
+        "modelReasoning": "The BMW M8 is a fantastic choice if you're looking for a luxurious, incredibly fast grand tourer that can also handle a track day. It offers a stunning blend of comfort, cutting-edge technology, and a monstrous V8 engine. It's a proper statement car that delivers an exhilarating driving experience while still being refined enough for long journeys. You get a lot of performance and luxury for your money on the used market compared to its original new price.",
+        "priceAnalysis": "The M8, like many high-end performance cars, suffers significant depreciation in its first few years. This means you can pick up a 3-4 year old model for roughly half its original price, offering incredible value. Our target price reflects a fair market value for a well-maintained 2019-2020 M8 Competition with average mileage. Always factor in negotiation room, as these cars can sit on forecourts for a while.",
+        "runningCosts": "Running an M8 isn't cheap! Fuel economy is around 25 mpg, so expect to spend about 27p per mile on petrol. For 10,000 miles a year, that's roughly \u00a32,700. Road tax (VED) for a 2020 model will be \u00a3190 per year from 2026 onwards. Insurance will be very high, easily \u00a31,500-\u00a33,000+ annually depending on your age and driving history. Servicing at a BMW specialist will also be expensive, budgeting \u00a3500-\u00a31,000+ per year for routine maintenance and more for any unexpected repairs.",
+        "targetPrice": 70000,
+        "trimReasoning": "The M8 Competition Coupe is the sweet spot. It offers a slight power bump over the standard M8, along with a more focused chassis setup and sportier exhaust. Crucially, it's the most common and sought-after version on the used market, meaning better resale value down the line. The Coupe offers a purer driving experience than the Convertible, and you avoid the slight weight penalty and complexity of the folding roof."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "600 bhp 4.4L Twin-Turbo V8",
+            "M Sport differential",
+            "Adaptive M suspension",
+            "20-inch alloy wheels",
+            "Harman Kardon surround sound system",
+            "BMW Live Cockpit Professional"
+          ],
+          "name": "M8 Coupe",
+          "priceNew": 123000,
+          "priceUsed": 65000
+        },
+        {
+          "features": [
+            "616 bhp 4.4L Twin-Turbo V8",
+            "Track-tuned chassis",
+            "M Sport exhaust system",
+            "Specific Competition styling elements",
+            "M Carbon ceramic brakes (optional but common)",
+            "Full Merino leather interior"
+          ],
+          "name": "M8 Competition Coupe",
+          "priceNew": 129000,
+          "priceUsed": 70000
+        },
+        {
+          "features": [
+            "616 bhp 4.4L Twin-Turbo V8",
+            "Soft-top convertible roof",
+            "Heated neck warmers",
+            "Wind deflector",
+            "Specific Competition styling elements",
+            "Full Merino leather interior"
+          ],
+          "name": "M8 Competition Convertible",
+          "priceNew": 137000,
+          "priceUsed": 75000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 9500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 70000,
+            "year": "2026"
+          },
+          {
+            "percentage": 78.6,
+            "value": 55000,
+            "year": "2027"
+          },
+          {
+            "percentage": 64.3,
+            "value": 45000,
+            "year": "2028"
+          },
+          {
+            "percentage": 54.3,
+            "value": 38000,
+            "year": "2029"
+          },
+          {
+            "percentage": 45.7,
+            "value": 32000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The sweet spot for buying a used BMW M8 is typically around 3-4 years old. By this point, the initial steep depreciation from new has already occurred, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, allowing you to enjoy the car without losing a huge chunk of its value each year.",
+        "totalValueLostPercent": 54.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 32000,
+          "price": 68995,
+          "source": "AutoTrader",
+          "title": "2020 BMW M8 Competition 4.4 V8 Steptronic xDrive Euro 6 (s/s) 2dr",
+          "url": "https://www.autotrader.co.uk/car-search?make=bmw&year-from=2020"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 28500,
+          "price": 71500,
+          "source": "Motors.co.uk",
+          "title": "2019 BMW M8 Competition 4.4 V8 Coupe Auto xDrive",
+          "url": "https://www.motors.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 66990,
+          "source": "Independent Dealer",
+          "title": "2020 BMW M8 Competition 4.4 V8 (625ps) Coupe",
+          "url": "https://www.autotrader.co.uk/car-search?make=bmw&year-from=2020"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

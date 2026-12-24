@@ -1,0 +1,157 @@
+{
+  "carName": "Seat Mii",
+  "slug": "seat-mii",
+  "generatedAt": "2026-03-24T18:37:06.522Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Mii",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "60-75 hp",
+        "mpg": "58-62 mpg",
+        "reliabilityScore": "Above average",
+        "safetyRating": "5-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Up!",
+          "Skoda Citigo",
+          "Kia Picanto",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Minor electrical glitches",
+          "Clutch wear on manual gearboxes (check for smooth engagement)",
+          "Water pump issues (shared with VW Up!/Skoda Citigo)",
+          "Potential for rust on older models (less likely on a 2021, but check wheel arches and sills)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "SE Technology",
+        "maxOwners": 2,
+        "modelReasoning": "The Seat Mii, especially a late-model petrol like a 2021, is a fantastic little city car. It's super compact, making it a breeze to park and navigate tight UK streets. It's also known for being very cheap to run, reliable, and surprisingly fun to drive. While 2021 petrol models are rarer as production shifted to electric, finding one means you're getting one of the last and likely best-maintained examples of this great little car.",
+        "priceAnalysis": "Based on current UK market data (February 2026) for a 2021 Seat Mii 1.0 TSI SE with around 30-45k miles, you should expect to pay around \u00a311,900. Prices can vary slightly based on exact mileage, condition, and specific optional extras, but this is a solid benchmark for a well-maintained example.",
+        "runningCosts": "Running costs for a petrol Mii are very low. You're looking at around 10-12 pence per mile for fuel (based on 60mpg and \u00a31.45/litre petrol). Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance groups are very low, typically 1-5, making it one of the cheapest cars to insure, especially for new drivers. Servicing is also inexpensive.",
+        "targetPrice": 11900,
+        "trimReasoning": "The SE Technology trim is usually the sweet spot. It adds some really useful features like alloy wheels, air conditioning, and a better infotainment system with smartphone integration, which makes daily driving much more comfortable without pushing the price too high. It feels a bit more modern and premium than the basic 'S' trim."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "14-inch steel wheels",
+            "Radio with CD/MP3 player",
+            "Aux-in port",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 9500,
+          "priceUsed": 10900
+        },
+        {
+          "features": [
+            "14-inch alloy wheels",
+            "Air conditioning",
+            "Electric front windows",
+            "Body-coloured door handles and mirrors"
+          ],
+          "name": "SE",
+          "priceNew": 10500,
+          "priceUsed": 11700
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Colour infotainment system with smartphone integration (Bluetooth, USB, SD card)",
+            "DAB radio",
+            "Sat-nav preparation"
+          ],
+          "name": "SE Technology",
+          "priceNew": 11500,
+          "priceUsed": 12300
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 700,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 11900,
+            "year": "2026"
+          },
+          {
+            "percentage": 5.9,
+            "value": 11200,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.8,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 17.6,
+            "value": 9800,
+            "year": "2029"
+          },
+          {
+            "percentage": 23.5,
+            "value": 9100,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Seat Mii has already taken its biggest depreciation hit, especially for a late-model petrol. Its strong demand as a reliable and economical city car means it holds its value relatively well compared to larger, more expensive vehicles. Buying a 2021 model now means you're getting a car that will likely see slower depreciation going forward.",
+        "totalValueLostPercent": 23.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 11895,
+          "source": "AutoTrader",
+          "title": "2021 Seat Mii 1.0 SE Technology 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/2021/seat/mii/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 11495,
+          "source": "Motors.co.uk",
+          "title": "2021 Seat Mii 1.0 SE 5dr Hatchback",
+          "url": "https://www.motors.co.uk/car-details/2021/seat/mii/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 31000,
+          "price": 10795,
+          "source": "Independent Dealer",
+          "title": "2021 Seat Mii 1.0 S 3dr Petrol Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/2021/seat/mii/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "carName": "Toyota Previa",
+  "slug": "toyota-previa-xr30",
+  "generationContext": "XR30 (2000\u20132005)",
+  "generatedAt": "2026-03-25T18:20:19.529Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Previa",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "158 hp",
+        "mpg": "28 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "3/5 stars (Euro NCAP 2000)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Odyssey (Stream)",
+          "Volkswagen Sharan",
+          "Ford Galaxy"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Rust on sills and subframe",
+          "Automatic gearbox issues (if neglected)",
+          "Suspension bush wear",
+          "Air conditioning system failure"
+        ],
+        "idealMileage": "100,000\u2013140,000 miles",
+        "idealTrim": "T3",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Previa XR30 (2000-2005) is a fantastic choice if you need a spacious, reliable, and affordable seven-seater. It's known for its bulletproof 2.4L petrol engine and comfortable ride, making it a great workhorse for families or anyone needing serious cargo space. While it's an older design, its Toyota build quality means it can still offer many years of dependable service if well-maintained. The 2003 model year is a sweet spot, having benefited from any minor early-production refinements without being significantly more expensive than earlier models.",
+        "priceAnalysis": "Prices for the Previa XR30 are very low now, reflecting its age. You're looking at a few thousand pounds, making it an incredibly budget-friendly option for a large MPV. Condition and service history are far more important than mileage at this price point, as a well-cared-for example will always be a better buy.",
+        "runningCosts": "For the 2.4L petrol, expect around 28 mpg, which translates to about 16p per mile in fuel costs based on current petrol prices. Road tax (VED) for a 2003 model will be in the higher bracket, around \u00a3340 per year. Insurance groups are generally low, but quotes will vary based on your personal details and driving history.",
+        "targetPrice": 2800,
+        "trimReasoning": "The T3 trim hits the sweet spot. It adds useful features like automatic climate control, alloy wheels, and a better stereo over the basic T2, without the added complexity or potential for more things to go wrong that you might find on the top-spec T Spirit, especially on an older vehicle."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "T2",
+          "priceNew": 19000,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "16-inch alloy wheels",
+            "Front fog lights",
+            "Rear parking sensors",
+            "Electric windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "T3",
+          "priceNew": 21500,
+          "priceUsed": 2800
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Twin electric sunroofs",
+            "Cruise control",
+            "Premium sound system",
+            "Automatic climate control",
+            "16-inch alloy wheels",
+            "Front fog lights",
+            "Rear parking sensors",
+            "Electric windows",
+            "Central locking",
+            "CD player"
+          ],
+          "name": "T Spirit",
+          "priceNew": 24000,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2800,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 2600,
+            "year": "2027"
+          },
+          {
+            "percentage": 86,
+            "value": 2400,
+            "year": "2028"
+          },
+          {
+            "percentage": 79,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 71,
+            "value": 2000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the vast majority of its depreciation has already occurred. You're buying at the very bottom of the curve, meaning you'll lose very little in absolute value over the next few years. The main 'cost' will be maintenance and running expenses, not depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 115000,
+          "price": 2995,
+          "source": "Independent Dealer",
+          "title": "2003 Toyota Previa 2.4 VVT-i T3 7 Seater MPV",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 130000,
+          "price": 3450,
+          "source": "AutoTrader Dealer",
+          "title": "2004 Toyota Previa 2.4 VVT-i T Spirit Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 1999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2002 Toyota Previa 2.4 VVT-i T2 Manual",
+          "url": "https://www.motors.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

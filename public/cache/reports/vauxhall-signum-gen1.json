@@ -1,0 +1,160 @@
+{
+  "carName": "Vauxhall Signum",
+  "slug": "vauxhall-signum-gen1",
+  "generationContext": "First Generation (2003\u20132008)",
+  "generatedAt": "2026-03-25T18:28:36.320Z",
+  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Vauxhall Signum",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150 hp (1.9 CDTi)",
+        "mpg": "45-50 mpg (combined)",
+        "reliabilityScore": "3/5 (average for its age, with known electrical quirks)",
+        "safetyRating": "4-star Euro NCAP (based on Vectra C, 2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk3/Mk4)",
+          "Skoda Octavia (Mk2)",
+          "Volkswagen Passat (B6)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Electrical gremlins (central locking, electric windows, dashboard lights)",
+          "Suspension components (bushes, springs, anti-roll bar links) wear out",
+          "EGR valve issues and DPF problems on diesel models (especially with short journeys)",
+          "Dual-mass flywheel failure on manual diesel models",
+          "Power steering pump leaks or failure"
+        ],
+        "idealMileage": "100,000\u2013130,000 miles",
+        "idealTrim": "Design",
+        "maxOwners": 4,
+        "modelReasoning": "The Vauxhall Signum, particularly from its first generation (2003-2008), is a bit of an oddball but can be a surprisingly practical and cheap large car if you find a good one. It's essentially a stretched Vectra C hatchback, offering a huge boot and unique individual rear seats that slide and recline, making it super comfortable for rear passengers. It was designed for executive comfort and space, so it's a great option if you need a lot of room on a tight budget. However, being an older Vauxhall, you need to be realistic about its age; it won't be as refined or reliable as a modern car, but for the price, it offers a lot of metal for your money.",
+        "priceAnalysis": "Given its age and relative rarity, the Signum has depreciated significantly. Prices are very low, making it an incredibly cheap way into a large, spacious car. The market for these is small, so finding a well-maintained example is key. Don't expect to pay much, and there isn't a huge price difference between trims or years within this generation.",
+        "runningCosts": "For a 1.9 CDTi diesel model, you can expect fuel costs of around 15-17 pence per mile, based on current diesel prices (around \u00a31.50/litre) and its 45-50 mpg. Road tax (VED) for a 2007 1.9 CDTi would be around \u00a3290-\u00a3320 per year, depending on the exact CO2 emissions. Insurance will vary greatly by driver, but as an older, less powerful car, it should be relatively affordable. Budget for potential repair costs due to its age.",
+        "targetPrice": 2200,
+        "trimReasoning": "The 'Design' trim hits a sweet spot, offering a good balance of features without being overly complex or expensive to maintain. You'll typically get alloy wheels, climate control, and better interior trim than the base 'Exclusiv', but it avoids some of the more complex (and potentially fault-prone) electronics found on the top-spec 'Elite' models. For a car of this age, simplicity often means fewer things to go wrong."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "Exclusiv",
+          "priceNew": 18500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Climate control",
+            "17-inch alloy wheels",
+            "Sports seats",
+            "Cruise control",
+            "Electric rear windows"
+          ],
+          "name": "Design",
+          "priceNew": 21000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Xenon headlights",
+            "Satellite navigation (if fitted)",
+            "Parking sensors"
+          ],
+          "name": "Elite",
+          "priceNew": 24500,
+          "priceUsed": 2500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.6,
+            "value": 1900,
+            "year": "2027"
+          },
+          {
+            "percentage": 27.3,
+            "value": 1600,
+            "year": "2028"
+          },
+          {
+            "percentage": 40.9,
+            "value": 1300,
+            "year": "2029"
+          },
+          {
+            "percentage": 54.5,
+            "value": 1000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Signum has already suffered its massive depreciation hit from new. Buying a well-maintained example now means you're buying at the bottom of its value curve. While it will continue to lose value, the absolute monetary loss each year will be relatively small, making it a very cheap car to own in terms of depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 115000,
+          "price": 1995,
+          "source": "AutoTrader",
+          "title": "2007 Vauxhall Signum 1.9 CDTi Design 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 128000,
+          "price": 1750,
+          "source": "Motors.co.uk Dealer",
+          "title": "2006 Vauxhall Signum 1.9 CDTi Exclusiv 5dr",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 2495,
+          "source": "Independent Dealer",
+          "title": "2007 Vauxhall Signum 2.2 Direct Elite 5dr (Petrol)",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

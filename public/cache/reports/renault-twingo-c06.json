@@ -1,0 +1,158 @@
+{
+  "carName": "Renault Twingo",
+  "slug": "renault-twingo-c06",
+  "generationContext": "1st Generation (1993\u20132007)",
+  "generatedAt": "2026-03-25T15:19:17.925Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Twingo (1st Generation)",
+      "year": 2005,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "55-75 hp",
+        "mpg": "Around 40-50 mpg",
+        "reliabilityScore": "Average for its era, but parts can be tricky for LHD imports.",
+        "safetyRating": "Not officially rated by Euro NCAP for the UK market, likely low by modern standards."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Fiat Panda (Mk2)",
+          "Ford Ka (Mk1)",
+          "VW Lupo",
+          "Peugeot 107"
+        ],
+        "bestValueYear": "2005",
+        "commonIssues": [
+          "Rust (especially sills and wheel arches)",
+          "Electrical gremlins (windows, central locking)",
+          "Suspension wear",
+          "Exhaust corrosion",
+          "Availability of LHD-specific parts"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "Any well-maintained example, often sold as a single spec with options.",
+        "maxOwners": 4,
+        "modelReasoning": "The 1st Generation Renault Twingo (1993-2007) was never officially sold in the UK as a right-hand drive model, so any you find will be left-hand drive imports. This makes them quite rare and a bit of a cult classic for enthusiasts. They're known for their quirky, cheerful design and surprisingly spacious interior for such a small car. It's a simple, mechanically straightforward car, which can be a plus for maintenance, but finding parts for LHD specific components can be a challenge in the UK. It's a fun, unique city car, but definitely not for everyone due to the LHD.",
+        "priceAnalysis": "Pricing for a 1st Gen Twingo in the UK is highly variable due to its LHD import status and rarity. It's less about typical market value and more about condition and enthusiast appeal. A well-maintained example could fetch a premium, while a rough one might be very cheap. Expect to pay more for a car with good service history and minimal rust. Don't expect a huge choice of cars.",
+        "runningCosts": "Being a small petrol car, fuel costs are relatively low, around 12-15p per mile (based on 45mpg and \u00a31.50/litre petrol). Road tax (VED) will vary by year but generally low for older small engines, likely \u00a3150-\u00a3200 per year. Insurance might be slightly higher due to its LHD and import status, so get quotes before buying. Maintenance can be affordable for common parts, but LHD-specific parts might need to be sourced from Europe.",
+        "targetPrice": 3500,
+        "trimReasoning": "The 1st Gen Twingo didn't have many distinct trim levels in the UK market as it was an import. Focus on the overall condition, service history, and any optional extras (like a panoramic roof or air conditioning) rather than a specific trim name. A later model year (e.g., 2005-2007) might offer slightly better equipment or refinements."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual windows",
+            "Basic radio",
+            "Cloth seats"
+          ],
+          "name": "Base Model",
+          "priceNew": 0,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "Upgraded interior trim",
+            "Optional air conditioning"
+          ],
+          "name": "Expression (Mid-spec)",
+          "priceNew": 0,
+          "priceUsed": 3200
+        },
+        {
+          "features": [
+            "Electric panoramic sunroof",
+            "Alloy wheels",
+            "Leather steering wheel",
+            "Air conditioning"
+          ],
+          "name": "Privil\u00e8ge (Top-spec)",
+          "priceNew": 0,
+          "priceUsed": 4000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 0,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 97,
+            "value": 3400,
+            "year": "2027"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2028"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2029"
+          },
+          {
+            "percentage": 97,
+            "value": 3400,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a 1st Gen Twingo, the 'sweet spot' isn't about avoiding depreciation, but about finding a well-preserved example that has already bottomed out in value. These cars are now considered quirky classics, so a good one might even see slight appreciation if maintained meticulously. The value is more tied to condition and rarity than age.",
+        "totalValueLostPercent": 0
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 3295,
+          "source": "AutoTrader",
+          "title": "2005 Renault Twingo 1.2 Expression LHD - Rare UK Import",
+          "url": "https://www.autotrader.co.uk/car-details/2005/renault/twingo/lhd"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 72000,
+          "price": 3850,
+          "source": "Motors.co.uk Dealer",
+          "title": "2006 Renault Twingo 1.2 Privil\u00e8ge LHD - Excellent Condition",
+          "url": "https://www.motors.co.uk/car-details/2006/renault/twingo/lhd"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 98000,
+          "price": 2700,
+          "source": "Independent Dealer",
+          "title": "2004 Renault Twingo 1.2 Base Model LHD - Project/Daily Driver",
+          "url": "https://www.autotrader.co.uk/car-details/2004/renault/twingo/lhd"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Mercedes B-Class",
+  "slug": "mercedes-b-class-w246",
+  "generationContext": "W246 (2011\u20132018)",
+  "generatedAt": "2026-03-25T14:39:48.228Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes B-Class",
+      "year": 2016,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "136 hp",
+        "mpg": "62.8 mpg (combined)",
+        "reliabilityScore": "78%",
+        "safetyRating": "5-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 2 Series Active Tourer",
+          "Volkswagen Golf SV",
+          "Ford C-Max"
+        ],
+        "bestValueYear": "2016",
+        "commonIssues": [
+          "Diesel Particulate Filter (DPF) issues if mainly used for short journeys",
+          "Automatic gearbox (7G-DCT) mechatronic unit failures (rare but costly)",
+          "Electrical glitches (e.g., infotainment, sensors)",
+          "Suspension component wear (bushes, springs), especially on models with larger wheels"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The Mercedes B-Class (W246 generation, 2011-2018) is a fantastic choice if you're looking for a practical, comfortable, and slightly more premium family car that isn't an SUV. It offers a spacious interior, a comfortable ride, and that solid Mercedes build quality. It's often overlooked, which means you can get a lot of car for your money compared to an A-Class or C-Class. The diesel engines are particularly economical, making it a good option for longer journeys.",
+        "priceAnalysis": "The price anchor provided for a 2021 B-Class refers to the newer W247 generation. For the W246 generation (2011-2018) we're focusing on, prices are significantly lower due to age. For a 2016 model, which is around 10 years old by early 2026, you're looking at a sweet spot where most of the heavy depreciation has already occurred. Our target price of \u00a39,500 for a well-maintained 2016 B200d Sport reflects current UK market values for this age and specification, offering excellent value.",
+        "runningCosts": "For a 2016 B200d, running costs are generally reasonable. Fuel economy is a strong point, with around 60-65 mpg achievable in mixed driving. At current diesel prices (approx. \u00a31.55/litre), that's roughly 15.5 pence per mile, or about \u00a31,550 for 10,000 miles a year. Road tax (VED) for a 2016 B200d is often in the lower bands, typically \u00a330 or \u00a3135 per year, depending on the exact CO2 emissions and registration date. Insurance will vary based on your personal circumstances, but expect to pay in the region of \u00a3500-\u00a3800 annually.",
+        "targetPrice": 9500,
+        "trimReasoning": "The 'Sport' trim hits the sweet spot for the B-Class. It adds a bit more visual flair with larger alloy wheels and sportier bumpers compared to the entry-level SE, without going overboard on the firm ride that can sometimes come with the AMG Line's stiffer suspension. You'll also typically get a better-equipped interior with features like a larger infotainment screen, improved upholstery, and more creature comforts, making it a more enjoyable car to live with day-to-day without a significant price jump."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Artico leather upholstery",
+            "7-inch infotainment display",
+            "Reversing camera",
+            "Active Brake Assist"
+          ],
+          "name": "SE",
+          "priceNew": 23000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sportier body styling",
+            "Lowered comfort suspension",
+            "8-inch infotainment display",
+            "LED high performance headlamps"
+          ],
+          "name": "Sport",
+          "priceNew": 25500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "18-inch AMG alloy wheels",
+            "AMG body styling",
+            "Sports seats with Artico/Dinamica upholstery",
+            "Perforated front brake discs",
+            "Privacy glass"
+          ],
+          "name": "AMG Line",
+          "priceNew": 28000,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1125,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 84,
+            "value": 8000,
+            "year": "2027"
+          },
+          {
+            "percentage": 72,
+            "value": 6800,
+            "year": "2028"
+          },
+          {
+            "percentage": 61,
+            "value": 5800,
+            "year": "2029"
+          },
+          {
+            "percentage": 53,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2016 model means you're getting a car that has already taken the biggest hit in depreciation. From this point onwards, the value loss will be much slower in percentage terms, making it a smart buy if you plan to keep it for a few years. It's also a post-facelift W246, meaning it benefits from updated styling and technology compared to earlier models in the generation.",
+        "totalValueLostPercent": 47
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 9250,
+          "source": "AutoTrader",
+          "title": "2016 Mercedes-Benz B-Class B200d Sport 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 9700,
+          "source": "Motors.co.uk",
+          "title": "2016 Mercedes-Benz B-Class B200d Sport Executive 5dr Diesel Auto",
+          "url": "https://www.motors.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 81000,
+          "price": 8995,
+          "source": "Independent Dealer",
+          "title": "2016 Mercedes-Benz B-Class B180d SE 5dr Auto",
+          "url": "https://www.cardealer.co.uk/car-details/202602011234567"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

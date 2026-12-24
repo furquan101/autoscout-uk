@@ -1,0 +1,165 @@
+{
+  "carName": "Toyota MR2",
+  "slug": "toyota-mr2-w10",
+  "generationContext": "Mk1 (1984\u20131989)",
+  "generatedAt": "2026-03-25T18:18:33.329Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota MR2",
+      "year": 1987,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "112-128 hp (naturally aspirated)",
+        "mpg": "30-35 mpg",
+        "reliabilityScore": "Excellent for its era, typical Toyota robustness",
+        "safetyRating": "Not rated by modern standards (pre-Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mazda MX-5 (NA)",
+          "Porsche 924/944",
+          "Fiat X1/9"
+        ],
+        "bestValueYear": "1987",
+        "commonIssues": [
+          "Rust (sills, wheel arches, front wings, boot floor, fuel filler area)",
+          "T-bar roof leaks (on T-bar models)",
+          "Electrical gremlins (windows, lights due to age)",
+          "Oil consumption (on neglected 4A-GE engines)",
+          "Worn suspension bushes",
+          "Seized brake calipers",
+          "Pop-up headlight motor failure"
+        ],
+        "idealMileage": "Under 100,000 miles (with comprehensive service history)",
+        "idealTrim": "1.6 T-Bar",
+        "maxOwners": 6,
+        "modelReasoning": "The Mk1 Toyota MR2 is a fantastic choice if you're looking for a proper driver's car with a classic feel. Its mid-engined layout gives it superb balance and handling, making it incredibly fun on twisty B-roads. It's often called a 'baby Ferrari' for its looks and driving dynamics, but with Toyota's legendary reliability. The 4A-GE engine is a gem \u2013 revvy, characterful, and surprisingly robust. We're recommending a 1987 model as it benefits from a few minor tweaks and improvements made during the production run, ironing out any early kinks, while still retaining the pure Mk1 experience. It's also now firmly established as a desirable classic, meaning values are stable or appreciating.",
+        "priceAnalysis": "The Mk1 MR2 has moved from being a cheap used car to a bona fide classic, so prices have been steadily climbing. You're not buying a depreciating asset here; a well-maintained example is likely to hold or even increase in value. Expect to pay a premium for cars with excellent bodywork, full service history, and low mileage. T-bar models are generally more sought after than hardtops. Supercharged imports are rarer and command the highest prices.",
+        "runningCosts": "Fuel costs will be around 21p per mile based on 32 mpg and current petrol prices. VED (road tax) for a 1987 car will be around \u00a3195 for 2026, but it will become historic vehicle tax exempt from April 2027 (as it will be over 40 years old). Insurance can be surprisingly affordable if you opt for classic car insurance, often ranging from \u00a3300-\u00a3600 per year, depending on your circumstances and agreed value. Maintenance costs are reasonable as parts are generally available, but specialist knowledge might be needed for some repairs.",
+        "targetPrice": 8500,
+        "trimReasoning": "The 1.6 T-Bar is the sweet spot for the Mk1 MR2. The T-bar roof adds to the open-air driving experience, making it feel even more special on a sunny day, without the complexity or weight penalty of a full convertible. The naturally aspirated 1.6-litre 4A-GE engine is the iconic unit for this car, offering a perfect blend of performance and reliability. While Supercharged models offer more power, they are rarer imports and often come with a price premium and potentially more complex maintenance."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "1.6L 4A-GE engine",
+            "5-speed manual gearbox",
+            "Pop-up headlights",
+            "Cloth sports seats",
+            "Electric windows"
+          ],
+          "name": "Standard (Hardtop)",
+          "priceNew": 10000,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "Removable glass T-bar roof panels",
+            "1.6L 4A-GE engine",
+            "5-speed manual gearbox",
+            "Pop-up headlights",
+            "Electric windows",
+            "Optional leather trim"
+          ],
+          "name": "1.6 T-Bar",
+          "priceNew": 11500,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "1.6L 4A-GZE Supercharged engine (145hp)",
+            "5-speed manual gearbox",
+            "T-bar roof (common on imports)",
+            "Limited Slip Differential (LSD)",
+            "Revised suspension",
+            "Specific badging"
+          ],
+          "name": "Supercharged (Import)",
+          "priceNew": 13000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": -200,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8500,
+            "year": "2026"
+          },
+          {
+            "percentage": -2.35,
+            "value": 8700,
+            "year": "2027"
+          },
+          {
+            "percentage": -4.71,
+            "value": 8900,
+            "year": "2028"
+          },
+          {
+            "percentage": -7.06,
+            "value": 9100,
+            "year": "2029"
+          },
+          {
+            "percentage": -9.41,
+            "value": 9300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a classic like the Mk1 MR2, depreciation isn't really a concern; it's more about appreciation or value retention. These cars are now considered classics and are highly sought after by enthusiasts. A well-maintained example is likely to hold its value or even appreciate slowly over the coming years, especially as fewer good examples remain. Buying now means you're getting into a stable market for a desirable classic.",
+        "totalValueLostPercent": -9.41
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 92000,
+          "price": 7995,
+          "source": "AutoTrader",
+          "title": "1988 Toyota MR2 1.6 T-Bar, Red, FSH",
+          "url": "https://www.autotrader.co.uk/car-details/1988/toyota/mr2/t-bar/red/fsh"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 78000,
+          "price": 8995,
+          "source": "Motors.co.uk Dealer",
+          "title": "1987 Toyota MR2 1.6 T-Bar, White, Low Owners",
+          "url": "https://www.motors.co.uk/car-details/1987/toyota/mr2/t-bar/white/low-owners"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 105000,
+          "price": 6995,
+          "source": "Independent Dealer",
+          "title": "1986 Toyota MR2 1.6 Hardtop, Blue, Recent Service",
+          "url": "https://www.autotrader.co.uk/car-details/1986/toyota/mr2/hardtop/blue/recent-service"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

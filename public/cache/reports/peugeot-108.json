@@ -1,0 +1,157 @@
+{
+  "carName": "Peugeot 108",
+  "slug": "peugeot-108",
+  "generatedAt": "2026-03-24T17:15:21.571Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 108",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "68-82 hp",
+        "mpg": "58-65 mpg (combined)",
+        "reliabilityScore": "Good for its class",
+        "safetyRating": "4-star Euro NCAP (2014)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Citroen C1",
+          "Toyota Aygo",
+          "Kia Picanto"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Water leaks (around doors/boot seal)",
+          "Clutch wear (especially on manual models in city driving)",
+          "Minor electrical glitches (e.g., infotainment, sensors)",
+          "Rear brake drum wear"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Allure",
+        "maxOwners": 2,
+        "modelReasoning": "The Peugeot 108 is a fantastic little city car, perfect if you're looking for something compact, super easy to park, and cheap to run. It shares its platform with the Citroen C1 and Toyota Aygo, which means it benefits from proven, reliable mechanics. It's not going to win any races, but for nipping around town and short commutes, it's a solid, no-fuss choice that won't break the bank.",
+        "priceAnalysis": "For a 2019 Peugeot 108, you're looking at a sweet spot where the initial steep depreciation has already happened. Prices are stable, and you get a relatively modern car for a very reasonable cost. Aim for a well-maintained model with good service history. Don't be afraid to haggle a bit, especially if you find one that's been on the forecourt for a while.",
+        "runningCosts": "Running costs are one of the 108's biggest strengths. Fuel economy for the 1.0L engine is excellent, typically around 60 mpg, which works out to about 11p per mile with current petrol prices. Road tax (VED) for a 2019 model is \u00a3180 per year. Insurance groups are low (typically 6-10), making it very affordable for most drivers, especially new ones. Servicing is also generally inexpensive.",
+        "targetPrice": 7200,
+        "trimReasoning": "The Allure trim is definitely the one to go for. It adds some really nice features that make a big difference to daily usability and comfort without a huge jump in price. You get a 7-inch touchscreen with Apple CarPlay/Android Auto, alloy wheels, a reversing camera, and more stylish interior touches. It feels much more modern and premium than the lower trims, making it better value in the long run and easier to sell when the time comes."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "DAB radio",
+            "USB port",
+            "Manual windows"
+          ],
+          "name": "Access",
+          "priceNew": 9295,
+          "priceUsed": 5500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Bluetooth connectivity",
+            "7-inch touchscreen",
+            "Electric front windows"
+          ],
+          "name": "Active",
+          "priceNew": 10495,
+          "priceUsed": 6500
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Reversing camera",
+            "Apple CarPlay/Android Auto",
+            "Leather steering wheel",
+            "Keyless entry and start"
+          ],
+          "name": "Allure",
+          "priceNew": 11895,
+          "priceUsed": 7200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 475,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 7200,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 6480,
+            "year": "2027"
+          },
+          {
+            "percentage": 83,
+            "value": 5970,
+            "year": "2028"
+          },
+          {
+            "percentage": 78,
+            "value": 5600,
+            "year": "2029"
+          },
+          {
+            "percentage": 73,
+            "value": 5250,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Peugeot 108 means you're past the steepest part of its depreciation curve. The car has already lost a significant chunk of its value, so you'll experience much slower value loss over the next few years compared to buying a newer model. This makes it a smart financial move for long-term ownership.",
+        "totalValueLostPercent": 27
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 6995,
+          "source": "AutoTrader",
+          "title": "2019 Peugeot 108 1.0 Allure 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38500,
+          "price": 7350,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Peugeot 108 1.0 Allure Top! 5dr",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 6700,
+          "source": "Independent Dealer",
+          "title": "2019 Peugeot 108 1.0 Active 3dr",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

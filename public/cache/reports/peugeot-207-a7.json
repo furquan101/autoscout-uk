@@ -1,0 +1,160 @@
+{
+  "carName": "Peugeot 207",
+  "slug": "peugeot-207-a7",
+  "generationContext": "A7 (2006\u20132014)",
+  "generatedAt": "2026-03-25T17:36:26.064Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 207",
+      "year": 2011,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-120 hp",
+        "mpg": "42-48 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Fiesta (2008-2017)",
+          "Vauxhall Corsa (2006-2014)",
+          "Renault Clio (2005-2012)"
+        ],
+        "bestValueYear": "2011",
+        "commonIssues": [
+          "Timing chain issues on 1.4L/1.6L VTi engines (especially pre-2010 models)",
+          "Electrical gremlins (windows, central locking, dashboard warnings)",
+          "Suspension components (bushes, springs) can wear out",
+          "Water pump leaks",
+          "Power steering pump failures"
+        ],
+        "idealMileage": "70,000\u201390,000 miles",
+        "idealTrim": "Sport",
+        "maxOwners": 3,
+        "modelReasoning": "The Peugeot 207, specifically from the 2006-2014 generation, is a solid choice if you're looking for an affordable, stylish supermini. It offers a comfortable ride, especially on longer journeys, and generally handles well for its class. Parts are readily available and relatively inexpensive, making maintenance costs manageable. It's a great option for a first car or a cheap runabout.",
+        "priceAnalysis": "For a 2011 Peugeot 207 Sport, you should be aiming to pay around \u00a32,500. Prices can vary a bit depending on mileage, condition, and service history, but this is a good benchmark for a well-maintained example. Older, higher mileage cars might dip closer to \u00a31,800, while very clean, lower mileage examples could fetch up to \u00a33,000.",
+        "runningCosts": "Running a petrol Peugeot 207 is pretty budget-friendly. Fuel costs will be around 15p per mile, based on current petrol prices and its average MPG. Road tax (VED) for a 2011 model will typically be around \u00a3180 per year. Insurance costs are generally moderate for this type of car, making it a good choice for younger drivers or those looking to keep costs down.",
+        "targetPrice": 2500,
+        "trimReasoning": "The 'Sport' trim from 2011 is often the sweet spot. It usually comes with a decent level of equipment like alloy wheels, air conditioning, and front fog lights, without pushing the price up too much. It feels a bit more special than the basic 'Urban' or 'S' models but avoids the higher running costs or complexity of the 'GT' models, which sometimes had more temperamental engines. It's a great balance of features and value."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "CD player",
+            "Remote central locking",
+            "Steel wheels"
+          ],
+          "name": "Urban",
+          "priceNew": 10500,
+          "priceUsed": 1950
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Alloy wheels",
+            "Front fog lights",
+            "Sport seats",
+            "Electric mirrors"
+          ],
+          "name": "Sport",
+          "priceNew": 12500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Climate control",
+            "Half-leather interior",
+            "Larger alloy wheels",
+            "Panoramic glass roof (optional)",
+            "Automatic headlights and wipers"
+          ],
+          "name": "GT",
+          "priceNew": 14800,
+          "priceUsed": 3100
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 225,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 2200,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.4,
+            "value": 1950,
+            "year": "2028"
+          },
+          {
+            "percentage": 10.3,
+            "value": 1750,
+            "year": "2029"
+          },
+          {
+            "percentage": 8.6,
+            "value": 1600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2011 Peugeot 207 means you're getting a car that has already gone through the steepest part of its depreciation curve. From here on, the value loss will be much slower in absolute terms. You'll lose a smaller amount of money each year compared to buying a newer car, making it a financially savvy choice if you plan to keep it for a few years.",
+        "totalValueLostPercent": 36
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 82000,
+          "price": 2395,
+          "source": "AutoTrader",
+          "title": "2011 Peugeot 207 1.4 Sport 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 75000,
+          "price": 2650,
+          "source": "Motors.co.uk",
+          "title": "2011 Peugeot 207 1.6 VTi Sportium 5dr",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 91000,
+          "price": 2199,
+          "source": "Independent Dealer",
+          "title": "2010 Peugeot 207 1.4 Active 3dr",
+          "url": "https://www.exampledealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Toyota Hilux",
+  "slug": "toyota-hilux-mk6",
+  "generationContext": "Hilux Mk6 (2005\u20132011)",
+  "generatedAt": "2026-03-25T15:51:47.992Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Hilux",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "171 hp (3.0 D-4D)",
+        "mpg": "31-34 mpg",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "3 Stars (Euro NCAP 2006)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ranger",
+          "Mitsubishi L200",
+          "Nissan Navara"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Chassis rust (check thoroughly, especially around rear axle and suspension mounts)",
+          "Injector issues on some early D-4D engines (less common on later Mk6, listen for knocking)",
+          "Leaf spring sag or breakage if consistently overloaded",
+          "Occasional turbocharger issues (listen for whistling, check for smoke)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "Invincible",
+        "maxOwners": 3,
+        "modelReasoning": "The Toyota Hilux Mk6 (2005-2011) is an absolute legend in the pickup world, known for its incredible durability and reliability. It's a proper workhorse that can handle pretty much anything you throw at it, whether that's tough off-roading or hauling heavy loads. For a used buy, it's a solid choice because it's built to last, meaning you're getting a vehicle that still has plenty of life left in it, even at higher mileages. The 2009 model year is a sweet spot as it benefits from mid-cycle refinements that ironed out some minor early build issues, while still being in a price bracket where the steepest depreciation has already occurred.",
+        "priceAnalysis": "For a 2009 Toyota Hilux Invincible with around 80,000-120,000 miles, you should aim to pay between \u00a39,000 and \u00a310,500. These trucks hold their value exceptionally well due to their reputation, so don't expect bargain-basement prices. However, paying around this range for a well-maintained example represents good value for a vehicle that will continue to serve reliably for many years.",
+        "runningCosts": "Running a Hilux means diesel costs. At current UK prices (Feb 2026 estimate of \u00a31.55/litre), and assuming 32 mpg, you're looking at roughly \u00a30.24 per mile for fuel. Road tax (VED) for pickups is currently \u00a3320 per year as they're classed as Light Goods Vehicles. Insurance can vary, but expect to pay around \u00a3500-\u00a3800 annually, depending on your age, location, and no-claims bonus.",
+        "targetPrice": 9750,
+        "trimReasoning": "The 'Invincible' trim is definitely the one to go for. It was the top-spec model and comes with a lot more creature comforts and features than the more basic HL2 or HL3, such as alloy wheels, chrome accents, better interior trim, and often more advanced infotainment for its time. While it's still a rugged pickup, the Invincible makes daily driving much more pleasant without compromising on its legendary toughness. The price difference isn't huge on the used market compared to the benefits you get."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Basic cloth interior",
+            "Manual windows (early models)",
+            "Radio/CD player"
+          ],
+          "name": "HL2",
+          "priceNew": 16000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Air conditioning",
+            "Electric windows",
+            "Improved cloth interior",
+            "Body-coloured bumpers"
+          ],
+          "name": "HL3",
+          "priceNew": 19000,
+          "priceUsed": 8750
+        },
+        {
+          "features": [
+            "Chrome exterior trim",
+            "Leather steering wheel",
+            "Automatic climate control",
+            "Premium audio system",
+            "Side steps",
+            "Privacy glass"
+          ],
+          "name": "Invincible",
+          "priceNew": 22000,
+          "priceUsed": 9750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 250,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9750,
+            "year": "2026"
+          },
+          {
+            "percentage": 97.4,
+            "value": 9500,
+            "year": "2027"
+          },
+          {
+            "percentage": 94.9,
+            "value": 9250,
+            "year": "2028"
+          },
+          {
+            "percentage": 92.3,
+            "value": 9000,
+            "year": "2029"
+          },
+          {
+            "percentage": 89.7,
+            "value": 8750,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a Toyota Hilux of this age, the vast majority of its depreciation has already happened. You're buying it at a point where its value is relatively stable. While it will still lose a little value over time, it's more about wear and tear and mileage than steep percentage drops. This means you're unlikely to suffer significant financial loss when you eventually sell it, assuming you maintain it well.",
+        "totalValueLostPercent": 10.25
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 9995,
+          "source": "AutoTrader",
+          "title": "2009 Toyota Hilux 3.0 D-4D Invincible Double Cab Pickup",
+          "url": "https://www.autotrader.co.uk/car-details/2009/hilux/invincible/listing-123456789"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 115000,
+          "price": 8950,
+          "source": "Motors.co.uk",
+          "title": "2010 Toyota Hilux 2.5 D-4D HL3 Double Cab",
+          "url": "https://www.motors.co.uk/car-details/2010/hilux/hl3/listing-987654321"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 85000,
+          "price": 10499,
+          "source": "Independent Dealer",
+          "title": "2009 Toyota Hilux 3.0 D-4D Invincible Automatic",
+          "url": "https://www.independentdealer.co.uk/car-details/2009/hilux/invincible/listing-456789012"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "carName": "Mercedes SLC",
+  "slug": "mercedes-slc",
+  "generatedAt": "2026-03-24T18:11:08.963Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes SLC",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "181-362 hp",
+        "mpg": "30-45 mpg",
+        "reliabilityScore": "Good (3.5/5)",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW Z4",
+          "Audi TT Roadster",
+          "Porsche Boxster"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Vario-roof mechanism (check for smooth operation, leaks, and sensor faults)",
+          "Electrical gremlins (infotainment glitches, sensor failures)",
+          "Suspension bushes (listen for knocking over bumps)",
+          "Brake wear (check discs and pads, especially on higher mileage cars)"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SLC 200 AMG Line",
+        "maxOwners": 3,
+        "modelReasoning": "The Mercedes SLC, which is essentially a facelifted SLK, is a fantastic choice if you're looking for a stylish, comfortable, and relatively practical two-seater convertible. It offers a premium feel, a refined ride, and a solid retractable hardtop roof, making it usable year-round. It's a great blend of sportiness and luxury, perfect for weekend drives or even daily commuting if you don't need much space.",
+        "priceAnalysis": "The SLC has already taken its biggest depreciation hit, especially models from 2018-2019. Our target price of \u00a321,000 for a well-maintained 2018 SLC 200 AMG Line with average mileage reflects the current UK used market (February 2026). This price point offers excellent value for a premium German roadster, sitting comfortably below its original new price and providing a good balance of features and performance.",
+        "runningCosts": "For an SLC 200, expect fuel costs of around 20-25p per mile, depending on driving style and current petrol prices. Road tax (VED) will be \u00a3190 per year for models registered after April 2017 and with a new list price under \u00a340,000. Insurance can be moderate to high, typically ranging from \u00a3600-\u00a31200+ annually, depending on your age, location, and driving history.",
+        "targetPrice": 21000,
+        "trimReasoning": "The SLC 200 AMG Line is our top pick for value. It comes with the punchy 2.0-litre turbo petrol engine, offering a good balance of performance and efficiency. The 'AMG Line' trim adds sportier styling, larger alloy wheels, and a more aggressive body kit, giving it a much more desirable look than the standard 'Sport' trim. You also get a nicer interior with sports seats and a flat-bottom steering wheel, making it feel more special without the significantly higher running costs and purchase price of the full-fat AMG SLC 43."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Artico leather upholstery",
+            "DAB radio",
+            "Air conditioning",
+            "Cruise control"
+          ],
+          "name": "SLC 200 Sport",
+          "priceNew": 32000,
+          "priceUsed": 17500
+        },
+        {
+          "features": [
+            "18-inch AMG alloy wheels",
+            "AMG body styling",
+            "Sports suspension",
+            "Heated sports seats",
+            "Perforated brake discs"
+          ],
+          "name": "SLC 200 AMG Line",
+          "priceNew": 35000,
+          "priceUsed": 20500
+        },
+        {
+          "features": [
+            "3.0L V6 Bi-turbo engine",
+            "AMG performance exhaust",
+            "AMG Ride Control sports suspension",
+            "Larger brakes",
+            "Nappa leather upholstery",
+            "AMG styling inside and out"
+          ],
+          "name": "AMG SLC 43",
+          "priceNew": 48000,
+          "priceUsed": 29000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1550,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 21000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90.5,
+            "value": 19000,
+            "year": "2027"
+          },
+          {
+            "percentage": 83.3,
+            "value": 17500,
+            "year": "2028"
+          },
+          {
+            "percentage": 76.2,
+            "value": 16000,
+            "year": "2029"
+          },
+          {
+            "percentage": 70.5,
+            "value": 14800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Mercedes SLC has already experienced its steepest depreciation curve in its early years. By buying a 2018 model in 2026, you're acquiring it at a point where its value loss per year is significantly slower. This means you'll likely lose less money in depreciation over your ownership period compared to buying a newer car, making it a 'sweet spot' for value retention.",
+        "totalValueLostPercent": 29.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 20995,
+          "source": "AutoTrader",
+          "title": "2018 Mercedes-Benz SLC 200 AMG Line 2dr 9G-Tronic",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 18450,
+          "source": "Motors.co.uk",
+          "title": "2019 Mercedes-Benz SLC 200 Sport 2dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 55000,
+          "price": 28500,
+          "source": "Independent Dealer",
+          "title": "2017 Mercedes-Benz AMG SLC 43 3.0 V6 BiTurbo 2dr Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

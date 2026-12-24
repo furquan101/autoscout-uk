@@ -1,0 +1,159 @@
+{
+  "carName": "Seat Leon",
+  "slug": "seat-leon-mk2",
+  "generationContext": "Mk2 (1P) (2005\u20132012)",
+  "generatedAt": "2026-03-25T11:56:44.736Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Seat Leon",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "125 hp (1.4 TSI)",
+        "mpg": "35-40 mpg (real-world)",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 stars (Euro NCAP 2005)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Volkswagen Golf Mk6",
+          "Skoda Octavia Mk2",
+          "Ford Focus Mk2"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "DSG gearbox issues (if applicable, check service history for mechatronics unit or clutch pack replacements)",
+          "Timing chain wear on earlier 1.4/1.8 TSI engines (listen for rattles on startup, check service records)",
+          "Coil pack failures (can cause misfires)",
+          "Rear suspension bushes wearing out (listen for knocks over bumps)",
+          "Air conditioning compressor issues",
+          "Electrical gremlins (e.g., window regulators, central locking)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "FR",
+        "maxOwners": 4,
+        "modelReasoning": "The Seat Leon Mk2 (2005-2012) is a fantastic choice if you're looking for a reliable, well-built hatchback that's a bit more stylish than its VW Golf cousin, but shares many of its robust underpinnings. The 2009 model is a sweet spot because it benefits from the mid-life facelift, which tidied up the looks and ironed out some of the very early production kinks. You get a modern-enough feel without the higher price tag of the later models, and engines like the 1.4 TSI offer a great balance of performance and economy. It's a fun car to drive, practical for families, and generally holds up well over time.",
+        "priceAnalysis": "The verified price anchor provided is for a much newer 2021 model. For a 2009 Seat Leon, prices are significantly lower. Based on current UK market data for 2009-2010 models with typical mileage, you should aim for a target price around \u00a33,500. Prices can vary by a few hundred pounds depending on exact mileage, condition, and specific engine/trim, but this is a solid benchmark for a good example.",
+        "runningCosts": "For a 2009 1.4 TSI petrol model, you're looking at fuel costs of around 17-18 pence per mile (based on current petrol prices and 38 mpg real-world). Road tax (VED) will be around \u00a3180 per year for a 1.4 TSI (141 g/km CO2). Insurance will be moderate, typically \u00a3400-\u00a3700 annually depending on your age, location, and driving history.",
+        "targetPrice": 3500,
+        "trimReasoning": "The FR trim is definitely the one to go for if you can find a good example. It gives you a sportier look with a body kit and alloy wheels, a slightly firmer but still comfortable suspension setup, and usually comes with more powerful engines like the 1.4 TSI or 2.0 TDI. You also get a nicer interior with sports seats and better standard equipment than the S or SE models, making it feel a bit more special without a huge jump in price on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Steel wheels",
+            "Manual air conditioning",
+            "CD player"
+          ],
+          "name": "S",
+          "priceNew": 13000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Dual-zone climate control",
+            "Cruise control",
+            "Front fog lights"
+          ],
+          "name": "SE",
+          "priceNew": 15000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "17-inch alloy wheels",
+            "Sports seats",
+            "FR body styling",
+            "More powerful engine options"
+          ],
+          "name": "FR",
+          "priceNew": 18000,
+          "priceUsed": 3800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 86,
+            "value": 3000,
+            "year": "2027"
+          },
+          {
+            "percentage": 74,
+            "value": 2600,
+            "year": "2028"
+          },
+          {
+            "percentage": 63,
+            "value": 2200,
+            "year": "2029"
+          },
+          {
+            "percentage": 51,
+            "value": 1800,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2009 Seat Leon means you're getting a car that has already gone through its steepest depreciation curve. From this point, the value loss is much slower in absolute terms, mostly reflecting wear and tear rather than age. You'll lose a few hundred pounds a year, but it's a small percentage of the purchase price, making it a very cost-effective car to own for a few years.",
+        "totalValueLostPercent": 80
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 3750,
+          "source": "AutoTrader",
+          "title": "2009 SEAT Leon 1.4 TSI FR 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 3200,
+          "source": "Motors.co.uk",
+          "title": "2010 SEAT Leon 1.9 TDI SE 5dr",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 88000,
+          "price": 2800,
+          "source": "Independent Dealer",
+          "title": "2009 SEAT Leon 1.6 S 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

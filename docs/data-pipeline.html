@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoScout — Data Pipeline</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .logo-box {
+      background: #1c3c95;
+      color: #fff;
+      font-weight: 700;
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: -0.04em;
+      padding: 3px 6px;
+      border-radius: 3px;
+    }
+
+    .logo-text {
+      font-weight: 700;
+      font-style: italic;
+      font-size: 15px;
+      color: #1c3c95;
+      letter-spacing: -0.04em;
+    }
+
+    header h1 {
+      font-size: 15px;
+      font-weight: 500;
+      color: #64748b;
+      margin-left: 4px;
+    }
+
+    header h1 span {
+      color: #94a3b8;
+      margin: 0 6px;
+    }
+
+    .header-links {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-link {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #64748b;
+      text-decoration: none;
+      padding: 5px 10px;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .header-link:hover {
+      color: #1c3c95;
+      border-color: #1c3c95;
+      text-decoration: none;
+    }
+
+    .header-link svg {
+      opacity: 0.6;
+    }
+
+    main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 40px;
+    }
+
+    .intro {
+      margin-bottom: 36px;
+    }
+
+    .intro h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    .intro p {
+      font-size: 14px;
+      color: #64748b;
+      line-height: 1.6;
+    }
+
+    /* ── Diagram card ── */
+    .card {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 32px;
+      overflow-x: auto;
+    }
+
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 24px;
+    }
+
+    .mermaid {
+      display: flex;
+      justify-content: center;
+    }
+
+    /* ── Schedule table ── */
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .job {
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .job::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 4px;
+      border-radius: 10px 0 0 10px;
+    }
+
+    .job.parkers::before  { background: #6366f1; }
+    .job.at::before       { background: #f59e0b; }
+    .job.gemini::before   { background: #8b5cf6; }
+    .job.other::before    { background: #10b981; }
+    .job.weekly::before   { background: #0ea5e9; }
+
+    .job-when {
+      font-size: 11px;
+      font-weight: 600;
+      color: #94a3b8;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .job-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    .job-desc {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.5;
+    }
+
+    .job-output {
+      margin-top: 8px;
+      font-size: 11px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      color: #7c3aed;
+      background: #f5f3ff;
+      border-radius: 4px;
+      padding: 3px 7px;
+      display: inline-block;
+    }
+
+    /* ── Key files table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #94a3b8;
+      padding: 0 12px 10px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    td:first-child {
+      font-family: 'SF Mono', 'Fira Code', monospace;
+      font-size: 12px;
+      color: #7c3aed;
+      white-space: nowrap;
+    }
+
+    td:last-child {
+      color: #475569;
+    }
+
+    /* ── Weak spots ── */
+    .weakspots {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+
+    .weak {
+      background: #fff;
+      border: 1px solid #fcd34d;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .weak-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: #92400e;
+      background: #fef3c7;
+      border-radius: 4px;
+      padding: 2px 6px;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .weak-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+
+    .weak-desc {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.5;
+    }
+
+    section { margin-bottom: 40px; }
+
+    section > h3 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-box">Auto</div>
+    <div class="logo-text">Scout</div>
+  </div>
+  <h1><span>/</span> Data Pipeline</h1>
+  <div class="header-links">
+    <a class="header-link" href="https://github.com/furquan101/autoscout-uk/blob/main/docs/data-pipeline.md" target="_blank">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      Markdown
+    </a>
+    <a class="header-link" href="https://github.com/furquan101/autoscout-uk" target="_blank">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      GitHub
+    </a>
+    <a class="header-link" href="https://github.com/furquan101/autoscout-uk/blob/main/backend/utils/scheduler.js" target="_blank">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      scheduler.js
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <div class="intro">
+    <h2>Monthly data pipeline</h2>
+    <p>How scraped data flows from Parkers and AutoTrader through Redis into Gemini car reports.</p>
+  </div>
+
+  <!-- Diagram -->
+  <div class="card">
+    <div class="card-title">Flow diagram</div>
+    <div class="mermaid">
+flowchart TD
+    subgraph SCRAPE["Monthly Scrape Pipeline"]
+        direction TB
+        P1["📅 25th — 10:00\nscrapeParkers.mjs\n772 models, ~20 min"]
+        P2["📅 26th — 10:00\nscrapeParkersFaults.mjs\n772 models, ~6h"]
+        AT["📅 28th — 23:00\nscrapeAllPrices.mjs\n~521 cars, ~25 min"]
+    end
+
+    subgraph REDIS["Upstash Redis"]
+        R1["parkers:{make}-{model}\ninsurance group · road tax\nMPG · expert rating"]
+        R2["parkers-faults:{make}-{model}\nknown faults · weaknesses"]
+        R3["price:{car-name}\nAT scraped median\n35-day TTL"]
+        R4["price-scrape:last-run\ntimestamp"]
+    end
+
+    subgraph STATIC["Static / In-Memory"]
+        S1["priceAnchors.ts\n237 ICE/hybrid anchors"]
+        S2["evData.ts\n80+ EV models"]
+        S3["wltpAnchors.ts\nofficial MPG figures"]
+        S4["autotrader-prices-YYYY-MM-DD.json\nfull scrape results"]
+    end
+
+    subgraph GEMINI_JOB["📅 1st — 03:00  pregenerateReports.ts"]
+        direction LR
+        FETCH["fetchCarReportCombined()\n~500 cars × generations"]
+        PROMPT["Build Gemini Prompt\n───────────────────\n• Price anchor (AT median / static)\n• Insurance group · road tax\n• MPG (Parkers + WLTP)\n• Known faults · weaknesses\n• Manufacturer context"]
+        GEM["Gemini 2.5 Flash\nthinking budget: 8000"]
+        PJ["priceJudge.js\noverride targetPrice if\n>30% off AT median\nstrip ICE terms from EVs\nfix MPG vs WLTP"]
+        OUT["public/cache/reports/\n{slug}.json\nper generation + fallback"]
+    end
+
+    subgraph OTHER["Other Monthly Jobs (1st)"]
+        J1["02:00 — Gemini recs\ntop/worst car lists\n→ weekly-recommendations.json"]
+        J2["05:00 — Depreciation\nscrape → compute\n→ depreciationData.json"]
+    end
+
+    subgraph WEEKLY["Weekly"]
+        W1["Mon 09:00 — Fuel prices\nGOV.UK DESNZ\n→ Redis 24h cache"]
+    end
+
+    subgraph FRONTEND["Frontend  /cars/{slug}"]
+        F1["Load from\npublic/cache/reports/"]
+        F2["Live Gemini call\nif cache miss"]
+        F3["CarPage.tsx\nOverview · Look-out · Specs"]
+    end
+
+    P1 --> R1
+    P2 --> R2
+    AT --> R3
+    AT --> R4
+    AT --> S4
+    AT -->|"reloadPriceData()"| PJ
+
+    R1 --> FETCH
+    R2 --> FETCH
+    R3 --> FETCH
+    S1 --> FETCH
+    S2 --> FETCH
+    S3 --> FETCH
+
+    FETCH --> PROMPT
+    PROMPT --> GEM
+    GEM --> PJ
+    S4 --> PJ
+    PJ --> OUT
+
+    OUT --> F1
+    F1 --> F3
+    F2 --> F3
+
+    style SCRAPE fill:#f0f4ff,stroke:#94a3b8
+    style REDIS fill:#fef9ee,stroke:#d97706
+    style STATIC fill:#f0fdf4,stroke:#16a34a
+    style GEMINI_JOB fill:#faf5ff,stroke:#7c3aed
+    style OTHER fill:#fff1f2,stroke:#e11d48
+    style WEEKLY fill:#f0f9ff,stroke:#0284c7
+    style FRONTEND fill:#f8fafc,stroke:#64748b
+    </div>
+  </div>
+
+  <!-- Schedule -->
+  <section>
+    <h3>Schedule</h3>
+    <div class="schedule">
+
+      <div class="job parkers">
+        <div class="job-when">25th of month · 10:00</div>
+        <div class="job-name">Parkers stats scrape</div>
+        <div class="job-desc">772 models · ~20 min · local fetch + cheerio</div>
+        <div class="job-output">Redis: parkers:{make}-{model}</div>
+      </div>
+
+      <div class="job parkers">
+        <div class="job-when">26th of month · 10:00</div>
+        <div class="job-name">Parkers faults scrape</div>
+        <div class="job-desc">772 models · ~6h · known faults + weaknesses</div>
+        <div class="job-output">Redis: parkers-faults:{make}-{model}</div>
+      </div>
+
+      <div class="job at">
+        <div class="job-when">28th of month · 23:00</div>
+        <div class="job-name">AutoTrader price scrape</div>
+        <div class="job-desc">~521 cars · ~25 min · local puppeteer · 35-day TTL</div>
+        <div class="job-output">Redis: price:{car} + JSON file</div>
+      </div>
+
+      <div class="job gemini">
+        <div class="job-when">1st of month · 02:00</div>
+        <div class="job-name">Gemini recommendations</div>
+        <div class="job-desc">Top &amp; worst car lists for homepage sections</div>
+        <div class="job-output">weekly-recommendations.json</div>
+      </div>
+
+      <div class="job gemini">
+        <div class="job-when">1st of month · 03:00</div>
+        <div class="job-name">Gemini full reports</div>
+        <div class="job-desc">~500 cars × generations · all Redis data fresh · 4h timeout</div>
+        <div class="job-output">public/cache/reports/{slug}.json</div>
+      </div>
+
+      <div class="job other">
+        <div class="job-when">1st of month · 05:00</div>
+        <div class="job-name">Depreciation refresh</div>
+        <div class="job-desc">scrapeDepreciation → computeDepreciation · 89 cars</div>
+        <div class="job-output">data/depreciationData.json</div>
+      </div>
+
+      <div class="job weekly">
+        <div class="job-when">Every Monday · 09:00</div>
+        <div class="job-name">Fuel price refresh</div>
+        <div class="job-desc">GOV.UK DESNZ · resets 24h cache · petrol + diesel p/L</div>
+        <div class="job-output">Redis: 24h TTL</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- What goes into Gemini -->
+  <section>
+    <h3>What feeds into each Gemini prompt</h3>
+    <div class="card" style="padding: 0;">
+      <table>
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Source</th>
+            <th>Freshness</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Market price median</td>
+            <td>AutoTrader scrape → Redis</td>
+            <td>3 days old (28th → 1st)</td>
+          </tr>
+          <tr>
+            <td>Insurance group · road tax · MPG · expert rating</td>
+            <td>Parkers stats → Redis</td>
+            <td>6 days old (25th → 1st)</td>
+          </tr>
+          <tr>
+            <td>Known faults · weaknesses</td>
+            <td>Parkers faults → Redis</td>
+            <td>5 days old (26th → 1st)</td>
+          </tr>
+          <tr>
+            <td>Official WLTP MPG</td>
+            <td>wltpAnchors.ts (static)</td>
+            <td>Updated manually</td>
+          </tr>
+          <tr>
+            <td>ICE/hybrid price anchors</td>
+            <td>priceAnchors.ts (static, 237 models)</td>
+            <td>Updated manually</td>
+          </tr>
+          <tr>
+            <td>EV price anchors</td>
+            <td>evData.ts (static, 80+ models)</td>
+            <td>Updated manually</td>
+          </tr>
+          <tr>
+            <td>Manufacturer context</td>
+            <td>buildManufacturerContextBlock() (in-memory)</td>
+            <td>Static</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Post-processing -->
+  <section>
+    <h3>priceJudge.js — post-processing Gemini output</h3>
+    <div class="card" style="padding: 0;">
+      <table>
+        <thead>
+          <tr>
+            <th>Check</th>
+            <th>Condition</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Price sanity</td>
+            <td>Gemini targetPrice deviates &gt;30% from AT median (≥10 listings)</td>
+            <td>Override with AT scraped median</td>
+          </tr>
+          <tr>
+            <td>MPG sanity</td>
+            <td>Gemini MPG outside [WLTP×0.50, WLTP×1.10]</td>
+            <td>Substitute 80–88% of WLTP real-world range</td>
+          </tr>
+          <tr>
+            <td>EV filter</td>
+            <td>Full EV with ICE maintenance terms (oil change, spark plug, etc.)</td>
+            <td>Strip those sentences from runningCosts</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Known weak spots -->
+  <section>
+    <h3>Known weak spots</h3>
+    <div class="weakspots">
+
+      <div class="weak">
+        <div class="weak-num">1</div>
+        <div class="weak-title">02:00 job uses execAsync (10 MB buffer)</div>
+        <div class="weak-desc">
+          If <a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/scripts/pregenerateReports.js" target="_blank"><code>pregenerateReports.js</code></a> stdout exceeds 10 MB the job throws.
+          AT scrape and Parkers scrapes correctly use <code>spawn</code> via
+          <code>runScript()</code> — the 02:00 job doesn't.
+        </div>
+      </div>
+
+      <div class="weak">
+        <div class="weak-num">2</div>
+        <div class="weak-title">03:00 job fetches Parkers via localhost HTTP</div>
+        <div class="weak-desc">
+          <a href="https://github.com/furquan101/autoscout-uk/blob/main/scripts/pregenerateReports.ts" target="_blank"><code>pregenerateReports.ts</code></a> calls <code>http://localhost:3001/api/parkers/…</code>
+          with a 2 s timeout. If the server is mid-restart during the job,
+          Parkers data is silently omitted from the Gemini prompt.
+        </div>
+      </div>
+
+      <div class="weak">
+        <div class="weak-num">3</div>
+        <div class="weak-title">No retry on scrape failures</div>
+        <div class="weak-desc">
+          A network blip mid-run kills the job. Progress files allow manual
+          resume, but there is no automatic retry. Next attempt is next month.
+        </div>
+      </div>
+
+      <div class="weak">
+        <div class="weak-num">4</div>
+        <div class="weak-title">No alerting on failures</div>
+        <div class="weak-desc">
+          Every <code>catch</code> block logs to console and swallows the error.
+          If all three scrapes fail silently, Gemini runs on stale Redis data
+          with no notification.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Key files -->
+  <section>
+    <h3>Key files</h3>
+    <div class="card" style="padding: 0;">
+      <table>
+        <thead>
+          <tr>
+            <th>File</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/utils/scheduler.js" target="_blank">backend/utils/scheduler.js</a></td>
+            <td>All cron job definitions</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/scripts/pregenerateReports.ts" target="_blank">scripts/pregenerateReports.ts</a></td>
+            <td>Monthly batch report generation (03:00 job)</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/services/geminiService.ts" target="_blank">services/geminiService.ts</a></td>
+            <td>Gemini prompt builder — injects all data blocks</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/services/parkersCache.js" target="_blank">backend/services/parkersCache.js</a></td>
+            <td>Reads Parkers stats + faults from Redis</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/services/priceJudge.js" target="_blank">backend/services/priceJudge.js</a></td>
+            <td>Post-processes Gemini output, overrides bad prices/MPG</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/benchmark/scrapeAllPrices.mjs" target="_blank">backend/benchmark/scrapeAllPrices.mjs</a></td>
+            <td>AT price scraper (~521 cars → Redis + JSON)</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/scripts/scrapeParkers.mjs" target="_blank">backend/scripts/scrapeParkers.mjs</a></td>
+            <td>Parkers stats scraper (insurance, road tax, MPG, rating)</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/furquan101/autoscout-uk/blob/main/backend/scripts/scrapeParkersFaults.mjs" target="_blank">backend/scripts/scrapeParkersFaults.mjs</a></td>
+            <td>Parkers faults scraper (known faults, weaknesses)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    themeVariables: {
+      primaryColor: '#f0f4ff',
+      primaryTextColor: '#1e293b',
+      primaryBorderColor: '#94a3b8',
+      lineColor: '#94a3b8',
+      secondaryColor: '#fef9ee',
+      tertiaryColor: '#f0fdf4',
+      fontSize: '13px',
+    },
+    flowchart: {
+      curve: 'basis',
+      padding: 20,
+    }
+  });
+</script>
+
+</body>
+</html>

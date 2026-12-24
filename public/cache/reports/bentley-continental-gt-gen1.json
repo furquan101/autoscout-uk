@@ -1,0 +1,162 @@
+{
+  "carName": "Bentley Continental GT",
+  "slug": "bentley-continental-gt-gen1",
+  "generationContext": "1st Generation (2003\u20132011)",
+  "generatedAt": "2026-03-25T16:25:56.168Z",
+  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Bentley Continental GT",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "552 hp (W12)",
+        "mpg": "16.7 mpg (combined)",
+        "reliabilityScore": "6/10 (Requires diligent maintenance)",
+        "safetyRating": "Not rated by Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Aston Martin DB9",
+          "Mercedes-Benz CL-Class (C216)",
+          "Maserati GranTurismo"
+        ],
+        "bestValueYear": "2008-2010",
+        "commonIssues": [
+          "Air suspension leaks (compressor or struts)",
+          "Electrical gremlins (battery drain, infotainment issues)",
+          "Vacuum leaks (can cause rough running)",
+          "Brake wear (heavy car, expensive discs/pads)",
+          "Coolant leaks (often from plastic components)"
+        ],
+        "idealMileage": "40,000\u201370,000 miles",
+        "idealTrim": "GT (Standard)",
+        "maxOwners": 4,
+        "modelReasoning": "If you're looking for serious luxury and performance without the new car price tag, a first-generation Bentley Continental GT is an incredible proposition. It's a true grand tourer, offering a stunning blend of comfort, power, and presence. You get a lot of car for your money now that the steepest depreciation has occurred, making it surprisingly accessible. Just be prepared for the running costs!",
+        "priceAnalysis": "These cars have depreciated massively from their original six-figure price tags, making them a tempting used buy. The market for 1st gen models has largely stabilised, but prices still vary significantly based on condition, mileage, and service history. Expect to pay a premium for well-maintained examples with full Bentley service records.",
+        "runningCosts": "Running a Bentley Continental GT is not for the faint of heart, even at used prices. Fuel costs will be high due to the thirsty W12 engine, easily 40-60 pence per mile at current petrol prices. VED (road tax) for a car of this age and engine size will be in the highest band, currently around \u00a3695 per year. Insurance will be substantial, likely \u00a31,500-\u00a33,000+ annually depending on your circumstances. Servicing is specialist and expensive, with major services easily running into four figures. Budget generously for maintenance and consumables like tyres and brakes.",
+        "targetPrice": 32000,
+        "trimReasoning": "The standard GT trim offers all the luxury and performance you could want from a Bentley without the added cost and complexity of the 'Speed' or 'Supersports' variants. It's the sweet spot for value, as you get the iconic W12 engine and opulent interior at the most accessible price point. The 2008-2010 models benefit from a minor facelift, which brought subtle styling tweaks and some infotainment improvements, making them a slightly more refined choice within the first generation."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "6.0L W12 Twin-Turbo Engine",
+            "All-wheel drive",
+            "Leather interior with wood veneer",
+            "Satellite navigation",
+            "Heated front seats",
+            "Air suspension"
+          ],
+          "name": "GT (Standard)",
+          "priceNew": 110000,
+          "priceUsed": 32000
+        },
+        {
+          "features": [
+            "Uprated 6.0L W12 Twin-Turbo Engine (600hp)",
+            "Stiffer suspension",
+            "Sportier styling elements",
+            "Carbon ceramic brakes (optional)",
+            "Unique alloy wheels"
+          ],
+          "name": "GT Speed",
+          "priceNew": 135000,
+          "priceUsed": 38000
+        },
+        {
+          "features": [
+            "Convertible roof",
+            "6.0L W12 Twin-Turbo Engine",
+            "All-wheel drive",
+            "Leather interior with wood veneer",
+            "Heated and ventilated seats"
+          ],
+          "name": "GTC (Convertible)",
+          "priceNew": 120000,
+          "priceUsed": 36000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 2500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 32000,
+            "year": "2026"
+          },
+          {
+            "percentage": 92,
+            "value": 29500,
+            "year": "2027"
+          },
+          {
+            "percentage": 84,
+            "value": 27000,
+            "year": "2028"
+          },
+          {
+            "percentage": 78,
+            "value": 25000,
+            "year": "2029"
+          },
+          {
+            "percentage": 72,
+            "value": 23000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The 2008-2010 models have already taken the biggest hit in depreciation, meaning you're buying at a point where the value loss per year is much slower than a newer model. While it will continue to depreciate, the curve has flattened significantly, offering better value retention for the next few years compared to buying a younger, more expensive example.",
+        "totalValueLostPercent": 28
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 29995,
+          "source": "AutoTrader",
+          "title": "2008 Bentley Continental GT 6.0 W12 Auto 4WD",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 48000,
+          "price": 34500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2009 Bentley Continental GT 6.0 W12 Mulliner Driving Spec",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 71000,
+          "price": 27990,
+          "source": "Independent Dealer",
+          "title": "2007 Bentley Continental GT 6.0 W12 Coupe",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

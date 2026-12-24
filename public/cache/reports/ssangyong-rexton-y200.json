@@ -1,0 +1,162 @@
+{
+  "carName": "Ssangyong Rexton",
+  "slug": "ssangyong-rexton-y200",
+  "generationContext": "1st Generation (2005\u20132012)",
+  "generatedAt": "2026-03-25T18:07:47.064Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Ssangyong Rexton",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "165-186 hp",
+        "mpg": "28-32 MPG",
+        "reliabilityScore": "Average for its age, based on older Mercedes tech. Can be robust if maintained, but known for specific issues.",
+        "safetyRating": "Not rated by Euro NCAP under modern standards. Basic safety features for its era."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Sorento (1st Gen)",
+          "Hyundai Santa Fe (1st/2nd Gen)",
+          "Mitsubishi Shogun (3rd Gen)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "Rust on chassis and bodywork",
+          "Injector issues (especially 2.7 XDi)",
+          "Automatic gearbox problems (sluggish shifts, failure)",
+          "Suspension bushes and components wear",
+          "Electrical gremlins (windows, central locking, sensors)",
+          "Prop shaft universal joints"
+        ],
+        "idealMileage": "80,000\n\n100,000 miles",
+        "idealTrim": "EX",
+        "maxOwners": 4,
+        "modelReasoning": "If you need a proper workhorse 4x4 on a tight budget, the 1st Gen Ssangyong Rexton is worth a look. It's built on a ladder chassis, so it's tough for towing and off-roading, and it offers a lot of space for the money. It uses older Mercedes-Benz engine and gearbox technology, which can be robust if looked after, but it's definitely an old-school driving experience. Don't expect modern refinements, but it's a solid, no-nonsense choice for utility.",
+        "priceAnalysis": "Prices for the 1st Gen Rexton are very low now, reflecting its age and niche appeal. You can pick up a decent example for under \u00a34,000, with top-spec, lower mileage models fetching a bit more. The market is quite stable for these older, budget 4x4s, as they've already hit their depreciation floor.",
+        "runningCosts": "Running a 1st Gen Rexton will mostly involve diesel costs, which at current prices (around \u00a31.50/litre) and 30 MPG, works out to about 23p per mile. Road tax (VED) for these older diesels can be quite high, often in the \u00a3300-\u00a3400 range annually depending on CO2 emissions. Insurance will vary, but expect it to be moderate for a large, older vehicle. Maintenance costs can be a concern if you encounter common issues, so factor in a budget for repairs.",
+        "targetPrice": 3500,
+        "trimReasoning": "The EX trim is usually the sweet spot. It comes with more creature comforts like leather seats, climate control, and better infotainment than the basic S or SE models, without a significant jump in price on the used market. For a car of this age, getting the best specification for minimal extra cost makes it a much more pleasant place to be."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth seats",
+            "Manual air conditioning",
+            "Electric windows (front)",
+            "CD player"
+          ],
+          "name": "S",
+          "priceNew": 19000,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Roof rails",
+            "Electric windows (all round)",
+            "Front fog lights",
+            "Rear parking sensors"
+          ],
+          "name": "SE",
+          "priceNew": 21000,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Climate control",
+            "Heated front seats",
+            "Cruise control",
+            "Electric driver's seat",
+            "Side steps"
+          ],
+          "name": "EX",
+          "priceNew": 24000,
+          "priceUsed": 3750
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 94,
+            "value": 3300,
+            "year": "2027"
+          },
+          {
+            "percentage": 89,
+            "value": 3100,
+            "year": "2028"
+          },
+          {
+            "percentage": 83,
+            "value": 2900,
+            "year": "2029"
+          },
+          {
+            "percentage": 77,
+            "value": 2700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Rexton 1st Gen has already depreciated massively, so you're buying it at or near its absolute floor. Future depreciation will be very slow in monetary terms, mainly reflecting condition and mileage rather than age. You won't lose much more money on it, assuming you keep it well-maintained.",
+        "totalValueLostPercent": 10
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 3750,
+          "source": "Independent Dealer",
+          "title": "2009 Ssangyong Rexton 2.7 EX Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 3100,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 Ssangyong Rexton 2.7 SE Manual",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 88000,
+          "price": 4200,
+          "source": "AutoTrader Dealer",
+          "title": "2010 Ssangyong Rexton 2.7 EX 7 Seater",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

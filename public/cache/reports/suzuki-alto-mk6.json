@@ -1,0 +1,158 @@
+{
+  "carName": "Suzuki Alto",
+  "slug": "suzuki-alto-mk6",
+  "generationContext": "Mk6 (2004\u20132009)",
+  "generatedAt": "2026-03-25T18:13:58.205Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Suzuki Alto",
+      "year": 2006,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "63 bhp",
+        "mpg": "52 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "Not officially rated by Euro NCAP for this specific generation, but typical for small cars of its era, basic safety features only."
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai i10 (Mk1)",
+          "Kia Picanto (Mk1)",
+          "Toyota Aygo / Citroen C1 / Peugeot 107"
+        ],
+        "bestValueYear": "2006",
+        "commonIssues": [
+          "Rust on sills and wheel arches",
+          "Exhaust system wear",
+          "Suspension bush wear",
+          "Minor electrical gremlins",
+          "Clutch wear (especially on higher mileage examples)"
+        ],
+        "idealMileage": "70,000\n\u2013100,000 miles",
+        "idealTrim": "GLX",
+        "maxOwners": 4,
+        "modelReasoning": "The Suzuki Alto from this era (2004-2006) is a fantastic little car if you're on a tight budget and just need something reliable and incredibly cheap to run. It's super basic, but that's its charm \u2013 less to go wrong! It's perfect for city driving, easy to park, and surprisingly spacious inside for its size. Don't expect luxury or blistering performance, but it'll get you from A to B without fuss.",
+        "priceAnalysis": "For a 2006 Suzuki Alto, you should be aiming to pay around \u00a31,500 for a decent example. Prices can vary from under \u00a31,000 for high-mileage or slightly scruffy cars, up to \u00a32,000 for a really clean, low-owner example. The market for these cars is very stable now as they've hit their depreciation floor, so you're buying at the bottom.",
+        "runningCosts": "Running costs are where the Alto truly shines. Fuel economy is excellent, typically around 52 mpg, which works out to about 13.6 pence per mile at current petrol prices (\u00a31.50/litre). Road tax (VED) for a 1.1L petrol from this era is usually in the \u00a3150-\u00a3190 per year range. Insurance is also very cheap, as it sits in one of the lowest insurance groups. Maintenance is simple and parts are inexpensive.",
+        "targetPrice": 1500,
+        "trimReasoning": "The GLX trim is the one to go for if you can find it. It adds a few creature comforts like electric front windows, central locking, and sometimes a CD player, which make daily driving a bit more pleasant without significantly increasing the price. The base GL is fine if you're really pinching pennies, but the GLX offers a touch more convenience for very little extra cost on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Power steering",
+            "Driver's airbag",
+            "Radio/cassette player",
+            "Steel wheels"
+          ],
+          "name": "GL",
+          "priceNew": 5995,
+          "priceUsed": 1200
+        },
+        {
+          "features": [
+            "Electric front windows",
+            "Central locking",
+            "CD player",
+            "Passenger airbag",
+            "Body-coloured bumpers"
+          ],
+          "name": "GLX",
+          "priceNew": 6495,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Front fog lights",
+            "Alloy wheels (rare on this model)"
+          ],
+          "name": "SZ",
+          "priceNew": 6995,
+          "priceUsed": 1800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 20,
+            "value": 1200,
+            "year": "2027"
+          },
+          {
+            "percentage": 33.3,
+            "value": 1000,
+            "year": "2028"
+          },
+          {
+            "percentage": 46.7,
+            "value": 800,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 600,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at its absolute depreciation floor. It's already lost almost all of its value, so any further loss will be minimal in monetary terms. This means you're unlikely to lose much money if you sell it in a few years, making it a very financially sensible purchase.",
+        "totalValueLostPercent": 60
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 1350,
+          "source": "AutoTrader",
+          "title": "2006 Suzuki Alto 1.1 GLX 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 95000,
+          "price": 1100,
+          "source": "Motors.co.uk",
+          "title": "2005 Suzuki Alto 1.1 GL 3dr",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 72000,
+          "price": 1695,
+          "source": "Independent Dealer",
+          "title": "2006 Suzuki Alto 1.1 GLX 5dr (Low Mileage)",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

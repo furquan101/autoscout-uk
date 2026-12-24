@@ -1,0 +1,160 @@
+{
+  "carName": "MG ZS",
+  "slug": "mg-zs",
+  "generatedAt": "2026-03-24T21:50:15.253Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG ZS",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "106 hp",
+        "mpg": "31-36 mpg",
+        "reliabilityScore": "Good",
+        "safetyRating": "5 Stars (Euro NCAP 2017)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "Renault Captur",
+          "Peugeot 2008"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Some owners report minor electrical glitches, particularly with the infotainment system. Check for any warning lights on the dash and ensure all screen functions work smoothly.",
+          "Listen for any unusual noises from the suspension, as some early models had reports of creaking or knocking sounds, though this is less common on newer models."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Excite",
+        "maxOwners": 2,
+        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 MG only arrived in the UK in 2017 (re-launch), so we have fewer MOT tests and less resale history than established brands. The MG ZS is a popular compact SUV that offers great value for money, especially as a used car. It's known for its spacious interior, comfortable ride, and generous standard equipment. The 1.5L petrol engine is simple and generally reliable, making it a solid choice for those looking for an affordable family car.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 MG ZS 1.5 Excite with 30,000-50,000 miles typically sells for around \u00a311,000. Prices can vary by \u00b115% depending on condition, exact mileage, and optional extras. This makes it a very competitive option in the compact SUV segment, offering a lot of car for your money compared to rivals.",
+        "runningCosts": "Expect running costs for the 1.5L petrol model to be reasonable. Fuel costs will be around 20p per mile, equating to roughly \u00a32,000 per year for 10,000 miles. Road tax is around \u00a3190 per year (for cars registered after April 2017). Insurance is generally affordable due to its lower insurance group ratings. Servicing costs are also competitive.",
+        "targetPrice": 11000,
+        "trimReasoning": "The Excite trim hits the sweet spot for value. It comes with a good level of standard features like an 8-inch touchscreen, Apple CarPlay/Android Auto, rear parking sensors, and air conditioning, without the higher price tag of the top-spec Exclusive. It offers all the essentials you'd want in a family SUV without unnecessary frills."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Bluetooth connectivity",
+            "Electric windows",
+            "Cruise control",
+            "LED daytime running lights"
+          ],
+          "name": "SE",
+          "priceNew": 16500,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "8-inch touchscreen",
+            "Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Air conditioning",
+            "DAB radio",
+            "17-inch alloy wheels"
+          ],
+          "name": "Excite",
+          "priceNew": 17800,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "9-inch touchscreen with sat-nav",
+            "360-degree parking camera",
+            "Heated front seats",
+            "Leather-style upholstery",
+            "Keyless entry and start",
+            "Blind Spot Monitoring",
+            "Panoramic sunroof (on some models)"
+          ],
+          "name": "Exclusive",
+          "priceNew": 19500,
+          "priceUsed": 12500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1050,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 11000,
+            "year": "2026"
+          },
+          {
+            "percentage": 13,
+            "value": 9570,
+            "year": "2027"
+          },
+          {
+            "percentage": 23.4,
+            "value": 8421,
+            "year": "2028"
+          },
+          {
+            "percentage": 31.1,
+            "value": 7579,
+            "year": "2029"
+          },
+          {
+            "percentage": 38,
+            "value": 6821,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG ZS, like many budget-friendly SUVs, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model like the 2021 version means someone else has absorbed the initial big drop. From this point, depreciation slows down, offering a more stable ownership period. It's a good car to buy and hold for a few years without losing a huge percentage of its value.",
+        "totalValueLostPercent": 38
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 10995,
+          "source": "AutoTrader",
+          "title": "2021 MG ZS 1.5 VTi-TECH Excite 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 12450,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 MG ZS 1.5 VTi-TECH Exclusive 5dr",
+          "url": "https://www.motors.co.uk/car-details/202101011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 45000,
+          "price": 9499,
+          "source": "Independent Dealer",
+          "title": "2021 MG ZS 1.5 VTi-TECH SE 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "carName": "Renault Grand Scenic",
+  "slug": "renault-grand-scenic-gen2",
+  "generationContext": "2nd Generation (2004\u20132009)",
+  "generatedAt": "2026-03-25T17:46:32.455Z",
+  "expiresAt": "2026-08-23T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Grand Scenic",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "130 hp",
+        "mpg": "42 mpg (combined)",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (adult occupant)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford C-Max",
+          "Vauxhall Zafira",
+          "Citroen C4 Picasso"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Electrical gremlins (dashboard displays, central locking, electric windows)",
+          "Electronic parking brake failure",
+          "Turbocharger issues on dCi engines (if not serviced regularly)",
+          "Suspension bush wear",
+          "Air conditioning leaks"
+        ],
+        "idealMileage": "90,000\u2013110,000 miles",
+        "idealTrim": "Dynamique",
+        "maxOwners": 4,
+        "modelReasoning": "The Renault Grand Scenic from the 2nd generation (2004-2009) is a fantastic choice if you need a lot of space on a tight budget. It's a practical and comfortable 7-seater MPV, perfect for families who need flexibility without breaking the bank. The 2007 model year is a sweet spot as it benefits from any early production fixes and is now at the very bottom of its depreciation curve, meaning you get maximum value for your money. It's not the most exciting car, but it's honest, spacious, and surprisingly comfortable for longer journeys.",
+        "priceAnalysis": "For a 2007 Renault Grand Scenic in good condition, you should aim to pay around \u00a32,200. Prices for these older MPVs have largely stabilised at a low level, so you're buying into a segment where the initial depreciation hit has long passed. Be wary of anything significantly cheaper unless it's a project car, and don't overpay for pristine examples as they won't hold much more value.",
+        "runningCosts": "Running a 2007 1.9 dCi Diesel Grand Scenic will involve a few costs. Fuel will be your biggest expense; at around 42 mpg and current diesel prices (approx. 160p/litre), you're looking at about 17.3p per mile, or roughly \u00a31,730 for 10,000 miles a year. Road tax (VED) for a 2007 1.9 dCi will likely be around \u00a3255 per year (depending on exact CO2 emissions band). Insurance will vary greatly based on your personal circumstances but budget \u00a3500-\u00a3800 annually. Factor in potential maintenance costs for an older car, especially for common issues like the electronic parking brake.",
+        "targetPrice": 2200,
+        "trimReasoning": "The Dynamique trim offers the best balance of features and value. It typically includes useful upgrades like alloy wheels, automatic headlights and wipers, climate control, and a better stereo system, without adding the complexity or higher price tag of the top-spec Privilege models. It feels a bit more modern and comfortable than the basic Expression trim, making it a nicer place to be for family trips."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Steel wheels"
+          ],
+          "name": "Expression",
+          "priceNew": 16000,
+          "priceUsed": 1750
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "Alloy wheels",
+            "Automatic headlights and wipers",
+            "Electric rear windows",
+            "Cruise control"
+          ],
+          "name": "Dynamique",
+          "priceNew": 18000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Panoramic sunroof",
+            "Satellite navigation (if optioned)",
+            "Rear parking sensors"
+          ],
+          "name": "Privilege",
+          "priceNew": 20000,
+          "priceUsed": 2600
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 375,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 2200,
+            "year": "2026"
+          },
+          {
+            "percentage": 81.8,
+            "value": 1800,
+            "year": "2027"
+          },
+          {
+            "percentage": 63.6,
+            "value": 1400,
+            "year": "2028"
+          },
+          {
+            "percentage": 45.5,
+            "value": 1000,
+            "year": "2029"
+          },
+          {
+            "percentage": 31.8,
+            "value": 700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "This car is already at the bottom of its depreciation curve, meaning it has lost almost all of its original value. While it will continue to lose value, the absolute monetary loss each year will be relatively small. This makes it a 'sweet spot' for buyers looking to minimise capital depreciation, as you're unlikely to lose much more than a few hundred pounds a year.",
+        "totalValueLostPercent": 68.2
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98500,
+          "price": 2150,
+          "source": "AutoTrader",
+          "title": "2007 Renault Grand Scenic 1.9 dCi Dynamique 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 105000,
+          "price": 1895,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Renault Grand Scenic 1.9 dCi Expression 7 Seater",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 89000,
+          "price": 2500,
+          "source": "Independent Dealer",
+          "title": "2008 Renault Grand Scenic 1.9 dCi Privilege 7 Seater",
+          "url": "https://www.independentdealer.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

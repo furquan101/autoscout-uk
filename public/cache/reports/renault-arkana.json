@@ -1,0 +1,161 @@
+{
+  "carName": "Renault Arkana",
+  "slug": "renault-arkana",
+  "generatedAt": "2026-03-24T17:19:48.689Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Arkana",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "145 hp",
+        "mpg": "58.9 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2021)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Nissan Juke",
+          "Peugeot 2008",
+          "Skoda Karoq"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment system can sometimes be a bit glitchy or slow to respond",
+          "Some owners report minor electrical gremlins, though not widespread",
+          "Check for any unusual noises from the hybrid system, especially at low speeds",
+          "Ensure all driver-assistance features (like adaptive cruise control) are working correctly"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "S Edition",
+        "maxOwners": 2,
+        "modelReasoning": "The Renault Arkana is a really stylish choice if you're after something a bit different from the usual SUVs. It blends the practicality of an SUV with the sleek looks of a coupe, making it stand out. The E-Tech hybrid powertrain is a big plus, offering good fuel economy, especially around town, and lower emissions. It's comfortable for everyday driving, has a decent boot, and comes with a good amount of tech as standard. While Renault's reliability is generally average, the Arkana has proven to be a solid contender in its class.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old Renault Arkana S Edition E-Tech with around 30-50k miles typically fetches around \u00a315,469. Prices have softened slightly across the used car market since the 2022-2023 peaks, making this a good time to buy. Expect to pay a bit less for an Iconic trim and a bit more for the sportier R.S. Line.",
+        "runningCosts": "Running costs for the Arkana E-Tech Hybrid are pretty good. You can expect around 58.9 mpg combined, which at current petrol prices (around \u00a31.45/litre or \u00a36.59/gallon) works out to roughly 11.2 pence per mile for fuel. Road tax (VED) for hybrids registered after April 2017 is currently \u00a3180 per year. Insurance costs will vary, but for a typical driver, you're looking at around \u00a3500-\u00a3800 annually, depending on your postcode and no-claims bonus. Servicing costs are generally reasonable for a Renault.",
+        "targetPrice": 15469,
+        "trimReasoning": "The S Edition trim is definitely the sweet spot for value. It builds on the entry-level Iconic with a much nicer 9.3-inch portrait infotainment screen, which really modernises the interior. You also get handy features like front and rear parking sensors, a reversing camera, and adaptive cruise control, making daily driving much easier and safer. It looks great with its larger alloy wheels and offers a fantastic balance of features, comfort, and price without jumping to the premium of the R.S. Line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "7-inch Easy Link infotainment system",
+            "Apple CarPlay/Android Auto",
+            "LED headlights",
+            "Rear parking sensors",
+            "Automatic climate control"
+          ],
+          "name": "Iconic",
+          "priceNew": 25000,
+          "priceUsed": 13800
+        },
+        {
+          "features": [
+            "9.3-inch Easy Link portrait infotainment system",
+            "Front and rear parking sensors",
+            "Reversing camera",
+            "Adaptive cruise control",
+            "Heated front seats",
+            "18-inch alloy wheels"
+          ],
+          "name": "S Edition",
+          "priceNew": 27500,
+          "priceUsed": 15469
+        },
+        {
+          "features": [
+            "R.S. Line specific exterior styling",
+            "Leather and Alcantara upholstery",
+            "Heated steering wheel",
+            "Wireless phone charger",
+            "Sportier interior trim",
+            "Optional Bose sound system"
+          ],
+          "name": "R.S. Line",
+          "priceNew": 30000,
+          "priceUsed": 17800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1472,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 15469,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 13150,
+            "year": "2027"
+          },
+          {
+            "percentage": 75.1,
+            "value": 11570,
+            "year": "2028"
+          },
+          {
+            "percentage": 67.3,
+            "value": 10410,
+            "year": "2029"
+          },
+          {
+            "percentage": 61.9,
+            "value": 9580,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2022 model in 2026 means you're picking it up after the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first couple of years, so by buying a 3-4 year old model, you're letting someone else take that initial hit. From here, the depreciation slows down, meaning you'll lose less money year-on-year compared to buying new.",
+        "totalValueLostPercent": 38.1
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38500,
+          "price": 15295,
+          "source": "AutoTrader",
+          "title": "2022 Renault Arkana 1.6 E-Tech Hybrid S Edition 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 14999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Renault Arkana 1.6 E-Tech Hybrid S Edition 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 32000,
+          "price": 15850,
+          "source": "Independent Dealer",
+          "title": "2022 Renault Arkana 1.6 E-Tech Hybrid S Edition 5dr Auto",
+          "url": "https://www.cargurus.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

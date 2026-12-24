@@ -1,0 +1,160 @@
+{
+  "carName": "Volkswagen T-Cross",
+  "slug": "volkswagen-t-cross",
+  "generatedAt": "2026-03-24T17:40:54.298Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen T-Cross",
+      "year": 2022,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "95-110 hp",
+        "mpg": "45-50 MPG",
+        "reliabilityScore": "Good",
+        "safetyRating": "5-star Euro NCAP (2019)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Puma",
+          "Skoda Kamiq",
+          "SEAT Arona"
+        ],
+        "bestValueYear": "2022",
+        "commonIssues": [
+          "Infotainment system glitches (minor software bugs)",
+          "Occasional reports of minor electrical issues",
+          "Some owners report a slightly firm ride on larger wheels"
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "SEL",
+        "maxOwners": 2,
+        "modelReasoning": "The Volkswagen T-Cross is a fantastic choice if you're looking for a compact SUV that's practical, stylish, and easy to drive. It offers a surprisingly spacious interior for its size, a comfortable ride, and that solid, dependable VW build quality. The 1.0 TSI petrol engine is economical and punchy enough for most UK driving, making it a great all-rounder for city life and longer trips.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Volkswagen T-Cross 1.0 TSI SEL with around 30,000-50,000 miles should be priced around \u00a315,500-\u00a316,500. The market has softened a bit from its peak, so there are good deals to be had, but the T-Cross holds its value reasonably well for a petrol SUV.",
+        "runningCosts": "Running costs for the 1.0 TSI T-Cross are pretty good. You're looking at around 13-14 pence per mile for fuel, based on current petrol prices and realistic MPG. Road tax is \u00a3190 a year. Insurance will vary, but expect to pay roughly \u00a3400-\u00a3800 annually depending on your age, location, and no-claims bonus.",
+        "targetPrice": 16000,
+        "trimReasoning": "The SEL trim is definitely the sweet spot for the T-Cross. It adds some really nice-to-have features over the SE, like a digital cockpit (VW's Active Info Display), larger alloy wheels, automatic climate control, and often more advanced driver assistance systems. It makes the car feel a lot more premium without a huge jump in price, giving you excellent value for money on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Front Assist with City Emergency Braking",
+            "Lane Assist",
+            "16-inch steel wheels"
+          ],
+          "name": "S",
+          "priceNew": 20000,
+          "priceUsed": 13500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Adaptive Cruise Control",
+            "Rear parking sensors",
+            "Leather-trimmed multifunction steering wheel",
+            "Automatic headlights and wipers"
+          ],
+          "name": "SE",
+          "priceNew": 22000,
+          "priceUsed": 14819
+        },
+        {
+          "features": [
+            "Digital Cockpit Pro (10.25-inch display)",
+            "Discover Media navigation system",
+            "Automatic climate control",
+            "LED headlights",
+            "Sport comfort seats",
+            "Keyless entry and start"
+          ],
+          "name": "SEL",
+          "priceNew": 24500,
+          "priceUsed": 16000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1680,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 16000,
+            "year": "2026"
+          },
+          {
+            "percentage": 85,
+            "value": 13600,
+            "year": "2027"
+          },
+          {
+            "percentage": 75,
+            "value": 12000,
+            "year": "2028"
+          },
+          {
+            "percentage": 65,
+            "value": 10400,
+            "year": "2029"
+          },
+          {
+            "percentage": 58,
+            "value": 9280,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a T-Cross at 3-4 years old, like a 2022 model in 2026, is generally the sweet spot for depreciation. The steepest drop in value has already occurred in its first few years, so you're getting a much better deal than buying new. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years.",
+        "totalValueLostPercent": 42
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 28500,
+          "price": 16495,
+          "source": "AutoTrader",
+          "title": "2022 Volkswagen T-Cross 1.0 TSI SEL DSG",
+          "url": "https://www.autotrader.co.uk/car-details/2022/vw/t-cross/sel/example"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38000,
+          "price": 14899,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Volkswagen T-Cross 1.0 TSI SE Manual",
+          "url": "https://www.motors.co.uk/car-details/2022/vw/t-cross/se/example"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 45000,
+          "price": 15250,
+          "source": "Independent Dealer",
+          "title": "2021 Volkswagen T-Cross 1.0 TSI SEL",
+          "url": "https://www.cargurus.co.uk/car-details/2021/vw/t-cross/sel/example"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

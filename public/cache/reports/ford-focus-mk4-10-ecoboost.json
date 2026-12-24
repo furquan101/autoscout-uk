@@ -1,0 +1,133 @@
+{
+  "carName": "Ford Focus (Mk4) 1.0 EcoBoost",
+  "slug": "ford-focus-mk4-10-ecoboost",
+  "generatedAt": "2026-03-30T10:41:45.495Z",
+  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Ford Focus (Mk4) 1.0 EcoBoost",
+      "year": "2018-2023",
+      "keyStats": {
+        "fuelType": "Petrol",
+        "targetPrice": "\u00a310,000 - \u00a314,000",
+        "priceAnalysis": "Prices for the Mk4 Focus 1.0 EcoBoost are generally competitive, but be wary of models at the lower end of the price spectrum as they may have higher mileage or be older, increasing the risk of encountering known engine issues sooner. Higher-spec trims hold their value better.",
+        "runningCosts": "Fuel economy is generally good for a petrol engine of this size, often achieving 45-55 MPG in mixed driving. Road tax is low due to CO2 emissions. However, potential repair costs for engine issues can be significant and quickly outweigh fuel savings.",
+        "insurance": "Insurance groups are relatively low for the 1.0 EcoBoost, typically ranging from group 10 to 15, making it affordable for many drivers, especially younger ones. This is a positive aspect, but doesn't mitigate the mechanical risks.",
+        "reliability": "POOR. The 1.0 EcoBoost engine, particularly earlier versions in the Mk4, has a well-documented history of serious reliability issues, including timing belt degradation leading to engine failure, coolant intrusion, and cylinder head problems. This is the primary reason to avoid this specific variant."
+      },
+      "recommendation": {
+        "bestValueYear": "AVOID THIS VARIANT",
+        "idealTrim": "AVOID THIS VARIANT",
+        "targetPrice": "AVOID THIS VARIANT",
+        "idealMileage": "AVOID THIS VARIANT",
+        "maxOwners": "AVOID THIS VARIANT",
+        "modelReasoning": "The Ford Focus Mk4 1.0 EcoBoost, while seemingly economical and popular, is known for significant and costly engine reliability issues. The 'wet belt' timing belt design, which runs in oil, is prone to degradation, leading to blockages in the oil pickup pipe and potential catastrophic engine failure. Coolant intrusion into cylinders and cylinder head gasket failures are also reported. These issues can result in repair bills that often exceed the car's value, making it a high-risk purchase. It is strongly recommended to avoid this specific engine variant in the Mk4 Focus due to these known faults.",
+        "trimReasoning": "Given the fundamental engine reliability concerns, trim levels become irrelevant. The core issue lies with the powertrain itself, not the interior features or styling.",
+        "runningCosts": "While daily running costs like fuel and tax are low, the potential for massive, unexpected repair bills due to engine failure makes the overall running costs extremely high and unpredictable. This negates any perceived savings.",
+        "alternatives": [
+          "Mazda 3 (2.0 Skyactiv-G)",
+          "Toyota Corolla (1.8 Hybrid)",
+          "Hyundai i30 (1.0 T-GDi or 1.4 T-GDi)"
+        ],
+        "commonIssues": [
+          "Timing belt degradation and failure (wet belt design)",
+          "Coolant intrusion into cylinders",
+          "Cylinder head gasket failure"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "Zetec",
+          "price": "\u00a310,000 - \u00a312,500",
+          "features": [
+            "8-inch touchscreen with SYNC 3",
+            "Apple CarPlay/Android Auto",
+            "Air conditioning",
+            "16-inch alloy wheels",
+            "Automatic headlights"
+          ]
+        },
+        {
+          "name": "Titanium",
+          "price": "\u00a311,500 - \u00a314,000",
+          "features": [
+            "Dual-zone climate control",
+            "Keyless entry and start",
+            "Satellite navigation",
+            "Front and rear parking sensors",
+            "LED daytime running lights"
+          ]
+        },
+        {
+          "name": "ST-Line",
+          "price": "\u00a312,000 - \u00a314,500",
+          "features": [
+            "Sport suspension",
+            "Unique ST-Line body styling",
+            "Flat-bottomed steering wheel",
+            "Sports seats",
+            "17-inch alloy wheels"
+          ]
+        }
+      ],
+      "depreciationAnalysis": {
+        "curve": [
+          {
+            "year": 0,
+            "value": 100
+          },
+          {
+            "year": 1,
+            "value": 80
+          },
+          {
+            "year": 2,
+            "value": 65
+          },
+          {
+            "year": 3,
+            "value": 55
+          },
+          {
+            "year": 4,
+            "value": 48
+          }
+        ],
+        "percentLost": "52% over 4 years (average)",
+        "annualLoss": "Approximately 13% per year"
+      },
+      "listings": [
+        {
+          "title": "Ford Focus 1.0 EcoBoost Titanium 5dr",
+          "price": "\u00a311,495",
+          "mileage": "62,000",
+          "year": "2019",
+          "location": "Birmingham",
+          "source": "AutoTrader",
+          "url": "https://www.autotrader.co.uk/car-details/202401011234567"
+        },
+        {
+          "title": "Ford Focus 1.0 EcoBoost Zetec 5dr (Nav)",
+          "price": "\u00a310,999",
+          "mileage": "71,000",
+          "year": "2018",
+          "location": "Manchester",
+          "source": "Motors.co.uk",
+          "url": "https://www.motors.co.uk/car-details/202401011234568"
+        },
+        {
+          "title": "Ford Focus 1.0 EcoBoost ST-Line 5dr",
+          "price": "\u00a312,990",
+          "mileage": "55,000",
+          "year": "2020",
+          "location": "London",
+          "source": "CarGurus",
+          "url": "https://www.cargurus.co.uk/car-details/202401011234569"
+        }
+      ]
+    }
+  }
+}

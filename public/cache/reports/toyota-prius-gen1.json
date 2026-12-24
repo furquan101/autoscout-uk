@@ -1,0 +1,160 @@
+{
+  "carName": "Toyota Prius+",
+  "slug": "toyota-prius-gen1",
+  "generationContext": "Gen 1 (2012\u20132020)",
+  "generatedAt": "2026-03-25T18:20:45.092Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Prius+",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "134 hp",
+        "mpg": "55-60 mpg",
+        "reliabilityScore": "Excellent (4.5/5)",
+        "safetyRating": "5 stars (Euro NCAP 2012)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Niro Hybrid",
+          "Hyundai Ioniq Hybrid",
+          "Toyota Corolla Touring Sports Hybrid"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Check the 12V auxiliary battery for signs of weakness, as it can fail unexpectedly.",
+          "Listen for any unusual noises from the brake actuator, which can be an expensive repair if it fails.",
+          "While rare, check service history for hybrid system maintenance and ensure no warning lights are present, though Toyota's hybrid batteries are very robust."
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "Excel",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Prius+ is a fantastic choice if you need a reliable, spacious, and incredibly economical family car. It offers MPV-like practicality with seven seats (though the rear two are quite small for adults) and the legendary reliability of Toyota's hybrid system. It's not the most exciting car to drive, but it's smooth, quiet, and incredibly cheap to run, making it a stress-free daily driver perfect for families or those needing extra space.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2019 Toyota Prius+ Excel with around 60,000-80,000 miles should be around \u00a312,500. The used car market has softened slightly, but Toyota hybrids consistently hold their value well due to their reputation for reliability and low running costs. The verified anchor for a 2020 Excel is \u00a313,247, so a 2019 model would be a little less, offering excellent value.",
+        "runningCosts": "Expect around 12p per mile for fuel, based on 55 mpg and current petrol prices. Road tax for a 2019 hybrid is \u00a3170 per year. Insurance will likely be in the \u00a3400-\u00a3700 range annually, depending on your personal details and no-claims bonus. Overall, it's a very cheap car to run, especially for its size and practicality.",
+        "targetPrice": 12500,
+        "trimReasoning": "The Excel trim is definitely the one to go for. It comes packed with desirable features like satellite navigation, a panoramic roof, rear parking camera, heated front seats, and front/rear parking sensors. These additions significantly enhance comfort and convenience for not a huge premium over the lower trims, making it the best value for money and a much nicer place to be for family journeys."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Automatic air conditioning",
+            "Bluetooth connectivity",
+            "Rear parking camera",
+            "Keyless entry and start"
+          ],
+          "name": "Icon",
+          "priceNew": 26000,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "All Icon features plus:",
+            "Toyota Touch 2 with Go satellite navigation",
+            "Front fog lights",
+            "Auto-dimming rear-view mirror",
+            "Cruise control"
+          ],
+          "name": "Business Edition",
+          "priceNew": 28000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "All Business Edition features plus:",
+            "17-inch alloy wheels",
+            "Panoramic roof",
+            "Heated front seats",
+            "Partial leather upholstery",
+            "Front and rear parking sensors"
+          ],
+          "name": "Excel",
+          "priceNew": 30000,
+          "priceUsed": 13200
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1150,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 11000,
+            "year": "2027"
+          },
+          {
+            "percentage": 78.4,
+            "value": 9800,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.4,
+            "value": 8800,
+            "year": "2029"
+          },
+          {
+            "percentage": 63.2,
+            "value": 7900,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2019 Prius+ in 2026 means you're well past the steepest part of its depreciation curve. Toyota hybrids are known for their strong residual values, and this model is now in a sweet spot where it's affordable to buy but still has many years of reliable service left. This means your future depreciation will be much slower than buying a newer car, making it a smart long-term investment.",
+        "totalValueLostPercent": 36.8
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 65000,
+          "price": 12750,
+          "source": "AutoTrader",
+          "title": "2019 Toyota Prius+ 1.8 VVT-i Excel CVT 5dr",
+          "url": "https://www.autotrader.co.uk/car-details/2019XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 12995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Toyota Prius+ 1.8 VVT-i Business Edition CVT 5dr",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 11200,
+          "source": "Independent Dealer",
+          "title": "2019 Toyota Prius+ 1.8 VVT-i Icon CVT 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2019XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "carName": "MG 6",
+  "slug": "mg-6",
+  "generatedAt": "2026-03-24T18:12:15.758Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "MG 6",
+      "year": 2015,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "150 hp",
+        "mpg": "53 mpg",
+        "reliabilityScore": "3/5 (Average)",
+        "safetyRating": "4-star Euro NCAP (2011)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Kia Ceed (2014-2016)",
+          "Hyundai i30 (2014-2016)",
+          "Vauxhall Astra (2014-2016)"
+        ],
+        "bestValueYear": "2015",
+        "commonIssues": [
+          "Electrical glitches (windows, central locking)",
+          "Interior trim quality issues",
+          "Some reports of rust on older models",
+          "Turbo issues on diesel engines if not properly maintained"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "TSE",
+        "maxOwners": 3,
+        "modelReasoning": "The MG 6 was MG's attempt to re-enter the mainstream UK market, and while it didn't set sales charts alight, it's a surprisingly spacious and practical family car. It offers incredible value for money on the used market now. Don't expect cutting-edge tech or premium finishes, but for someone needing a cheap, large hatchback that gets the job done, it's a solid choice. It was even assembled in the UK at Longbridge, which is a nice nod to its heritage.",
+        "priceAnalysis": "Prices for the MG 6 have fallen dramatically since new, making it one of the cheapest ways to get a large family car. Its poor resale value when new means you can pick one up for a fraction of its original cost. Expect to pay around \u00a33,000-\u00a34,000 for a well-maintained 2015 model, which is fantastic value for the space you get.",
+        "runningCosts": "For a 1.9 DTi-TECH diesel, you can expect around 14p per mile for fuel. Road tax (VED) for a 2015 model will be around \u00a3180 per year. Insurance will typically be in the \u00a3400-\u00a3700 range annually, depending on your personal circumstances. Overall, expect annual running costs (fuel, tax, insurance, basic servicing) to be around \u00a31,500-\u00a32,000, depending on your mileage and insurance premium.",
+        "targetPrice": 3500,
+        "trimReasoning": "The TSE trim was the top-spec for the MG 6, and on a car that's depreciated this much, the price difference between a basic S and a fully-loaded TSE is often minimal. For barely any extra cost, you get more features like leather seats, sat-nav, and a reverse camera, making the TSE the absolute best value for your money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Cloth seats",
+            "Air conditioning",
+            "Basic infotainment"
+          ],
+          "name": "S",
+          "priceNew": 15500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Cruise control",
+            "Rear parking sensors",
+            "Improved sound system"
+          ],
+          "name": "SE",
+          "priceNew": 17500,
+          "priceUsed": 3000
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Satellite navigation",
+            "Reverse camera",
+            "Heated front seats",
+            "Automatic headlights and wipers"
+          ],
+          "name": "TSE",
+          "priceNew": 19500,
+          "priceUsed": 3500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 3500,
+            "year": "2026"
+          },
+          {
+            "percentage": 8.6,
+            "value": 3200,
+            "year": "2027"
+          },
+          {
+            "percentage": 8.6,
+            "value": 2900,
+            "year": "2028"
+          },
+          {
+            "percentage": 10.3,
+            "value": 2600,
+            "year": "2029"
+          },
+          {
+            "percentage": 11.5,
+            "value": 2300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The MG 6 has already taken its biggest depreciation hit. Buying one now means you're getting it at the bottom of its value curve, so you won't lose much more money on depreciation over the next few years. It's effectively 'depreciation-proof' at this price point, making it a very cost-effective long-term buy.",
+        "totalValueLostPercent": 34.3
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 75000,
+          "price": 3495,
+          "source": "Independent Dealer",
+          "title": "2015 MG 6 1.9 DTi-TECH TSE 5dr Diesel Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 88000,
+          "price": 2999,
+          "source": "Motors.co.uk Dealer",
+          "title": "2014 MG 6 1.8T SE 5dr Petrol Hatchback",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 62000,
+          "price": 3850,
+          "source": "AutoTrader Dealer",
+          "title": "2016 MG 6 1.9 DTi-TECH TSE 5dr Diesel Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

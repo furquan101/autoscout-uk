@@ -1,0 +1,166 @@
+{
+  "carName": "Alfa Romeo Giulietta",
+  "slug": "alfa-romeo-giulietta-7509",
+  "generationContext": "750/101 Series (1954\u20131965)",
+  "generatedAt": "2026-04-18T11:08:50.494Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Alfa Romeo Giulietta",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "120 hp",
+        "mpg": "52.3 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2010)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Focus",
+          "Volkswagen Golf",
+          "Audi A3"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "MultiAir unit failures (on MultiAir engines)",
+          "water pump issues",
+          "suspension bush wear",
+          "electrical gremlins",
+          "occasional DPF issues on diesels"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Speciale",
+        "maxOwners": 2,
+        "modelReasoning": "The Alfa Romeo Giulietta is a great choice if you're looking for something with a bit more flair and character than your average hatchback. It's got distinctive Italian styling, a surprisingly engaging drive, and it's practical enough for daily use. While Alfa's reliability used to be a concern, the Giulietta is generally considered a more robust model, especially the later years like 2019.",
+        "priceAnalysis": "The used market for Giulietta models, especially later ones, has stabilised. While the initial depreciation was steep, a well-maintained 2019 model now offers excellent value. You should aim to pay around \u00a312,500 for a good condition Speciale trim with average mileage. Prices can vary by a few hundred pounds depending on specific options and condition, but don't go much higher than \u00a313,500 for this spec.",
+        "runningCosts": "Running costs for the 1.4 TB petrol engine are quite reasonable. You can expect around 52.3 mpg in real-world driving, making it fairly economical for a petrol car. Annual road tax is a low \u00a320. Insurance groups range from 15-33, so check quotes carefully, but a 1.4 TB Speciale should be in the mid-range, making it manageable.",
+        "targetPrice": 12500,
+        "trimReasoning": "The 'Speciale' trim hits a sweet spot. It comes with sportier styling, larger alloy wheels, and a good level of equipment like dual-zone climate control and a decent infotainment system, without pushing the price or running costs too high. It looks and feels premium without the top-tier price tag of the Veloce, which often has higher insurance and potentially firmer suspension."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Uconnect 5-inch touchscreen radio with Bluetooth",
+            "Cruise control",
+            "Rear parking sensors",
+            "Dual-zone climate control"
+          ],
+          "name": "Super",
+          "priceNew": 20000,
+          "priceUsed": 10500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Sports suspension",
+            "Aluminium sports pedals",
+            "Red brake calipers",
+            "Darkened headlights",
+            "Uconnect 6.5-inch touchscreen with navigation"
+          ],
+          "name": "Speciale",
+          "priceNew": 23000,
+          "priceUsed": 12500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Brembo braking system",
+            "Specific Veloce bumpers",
+            "Alcantara and fabric sports seats",
+            "Carbon-look dashboard inserts",
+            "Front and rear parking sensors"
+          ],
+          "name": "Veloce",
+          "priceNew": 27000,
+          "priceUsed": 14500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 900,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12500,
+            "year": "2026"
+          },
+          {
+            "percentage": 7.2,
+            "value": 11600,
+            "year": "2027"
+          },
+          {
+            "percentage": 13.6,
+            "value": 10800,
+            "year": "2028"
+          },
+          {
+            "percentage": 19.2,
+            "value": 10100,
+            "year": "2029"
+          },
+          {
+            "percentage": 24,
+            "value": 9500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Giulietta has already gone through its steepest depreciation curve. Buying a 2019 model means you're getting it at a point where its value loss will be much slower in absolute terms, making it a smart buy for long-term ownership.",
+        "totalValueLostPercent": 24
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 45300,
+          "price": 12250,
+          "source": "AutoTrader",
+          "title": "2019 Alfa Romeo Giulietta 1.4 TB Speciale 5dr",
+          "url": "https://www.autotrader.co.uk/car-search?make=alfa-romeo&model=giulietta&year-from=2019&year-to=2019&trim=speciale",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/alfa_romeo_giulietta_750/101_series.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55100,
+          "price": 10700,
+          "source": "Motors.co.uk",
+          "title": "2019 Alfa Romeo Giulietta 1.4 TB Super 5dr",
+          "url": "https://www.motors.co.uk/car-search?make=alfa-romeo&model=giulietta&year-from=2019&year-to=2019&trim=super",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/alfa_romeo_giulietta_750/101_series.webp"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 38750,
+          "price": 14750,
+          "source": "Independent Dealer",
+          "title": "2019 Alfa Romeo Giulietta 1.75 TBi Veloce 5dr",
+          "url": "https://www.autotrader.co.uk/car-search?make=alfa-romeo&model=giulietta&year-from=2019&year-to=2019&trim=veloce",
+          "image": "https://pub-b18601d6056e423d9bf7d3fb123e3d56.r2.dev/alfa_romeo_giulietta_750/101_series.webp"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

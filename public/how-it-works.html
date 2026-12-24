@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>How AutoScout Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand: #1c3c95;
+      --brand-soft: #e8eeff;
+      --brand-dark: #142a6b;
+      --bg: #f8f9fa;
+      --ink: #111827;
+      --ink-soft: #374151;
+      --ink-mute: #6b7280;
+      --line: #e5e7eb;
+      --green: #16a34a;
+      --amber: #d97706;
+      --red: #dc2626;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%; height: 100%;
+      background: #0b1020;
+      font-family: 'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      color: var(--ink);
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Viewport centering */
+    .stage {
+      position: fixed; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    /* The slide is always 1920×1080; JS scales it to fit */
+    .slide {
+      width: 1920px; height: 1080px;
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+      padding: 40px 56px 36px;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      gap: 24px;
+      transform-origin: center center;
+      box-shadow: 0 30px 80px rgba(0,0,0,.4);
+    }
+
+    /* Ambient accent */
+    .slide::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle at center, rgba(28,60,149,.10) 0%, rgba(28,60,149,0) 70%);
+      pointer-events: none;
+    }
+
+    /* ---------- Header ---------- */
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { display: flex; align-items: center; gap: 4px; }
+    .logo .tag {
+      background: var(--brand); color: #fff; padding: 4px 8px; border-radius: 4px;
+      font-weight: 700; font-style: italic; font-size: 22px; letter-spacing: -0.03em;
+    }
+    .logo .mark {
+      font-weight: 700; font-style: italic; color: var(--brand);
+      font-size: 22px; letter-spacing: -0.03em;
+    }
+    .title-block h1 {
+      font-size: 38px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); line-height: 1.1;
+    }
+    .title-block p { font-size: 15px; color: var(--ink-mute); margin-top: 4px; }
+
+    .badges { display: flex; gap: 8px; }
+    .badge {
+      border: 1px solid var(--line); background: #fff; border-radius: 999px;
+      padding: 7px 13px; font-size: 12px; font-weight: 500; color: var(--ink-soft);
+      display: inline-flex; align-items: center; gap: 7px;
+    }
+    .badge .dot {
+      width: 6px; height: 6px; border-radius: 999px; background: var(--green);
+      box-shadow: 0 0 0 3px rgba(22,163,74,.15);
+    }
+
+    /* ---------- Main grid: 2 columns ---------- */
+    main {
+      display: grid;
+      grid-template-columns: 620px 1fr;
+      gap: 22px;
+      min-height: 0;
+    }
+
+    .card {
+      background: #fff; border: 1px solid var(--line); border-radius: 16px;
+      padding: 20px 22px;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .card-title {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--brand);
+    }
+    .card h2 {
+      font-size: 22px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em;
+    }
+    .card .sub-hd {
+      font-size: 13px; color: var(--ink-mute); line-height: 1.4;
+    }
+
+    /* ---------- LEFT: VSS Formula explained ---------- */
+    .formula-card {
+      background: linear-gradient(140deg, var(--brand) 0%, var(--brand-dark) 100%);
+      color: #fff; border: none;
+    }
+    .formula-card .card-title { color: rgba(255,255,255,.75); }
+    .formula-card h2, .formula-card .sub-hd { color: #fff; }
+    .formula-card .sub-hd { color: #cfd8ff; }
+
+    .eq-box {
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-family: 'Roboto Mono', ui-monospace, Menlo, monospace;
+      font-size: 16px; font-weight: 600; line-height: 1.7;
+    }
+    .eq-box .plus { color: #a5b4fc; }
+    .eq-box .small { font-size: 12px; color: #cfd8ff; font-family: 'Roboto', sans-serif; font-weight: 400; font-style: italic; }
+
+    .engines { display: flex; flex-direction: column; gap: 10px; }
+    .engine {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: grid;
+      grid-template-columns: 44px 1fr auto;
+      gap: 12px;
+      align-items: center;
+    }
+    .engine .ic {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: rgba(255,255,255,.18);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+    }
+    .engine .name {
+      font-size: 15px; font-weight: 700; color: #fff;
+    }
+    .engine .desc {
+      font-size: 12px; color: #cfd8ff; margin-top: 2px; line-height: 1.3;
+    }
+    .engine .pct {
+      font-size: 28px; font-weight: 700; letter-spacing: -0.02em; color: #fff;
+    }
+
+    .eli5 {
+      background: rgba(255,255,255,.06);
+      border: 1px dashed rgba(255,255,255,.28);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px; line-height: 1.5; color: #e0e7ff;
+      margin-top: auto;
+    }
+    .eli5 b { color: #fff; font-weight: 600; }
+    .eli5-lbl {
+      font-size: 10px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.14em; color: #a5b4fc; margin-bottom: 4px;
+    }
+
+    /* ---------- RIGHT: MOT corrections ---------- */
+    .mot-card {
+      display: flex; flex-direction: column; gap: 14px;
+    }
+
+    .mot-intro {
+      background: #fef3c7;
+      border: 1px solid #fcd34d;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px; color: #78350f; line-height: 1.4;
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .mot-intro .ic {
+      font-size: 18px; flex-shrink: 0;
+    }
+    .mot-intro b { font-weight: 700; }
+
+    .corrections {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .correction {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      background: #fafbfc;
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .correction .hd {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .correction .num {
+      width: 24px; height: 24px; flex-shrink: 0;
+      border-radius: 6px;
+      background: var(--brand); color: #fff;
+      font-size: 12px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .correction .name {
+      font-size: 14px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em;
+    }
+    .correction .prob {
+      font-size: 11px; color: var(--red); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+    }
+    .correction .fix {
+      font-size: 12px; color: var(--ink-soft); line-height: 1.4;
+    }
+    .correction .fix b { color: var(--ink); font-weight: 600; }
+    .correction .code {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 11px; color: var(--brand);
+      background: var(--brand-soft);
+      padding: 2px 6px; border-radius: 4px;
+      display: inline-block; margin-top: 4px;
+    }
+
+    .mot-formula {
+      background: var(--brand-soft);
+      border: 1px solid rgba(28,60,149,.15);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex; align-items: center; gap: 14px;
+    }
+    .mot-formula .lbl {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--brand); flex-shrink: 0;
+    }
+    .mot-formula .eq {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 14px; font-weight: 600; color: var(--ink);
+    }
+    .mot-formula .eq .mot { color: var(--brand); }
+    .mot-formula .eq .sent { color: var(--amber); }
+    .mot-formula .eq .pen { color: var(--red); }
+    .mot-formula .note {
+      font-size: 12px; color: var(--ink-mute); margin-left: auto; line-height: 1.3; max-width: 300px;
+    }
+
+    /* ---------- Bottom strip ---------- */
+    .bottom {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 22px;
+    }
+    .panel {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px 20px;
+    }
+    .panel h3 {
+      font-size: 11px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.12em; color: var(--brand);
+      margin-bottom: 10px;
+    }
+    .sched-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+    }
+    .sched-item { border-left: 3px solid var(--brand); padding: 2px 0 2px 10px; }
+    .sched-item .when {
+      font-size: 10px; color: var(--ink-mute); text-transform: uppercase;
+      letter-spacing: 0.08em; font-weight: 600;
+    }
+    .sched-item .what {
+      font-size: 13px; font-weight: 600; color: var(--ink); margin-top: 2px;
+    }
+    .sched-item .why {
+      font-size: 11px; color: var(--ink-mute); margin-top: 2px; line-height: 1.3;
+    }
+
+    .wins ul {
+      list-style: none;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px;
+    }
+    .wins li {
+      font-size: 11px; color: var(--ink-soft); line-height: 1.35;
+      position: relative; padding-left: 12px;
+    }
+    .wins li::before {
+      content: ''; position: absolute; left: 0; top: 5px;
+      width: 5px; height: 5px; border-radius: 999px; background: var(--green);
+    }
+    .wins li b { color: var(--ink); font-weight: 600; }
+
+    /* ---------- Footer ---------- */
+    footer {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11px; color: var(--ink-mute);
+    }
+    footer .kv { display: flex; gap: 20px; }
+    footer .kv span b { color: var(--ink); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide" id="slide">
+      <!-- HEADER -->
+      <header>
+        <div style="display:flex; align-items:center; gap:28px;">
+          <div class="logo">
+            <div class="tag">Auto</div>
+            <div class="mark">Scout</div>
+          </div>
+          <div class="title-block">
+            <h1>How the model really works</h1>
+            <p>One score. Three engines. And why raw MOT data alone would mislead you.</p>
+          </div>
+        </div>
+        <div class="badges">
+          <div class="badge"><span class="dot"></span>33M+ MOT tests</div>
+          <div class="badge"><span class="dot"></span>559 cars priced weekly</div>
+          <div class="badge"><span class="dot"></span>Weekly refresh</div>
+        </div>
+      </header>
+
+      <!-- MAIN -->
+      <main>
+        <!-- LEFT: VSS FORMULA -->
+        <section class="card formula-card">
+          <div class="card-title">The VSS Formula</div>
+          <h2>One number from three questions</h2>
+          <div class="sub-hd">Every car gets a <b style="color:#fff">Vehicle Suitability Score (0–10)</b> — a weighted blend of three independent engines.</div>
+
+          <div class="eq-box">
+            <div>VSS = <span style="color:#93c5fd">0.40</span> × Reliability</div>
+            <div><span class="plus">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+</span> <span style="color:#93c5fd">0.30</span> × Depreciation</div>
+            <div><span class="plus">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+</span> <span style="color:#93c5fd">0.30</span> × Running Costs</div>
+            <div class="small">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;→ scaled to 0–10 for display</div>
+          </div>
+
+          <div class="engines">
+            <div class="engine">
+              <div class="ic">🔧</div>
+              <div>
+                <div class="name">Reliability</div>
+                <div class="desc">"Will it break?" — DVSA MOT + expert reviews + known faults</div>
+              </div>
+              <div class="pct">40%</div>
+            </div>
+            <div class="engine">
+              <div class="ic">💸</div>
+              <div>
+                <div class="name">Depreciation</div>
+                <div class="desc">"Will I lose money?" — MSRP vs live AutoTrader price, brand &amp; EV adjustments</div>
+              </div>
+              <div class="pct">30%</div>
+            </div>
+            <div class="engine">
+              <div class="ic">⛽</div>
+              <div>
+                <div class="name">Running Costs</div>
+                <div class="desc">"What does a year cost?" — fuel + tax + insurance + servicing + yearly value loss</div>
+              </div>
+              <div class="pct">30%</div>
+            </div>
+          </div>
+
+          <div class="eli5">
+            <div class="eli5-lbl">Why these weights?</div>
+            <b>Reliability gets the biggest slice (40%)</b> because a broken car ruins everything else — the best price doesn't matter if it won't start. Depreciation and running costs split the other 60% evenly: they're both "how much this car costs you over time."
+          </div>
+        </section>
+
+        <!-- RIGHT: MOT HUMAN ERROR -->
+        <section class="card mot-card">
+          <div class="card-title">The Hard Part — Reliability</div>
+          <h2>Why raw MOT pass rates would lie to you</h2>
+
+          <div class="mot-intro">
+            <div class="ic">⚠</div>
+            <div>
+              <b>Naïve approach:</b> "Show me the car with the highest MOT pass rate." <b>Problem:</b> raw pass rates are contaminated by age, sample size, tester bias, and cosmetic failures. A brand-new car will always look more reliable than a 10-year-old — even if it's a lemon.
+              <br><b>We correct for 5 sources of human error before scoring.</b>
+            </div>
+          </div>
+
+          <div class="corrections">
+            <div class="correction">
+              <div class="hd">
+                <div class="num">1</div>
+                <div>
+                  <div class="name">Age bias</div>
+                  <div class="prob">Older cars fail more — always</div>
+                </div>
+              </div>
+              <div class="fix">We don't compare a 2024 Honda to a 2010 Honda. Cars are binned by age (<b>3–5y: 85%</b>, <b>6–9y: 75%</b>, <b>10+y: 65%</b>) and scored against their bin's average.</div>
+              <div class="code">deviation from age-bin avg · not global avg</div>
+            </div>
+
+            <div class="correction">
+              <div class="hd">
+                <div class="num">2</div>
+                <div>
+                  <div class="name">Sample-size noise</div>
+                  <div class="prob">New models = perfect ≠ reliable</div>
+                </div>
+              </div>
+              <div class="fix">A 2026 Hyundai Bayon has ~zero MOT tests (cars &lt;3y don't need one). Its "100% pass rate" is noise. <b>Cars with &lt;500 tests are capped at 80/100</b> so they can't fake their way to the top.</div>
+              <div class="code">LOW_SAMPLE_CAP = 80 when n &lt; 500</div>
+            </div>
+
+            <div class="correction">
+              <div class="hd">
+                <div class="num">3</div>
+                <div>
+                  <div class="name">Failure severity</div>
+                  <div class="prob">A worn tyre ≠ a cracked chassis</div>
+                </div>
+              </div>
+              <div class="fix">Not all failures matter equally. We weight them: <b>structural 1.0×</b>, engine 0.9×, electronics 0.6×, <b>consumables 0.2×</b>. A tyre fail barely dents the score; a brake failure hammers it.</div>
+              <div class="code">severity-weighted, not count-weighted</div>
+            </div>
+
+            <div class="correction">
+              <div class="hd">
+                <div class="num">4</div>
+                <div>
+                  <div class="name">Advisories vs real fails</div>
+                  <div class="prob">Cosmetic issues aren't reliability</div>
+                </div>
+              </div>
+              <div class="fix">DVSA data mixes genuine failures with advisory notes (cosmetic rust, faded lenses). We use <b>weightedFailureRate</b> — ambiguous items at 0.5× — so a car that collects advisories isn't punished like one that breaks down.</div>
+              <div class="code">weightedFailureRate from 1,879-model fleet</div>
+            </div>
+
+            <div class="correction">
+              <div class="hd">
+                <div class="num">5</div>
+                <div>
+                  <div class="name">Tester &amp; regional bias</div>
+                  <div class="prob">Strict testers skew rates</div>
+                </div>
+              </div>
+              <div class="fix">Some MOT centres are harsher than others. We aggregate across <b>all UK testers &amp; all years</b>, weighted by sample size, so one strict Manchester garage doesn't tank a whole model.</div>
+              <div class="code">weighted average · all regions · all years</div>
+            </div>
+
+            <div class="correction">
+              <div class="hd">
+                <div class="num">6</div>
+                <div>
+                  <div class="name">MOT ≠ real-world reliability</div>
+                  <div class="prob">Passes the test, still a pain</div>
+                </div>
+              </div>
+              <div class="fix">MOT tests <b>regulatory compliance</b>, not comfort or dashboard gremlins. A car can pass 100% yet have infamous steering faults. We cross-check with <b>Parkers expert ratings</b> — that's the 30% sentiment slice.</div>
+              <div class="code">cross-validation against owner sentiment</div>
+            </div>
+          </div>
+
+          <div class="mot-formula">
+            <div class="lbl">Final Reliability Score</div>
+            <div class="eq">S_r = <span class="mot">0.70 × MOT</span> + <span class="sent">0.30 × Sentiment</span> <span class="pen">− penalties</span></div>
+            <div class="note">Penalties: known faults (−3), DVSA recalls (−5 max), NHTSA complaints (−2 max)</div>
+          </div>
+        </section>
+      </main>
+
+      <!-- BOTTOM: SCHEDULE + WINS -->
+      <div class="bottom">
+        <section class="panel">
+          <h3>Refresh schedule — the model keeps learning</h3>
+          <div class="sched-grid">
+            <div class="sched-item">
+              <div class="when">Sun · 02:00 UTC</div>
+              <div class="what">Top / Worst rankings</div>
+              <div class="why">Full VSS re-run across candidate pool</div>
+            </div>
+            <div class="sched-item">
+              <div class="when">Monthly</div>
+              <div class="what">AutoTrader prices</div>
+              <div class="why">Live used prices for 559 cars</div>
+            </div>
+            <div class="sched-item">
+              <div class="when">25th – 26th</div>
+              <div class="what">Parkers refresh</div>
+              <div class="why">Expert ratings + known faults</div>
+            </div>
+            <div class="sched-item">
+              <div class="when">On-demand</div>
+              <div class="what">DVSA recalls</div>
+              <div class="why">Latest UK + US safety recalls</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel wins">
+          <h3>Recent accuracy wins</h3>
+          <ul>
+            <li><b>5× price coverage</b> — 63 → 559 cars</li>
+            <li><b>EV volatility penalty</b> — reflects real drops</li>
+            <li><b>Realistic depreciation fallback</b></li>
+            <li><b>Fault → depreciation</b> link (2–10%)</li>
+            <li><b>Year-shift filter</b> — safe year, not model ban</li>
+            <li><b>Quality-signal gate</b> — no pile-ups</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="kv">
+          <span>Core file: <b>backend/services/reliabilityEngine.js</b></span>
+          <span>Formula: <b>vssCalculator.js</b></span>
+          <span>Stack: <b>React · Node · Redis · Gemini · Vercel</b></span>
+        </div>
+        <div>autoscout.fyi · how it works</div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Fit the 1920×1080 slide to whatever viewport we're in.
+    function fit() {
+      const s = document.getElementById('slide');
+      const scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+      s.style.transform = `scale(${scale})`;
+    }
+    fit();
+    window.addEventListener('resize', fit);
+  </script>
+</body>
+</html>

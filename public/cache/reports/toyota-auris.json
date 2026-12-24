@@ -1,0 +1,158 @@
+{
+  "carName": "Toyota Auris",
+  "slug": "toyota-auris",
+  "generatedAt": "2026-03-24T17:29:37.359Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Auris",
+      "year": 2018,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "136 hp",
+        "mpg": "60-70 mpg",
+        "reliabilityScore": "Excellent (5/5)",
+        "safetyRating": "5-star Euro NCAP (2013)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Civic Hybrid",
+          "Mazda 3",
+          "Kia Ceed"
+        ],
+        "bestValueYear": "2018",
+        "commonIssues": [
+          "Infotainment system can be a bit slow",
+          "12V battery can drain if car is left unused for long periods",
+          "Minor interior rattles on some models"
+        ],
+        "idealMileage": "50,000\u201370,000 miles",
+        "idealTrim": "Icon",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Auris Hybrid is a fantastic choice if you're looking for a super reliable and incredibly economical family car. Toyota's hybrid system is tried and tested, meaning fewer headaches down the line and excellent fuel efficiency, especially around town. It's practical, comfortable, and generally a very sensible buy that holds its value well.",
+        "priceAnalysis": "For a 2018 Auris Hybrid Icon with around 50,000-70,000 miles, you should be aiming for a price in the \u00a311,500-\u00a312,500 range. This is a sweet spot where the initial depreciation has slowed significantly, but you're still getting a relatively modern car with plenty of life left. Prices for these reliable hybrids remain strong in the used market.",
+        "runningCosts": "Running costs are a major plus for the Auris Hybrid. Fuel will be around 10-11 pence per mile, assuming petrol at \u00a31.45/litre and 65 mpg. Road tax (VED) for a 2018 model is \u00a3180 per year. Insurance will typically range from \u00a3450-\u00a3750 per year, depending on your personal circumstances. Servicing costs are generally reasonable for a Toyota.",
+        "targetPrice": 12000,
+        "trimReasoning": "The 'Icon' trim hits the sweet spot for value. It comes with all the essentials you'd want, like a reversing camera, dual-zone climate control, DAB radio, and alloy wheels, without pushing the price up too much for features you might not need. It's a great balance of comfort, tech, and affordability compared to the entry-level 'Active' or the pricier 'Excel' models."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "15-inch steel wheels",
+            "Manual air conditioning",
+            "Electric front windows",
+            "Basic infotainment with CD player"
+          ],
+          "name": "Active",
+          "priceNew": 20500,
+          "priceUsed": 11000
+        },
+        {
+          "features": [
+            "16-inch alloy wheels",
+            "Toyota Touch 2 infotainment with DAB radio",
+            "Reversing camera",
+            "Dual-zone automatic climate control",
+            "Electric rear windows"
+          ],
+          "name": "Icon",
+          "priceNew": 23000,
+          "priceUsed": 12000
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Satellite navigation",
+            "Part-leather upholstery",
+            "Heated front seats",
+            "Front and rear parking sensors",
+            "Toyota Safety Sense (pre-collision system, lane departure alert)"
+          ],
+          "name": "Excel",
+          "priceNew": 26500,
+          "priceUsed": 13250
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 675,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 12000,
+            "year": "2026"
+          },
+          {
+            "percentage": 6.7,
+            "value": 11200,
+            "year": "2027"
+          },
+          {
+            "percentage": 12.5,
+            "value": 10500,
+            "year": "2028"
+          },
+          {
+            "percentage": 17.5,
+            "value": 9900,
+            "year": "2029"
+          },
+          {
+            "percentage": 22.5,
+            "value": 9300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2018 Auris Hybrid now means you're past the steepest part of its depreciation curve. Toyota hybrids are known for holding their value well, so while it will continue to depreciate, the rate will be much slower than a newer car. You're getting a lot of car for your money, and you won't lose a huge percentage of its value over the next few years.",
+        "totalValueLostPercent": 22.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 62000,
+          "price": 11895,
+          "source": "AutoTrader",
+          "title": "2018 Toyota Auris 1.8 VVT-i Hybrid Icon 5dr CVT",
+          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 12250,
+          "source": "Motors.co.uk Dealer",
+          "title": "Toyota Auris 1.8 Hybrid Icon 5dr Auto (Nav)",
+          "url": "https://www.motors.co.uk/car-details/202602011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 71000,
+          "price": 11499,
+          "source": "Independent Dealer",
+          "title": "2018 Toyota Auris 1.8 Hybrid Icon 5dr Hatchback",
+          "url": "https://www.cargurus.co.uk/car-details/202602011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

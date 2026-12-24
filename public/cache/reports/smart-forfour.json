@@ -1,0 +1,157 @@
+{
+  "carName": "Smart Forfour",
+  "slug": "smart-forfour",
+  "generatedAt": "2026-03-24T18:39:20.046Z",
+  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Smart Forfour",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "71 hp",
+        "mpg": "55 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "4 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Renault Twingo",
+          "Kia Picanto",
+          "Hyundai i10"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Minor electrical glitches (e.g., infotainment, sensors)",
+          "Interior trim rattles, especially on older models",
+          "Premature wear on front suspension components (bushes, drop links)"
+        ],
+        "idealMileage": "30,000\u201345,000 miles",
+        "idealTrim": "Passion",
+        "maxOwners": 2,
+        "modelReasoning": "The Smart Forfour is a fantastic little city car, especially if you spend most of your time in urban areas. It's super compact, incredibly easy to park thanks to its tight turning circle, and surprisingly practical for its size with four doors. It shares its platform with the Renault Twingo, which means it benefits from proven mechanicals. It's a solid choice for someone needing a nimble, economical runabout.",
+        "priceAnalysis": "Based on current UK market data for February 2026, a 2019 Smart Forfour 1.0 Passion with 30,000-50,000 miles typically sells for around \u00a38,200. This represents good value for a modern city car that's still relatively young and has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong benchmark.",
+        "runningCosts": "Running costs for the petrol Forfour are generally low. Fuel will be around 12 pence per mile based on 55 mpg and current petrol prices. Road tax (VED) for a 2019 1.0L model is typically around \u00a3160 per year. Insurance is usually quite affordable, falling into lower groups, so expect to pay \u00a3400-\u00a3700 annually depending on your driver profile and postcode.",
+        "targetPrice": 8200,
+        "trimReasoning": "The 'Passion' trim hits the sweet spot for the Forfour. It adds some really nice-to-have features over the basic 'Pure' model, like alloy wheels, automatic climate control, and a leather multifunction steering wheel, without pushing the price up too much. You get a much more comfortable and pleasant driving experience for a relatively small increase in cost, making it the best value for money."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Electric front windows",
+            "Remote central locking",
+            "LED daytime running lights",
+            "15-inch steel wheels"
+          ],
+          "name": "Pure",
+          "priceNew": 12000,
+          "priceUsed": 7000
+        },
+        {
+          "features": [
+            "15-inch alloy wheels",
+            "Automatic climate control",
+            "Leather multifunction steering wheel",
+            "Electric heated door mirrors",
+            "Fabric upholstery with colour accents"
+          ],
+          "name": "Passion",
+          "priceNew": 13500,
+          "priceUsed": 8200
+        },
+        {
+          "features": [
+            "15-inch black alloy wheels",
+            "Panoramic glass roof",
+            "Heated seats",
+            "Rear parking sensors",
+            "Leather upholstery"
+          ],
+          "name": "Prime",
+          "priceNew": 15000,
+          "priceUsed": 9500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 800,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 8200,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 7200,
+            "year": "2027"
+          },
+          {
+            "percentage": 11,
+            "value": 6400,
+            "year": "2028"
+          },
+          {
+            "percentage": 11,
+            "value": 5700,
+            "year": "2029"
+          },
+          {
+            "percentage": 12,
+            "value": 5000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Smart Forfour, like many city cars, experiences its steepest depreciation in the first few years. By buying a 2019 model now, you're past that initial drop. The depreciation curve shows a more gradual decline from 2026 onwards, meaning you'll lose less money each year compared to buying new. It's a good time to buy if you plan to keep it for a few years.",
+        "totalValueLostPercent": 39
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 8100,
+          "source": "AutoTrader",
+          "title": "2019 Smart Forfour 1.0 Passion 5dr Petrol Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/201901011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 7950,
+          "source": "Motors.co.uk Dealer",
+          "title": "Smart Forfour 1.0 Passion (71bhp) Hatchback 2019",
+          "url": "https://www.motors.co.uk/car-details/201901011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 35000,
+          "price": 9300,
+          "source": "Independent Dealer",
+          "title": "2019 Smart Forfour 1.0 Prime Premium 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/201901011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

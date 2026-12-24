@@ -1,0 +1,160 @@
+{
+  "carName": "Peugeot 407",
+  "slug": "peugeot-407-gen1",
+  "generationContext": "1st Generation (2004\u20132010)",
+  "generatedAt": "2026-03-25T17:38:33.698Z",
+  "expiresAt": "2026-09-04T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Peugeot 407",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "136 hp",
+        "mpg": "47 mpg",
+        "reliabilityScore": "Average",
+        "safetyRating": "5-star Euro NCAP (2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Mondeo (Mk3/Mk4)",
+          "Vauxhall Vectra (C)",
+          "Renault Laguna (Mk2/Mk3)"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "Electrical gremlins (windows, central locking, sensors)",
+          "DPF issues on diesels if not driven regularly on motorways",
+          "Suspension bushes and components wear (especially front lower arms)",
+          "Turbocharger issues on some diesel engines (check for smoke/loss of power)",
+          "Air conditioning failures (compressor or leaks)"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "SE",
+        "maxOwners": 4,
+        "modelReasoning": "The Peugeot 407, especially from the 2004-2010 generation, offers a lot of car for very little money these days. It was known for its comfortable ride, distinctive styling, and being a decent motorway cruiser. While it's an older car, a well-maintained example can still provide reliable transport, and its age means it's already taken its biggest depreciation hit.",
+        "priceAnalysis": "This car is now at the very bottom of its depreciation curve. Prices are extremely low, making it an attractive option for budget-conscious buyers. You'll find a wide range of conditions, so it's crucial to inspect thoroughly. The target price reflects a good, usable example, not a project car.",
+        "runningCosts": "For a 2.0 HDi diesel, you can expect fuel costs around 14.5p per mile (based on 47 mpg and diesel at \u00a31.50/litre). Road tax (VED) for a 2007 model will likely be in the \u00a3220-\u00a3250 per year range, depending on specific CO2 emissions. Insurance will vary but typically falls into groups 15-20, so it's moderately priced. Maintenance costs can be a factor due to age, so factor in a budget for potential repairs.",
+        "targetPrice": 1500,
+        "trimReasoning": "The SE trim hits a sweet spot for the 407. It typically comes with a good level of equipment like automatic climate control, alloy wheels, and often cruise control, without adding the complexity or potential repair costs of the top-spec Executive models. It offers a comfortable and well-appointed interior for a very reasonable price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Manual air conditioning",
+            "Electric front windows",
+            "CD player",
+            "Remote central locking"
+          ],
+          "name": "S",
+          "priceNew": 16500,
+          "priceUsed": 1100
+        },
+        {
+          "features": [
+            "Automatic climate control",
+            "16-inch alloy wheels",
+            "Cruise control",
+            "Electric rear windows",
+            "Automatic headlights and wipers"
+          ],
+          "name": "SE",
+          "priceNew": 18500,
+          "priceUsed": 1500
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "17-inch alloy wheels",
+            "Electric heated front seats",
+            "Parking sensors",
+            "JBL sound system (optional)"
+          ],
+          "name": "Executive",
+          "priceNew": 21000,
+          "priceUsed": 1900
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 200,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 1500,
+            "year": "2026"
+          },
+          {
+            "percentage": 13.3,
+            "value": 1300,
+            "year": "2027"
+          },
+          {
+            "percentage": 15.4,
+            "value": 1100,
+            "year": "2028"
+          },
+          {
+            "percentage": 18.2,
+            "value": 900,
+            "year": "2029"
+          },
+          {
+            "percentage": 22.2,
+            "value": 700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car well past its major depreciation phase. The value loss from this point onwards will be minimal in absolute terms, though the percentage might look high because the starting value is so low. You're essentially buying at the bottom of the market, meaning you won't lose much more money on depreciation.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 1450,
+          "source": "AutoTrader",
+          "title": "2007 Peugeot 407 2.0 HDi SE Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/202601011234567"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 112000,
+          "price": 1200,
+          "source": "Motors.co.uk",
+          "title": "2008 Peugeot 407 2.0 HDi S Manual",
+          "url": "https://www.motors.co.uk/car-details/202601011234568"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 85000,
+          "price": 1800,
+          "source": "Independent Dealer",
+          "title": "2007 Peugeot 407 2.0 HDi Executive Automatic",
+          "url": "https://www.cargurus.co.uk/car-details/202601011234569"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

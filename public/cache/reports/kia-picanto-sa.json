@@ -1,0 +1,157 @@
+{
+  "carName": "Kia Picanto",
+  "slug": "kia-picanto-sa",
+  "generationContext": "1st Generation (SA) (2004\u20132011)",
+  "generatedAt": "2026-03-25T14:19:50.398Z",
+  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Kia Picanto",
+      "year": 2009,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "64 bhp",
+        "mpg": "56 mpg (combined)",
+        "reliabilityScore": "Good",
+        "safetyRating": "3/5 stars (Euro NCAP 2004)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Hyundai i10 (1st Gen)",
+          "Toyota Aygo / Citroen C1 / Peugeot 107",
+          "Suzuki Alto"
+        ],
+        "bestValueYear": "2009",
+        "commonIssues": [
+          "Rust around wheel arches and sills (check carefully)",
+          "Suspension components (bushes, springs) can wear out",
+          "Minor electrical gremlins (windows, central locking)",
+          "Exhaust system corrosion",
+          "Head gasket issues on higher mileage examples (less common but worth noting)"
+        ],
+        "idealMileage": "60,000\u201390,000 miles",
+        "idealTrim": "2",
+        "maxOwners": 3,
+        "modelReasoning": "The 1st generation Kia Picanto (2004-2011) is a fantastic little city car if you're on a tight budget. It's super cheap to buy, incredibly economical to run, and surprisingly practical for its size. Kias from this era are generally very reliable, making it a solid choice for a first car or a second run-around. It's easy to park, nimble in traffic, and won't break the bank for insurance or road tax.",
+        "priceAnalysis": "For a 1st generation Picanto, prices are very low now, making them excellent value. You're looking at around \u00a32,000-\u00a33,000 for a decent 2008-2010 model. Prices vary based on condition and mileage, but don't expect to pay much more than \u00a33,500 for a top-notch example. Be prepared for some negotiation, as there's usually a bit of wiggle room.",
+        "runningCosts": "Running costs are a major strong point for the Picanto. Fuel economy is excellent, typically around 56 mpg, which works out to about 11.8 pence per mile with current petrol prices. Road tax for a 2009 1.1L model is very low, usually around \u00a335 a year. Insurance is also in a very low group, making it cheap to cover. Parts are readily available and generally inexpensive, keeping maintenance costs down.",
+        "targetPrice": 2500,
+        "trimReasoning": "The '2' trim (or 'GS' in some earlier models) is the sweet spot for the 1st Gen Picanto. It adds essential features like air conditioning and electric front windows, which make a big difference for comfort, without pushing the price up too much. The '1' trim is a bit too basic, and while the '3' trim offers a few more luxuries like alloy wheels, the '2' gives you the best bang for your buck."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "CD player",
+            "Power steering",
+            "Driver and passenger airbags"
+          ],
+          "name": "1",
+          "priceNew": 6500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Air conditioning",
+            "Electric front windows",
+            "Remote central locking",
+            "Body-coloured bumpers"
+          ],
+          "name": "2",
+          "priceNew": 7500,
+          "priceUsed": 2500
+        },
+        {
+          "features": [
+            "Alloy wheels",
+            "Front fog lights",
+            "Electric rear windows",
+            "Heated door mirrors"
+          ],
+          "name": "3",
+          "priceNew": 8500,
+          "priceUsed": 3000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 300,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 12,
+            "value": 2200,
+            "year": "2027"
+          },
+          {
+            "percentage": 13.6,
+            "value": 1900,
+            "year": "2028"
+          },
+          {
+            "percentage": 15.8,
+            "value": 1600,
+            "year": "2029"
+          },
+          {
+            "percentage": 18.75,
+            "value": 1300,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the 'sweet spot' isn't about a specific depreciation curve, but rather finding a well-maintained example that has already lost most of its value. The depreciation from its current low price will be minimal in absolute terms, meaning you won't lose much money if you sell it in a few years. Focus on condition and service history over chasing a specific year for depreciation.",
+        "totalValueLostPercent": 48
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 78000,
+          "price": 2450,
+          "source": "AutoTrader",
+          "title": "2009 Kia Picanto 1.1 2 5dr Hatchback",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 89000,
+          "price": 1995,
+          "source": "Motors.co.uk",
+          "title": "2008 Kia Picanto 1.0 GS 5dr Petrol Manual",
+          "url": "https://www.motors.co.uk/car-details/202602019876543"
+        },
+        {
+          "condition": "Excellent",
+          "location": "Bristol",
+          "mileage": 65000,
+          "price": 2899,
+          "source": "Independent Dealer",
+          "title": "2010 Kia Picanto 1.1 2 Low Mileage, FSH",
+          "url": "https://www.independentdealer.co.uk/car-details/202602011122334"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

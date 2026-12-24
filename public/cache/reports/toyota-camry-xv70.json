@@ -1,0 +1,148 @@
+{
+  "carName": "Toyota Camry",
+  "slug": "toyota-camry-xv70",
+  "generationContext": "XV70 (2019\u2013present)",
+  "generatedAt": "2026-03-25T15:49:54.296Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Camry",
+      "year": 2020,
+      "keyStats": {
+        "fuelType": "Hybrid",
+        "horsepower": "215 hp",
+        "mpg": "45-55 mpg",
+        "reliabilityScore": "Excellent",
+        "safetyRating": "5-star Euro NCAP"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Skoda Superb iV",
+          "Mazda 6",
+          "Volkswagen Passat GTE"
+        ],
+        "bestValueYear": "2020",
+        "commonIssues": [
+          "Infotainment system can feel a bit dated compared to rivals",
+          "Some owners report minor rattles from interior trim over rough roads",
+          "Check for routine hybrid system maintenance history (battery health checks)"
+        ],
+        "idealMileage": "40,000\u201360,000 miles",
+        "idealTrim": "Excel",
+        "maxOwners": 2,
+        "modelReasoning": "The Toyota Camry (XV70 generation) is a fantastic choice if you're looking for a super reliable, comfortable, and economical family saloon. It's a hybrid, so you get great fuel economy, especially in town, and Toyota's hybrid system is incredibly well-proven. The 2020 model year is a sweet spot because it's had its initial depreciation hit, but it's still modern enough with good tech and plenty of life left. Plus, Toyotas are known to easily handle 100,000+ miles with proper maintenance.",
+        "priceAnalysis": "Based on current UK market trends (February 2026), a well-maintained 2020 Toyota Camry Excel Hybrid with 40,000-60,000 miles should realistically be around \u00a321,500. Prices can vary by a few hundred pounds depending on condition, exact mileage, and optional extras, but aim for this figure for a fair deal.",
+        "runningCosts": "Running costs for the Camry Hybrid are very reasonable. Fuel will be around \u00a30.12-\u00a30.15 per mile, depending on your driving style and current petrol prices. Road tax (VED) for a 2020 hybrid is currently \u00a3190 per year. Insurance costs will vary, but for a car of this size and power, it's generally moderate, so expect to pay a few hundred pounds annually depending on your personal circumstances.",
+        "targetPrice": 21500,
+        "trimReasoning": "The Excel trim is definitely the one to go for. While the Design trim is well-equipped, the Excel adds some really nice touches that make a big difference to the driving experience and comfort. You get things like larger 18-inch alloy wheels, full leather upholstery, built-in satellite navigation, and a premium JBL sound system. It also often includes extra safety features like a blind-spot monitor, making it feel more premium and safer without a huge jump in price on the used market."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "8-inch Toyota Touch 2 infotainment system",
+            "Reversing camera",
+            "Adaptive cruise control",
+            "Dual-zone climate control"
+          ],
+          "name": "Design",
+          "priceNew": 29995,
+          "priceUsed": 18500
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Full leather upholstery",
+            "Toyota Touch 2 with Go Navigation",
+            "JBL premium sound system",
+            "Blind Spot Monitor",
+            "Rear Cross Traffic Alert"
+          ],
+          "name": "Excel",
+          "priceNew": 33000,
+          "priceUsed": 21500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1500,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 21500,
+            "year": "2026"
+          },
+          {
+            "percentage": 93,
+            "value": 20000,
+            "year": "2027"
+          },
+          {
+            "percentage": 86,
+            "value": 18500,
+            "year": "2028"
+          },
+          {
+            "percentage": 79,
+            "value": 17000,
+            "year": "2029"
+          },
+          {
+            "percentage": 72,
+            "value": 15500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2020 Camry now means you're getting a car that has already absorbed the steepest part of its depreciation curve. Toyota models hold their value well, especially hybrids, so while it will continue to depreciate, the rate will be much slower than a brand-new car. This makes it a smart buy for long-term ownership.",
+        "totalValueLostPercent": 27.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48500,
+          "price": 20995,
+          "source": "AutoTrader",
+          "title": "2020 Toyota Camry 2.5 VVT-h Excel CVT Euro 6 (s/s) 4dr",
+          "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 55000,
+          "price": 18990,
+          "source": "Motors.co.uk Dealer",
+          "title": "2020 Toyota Camry 2.5 VVT-h Design CVT Euro 6 (s/s) 4dr",
+          "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 42000,
+          "price": 21995,
+          "source": "Independent Dealer",
+          "title": "2020 Toyota Camry 2.5 VVT-h Excel CVT Euro 6 (s/s) 4dr (Leather, JBL)",
+          "url": "https://www.cargurus.co.uk/car-details/2020XXXXXXXXXXX"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

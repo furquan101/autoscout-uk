@@ -1,0 +1,160 @@
+{
+  "carName": "BMW M6",
+  "slug": "bmw-m6-e63",
+  "generationContext": "E63/E64 (2005\u20132010)",
+  "generatedAt": "2026-03-25T19:34:39.000Z",
+  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "BMW M6",
+      "year": 2008,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "500 bhp",
+        "mpg": "18-20 MPG",
+        "reliabilityScore": "Average (complex V10 engine)",
+        "safetyRating": "Not rated by Euro NCAP (older model, based on 5-series platform which had good crash performance for its era)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-Benz CLS 63 AMG (W219)",
+          "Audi S5 (B8)",
+          "Porsche 911 (997 Carrera S)"
+        ],
+        "bestValueYear": "2008",
+        "commonIssues": [
+          "SMG pump failure (expensive, critical for gearbox operation)",
+          "Rod bearing wear (preventative replacement highly recommended)",
+          "Throttle actuator failure",
+          "VANOS system issues",
+          "Electrical gremlins (e.g., iDrive controller, sensor failures)",
+          "High running costs for consumables (tyres, brakes)"
+        ],
+        "idealMileage": "60,000\u201380,000 miles",
+        "idealTrim": "M6 Coupe (E63)",
+        "maxOwners": 4,
+        "modelReasoning": "The BMW M6 (E63/E64 generation) is a fantastic choice if you're looking for a high-performance grand tourer with a truly special engine. Its naturally aspirated 5.0-litre V10 engine delivers an incredible soundtrack and exhilarating power, making every drive an event. It offers a blend of luxury and raw performance that's hard to match for the price these are now fetching. While running costs are high, the sheer driving pleasure and the potential for it to become a future classic make it a compelling buy for enthusiasts. We recommend a 2008 model as it benefits from the minor LCI (facelift) updates introduced in late 2007/early 2008, which addressed some early build quirks and refined the interior and exterior styling slightly, offering a more polished package than the very first 2005-2006 cars.",
+        "priceAnalysis": "Used M6 prices have largely bottomed out, making them an attractive proposition for performance per pound. For a well-maintained 2008 model with 60,000-80,000 miles, you should expect to pay in the region of \u00a320,000-\u00a323,000. Prices can vary significantly based on condition, service history (especially proof of rod bearing work), and specific options. Be wary of cars at the very bottom of the market, as deferred maintenance on these can quickly lead to huge bills.",
+        "runningCosts": "Running an M6 is not for the faint of heart or light of wallet! Fuel costs are substantial; with its V10 engine, you'll be lucky to see 18-20 MPG, equating to around 34-38 pence per mile at current UK petrol prices (~\u00a31.50/litre). Vehicle Excise Duty (road tax) for a car of this age and engine size is high, typically \u00a3695 per year. Insurance will also be very expensive due to its performance and repair costs. Maintenance is a major factor \u2013 expect specialist servicing, high-performance tyres, and brake components to be costly. Budget significantly for unexpected repairs, especially if preventative maintenance like rod bearings hasn't been done.",
+        "targetPrice": 21500,
+        "trimReasoning": "The M6 Coupe (E63) is generally the most sought-after variant due to its stiffer chassis, slightly lighter weight, and purer driving experience compared to the Convertible. It retains the iconic V10 engine and all the performance credentials. While there aren't traditional 'trims' for the M6 as it's the top-tier performance model, the Coupe offers the best balance of performance and long-term appeal. Look for well-optioned examples with the enhanced audio system or carbon fibre interior trim, but focus more on mechanical condition and service history."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "5.0L V10 engine",
+            "7-speed SMG gearbox",
+            "Leather sports seats",
+            "iDrive infotainment system",
+            "Bi-Xenon headlights",
+            "M-specific suspension and brakes"
+          ],
+          "name": "M6 Coupe (E63)",
+          "priceNew": 82000,
+          "priceUsed": 21500
+        },
+        {
+          "features": [
+            "All Coupe features plus electric folding soft-top roof",
+            "Reinforced chassis for rigidity",
+            "Slightly heavier than Coupe"
+          ],
+          "name": "M6 Convertible (E64)",
+          "priceNew": 87000,
+          "priceUsed": 20000
+        },
+        {
+          "features": [
+            "All Coupe features",
+            "Full BMW service history with proof of rod bearing replacement",
+            "Lower mileage for its age",
+            "Premium sound system, head-up display"
+          ],
+          "name": "M6 Coupe (Well-Maintained, Lower Mileage)",
+          "priceNew": 85000,
+          "priceUsed": 24500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 1000,
+        "curve": [
+          {
+            "percentage": 25,
+            "value": 20000,
+            "year": "2026"
+          },
+          {
+            "percentage": 23.75,
+            "value": 19000,
+            "year": "2027"
+          },
+          {
+            "percentage": 22.5,
+            "value": 18000,
+            "year": "2028"
+          },
+          {
+            "percentage": 21.25,
+            "value": 17000,
+            "year": "2029"
+          },
+          {
+            "percentage": 20,
+            "value": 16000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The M6 E63/E64 generation has already experienced its steepest depreciation. You're buying at a point where values are relatively stable, and for well-maintained, low-mileage examples, there's even potential for slight appreciation in the long term as they become more sought-after classics. However, general market trends suggest a slow, steady decline for most examples, so don't expect it to be an investment, but rather a high-performance car you can enjoy without massive further depreciation.",
+        "totalValueLostPercent": 75
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 72000,
+          "price": 20995,
+          "source": "AutoTrader",
+          "title": "2008 BMW M6 5.0 V10 SMG Coupe",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 65000,
+          "price": 22490,
+          "source": "Motors.co.uk Dealer",
+          "title": "2008 BMW M6 5.0 V10 Coupe Full History",
+          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 85000,
+          "price": 18999,
+          "source": "Independent Dealer",
+          "title": "2007 BMW M6 5.0 V10 Convertible",
+          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

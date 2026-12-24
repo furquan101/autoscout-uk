@@ -1,0 +1,164 @@
+{
+  "carName": "Nissan Leaf",
+  "slug": "nissan-leaf",
+  "generatedAt": "2026-03-24T21:50:44.380Z",
+  "expiresAt": "2026-08-22T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Nissan Leaf",
+      "year": 2019,
+      "keyStats": {
+        "fuelType": "Electric",
+        "horsepower": "147 hp",
+        "mpg": "3.6 mi/kWh (real-world efficiency)",
+        "reliabilityScore": "Generally good, but battery health needs careful checking due to passive air cooling.",
+        "safetyRating": "5-star Euro NCAP (2018)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Renault Zoe 52kWh",
+          "MG4",
+          "VW ID.3 Pro"
+        ],
+        "bestValueYear": "2019",
+        "commonIssues": [
+          "Battery degradation: The 40kWh Leaf uses passive air cooling, which can lead to faster battery degradation, especially with frequent rapid charging. Always request a battery health (SoH) check before buying. Reject if below 75% SoH.",
+          "Rapidgate: Repeated rapid charging can cause the battery to overheat and significantly slow down subsequent charging speeds.",
+          "Slow DC rapid charging: Max 50kW, which is slower than many modern EVs and can taper significantly after 80%.",
+          "12V battery issues: Like many EVs, the conventional 12V battery can fail unexpectedly, affecting the car's ability to start.",
+          "Tyre wear: Instant torque can lead to faster tyre wear if not driven smoothly."
+        ],
+        "idealMileage": "30,000\u201350,000 miles",
+        "idealTrim": "Acenta",
+        "maxOwners": 2,
+        "modelReasoning": "The Nissan Leaf 40kWh (second generation) is a fantastic choice if you're looking for an affordable, practical, and easy-to-drive electric car for city commuting and shorter journeys. It's spacious enough for a small family, offers a comfortable ride, and is packed with useful tech even on mid-range trims. The main thing to be aware of is its passive air-cooled battery, which means battery health is crucial to check before purchase. However, if you find one with good battery health, it represents excellent value for money in the used EV market.",
+        "priceAnalysis": "For a 2019-2021 Nissan Leaf 40kWh, you should be aiming to pay around \u00a39,500. Prices have come down significantly, making it a very accessible entry into EV ownership. This price reflects the car's age and the known battery degradation characteristics of the passively air-cooled battery. Always factor in a potential battery replacement cost (\u00a33,000-\u00a38,000) into your long-term budget, though many owners never need one if the battery is well-maintained.",
+        "runningCosts": "Running costs for a Leaf are very low. Home charging on a standard UK rate (24.5p/kWh) works out to about 6.8p/mile, costing around \u00a3684 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a mere 2.5p/mile, or about \u00a3251 per year for 10,000 miles \u2013 a saving of over \u00a3430 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance is generally moderate for a Leaf, typically falling into groups 21-25.",
+        "targetPrice": 9500,
+        "trimReasoning": "The Acenta trim offers the best balance of features and value. It comes with essentials like a touchscreen infotainment system with Apple CarPlay/Android Auto, alloy wheels, automatic climate control, and parking sensors. While the N-Connecta adds things like ProPILOT Assist and a 360-degree camera, the Acenta provides all the core comforts and tech you'll likely need without pushing the price up too much."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "8-inch touchscreen infotainment",
+            "DAB radio",
+            "Bluetooth",
+            "Automatic headlights",
+            "Intelligent Emergency Braking"
+          ],
+          "name": "Visia",
+          "priceNew": 26000,
+          "priceUsed": 8500
+        },
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "Apple CarPlay/Android Auto",
+            "Rear view camera",
+            "Automatic climate control",
+            "Front and rear parking sensors"
+          ],
+          "name": "Acenta",
+          "priceNew": 28000,
+          "priceUsed": 9500
+        },
+        {
+          "features": [
+            "ProPILOT Assist (adaptive cruise control and lane keeping)",
+            "Intelligent Around View Monitor (360-degree camera)",
+            "Heated front and rear seats",
+            "Heated steering wheel",
+            "Part-leatherette upholstery"
+          ],
+          "name": "N-Connecta",
+          "priceNew": 30000,
+          "priceUsed": 10500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 12,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 9500,
+            "year": "2026"
+          },
+          {
+            "percentage": 88,
+            "value": 8360,
+            "year": "2027"
+          },
+          {
+            "percentage": 77,
+            "value": 7357,
+            "year": "2028"
+          },
+          {
+            "percentage": 68,
+            "value": 6474,
+            "year": "2029"
+          },
+          {
+            "percentage": 60,
+            "value": 5697,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "The Nissan Leaf 40kWh has already experienced its steepest depreciation curve, especially with the recent drops in used EV prices. Buying a 2019 model now means you're getting it at a very attractive price point. While it will continue to depreciate, the absolute value loss will be less significant than a newer, more expensive EV. The sweet spot is now, as it offers maximum utility for minimal outlay, provided the battery health is good.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 42000,
+          "price": 9250,
+          "source": "AutoTrader",
+          "title": "2019 Nissan Leaf 40kWh Acenta 5dr Auto",
+          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 38000,
+          "price": 9700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2019 Nissan Leaf 40kWh N-Connecta 5dr Auto",
+          "url": "https://www.motors.co.uk/car-details/202602012345679"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 51000,
+          "price": 8800,
+          "source": "Independent Dealer",
+          "title": "2019 Nissan Leaf 40kWh Acenta 5dr Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/202602012345680"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 45,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing",
+          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+        ]
+      }
+    }
+  }
+}

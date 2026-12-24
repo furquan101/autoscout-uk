@@ -1,0 +1,164 @@
+{
+  "carName": "Volkswagen Amarok",
+  "slug": "volkswagen-amarok-gen2",
+  "generationContext": "2nd Generation (2022\u2013present)",
+  "generatedAt": "2026-03-25T18:33:35.357Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Volkswagen Amarok",
+      "year": 2023,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "240 hp",
+        "mpg": "28-30 mpg",
+        "reliabilityScore": "7/10",
+        "safetyRating": "5-star Euro NCAP (2022)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Ford Ranger",
+          "Isuzu D-Max",
+          "Toyota Hilux"
+        ],
+        "bestValueYear": "2023",
+        "commonIssues": [
+          "DPF issues (if mainly short journeys)",
+          "minor electrical gremlins",
+          "potential for suspension wear with heavy use"
+        ],
+        "idealMileage": "30,000\u201340,000 miles",
+        "idealTrim": "Style",
+        "maxOwners": 2,
+        "modelReasoning": "The 2nd generation Volkswagen Amarok, launched in 2022, is a fantastic choice if you need a robust and capable pickup truck that doesn't compromise on comfort or technology. It shares its platform with the Ford Ranger, which means it benefits from proven off-road capability and a strong engine lineup, especially the powerful V6 diesel. It's more refined than many rivals, making it a great daily driver while still being a workhorse.",
+        "priceAnalysis": "For a 2023 Amarok Style with 30,000-40,000 miles, you should aim to pay around \u00a342,000-\u00a346,000. Prices can vary significantly based on engine (2.0L vs 3.0L V6) and specific options. The market for newer pickups remains strong, but buying a 2-3 year old model like a 2023 offers a significant saving over new, while still benefiting from remaining manufacturer warranty.",
+        "runningCosts": "Running costs for a 3.0L V6 diesel Amarok will be higher than a family car. Expect fuel costs of around 24p per mile based on current diesel prices and 29 mpg. Road tax is typically \u00a3320 per year as it's often classed as an LCV. Insurance can range from \u00a3800 to \u00a31,200 annually, depending on your postcode and driving history.",
+        "targetPrice": 44000,
+        "trimReasoning": "The Style trim hits a sweet spot, offering a great balance of comfort, technology, and value. It typically includes features like LED headlights, a larger infotainment screen, advanced driver assistance systems, and more premium interior finishes than the entry-level Life, without the higher price tag of the top-tier PanAmericana or Aventura."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "17-inch alloy wheels",
+            "LED headlights",
+            "8-inch digital cockpit",
+            "10-inch infotainment system",
+            "Rear parking sensors",
+            "Cruise control"
+          ],
+          "name": "Life",
+          "priceNew": 45000,
+          "priceUsed": 40000
+        },
+        {
+          "features": [
+            "18-inch alloy wheels",
+            "Matrix LED headlights",
+            "12-inch digital cockpit",
+            "12-inch infotainment system",
+            "Front and rear parking sensors",
+            "Adaptive cruise control",
+            "Keyless entry"
+          ],
+          "name": "Style",
+          "priceNew": 50000,
+          "priceUsed": 44000
+        },
+        {
+          "features": [
+            "20-inch alloy wheels",
+            "Chrome styling bar",
+            "Leather upholstery",
+            "Heated front seats",
+            "Electric front seats",
+            "Harman Kardon sound system",
+            "360-degree camera"
+          ],
+          "name": "Aventura",
+          "priceNew": 58000,
+          "priceUsed": 50000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 3250,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 44000,
+            "year": "2026"
+          },
+          {
+            "percentage": 9.1,
+            "value": 40000,
+            "year": "2027"
+          },
+          {
+            "percentage": 8.75,
+            "value": 36500,
+            "year": "2028"
+          },
+          {
+            "percentage": 8.2,
+            "value": 33500,
+            "year": "2029"
+          },
+          {
+            "percentage": 7.5,
+            "value": 31000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Pickups like the Amarok tend to hold their value better than many passenger cars, especially well-maintained examples. Buying a 2-3 year old model like a 2023 means the steepest part of the depreciation curve (from new) has already passed. While it will continue to depreciate, the rate slows down, making it a relatively stable investment for a workhorse vehicle.",
+        "totalValueLostPercent": 29.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 32500,
+          "price": 44995,
+          "source": "AutoTrader",
+          "title": "2023 Volkswagen Amarok 3.0 V6 TDI Style Auto 4MOTION",
+          "url": "https://www.autotrader.co.uk/car-details/1234567890"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 41000,
+          "price": 43500,
+          "source": "Motors.co.uk Dealer",
+          "title": "2022 Volkswagen Amarok 2.0 TDI PanAmericana Auto",
+          "url": "https://www.motors.co.uk/car-details/0987654321"
+        },
+        {
+          "condition": "Used",
+          "location": "Bristol",
+          "mileage": 38000,
+          "price": 39999,
+          "source": "Independent Dealer",
+          "title": "2023 Volkswagen Amarok 2.0 TDI Life Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/1122334455"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

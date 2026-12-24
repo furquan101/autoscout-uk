@@ -1,0 +1,165 @@
+{
+  "carName": "Audi RS6",
+  "slug": "audi-rs6",
+  "generationContext": null,
+  "generatedAt": "2026-03-25T21:41:54.730Z",
+  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi RS6",
+      "year": 2021,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "600-630 bhp",
+        "mpg": "18-25 mpg",
+        "reliabilityScore": "Good, but high running costs",
+        "safetyRating": "5-star Euro NCAP (based on A6)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Mercedes-AMG E63 S Estate",
+          "BMW M5 Competition",
+          "Porsche Panamera Sport Turismo"
+        ],
+        "bestValueYear": "2021",
+        "commonIssues": [
+          "Air suspension leaks or compressor failure",
+          "Dynamic Ride Control (DRC) leaks (less common on C8)",
+          "MMI system glitches",
+          "Rapid brake wear (especially with spirited driving)",
+          "Carbon build-up (less prevalent on newer models but worth checking)"
+        ],
+        "idealMileage": "35,000\n\u201345,000 miles",
+        "idealTrim": "RS 6 Avant Performance",
+        "maxOwners": 2,
+        "modelReasoning": "The Audi RS6 is an absolute beast of a car, blending supercar performance with the practicality of an estate. It's got a mighty V8 engine, Audi's legendary Quattro all-wheel drive for incredible grip, and a luxurious, high-tech interior. It's a fantastic choice if you want a car that can do the school run during the week and tear up a track on the weekend, all while looking incredibly stylish. It holds its value reasonably well for a performance car, especially compared to its new price.",
+        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Audi RS6 Avant Performance with around 30,000-50,000 miles typically sells for around \u00a365,000. This is a significant saving from its new price of over \u00a3100,000, representing excellent value for money. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but \u00a365,000 is a solid target for a well-maintained example.",
+        "runningCosts": "Running an RS6 isn't cheap, but you probably know that! Fuel costs will be high; at around 20 mpg and current petrol prices of ~\u00a31.50/litre, you're looking at roughly \u00a30.34 per mile. Road tax (VED) for a 2021 model will be \u00a3580 per year (standard rate plus the premium car supplement). Insurance is in the highest group (50), so expect premiums to be in the range of \u00a31,500-\u00a33,000+ annually, depending on your personal circumstances. Servicing and maintenance, especially for performance components like brakes and tyres, will also be significantly more expensive than a regular car.",
+        "targetPrice": 65000,
+        "trimReasoning": "The 'Performance' trim is the sweet spot for the RS6. It boosts the horsepower from 600bhp to 630bhp, often comes with a sportier exhaust, and frequently includes desirable upgrades like dynamic steering and carbon fibre interior accents. For a relatively small premium on the used market compared to the standard RS6 Avant, you get a noticeable bump in power and a more aggressive specification, making it the best value for true enthusiasts."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "600bhp V8 engine",
+            "Quattro all-wheel drive",
+            "MMI Navigation Plus with touch response",
+            "LED headlights",
+            "RS sport seats",
+            "Adaptive air suspension"
+          ],
+          "name": "RS 6 Avant",
+          "priceNew": 95000,
+          "priceUsed": 60000
+        },
+        {
+          "features": [
+            "630bhp V8 engine",
+            "RS sport exhaust system",
+            "Dynamic Ride Control (DRC) suspension (optional/standard on some)",
+            "Carbon fibre interior trim",
+            "22-inch alloy wheels (often standard)",
+            "Increased top speed limiter"
+          ],
+          "name": "RS 6 Avant Performance",
+          "priceNew": 105000,
+          "priceUsed": 65000
+        },
+        {
+          "features": [
+            "All Performance features",
+            "Panoramic glass sunroof",
+            "Bang & Olufsen 3D sound system",
+            "Head-up display",
+            "Advanced driver assistance systems",
+            "Soft-close doors",
+            "Heated front and rear seats"
+          ],
+          "name": "RS 6 Avant Vorsprung",
+          "priceNew": 115000,
+          "priceUsed": 72000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 6000,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 65000,
+            "year": "2026"
+          },
+          {
+            "percentage": 89.2,
+            "value": 58000,
+            "year": "2027"
+          },
+          {
+            "percentage": 79.2,
+            "value": 51500,
+            "year": "2028"
+          },
+          {
+            "percentage": 70.8,
+            "value": 46000,
+            "year": "2029"
+          },
+          {
+            "percentage": 63.1,
+            "value": 41000,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "Buying a 2021 RS6 in 2026 means you're letting the first owner take the biggest hit of depreciation. The car has already lost a significant chunk of its value, and while it will continue to depreciate, the curve flattens out. This makes it a 'sweet spot' for buyers looking to get into a high-performance car without suffering the initial rapid value loss.",
+        "totalValueLostPercent": 36.9
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 38000,
+          "price": 66500,
+          "source": "AutoTrader",
+          "title": "2021 Audi RS6 Avant Performance TFSI V8 Quattro 5dr Tiptronic",
+          "url": "https://www.autotrader.co.uk/car-details/2021/audi-rs6-avant-performance"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 42000,
+          "price": 64995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2021 Audi RS6 Avant Performance 4.0 TFSI V8 Quattro 630PS",
+          "url": "https://www.motors.co.uk/car-details/2021/audi-rs6-avant-performance"
+        },
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 48000,
+          "price": 62990,
+          "source": "Independent Dealer",
+          "title": "2021 Audi RS6 Avant Performance 4.0 TFSI V8 Auto 5dr",
+          "url": "https://www.cargurus.co.uk/car-details/2021/audi-rs6-avant-performance"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

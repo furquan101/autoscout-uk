@@ -1,0 +1,165 @@
+{
+  "carName": "Mercedes S-Class",
+  "slug": "mercedes-s-class-w220",
+  "generationContext": "W220 (1998\u20132005)",
+  "generatedAt": "2026-03-25T14:46:25.944Z",
+  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Mercedes S-Class",
+      "year": 2003,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "302 hp",
+        "mpg": "22-25 mpg",
+        "reliabilityScore": "6/10",
+        "safetyRating": "Not officially rated by Euro NCAP for this generation"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 7 Series (E65/E66)",
+          "Audi A8 (D3)",
+          "Lexus LS430"
+        ],
+        "bestValueYear": "2003",
+        "commonIssues": [
+          "Airmatic suspension failures (compressor, struts, valve block)",
+          "Rust (especially wheel arches, boot lid, door bottoms)",
+          "ABC (Active Body Control) pump and strut leaks (if fitted)",
+          "Electrical gremlins (COMAND system, window regulators, sensor failures)",
+          "Transmission fluid leaks and rough shifts",
+          "Catalytic converter failure"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "S500 L",
+        "maxOwners": 4,
+        "modelReasoning": "The W220 Mercedes S-Class, particularly a post-facelift model from 2003 onwards, offers incredible luxury and a refined driving experience for a fraction of its original cost. It was a technological marvel in its day, and while it comes with its quirks, a well-maintained example can still feel incredibly special. It's a solid choice if you're looking for a comfortable, powerful, and prestigious saloon without the new car price tag, provided you're prepared for potential maintenance costs.",
+        "priceAnalysis": "The provided price anchor of \u00a355,000 is for a much newer S-Class (2021 model, W223/W222 generation). For the W220 generation (1998-2005), prices are significantly lower due to age and depreciation. A well-maintained 2003-2005 S500 L will typically range from \u00a35,000 to \u00a39,000 in the current UK used market. Prices vary greatly based on condition, mileage, service history, and specific options. Be wary of very cheap examples, as they often hide significant deferred maintenance.",
+        "runningCosts": "Running a W220 S-Class can be expensive. For an S500 petrol, expect fuel costs around 25-30 pence per mile based on current petrol prices (approx \u00a31.50/litre and 22-25 mpg). Road tax (VED) for a car of this age is typically around \u00a3325-\u00a3360 per year. Insurance will be higher than average due to the car's value when new, complexity, and parts cost, likely \u00a3800-\u00a31500+ annually depending on your profile. Maintenance is the biggest factor; parts and labour for specialist repairs (e.g., Airmatic, ABC) can be very costly, easily running into thousands.",
+        "targetPrice": 7500,
+        "trimReasoning": "The S500 L (Long wheelbase) offers the perfect blend of power from its smooth V8 engine and enhanced rear passenger comfort. It's often well-equipped with features like heated/ventilated seats, COMAND navigation, and premium audio. While the S600 V12 is more powerful, its complexity and running costs are significantly higher. The S320/S350 are less powerful, and the S320 CDI, while more economical, can still have costly diesel-specific issues. The S500 L hits the sweet spot for luxury, performance, and relative maintainability within the W220 range."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Leather upholstery",
+            "COMAND navigation",
+            "Automatic climate control",
+            "Electric seats",
+            "Cruise control"
+          ],
+          "name": "S320 CDI",
+          "priceNew": 45000,
+          "priceUsed": 4000
+        },
+        {
+          "features": [
+            "V8 engine",
+            "Long wheelbase",
+            "Heated and ventilated front seats",
+            "Electric rear sunblind",
+            "Bose sound system",
+            "Airmatic suspension",
+            "Soft-close doors"
+          ],
+          "name": "S500 L",
+          "priceNew": 65000,
+          "priceUsed": 7500
+        },
+        {
+          "features": [
+            "V12 Bi-turbo engine",
+            "Active Body Control (ABC) suspension",
+            "Exclusive Nappa leather interior",
+            "Massage seats",
+            "Rear seat entertainment",
+            "Keyless Go"
+          ],
+          "name": "S600",
+          "priceNew": 90000,
+          "priceUsed": 12000
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 500,
+        "curve": [
+          {
+            "percentage": 0,
+            "value": 7500,
+            "year": "2026"
+          },
+          {
+            "percentage": 9,
+            "value": 6800,
+            "year": "2027"
+          },
+          {
+            "percentage": 11.7,
+            "value": 6000,
+            "year": "2028"
+          },
+          {
+            "percentage": 13.3,
+            "value": 5200,
+            "year": "2029"
+          },
+          {
+            "percentage": 13.5,
+            "value": 4500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this S-Class well past its steepest depreciation curve. The initial massive drops in value have already happened. While it will continue to depreciate, the annual monetary loss will be much smaller compared to a newer luxury car. The value will largely be determined by condition, maintenance history, and mileage, with exceptional examples potentially holding value better or even appreciating slightly if they become classics.",
+        "totalValueLostPercent": 40
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 6995,
+          "source": "AutoTrader",
+          "title": "2003 Mercedes-Benz S500 L 5.0 V8 Auto",
+          "url": "https://www.autotrader.co.uk/car-details/2023..."
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 82000,
+          "price": 8495,
+          "source": "Motors.co.uk",
+          "title": "2004 Mercedes S-Class S500 L Grand Edition",
+          "url": "https://www.motors.co.uk/car-details/2024..."
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 110000,
+          "price": 5995,
+          "source": "Independent Dealer",
+          "title": "2003 Mercedes-Benz S320 CDI Auto",
+          "url": "https://www.independentdealer.co.uk/car-details/2024..."
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

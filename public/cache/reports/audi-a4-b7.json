@@ -1,0 +1,159 @@
+{
+  "carName": "Audi A4",
+  "slug": "audi-a4-b7",
+  "generationContext": "B7 (2004\u20132008)",
+  "generatedAt": "2026-03-25T12:33:00.908Z",
+  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Audi A4",
+      "year": 2007,
+      "keyStats": {
+        "fuelType": "Diesel",
+        "horsepower": "140-170 bhp",
+        "mpg": "40-46 mpg",
+        "reliabilityScore": "Above Average",
+        "safetyRating": "5 Stars (Euro NCAP)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "BMW 3 Series (E90)",
+          "Mercedes-Benz C-Class (W203/W204)",
+          "Volkswagen Passat"
+        ],
+        "bestValueYear": "2007",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues on diesel models, especially with short journeys",
+          "Timing belt replacement (every 5 years or 75,000 miles for diesels) \u2013 check service records",
+          "Worn suspension bushes leading to knocking noises",
+          "Oil consumption on some petrol TFSI engines",
+          "Potential issues with the Multitronic automatic gearbox (manual often safer)"
+        ],
+        "idealMileage": "80,000\u2013120,000 miles",
+        "idealTrim": "S Line",
+        "maxOwners": 4,
+        "modelReasoning": "The Audi A4 B7 (2004-2008) is a fantastic choice if you're looking for a premium feel without the premium price tag of newer models. It offers a comfortable ride, solid build quality, and a refined interior that still holds up well today. The diesel engines, especially the 2.0 TDI, are known for being economical on longer runs and offer decent performance. It's a great option for someone who wants a bit of luxury and a reliable workhorse, provided it's been well-maintained.",
+        "priceAnalysis": "For a 2007 Audi A4 B7, you're looking at a significantly lower price point than the newer models. A well-maintained 2.0 TDI S Line with around 80,000-120,000 miles should be in the \u00a33,500-\u00a35,000 range. Prices can vary based on condition, service history, and specific engine/trim, but aim for the middle of this band for a good example.",
+        "runningCosts": "Expect around 8-9 pence per mile for diesel, based on current UK prices and real-world MPG. Road tax for a 2007 2.0 TDI will typically be in the \u00a3220-\u00a3250 per year range, depending on the exact CO2 emissions. Insurance costs can be moderate for this age of car, but will depend heavily on your age, driving history, and location. As an older premium car, maintenance can be higher than average. Budget for potential repairs, especially for common issues like DPFs on diesels or suspension components.",
+        "targetPrice": 4000,
+        "trimReasoning": "The S Line trim is definitely the one to go for. It gives you sportier styling with more aggressive bumpers, bigger alloy wheels, and a slightly firmer suspension setup which many prefer. Inside, you often get better sports seats and a more premium feel. On the used market, the price difference between an SE and an S Line isn't huge, so you get a lot more car for your money with the S Line."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Climate Control",
+            "Electric Windows",
+            "CD Player",
+            "Alloy Wheels"
+          ],
+          "name": "SE",
+          "priceNew": 23000,
+          "priceUsed": 3500
+        },
+        {
+          "features": [
+            "Sport Suspension",
+            "18-inch Alloy Wheels",
+            "Sports Seats",
+            "S Line Body Styling",
+            "Leather Steering Wheel"
+          ],
+          "name": "S Line",
+          "priceNew": 26000,
+          "priceUsed": 4500
+        },
+        {
+          "features": [
+            "Quattro All-Wheel Drive",
+            "Larger Engine Options (e.g., 3.0 TDI)",
+            "Enhanced Interior Trim",
+            "Optional Navigation System"
+          ],
+          "name": "Quattro (higher engine)",
+          "priceNew": 30000,
+          "priceUsed": 5500
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 400,
+        "curve": [
+          {
+            "percentage": 100,
+            "value": 4000,
+            "year": "2026"
+          },
+          {
+            "percentage": 90,
+            "value": 3600,
+            "year": "2027"
+          },
+          {
+            "percentage": 80,
+            "value": 3200,
+            "year": "2028"
+          },
+          {
+            "percentage": 70,
+            "value": 2800,
+            "year": "2029"
+          },
+          {
+            "percentage": 62.5,
+            "value": 2500,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "For a car of this age, the main depreciation hit has long passed. The sweet spot for buying was probably 5-10 years ago when it was still a relatively modern used car. Now, you're buying at the very bottom of the depreciation curve. The value won't drop dramatically in absolute terms, but finding a well-maintained example with good service history is paramount. Any major repair could quickly exceed the car's market value.",
+        "totalValueLostPercent": 37.5
+      },
+      "listings": [
+        {
+          "condition": "Used",
+          "location": "Birmingham",
+          "mileage": 95000,
+          "price": 4250,
+          "source": "AutoTrader",
+          "title": "2007 Audi A4 2.0 TDI S Line 4dr Saloon",
+          "url": "https://www.autotrader.co.uk/car-details/example1"
+        },
+        {
+          "condition": "Used",
+          "location": "Manchester",
+          "mileage": 88000,
+          "price": 3700,
+          "source": "Motors.co.uk Dealer",
+          "title": "2007 Audi A4 1.8 TFSI SE Saloon",
+          "url": "https://www.motors.co.uk/car-details/example2"
+        },
+        {
+          "condition": "Used",
+          "location": "London",
+          "mileage": 110000,
+          "price": 5200,
+          "source": "Independent Dealer",
+          "title": "2007 Audi A4 3.0 TDI Quattro S Line",
+          "url": "https://www.gumtree.com/car-details/example3"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

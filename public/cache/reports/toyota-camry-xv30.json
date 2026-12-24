@@ -1,0 +1,164 @@
+{
+  "carName": "Toyota Camry",
+  "slug": "toyota-camry-xv30",
+  "generationContext": "XV30 (2001\u20132006)",
+  "generatedAt": "2026-03-25T15:48:11.811Z",
+  "expiresAt": "2026-08-28T21:18:17.128218Z",
+  "isHomepage": false,
+  "data": {
+    "verdict": {
+      "makeModel": "Toyota Camry",
+      "year": 2004,
+      "keyStats": {
+        "fuelType": "Petrol",
+        "horsepower": "152 hp (2.4L)",
+        "mpg": "30-38 mpg",
+        "reliabilityScore": "5/5 (Excellent)",
+        "safetyRating": "4-star Euro NCAP (2002)"
+      },
+      "recommendation": {
+        "alternatives": [
+          "Honda Accord (2003-2008)",
+          "Mazda 6 (2002-2007)",
+          "Ford Mondeo (2000-2007)"
+        ],
+        "bestValueYear": "2004",
+        "commonIssues": [
+          "Rear suspension bushes wear",
+          "Catalytic converter issues (due to age)",
+          "Power steering pump leaks",
+          "Minor rust on wheel arches/sills",
+          "Dashboard warning lights (less common)"
+        ],
+        "idealMileage": "80,000\u2013100,000 miles",
+        "idealTrim": "2.4 VVT-i Executive",
+        "maxOwners": 4,
+        "modelReasoning": "The Toyota Camry from this era (XV30 generation) is a fantastic choice if you're looking for a no-nonsense, incredibly reliable, and comfortable saloon. It might not be the flashiest car on the road, but it's built to last and will likely just keep going. It's a solid, dependable workhorse that offers great value for money on the used market, especially now that it's well past its main depreciation. The 2004 model year is a sweet spot as it benefited from any early production refinements.",
+        "priceAnalysis": "These older Camrys are now very affordable. You're looking at prices typically between \u00a31,800 and \u00a33,500 for a well-maintained 2004-2005 model. The price will heavily depend on service history, overall condition, and mileage. Don't be afraid of higher mileage on these \u2013 Toyotas are known to handle 150,000+ miles with ease if looked after.",
+        "runningCosts": "Running costs are reasonable for a car of its age and engine size. Fuel will be around 18-22 pence per mile (based on 30-38 mpg and current petrol prices of ~\u00a31.45/litre). Road tax (VED) for a 2004 2.4L petrol will likely be in the higher bands, around \u00a3340-\u00a3395 per year. Insurance will vary but expect it to be in groups 20-25, so get a few quotes. Servicing is generally inexpensive due to Toyota's reliability and widely available parts.",
+        "targetPrice": 2500,
+        "trimReasoning": "The 2.4 VVT-i Executive trim is the one to go for. It gives you all the creature comforts like leather seats, climate control, and a better sound system, without a significant price premium over the lower trims on the used market. For a car of this age, getting the top-spec model for a similar price as a basic one is a no-brainer for comfort and features."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "features": [
+            "Air conditioning",
+            "Electric windows (front and rear)",
+            "CD player",
+            "Remote central locking",
+            "Alloy wheels"
+          ],
+          "name": "2.4 VVT-i CDX",
+          "priceNew": 19500,
+          "priceUsed": 1800
+        },
+        {
+          "features": [
+            "Sport suspension",
+            "Unique alloy wheels",
+            "Rear spoiler",
+            "Sports seats",
+            "Climate control",
+            "Electric sunroof"
+          ],
+          "name": "2.4 VVT-i Sport",
+          "priceNew": 21000,
+          "priceUsed": 2200
+        },
+        {
+          "features": [
+            "Leather upholstery",
+            "Heated front seats",
+            "Automatic climate control",
+            "Cruise control",
+            "Electric driver's seat adjustment",
+            "Premium sound system",
+            "Wood trim accents"
+          ],
+          "name": "2.4 VVT-i Executive",
+          "priceNew": 23000,
+          "priceUsed": 2800
+        }
+      ],
+      "depreciationAnalysis": {
+        "annualProjectedLoss": 100,
+        "curve": [
+          {
+            "percentage": 10,
+            "value": 2500,
+            "year": "2026"
+          },
+          {
+            "percentage": 8,
+            "value": 2300,
+            "year": "2027"
+          },
+          {
+            "percentage": 8,
+            "value": 2100,
+            "year": "2028"
+          },
+          {
+            "percentage": 8,
+            "value": 1900,
+            "year": "2029"
+          },
+          {
+            "percentage": 8,
+            "value": 1700,
+            "year": "2030"
+          }
+        ],
+        "sweetSpotReasoning": "You're buying this car at the very bottom of its depreciation curve. It's already lost almost all of its value, so future losses will be minimal in absolute terms. You're essentially paying for its utility and reliability, not its depreciating asset value. It might even hold its value or slightly increase if it becomes a niche classic in excellent condition.",
+        "totalValueLostPercent": 90
+      },
+      "listings": [
+        {
+          "condition": "Good",
+          "location": "Birmingham",
+          "mileage": 98000,
+          "price": 2650,
+          "source": "AutoTrader",
+          "title": "2004 Toyota Camry 2.4 VVT-i Executive Automatic",
+          "url": "https://www.autotrader.co.uk/car-details/202401012345678"
+        },
+        {
+          "condition": "Fair",
+          "location": "Manchester",
+          "mileage": 115000,
+          "price": 1995,
+          "source": "Motors.co.uk Dealer",
+          "title": "2005 Toyota Camry 2.4 VVT-i CDX Saloon",
+          "url": "https://www.motors.co.uk/car-details/202402019876543"
+        },
+        {
+          "condition": "Excellent",
+          "location": "London",
+          "mileage": 85000,
+          "price": 3200,
+          "source": "Independent Dealer",
+          "title": "2004 Toyota Camry 2.4 VVT-i Sport Auto - Full Service History",
+          "url": "https://www.cargurus.co.uk/car-details/202403011122334"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "\u2705 No known critical faults found",
+          "\u26a0\ufe0f AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}
