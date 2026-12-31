@@ -7,68 +7,69 @@ Live interactive report: https://autoscout.fyi/cars/nissan-qashqai
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: Tekna
-- **Target mileage**: 35,000–45,000 miles
+- **Ideal trim**: Tekna 1.3 DIG-T
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,250
+- **Target price**: £14,750
 
 ## Why this model
 
-The Nissan Qashqai is a fantastic choice if you're looking for a practical, comfortable, and family-friendly SUV. It's been a best-seller in the UK for ages, and for good reason! The 2021 model, part of the third generation, brought a much-needed refresh with improved tech, better interior quality, and more efficient mild-hybrid engines. It's easy to drive, offers a good elevated driving position, and has enough space for most families without feeling too big. Plus, Nissan's dealer network is extensive, making servicing straightforward.
+The Nissan Qashqai is a fantastic choice for a used family SUV in the UK. It's been a best-seller for years because it's practical, comfortable, and generally reliable. It offers a good balance of space, a decent driving experience, and running costs that won't break the bank. For a 2021 model, you're getting a car that's still modern enough with good tech, but has already taken the biggest hit on depreciation.
 
 ## What you should pay
 
-As a rough estimate, a 2021 Nissan Qashqai Tekna with around 30,000-50,000 miles should be priced around £16,250. You might find slight variations depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Always be prepared to negotiate a little, especially if you spot any minor imperfections.
+As a rough estimate, expect to pay around £14,750 for a 2021 Nissan Qashqai Tekna 1.3 DIG-T with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The Tekna trim is definitely the sweet spot for value. It comes packed with features that were quite premium for 2021, like Nissan's ProPILOT Assist for semi-autonomous driving, LED matrix headlights, heated front seats and steering wheel, wireless phone charging, and larger 19-inch alloy wheels. You get a much more luxurious and technologically advanced feel compared to the lower trims, without a huge jump in price on the used market. It really enhances the driving experience and makes it feel like a much newer car.
+The Tekna trim, especially with the 1.3 DIG-T petrol engine, offers excellent value on the used market. When new, it was one of the priciest options, but now you can get all those premium features like a panoramic roof, heated leather seats, and advanced driver assistance tech (ProPILOT) for a much more affordable price. The 1.3 DIG-T engine is a solid performer, offering a good blend of power and efficiency for everyday driving.
 
 ## What to check before you buy
 
-- Early infotainment software can be a bit glitchy, so check all functions work smoothly.
-- Some owners report minor interior rattles, especially around the dashboard or door cards.
-- Ensure all driver-assist features (like ProPILOT Assist if fitted) are working correctly during a test drive.
+- Check for any unusual noises from the suspension, especially over bumps (can be worn bushes or drop links).
+- Test all infotainment features, including Apple CarPlay/Android Auto, as glitches can occur.
+- Ensure all electrical components, like windows, mirrors, and climate control, work correctly.
+- Look for even tyre wear, as misaligned wheels can indicate previous knocks or suspension issues.
 
 ## Running costs
 
-Running a 2021 Qashqai 1.3 DIG-T Mild Hybrid is pretty reasonable. You can expect around 42-48 mpg in real-world driving, which works out to roughly 15p per mile for fuel. Road tax (VED) for a 2021 model with 154 g/km CO2 will be around £190 per year. Insurance costs can vary a lot, but budget for £400-£800 annually. Servicing typically ranges from £200-£400 per year, depending on whether it's a minor or major service.
+For the 1.3 DIG-T petrol engine, you can expect real-world fuel economy of around 32-38 mpg. Road tax (VED) for a 2021 model will be around £190 per year. Insurance groups typically fall between 15-18, so it's generally affordable to insure for a family SUV. Servicing costs are reasonable, and parts are widely available.
 
 ## Key stats
 
-- **Fuel Type**: Mild Hybrid
-- **Horsepower**: 158 hp
-- **Mpg**: 42-48 mpg
-- **Reliability Score**: 8/10
-- **Safety Rating**: 5-star Euro NCAP (2021)
+- **Mpg**: 32-38 mpg
+- **Horsepower**: 140 hp
+- **Safety Rating**: 5-star Euro NCAP
+- **Reliability Score**: Good
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Acenta Premium | £26,000 | £13,150 | 8" NissanConnect infotainment system; Apple CarPlay/Android Auto; Rear view camera |
-| N-Connecta | £28,000 | £14,800 | 9" NissanConnect display; 12.3" digital driver display; 360-degree Around View Monitor |
-| Tekna | £31,000 | £16,250 | ProPILOT Assist with Navi-link; LED matrix headlights; Heated front seats and steering wheel |
+| Acenta Premium 1.3 DIG-T | £23,000 | £12,500 | 7-inch touchscreen with Apple CarPlay/Android Auto; Rear view camera; Dual-zone automatic climate control |
+| N-Connecta 1.3 DIG-T | £25,000 | £13,650 | NissanConnect navigation system; Around View Monitor (360-degree camera); Front and rear parking sensors |
+| Tekna 1.3 DIG-T | £28,000 | £14,750 | ProPILOT (advanced driver assistance); Heated leather seats; Panoramic glass roof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,250 | 0% |
-| 2027 | £14,450 | 11% |
-| 2028 | £12,850 | 21% |
-| 2029 | £11,450 | 30% |
-| 2030 | £10,200 | 37% |
+| 2026 | £14,750 | 100% |
+| 2027 | £13,650 | 92% |
+| 2028 | £12,500 | 85% |
+| 2029 | £11,350 | 77% |
+| 2030 | £10,250 | 69% |
 
-Buying a 3-4 year old Qashqai like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying used, you're letting the first owner take that hit. From 2026 onwards, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. It's a great way to get a modern car without the new car price tag and its associated rapid value loss.
+The 2021 Qashqai is currently in a sweet spot for depreciation. It has already absorbed the steepest initial drop in value, meaning you'll lose less money year-on-year compared to buying a newer model. Its value should continue to decline at a more gradual, predictable rate over the next few years, making it a sensible long-term purchase.
 
-Total value lost since new: 48%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 
-- [Ford Kuga](https://autoscout.fyi/cars/ford-kuga.md)
-- [Hyundai Tucson](https://autoscout.fyi/cars/hyundai-tucson.md)
 - [Kia Sportage](https://autoscout.fyi/cars/kia-sportage.md)
+- [Hyundai Tucson](https://autoscout.fyi/cars/hyundai-tucson.md)
+- [Skoda Karoq](https://autoscout.fyi/cars/skoda-karoq.md)
 
 ---
 

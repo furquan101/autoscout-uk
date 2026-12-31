@@ -45,7 +45,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
     dcChargeKw: 50,
     wltpMiles: 110,
     degradationPctPerYear: 4.2,
-    typicalUsedPrice2026: 8500,
+    typicalUsedPrice2026: 10000,
     notes: '⚠️ Pre-2018 models are air-cooled — highest degradation risk of any common UK EV (up to 4.2%/yr). Always check battery health before buying. 2018+ Gen 2 upgraded to liquid cooling and is significantly more reliable (40kWh = 168mi WLTP).',
   },
 
@@ -78,7 +78,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
     dcChargeKw: 30,
     wltpMiles: 137,
     degradationPctPerYear: 4.2,
-    typicalUsedPrice2026: 8750,
+    typicalUsedPrice2026: 8250,
     notes: '⚠️ Air-cooled — expect higher degradation than liquid-cooled EVs. Only 30kW DC charging (very slow). Best as a short-distance city car.',
   },
 
@@ -89,7 +89,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
     dcChargeKw: 50,
     wltpMiles: 145,
     degradationPctPerYear: 2.5,
-    typicalUsedPrice2026: 10500,
+    typicalUsedPrice2026: 18750,
     notes: 'No active liquid cooling but small pack size limits worst-case degradation vs Leaf. Range extender (REx) adds petrol backup. Carbon fibre body — expensive to repair if damaged.',
   },
 
@@ -124,7 +124,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
 
   // ── BMW ──────────────────────────────────────────────────────────────────
 
-  'bmw i4': { thermal: 'liquid', batteryKwh: 67.1, dcChargeKw: 180, wltpMiles: 300, degradationPctPerYear: 1.8, typicalUsedPrice2026: 27500 },
+  'bmw i4': { thermal: 'liquid', batteryKwh: 67.1, dcChargeKw: 180, wltpMiles: 300, degradationPctPerYear: 1.8, typicalUsedPrice2026: 26000 },
   'bmw i5': { thermal: 'liquid', batteryKwh: 81.2, dcChargeKw: 205, wltpMiles: 361, degradationPctPerYear: 1.8, typicalUsedPrice2026: 45000 },
   'bmw i7': { thermal: 'liquid', batteryKwh: 101.7, dcChargeKw: 195, wltpMiles: 348, degradationPctPerYear: 1.8, typicalUsedPrice2026: 61000 },
   'bmw ix': { thermal: 'liquid', batteryKwh: 71, dcChargeKw: 150, wltpMiles: 264, degradationPctPerYear: 1.8, typicalUsedPrice2026: 43000 },
@@ -222,20 +222,20 @@ export const EV_DATA: Record<string, EVSpecs> = {
 
   // ── HYUNDAI ──────────────────────────────────────────────────────────────
 
-  'hyundai ioniq': { thermal: 'liquid', batteryKwh: 28, dcChargeKw: 50, wltpMiles: 174, degradationPctPerYear: 1.8, typicalUsedPrice2026: 9000, notes: 'Original IONIQ (2016-2021). 50kW DC max. Good reliability for an early EV.' },
-  'hyundai ioniq 5': { thermal: 'liquid', batteryKwh: 72.6, dcChargeKw: 220, wltpMiles: 298, degradationPctPerYear: 1.8, typicalUsedPrice2026: 22000 },
+  'hyundai ioniq': { thermal: 'liquid', batteryKwh: 28, dcChargeKw: 50, wltpMiles: 174, degradationPctPerYear: 1.8, typicalUsedPrice2026: 11250, notes: 'Original IONIQ (2016-2021). 50kW DC max. Good reliability for an early EV.' },
+  'hyundai ioniq 5': { thermal: 'liquid', batteryKwh: 72.6, dcChargeKw: 220, wltpMiles: 298, degradationPctPerYear: 1.8, typicalUsedPrice2026: 20000 },
   'hyundai ioniq 6': { thermal: 'liquid', batteryKwh: 50, dcChargeKw: 220, wltpMiles: 266, degradationPctPerYear: 1.8, typicalUsedPrice2026: 26000 },
   'hyundai kona electric': { thermal: 'liquid', batteryKwh: 36, dcChargeKw: 100, wltpMiles: 189, degradationPctPerYear: 1.8, typicalUsedPrice2026: 13500 },
 
   // ── JAGUAR ───────────────────────────────────────────────────────────────
 
-  'jaguar i-pace': { thermal: 'liquid', batteryKwh: 84.7, dcChargeKw: 100, wltpMiles: 292, degradationPctPerYear: 1.8, typicalUsedPrice2026: 22500, notes: '100kW DC max is relatively slow for its pack size. Check software update history — significant improvements available.' },
+  'jaguar i-pace': { thermal: 'liquid', batteryKwh: 84.7, dcChargeKw: 100, wltpMiles: 292, degradationPctPerYear: 1.8, typicalUsedPrice2026: 21000, notes: '100kW DC max is relatively slow for its pack size. Check software update history — significant improvements available.' },
 
   // ── KIA ──────────────────────────────────────────────────────────────────
 
   'kia e-niro': { thermal: 'liquid', batteryKwh: 64, dcChargeKw: 77, wltpMiles: 282, degradationPctPerYear: 1.8, typicalUsedPrice2026: 12750 },
   'kia ev3': { thermal: 'liquid', batteryKwh: 58.3, dcChargeKw: 135, wltpMiles: 286, degradationPctPerYear: 1.8, typicalUsedPrice2026: 24000 },
-  'kia ev6': { thermal: 'liquid', batteryKwh: 74, dcChargeKw: 235, wltpMiles: 310, degradationPctPerYear: 1.8, typicalUsedPrice2026: 23000 },
+  'kia ev6': { thermal: 'liquid', batteryKwh: 74, dcChargeKw: 235, wltpMiles: 310, degradationPctPerYear: 1.8, typicalUsedPrice2026: 22500 },
   'kia ev9': { thermal: 'liquid', batteryKwh: 99.8, dcChargeKw: 235, wltpMiles: 348, degradationPctPerYear: 1.8, typicalUsedPrice2026: 47000 },
   'kia niro ev': { thermal: 'liquid', batteryKwh: 64, dcChargeKw: 77, wltpMiles: 285, degradationPctPerYear: 1.8, typicalUsedPrice2026: 17750 },
   'kia soul ev': { thermal: 'liquid', batteryKwh: 64, dcChargeKw: 77, wltpMiles: 280, degradationPctPerYear: 1.8, typicalUsedPrice2026: 14000 },
@@ -259,7 +259,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
 
   // ── MG ───────────────────────────────────────────────────────────────────
 
-  'mg4': { thermal: 'liquid', batteryKwh: 49, dcChargeKw: 135, wltpMiles: 217, degradationPctPerYear: 1.8, typicalUsedPrice2026: 15500, notes: '7yr/80k mile warranty from MG. Strong value EV with decent rapid charging.' },
+  'mg4': { thermal: 'liquid', batteryKwh: 49, dcChargeKw: 135, wltpMiles: 217, degradationPctPerYear: 1.8, typicalUsedPrice2026: 14000, notes: '7yr/80k mile warranty from MG. Strong value EV with decent rapid charging.' },
   'mg mg4': { thermal: 'liquid', batteryKwh: 49, dcChargeKw: 135, wltpMiles: 217, degradationPctPerYear: 1.8, typicalUsedPrice2026: 14000, notes: '7yr/80k mile warranty. Strong value EV.' },
   'mg mg5': { thermal: 'liquid', batteryKwh: 50.3, dcChargeKw: 76, wltpMiles: 250, degradationPctPerYear: 1.8, typicalUsedPrice2026: 13750 },
   'mg zs ev': { thermal: 'liquid', batteryKwh: 50.3, dcChargeKw: 76, wltpMiles: 198, degradationPctPerYear: 1.8, typicalUsedPrice2026: 15750, notes: '7yr/80k mile warranty. Older 44kWh version (pre-2022) has slower 50kW DC.' },
@@ -288,7 +288,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
 
   // ── PORSCHE ──────────────────────────────────────────────────────────────
 
-  'porsche taycan': { thermal: 'liquid', batteryKwh: 71, dcChargeKw: 270, wltpMiles: 268, degradationPctPerYear: 1.8, typicalUsedPrice2026: 47500, notes: '800V architecture — very fast charging. Check for software recall history.' },
+  'porsche taycan': { thermal: 'liquid', batteryKwh: 71, dcChargeKw: 270, wltpMiles: 268, degradationPctPerYear: 1.8, typicalUsedPrice2026: 35000, notes: '800V architecture — very fast charging. Check for software recall history.' },
 
   // ── RENAULT ──────────────────────────────────────────────────────────────
 
@@ -298,7 +298,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
 
   // ── SKODA ────────────────────────────────────────────────────────────────
 
-  'skoda enyaq': { thermal: 'liquid', batteryKwh: 58, dcChargeKw: 135, wltpMiles: 255, degradationPctPerYear: 1.8, typicalUsedPrice2026: 17000 },
+  'skoda enyaq': { thermal: 'liquid', batteryKwh: 58, dcChargeKw: 135, wltpMiles: 255, degradationPctPerYear: 1.8, typicalUsedPrice2026: 22000 },
 
   // ── SMART ────────────────────────────────────────────────────────────────
 
@@ -308,9 +308,9 @@ export const EV_DATA: Record<string, EVSpecs> = {
   // ── TESLA ────────────────────────────────────────────────────────────────
 
   'tesla model 3': { thermal: 'liquid', batteryKwh: 57, dcChargeKw: 170, wltpMiles: 344, degradationPctPerYear: 1.8, typicalUsedPrice2026: 16500, notes: 'Standard Range: 57kWh, ~£14-17k (2021). Long Range (pre-2021, 75kWh): ~£18-22k. Supercharger V3 supports up to 250kW. Tesla price cuts in 2023-24 significantly pushed down used values.' },
-  'tesla model s': { thermal: 'liquid', batteryKwh: 95, dcChargeKw: 250, wltpMiles: 394, degradationPctPerYear: 1.8, typicalUsedPrice2026: 26000 },
+  'tesla model s': { thermal: 'liquid', batteryKwh: 95, dcChargeKw: 250, wltpMiles: 394, degradationPctPerYear: 1.8, typicalUsedPrice2026: 23000 },
   'tesla model x': { thermal: 'liquid', batteryKwh: 95, dcChargeKw: 250, wltpMiles: 348, degradationPctPerYear: 1.8, typicalUsedPrice2026: 40500 },
-  'tesla model y': { thermal: 'liquid', batteryKwh: 75, dcChargeKw: 170, wltpMiles: 373, degradationPctPerYear: 1.8, typicalUsedPrice2026: 21500, notes: 'The rear-wheel-drive car has a 57kWh battery, the long-range one 75kWh. Most popular EV in UK. Tesla price cuts in 2023-24 pushed down used values considerably.' },
+  'tesla model y': { thermal: 'liquid', batteryKwh: 75, dcChargeKw: 170, wltpMiles: 373, degradationPctPerYear: 1.8, typicalUsedPrice2026: 25500, notes: 'The rear-wheel-drive car has a 57kWh battery, the long-range one 75kWh. Most popular EV in UK. Tesla price cuts in 2023-24 pushed down used values considerably.' },
 
   // ── TOYOTA ───────────────────────────────────────────────────────────────
 
@@ -324,7 +324,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
   // ── VOLKSWAGEN ───────────────────────────────────────────────────────────
 
   'volkswagen id.3': { thermal: 'liquid', batteryKwh: 58, dcChargeKw: 135, wltpMiles: 266, degradationPctPerYear: 1.8, typicalUsedPrice2026: 14250, notes: 'Early 2020 models had software issues now resolved via OTA updates.' },
-  'volkswagen id.4': { thermal: 'liquid', batteryKwh: 77, dcChargeKw: 135, wltpMiles: 298, degradationPctPerYear: 1.8, typicalUsedPrice2026: 19750 },
+  'volkswagen id.4': { thermal: 'liquid', batteryKwh: 77, dcChargeKw: 135, wltpMiles: 298, degradationPctPerYear: 1.8, typicalUsedPrice2026: 20000 },
   'volkswagen id.5': { thermal: 'liquid', batteryKwh: 77, dcChargeKw: 135, wltpMiles: 298, degradationPctPerYear: 1.8, typicalUsedPrice2026: 25500 },
   'volkswagen id.7': { thermal: 'liquid', batteryKwh: 86, dcChargeKw: 175, wltpMiles: 435, degradationPctPerYear: 1.8, typicalUsedPrice2026: 38000 },
   'volkswagen id.buzz': { thermal: 'liquid', batteryKwh: 77, dcChargeKw: 135, wltpMiles: 263, degradationPctPerYear: 1.8, typicalUsedPrice2026: 32500 },
@@ -433,7 +433,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
   'lotus eletre': { thermal: 'liquid', batteryKwh: 102, dcChargeKw: 350, wltpMiles: 373, degradationPctPerYear: 1.8, typicalUsedPrice2026: 58000, notes: 'Hyper SUV. 600+ hp versions available. Very low UK volumes.' },
 
   // ── MG ───────────────────────────────────────────────────────────────────
-  'mg 5': { thermal: 'liquid', batteryKwh: 61, dcChargeKw: 87, wltpMiles: 250, degradationPctPerYear: 2.0, typicalUsedPrice2026: 16000, notes: 'Estate EV — unique body style. 2022 refresh added larger battery.' },
+  'mg 5': { thermal: 'liquid', batteryKwh: 61, dcChargeKw: 87, wltpMiles: 250, degradationPctPerYear: 2.0, typicalUsedPrice2026: 13750, notes: 'Estate EV — unique body style. 2022 refresh added larger battery.' },
 
   // ── POLESTAR ─────────────────────────────────────────────────────────────
   'polestar 4': { thermal: 'liquid', batteryKwh: 94, dcChargeKw: 200, wltpMiles: 311, degradationPctPerYear: 1.8, typicalUsedPrice2026: 38500, notes: 'Coupe SUV EV, no rear window. New to UK from 2024.' },
@@ -441,7 +441,7 @@ export const EV_DATA: Record<string, EVSpecs> = {
 
   // ── RENAULT ──────────────────────────────────────────────────────────────
   'renault fluence': { thermal: 'liquid', batteryKwh: 22, dcChargeKw: null, wltpMiles: 115, degradationPctPerYear: 3.0, typicalUsedPrice2026: 2250, notes: 'Early 2012–2015 EV saloon. Very old tech, rapid battery degradation expected.' },
-  'renault twingo e-tech': { thermal: 'air', batteryKwh: 22, dcChargeKw: null, wltpMiles: 143, degradationPctPerYear: 2.5, typicalUsedPrice2026: 9750, notes: 'Rear-motor city EV. Air-cooled battery — degrades faster in hot climates. AC charging only (no DC).' },
+  'renault twingo e-tech': { thermal: 'air', batteryKwh: 22, dcChargeKw: null, wltpMiles: 143, degradationPctPerYear: 2.5, typicalUsedPrice2026: 11250, notes: 'Rear-motor city EV. Air-cooled battery — degrades faster in hot climates. AC charging only (no DC).' },
 
   // ── SMART ────────────────────────────────────────────────────────────────
   'smart fortwo electric': { thermal: 'liquid', batteryKwh: 17.6, dcChargeKw: null, wltpMiles: 84, degradationPctPerYear: 2.2, typicalUsedPrice2026: 6250, notes: 'City-only range. AC charging only. Good for urban use.' },

@@ -1984,7 +1984,7 @@ export const fetchCarReportCombined = async (
           // Network error or timeout — fall through to static anchors silently
         }
         if (!icePriceBlock) {
-          // Static fallback: manually-calibrated anchors used when Redis has no entry for this car
+          // Fallback: AutoScout's own estimates, used when Redis has no entry for this car
           const { buildICEPriceBlock } = await import('../data/priceAnchors');
           icePriceBlock = buildICEPriceBlock(baseCarName);
         }
@@ -2100,7 +2100,7 @@ export const fetchCarReportCombined = async (
     ` : `
     CRITICAL RULES:
     1. Base ALL answers on real UK market knowledge (2023-2026 data)
-    2. For prices, use ACTUAL AutoTrader/CarGuru patterns from your training data
+    2. For prices, start from the estimated price given below, and call prices estimates
     3. Use UK-specific retention curves (NOT US depreciation patterns)
     4. Check against known common faults for this specific model if you're aware of any
     5. Be honest about data confidence - don't make up precise numbers if uncertain
@@ -2134,7 +2134,7 @@ export const fetchCarReportCombined = async (
     - 3 ${isWorstCar ? 'BETTER alternatives they should buy instead (safer, more reliable options)' : 'other cars they should check out (genuinely comparable alternatives)'}
 
     THEN the right-column data:
-    - 3 different trim levels with ACCURATE January 2026 UK used prices (check AutoTrader/Motorway current listings for 2019-2020 models)
+    - 3 different trim levels with estimated UK used prices, consistent with the estimated price below
     - Future depreciation curve (REQUIRED even for budget cars — buyers need to know what they'll get when they sell): Show what this car will be worth from 2026 through 2030. Start "2026" at the CURRENT market value for this age/mileage/budget (e.g. if the car costs £9,000 today, start at 9000). Project realistic UK used-car values for "2027", "2028", "2029", "2030". Budget cars depreciate more slowly in absolute £ terms — a £9k car might drop £800/yr, not £5,000/yr.
 
     PRICING (February 2026 UK used market — AI training data is stale, ALWAYS use these anchors):
@@ -3162,7 +3162,7 @@ Give me JSON with:
 - How much value it's already lost since new (for context)
 - Roughly how much it'll lose per year going forward from 2026
 - Why now's a decent time to buy (or not)
-- Top 3 versions/trims with ACCURATE January 2026 UK market prices (check real AutoTrader listings for this car - don't overestimate!)
+- Top 3 versions/trims with estimated UK used prices (don't overestimate!)
 - For each trim, show: trim name (e.g., "Icon Tech"), typical used price for 2019-2020 models, and key features
 - 3 realistic listings you might actually find (use sites like Cinch, Motorway, AutoTrader, CarGurus)
 
@@ -3181,7 +3181,7 @@ Why prices are lower:
 - Economic pressures forcing lower dealer prices
 
 **VERIFICATION STEPS:**
-1. Check real AutoTrader/Motorway listings for this exact car
+1. Start from the estimated price if one is given
 2. Reduce your estimate by 20% if it's an EV aged 4+ years
 3. Use SPECIFIC trim names (e.g., "Long Range", "Standard Range Plus")
 4. Price differences between trims: £1,000-£3,000 max

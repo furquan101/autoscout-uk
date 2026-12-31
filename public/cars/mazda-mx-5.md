@@ -6,70 +6,70 @@ Live interactive report: https://autoscout.fyi/cars/mazda-mx-5
 
 ## Verdict
 
-- **Best value year**: 2019
-- **Ideal trim**: Sport Nav+
+- **Best value year**: 2020
+- **Ideal trim**: Sport Nav+ 2.0
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
 - **Target price**: £14,000
 
 ## Why this model
 
-The Mazda MX-5 is a fantastic choice if you're looking for pure driving fun without breaking the bank. It's renowned for its superb handling, lightweight design, and engaging driving experience. Plus, Mazdas are generally very reliable and relatively cheap to run, making it a sensible sports car that's a joy to own.
+The Mazda MX-5 is a fantastic choice if you're looking for a fun, reliable, and relatively affordable sports car. It's known for its superb handling, engaging driving experience, and bulletproof reliability. Plus, it holds its value really well, so you won't lose a huge amount when you decide to sell it on. It's a proper driver's car that won't break the bank to run.
 
 ## What you should pay
 
-Our estimated price for a 3-4 year old Mazda MX-5 2.0 Sport Nav+ (2020 model, 30-50k miles) is around £14,000 in the current UK market (Feb 2026). This reflects a healthy depreciation from new but good retention for a sports car. Prices can vary by a few thousand depending on exact mileage, condition, and specific options, but aiming for this figure will get you a solid example.
+As a rough estimate, expect to pay around £14,000 for a 2020 Mazda MX-5 Sport Nav+ 2.0 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The Sport Nav+ (or GT Sport Tech, its later equivalent) is definitely the sweet spot. It comes with all the goodies like heated leather seats, sat-nav, Bose sound system, and crucial safety tech, without pushing the price too high. The 2.0L engine is also highly recommended over the 1.5L for its extra power and liveliness, especially on UK roads, and includes a limited-slip differential for even better handling.
+The Sport Nav+ 2.0 is the sweet spot. You get the more powerful 2.0-litre engine, which makes a big difference to the driving experience, especially on open roads. It also comes packed with great features like sat-nav, heated leather seats, and a Bose sound system, making it comfortable for longer journeys without losing that raw sports car feel. It's a great balance of performance and creature comforts.
 
 ## What to check before you buy
 
-- Minor rust on older models (check sills and arches)
-- Soft top wear or leaks (inspect seals carefully)
-- Brake caliper seizing (especially rears if not used regularly)
-- Infotainment glitches (less common, but worth checking)
+- While generally very reliable, it's worth checking for a few things. On earlier ND models (pre-2018 facelift), some owners reported a slightly notchy gearbox, though it's not a widespread fault.
+- Also, check for any signs of rust on suspension components, especially if the car has been driven through salty winters.
+- Always make sure the roof mechanism (if it's an RF model) operates smoothly and quietly.
+- Infotainment can sometimes be a bit slow, but that's a minor niggle.
 
 ## Running costs
 
-Fuel costs for the 2.0L engine are around 17p per mile (based on 40 mpg and current petrol prices). Road tax (VED) for a 2020 2.0L model is typically around £190 per year. Insurance can vary quite a bit, but expect to pay roughly £400-£800 annually depending on your age, location, and driving history. Overall, it's quite affordable for a sports car.
+Running costs for the 2.0-litre MX-5 are quite reasonable for a sports car. You can expect real-world MPG of around 40-42 mpg, which is pretty good. Road tax (VED) for a 2020 model will be around £180-£190 per year. Insurance-wise, it typically falls into group 28-30, so it's not prohibitively expensive but definitely worth getting a quote. Servicing is generally affordable with Mazda's good reputation for reliability.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
-- **Horsepower**: 181 bhp (2.0L engine)
-- **Mpg**: 40-42 mpg combined
-- **Reliability Score**: Excellent
+- **Mpg**: 40-42 mpg
+- **Horsepower**: 181 bhp
 - **Safety Rating**: 4-star Euro NCAP (2015)
+- **Reliability Score**: Excellent
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE-L (1.5L) | £23,000 | £11,350 | 16" alloy wheels; LED headlights; Air conditioning |
-| Sport Nav+ (2.0L) | £27,000 | £14,150 | 17" alloy wheels; Heated leather seats; Bose sound system |
-| GT Sport Tech (2.0L) | £29,000 | £15,800 | Adaptive LED headlights; Nappa leather upholstery; Reversing camera |
+| SE-L 1.5 | £23,000 | £11,750 | 16-inch alloy wheels; LED headlights; 7-inch infotainment with Apple CarPlay/Android Auto |
+| Sport Nav+ 2.0 | £27,000 | £14,000 | 17-inch alloy wheels; Limited Slip Differential (LSD); Bilstein dampers |
+| GT Sport Nav+ 2.0 | £29,000 | £15,400 | Unique 17-inch alloy wheels; Nappa leather upholstery; Body-coloured wing mirrors |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
 | 2026 | £14,000 | 0% |
-| 2027 | £13,150 | 5.9% |
-| 2028 | £12,500 | 5% |
-| 2029 | £11,900 | 5% |
-| 2030 | £11,400 | 4% |
+| 2027 | £13,100 | 6.35% |
+| 2028 | £12,400 | 11.56% |
+| 2029 | £11,750 | 16.18% |
+| 2030 | £11,150 | 20.23% |
 
-Buying a 3-5 year old MX-5 means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a smart buy for long-term ownership. The MX-5's strong reputation and desirability help it retain value better than many other sports cars.
+Buying a 2020 model means the steepest part of its depreciation curve has already passed. MX-5s hold their value remarkably well, especially well-maintained examples. You're getting a car that's still relatively modern but at a significantly reduced price compared to new, and it will continue to depreciate at a much slower rate in the coming years, making it a smart buy for long-term ownership.
 
-Total value lost since new: 18.55%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 
-- Toyota GT86 / Subaru BRZ
-- BMW Z4 (E89 generation)
-- Audi TT Roadster
+- Toyota GT86/Subaru BRZ
+- Fiat 124 Spider
+- BMW Z4 (older generation)
 
 ---
 

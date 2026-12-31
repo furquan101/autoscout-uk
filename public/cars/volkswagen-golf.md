@@ -7,68 +7,68 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-golf
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: Life
-- **Target mileage**: 30,000–50,000 miles
+- **Ideal trim**: Life 1.5 TSI
+- **Target mileage**: 35,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,750
+- **Target price**: £12,500
 
 ## Why this model
 
-The Volkswagen Golf is a fantastic all-rounder, and a 2021 model hits a real sweet spot for value. It's known for its refined driving experience, comfortable interior, and solid build quality. It's practical enough for families, yet still feels agile and enjoyable to drive. Plus, VWs tend to hold their value well, making it a smart long-term choice.
+The Volkswagen Golf is a fantastic all-rounder, known for its comfortable ride, quality interior, and solid build. It's a popular choice in the UK for a reason – it's practical, drives well, and holds its value reasonably. The 2021 model, specifically the Mk8, offers modern tech and improved efficiency over previous generations, making it a smart used buy.
 
 ## What you should pay
 
-As a rough estimate, a 2021 Golf Life 1.5 TSI with around 30-50k miles typically sells for around £12,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections.
+As a rough estimate, expect to pay around £12,500 for a 2021 Volkswagen Golf Life 1.5 TSI with 35,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The 'Life' trim offers the best balance of features and value. It comes with essentials like adaptive cruise control, front and rear parking sensors, LED headlights, and a decent infotainment system with Apple CarPlay/Android Auto. You get a lot of comfort and tech without paying a premium for the sportier or more luxurious trims, which often don't add much to the everyday driving experience or resale value.
+The Life trim is a great sweet spot. It comes with a good level of standard equipment like adaptive cruise control, front and rear parking sensors, and a decent infotainment system, without pushing the price up too much like the R-Line or Style trims. The 1.5 TSI engine is efficient and offers enough power for most driving, making it a balanced choice for everyday use.
 
 ## What to check before you buy
 
-- Infotainment system glitches (early software versions)
-- Minor electrical gremlins
-- DSG gearbox hesitation (less common on newer models, but worth checking service history)
+- Early Mk8 models had some software glitches, especially with the infotainment system, so check everything works smoothly.
+- Some 1.5 TSI engines experienced a slight hesitation or 'kangarooing' at low speeds, which was often fixed with a software update.
+- Listen for any unusual noises from the suspension or brakes during a test drive.
 
 ## Running costs
 
-For a 2021 1.5 TSI petrol Golf, here's what you can expect: Fuel costs will be around 17p per mile, so if you drive 10,000 miles a year, that's about £1,700. Road tax (VED) for cars registered after April 2017 is a flat £190 per year. Insurance varies wildly, but budget anywhere from £500-£900 annually depending on your age, location, and driving history. Servicing and maintenance will likely be in the region of £300-£500 per year.
+Overall, running costs are reasonable for a family hatchback. Fuel economy is decent for a petrol engine (expect 38-42 mpg in real-world driving). VED (road tax) for a 2021 petrol Golf will be around £180 per year. Insurance groups typically range from 14-20 for the 1.5 TSI, so it should be relatively affordable, but always get a quote. Parts are readily available, keeping servicing costs manageable.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
+- **Mpg**: 38-42 mpg
 - **Horsepower**: 130-150 hp
-- **Mpg**: 37-42 mpg
-- **Reliability Score**: Good
 - **Safety Rating**: 5-star Euro NCAP
+- **Reliability Score**: Good
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Life | £24,500 | £12,750 | 16-inch alloy wheels; Adaptive Cruise Control (ACC); Front and rear parking sensors |
-| Style | £26,800 | £14,400 | 17-inch 'Belmont' alloy wheels; LED Plus headlights; Dynamic Light Assist |
-| R-Line | £28,900 | £15,650 | 17-inch 'Valencia' alloy wheels; R-Line styling pack (sportier bumpers, side skirts); Sports suspension |
+| Life 1.5 TSI | £24,000 | £12,500 | Adaptive Cruise Control; Front & Rear Parking Sensors; 10-inch 'Discover Media' Infotainment |
+| Style 1.5 TSI | £27,000 | £14,750 | Matrix LED Headlights; 17-inch Alloy Wheels; Three-zone Climate Control |
+| R-Line 1.5 TSI | £29,500 | £16,500 | Sportier Styling; Lowered Sports Suspension; 17-inch 'Valencia' Alloy Wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,750 | 100% |
-| 2027 | £11,850 | 93% |
-| 2028 | £11,050 | 86.5% |
-| 2029 | £10,150 | 79.5% |
-| 2030 | £9,350 | 73.2% |
+| 2026 | £12,500 | 0% |
+| 2027 | £11,500 | 8% |
+| 2028 | £10,650 | 7.8% |
+| 2029 | £9,800 | 7.6% |
+| 2030 | £9,100 | 7.3% |
 
-Buying a 3-4 year old Golf like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much more financially sensible purchase. You'll still see some depreciation, but it won't be as steep as buying new.
+The Golf tends to hold its value well for the first few years, but the steepest depreciation often occurs in the first 3-5 years. Buying a 3-4 year old model like the 2021 Golf means someone else has taken the biggest hit. From this point, the depreciation curve flattens out, offering better value retention for the next few years compared to buying new.
 
 Total value lost since new: 48%.
 
 ## Alternatives to consider
 
 - [Ford Focus](https://autoscout.fyi/cars/ford-focus.md)
-- [Vauxhall Astra](https://autoscout.fyi/cars/vauxhall-astra.md)
-- [Audi A3](https://autoscout.fyi/cars/audi-a3.md)
+- [Skoda Octavia](https://autoscout.fyi/cars/skoda-octavia.md)
+- [SEAT Leon](https://autoscout.fyi/cars/seat-leon.md)
 
 ---
 

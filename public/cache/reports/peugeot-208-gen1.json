@@ -1,157 +1,128 @@
 {
   "carName": "Peugeot 208",
   "slug": "peugeot-208-gen1",
-  "generationContext": "1st Generation (2012\u20132019)",
-  "generatedAt": "2026-03-25T12:35:36.401Z",
-  "expiresAt": "2026-08-26T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "1st Generation (2012–2019)",
+  "generatedAt": "2026-11-21T16:49:45.334Z",
+  "expiresAt": "2027-03-24T16:49:45.334Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Peugeot 208",
-      "year": 2017,
+      "year": 2016,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "82-110 hp",
-        "mpg": "38-42 mpg (real-world)",
+        "mpg": "38-42 mpg",
+        "horsepower": "82hp",
+        "safetyRating": "5 stars (Euro NCAP 2012)",
         "reliabilityScore": "Average",
-        "safetyRating": "5 Stars (Euro NCAP 2012)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2016",
+        "idealTrim": "Allure",
+        "idealMileage": "60,000–75,000 miles",
+        "maxOwners": 3,
+        "targetPrice": 4750,
+        "modelReasoning": "The 1st generation Peugeot 208 (2012-2019) is a solid choice if you're looking for a stylish and economical supermini. The 2016 model year is a sweet spot because it benefits from the mid-cycle facelift, which brought in improved engines (like the efficient 1.2 PureTech), updated infotainment, and minor styling tweaks. It's a great city car that's also comfortable enough for longer journeys, offering a good balance of practicality and French flair.",
+        "trimReasoning": "The Allure trim offers the best value for money. It comes with a decent amount of kit as standard, including a 7-inch touchscreen with DAB radio and Bluetooth, alloy wheels, rear parking sensors, automatic lights and wipers, and dual-zone climate control. You get a much more premium feel than the entry-level models without paying a significant premium for the top-spec GT Line.",
+        "commonIssues": [
+          "Timing belt issues on 1.2 PureTech engines (it's a 'wet belt' design that can degrade if not serviced correctly – check service history carefully).",
+          "Suspension knocks or creaks, particularly from the front.",
+          "Infotainment system glitches or slow response.",
+          "Some reports of electrical gremlins, so check all lights and features work."
+        ],
+        "runningCosts": "This 1.2 PureTech petrol model is generally cheap to run, offering real-world fuel economy of around 38-42 mpg. For models registered before April 2017 (like our recommended 2016 year), Vehicle Excise Duty (road tax) is very low, typically around £20-£30 per year. Insurance groups for the 208 are generally low (8-15), making it an affordable car to insure, especially for younger drivers.",
         "alternatives": [
-          "Ford Fiesta (1.0 EcoBoost)",
+          "Ford Fiesta",
           "Vauxhall Corsa",
           "Renault Clio"
         ],
-        "bestValueYear": "2017",
-        "commonIssues": [
-          "Timing belt issues (wet belt system on 1.2 PureTech engines can degrade if incorrect oil is used or extended service intervals are followed, leading to blockages and engine damage)",
-          "Suspension components (wear on bushes, drop links, and shock absorbers, especially on rough UK roads)",
-          "Electrical gremlins (minor issues with infotainment, sensors, or warning lights)",
-          "Water pump leaks (can lead to overheating if not caught early)"
-        ],
-        "idealMileage": "40,000\u201360,000 miles",
-        "idealTrim": "Allure",
-        "maxOwners": 3,
-        "modelReasoning": "The 1st Generation Peugeot 208 (2012-2019) is a stylish and economical supermini, perfect for city driving and shorter commutes. It's known for its comfortable ride, distinctive interior (especially the small steering wheel and high-mounted instrument cluster), and efficient PureTech petrol engines. Choosing a late 1st gen model like a 2017 car means you get the benefit of any mid-cycle improvements and a significant drop in depreciation compared to newer models, making it a solid choice for a budget-conscious buyer.",
-        "priceAnalysis": "For a 2017 Peugeot 208 Allure 1.2 PureTech with around 40,000-60,000 miles, you should aim to pay around \u00a37,800. Prices for the 1st generation have stabilised significantly, offering great value. While the newer 2nd generation 208 (from 2020 onwards) commands higher prices, the 1st gen offers a very similar practical package for much less money. Always compare prices across AutoTrader and Motors.co.uk and be prepared to negotiate, especially if the car has been on the market for a while.",
-        "runningCosts": "Running costs for a 1.2 PureTech petrol 208 are generally low. Fuel will be your biggest expense; at current UK petrol prices (~\u00a31.45/litre), achieving 40 mpg means you're looking at roughly 16.5 pence per mile. For 10,000 miles a year, that's about \u00a31,650 in fuel. Vehicle Excise Duty (road tax) for a 2017 1.2 PureTech model is \u00a3150 per year. Insurance costs will vary based on your age, location, and driving history, but the 208 generally falls into lower insurance groups, making it relatively affordable.",
-        "targetPrice": 7800,
-        "trimReasoning": "The Allure trim is the sweet spot for the 1st generation 208. It adds desirable features over the entry-level Access A/C and Active trims, such as alloy wheels, a touchscreen infotainment system with Apple CarPlay/Android Auto (on later models), automatic headlights and wipers, and rear parking sensors. These features significantly improve the driving experience and resale value without pushing the price up too much, making it the best value for money."
+        "priceAnalysis": "As a rough estimate, expect to pay around £4,750 for a 2016 Peugeot 208 Allure with 60,000–75,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Access A/C",
+          "priceNew": 12000,
+          "priceUsed": 3550,
           "features": [
             "Air conditioning",
-            "DAB radio",
             "Electric front windows",
-            "Remote central locking"
-          ],
-          "name": "Access A/C",
-          "priceNew": 13000,
-          "priceUsed": 6500
+            "Remote central locking",
+            "DAB radio"
+          ]
         },
         {
+          "name": "Active",
+          "priceNew": 13500,
+          "priceUsed": 4350,
           "features": [
-            "16-inch alloy wheels",
-            "7-inch touchscreen with Apple CarPlay/Android Auto (later models)",
-            "Automatic headlights and wipers",
-            "Rear parking sensors",
-            "LED daytime running lights"
-          ],
+            "7-inch touchscreen",
+            "Bluetooth connectivity",
+            "Cruise control",
+            "15-inch alloy wheels"
+          ]
+        },
+        {
           "name": "Allure",
-          "priceNew": 15500,
-          "priceUsed": 7800
-        },
-        {
+          "priceNew": 15000,
+          "priceUsed": 4750,
           "features": [
-            "17-inch alloy wheels",
-            "Sportier styling (body kit, red stitching)",
-            "Satellite navigation",
-            "Reversing camera",
-            "Part-leather seats"
-          ],
-          "name": "GT Line",
-          "priceNew": 17500,
-          "priceUsed": 9000
+            "Rear parking sensors",
+            "Automatic lights and wipers",
+            "Dual-zone climate control",
+            "LED daytime running lights",
+            "16-inch alloy wheels"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 700,
         "curve": [
           {
-            "percentage": 100,
-            "value": 7800,
-            "year": "2026"
+            "year": "2026",
+            "value": 4750,
+            "percentage": 0
           },
           {
-            "percentage": 90,
-            "value": 7020,
-            "year": "2027"
+            "year": "2027",
+            "value": 4300,
+            "percentage": 10
           },
           {
-            "percentage": 81,
-            "value": 6318,
-            "year": "2028"
+            "year": "2028",
+            "value": 3900,
+            "percentage": 18.3
           },
           {
-            "percentage": 73,
-            "value": 5686,
-            "year": "2029"
+            "year": "2029",
+            "value": 3550,
+            "percentage": 25
           },
           {
-            "percentage": 66,
-            "value": 5117,
-            "year": "2030"
+            "year": "2030",
+            "value": 3350,
+            "percentage": 30
           }
         ],
-        "sweetSpotReasoning": "Buying a 2017 model means you're purchasing a car that has already gone through its steepest depreciation curve. The value loss from this point onwards will be much slower in percentage terms, making it a smart buy if you plan to keep the car for a few years. You'll lose less money annually compared to buying a much newer car.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 68,
+        "annualProjectedLoss": 350,
+        "sweetSpotReasoning": "The Peugeot 208 from this generation has already taken its biggest depreciation hit. From 2026 onwards, its value will decline more slowly in absolute terms, making it a relatively stable purchase for long-term ownership. You're buying it at a point where the steepest part of the depreciation curve is behind it."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 52000,
-          "price": 7695,
-          "source": "AutoTrader",
-          "title": "2017 Peugeot 208 1.2 PureTech Allure 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/example1"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 48500,
-          "price": 7999,
-          "source": "Motors.co.uk Dealer",
-          "title": "2017 Peugeot 208 1.2 PureTech Allure Premium 5dr",
-          "url": "https://www.motors.co.uk/car-details/example2"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 61000,
-          "price": 7250,
-          "source": "Independent Dealer",
-          "title": "2017 Peugeot 208 1.2 PureTech Active 5dr",
-          "url": "https://www.cargurus.co.uk/car-details/example3"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

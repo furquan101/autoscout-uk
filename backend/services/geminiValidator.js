@@ -542,19 +542,19 @@ export const enhanceCarsWithGemini = async (topCars) => {
 
     const carNames = topCars.map(car => car.name).join(', ');
 
-    const prompt = `You are a UK car market expert with access to real-time UK used car pricing data (AutoTrader, Motorway, Cazoo, etc.). For these top recommended used cars, provide accurate UK market insights:
+    const prompt = `You are a UK car market expert . For these top recommended used cars, provide accurate UK market insights:
 
 Cars: ${carNames}
 
-For each car, provide ACCURATE data based on current UK used car market (January 2026):
+For each car, give your best estimate:
 1. **Recommended variant/trim**: The best trim level to buy used (e.g., "1.0 TSI SE", "2.0 TDI Sport", "Icon Tech")
 2. **Recommended year**: Specific year or year range (e.g., "2020-2021", "2019")
-3. **Accurate used price**: Current market price for the recommended variant/year in GBP (single price, not range - use average of actual listings)
+3. **Estimated used price**: Your best estimate for the recommended variant/year in GBP (single price, not range)
 4. **Price context**: Brief note about the price (e.g., "3-4 year old, 30k-50k miles")
 5. Why it's popular in the UK
 6. Common UK-specific considerations
 
-IMPORTANT: Prices must be ACCURATE based on real UK market data. Research actual listings for the recommended variant and year.
+IMPORTANT: Prices are estimates. Don't describe them as market data or real listings.
 
 Return JSON array:
 [

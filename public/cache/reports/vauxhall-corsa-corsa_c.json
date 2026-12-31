@@ -1,158 +1,130 @@
 {
   "carName": "Vauxhall Corsa",
   "slug": "vauxhall-corsa-corsa_c",
-  "generationContext": "Corsa C (2000\u20132006)",
-  "generatedAt": "2026-03-25T07:41:30.181Z",
-  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "generationContext": "Corsa C (2000–2006)",
+  "generatedAt": "2026-11-21T16:34:12.330Z",
+  "expiresAt": "2027-03-23T16:34:12.330Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Vauxhall Corsa",
-      "year": 2004,
+      "year": 2005,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "75-90 hp",
-        "mpg": "35-45 mpg (real-world)",
-        "reliabilityScore": "Average",
-        "safetyRating": "4 Stars (Euro NCAP 2002)"
+        "mpg": "38-42 mpg (petrol)",
+        "horsepower": "80 hp",
+        "safetyRating": "4-star Euro NCAP (adult occupant, 2002)",
+        "reliabilityScore": "Average for its age, with known common issues",
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Ford Fiesta (Mk5)",
-          "Peugeot 206",
-          "Renault Clio (Mk2)"
-        ],
-        "bestValueYear": "2004",
-        "commonIssues": [
-          "Electric power steering pump failure",
-          "Coil pack failure causing misfires",
-          "Rust, especially around wheel arches and sills",
-          "ABS sensor issues",
-          "Water ingress into the cabin (door seals, pollen filter housing)"
-        ],
-        "idealMileage": "80,000\u2013120,000 miles",
-        "idealTrim": "SXi",
+        "bestValueYear": "2005",
+        "idealTrim": "1.2 SXi",
+        "idealMileage": "80,000–100,000 miles",
         "maxOwners": 4,
-        "modelReasoning": "The Vauxhall Corsa C (2000-2006) is a fantastic choice if you're looking for a super affordable, simple, and generally reliable first car or a cheap runabout. It's easy to drive, parts are plentiful and cheap, and most mechanics know them inside out. It's not going to win any races, but it's a solid, no-frills option for getting from A to B without breaking the bank. We're recommending a 2004 model as it benefits from the mid-cycle facelift, which brought some minor styling tweaks and often meant earlier build issues were ironed out.",
-        "priceAnalysis": "For a Vauxhall Corsa C from 2004, you're looking at a very budget-friendly purchase. Unlike newer cars, these models have largely bottomed out in depreciation. Prices for a decent example in 2026 typically range from \u00a3800 to \u00a31,800, depending heavily on condition, mileage, and service history. Don't expect pristine, but a well-maintained one will offer excellent value. The target price reflects a good, usable example, not a project car.",
-        "runningCosts": "Running costs for a Corsa C are generally low. Fuel for a 1.2L or 1.4L petrol engine will be around 40p per mile, assuming 40mpg and current petrol prices of around \u00a31.55/litre. Road tax (VED) for a 2004 model will likely be in the \u00a3180-\u00a3210 per year bracket, depending on its specific CO2 emissions. Insurance is typically very cheap, especially for older models, making it a popular choice for new drivers. Maintenance costs are low due to readily available and inexpensive parts.",
-        "targetPrice": 1200,
-        "trimReasoning": "The SXi trim is our pick because it offers a nice balance of features without a significant price premium. You typically get alloy wheels, front fog lights, a sportier interior, and sometimes air conditioning, which makes it feel a bit more modern and comfortable than the basic trims like 'Life' or 'Club'. It's still very common on the used market, so you'll have plenty of choice, and it doesn't suffer from the higher insurance premiums that some of the more powerful 'SRi' models might have had."
+        "targetPrice": 1000,
+        "modelReasoning": "The Vauxhall Corsa C (2000-2006) is a fantastic choice if you're looking for a super affordable, no-frills first car or a cheap runabout. It's easy to drive, parts are plentiful and cheap, and it's generally simple to maintain. The 2005 model year is a sweet spot as it benefits from later production refinements, ironing out some of the earlier Corsa C niggles, while still being incredibly budget-friendly.",
+        "trimReasoning": "The 1.2 SXi trim offers a good balance of features without pushing the price up too much. You usually get a slightly sportier look with alloy wheels, front fog lights, and a comfier interior with better seats compared to the basic models. The 1.2-litre engine is economical enough for city driving and handles motorways okay, making it a versatile choice.",
+        "commonIssues": [
+          "Electric power steering can fail, making steering very heavy. Listen for unusual noises or stiffness.",
+          "Engine Control Unit (ECU) failures are known, leading to various engine warning lights or poor running.",
+          "Timing chain issues on the 1.0L and 1.2L engines can cause rattling noises, especially on startup. Get this checked as it can be costly.",
+          "Rust can appear on wheel arches, sills, and around the fuel filler cap. Check these areas thoroughly.",
+          "Worn suspension components (bushes, springs, shock absorbers) are common due to age. Listen for knocks over bumps."
+        ],
+        "runningCosts": "Running a Corsa C is generally very cheap. The 1.2-litre petrol engine is economical, typically achieving 38-42 mpg in real-world driving. Road tax (VED) for a 2005 1.2L Corsa will be in a low band, usually around £160-£190 per year. Insurance groups are very low, often group 3-5, making it ideal for new drivers. Parts are readily available and inexpensive, and most independent garages are familiar with them, keeping servicing costs down.",
+        "alternatives": [
+          "Ford Fiesta (Mk5, 2002-2008)",
+          "Renault Clio (Mk2, 1998-2005)",
+          "Peugeot 206 (1998-2009)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £1,000 for a 2005 Vauxhall Corsa 1.2 SXi with 80,000–100,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "1.0 Life",
+          "priceNew": 9000,
+          "priceUsed": 600,
           "features": [
             "Power steering",
             "CD player",
-            "Central locking",
-            "Driver's airbag"
-          ],
-          "name": "Life",
-          "priceNew": 9500,
-          "priceUsed": 750
+            "Driver's airbag",
+            "Central locking"
+          ]
         },
         {
+          "name": "1.2 SXi",
+          "priceNew": 10500,
+          "priceUsed": 1000,
           "features": [
             "Alloy wheels",
             "Front fog lights",
             "Sport seats",
             "Electric front windows",
-            "Air conditioning (optional)"
-          ],
-          "name": "SXi",
-          "priceNew": 11000,
-          "priceUsed": 1200
+            "Remote central locking"
+          ]
         },
         {
+          "name": "1.4 Design",
+          "priceNew": 11500,
+          "priceUsed": 1150,
           "features": [
-            "Alloy wheels",
-            "Body-coloured door handles/mirrors",
             "Air conditioning",
-            "Electric windows",
-            "Remote central locking"
-          ],
-          "name": "Design",
-          "priceNew": 12000,
-          "priceUsed": 1500
+            "Alloy wheels",
+            "Electric front windows",
+            "Body-coloured door handles/mirrors",
+            "CD player with steering wheel controls"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 50,
         "curve": [
           {
-            "percentage": 0,
-            "value": 1200,
-            "year": "2026"
-          },
-          {
-            "percentage": 4,
-            "value": 1150,
-            "year": "2027"
-          },
-          {
-            "percentage": 8,
-            "value": 1100,
-            "year": "2028"
-          },
-          {
-            "percentage": 12,
-            "value": 1050,
-            "year": "2029"
-          },
-          {
-            "percentage": 17,
+            "year": "2026",
             "value": 1000,
-            "year": "2030"
+            "percentage": 0
+          },
+          {
+            "year": "2027",
+            "value": 850,
+            "percentage": 15
+          },
+          {
+            "year": "2028",
+            "value": 700,
+            "percentage": 30
+          },
+          {
+            "year": "2029",
+            "value": 550,
+            "percentage": 45
+          },
+          {
+            "year": "2030",
+            "value": 400,
+            "percentage": 60
           }
         ],
-        "sweetSpotReasoning": "For a car of this age, the depreciation curve has largely flattened out. You're buying at the bottom of the market, meaning you won't lose much money in absolute terms over the next few years. The sweet spot is now, as long as you find a well-maintained example, as its value is unlikely to drop significantly further unless it develops major faults.",
-        "totalValueLostPercent": 17
+        "totalValueLostPercent": 90,
+        "annualProjectedLoss": 150,
+        "sweetSpotReasoning": "For a car of this age and price point, the 'sweet spot' for buying is essentially now. It has already undergone the vast majority of its depreciation. While it will continue to lose value, the absolute monetary loss each year is relatively small, making it a very cheap car to own in terms of depreciation."
       },
-      "listings": [
-        {
-          "condition": "Good",
-          "location": "Birmingham",
-          "mileage": 98000,
-          "price": 1350,
-          "source": "AutoTrader",
-          "title": "2004 Vauxhall Corsa 1.2 SXi 3dr",
-          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXXXX"
-        },
-        {
-          "condition": "Fair",
-          "location": "Manchester",
-          "mileage": 115000,
-          "price": 895,
-          "source": "Motors.co.uk Dealer",
-          "title": "2003 Vauxhall Corsa 1.0 Life 5dr",
-          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXXXX"
-        },
-        {
-          "condition": "Excellent",
-          "location": "Bristol",
-          "mileage": 85000,
-          "price": 1695,
-          "source": "Independent Dealer",
-          "title": "2005 Vauxhall Corsa 1.4 Design 5dr",
-          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXXXX"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

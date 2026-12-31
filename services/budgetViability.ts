@@ -61,14 +61,10 @@ export const getFloorPrice = (carName: string): number | null => {
   if (!iceAnchor?.typicalUsedPrice2026) return null;
 
   const typical = iceAnchor.typicalUsedPrice2026;
-  // Calibrated from real AutoTrader UK trade listings (Apr 2026), sorted price-asc.
-  // Floor = ~p5 (5th cheapest listing), filtering out non-runners/salvage outliers.
-  // AT data points: BMW 7 (p5 £3,995 = 14% of £29k), BMW 5 (p5 £1,790 = 8%),
-  // Golf (p5 £895 = 6%), Porsche 911 (p5 £15,100 = 17% of £90k), XC60 (p5 £2,295 = 10%)
-  if (typical >= 50000) return Math.round(typical * 0.12); // luxury: Porsche 911 → ~£10,800
-  if (typical >= 25000) return Math.round(typical * 0.09); // upper-mid: BMW 7 → £2,654 (excludes "Under £2,500")
-  if (typical >= 15000) return Math.round(typical * 0.08); // lower-mid: BMW 5 → £1,859, Golf → £1,239
-  return Math.round(typical * 0.06);                        // budget: Fiesta → £510
+  // Rule of thumb: old, high-mileage examples sell for a small fraction of a
+  // typical one, and that fraction is a bit bigger for expensive cars.
+  if (typical >= 25000) return Math.round(typical * 0.10);
+  return Math.round(typical * 0.07);
 };
 
 /**

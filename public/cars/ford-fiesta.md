@@ -10,65 +10,65 @@ Live interactive report: https://autoscout.fyi/cars/ford-fiesta
 - **Ideal trim**: Titanium
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,000
+- **Target price**: £10,500
 
 ## Why this model
 
-The Ford Fiesta is a fantastic choice for a used car in the UK! It's been a best-seller for years, and for good reason. It's super fun to drive, handles brilliantly on UK roads, and is generally very economical to run. It's also practical enough for daily errands and comfortable for longer trips, making it a great all-rounder. Plus, parts are readily available and most mechanics know them inside out.
+The Ford Fiesta is a fantastic choice for a used car in the UK. It's been a best-seller for years for good reason – it's brilliant to drive, really practical for its size, and generally very reliable. Plus, now that Ford has stopped making them, the supply is finite, which should help them hold their value reasonably well.
 
 ## What you should pay
 
-As a rough estimate, a well-maintained 2021 Ford Fiesta 1.0T EcoBoost Titanium with 30,000-50,000 miles should realistically be bought for around £10,000. Prices can vary by £1,000-£1,500 depending on exact mileage, condition, and optional extras. While Ford discontinued the Fiesta in 2023, this has actually helped its used values hold up quite well as supply is now finite.
+As a rough estimate, expect to pay around £10,500 for a 2021 Ford Fiesta Titanium with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The Titanium trim hits the sweet spot for value and features. It adds nice-to-haves like automatic headlights and wipers, cruise control, climate control, and better infotainment compared to the entry-level Zetec. You get a much more comfortable and convenient car without paying the premium for the sportier ST-Line, which often just adds styling tweaks rather than significant comfort or tech upgrades.
+The Titanium trim hits a sweet spot. You get a lot of nice features like climate control, cruise control, and better infotainment without paying for the sportier ST-Line extras if you don't need them. It feels a bit more premium than the entry-level Zetec but still keeps running costs low.
 
 ## What to check before you buy
 
-- 1.0L EcoBoost 'wet belt' issues (check service history for belt changes)
-- Infotainment (SYNC) system glitches or freezing
-- Rear suspension bushes wear (can cause knocking noises)
-- Water ingress in the boot or around the tailgate
+- Keep an eye out for potential issues with the 1.0 EcoBoost 'wet belt' (though many later models had improvements or extended warranties)
+- Check for any signs of gearbox crunchiness, especially in reverse or first gear
+- Listen for suspension noises over bumps
+- Test all the electrics, as minor glitches can sometimes crop up
 
 ## Running costs
 
-Running a 1.0L EcoBoost petrol Fiesta is pretty affordable. Fuel costs will be around 17-18 pence per mile, assuming current petrol prices and real-world MPG. Road tax (VED) for a 2021 model is a flat £190 per year. Insurance is generally on the lower side for a supermini, making it a good option for those looking to keep costs down.
+Running a 1.0 EcoBoost Fiesta is generally cheap. You can expect real-world fuel economy of around 38-42 mpg. Road tax (VED) for a 2021 model is £180 per year. Insurance groups are typically low, often in groups 8-15, making premiums affordable for most drivers.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
-- **Horsepower**: 99-123 bhp
-- **Mpg**: 37-42 mpg (real-world)
+- **Mpg**: 38-42 mpg
+- **Horsepower**: 100-125 hp
+- **Safety Rating**: 5-star Euro NCAP
 - **Reliability Score**: Good
-- **Safety Rating**: 5 Stars (2017 Euro NCAP)
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Zetec | £17,000 | £8,450 | 8-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; DAB radio |
-| Titanium | £19,000 | £10,000 | Automatic headlights and wipers; Climate control; Cruise control |
-| ST-Line | £20,000 | £11,300 | Sport suspension; Unique ST-Line body styling kit; Sports seats |
+| Zetec | £18,000 | £9,100 | 8-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; 15-inch alloy wheels |
+| Titanium | £20,000 | £10,500 | Climate control; Cruise control; Rear parking sensors |
+| ST-Line | £21,500 | £11,850 | Sport suspension; Unique ST-Line body styling; Sports seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,000 | 100% |
-| 2027 | £8,950 | 89.4% |
-| 2028 | £8,000 | 80% |
-| 2029 | £7,050 | 70.6% |
-| 2030 | £6,100 | 61.2% |
+| 2026 | £10,500 | 0% |
+| 2027 | £9,700 | 7.76% |
+| 2028 | £8,900 | 8.16% |
+| 2029 | £8,100 | 8.89% |
+| 2030 | £7,400 | 8.54% |
 
-Buying a 3-4 year old Fiesta like this 2021 model means you've let the first owner take the biggest hit on depreciation. Fiestas tend to hold their value reasonably well for a supermini, especially now that they're discontinued, making them a solid long-term purchase. You'll still see some value loss, but it's much slower than buying new.
+The Fiesta, especially a popular trim like the Titanium, tends to hold its value quite well, particularly now that it's been discontinued. This means demand for good used examples remains strong. You'll see the biggest drop in value in the first few years, but after 3-5 years, the depreciation curve flattens out significantly. Buying a 2021 model now means you're past the steepest part of that curve, so you won't lose a huge amount when you eventually sell it on.
 
-Total value lost since new: 47%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 
-- [Volkswagen Polo](https://autoscout.fyi/cars/volkswagen-polo.md)
 - [Vauxhall Corsa](https://autoscout.fyi/cars/vauxhall-corsa.md)
+- [Volkswagen Polo](https://autoscout.fyi/cars/volkswagen-polo.md)
 - [Renault Clio](https://autoscout.fyi/cars/renault-clio.md)
 
 ---

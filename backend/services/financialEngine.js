@@ -330,8 +330,7 @@ const calculateFaultDepreciationImpact = (carName, make, engine, year, baseDepre
     });
   });
 
-  // Cap total impact at 10% — AutoTrader validation showed 20% was too aggressive
-  // and caused double-penalisation (reliability score + financial score both penalise faults)
+  // Cap total impact at 10%, because more than that causes double-penalisation (reliability score + financial score both penalise faults)
   const cappedImpact = Math.min(10, totalImpact);
 
   // Log for transparency
@@ -349,9 +348,8 @@ const calculateFaultDepreciationImpact = (carName, make, engine, year, baseDepre
  * Calculate realistic depreciation based on age and fuel type
  * Used as fallback when Gemini returns unrealistic data.
  *
- * Rates calibrated against AutoTrader UK live market data (Feb 2026 benchmark,
- * 23 cars across 4 tiers). Observed actual ICE depreciation at 5yr = 37–51%
- * with a market mean of ~43%. Previous rates were ~5–7pp too aggressive.
+ * Same rule of thumb as scripts/estimatePrices.ts: petrol, diesel and hybrid
+ * cars lose 20% in year one, then 10% a year. It isn't fitted to market data.
  *
  * NOTE: EV adjustments are added separately by calculateEVDepreciation(),
  * so EV base rates here are intentionally conservative to avoid double-counting.
@@ -360,49 +358,24 @@ const calculateRealisticDepreciation = (age, fuelType) => {
   const fuelLower = (fuelType || '').toLowerCase();
   const isElectric = fuelLower === 'electric' || fuelLower === 'ev';
 
-  if (isElectric) {
-    // EV base depreciation (conservative — EV-specific adjustments added later)
-    if (age <= 1) return 13;  // Base 13% + EV adj ≈ 23–28% total
-    if (age <= 2) return 22;  // Base 22% + EV adj ≈ 33–38% total
-    if (age <= 3) return 31;  // Base 31% + EV adj ≈ 43–48% total
-    if (age <= 4) return 38;  // Base 38% + EV adj ≈ 50–55% total
-    if (age <= 5) return 43;  // Base 43% + EV adj ≈ 55–60% total
-    if (age <= 7) return 48;  // Base 48% + EV adj ≈ 60–68% total
-    return 54;                // Base 54% + EV adj ≈ 68–75% total
-  } else {
-    // ICE / Hybrid cars — calibrated to Feb 2026 AutoTrader benchmark
-    // Mean observed depreciation: 5yr = 43%, 6yr = 50%, 8yr = 58%
-    if (age <= 1) return 14;
-    if (age <= 2) return 23;
-    if (age <= 3) return 30;
-    if (age <= 4) return 36;
-    if (age <= 5) return 40;
-    if (age <= 6) return 46;
-    if (age <= 7) return 50;
-    if (age <= 9) return 55;
-    return 60; // Cap at 60% for 10yr+ ICE cars
-  }
+  const years = Math.max(1, Math.min(15, Number(age) || 1));
+  const lost = (first, later) => 100 * (1 - (1 - first) * (1 - later) ** (years - 1));
+
+  // Electric cars lose 25%, then 14% a year. calculateEVDepreciation() adds
+  // about 12 points on top of this base, so take those off here.
+  return Math.round(isElectric ? lost(0.25, 0.14) - 12 : lost(0.2, 0.1));
 };
 
 /**
- * Brand-specific depreciation adjustment based on observed value retention.
- * Calibrated against AutoTrader Feb 2026 benchmark: Toyota/Honda depreciated
- * ~5pp less than market average at the same age; premium/unreliable brands tracked average.
+ * Brand adjustment, same groups as scripts/estimatePrices.ts.
  *
  * @param {string} carName - Full car name
  * @returns {number} Adjustment in percentage points (negative = slower depreciation)
  */
 const getBrandDepreciationAdjustment = (carName) => {
   const n = (carName || '').toLowerCase();
-  // Strong value retention — consistently above average
-  if (n.includes('toyota') || n.includes('lexus'))  return -5;
-  if (n.includes('honda') || n.includes('mazda'))   return -4;
-  // Slightly above average retention
-  if (n.includes('skoda') || n.includes('kia') || n.includes('hyundai')) return -2;
-  // Faster than average depreciation (high purchase price, specialist servicing)
-  if (n.includes('land rover') || n.includes('range rover') || n.includes('jaguar')) return +3;
-  if (n.includes('alfa romeo') || n.includes('jeep')) return +3;
-  // All others: no adjustment
+  if (/^(toyota|lexus|honda|mazda|suzuki|porsche)\b/.test(n)) return -5;
+  if (/^(land rover|range rover|jaguar|alfa romeo|maserati|jeep|ds)\b/.test(n)) return 5;
   return 0;
 };
 
@@ -1339,7 +1312,6 @@ const calculateEVDepreciation = (carName, carAge, baseDepreciationPct) => {
   const batterySize = estimateBatterySize(nameLower);
 
   // EV-specific depreciation adjustment (% points to add to base)
-  // Updated for 2026 market reality (based on AutoTrader/Honest John data)
   let evAdjustment = 0;
 
   // Age-based adjustment - EVs depreciate faster than predicted
@@ -1682,11 +1654,8 @@ export const calculateFinancialScore = async (car, financialData = null, profile
   const calculatedAge = year ? calculateCarAge(year) : carAge;
 
   // Per-generation enrichment: gen-specific MSRP only.
-  // NOTE: Per-gen used-price anchors are NOT wired into currentPrice — benchmark
-  // shows Gemini-synthesised anchors overshoot AutoTrader by ~27% MAPE, worse
-  // than the 11.3% MAPE of the calibrated fallback curve. They remain available
-  // via getPriceAnchorPerGen() for display/debug purposes but the depreciation
-  // path keeps its calibrated fallback behaviour.
+  // NOTE: Per-gen used-price anchors are NOT wired into currentPrice. They remain
+  // available via getPriceAnchorPerGen() for display and debugging.
   const perGenMSRP = generation ? getMSRPPerGen(carName, generation.code) : null;
   const scrapedPriceReading = getLatestScrapedPriceReading(carName, generation);
   let priceSource = 'fallback';
@@ -1712,9 +1681,8 @@ export const calculateFinancialScore = async (car, financialData = null, profile
     }
   }
 
-  // Prefer scraped AutoTrader market medians when available. This keeps VSS,
-  // displayed card prices, and depreciation claims anchored to the same market
-  // data instead of ranking on a generic fallback curve.
+  // Prefer prices the person running AutoScout has collected themselves, if there
+  // are any, instead of ranking on a generic fallback curve.
   if ((!currentPrice || currentPrice <= 0) && scrapedPriceReading?.median > 0) {
     currentPrice = scrapedPriceReading.median;
     baseDepreciationPct = calculateDepreciation(originalMSRP, currentPrice);
@@ -1747,7 +1715,7 @@ export const calculateFinancialScore = async (car, financialData = null, profile
     let realisticDepreciation = calculateRealisticDepreciation(calculatedAge, fuelType);
 
     // Apply brand-specific value-retention adjustment (Toyota/Honda hold value better;
-    // Land Rover/Alfa Romeo depreciate faster). Calibrated to AutoTrader market data.
+    // Land Rover/Alfa Romeo depreciate faster). 
     const brandAdj = getBrandDepreciationAdjustment(carName);
     realisticDepreciation = Math.max(5, Math.min(85, realisticDepreciation + brandAdj));
 

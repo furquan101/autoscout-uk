@@ -6,71 +6,70 @@ Live interactive report: https://autoscout.fyi/cars/nissan-leaf
 
 ## Verdict
 
-- **Best value year**: 2019
-- **Ideal trim**: Acenta
-- **Target mileage**: 30,000–50,000 miles
+- **Best value year**: 2020
+- **Ideal trim**: N-Connecta (40kWh)
+- **Target mileage**: 35,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,500
+- **Target price**: £10,000
 
 ## Why this model
 
-The Nissan Leaf 40kWh (second generation) is a fantastic choice if you're looking for an affordable, practical, and easy-to-drive electric car for city commuting and shorter journeys. It's spacious enough for a small family, offers a comfortable ride, and is packed with useful tech even on mid-range trims. The main thing to be aware of is its passive air-cooled battery, which means battery health is crucial to check before purchase. However, if you find one with good battery health, it represents excellent value for money in the used EV market.
+The Nissan Leaf is a solid choice if you're looking for an affordable, practical electric car, especially for city driving and shorter commutes. It's generally reliable and offers very low running costs if you can charge at home. However, it's crucial to be aware that pre-2018 models (and some early 40kWh models) use an air-cooled battery, which can degrade faster than liquid-cooled alternatives. This 2020 40kWh model is a good balance of range and value, having already taken its biggest depreciation hit.
 
 ## What you should pay
 
-For a 2019-2021 Nissan Leaf 40kWh, you should be aiming to pay around £9,500. Prices have come down significantly, making it a very accessible entry into EV ownership. This price reflects the car's age and the known battery degradation characteristics of the passively air-cooled battery. Always factor in a potential battery replacement cost (£3,000-£8,000) into your long-term budget, though many owners never need one if the battery is well-maintained.
+As a rough estimate, expect to pay around £10,000 for a 2020 Nissan Leaf N-Connecta (40kWh) with 35,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The Acenta trim offers the best balance of features and value. It comes with essentials like a touchscreen infotainment system with Apple CarPlay/Android Auto, alloy wheels, automatic climate control, and parking sensors. While the N-Connecta adds things like ProPILOT Assist and a 360-degree camera, the Acenta provides all the core comforts and tech you'll likely need without pushing the price up too much.
+The N-Connecta trim hits a sweet spot for value. It comes with useful features like a rear-view camera, NissanConnect infotainment with navigation, and intelligent cruise control, without pushing the price up too much like the top-spec Tekna. You get a lot of comfort and tech for your money, making it a very pleasant daily driver.
 
 ## What to check before you buy
 
-- Battery degradation: The 40kWh Leaf uses passive air cooling, which can lead to faster battery degradation, especially with frequent rapid charging. Always request a battery health (SoH) check before buying. Reject if below 75% SoH.
-- Rapidgate: Repeated rapid charging can cause the battery to overheat and significantly slow down subsequent charging speeds.
-- Slow DC rapid charging: Max 50kW, which is slower than many modern EVs and can taper significantly after 80%.
-- 12V battery issues: Like many EVs, the conventional 12V battery can fail unexpectedly, affecting the car's ability to start.
-- Tyre wear: Instant torque can lead to faster tyre wear if not driven smoothly.
+- Battery degradation: The 40kWh Leaf, while better than the older 24/30kWh models, still uses an air-cooled battery. This means it can degrade faster, especially if regularly rapid-charged or used in hot climates. ALWAYS request a battery health check (State of Health or SoH) from a Nissan dealer or EV specialist before buying. Reject any car below 75% SoH.
+- Rapid charging speed: The Leaf uses a CHAdeMO rapid charging port, which is becoming less common than CCS in the UK. Max DC charging is 50kW, which is slow by modern standards and can contribute to battery degradation if used frequently.
+- Range anxiety: The real-world range of a 40kWh Leaf is typically around 80-90 miles, especially as the battery ages. Make sure this is sufficient for your daily needs.
+- Tyre wear: EVs are heavy and can go through tyres quicker than ICE cars, so check tyre condition and brand.
 
 ## Running costs
 
-Running costs for a Leaf are very low. Home charging on a standard UK rate (24.5p/kWh) works out to about 6.8p/mile, costing around £684 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a mere 2.5p/mile, or about £251 per year for 10,000 miles – a saving of over £430 annually! Road tax is free until April 2025, after which it will be £195 per year. Insurance is generally moderate for a Leaf, typically falling into groups 21-25.
+Running a Nissan Leaf can be incredibly cheap if you charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 6.8p per mile, which is roughly £684 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a fantastic 2.5p per mile, costing only about £251 per year for 10,000 miles – a saving of over £400 annually! Road tax is currently free for EVs until April 2025, after which it will be £195 per year. Insurance groups for the 40kWh Leaf typically fall between 21 and 25, so get a few quotes.
 
 ## Key stats
 
-- **Fuel Type**: Electric
+- **Mpg**: Electric
 - **Horsepower**: 147 hp
-- **Mpg**: 3.6 mi/kWh (real-world efficiency)
-- **Reliability Score**: Generally good, but battery health needs careful checking due to passive air cooling.
-- **Safety Rating**: 5-star Euro NCAP (2018)
+- **Safety Rating**: 5 stars (Euro NCAP 2018)
+- **Reliability Score**: Good, but check battery health
+- **Fuel Type**: Electric
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Visia | £26,000 | £8,500 | 8-inch touchscreen infotainment; DAB radio; Bluetooth |
-| Acenta | £28,000 | £9,500 | 17-inch alloy wheels; Apple CarPlay/Android Auto; Rear view camera |
-| N-Connecta | £30,000 | £10,500 | ProPILOT Assist (adaptive cruise control and lane keeping); Intelligent Around View Monitor (360-degree camera); Heated front and rear seats |
+| Acenta (40kWh) | £27,000 | £8,950 | 8-inch touchscreen infotainment; Apple CarPlay/Android Auto; Rear-view camera |
+| N-Connecta (40kWh) | £28,500 | £10,000 | NissanConnect EV telematics; Front and rear parking sensors; 360-degree Around View Monitor |
+| Tekna (40kWh) | £30,000 | £11,150 | ProPILOT (semi-autonomous driving assist); Bose premium audio system; Full leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,500 | 100% |
-| 2027 | £8,360 | 88% |
-| 2028 | £7,357 | 77% |
-| 2029 | £6,474 | 68% |
-| 2030 | £5,697 | 60% |
+| 2026 | £10,000 | 0% |
+| 2027 | £9,150 | 8.74% |
+| 2028 | £8,350 | 16.4% |
+| 2029 | £7,700 | 22.95% |
+| 2030 | £7,150 | 28.42% |
 
-The Nissan Leaf 40kWh has already experienced its steepest depreciation curve, especially with the recent drops in used EV prices. Buying a 2019 model now means you're getting it at a very attractive price point. While it will continue to depreciate, the absolute value loss will be less significant than a newer, more expensive EV. The sweet spot is now, as it offers maximum utility for minimal outlay, provided the battery health is good.
+Buying a used Nissan Leaf from this era means you're past the steepest part of its depreciation curve. The initial big drops in value have already happened, so you're getting a car that will hold its value relatively well in absolute terms over the next few years compared to buying new. It's a sweet spot for value retention.
 
-Total value lost since new: 40%.
+Total value lost since new: 65%.
 
 ## Alternatives to consider
 
 - Renault Zoe 52kWh
-- MG4
-- VW ID.3 Pro
+- MG4 EV
+- Vauxhall Corsa-e
 
 ---
 

@@ -1,159 +1,130 @@
 {
   "carName": "Volkswagen Golf",
   "slug": "volkswagen-golf-mk7",
-  "generationContext": "Mk7 (2013\u20132019)",
-  "generatedAt": "2026-03-25T07:43:06.442Z",
-  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "generationContext": "Mk7 (2013–2019)",
+  "generatedAt": "2026-11-21T16:33:04.081Z",
+  "expiresAt": "2027-03-22T16:33:04.081Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Volkswagen Golf",
-      "year": 2017,
+      "year": 2018,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "123 bhp",
-        "mpg": "38-45 mpg",
+        "mpg": "37-42 mpg",
+        "horsepower": "125-150 hp",
+        "safetyRating": "5-star Euro NCAP (2012)",
         "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP (2012)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2018",
+        "idealTrim": "Match Edition",
+        "idealMileage": "40,000–60,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 8750,
+        "modelReasoning": "The Mk7 Golf, especially from 2018, is a fantastic all-rounder. It's known for its solid build quality, comfortable ride, and refined driving experience. It's practical for families, efficient enough for daily commutes, and still feels modern without the higher price tag of the newer Mk8. Parts are readily available, and most mechanics are familiar with them, making maintenance straightforward.",
+        "trimReasoning": "The Match Edition trim hits a real sweet spot. It adds some great features over the basic S model, like sat-nav, front and rear parking sensors, and automatic lights and wipers, without pushing the price up too much. You get a lot of car for your money, making it feel more premium without the premium cost of the higher GT Line or R-Line trims.",
+        "commonIssues": [
+          "Keep an eye out for potential issues with the water pump (can fail, leading to coolant leaks)",
+          "the DSG gearbox (if fitted, listen for clunks or hesitation, especially at low speeds)",
+          "and the infotainment system (some owners report occasional glitches or freezing). Also, check for rust around the wheel arches and sills, though it's less common on Golfs. Make sure all electricals work, especially the air conditioning."
+        ],
+        "runningCosts": "Running costs for a petrol Golf are generally reasonable. You can expect real-world fuel economy of around 37-42 mpg, depending on your driving style. Road tax (VED) for a 2018 model will likely be in the £150-£190 per year bracket, depending on the specific engine's CO2 emissions. Insurance groups vary by engine and trim, but typically fall into groups 10-20, making it fairly affordable for most drivers. Servicing is standard for a VW, with plenty of independent specialists available to keep costs down.",
         "alternatives": [
           "Ford Focus",
-          "Audi A3",
-          "Skoda Octavia"
+          "Skoda Octavia",
+          "Audi A3"
         ],
-        "bestValueYear": "2017",
-        "commonIssues": [
-          "DSG gearbox mechatronics (if automatic)",
-          "Water pump failures",
-          "Infotainment system glitches",
-          "Rear brake caliper issues (sticking)"
-        ],
-        "idealMileage": "40,000\u201360,000 miles",
-        "idealTrim": "Match Edition",
-        "maxOwners": 2,
-        "modelReasoning": "The Volkswagen Golf Mk7 is a fantastic all-rounder. It's known for its solid build quality, comfortable ride, and refined driving experience. It's practical for families, efficient for commutes, and holds its value reasonably well. It feels more premium than many rivals without the premium price tag of an Audi or BMW.",
-        "priceAnalysis": "For a 2017 Mk7 Golf, especially the popular Match Edition with around 40,000-60,000 miles, you should be looking to pay in the region of \u00a39,500 to \u00a311,500. This is significantly less than a newer Mk8, offering excellent value for money as it's already taken its biggest depreciation hit.",
-        "runningCosts": "Expect around 16-17 pence per mile for fuel, based on current petrol prices and a realistic 40 mpg. Road tax (VED) for a 2017 petrol car is \u00a3180 per year. Insurance is typically moderate, depending on your age and location, expect \u00a3400-\u00a3800 annually. Overall, expect total running costs (fuel, tax, insurance, basic maintenance) to be around \u00a31,500-\u00a32,000 per year, excluding major repairs.",
-        "targetPrice": 10500,
-        "trimReasoning": "The Match Edition is often considered the sweet spot for the Mk7 Golf. It adds desirable features like satellite navigation, front and rear parking sensors, adaptive cruise control, and automatic lights/wipers over the SE trim, making it much more comfortable and convenient for daily driving without a huge jump in price."
+        "priceAnalysis": "As a rough estimate, expect to pay around £8,750 for a 2018 Volkswagen Golf Match Edition with 40,000–60,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "S",
+          "priceNew": 19500,
+          "priceUsed": 7850,
           "features": [
             "DAB radio",
             "Bluetooth",
             "Air conditioning",
             "Electric windows",
-            "15-inch steel wheels"
-          ],
-          "name": "S",
-          "priceNew": 18000,
-          "priceUsed": 8000
+            "15-inch alloy wheels"
+          ]
         },
         {
-          "features": [
-            "Adaptive Cruise Control",
-            "Front Assist",
-            "Automatic headlights",
-            "Rain-sensing wipers",
-            "16-inch alloy wheels",
-            "Car-Net App Connect"
-          ],
-          "name": "SE",
-          "priceNew": 20000,
-          "priceUsed": 9500
-        },
-        {
+          "name": "Match Edition",
+          "priceNew": 23000,
+          "priceUsed": 8750,
           "features": [
             "Satellite navigation",
             "Front and rear parking sensors",
-            "Power-folding door mirrors",
-            "16-inch 'Lyon' alloy wheels",
-            "Winter pack (heated seats)"
-          ],
-          "name": "Match Edition",
-          "priceNew": 21500,
-          "priceUsed": 10500
+            "Automatic lights and wipers",
+            "Adaptive cruise control",
+            "16-inch alloy wheels"
+          ]
+        },
+        {
+          "name": "GT Line",
+          "priceNew": 26500,
+          "priceUsed": 10150,
+          "features": [
+            "Sport suspension",
+            "Sport seats",
+            "LED headlights",
+            "Privacy glass",
+            "17-inch alloy wheels",
+            "Unique body styling"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 700,
         "curve": [
           {
-            "percentage": 100,
-            "value": 10500,
-            "year": "2026"
+            "year": "2026",
+            "value": 8750,
+            "percentage": 0
           },
           {
-            "percentage": 93.3,
-            "value": 9800,
-            "year": "2027"
+            "year": "2027",
+            "value": 7900,
+            "percentage": 9.5
           },
           {
-            "percentage": 86.7,
-            "value": 9100,
-            "year": "2028"
+            "year": "2028",
+            "value": 7200,
+            "percentage": 17.9
           },
           {
-            "percentage": 80,
-            "value": 8400,
-            "year": "2029"
+            "year": "2029",
+            "value": 6550,
+            "percentage": 25.3
           },
           {
-            "percentage": 73.3,
-            "value": 7700,
-            "year": "2030"
+            "year": "2030",
+            "value": 6000,
+            "percentage": 31.6
           }
         ],
-        "sweetSpotReasoning": "The 2017 model year represents a great sweet spot for the Mk7 Golf. It benefits from the mid-cycle facelift, which brought updated infotainment, slightly revised styling, and some engine refinements, addressing any minor niggles from earlier models. By 2026, a 2017 model has already taken its biggest depreciation hit, meaning you're buying it at a much more stable point in its value curve, offering good value for money and slower future depreciation.",
-        "totalValueLostPercent": 27
+        "totalValueLostPercent": 62,
+        "annualProjectedLoss": 688,
+        "sweetSpotReasoning": "Buying a Golf of this age (around 8 years old) is a smart move for depreciation. The steepest drops in value have already happened, so you'll lose less money each year compared to buying a newer model. While it will continue to depreciate, the annual loss in absolute pounds is much lower, making it a more financially stable purchase in the long run."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 52000,
-          "price": 10750,
-          "source": "AutoTrader",
-          "title": "2017 Volkswagen Golf 1.4 TSI Match Edition 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 48000,
-          "price": 10995,
-          "source": "Motors.co.uk Dealer",
-          "title": "VW Golf 1.4 TSI Match Edition Hatchback 5dr Petrol Manual",
-          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 61000,
-          "price": 9990,
-          "source": "Independent Dealer",
-          "title": "2017 Volkswagen Golf 1.4 TSI Match Edition",
-          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXXXX"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

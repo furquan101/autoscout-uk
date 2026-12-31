@@ -1,156 +1,130 @@
 {
   "carName": "Ford Puma",
   "slug": "ford-puma",
-  "generatedAt": "2026-03-24T15:34:54.749Z",
-  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:49:18.292Z",
+  "expiresAt": "2027-03-25T16:49:18.292Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Puma",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Mild Hybrid",
-        "horsepower": "125 PS",
-        "mpg": "41\u201346 mpg",
-        "reliabilityScore": "8/10",
-        "safetyRating": "5-star Euro NCAP (2019)"
+        "mpg": "40-46 mpg",
+        "horsepower": "125-155 hp",
+        "safetyRating": "5-star Euro NCAP",
+        "reliabilityScore": "Good",
+        "fuelType": "Mild Hybrid"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "ST-Line X",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 13000,
+        "modelReasoning": "The Ford Puma is a fantastic choice if you're looking for a compact SUV that's genuinely fun to drive, stylish, and pretty economical. It's based on the Fiesta, so it handles really well, but you get that higher driving position and a surprisingly practical boot thanks to the 'MegaBox' storage. The mild-hybrid engines are a great balance of performance and fuel efficiency, making it a solid all-rounder for UK roads.",
+        "trimReasoning": "The ST-Line X trim is definitely the sweet spot. It builds on the sporty ST-Line look with bigger wheels, a more aggressive body kit, and then adds loads of extra tech and comfort features. You'll typically get things like a digital instrument cluster, a larger touchscreen with navigation, heated seats, and parking sensors. It feels much more premium than the standard trims without jumping to the full-fat ST performance model, offering excellent value for money.",
+        "commonIssues": [
+          "While generally reliable, keep an eye out for a few things. Some owners have reported minor infotainment glitches, so make sure everything connects smoothly and the screen is responsive.",
+          "Check for any unusual noises from the suspension, especially over bumps, as some early models had minor issues.",
+          "Ensure the service history is complete, especially for the 1.0 EcoBoost engine, as regular oil changes are crucial for its longevity."
+        ],
+        "runningCosts": "Running a Ford Puma 1.0 EcoBoost mild-hybrid is pretty affordable. You can expect real-world fuel economy of around 40-46 mpg, which is decent for a small SUV. Road tax (VED) for a 2021 model will be around £180 per year. Insurance groups typically range from 12-18, so it should be reasonably priced for most drivers. Overall, it's a car that won't break the bank on day-to-day running.",
         "alternatives": [
           "Nissan Juke",
-          "VW T-Roc",
-          "Peugeot 2008"
+          "Renault Captur",
+          "VW T-Roc"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Infotainment system glitches (minor software bugs)",
-          "Some owners report minor rattles from interior trim",
-          "Early models had a recall for a potential brake light issue (check service history)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "ST-Line X",
-        "maxOwners": 2,
-        "modelReasoning": "The Ford Puma is a fantastic choice if you're looking for a compact SUV that's genuinely fun to drive, practical for everyday life, and pretty economical. It handles really well, feels zippy with its mild-hybrid engine, and has a surprisingly big boot thanks to the 'MegaBox' under the floor. It's a solid all-rounder for UK roads.",
-        "priceAnalysis": "As a rough estimate, a 2021 Ford Puma 1.0T EcoBoost MHEV in ST-Line X trim with around 30-50k miles typically sells for about \u00a312,950-\u00a313,400. Prices have softened a bit from their peak, so it's a good time to buy. Always try to negotiate a little, especially if you spot any minor imperfections.",
-        "runningCosts": "Running costs are pretty reasonable. You can expect around 41-46 mpg in real-world mixed driving, which works out to about 16p per mile for petrol at current prices. Road tax (VED) is \u00a3190 per year for cars registered after April 2017. Insurance is generally moderate for a car of this size and performance, but it always depends on your personal circumstances and no-claims bonus.",
-        "targetPrice": 13000,
-        "trimReasoning": "The ST-Line X trim is definitely the sweet spot for the Puma. It looks sportier than the basic models with its body kit and larger alloy wheels, and you get a lot more kit inside. Think things like a digital instrument cluster, navigation, rear parking sensors, and often heated seats. It feels a bit more premium without a huge jump in price compared to the standard ST-Line, and it holds its value better too."
+        "priceAnalysis": "As a rough estimate, expect to pay around £13,000 for a 2021 Ford Puma ST-Line X with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "17-inch alloy wheels",
-            "Manual air conditioning",
-            "Ford SYNC 3 with 8-inch touchscreen",
-            "Cruise control",
-            "Rear parking sensors"
-          ],
           "name": "Titanium",
           "priceNew": 22000,
-          "priceUsed": 11500
+          "priceUsed": 11000,
+          "features": [
+            "8-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Rear parking sensors",
+            "Automatic headlights and wipers"
+          ]
         },
         {
-          "features": [
-            "17-inch ST-Line alloy wheels",
-            "Sport suspension",
-            "Flat-bottomed steering wheel",
-            "Projector headlights",
-            "Wireless charging pad"
-          ],
           "name": "ST-Line",
           "priceNew": 23500,
-          "priceUsed": 12550
+          "priceUsed": 12050,
+          "features": [
+            "Sport suspension",
+            "Unique ST-Line body styling",
+            "17-inch alloy wheels",
+            "Flat-bottomed steering wheel",
+            "Wireless charging pad"
+          ]
         },
         {
-          "features": [
-            "18-inch ST-Line X alloy wheels",
-            "B&O premium sound system",
-            "Digital instrument cluster",
-            "Privacy glass",
-            "Heated front seats (often optional, but common)"
-          ],
           "name": "ST-Line X",
           "priceNew": 25000,
-          "priceUsed": 13000
+          "priceUsed": 13000,
+          "features": [
+            "18-inch alloy wheels",
+            "Digital instrument cluster",
+            "B&O premium sound system",
+            "Heated front seats",
+            "Privacy glass",
+            "Keyless entry and start"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1088,
         "curve": [
           {
-            "percentage": 100,
-            "value": 13000,
-            "year": "2026"
+            "year": "2026",
+            "value": 13050,
+            "percentage": 0
           },
           {
-            "percentage": 86,
-            "value": 11250,
-            "year": "2027"
+            "year": "2027",
+            "value": 12050,
+            "percentage": 7.5
           },
           {
-            "percentage": 77,
-            "value": 10100,
-            "year": "2028"
+            "year": "2028",
+            "value": 11200,
+            "percentage": 7
           },
           {
-            "percentage": 71,
-            "value": 9300,
-            "year": "2029"
+            "year": "2029",
+            "value": 10400,
+            "percentage": 7.5
           },
           {
-            "percentage": 66,
-            "value": 8650,
-            "year": "2030"
+            "year": "2030",
+            "value": 9650,
+            "percentage": 7.1
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old Ford Puma like the 2021 model is a smart move. The steepest depreciation has already happened, so you're getting a car that's still modern and reliable but at a much more affordable price. From here, the value loss slows down considerably, meaning you won't take as big a hit when you eventually sell it.",
-        "totalValueLostPercent": 48
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 850,
+        "sweetSpotReasoning": "Buying a Ford Puma at 3-4 years old, like a 2021 model, is often the sweet spot for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take the biggest hit. From this point, the car still has plenty of life left, but its value will decline at a much slower, more predictable rate, meaning you'll lose less money each year compared to buying new or nearly new."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 13050,
-          "source": "AutoTrader",
-          "title": "2021 Ford Puma 1.0 EcoBoost Hybrid ST-Line X 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38500,
-          "price": 13350,
-          "source": "Motors.co.uk",
-          "title": "Ford Puma 1.0T EcoBoost mHEV ST-Line X 2021",
-          "url": "https://www.motors.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 12550,
-          "source": "Independent Dealer",
-          "title": "2021 Ford Puma 1.0 EcoBoost ST-Line X MHEV",
-          "url": "https://www.cardealer.co.uk/car-details/202101011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

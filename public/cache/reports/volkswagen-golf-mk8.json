@@ -1,157 +1,132 @@
 {
   "carName": "Volkswagen Golf",
   "slug": "volkswagen-golf-mk8",
-  "generationContext": "Mk8 (2020\u2013present)",
-  "generatedAt": "2026-03-25T07:43:30.237Z",
-  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "generationContext": "Mk8 (2020–present)",
+  "generatedAt": "2026-11-21T16:33:23.559Z",
+  "expiresAt": "2027-03-31T16:33:23.559Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Volkswagen Golf",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "130-150 hp",
         "mpg": "37-42 mpg",
-        "reliabilityScore": "Good, but early models had software quirks",
-        "safetyRating": "5 stars (Euro NCAP 2019)"
+        "horsepower": "130-150 hp",
+        "safetyRating": "5 stars (Euro NCAP 2019)",
+        "reliabilityScore": "Good, but check electronics",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "Life",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 13500,
+        "modelReasoning": "The Volkswagen Golf Mk8, especially a 2021 model, is a fantastic choice if you're looking for a practical, refined, and technologically advanced hatchback. It's comfortable on long journeys, handles well around town, and has a premium feel that many rivals struggle to match. While early Mk8s had some software glitches, by 2021 many of these had been ironed out with updates, making it a more solid proposition. It's a reliable workhorse that holds its value pretty well.",
+        "trimReasoning": "The 'Life' trim hits a real sweet spot for value. It comes with plenty of essential features like adaptive cruise control, LED headlights, front and rear parking sensors, and a good infotainment system with navigation, without pushing the price up too much. You get a lot of comfort and tech without paying for the fancier extras of the higher trims, making it excellent value for money on the used market.",
+        "commonIssues": [
+          "Early models (2020-2021) were known for software glitches, so ensure all updates have been applied.",
+          "Some owners reported 12V battery drain issues, especially if the car isn't driven regularly.",
+          "The mild-hybrid (eTSI) system, while efficient, adds complexity. Check for any warning lights related to the hybrid system.",
+          "DSG automatic gearboxes are generally reliable but listen for any clunking or hesitation during gear changes."
+        ],
+        "runningCosts": "Running costs for a 1.5 TSI petrol Golf are generally reasonable. You can expect real-world fuel economy of around 37-42 mpg. Road tax (VED) for a 2021 model is £180 per year. Insurance groups typically fall between 15-20, so it's not the cheapest to insure but also not excessively expensive. Servicing costs are average for a mainstream brand like VW.",
         "alternatives": [
           "Ford Focus",
           "Skoda Octavia",
           "Audi A3"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Early infotainment software glitches (often fixed by updates)",
-          "Some reports of 12V battery drain",
-          "Occasional DSG gearbox hesitation (less common on 1.5 TSI)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Life 1.5 TSI",
-        "maxOwners": 2,
-        "modelReasoning": "The Mk8 Volkswagen Golf is a fantastic all-rounder, offering a comfortable ride, good handling, and a practical interior. It's a solid choice for everyday driving and longer trips. While early Mk8s (2020 models) did have some teething issues with their new digital infotainment system, these were largely ironed out by the 2021 model year, making it a sweet spot for used buyers. It feels premium without the premium price tag of its Audi sibling.",
-        "priceAnalysis": "As a rough estimate, a 2021 Golf Life 1.5 TSI with 30-50k miles typically sells for around \u00a312,750. Prices have softened a bit since the peak of 2022-2023, so you're getting good value for money now. Expect to pay a bit more for lower mileage or higher trims like Style or R-Line.",
-        "runningCosts": "For a 1.5 TSI petrol engine, you're looking at around 17p per mile for fuel, based on current petrol prices and realistic MPG. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs are moderate, but will depend on your individual driver profile and postcode.",
-        "targetPrice": 12750,
-        "trimReasoning": "The 'Life' trim is our top pick because it hits a fantastic sweet spot between features and value. You get a great infotainment system, adaptive cruise control, and parking sensors as standard, without paying the premium for the sportier R-Line or the slightly more luxurious Style trim. The 1.5 TSI engine is also a great balance of power and fuel efficiency for most drivers."
+        "priceAnalysis": "As a rough estimate, expect to pay around £13,500 for a 2021 Volkswagen Golf Life with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Life 1.5 TSI",
+          "priceNew": 23500,
+          "priceUsed": 13500,
           "features": [
-            "10-inch 'Discover Media' infotainment",
             "16-inch alloy wheels",
+            "LED headlights",
+            "Discover Media Navigation",
             "Adaptive Cruise Control",
-            "Front and rear parking sensors",
-            "LED headlights"
-          ],
-          "name": "Life 1.5 TSI 130PS",
-          "priceNew": 24000,
-          "priceUsed": 12750
+            "Front Assist",
+            "Parking sensors front and rear"
+          ]
         },
         {
+          "name": "Style 1.5 TSI",
+          "priceNew": 25500,
+          "priceUsed": 15250,
           "features": [
             "17-inch alloy wheels",
-            "'IQ.Light' LED matrix headlights",
-            "'ArtVelours' upholstery",
+            "IQ.Light LED Matrix headlights",
+            "Sports comfort seats",
             "3-zone climate control",
-            "Ambient lighting"
-          ],
-          "name": "Style 1.5 TSI 150PS",
-          "priceNew": 27000,
-          "priceUsed": 14800
+            "Keyless entry"
+          ]
         },
         {
+          "name": "R-Line 1.5 TSI",
+          "priceNew": 27000,
+          "priceUsed": 16550,
           "features": [
-            "R-Line styling kit",
-            "Sports suspension",
             "17-inch 'Valencia' alloy wheels",
+            "R-Line styling pack",
+            "Sports suspension",
             "Progressive steering",
-            "Sport seats"
-          ],
-          "name": "R-Line 1.5 TSI 150PS",
-          "priceNew": 28500,
-          "priceUsed": 16050
+            "Heated front seats",
+            "Digital Cockpit Pro"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 850,
         "curve": [
           {
-            "percentage": 0,
-            "value": 12750,
-            "year": "2026"
+            "year": "2026",
+            "value": 13500,
+            "percentage": 100
           },
           {
-            "percentage": 7,
-            "value": 11850,
-            "year": "2027"
+            "year": "2027",
+            "value": 12400,
+            "percentage": 91.67
           },
           {
-            "percentage": 13.49,
-            "value": 11050,
-            "year": "2028"
+            "year": "2028",
+            "value": 11350,
+            "percentage": 83.93
           },
           {
-            "percentage": 20.42,
-            "value": 10150,
-            "year": "2029"
+            "year": "2029",
+            "value": 10350,
+            "percentage": 76.83
           },
           {
-            "percentage": 26.79,
-            "value": 9350,
-            "year": "2030"
+            "year": "2030",
+            "value": 9500,
+            "percentage": 70.37
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Golf in 2026 means the steepest part of its depreciation curve has already passed. You're getting a car that's 5 years old, so the initial big drops in value are behind it. From here, the value loss will be more gradual, making it a smart purchase if you plan to keep it for a few years.",
-        "totalValueLostPercent": 26.79
+        "totalValueLostPercent": 29.63,
+        "annualProjectedLoss": 1000,
+        "sweetSpotReasoning": "Buying a 3-4 year old Golf like the 2021 model is often the sweet spot for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate in absolute terms over the next few years, offering better value retention."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 35400,
-          "price": 12500,
-          "source": "AutoTrader",
-          "title": "2021 Volkswagen Golf 1.5 TSI Life 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 42100,
-          "price": 12350,
-          "source": "Motors.co.uk Dealer",
-          "title": "VW Golf 1.5 TSI Life Hatchback 5dr Petrol Manual",
-          "url": "https://www.motors.co.uk/car-details/202101011234568"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 30500,
-          "price": 14650,
-          "source": "Independent Dealer",
-          "title": "2021 Volkswagen Golf 1.5 TSI Style 5dr",
-          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

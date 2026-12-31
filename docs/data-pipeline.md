@@ -2,6 +2,8 @@
 
 How scraped data flows through the monthly pipeline into Gemini car reports.
 
+> AutoScout doesn't ship any collected prices: it uses its own estimates from `scripts/estimatePrices.ts`. The price steps below only run if you switch the scrapers on yourself, so check the terms of the sites they visit first.
+
 ```mermaid
 flowchart TD
     subgraph SCRAPE["Monthly Scrape Pipeline"]

@@ -1,159 +1,132 @@
 {
   "carName": "Ford Fiesta",
   "slug": "ford-fiesta-mk7",
-  "generationContext": "Mk7 (2017\u20132023)",
-  "generatedAt": "2026-03-25T07:41:06.237Z",
-  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "generationContext": "Mk7 (2017–2023)",
+  "generatedAt": "2026-11-21T16:53:11.129Z",
+  "expiresAt": "2027-03-30T16:53:11.129Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Fiesta",
-      "year": 2021,
+      "year": 2019,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "100-125 bhp",
-        "mpg": "37-42 mpg (real-world combined)",
-        "reliabilityScore": "Above Average (4/5 stars)",
-        "safetyRating": "5 Stars (Euro NCAP 2017)"
+        "mpg": "37-42 mpg",
+        "horsepower": "100-125 hp",
+        "safetyRating": "5 stars (Euro NCAP 2017)",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2019",
+        "idealTrim": "Titanium",
+        "idealMileage": "40,000–60,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 7750,
+        "modelReasoning": "The Ford Fiesta is a fantastic choice for a used car in the UK, and the 2019 model hits a real sweet spot for value. It's known for being incredibly fun to drive, with sharp handling that makes even mundane trips enjoyable. It's also super practical for city life, easy to park, and surprisingly spacious for a supermini. Plus, with Ford discontinuing the Fiesta in 2023, the existing models are likely to hold their value well as supply becomes finite. The 1.0 EcoBoost engine is a gem, offering a great balance of performance and fuel economy.",
+        "trimReasoning": "We're recommending the Titanium trim because it offers a brilliant balance of features without breaking the bank. You get a much nicer interior feel, better infotainment with Apple CarPlay/Android Auto, cruise control, automatic lights and wipers, and comfier seats compared to the entry-level Zetec. It feels a lot more premium for not much extra cash, making it the best value for money.",
+        "commonIssues": [
+          "1.0 EcoBoost 'wet belt' issues (ensure service history is impeccable, especially belt changes)",
+          "Clutch wear on manual models (listen for slipping or heavy pedal)",
+          "Minor electrical glitches (check all buttons, lights, and infotainment)",
+          "Rear suspension bushes can wear (listen for knocking over bumps)"
+        ],
+        "runningCosts": "The 1.0 EcoBoost engine is generally cheap to run. You can expect real-world fuel economy of around 37-42 mpg, which is pretty good for mixed driving. Road tax (VED) for a 2019 model will be £180 per year. Insurance groups for the 1.0 EcoBoost Titanium typically fall into groups 8-12, making it relatively affordable for most drivers, especially younger ones.",
         "alternatives": [
           "Volkswagen Polo",
           "Vauxhall Corsa",
-          "Skoda Fabia"
+          "Renault Clio"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "1.0 EcoBoost 'wet belt' (timing belt in oil) issues if oil changes are neglected or incorrect oil used",
-          "Sync 3 infotainment system can sometimes glitch or freeze",
-          "Rear brake drums (on lower trims) can stick if not regularly used or maintained",
-          "Suspension bushes can wear, leading to knocking noises over bumps"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Titanium",
-        "maxOwners": 2,
-        "modelReasoning": "The Ford Fiesta is a fantastic choice for a used car in the UK, especially if you're looking for something reliable, fun to drive, and cheap to run. It's been a best-seller for years for good reason \u2013 it handles brilliantly, feels nimble around town, and is comfortable enough for longer journeys. The 1.0 EcoBoost engine is a real highlight, offering a great balance of power and fuel efficiency. Ford sadly discontinued the Fiesta in 2023, which means supply is finite, and good examples are likely to hold their value well.",
-        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Ford Fiesta 1.0T EcoBoost Titanium with around 30-50k miles should realistically cost you around \u00a310,000. This is a solid price for a car that offers so much, especially considering its strong reputation and the fact it's no longer in production. You might find slightly cheaper models, but be wary of higher mileage or lower trims. Don't be afraid to haggle a little, but good Fiestas are in demand.",
-        "runningCosts": "Running a 2021 Ford Fiesta 1.0 EcoBoost is pretty affordable. Fuel costs will be around 16-17 pence per mile, assuming petrol at \u00a31.45/litre and getting about 40 mpg. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance can vary a lot, but expect to pay roughly \u00a3400-\u00a3800 annually depending on your age, location, and driving history. Overall, you're looking at an estimated total running cost of around \u00a32,200-\u00a32,700 per year for 10,000 miles.",
-        "targetPrice": 10000,
-        "trimReasoning": "The Titanium trim is definitely the sweet spot for the Fiesta. It strikes a perfect balance between value and features. You get a much nicer interior feel than the entry-level models, with things like climate control, built-in sat nav, cruise control, and rear parking sensors. It also comes with nicer alloy wheels and keyless start, making it feel a bit more premium without pushing the price too high. It's comfortable, well-equipped, and still very affordable to buy and run."
+        "priceAnalysis": "As a rough estimate, expect to pay around £7,750 for a 2019 Ford Fiesta Titanium with 40,000–60,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "15-inch alloy wheels",
-            "Air conditioning",
-            "8-inch touchscreen with Apple CarPlay/Android Auto",
-            "Heated windscreen",
-            "Automatic headlights"
-          ],
           "name": "Zetec",
-          "priceNew": 17000,
-          "priceUsed": 8000
+          "priceNew": 16000,
+          "priceUsed": 6450,
+          "features": [
+            "8-inch touchscreen with SYNC 3",
+            "Apple CarPlay/Android Auto",
+            "Air conditioning",
+            "15-inch alloy wheels",
+            "LED daytime running lights"
+          ]
         },
         {
+          "name": "Titanium",
+          "priceNew": 18000,
+          "priceUsed": 7750,
           "features": [
             "16-inch alloy wheels",
-            "Automatic climate control",
-            "Satellite navigation",
+            "Climate control",
             "Cruise control",
+            "Automatic headlights and wipers",
             "Rear parking sensors",
             "Keyless start"
-          ],
-          "name": "Titanium",
-          "priceNew": 19000,
-          "priceUsed": 9400
+          ]
         },
         {
-          "features": [
-            "17-inch ST-Line alloy wheels",
-            "Sport suspension",
-            "ST-Line body styling kit",
-            "Sports seats",
-            "Flat-bottomed steering wheel"
-          ],
           "name": "ST-Line",
-          "priceNew": 20000,
-          "priceUsed": 10800
+          "priceNew": 19500,
+          "priceUsed": 8600,
+          "features": [
+            "Sporty body kit",
+            "Sports suspension",
+            "17-inch alloy wheels",
+            "Flat-bottom steering wheel",
+            "Sports seats",
+            "LED rear lights"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 688,
         "curve": [
           {
-            "percentage": 100,
-            "value": 10000,
-            "year": "2026"
+            "year": "2026",
+            "value": 7750,
+            "percentage": 0
           },
           {
-            "percentage": 90,
-            "value": 9000,
-            "year": "2027"
+            "year": "2027",
+            "value": 7050,
+            "percentage": 8.9
           },
           {
-            "percentage": 82.8,
-            "value": 8300,
-            "year": "2028"
+            "year": "2028",
+            "value": 6450,
+            "percentage": 8.5
           },
           {
-            "percentage": 77,
-            "value": 7700,
-            "year": "2029"
+            "year": "2029",
+            "value": 5950,
+            "percentage": 8
           },
           {
-            "percentage": 72.3,
-            "value": 7250,
-            "year": "2030"
+            "year": "2030",
+            "value": 5450,
+            "percentage": 8.7
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Fiesta in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and as a popular, now-discontinued model, its value should hold relatively well compared to newer cars. This sweet spot allows you to enjoy a modern, well-equipped car without losing a huge chunk of money when you eventually sell it.",
-        "totalValueLostPercent": 47
+        "totalValueLostPercent": 57,
+        "annualProjectedLoss": 575,
+        "sweetSpotReasoning": "Buying a 2019 Fiesta now means you're getting a car that's already taken its biggest depreciation hit. From this point, the value loss slows down considerably in absolute terms. You'll still see a drop, but it's much less severe than buying a newer model, meaning you'll retain more of your investment when it's time to sell."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 9900,
-          "source": "AutoTrader",
-          "title": "2021 Ford Fiesta 1.0 EcoBoost Titanium 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38500,
-          "price": 10100,
-          "source": "Motors.co.uk Dealer",
-          "title": "Ford Fiesta 1.0 EcoBoost Titanium (Nav) 2021",
-          "url": "https://www.motors.co.uk/car-details/202101011234568"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 9400,
-          "source": "Independent Dealer",
-          "title": "2021 Ford Fiesta 1.0T EcoBoost Titanium Hatchback",
-          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

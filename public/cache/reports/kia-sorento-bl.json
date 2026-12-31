@@ -1,160 +1,131 @@
 {
   "carName": "Kia Sorento",
   "slug": "kia-sorento-bl",
-  "generationContext": "Gen 1 (2002\u20132009)",
-  "generatedAt": "2026-03-25T14:22:56.523Z",
-  "expiresAt": "2026-08-23T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "Gen 1 (2002–2009)",
+  "generatedAt": "2026-11-21T16:31:14.173Z",
+  "expiresAt": "2027-03-28T16:31:14.173Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Kia Sorento",
       "year": 2007,
       "keyStats": {
-        "fuelType": "Diesel",
+        "mpg": "28-32 mpg",
         "horsepower": "168 hp",
-        "mpg": "30-35 mpg (combined)",
-        "reliabilityScore": "Good for its age, known for being robust but check for common issues.",
-        "safetyRating": "3/5 stars (Euro NCAP 2003 - less stringent than modern tests)"
+        "safetyRating": "4-star Euro NCAP (2003 test)",
+        "reliabilityScore": "Good for its age, but expect age-related wear",
+        "fuelType": "Diesel"
       },
       "recommendation": {
+        "bestValueYear": "2007",
+        "idealTrim": "XS",
+        "idealMileage": "100,000–130,000 miles",
+        "maxOwners": 4,
+        "targetPrice": 2750,
+        "modelReasoning": "The first-generation Kia Sorento (2002-2009) is a proper old-school SUV, built like a tank with a ladder-frame chassis. It's a solid choice if you need something robust for towing, off-roading, or just want a spacious, no-nonsense family car that won't break the bank. It's known for being pretty dependable for its era, though you'll need to factor in age-related wear and tear. We're looking at the post-facelift models from 2007 onwards because they got a slightly more powerful 2.5 CRDi diesel engine and some minor refinements, making them a bit more pleasant to live with.",
+        "trimReasoning": "The XS trim hits a sweet spot for the Gen 1 Sorento. It usually comes with a decent amount of kit like climate control, alloy wheels, and sometimes leather seats, without being overly complex or expensive to maintain. You get a good balance of comfort and practicality without paying a premium for the top-spec XT, which often just adds a few more luxuries that might be showing their age now.",
+        "commonIssues": [
+          "Rust on the chassis, sills, and wheel arches is common, so check thoroughly.",
+          "Automatic gearboxes can become sluggish or develop faults over time.",
+          "Diesel fuel injectors and pumps can be problematic on high-mileage examples.",
+          "Suspension components like bushes and ball joints wear out, leading to knocks and rattles.",
+          "Prop shaft issues can cause vibrations, especially at speed.",
+          "General electrical gremlins due to age (e.g., central locking, window motors)."
+        ],
+        "runningCosts": "Running costs for an older, larger diesel SUV like this will be moderate. You're looking at around 28-32 mpg in real-world driving. Road tax (VED) will be on the higher side, likely in the £300-£400+ per year range due to its age and emissions. Insurance groups typically fall between 20-25, so it's not the cheapest to insure, but not prohibitively expensive either. Maintenance will be key; budget for routine servicing and potential age-related repairs.",
         "alternatives": [
           "Hyundai Santa Fe (Gen 1/2)",
-          "Nissan X-Trail (Gen 1)",
-          "Honda CR-V (Gen 2)"
+          "Nissan X-Trail (Gen 1/2)",
+          "Mitsubishi Shogun Sport"
         ],
-        "bestValueYear": "2007",
-        "commonIssues": [
-          "Rust on chassis, sills, and wheel arches (critical check)",
-          "Injector issues on 2.5 CRDi engine",
-          "Automatic gearbox problems (sluggish shifts, fluid condition)",
-          "Worn suspension components (bushes, ball joints)",
-          "Prop shaft bearings/UJs",
-          "Electrical gremlins (windows, central locking)"
-        ],
-        "idealMileage": "100,000\u2013120,000 miles",
-        "idealTrim": "XS",
-        "maxOwners": 4,
-        "modelReasoning": "The first-generation Kia Sorento (2002-2009) is a proper old-school 4x4, built on a rugged ladder chassis, making it incredibly robust and a fantastic choice if you need a no-nonsense workhorse or a capable tow car on a budget. It's not refined like modern SUVs, but it's tough and reliable if well-maintained. We'd recommend looking for a 2007 model. This year benefits from the mid-cycle facelift introduced in late 2006, which brought a more powerful and slightly more efficient 2.5 CRDi diesel engine (168hp vs 138hp) and some interior tweaks, ironing out any very early build issues.",
-        "priceAnalysis": "For a 2007 Kia Sorento, you're looking at a car that's already at the bottom of its depreciation curve. Prices are heavily dependent on condition, service history, and mileage, but a well-maintained example will typically fall into the \u00a33,000-\u00a34,500 range. Be prepared to haggle, especially if you find one with minor cosmetic issues or higher mileage.",
-        "runningCosts": "Running a 2007 diesel Sorento will involve: Fuel costs of around 22p per mile (based on 32mpg and diesel at ~160p/litre). Road tax (VED) for the 2.5 CRDi engine is high for older cars, typically \u00a3395 per year. Insurance will likely be in groups 20-25, so get a few quotes. Maintenance costs can be higher for older 4x4s, especially if common issues like injectors or rust need addressing.",
-        "targetPrice": 3500,
-        "trimReasoning": "The XS trim offers a great balance of features without pushing the price too high. You'll typically get alloy wheels, climate control, and often leather seats, making it a more comfortable and pleasant place to be than the basic XE, without the slight premium of the top-spec XT. It's the sweet spot for value and equipment."
+        "priceAnalysis": "As a rough estimate, expect to pay around £2,750 for a 2007 Kia Sorento XS with 100,000–130,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "2.5 CRDi XE",
+          "priceNew": 20000,
+          "priceUsed": 1950,
           "features": [
             "Air conditioning",
             "Electric windows",
             "CD player",
-            "Cloth upholstery"
-          ],
-          "name": "XE",
-          "priceNew": 20500,
-          "priceUsed": 2500
+            "Steel wheels"
+          ]
         },
         {
-          "features": [
-            "16-inch alloy wheels",
-            "Climate control",
-            "Leather upholstery (often standard or optional)",
-            "Roof rails",
-            "Front fog lights"
-          ],
-          "name": "XS",
+          "name": "2.5 CRDi XS",
           "priceNew": 23000,
-          "priceUsed": 3500
+          "priceUsed": 2750,
+          "features": [
+            "Climate control",
+            "Alloy wheels",
+            "Leather steering wheel",
+            "Roof rails",
+            "Heated seats (optional)"
+          ]
         },
         {
+          "name": "2.5 CRDi XT",
+          "priceNew": 26000,
+          "priceUsed": 3550,
           "features": [
-            "17-inch alloy wheels",
-            "Full leather interior",
-            "Heated front seats",
-            "Sunroof",
+            "Full leather upholstery",
+            "Automatic climate control",
+            "Electric driver's seat",
             "Cruise control",
-            "Upgraded sound system"
-          ],
-          "name": "XT",
-          "priceNew": 26500,
-          "priceUsed": 4200
+            "Sunroof (optional)"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 150,
         "curve": [
           {
-            "percentage": 0,
-            "value": 3500,
-            "year": "2026"
+            "year": "2026",
+            "value": 2750,
+            "percentage": 0
           },
           {
-            "percentage": 5.7,
-            "value": 3300,
-            "year": "2027"
+            "year": "2027",
+            "value": 2350,
+            "percentage": 14
           },
           {
-            "percentage": 6.1,
-            "value": 3100,
-            "year": "2028"
+            "year": "2028",
+            "value": 2050,
+            "percentage": 26
           },
           {
-            "percentage": 6.5,
-            "value": 2900,
-            "year": "2029"
+            "year": "2029",
+            "value": 1800,
+            "percentage": 34
           },
           {
-            "percentage": 6.9,
-            "value": 2700,
-            "year": "2030"
+            "year": "2030",
+            "value": 1550,
+            "percentage": 43
           }
         ],
-        "sweetSpotReasoning": "For a car of this age, the vast majority of its depreciation has already occurred. You're buying at the very bottom of the curve, meaning your annual monetary loss will be minimal. The value will largely be dictated by condition and mileage rather than age alone, making it a very cost-effective way to own a capable 4x4.",
-        "totalValueLostPercent": 22.9
+        "totalValueLostPercent": 43,
+        "annualProjectedLoss": 300,
+        "sweetSpotReasoning": "Buying a car that's already 15-20 years old means you've bypassed the steepest part of its depreciation curve entirely. The value loss from here on out will be minimal in absolute pounds, mostly dictated by its condition, mileage, and how well it's maintained. You're essentially buying at the bottom of the market, so you won't lose much more money on depreciation, making it a very cost-effective choice if you're planning to keep it for a few years."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 115000,
-          "price": 3295,
-          "source": "AutoTrader",
-          "title": "2007 Kia Sorento 2.5 CRDi XS 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 105000,
-          "price": 3750,
-          "source": "Motors.co.uk Dealer",
-          "title": "2007 Kia Sorento 2.5 CRDi XT Manual 4x4",
-          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 128000,
-          "price": 2995,
-          "source": "Independent Dealer",
-          "title": "2007 Kia Sorento 2.5 CRDi XE 5dr",
-          "url": "https://www.independentdealer.co.uk/car-details/2026xxxxxxxxx"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

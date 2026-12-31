@@ -7,71 +7,68 @@ Live interactive report: https://autoscout.fyi/cars/renault-zoe
 ## Verdict
 
 - **Best value year**: 2020
-- **Ideal trim**: GT Line
-- **Target mileage**: 30,000
-–40,000 miles
+- **Ideal trim**: GT Line (52kWh)
+- **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,000
+- **Target price**: £10,500
 
 ## Why this model
 
-The Renault Zoe is a fantastic choice if you're looking for an affordable, compact electric car for city driving and shorter commutes. It's easy to drive, surprisingly spacious for its size, and offers very low running costs, especially if you can charge at home on a smart tariff. The 52kWh battery in the 2020 model gives it a decent real-world range for daily use. However, it's crucial to be aware of its air-cooled battery, which can degrade faster than liquid-cooled alternatives, and the significant safety concerns raised by the later 0-star Euro NCAP rating.
+The Renault Zoe is a fantastic little city car, perfect for short commutes and urban driving. The 2020 model with the 52kWh battery (ZE50 generation) offers a much more usable real-world range compared to older versions, making it a viable option for those who don't need to cover huge distances. It's nippy, easy to park, and very cheap to run. However, it's crucial to be aware that the ZE50 model received a 0-star Euro NCAP safety rating in 2021, which is a significant concern for some buyers. Also, it uses an air-cooled battery, which can lead to higher degradation over time compared to liquid-cooled rivals. Always get a battery health check!
 
 ## What you should pay
 
-A 2020 Renault Zoe 52kWh typically sits around £8,000 in the current used market (February 2026). The used EV market has seen significant price adjustments, making cars like the Zoe much more accessible. This price reflects the car's age, the air-cooled battery technology, and the general softening of used EV values. You might find entry-level 'Play' trims slightly cheaper, and top-spec 'GT Line' models a bit more expensive, but £8,000 is a good target for a mid-range 'Iconic' trim with average mileage.
+As a rough estimate, expect to pay around £10,500 for a 2020 Renault Zoe GT Line (52kWh) with 30,000–40,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The GT Line trim is the best value because it comes with a host of desirable features that significantly improve the driving experience and comfort, without a huge jump in price compared to the Iconic. You'll typically get a larger touchscreen with navigation, parking sensors, a rearview camera, and upgraded interior finishes. These features make it feel much more modern and premium, and they're worth the small extra investment on the used market.
+The GT Line trim for the 52kWh Zoe offers a great balance of features without pushing the price too high. You get a nicer interior, better infotainment, and often more comfortable seats than the entry-level Play or Iconic trims. It feels a bit more premium and comes with useful tech like parking sensors and a reversing camera, which are handy for city driving.
 
 ## What to check before you buy
 
-- Air-cooled battery degradation: Always request a battery health check (State of Health - SoH) before buying. Reject if below 75% SoH. Factor in potential battery replacement costs (£3,000-£8,000).
-- Charging speed: While the 52kWh model can have optional 50kW DC rapid charging, many earlier models or lower trims are AC-only (up to 22kW), which is slower for public charging.
-- Euro NCAP safety: The 2021 facelifted Zoe received a 0-star Euro NCAP rating due to removal of safety features. While a 2020 model would have the earlier 5-star rating, it's important to be aware of the model's safety evolution.
-- Tyre wear: EVs can be heavy on tyres due to instant torque.
+- Battery degradation: As an air-cooled EV, the Zoe's battery can degrade faster than liquid-cooled alternatives. ALWAYS request a battery health check (State of Health or SoH) from a specialist before buying. Reject any car below 75% SoH.
+- Charging issues: Some owners report issues with public AC charging points, so test charging if possible.
+- Infotainment glitches: The R-Link infotainment system can sometimes be slow or glitchy.
+- Safety rating: Be aware of the 0-star Euro NCAP safety rating for the ZE50 model (2020 onwards).
+- Tyre wear: EVs can be heavy on tyres due to instant torque, so check tyre condition and brand.
 
 ## Running costs
 
-Running a Renault Zoe is incredibly cheap, especially if you charge at home. Based on a real-world efficiency of ~4.6 mi/kWh:
-- Standard home rate (Ofgem cap 24.5p/kWh): Around 5.3p/mile, costing about £534/year for 10,000 miles.
-- Smart EV tariff (like Octopus Go/Intelligent Octopus at ~9p/kWh overnight): Drops to about 2p/mile, costing only £196/year for 10,000 miles. This saves you roughly £338/year!
-Road tax is free until April 2025, after which it will be £195 per year. Insurance costs will vary based on your personal circumstances, but generally, EVs can be slightly more expensive to insure than comparable petrol cars.
+Running a Renault Zoe is incredibly cheap, especially if you can charge at home. Using a standard home electricity rate (around 24.5p/kWh), it'll cost you about 5.3p per mile, or roughly £534 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a tiny 2p per mile, costing only about £196 a year for 10,000 miles – a saving of £338 annually! Public rapid charging (70-85p/kWh) is much more expensive at 15.2–18.5p/mile, so try to avoid relying on it. Road tax is free until April 2025, after which it will be £195 per year. Insurance is generally reasonable for a small EV, typically falling into groups 18-22.
 
 ## Key stats
 
+- **Mpg**: N/A (Electric)
+- **Horsepower**: 133 hp
+- **Safety Rating**: 0 stars (Euro NCAP 2021 for ZE50 model)
+- **Reliability Score**: Average (EVs are generally reliable, but air-cooled battery is a concern)
 - **Fuel Type**: Electric
-- **Horsepower**: 135 hp
-- **Mpg**: 4.6 mi/kWh
-- **Reliability Score**: Generally good for an EV, but battery health is a key concern due to air cooling.
-- **Safety Rating**: 5 stars (2013 Euro NCAP, note 2021 model received 0 stars)
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Play | £26,000 | £7,000 | 15-inch steel wheels; 7-inch touchscreen infotainment; DAB radio |
-| Iconic | £28,000 | £8,000 | 16-inch alloy wheels; Rear parking sensors; Automatic headlights and wipers |
-| GT Line | £30,000 | £9,000 | 17-inch alloy wheels; 9.3-inch touchscreen with navigation; Front and rear parking sensors |
+| Play (52kWh) | £26,495 | £9,200 | 10-inch TFT Driver Display; 7-inch Easy Link Touchscreen; DAB Radio |
+| Iconic (52kWh) | £27,995 | £10,500 | 16-inch Alloy Wheels; Automatic Climate Control; Rear Parking Sensors |
+| GT Line (52kWh) | £29,495 | £10,500 | 17-inch Alloy Wheels; Front and Rear Parking Sensors; Reversing Camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,000 | 0% |
-| 2027 | £6,800 | 15% |
-| 2028 | £5,800 | 28% |
-| 2029 | £4,900 | 39% |
-| 2030 | £4,200 | 47.5% |
+| 2026 | £10,500 | 0% |
+| 2027 | £9,450 | 10% |
+| 2028 | £8,550 | 18.75% |
+| 2029 | £7,750 | 26.25% |
+| 2030 | £7,100 | 32.5% |
 
-Buying a 2020 Zoe now means you're getting it after the steepest part of its depreciation curve. While EVs are still seeing significant value adjustments, the Zoe's price has stabilised somewhat. You'll benefit from its low purchase price and running costs, but be aware that its air-cooled battery and the rapid evolution of EV technology mean it will continue to depreciate, albeit at a slower rate than a brand-new EV.
+The Renault Zoe has already taken a significant hit in depreciation, especially with the general softening of the used EV market. Buying a 2020 model now means you're past the steepest part of its depreciation curve. While it will continue to lose value, the absolute monetary loss will be slower compared to a newer, more expensive EV. The main factor affecting future value will be battery health, so ensuring a good SoH at purchase is key to protecting your investment.
 
-Total value lost since new: 47.5%.
+Total value lost since new: 64%.
 
 ## Alternatives to consider
 
-- Nissan Leaf 40kWh
+- Nissan Leaf (40kWh)
 - [Peugeot e-208](https://autoscout.fyi/cars/peugeot-e-208.md)
 - Vauxhall Corsa-e
 

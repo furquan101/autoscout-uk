@@ -1,0 +1,130 @@
+{
+  "carName": "Renault Twingo E-Tech",
+  "slug": "renault-twingo-e-tech-bc_s0",
+  "generationContext": "3rd Generation (BC_/S0) (2014–present)",
+  "generatedAt": "2026-11-21T17:08:07.544Z",
+  "expiresAt": "2027-03-22T17:08:07.544Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Twingo E-Tech",
+      "year": 2022,
+      "keyStats": {
+        "mpg": "N/A (Electric)",
+        "horsepower": "81 hp",
+        "safetyRating": "4 stars (Euro NCAP 2014)",
+        "reliabilityScore": "Average (battery health check recommended)",
+        "fuelType": "Electric"
+      },
+      "recommendation": {
+        "bestValueYear": "2022",
+        "idealTrim": "Iconic",
+        "idealMileage": "20,000–30,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 8750,
+        "modelReasoning": "The Renault Twingo E-Tech is a fantastic little city car, perfect for zipping around town and short commutes. It's super compact, making parking a breeze, and its rear-motor, rear-wheel-drive setup gives it a surprisingly tight turning circle. It's also one of the more affordable used EVs out there, making it a great entry point into electric motoring. Just be aware that it's an air-cooled battery, which means it can degrade faster than cars with active thermal management, especially if it's been used in hot climates or rapid charged frequently (though this model only has AC charging).",
+        "trimReasoning": "The Iconic trim hits a sweet spot for value. It adds some really useful features over the basic Play model, like climate control, rear parking sensors, and cruise control, without pushing the price up too much. You get a much more comfortable and convenient car for not a lot more money, making it the best bang for your buck.",
+        "commonIssues": [
+          "Battery degradation: The Twingo E-Tech uses an air-cooled battery, which is more susceptible to degradation over time compared to liquid-cooled batteries. ALWAYS request a battery health check (State of Health or SoH test) from a specialist before buying. Reject any car with less than 75% SoH.",
+          "AC-only charging: This model doesn't have DC rapid charging, so charging on the go will be slower. Make sure this fits your lifestyle.",
+          "Limited range: With a real-world range of around 110-120 miles, it's definitely a city car. Ensure this is sufficient for your daily needs.",
+          "General wear and tear: As a city car, check for scuffs, dents, and kerbed alloys from tight parking manoeuvres."
+        ],
+        "runningCosts": "Running costs for the Twingo E-Tech are very low. For home charging, if you're on a standard electricity rate (around 24.5p/kWh), it'll cost you about 4.8p per mile, which is roughly £481 a year for 10,000 miles. If you can get on a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super cheap 1.8p per mile, or about £177 a year for 10,000 miles – a saving of over £300! Road tax (VED) is free until April 2025, after which it will be £195 per year. Insurance groups are typically low, around Group 12-14, so premiums should be reasonable.",
+        "alternatives": [
+          "Renault Zoe 52kWh",
+          "Peugeot e-208",
+          "Vauxhall Corsa-e"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £8,750 for a 2022 Renault Twingo E-Tech Iconic with 20,000–30,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "Play",
+          "priceNew": 17500,
+          "priceUsed": 7700,
+          "features": [
+            "7-inch touchscreen",
+            "DAB radio",
+            "Bluetooth",
+            "Electric front windows"
+          ]
+        },
+        {
+          "name": "Iconic",
+          "priceNew": 18500,
+          "priceUsed": 8750,
+          "features": [
+            "Climate control",
+            "Rear parking sensors",
+            "Cruise control",
+            "15-inch alloy wheels",
+            "Unique interior trim"
+          ]
+        },
+        {
+          "name": "Vibes",
+          "priceNew": 19500,
+          "priceUsed": 9800,
+          "features": [
+            "16-inch alloy wheels",
+            "Unique exterior styling",
+            "Heated front seats",
+            "Reversing camera"
+          ]
+        }
+      ],
+      "depreciationAnalysis": {
+        "curve": [
+          {
+            "year": "2026",
+            "value": 8750,
+            "percentage": 0
+          },
+          {
+            "year": "2027",
+            "value": 8050,
+            "percentage": 8.24
+          },
+          {
+            "year": "2028",
+            "value": 7300,
+            "percentage": 16.47
+          },
+          {
+            "year": "2029",
+            "value": 6600,
+            "percentage": 24.71
+          },
+          {
+            "year": "2030",
+            "value": 5850,
+            "percentage": 32.94
+          }
+        ],
+        "totalValueLostPercent": 53,
+        "annualProjectedLoss": 725,
+        "sweetSpotReasoning": "You're looking at the Twingo E-Tech at a great time. The steepest part of its depreciation curve has already passed, meaning it won't lose value as rapidly as a brand-new car. From 2026 onwards, the value loss is projected to be more gradual and stable, making it a sensible buy if you plan to keep it for a few years. It's now in a sweet spot where you get good value without taking a huge hit on future resale."
+      },
+      "listings": [],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

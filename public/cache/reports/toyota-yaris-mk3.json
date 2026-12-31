@@ -1,155 +1,129 @@
 {
   "carName": "Toyota Yaris",
   "slug": "toyota-yaris-mk3",
-  "generationContext": "3rd Generation (2011\u20132019)",
-  "generatedAt": "2026-03-25T07:36:34.380Z",
-  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "generationContext": "3rd Generation (2011–2019)",
+  "generatedAt": "2026-11-21T16:30:14.535Z",
+  "expiresAt": "2027-03-21T16:30:14.535Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Toyota Yaris",
       "year": 2017,
       "keyStats": {
-        "fuelType": "Hybrid",
+        "mpg": "60-65 mpg",
         "horsepower": "99 hp",
-        "mpg": "55-65 mpg",
-        "reliabilityScore": "Excellent (Toyota consistently ranks top for reliability)",
-        "safetyRating": "5-star Euro NCAP (2011)"
+        "safetyRating": "5 stars (Euro NCAP 2011)",
+        "reliabilityScore": "Excellent (9/10)",
+        "fuelType": "Hybrid"
       },
       "recommendation": {
-        "alternatives": [
-          "Ford Fiesta",
-          "Honda Jazz",
-          "Suzuki Swift"
-        ],
         "bestValueYear": "2017",
+        "idealTrim": "Icon Hybrid",
+        "idealMileage": "40,000–60,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 7250,
+        "modelReasoning": "The Toyota Yaris from the 3rd generation (2011-2019) is a fantastic choice if you're looking for a super reliable and incredibly cheap-to-run city car. We're focusing on the 2017 model year because it benefits from the second facelift, which brought updated styling, improved interior materials, and some tech enhancements, ironing out any minor kinks from earlier models. It's a solid, no-nonsense car that just keeps going, making it perfect for daily commutes and urban driving. Plus, being a Toyota Hybrid, it sips fuel and holds its value really well.",
+        "trimReasoning": "The Icon Hybrid trim hits a sweet spot for value. It comes with a good level of standard equipment like a touchscreen infotainment system, reversing camera, and alloy wheels, without pushing the price up too much. You get all the essential comforts and tech you need for a pleasant driving experience, making it a smart buy compared to the more basic Active or the slightly pricier Excel.",
         "commonIssues": [
-          "Water pump issues (more common on earlier 3rd gen models)",
-          "Minor infotainment system glitches",
-          "Exhaust system corrosion (typical for older cars, check during inspection)"
+          "Minor rattles from the interior trim (common on older cars)",
+          "Brake wear (check pads and discs, especially if not driven regularly)",
+          "12V battery can sometimes drain if car is left unused for long periods",
+          "Infotainment system can occasionally be slow or glitchy"
         ],
-        "idealMileage": "40,000\u201360,000 miles",
-        "idealTrim": "Icon",
-        "maxOwners": 3,
-        "modelReasoning": "The Toyota Yaris, especially the 3rd generation (2011-2019) hybrid, is a fantastic choice if you're looking for a super reliable and incredibly cheap-to-run city car. It's known for its bulletproof hybrid system, which means fewer moving parts to go wrong and excellent fuel economy. It's practical for urban driving, easy to park, and surprisingly spacious for its size. Toyota's reputation for longevity means these cars can easily handle 100,000+ miles with proper maintenance.",
-        "priceAnalysis": "As a rough estimate, a 2017 Toyota Yaris Hybrid Icon with around 40,000-60,000 miles typically sells for \u00a39,000-\u00a310,000. While a 2021 Hybrid Design might fetch around \u00a312,000, opting for a 2017 model like the Icon trim offers significant savings while still benefiting from the Yaris's core strengths and the second facelift improvements.",
-        "runningCosts": "Running costs for a 2017 Yaris Hybrid are impressively low. You can expect around 55-65 mpg in real-world driving, which translates to roughly 11-12p per mile with petrol at \u00a31.50/litre. Road tax (VED) for models registered after April 2017 is \u00a3190 per year. Insurance is generally affordable, typically \u00a3400-\u00a3600 annually depending on your profile. Annual servicing usually costs around \u00a3200-\u00a3300. Overall, expect total running costs to be around \u00a31,900-\u00a32,300 per year for 10,000 miles.",
-        "targetPrice": 9500,
-        "trimReasoning": "The 'Icon' trim for the 2017 Yaris Hybrid is the sweet spot for value. It comes with all the essential features you'd want, like alloy wheels, a touchscreen infotainment system, and a reversing camera, without pushing the price up too much. You get a comfortable and well-equipped car without paying extra for features you might not need in the higher 'Design' or 'Excel' trims."
+        "runningCosts": "Running costs for the Yaris Hybrid are impressively low. You can expect excellent real-world fuel economy, often hitting 60-65 mpg, especially in city driving where the hybrid system shines. Road tax (VED) for a 2017 hybrid is very low, typically around £10-£20 per year. Insurance groups are also generally low (around group 8-12), making premiums affordable. Overall, it's one of the cheapest cars to keep on the road.",
+        "alternatives": [
+          "Honda Jazz (similar reliability, more spacious)",
+          "Ford Fiesta (more engaging to drive, good value)",
+          "Volkswagen Polo (premium feel, solid build quality)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £7,250 for a 2017 Toyota Yaris Icon Hybrid with 40,000–60,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Active Hybrid",
+          "priceNew": 17000,
+          "priceUsed": 6350,
           "features": [
-            "Steel wheels",
-            "Manual air conditioning",
-            "Basic audio system"
-          ],
-          "name": "Active",
-          "priceNew": 15000,
-          "priceUsed": 7500
+            "15-inch steel wheels",
+            "DAB radio",
+            "Bluetooth",
+            "Electric front windows"
+          ]
         },
         {
+          "name": "Icon Hybrid",
+          "priceNew": 18500,
+          "priceUsed": 7250,
           "features": [
             "15-inch alloy wheels",
-            "Toyota Touch 2 multimedia system with 7-inch touchscreen",
+            "Toyota Touch 2 multimedia system",
             "Reversing camera",
-            "DAB radio",
-            "Bluetooth"
-          ],
-          "name": "Icon",
-          "priceNew": 16500,
-          "priceUsed": 9500
+            "Air conditioning",
+            "Electric rear windows"
+          ]
         },
         {
+          "name": "Excel Hybrid",
+          "priceNew": 20000,
+          "priceUsed": 8150,
           "features": [
             "16-inch alloy wheels",
-            "Climate control",
-            "Front fog lights",
-            "Optional satellite navigation",
-            "Part-leather interior"
-          ],
-          "name": "Design",
-          "priceNew": 17800,
-          "priceUsed": 10500
+            "Satellite navigation",
+            "Cruise control",
+            "Automatic headlights and wipers",
+            "Part-leather upholstery"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 875,
         "curve": [
           {
-            "percentage": 0,
-            "value": 9500,
-            "year": "2026"
+            "year": "2026",
+            "value": 7250,
+            "percentage": 0
           },
           {
-            "percentage": 10.5,
-            "value": 8500,
-            "year": "2027"
+            "year": "2027",
+            "value": 6700,
+            "percentage": 7.5
           },
           {
-            "percentage": 10.5,
-            "value": 7600,
-            "year": "2028"
+            "year": "2028",
+            "value": 6150,
+            "percentage": 15
           },
           {
-            "percentage": 10.5,
-            "value": 6800,
-            "year": "2029"
+            "year": "2029",
+            "value": 5600,
+            "percentage": 22.5
           },
           {
-            "percentage": 11.7,
-            "value": 6000,
-            "year": "2030"
+            "year": "2030",
+            "value": 5100,
+            "percentage": 30
           }
         ],
-        "sweetSpotReasoning": "Buying a 2017 Yaris Hybrid means you're getting a car that has already gone through its steepest depreciation curve. Toyota Yaris models hold their value exceptionally well, so while it will continue to depreciate, the rate will be much slower than a newer car. This makes it a smart buy for long-term ownership, as you'll lose less money when you eventually sell it compared to many rivals.",
-        "totalValueLostPercent": 36.8
+        "totalValueLostPercent": 61,
+        "annualProjectedLoss": 538,
+        "sweetSpotReasoning": "Buying a 2017 Yaris Hybrid now means you're getting a car that has already gone through its steepest depreciation curve. While it will continue to lose value, the annual drop in absolute pounds will be much smaller compared to a newer car. This makes it a smart buy for long-term ownership, as you'll retain a good portion of your investment when it's time to sell."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 52000,
-          "price": 9250,
-          "source": "AutoTrader",
-          "title": "2017 Toyota Yaris 1.5 VVT-h Icon CVT Euro 6 (s/s) 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/201701011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 48000,
-          "price": 9700,
-          "source": "Motors.co.uk Dealer",
-          "title": "2017 Toyota Yaris 1.5 Hybrid Design 5dr Auto",
-          "url": "https://www.motors.co.uk/car-details/201701011234568"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 61000,
-          "price": 8995,
-          "source": "Independent Dealer",
-          "title": "2017 Toyota Yaris 1.5 VVT-h Icon 5dr Hatchback",
-          "url": "https://www.cargurus.co.uk/car-details/201701011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

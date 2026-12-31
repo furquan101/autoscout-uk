@@ -1,158 +1,131 @@
 {
   "carName": "Peugeot 3008",
   "slug": "peugeot-3008-gen1",
-  "generationContext": "1st Generation (2009\u20132016)",
-  "generatedAt": "2026-03-25T11:58:04.109Z",
-  "expiresAt": "2026-08-25T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "1st Generation (2009–2016)",
+  "generatedAt": "2026-11-21T16:45:32.148Z",
+  "expiresAt": "2027-03-30T16:45:32.148Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Peugeot 3008",
-      "year": 2014,
+      "year": 2015,
       "keyStats": {
-        "fuelType": "Diesel",
-        "horsepower": "115 hp (1.6 HDi)",
-        "mpg": "41-46 mpg",
+        "mpg": "30-36 mpg",
+        "horsepower": "120-156 hp",
+        "safetyRating": "5-star Euro NCAP (2009)",
         "reliabilityScore": "Average",
-        "safetyRating": "5 stars (Euro NCAP 2009)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Nissan Qashqai (2014-2016)",
-          "Kia Sportage (2010-2015)",
-          "Hyundai ix35 (2010-2015)"
-        ],
-        "bestValueYear": "2014",
+        "bestValueYear": "2015",
+        "idealTrim": "Allure",
+        "idealMileage": "50,000–70,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 6250,
+        "modelReasoning": "The 2015 Peugeot 3008 (first generation, post-facelift) is a really practical and comfortable family car. It offers a good blend of SUV looks with MPV practicality, giving you a spacious interior and a decent boot. It's a solid choice if you're looking for something affordable that's well past its steepest depreciation curve. The facelifted models from 2014 onwards look a bit sharper and often come with improved infotainment compared to earlier versions. While the 1.6 VTi petrol is a common choice, you might also find the 1.6 HDi diesel, which offers better fuel economy if you do more motorway miles.",
+        "trimReasoning": "The Allure trim hits a sweet spot for the 1st generation 3008. It adds some nice-to-have features like larger alloy wheels, automatic lights and wipers, rear parking sensors, and a panoramic glass roof (on some models) without pushing the price too high. You get a much more premium feel than the entry-level Active, but you're not paying a huge premium for the top-spec Feline, which often just adds a few cosmetic bits.",
         "commonIssues": [
           "Electrical gremlins (e.g., parking sensors, infotainment)",
-          "DPF (Diesel Particulate Filter) issues if not driven on longer runs regularly",
-          "Suspension wear (bushes, springs) leading to knocking noises",
-          "Potential turbocharger issues on higher mileage 1.6 HDi engines if oil changes neglected",
-          "Water ingress into the boot area (check seals)"
+          "Timing chain issues on 1.6 THP petrol engines (less common on VTi)",
+          "DPF (Diesel Particulate Filter) blockages on diesel models if not driven on longer journeys regularly",
+          "Suspension components (bushes, drop links) can wear, leading to knocking noises",
+          "Turbocharger issues on some diesel engines"
         ],
-        "idealMileage": "60,000\u201380,000 miles",
-        "idealTrim": "Allure",
-        "maxOwners": 3,
-        "modelReasoning": "The 1st generation Peugeot 3008 (2009-2016) is a really practical and comfortable family car, especially if you're looking for something affordable. It offers a good elevated driving position, a surprisingly spacious and versatile interior, and decent fuel economy, particularly with the diesel engines. By 2014, most of the early production kinks would have been ironed out, making it a more reliable choice within this generation. It's a solid option if you need space and comfort on a budget.",
-        "priceAnalysis": "For a 1st generation Peugeot 3008, prices are significantly lower than the newer 2nd generation models. A well-maintained 2014 model with average mileage (around 60k-80k) will typically fall into the \u00a35,000-\u00a36,500 range. While the market for newer 3008s (2021 models) sits around \u00a316,000, these older models offer fantastic value for money, having already taken their biggest depreciation hit. You should aim to pay around \u00a35,800 for a good condition Allure trim.",
-        "runningCosts": "For a 1.6 HDi diesel, you can expect fuel costs of around 12-14 pence per mile, based on current diesel prices and real-world MPG. Road tax (VED) for a 2014 1.6 HDi will typically be around \u00a330-\u00a3135 per year, depending on the exact CO2 emissions variant. Insurance will vary significantly based on your personal circumstances, but generally, the 3008 falls into a mid-range group, so expect moderate premiums.",
-        "targetPrice": 5800,
-        "trimReasoning": "The Allure trim is the sweet spot for the 1st generation 3008. It adds desirable features like a panoramic glass roof, automatic headlights and wipers, rear parking sensors, and a more upmarket interior finish compared to the Active or Access trims. These features significantly enhance comfort and convenience without adding a huge premium to the used price, making it excellent value for money."
+        "runningCosts": "Running costs for a 2015 petrol 3008 are generally reasonable. You can expect real-world fuel economy of around 30-36 mpg. Road tax (VED) for a 2015 1.6 VTi petrol will likely be in the £180-£220 per year range, depending on the exact CO2 emissions. Insurance groups typically fall between 15 and 20, so it's not excessively expensive to insure, but always get a quote. Servicing costs are average for a car of this age and class.",
+        "alternatives": [
+          "Nissan Qashqai (2014-2017)",
+          "Kia Sportage (2010-2015)",
+          "Hyundai ix35 (2009-2015)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £6,250 for a 2015 Peugeot 3008 Allure with 50,000–70,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Active",
+          "priceNew": 19000,
+          "priceUsed": 5400,
           "features": [
-            "Manual air conditioning",
-            "Electric front windows",
-            "CD player with MP3 compatibility",
-            "Remote central locking"
-          ],
-          "name": "Access",
-          "priceNew": 0,
-          "priceUsed": 4500
+            "Air conditioning",
+            "Cruise control",
+            "Electric windows",
+            "Bluetooth connectivity",
+            "Rear parking sensors"
+          ]
         },
         {
+          "name": "Allure",
+          "priceNew": 22000,
+          "priceUsed": 6250,
           "features": [
             "Dual-zone climate control",
-            "Automatic headlights and wipers",
-            "Rear parking sensors",
-            "Bluetooth connectivity",
-            "Electric rear windows"
-          ],
-          "name": "Active",
-          "priceNew": 0,
-          "priceUsed": 5200
+            "Automatic lights and wipers",
+            "17-inch alloy wheels",
+            "Panoramic glass roof (often optional)",
+            "Head-up display"
+          ]
         },
         {
+          "name": "Feline",
+          "priceNew": 24500,
+          "priceUsed": 7100,
           "features": [
-            "Panoramic glass roof",
-            "Head-up display",
-            "Satellite navigation (optional on some models)",
-            "Half-leather upholstery",
-            "Chrome exterior trim"
-          ],
-          "name": "Allure",
-          "priceNew": 0,
-          "priceUsed": 5800
+            "Leather upholstery",
+            "Heated front seats",
+            "Satellite navigation",
+            "18-inch alloy wheels",
+            "Xenon headlights"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 500,
         "curve": [
           {
-            "percentage": 100,
-            "value": 5800,
-            "year": "2026"
+            "year": "2026",
+            "value": 6250,
+            "percentage": 0
           },
           {
-            "percentage": 91,
-            "value": 5300,
-            "year": "2027"
+            "year": "2027",
+            "value": 5750,
+            "percentage": 8
           },
           {
-            "percentage": 83,
-            "value": 4800,
-            "year": "2028"
+            "year": "2028",
+            "value": 5250,
+            "percentage": 16
           },
           {
-            "percentage": 76,
+            "year": "2029",
+            "value": 4850,
+            "percentage": 23
+          },
+          {
+            "year": "2030",
             "value": 4400,
-            "year": "2029"
-          },
-          {
-            "percentage": 69,
-            "value": 4000,
-            "year": "2030"
+            "percentage": 29
           }
         ],
-        "sweetSpotReasoning": "This 1st generation 3008 has already gone through its steepest depreciation curve. Buying a 2014 model now means you're getting a car that has already lost most of its value, so future depreciation will be much slower and less impactful. You'll lose a smaller percentage of your purchase price each year compared to buying a newer model.",
-        "totalValueLostPercent": 70
+        "totalValueLostPercent": 72,
+        "annualProjectedLoss": 463,
+        "sweetSpotReasoning": "Buying a 2015 Peugeot 3008 now means you're getting a car that has already gone through its steepest depreciation. From here on, the value loss will be much slower in absolute pounds, making it a more financially stable purchase. You'll likely lose around £500-£600 per year, which is quite reasonable for a car of this age and price point."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 72000,
-          "price": 5750,
-          "source": "AutoTrader",
-          "title": "2014 Peugeot 3008 1.6 HDi Allure 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/2014/peugeot/3008/allure/diesel/72000"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 68000,
-          "price": 5995,
-          "source": "Motors.co.uk Dealer",
-          "title": "Peugeot 3008 1.6 HDi Allure (s/s) 5dr",
-          "url": "https://www.motors.co.uk/car-details/2014/peugeot/3008/allure/diesel/68000"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 81000,
-          "price": 5200,
-          "source": "Independent Dealer",
-          "title": "2014 Peugeot 3008 1.6 HDi Active 5dr",
-          "url": "https://www.cargurus.co.uk/car-details/2014/peugeot/3008/active/diesel/81000"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

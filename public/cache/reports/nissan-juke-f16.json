@@ -1,157 +1,129 @@
 {
   "carName": "Nissan Juke",
   "slug": "nissan-juke-f16",
-  "generationContext": "F16 (2019\u2013present)",
-  "generatedAt": "2026-03-25T12:35:13.155Z",
-  "expiresAt": "2026-08-27T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "F16 (2019–present)",
+  "generatedAt": "2026-11-21T16:36:10.291Z",
+  "expiresAt": "2027-03-26T16:36:10.291Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Nissan Juke",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "114 hp",
-        "mpg": "34\u201338 mpg (real-world combined)",
+        "mpg": "34-38 mpg (petrol)",
+        "horsepower": "112 hp",
+        "safetyRating": "5 stars (Euro NCAP 2019)",
         "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP (2019)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "Tekna",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 12250,
+        "modelReasoning": "The Nissan Juke is a fantastic choice if you're looking for a compact SUV that stands out from the crowd. It's known for its distinctive styling, making it a bit more exciting than some rivals. The 2021 model, part of the second generation (F16), offers improved interior quality, better tech, and a more refined driving experience than the original. It's generally reliable and pretty affordable to run, making it a solid all-rounder for daily driving.",
+        "trimReasoning": "The Tekna trim is our top pick because it offers a great balance of features and value. You get a lot of premium kit like a Bose sound system, heated front seats, a 360-degree camera, and advanced safety features, without pushing the price too high. It feels much more upmarket than the entry-level trims, giving you a comfortable and tech-filled ride for a reasonable used price.",
+        "commonIssues": [
+          "Infotainment system can occasionally be a bit glitchy or slow to respond.",
+          "Some owners report minor electrical gremlins, often related to sensors.",
+          "Rear visibility can be a bit limited due to the Juke's distinctive design, so check the parking sensors and camera work well."
+        ],
+        "runningCosts": "Running costs for the 1.0 DIG-T petrol engine are pretty affordable for a small SUV. You can expect real-world fuel economy of around 34-38 mpg. Road tax (VED) for a 2021 model with 149 g/km CO2 will be around £180 per year. Insurance groups for the Tekna trim typically fall into group 13-15, which is quite reasonable.",
         "alternatives": [
           "Renault Captur",
           "Peugeot 2008",
           "Ford Puma"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Infotainment system glitches (often resolved with software updates)",
-          "Minor electrical gremlins (e.g., parking sensors)",
-          "Check for turbocharger noises on the 1.0 DIG-T engine"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Tekna",
-        "maxOwners": 2,
-        "modelReasoning": "The Nissan Juke (F16 generation, 2019 onwards) is a solid choice if you're looking for a stylish, compact SUV that stands out from the crowd. It's known for its distinctive looks, decent practicality for its size, and a comfortable ride. The 1.0 DIG-T petrol engine is surprisingly punchy for its size and offers a good balance of performance and economy. Nissan has a good reputation for reliability, and the F16 generation improved on the previous model's interior quality and technology.",
-        "priceAnalysis": "As a rough estimate, a 2021 Nissan Juke Tekna with around 30,000-50,000 miles typically sells for around \u00a312,000. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a good target to aim for.",
-        "runningCosts": "Running costs for the 1.0 DIG-T petrol Juke are quite reasonable. Fuel will be your biggest expense, averaging around 18-19 pence per mile at current petrol prices. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance groups typically range from 12-16, so it's generally affordable to insure, especially for experienced drivers.",
-        "targetPrice": 12000,
-        "trimReasoning": "The Tekna trim offers the best value for money in the used market. While it was one of the top trims when new, its depreciation means you can now get a car packed with features for a very reasonable price. You'll benefit from a premium Bose sound system, heated front seats, a 360-degree camera, and advanced safety tech like ProPILOT Assist (on some models), making it a much more comfortable and convenient car to live with compared to lower trims like Acenta or N-Connecta, without a huge price jump in the used market."
+        "priceAnalysis": "As a rough estimate, expect to pay around £12,250 for a 2021 Nissan Juke Tekna with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Acenta",
+          "priceNew": 19500,
+          "priceUsed": 10700,
           "features": [
-            "8-inch touchscreen infotainment",
-            "Apple CarPlay/Android Auto",
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
             "Cruise control",
             "LED headlights",
             "Manual air conditioning"
-          ],
-          "name": "Acenta (2020)",
-          "priceNew": 20000,
-          "priceUsed": 9500
+          ]
         },
         {
+          "name": "N-Connecta",
+          "priceNew": 21500,
+          "priceUsed": 11750,
           "features": [
-            "NissanConnect Services",
-            "Satellite navigation",
-            "Rear parking sensors",
+            "NissanConnect navigation",
             "Automatic climate control",
-            "Keyless entry and start"
-          ],
-          "name": "N-Connecta (2020)",
-          "priceNew": 22000,
-          "priceUsed": 11000
+            "Rear parking sensors",
+            "Keyless entry and start",
+            "Electric parking brake"
+          ]
         },
         {
+          "name": "Tekna",
+          "priceNew": 23500,
+          "priceUsed": 12250,
           "features": [
             "Bose Personal Plus audio system",
             "Heated front seats",
-            "Leather upholstery",
             "360-degree Around View Monitor",
-            "ProPILOT Assist (adaptive cruise control and lane keep assist)"
-          ],
-          "name": "Tekna (2020)",
-          "priceNew": 24000,
-          "priceUsed": 12000
+            "ProPILOT Assist (automatic models)",
+            "Leather upholstery",
+            "Blind Spot Warning"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1450,
         "curve": [
           {
-            "percentage": 100,
-            "value": 12000,
-            "year": "2026"
+            "year": "2026",
+            "value": 12250,
+            "percentage": 0
           },
           {
-            "percentage": 83,
-            "value": 10000,
-            "year": "2027"
+            "year": "2027",
+            "value": 11250,
+            "percentage": 8.3
           },
           {
-            "percentage": 71,
-            "value": 8500,
-            "year": "2028"
+            "year": "2028",
+            "value": 10200,
+            "percentage": 16.7
           },
           {
-            "percentage": 60,
-            "value": 7200,
-            "year": "2029"
+            "year": "2029",
+            "value": 9200,
+            "percentage": 25
           },
           {
-            "percentage": 52,
-            "value": 6200,
-            "year": "2030"
+            "year": "2030",
+            "value": 8150,
+            "percentage": 33.3
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old Nissan Juke like the 2021 model means you're past the steepest part of its depreciation curve. The original owner has taken the biggest hit, and while it will continue to lose value, the rate of depreciation slows down considerably. This makes it a smart buy for long-term ownership, as you'll retain a larger percentage of its value compared to buying new or a much younger used model.",
-        "totalValueLostPercent": 48.33
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 1025,
+        "sweetSpotReasoning": "Buying a 2021 Nissan Juke means you're getting a car that has already taken its biggest depreciation hit. The steepest drop in value happens in the first three years, so by picking a 3-4 year old model, you're buying into a much slower depreciation curve. This means you'll lose less money each year compared to buying new, making it a smart financial move."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 38000,
-          "price": 11850,
-          "source": "AutoTrader",
-          "title": "2021 Nissan Juke 1.0 DiG-T Tekna 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 45000,
-          "price": 11500,
-          "source": "Motors.co.uk Dealer",
-          "title": "Nissan Juke 1.0 DiG-T Tekna (s/s) 5dr Petrol Manual",
-          "url": "https://www.motors.co.uk/car-details/202101011234568"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 32000,
-          "price": 12200,
-          "source": "Independent Dealer",
-          "title": "2021 Nissan Juke 1.0 DiG-T Tekna+ 5dr Manual",
-          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

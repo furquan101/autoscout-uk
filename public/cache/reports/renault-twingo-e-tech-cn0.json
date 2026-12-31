@@ -1,0 +1,134 @@
+{
+  "carName": "Renault Twingo E-Tech",
+  "slug": "renault-twingo-e-tech-cn0",
+  "generationContext": "2nd Generation (CN0) (2007–2014)",
+  "generatedAt": "2026-11-21T17:07:47.348Z",
+  "expiresAt": "2027-03-25T17:07:47.348Z",
+  "isHomepage": true,
+  "data": {
+    "verdict": {
+      "makeModel": "Renault Twingo E-Tech Electric",
+      "year": 2022,
+      "keyStats": {
+        "mpg": "N/A (Electric)",
+        "horsepower": "81 hp",
+        "safetyRating": "4 Stars (Euro NCAP 2014 for Twingo III)",
+        "reliabilityScore": "Average for the segment, but battery health is a key variable due to air cooling",
+        "fuelType": "Electric"
+      },
+      "recommendation": {
+        "bestValueYear": "2022",
+        "idealTrim": "Iconic",
+        "idealMileage": "20,000\n–30,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 8750,
+        "modelReasoning": "⚠️ The prompt mentioned '2nd Generation (CN0) (2007\n–2014)', but the 'Renault Twingo E-Tech' is an electric model launched in 2020, based on the 3rd generation Twingo platform. This report focuses on the electric Twingo E-Tech, as per the specific EV data provided. This little electric Twingo is a fantastic choice if you're mainly doing city driving or short commutes. It's super nimble, easy to park, and surprisingly fun to drive around town. With its 22kWh usable battery, you're looking at a real-world range of about 112 miles, which is perfect for daily errands. However, it's important to know it has an air-cooled battery and no DC rapid charging, so it's best suited for home charging.",
+        "trimReasoning": "The Iconic trim hits a sweet spot for value. It adds some really useful features like a larger touchscreen with Apple CarPlay/Android Auto, rear parking sensors, and alloy wheels, making it feel a bit more modern and comfortable without pushing the price too high. The entry-level Play might feel a bit basic, and the top-end Vibes trim often doesn't justify the extra cost for its styling tweaks.",
+        "commonIssues": [
+          "Air-cooled battery degradation: This is the biggest thing to watch out for. Because the battery isn't actively cooled, it can degrade faster, especially if it's been in hot climates or regularly charged to 100%. ALWAYS request a battery health check (State of Health or SoH) from a specialist before buying. Reject any car below 75% SoH.",
+          "No DC rapid charging: This car only charges via AC, meaning public rapid chargers aren't an option. You'll be relying on home charging or slower public AC chargers.",
+          "Limited range for longer trips: While great for the city, its 112-mile real-world range means longer motorway journeys will require careful planning and multiple stops for charging."
+        ],
+        "runningCosts": "Running costs for the Twingo E-Tech Electric are very low, especially if you can charge at home. If you're on a standard home electricity rate (around 24.5p/kWh), you're looking at about 4.8p per mile, which works out to roughly £481 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 1.8p per mile, or just £177 a year for 10,000 miles – a saving of over £300! Road tax is free until April 2025, after which it will be £195 per year. Insurance typically falls into groups 10-15, making it quite affordable.",
+        "alternatives": [
+          "Fiat 500e",
+          "VW e-Up!",
+          "Smart EQ ForTwo/ForFour"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £8,750 for a 2022 Renault Twingo E-Tech Iconic with 20,000\n–30,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
+      },
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
+        ]
+      }
+    },
+    "details": {
+      "trims": [
+        {
+          "name": "Play",
+          "priceNew": 17500,
+          "priceUsed": 7700,
+          "features": [
+            "7-inch Easy Link touchscreen",
+            "DAB radio",
+            "Bluetooth",
+            "Electric front windows",
+            "LED daytime running lights",
+            "Cloth upholstery"
+          ]
+        },
+        {
+          "name": "Iconic",
+          "priceNew": 18500,
+          "priceUsed": 8750,
+          "features": [
+            "7-inch Easy Link touchscreen with Apple CarPlay/Android Auto",
+            "Rear parking sensors",
+            "Automatic climate control",
+            "15-inch 'Vegas' alloy wheels",
+            "Cruise control",
+            "Leather steering wheel"
+          ]
+        },
+        {
+          "name": "Vibes",
+          "priceNew": 19500,
+          "priceUsed": 9800,
+          "features": [
+            "Unique exterior styling elements",
+            "Specific 16-inch 'Vibes' alloy wheels",
+            "Heated front seats",
+            "Reversing camera",
+            "Custom interior trim",
+            "Advanced infotainment features"
+          ]
+        }
+      ],
+      "depreciationAnalysis": {
+        "curve": [
+          {
+            "year": "2026",
+            "value": 8750,
+            "percentage": 100
+          },
+          {
+            "year": "2027",
+            "value": 7700,
+            "percentage": 88.2
+          },
+          {
+            "year": "2028",
+            "value": 6900,
+            "percentage": 78.8
+          },
+          {
+            "year": "2029",
+            "value": 6200,
+            "percentage": 70.6
+          },
+          {
+            "year": "2030",
+            "value": 5550,
+            "percentage": 63.5
+          }
+        ],
+        "totalValueLostPercent": 53,
+        "annualProjectedLoss": 800,
+        "sweetSpotReasoning": "You're buying this Twingo E-Tech after its steepest depreciation period. The initial drop in value from new has already happened, so you're getting a much better deal. While EVs, especially those with air-cooled batteries, continue to depreciate, the rate slows down considerably after the first few years. The main variable affecting future value will be the battery's State of Health."
+      },
+      "listings": [],
+      "dataConfidence": {
+        "overall": "Low",
+        "score": 50,
+        "details": [
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
+        ]
+      }
+    }
+  }
+}

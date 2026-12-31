@@ -6,64 +6,65 @@ Live interactive report: https://autoscout.fyi/cars/bmw-i3
 
 ## Verdict
 
-- **Best value year**: 2019
-- **Ideal trim**: i3 120Ah
-- **Target mileage**: 40,000–50,000 miles
+- **Best value year**: 2022
+- **Ideal trim**: i3 (standard 120Ah)
+- **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,500
+- **Target price**: £18,750
 
 ## Why this model
 
-The BMW i3 is a fantastic choice if you're looking for a distinctive, agile, and efficient electric car for urban and suburban driving. Its unique design, lightweight carbon fibre construction, and premium interior make it stand out. It's surprisingly spacious for its footprint and offers a fun driving experience. With a 27.2 kWh usable battery, it's perfect for daily commutes and shorter trips, offering a real-world range of around 113 miles. It's also a BMW, so you get that quality feel and driving dynamics, even in an electric city car.
+The BMW i3 is a fantastic choice if you're looking for a quirky, stylish, and genuinely fun-to-drive electric car for urban living. Its unique carbon fibre construction makes it light and agile, and it feels premium inside. It's perfect for city commutes and shorter trips, offering instant torque and a surprisingly spacious interior for its size. While its 27.2kWh usable battery pack and 50kW rapid charging aren't cutting edge by today's standards, it's still very practical for daily use. Just be aware that the battery is passively cooled, which means it might experience slightly more degradation over time (around 2.5% per year, so a 5-year-old model might be at 88% State of Health). Some models also come with a 'Range Extender' (REx) petrol engine, which gives you peace of mind on longer journeys, effectively making it a plug-in hybrid.
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making the i3 a real bargain. The average used EV in the UK in Q4 2025 was around £12,950, and the i3, with its 27.2 kWh usable battery and unique design, sits comfortably within the sweet spot. We're seeing 2019-2020 models, typically 3-4 years old with 30-50k miles, priced around £10,500. This reflects the general softening of the EV market and the i3's age, but it means you're getting a lot of car for your money. While the battery is passively cooled, its smaller size means degradation isn't as severe as some larger, older passively cooled packs, with an expected ~2.5% degradation per year.
+As a rough estimate, expect to pay around £18,750 for a 2022 BMW i3 (standard 120Ah) with 30,000–40,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The standard i3 120Ah is the best value trim. It offers the updated 27.2 kWh usable battery, giving you a decent real-world range for most daily needs without the added complexity and cost of the Range Extender (REx) model. The 's' model adds a bit more power and sportier suspension, but for most drivers, the standard i3 is already agile and fun enough, and you'll save a bit of money on the purchase price. Focus on finding a well-maintained 120Ah model with good service history.
+For the best value, we'd recommend the standard i3 with the 120Ah battery. It offers plenty of range for most daily needs without the extra cost of the sportier 's' model or the added complexity of the REx. You still get that distinctive BMW i3 experience, and it's often better equipped than you might expect for an entry-level trim.
 
 ## What to check before you buy
 
-- Passively cooled battery: The i3's battery is passively cooled, which means it relies on ambient air for cooling rather than a dedicated liquid system. This can lead to slightly faster degradation in very hot climates or with frequent rapid charging, though the small pack size limits the worst effects. Expect around 88% State of Health (SoH) at 5 years.
-- Carbon fibre repair costs: The i3's unique carbon fibre reinforced plastic (CFRP) 'Life Module' is fantastic for weight saving and strength, but if it gets damaged, repairs can be more specialised and expensive than traditional steel bodywork.
-- Suspension wear: Some owners report premature wear on suspension components, especially on models with larger wheels or those driven frequently on rougher roads.
-- Range Extender (REx) maintenance: If you opt for the REx model, remember it has a small petrol engine. This means it requires traditional engine servicing (oil changes, spark plugs) which adds to maintenance costs compared to a pure EV.
+- Battery degradation: The passively cooled battery can degrade over time, especially if frequently rapid charged in hot weather. Check the 'State of Health' (SoH) if possible.
+- Carbon fibre body repairs: While strong, any significant body damage can be very expensive to repair due to the specialised materials and techniques required.
+- Tyre wear: The i3 uses unique, narrow tyres which can be more expensive to replace than conventional tyres, and some owners report faster wear.
+- Suspension components: Given its urban focus, check for wear in suspension bushes and linkages, especially if driven over many potholes.
+- Range anxiety: While the 145-mile WLTP range is decent, real-world driving (especially in winter or at higher speeds) will be less, so plan longer trips carefully.
 
 ## Running costs
 
-Running an i3 is generally very cheap, especially if you can charge at home. Using a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), you're looking at about 2.2p/mile, which works out to roughly £217 a year for 10,000 miles. Even on a standard home rate (24.5p/kWh), it's still only about 5.9p/mile, or £590 a year. That's a saving of £373/yr with a smart tariff! Just try to avoid relying on public rapid chargers (70-85p/kWh) for daily use, as they'll push your costs up to 16.7–20.2p/mile. Road tax is free for EVs until April 2025, then it's £195 per year. Insurance costs will vary but expect to pay between £500-£800 annually.
+Running an i3 is generally very cheap, especially if you can charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 5.9p per mile, which works out to roughly £590 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an amazing 2.2p per mile, costing only about £217 a year for 10,000 miles – a saving of £373! Public rapid charging is much more expensive (16.7–20.2p/mile), so try to avoid relying on it. Road tax is free for EVs until April 2025, after which it will be £195 per year. Insurance groups typically range from 21-28, so it's fairly reasonable.
 
 ## Key stats
 
-- **Fuel Type**: Electric
+- **Mpg**: 4.2 mi/kWh (real-world)
 - **Horsepower**: 170 hp
-- **Mpg**: N/A (Electric)
-- **Reliability Score**: Above Average
-- **Safety Rating**: 5 stars (Euro NCAP 2013)
+- **Safety Rating**: 4-star Euro NCAP (2013)
+- **Reliability Score**: Good for an EV, but watch for battery degradation
+- **Fuel Type**: Electric
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| i3 120Ah | £35,000 | £10,450 | 27.2 kWh usable battery; 170 hp electric motor; 19-inch alloy wheels |
-| i3 120Ah with Range Extender (REx) | £38,000 | £11,900 | All features of 120Ah model; 647cc two-cylinder petrol engine (range extender); Increased total range |
-| i3s 120Ah | £37,000 | £11,350 | Sport suspension; Wider tyres; Increased power (181 hp) |
+| BMW i3 (120Ah) | £38,000 | £18,650 | 27.2 kWh usable battery; 170 hp electric motor; DC rapid charging (up to 50kW) |
+| BMW i3 Lodge Interior (120Ah) | £39,500 | £19,900 | All standard i3 features; Wool cloth/natural leather interior upholstery; Eucalyptus wood interior trim |
+| BMW i3s (120Ah) | £41,000 | £21,700 | All standard i3 features; 181 hp electric motor; Sport suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,500 | 0% |
-| 2027 | £9,400 | 10.7% |
-| 2028 | £8,400 | 20.2% |
-| 2029 | £7,550 | 28.3% |
-| 2030 | £6,850 | 34.9% |
+| 2026 | £18,750 | 100% |
+| 2027 | £16,450 | 87.8% |
+| 2028 | £14,400 | 76.8% |
+| 2029 | £12,350 | 65.9% |
+| 2030 | £10,700 | 57.1% |
 
-The i3 has already taken a significant hit in depreciation, especially with the broader EV market adjustments. Buying a 2019 model now means you're getting it well past its steepest depreciation curve. While EVs will continue to depreciate, the rate should slow down, making your ownership period more financially stable. You're buying into a mature used EV market for this model, meaning less risk of sudden value drops.
+Buying a 2022 BMW i3 in 2026 means you're getting a car that has already taken its biggest depreciation hit. EVs, especially early models, have seen significant value drops, but the i3's unique appeal and urban practicality mean its value should stabilise somewhat at this price point. You'll still lose some value, but the percentage loss year-on-year will be much less dramatic than buying new.
 
-Total value lost since new: 70%.
+Total value lost since new: 42.9%.
 
 ## Alternatives to consider
 

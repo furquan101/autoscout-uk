@@ -1,160 +1,132 @@
 {
   "carName": "Ford Focus",
   "slug": "ford-focus-mk4",
-  "generationContext": "Mk4 (2018\u2013present)",
-  "generatedAt": "2026-03-25T07:45:06.210Z",
-  "expiresAt": "2026-09-01T21:18:17.128218Z",
+  "generationContext": "Mk4 (2018–present)",
+  "generatedAt": "2026-11-21T16:51:53.881Z",
+  "expiresAt": "2027-04-03T16:51:53.881Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Focus",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "125 hp",
-        "mpg": "39\u201344 mpg",
-        "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP (2018)"
+        "mpg": "40-45 mpg",
+        "horsepower": "125hp",
+        "safetyRating": "5 stars (Euro NCAP 2018)",
+        "reliabilityScore": "Good, but watch for specific engine issues",
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Volkswagen Golf",
-          "Vauxhall Astra",
-          "Skoda Octavia"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Wet belt failure on early 1.0 EcoBoost engines (check service history for belt changes or recall work)",
-          "infotainment glitches (SYNC 3)",
-          "rear suspension noise on some models",
-          "clutch issues on manual gearboxes"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
         "idealTrim": "ST-Line",
+        "idealMileage": "35,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Ford Focus Mk4 (2018-present) is a fantastic choice if you're after a practical, fun-to-drive hatchback. It's known for its engaging handling, comfortable ride, and a good balance of features for the price. The 1.0 EcoBoost engine is surprisingly punchy and economical, making it a solid all-rounder for daily commutes and longer trips. It's a popular car in the UK, so parts are readily available and mechanics are familiar with it.",
-        "priceAnalysis": "As a rough estimate, a 2021 Ford Focus 1.0T EcoBoost ST-Line with 30-50k miles typically sells for around \u00a311,750. The used car market has softened since its peak, so you're getting good value now. This price point represents a sweet spot where the initial steep depreciation has already occurred, but the car still has plenty of life left and modern features.",
-        "runningCosts": "For a 1.0 EcoBoost petrol, expect around 16-18 pence per mile for fuel (based on current UK petrol prices and 39-44 mpg). Road tax (VED) is \u00a3190 per year. Insurance costs will vary widely based on your age, location, and driving history, but generally, the Focus is in a reasonable insurance group, making it relatively affordable to cover.",
-        "targetPrice": 11750,
-        "trimReasoning": "The ST-Line trim is our top pick for value. It gives you all the sporty looks of the higher-performance ST model \u2013 like unique bumpers, side skirts, and larger alloy wheels \u2013 without the higher running costs or insurance premiums. You also get a decent level of standard kit, including a good infotainment system (SYNC 3), sports seats, and a slightly firmer suspension for a more engaging drive. It feels a bit more special than the entry-level trims without breaking the bank."
+        "targetPrice": 12500,
+        "modelReasoning": "The Ford Focus Mk4 (2018 onwards) is a fantastic all-rounder. It's known for its engaging driving dynamics, practical interior, and generally good reliability. Buying a 2021 model means you get a car that's already taken the biggest hit on depreciation, but is still modern enough to feel fresh and benefit from any mid-cycle tweaks. It's a solid choice for families or individuals looking for a dependable and enjoyable daily driver.",
+        "trimReasoning": "The ST-Line trim is often the sweet spot. It gives you sportier styling with a body kit, larger alloy wheels, and a slightly firmer suspension for a more engaging drive, without the higher running costs of the full ST model. You also get a good level of standard equipment, making it feel a bit more special than the entry-level Zetec.",
+        "commonIssues": [
+          "1.0 EcoBoost 'wet belt' issues (earlier models more prone, check service history for belt changes)",
+          "Infotainment system glitches (SYNC 3 can sometimes be slow or freeze)",
+          "Rear suspension noise (some owners report creaks or knocks, especially on rough roads)",
+          "Clutch issues on manual gearboxes (some reports of premature wear)"
+        ],
+        "runningCosts": "The 1.0 EcoBoost engine is generally economical, offering around 40-45 mpg in real-world driving. Road tax is £180 per year. Insurance groups are typically reasonable for the 1.0 EcoBoost, making it a relatively affordable car to run day-to-day.",
+        "alternatives": [
+          "VW Golf",
+          "Vauxhall Astra",
+          "Kia Ceed"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £12,500 for a 2021 Ford Focus ST-Line with 35,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Zetec",
+          "priceNew": 22000,
+          "priceUsed": 11000,
           "features": [
             "8-inch touchscreen with Apple CarPlay/Android Auto",
-            "DAB radio",
             "Air conditioning",
-            "16-inch alloy wheels",
+            "Cruise control",
+            "Alloy wheels",
             "Automatic headlights"
-          ],
-          "name": "Zetec",
-          "priceNew": 20000,
-          "priceUsed": 9850
+          ]
         },
         {
+          "name": "ST-Line",
+          "priceNew": 24000,
+          "priceUsed": 12500,
           "features": [
-            "Sporty body kit",
+            "ST-Line body styling kit",
             "17-inch alloy wheels",
             "Sports suspension",
-            "Sports seats",
-            "Flat-bottom steering wheel",
-            "Keyless start"
-          ],
-          "name": "ST-Line",
-          "priceNew": 22000,
-          "priceUsed": 10950
+            "Flat-bottomed steering wheel",
+            "Keyless start",
+            "LED daytime running lights"
+          ]
         },
         {
+          "name": "Titanium",
+          "priceNew": 25500,
+          "priceUsed": 14000,
           "features": [
             "Dual-zone climate control",
             "Satellite navigation",
-            "Rear parking sensors",
-            "Automatic wipers",
+            "Front and rear parking sensors",
             "Power-folding door mirrors",
-            "Ambient lighting"
-          ],
-          "name": "Titanium",
-          "priceNew": 23500,
-          "priceUsed": 12050
+            "Ambient lighting",
+            "Keyless entry"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1238,
         "curve": [
           {
-            "percentage": 100,
-            "value": 11750,
-            "year": "2026"
+            "year": "2026",
+            "value": 12500,
+            "percentage": 0
           },
           {
-            "percentage": 88,
-            "value": 10350,
-            "year": "2027"
+            "year": "2027",
+            "value": 11350,
+            "percentage": 9.27
           },
           {
-            "percentage": 78,
-            "value": 9150,
-            "year": "2028"
+            "year": "2028",
+            "value": 10250,
+            "percentage": 18.05
           },
           {
-            "percentage": 68,
-            "value": 8000,
-            "year": "2029"
+            "year": "2029",
+            "value": 9250,
+            "percentage": 25.85
           },
           {
-            "percentage": 58,
-            "value": 6800,
-            "year": "2030"
+            "year": "2030",
+            "value": 8400,
+            "percentage": 32.68
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old Ford Focus like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new or nearly new. This makes it a great value proposition for long-term ownership.",
-        "totalValueLostPercent": 47
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 1025,
+        "sweetSpotReasoning": "Buying a 2021 Ford Focus means you're getting a car that has already gone through its steepest depreciation curve. The initial years see the biggest drops in value, so by picking up a 3-4 year old model, you're benefiting from a slower rate of depreciation moving forward. This makes it a smart financial move, as you'll lose less money when it comes time to sell."
       },
-      "listings": [
-        {
-          "condition": "Excellent",
-          "location": "London",
-          "mileage": 35000,
-          "price": 12050,
-          "source": "AutoTrader",
-          "title": "2021 Ford Focus 1.0 EcoBoost ST-Line",
-          "url": "https://www.autotrader.co.uk/car-details/2021-ford-focus-st-line-london"
-        },
-        {
-          "condition": "Good",
-          "location": "Manchester",
-          "mileage": 42000,
-          "price": 11500,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Ford Focus 1.0 EcoBoost ST-Line",
-          "url": "https://www.motors.co.uk/car-details/2021-ford-focus-st-line-manchester"
-        },
-        {
-          "condition": "Good",
-          "location": "Birmingham",
-          "mileage": 48000,
-          "price": 10950,
-          "source": "Independent Dealer",
-          "title": "2021 Ford Focus 1.0 EcoBoost ST-Line",
-          "url": "https://www.autotrader.co.uk/car-details/2021-ford-focus-st-line-birmingham"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

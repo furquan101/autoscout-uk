@@ -1,163 +1,129 @@
 {
   "carName": "Hyundai IONIQ",
   "slug": "hyundai-ioniq",
-  "generatedAt": "2026-03-24T16:12:38.510Z",
-  "expiresAt": "2026-08-29T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:28:20.113Z",
+  "expiresAt": "2027-03-23T16:28:20.113Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Hyundai IONIQ Electric",
-      "year": 2019,
+      "year": 2020,
       "keyStats": {
-        "fuelType": "Electric",
-        "horsepower": "120 PS (118 hp)",
-        "mpg": "4.9 mi/kWh (approx. 136 real-world miles)",
-        "reliabilityScore": "Above Average",
-        "safetyRating": "5 Stars (Euro NCAP 2016)"
+        "mpg": "4.9 mi/kWh (real-world efficiency)",
+        "horsepower": "134 hp",
+        "safetyRating": "5 stars (Euro NCAP 2016)",
+        "reliabilityScore": "Excellent",
+        "fuelType": "Electric"
       },
       "recommendation": {
+        "bestValueYear": "2020",
+        "idealTrim": "Premium",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 11250,
+        "modelReasoning": "The Hyundai IONIQ Electric is a fantastic choice if you're looking for an affordable, reliable, and efficient entry into EV ownership. It might not have the longest range or fastest charging by today's standards, but it's a very well-built car with a liquid-cooled battery, which helps with battery longevity. It's known for its excellent reliability, making it a solid, no-nonsense daily driver that won't break the bank to run.",
+        "trimReasoning": "The Premium trim hits the sweet spot for value. It comes with a good level of kit like heated seats, a larger touchscreen with navigation, and parking sensors, without pushing the price up too much. You get plenty of comfort and tech for your money, making it a much nicer place to be than the entry-level SE Connect, but without the higher cost of the Premium SE.",
+        "commonIssues": [
+          "The maximum DC rapid charging speed is 50kW, which is slower than many newer EVs. This means longer journeys will require more planning for charging stops.",
+          "While functional, the infotainment system might feel a bit dated compared to the latest models from other brands.",
+          "Like many EVs, the instant torque can lead to slightly higher tyre wear than a petrol car, so keep an eye on tyre condition and pressures."
+        ],
+        "runningCosts": "Running an IONIQ Electric is super cheap, especially if you can charge at home overnight. On a standard home electricity rate (around 24.5p/kWh), you're looking at about 5p per mile, which works out to roughly £504 a year if you drive 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an incredible 1.9p per mile, costing you only about £185 a year for 10,000 miles! That's a saving of over £300 a year. Road tax is free until April 2025, after which it will be £195 per year. Insurance-wise, it typically falls into group 17-20, which is pretty reasonable.",
         "alternatives": [
           "Nissan Leaf (40kWh)",
           "Renault Zoe (52kWh)",
-          "MG4 EV"
+          "MG4"
         ],
-        "bestValueYear": "2019",
-        "commonIssues": [
-          "While generally reliable, it's always wise to check the battery health report if available, though the liquid-cooled system helps mitigate rapid degradation.",
-          "The 50kW DC rapid charging speed is slower than newer EVs, so plan longer journeys accordingly.",
-          "Also, check for common wear and tear items like tyres, brakes, and suspension components, as with any used car.",
-          "Some owners have reported minor issues with the 12V auxiliary battery, so ensure it's holding charge well."
-        ],
-        "idealMileage": "40,000\u201350,000 miles",
-        "idealTrim": "Premium",
-        "maxOwners": 2,
-        "modelReasoning": "The Hyundai IONIQ Electric (original model, 2016-2021) is a fantastic choice if you're looking for an affordable, reliable, and efficient entry into EV ownership. It might not have the longest range or fastest charging by today's standards, but its liquid-cooled battery system is a big plus for longevity and health, especially compared to some early EVs with air-cooled batteries. It's a well-built car with a comfortable ride and a decent amount of tech for its age, making it a sensible and economical daily driver.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the IONIQ Electric incredibly good value. At around \u00a39,000 for a 2019 model with 40-50k miles, you're getting a lot of car for your money. This price reflects the general softening of the used EV market, partly due to newer models and price cuts on new EVs. The IONIQ's liquid-cooled battery helps maintain its health, which is crucial for resale value and long-term ownership, so you're buying into a more robust platform than some competitors.",
-        "runningCosts": "Running an IONIQ Electric is where you'll really save money. Home charging on a standard UK tariff (around 24.5p/kWh) works out to about 5p per mile, costing roughly \u00a3504 a year if you drive 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 1.9p per mile, or just \u00a3185 a year for 10,000 miles \u2013 a huge saving of over \u00a3300! Road tax is currently free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be comparable to other family hatchbacks, typically in the \u00a3400-\u00a3800 range depending on your personal circumstances.",
-        "targetPrice": 9000,
-        "trimReasoning": "The 'Premium' trim hits a sweet spot for value. It comes with a good array of features like heated seats, a larger infotainment screen with navigation, Apple CarPlay/Android Auto, and rear parking sensors, without pushing the price up too much. You get a lot of comfort and tech without needing to stretch for the top-tier 'Premium SE', which often adds things like leather seats and a sunroof that might not be essential for everyone."
+        "priceAnalysis": "As a rough estimate, expect to pay around £11,250 for a 2020 Hyundai IONIQ Premium with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "SE Connect",
+          "priceNew": 30000,
+          "priceUsed": 9300,
           "features": [
-            "8-inch touchscreen infotainment",
-            "DAB radio",
+            "8-inch touchscreen",
             "Apple CarPlay/Android Auto",
             "Rear parking sensors",
             "Cruise control",
-            "Automatic headlights",
-            "Lane Keep Assist"
-          ],
-          "name": "SE",
-          "priceNew": 27950,
-          "priceUsed": 7900
+            "Automatic headlights"
+          ]
         },
         {
+          "name": "Premium",
+          "priceNew": 32000,
+          "priceUsed": 11250,
           "features": [
-            "10.25-inch touchscreen with navigation",
+            "10.25-inch touchscreen with sat nav",
             "Heated front seats",
             "Heated steering wheel",
-            "Wireless phone charging",
             "Keyless entry and start",
-            "Front parking sensors",
-            "LED headlights"
-          ],
-          "name": "Premium",
-          "priceNew": 29950,
-          "priceUsed": 9000
+            "Wireless phone charging"
+          ]
         },
         {
+          "name": "Premium SE",
+          "priceNew": 34000,
+          "priceUsed": 13000,
           "features": [
             "Leather upholstery",
             "Ventilated front seats",
-            "Electric driver's seat adjustment",
-            "Sunroof",
-            "Blind Spot Detection",
-            "Rear Cross Traffic Alert",
-            "JBL premium sound system"
-          ],
-          "name": "Premium SE",
-          "priceNew": 31950,
-          "priceUsed": 10200
+            "Heated rear seats",
+            "Electric driver's seat",
+            "Front parking sensors"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1088,
         "curve": [
           {
-            "percentage": 0,
-            "value": 9000,
-            "year": "2026"
+            "year": "2026",
+            "value": 11250,
+            "percentage": 0
           },
           {
-            "percentage": 17.5,
-            "value": 7400,
-            "year": "2027"
+            "year": "2027",
+            "value": 10450,
+            "percentage": 7.2
           },
           {
-            "percentage": 15,
-            "value": 6300,
-            "year": "2028"
+            "year": "2028",
+            "value": 9650,
+            "percentage": 7.8
           },
           {
-            "percentage": 14.7,
-            "value": 5400,
-            "year": "2029"
+            "year": "2029",
+            "value": 8800,
+            "percentage": 8.4
           },
           {
-            "percentage": 13.8,
-            "value": 4650,
-            "year": "2030"
+            "year": "2030",
+            "value": 8000,
+            "percentage": 9.2
           }
         ],
-        "sweetSpotReasoning": "You're buying the IONIQ Electric at a great time, as it's already gone through its steepest depreciation curve. The initial owner took the biggest hit. From here, while it will continue to lose value, the rate should slow down, especially given its reputation for reliability and low running costs. This means you're getting a well-depreciated asset that should offer relatively stable ownership costs for the next few years.",
-        "totalValueLostPercent": 70
+        "totalValueLostPercent": 65,
+        "annualProjectedLoss": 813,
+        "sweetSpotReasoning": "Buying a Hyundai IONIQ Electric around the 5-6 year old mark, like a 2020 model, puts you in a great position to avoid the steepest part of its depreciation curve. Most of the initial value drop has already happened, meaning your annual loss in value will be much smaller in absolute terms compared to buying a newer EV. This makes it a smart financial move for long-term ownership."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 42000,
-          "price": 8950,
-          "source": "AutoTrader",
-          "title": "2019 Hyundai IONIQ Electric Premium 28kWh 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/2019/hyundai/ioniq/electric/premium"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 38000,
-          "price": 9350,
-          "source": "Motors.co.uk Dealer",
-          "title": "2020 Hyundai IONIQ Electric Premium 28kWh 5dr Auto",
-          "url": "https://www.motors.co.uk/car-details/2020/hyundai/ioniq/electric/premium"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 7800,
-          "source": "Independent Dealer",
-          "title": "2019 Hyundai IONIQ Electric SE 28kWh 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/2019/hyundai/ioniq/electric/se"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

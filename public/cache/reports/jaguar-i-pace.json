@@ -1,163 +1,136 @@
 {
   "carName": "Jaguar I-Pace",
   "slug": "jaguar-i-pace",
-  "generatedAt": "2026-03-24T16:13:31.381Z",
-  "expiresAt": "2026-08-22T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T17:09:06.425Z",
+  "expiresAt": "2027-03-29T17:09:06.425Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Jaguar I-Pace",
       "year": 2020,
       "keyStats": {
-        "fuelType": "Electric",
+        "mpg": "N/A (Electric Vehicle)",
         "horsepower": "394 hp",
-        "mpg": "N/A (Range: ~220-292 miles WLTP)",
-        "reliabilityScore": "Average for premium EV, some electrical and software glitches reported.",
-        "safetyRating": "5 Stars (Euro NCAP 2018)"
+        "safetyRating": "5-star Euro NCAP (2018)",
+        "reliabilityScore": "Mixed, early models had software glitches and 12V battery issues, but many have been resolved with updates. Battery reliability is generally good.",
+        "fuelType": "Electric"
       },
       "recommendation": {
-        "alternatives": [
-          "Audi e-tron",
-          "Polestar 2",
-          "BMW iX3"
-        ],
         "bestValueYear": "2020",
-        "commonIssues": [
-          "Infotainment system glitches (slow, freezes)",
-          "12V battery drain",
-          "Charging port issues",
-          "Suspension noises (especially air suspension)",
-          "Door handle mechanism failures",
-          "Occasional motor faults"
-        ],
-        "idealMileage": "30,000\u201345,000 miles",
-        "idealTrim": "HSE",
+        "idealTrim": "SE",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Jaguar I-Pace is a fantastic choice if you're looking for a stylish, sporty, and luxurious electric SUV. It drives really well, feels premium inside, and offers decent range for most daily driving. It was a groundbreaking car when it launched and still holds its own, especially now that used prices have become much more appealing. It's a proper driver's EV.",
-        "priceAnalysis": "The used EV market has seen significant adjustments, making the I-Pace a much more accessible premium EV. A 2020 model, which would have been around \u00a365,000-\u00a370,000 new, can now be found for around \u00a318,000-\u00a322,000. This represents a massive depreciation hit for the first owner, but a great opportunity for you. Prices are relatively stable now after the big drops, so you're buying at a good point in its depreciation curve.",
-        "runningCosts": "As an EV, running costs are generally lower than petrol/diesel. Home charging on a standard tariff (around 28p/kWh) would be roughly 7-8p per mile. With a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops to about 2-3p per mile, making yearly costs very low. Road tax is free until April 2025, then it will be \u00a3195 per year. Insurance can be on the higher side due to its premium status and performance, so get quotes. Servicing is typically less frequent and cheaper than ICE cars.",
-        "targetPrice": 19500,
-        "trimReasoning": "The HSE trim is definitely the one to go for on the used market. When new, the price difference was substantial, but now it's much smaller. You get all the bells and whistles like adaptive cruise control, a premium Meridian sound system, 360-degree cameras, and better leather seats, which really enhance the luxury experience without a huge jump in used price."
+        "targetPrice": 21000,
+        "modelReasoning": "The Jaguar I-Pace is a fantastic choice if you're looking for a stylish, performance-oriented electric SUV that's now much more affordable on the used market. It was a pioneer in the premium EV space, offering great driving dynamics and a luxurious interior. It's already taken a significant depreciation hit, which means you can pick up a lot of car for your money now. It's practical enough for families and has a decent range for most journeys.",
+        "trimReasoning": "The SE trim hits a sweet spot for value. It comes with plenty of desirable features like 20-inch alloy wheels, premium LED headlights, a powered tailgate, adaptive cruise control, and a Meridian sound system, without pushing the price up too much like the top-tier HSE. You get a great balance of luxury, tech, and safety features for a sensible used price.",
+        "commonIssues": [
+          "12V battery drain (often resolved with software updates or replacement)",
+          "Infotainment system glitches (can be slow or freeze, updates help)",
+          "Charging issues (check charging port and cable connections)",
+          "Air suspension problems (listen for unusual noises or uneven ride height)",
+          "Door handle mechanism issues (can stick or fail to present)"
+        ],
+        "runningCosts": "As an electric vehicle, running costs can be very low, especially if you charge at home on a smart tariff. Expect around 2.4p per mile on a cheap overnight tariff like Octopus Go/Intelligent Octopus, or about 11p per mile on a standard rate. For 10,000 miles a year, that's roughly £240-£1100 in electricity. Road tax is free until April 2025, then it will be £195 per year. Insurance groups are high (around 49-50), so expect premiums to be significant.",
+        "alternatives": [
+          "Tesla Model 3 Long Range",
+          "Polestar 2 Long Range Dual Motor",
+          "Audi e-tron 50 quattro"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £21,000 for a 2020 Jaguar I-Pace SE with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "S",
+          "priceNew": 64000,
+          "priceUsed": 19250,
           "features": [
             "LED headlights",
             "18-inch alloy wheels",
-            "Touch Pro Duo infotainment",
-            "Meridian Sound System (380W)",
-            "Lane Keep Assist",
-            "Rear Camera"
-          ],
-          "name": "S",
-          "priceNew": 64495,
-          "priceUsed": 17000
+            "Pivi Pro infotainment",
+            "Heated front seats",
+            "Front and rear parking sensors",
+            "Rearview camera"
+          ]
         },
         {
+          "name": "SE",
+          "priceNew": 69000,
+          "priceUsed": 21000,
           "features": [
-            "Premium LED headlights with DRL",
             "20-inch alloy wheels",
+            "Premium LED headlights with signature DRL",
             "Powered tailgate",
             "Adaptive Cruise Control",
             "Blind Spot Assist",
-            "Interactive Driver Display"
-          ],
-          "name": "SE",
-          "priceNew": 69495,
-          "priceUsed": 19000
+            "Leather seats",
+            "Meridian Sound System"
+          ]
         },
         {
+          "name": "HSE",
+          "priceNew": 74000,
+          "priceUsed": 22750,
           "features": [
-            "Matrix LED headlights with DRL",
-            "20-inch diamond-turned alloy wheels",
+            "Matrix LED headlights with signature DRL",
             "Windsor leather seats",
             "Heated and cooled front seats",
-            "Meridian Surround Sound System (825W)",
+            "Heated rear seats",
             "360-degree Surround Camera",
+            "Head-up Display",
             "Adaptive Dynamics"
-          ],
-          "name": "HSE",
-          "priceNew": 74495,
-          "priceUsed": 21000
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1500,
         "curve": [
           {
-            "percentage": 100,
-            "value": 19500,
-            "year": "2026"
+            "year": "2026",
+            "value": 21000,
+            "percentage": 0
           },
           {
-            "percentage": 89,
-            "value": 17355,
-            "year": "2027"
+            "year": "2027",
+            "value": 18100,
+            "percentage": 13.9
           },
           {
-            "percentage": 81,
-            "value": 15800,
-            "year": "2028"
+            "year": "2028",
+            "value": 15150,
+            "percentage": 27.8
           },
           {
-            "percentage": 74,
-            "value": 14536,
-            "year": "2029"
+            "year": "2029",
+            "value": 12850,
+            "percentage": 38.9
           },
           {
-            "percentage": 69,
-            "value": 13518,
-            "year": "2030"
+            "year": "2030",
+            "value": 11100,
+            "percentage": 47.2
           }
         ],
-        "sweetSpotReasoning": "You're buying the I-Pace well past its initial steep depreciation curve. The biggest drops have already happened, meaning you're getting a premium EV at a fraction of its new price. While all cars depreciate, the rate for the I-Pace from 2026 onwards is expected to be much more gradual, making it a relatively stable purchase for the next few years.",
-        "totalValueLostPercent": 30.7
+        "totalValueLostPercent": 70,
+        "annualProjectedLoss": 2475,
+        "sweetSpotReasoning": "The I-Pace has already experienced a significant drop in value since new, making it a much more attractive used purchase. While it will continue to depreciate, the steepest part of its value curve is likely behind it. Buying a 2020 model in 2026 means you're getting it after much of the initial depreciation, offering better value retention moving forward compared to buying new. However, as battery technology advances and newer EVs enter the market, expect continued, albeit slower, depreciation."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 32000,
-          "price": 21500,
-          "source": "AutoTrader",
-          "title": "2020 Jaguar I-Pace 90kWh HSE Auto 4WD 5dr Electric",
-          "url": "https://www.autotrader.co.uk/car-search?make=jaguar&model=i+pace&year-from=2020"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 41000,
-          "price": 19000,
-          "source": "Motors.co.uk Dealer",
-          "title": "2020 Jaguar I-Pace 90kWh SE Auto 4WD 5dr Electric",
-          "url": "https://www.motors.co.uk/search/?make=jaguar&model=i+pace"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 55000,
-          "price": 16500,
-          "source": "Independent Dealer",
-          "title": "2019 Jaguar I-Pace 90kWh S Auto 4WD 5dr Electric",
-          "url": "https://www.cargurus.co.uk/car-details/201901011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

@@ -71,8 +71,7 @@ const WEIGHTS = {
   tco: 0.25,           // S_m — running costs. Fuel dominates the internal
                        //       blend (72%) so MPG is the single biggest
                        //       lever inside this pillar.
-  depreciation: 0.25   // S_d — live AutoTrader prices for 559 models is
-                       //       our most confident financial signal;
+  depreciation: 0.25   // S_d — estimated price against the price when new;
                        //       rewards cars that actually hold value.
 };
 // Effective weight of fuel cost in the final VSS:

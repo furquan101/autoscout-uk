@@ -7,69 +7,69 @@ Live interactive report: https://autoscout.fyi/cars/land-rover-defender
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: SE
+- **Ideal trim**: S D200
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £46,500
+- **Target price**: £40,000
 
 ## Why this model
 
-The Land Rover Defender is a fantastic choice if you're looking for a truly capable and iconic SUV that blends rugged off-road prowess with surprising on-road comfort and modern tech. It holds its value exceptionally well, making it a strong investment. It's practical for families, can tow serious weight, and has a commanding presence. While Land Rovers have had a mixed reputation for reliability in the past, the new Defender generation is generally considered more robust, though it's still a complex vehicle.
+The Land Rover Defender is an iconic and highly desirable SUV, blending rugged off-road capability with modern comfort and technology. A 2021 model offers a great balance of being relatively new with most of its initial depreciation absorbed. It's incredibly versatile, whether you need a family car, a workhorse, or an adventure vehicle, and it holds its value exceptionally well in the UK market.
 
 ## What you should pay
 
-The Defender holds its value incredibly well in the UK market, so don't expect huge discounts. The target price of around £46,500 for a 2021 SE D250 with 30-50k miles is a realistic market price. Prices can vary by a few thousand depending on specific options, condition, and exact mileage, but generally, you'll find prices firm. Be prepared to pay close to the asking price for a well-maintained example.
+As a rough estimate, expect to pay around £40,000 for a 2021 Land Rover Defender S D200 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The 'SE' trim hits a real sweet spot for value. It adds some lovely creature comforts and tech over the 'S' trim, like full leather seats, a better Meridian sound system, a larger interactive driver display, and blind-spot assist, without pushing the price up to the 'HSE' level. You get a much more premium feel and useful features for daily driving without paying a significant premium for features you might not use as often.
+The 'S' trim with the D200 diesel engine provides an excellent entry point into Defender ownership without sacrificing too much on features or power. The D200 engine is efficient enough for daily driving and capable off-road, while the 'S' trim still includes essentials like LED headlights, a 10-inch Pivi Pro infotainment system, and a decent level of driver assistance. It's the sweet spot for value.
 
 ## What to check before you buy
 
-- Infotainment system glitches (software updates often resolve these)
-- Air suspension issues (check for uneven ride height or warning lights, especially on higher trims)
-- Minor electrical gremlins (e.g., sensors, door handles)
-- DPF issues if primarily used for short urban journeys (common for modern diesels)
+- Keep an eye out for potential electronic glitches, especially with the Pivi Pro infotainment system.
+- Check for any warning lights related to the air suspension, though issues are less common on newer models.
+- Listen for unusual noises from the drivetrain during a test drive.
+- Inspect for rust around the chassis and underbody if it's been used off-road, and check for water ingress around the panoramic roof if fitted.
 
 ## Running costs
 
-Running a Defender isn't cheap, but it's manageable for a vehicle of its size and capability. Fuel costs for a D250 diesel will be around 21p per mile, based on current diesel prices and 32-35 mpg. Road tax (VED) for a 2021 diesel model will be around £320 per year. Insurance will be on the higher side, typically ranging from £800 to £1500+ annually, depending on your driver profile and postcode. Servicing costs are also higher than average.
+Running a Defender isn't cheap, but it's manageable for its class. The D200 diesel engine should give you around 28-35 mpg in real-world driving. Road tax (VED) will be £190 per year (for cars registered after April 2017, plus the £390 premium car supplement for 5 years from the second year of registration, as it was over £40k new). Insurance groups are high, typically in the 40s, so expect premiums to be significant. Servicing costs can also be higher than average due to specialist parts and labour.
 
 ## Key stats
 
+- **Mpg**: 28-35 mpg
+- **Horsepower**: 200-250 hp
+- **Safety Rating**: 5-star Euro NCAP (2020)
+- **Reliability Score**: Average (complex electronics can be a factor)
 - **Fuel Type**: Diesel
-- **Horsepower**: 249 hp
-- **Mpg**: 32-35 mpg
-- **Reliability Score**: 3/5
-- **Safety Rating**: 5 Stars (Euro NCAP 2020)
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Defender 110 S D250 | £55,000 | £43,000 | Pivi Pro infotainment system; LED headlights; 18-inch steel wheels (or optional alloys) |
-| Defender 110 SE D250 | £60,000 | £46,500 | Full leather seats; 20-inch alloy wheels; Meridian Sound System |
-| Defender 110 HSE D250 | £65,000 | £50,000 | Matrix LED headlights with signature DRL; Sliding panoramic roof; Heated and cooled front seats |
+| Defender 110 S D200 | £47,000 | £40,000 | 10-inch Pivi Pro infotainment; LED headlights; Fabric seats |
+| Defender 110 SE D250 | £55,000 | £43,550 | Leather seats; Meridian Sound System; Matrix LED headlights |
+| Defender 110 X-Dynamic HSE D300 | £68,000 | £51,550 | Windsor leather seats; Sliding panoramic roof; Adaptive Cruise Control |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £46,500 | 0% |
-| 2027 | £42,500 | 8.6% |
-| 2028 | £39,000 | 16.1% |
-| 2029 | £36,000 | 22.6% |
-| 2030 | £33,000 | 29% |
+| 2026 | £40,000 | 0% |
+| 2027 | £36,450 | 8.9% |
+| 2028 | £33,350 | 16.7% |
+| 2029 | £30,650 | 23.4% |
+| 2030 | £28,450 | 28.9% |
 
-Buying a 2021 Defender in 2026 means you're getting it after the initial steep drop in value from new. The Defender holds its value remarkably well compared to many other SUVs, so while it will still depreciate, the rate is much slower. This makes it a relatively safe bet for resale value down the line, as you're past the worst of the depreciation curve.
+The Land Rover Defender holds its value exceptionally well, making it a strong investment in the used market. Buying a 3-4 year old model like the 2021 Defender means you've let the first owner take the biggest hit of depreciation. While it will continue to depreciate, the rate is much slower than many other premium SUVs, so you'll likely retain a good chunk of its value when you come to sell it.
 
-Total value lost since new: 29%.
+Total value lost since new: 28.9%.
 
 ## Alternatives to consider
 
 - [Toyota Land Cruiser](https://autoscout.fyi/cars/toyota-land-cruiser.md)
-- [Volvo XC90](https://autoscout.fyi/cars/volvo-xc90.md)
-- Land Rover Discovery 5
+- Mercedes-Benz G-Class (older generation for similar price)
+- [Jeep Wrangler](https://autoscout.fyi/cars/jeep-wrangler.md)
 
 ---
 

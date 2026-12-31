@@ -1,155 +1,129 @@
 {
   "carName": "Toyota Yaris",
   "slug": "toyota-yaris",
-  "generatedAt": "2026-03-24T15:30:52.961Z",
-  "expiresAt": "2026-08-26T21:18:17.128218Z",
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:30:56.044Z",
+  "expiresAt": "2027-03-27T16:30:56.044Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Toyota Yaris",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Hybrid",
-        "horsepower": "116 hp",
         "mpg": "60-70 mpg",
+        "horsepower": "116 bhp",
+        "safetyRating": "5-star Euro NCAP (2020)",
         "reliabilityScore": "Excellent",
-        "safetyRating": "5-star Euro NCAP (2020)"
+        "fuelType": "Hybrid"
       },
       "recommendation": {
-        "alternatives": [
-          "Honda Jazz Hybrid",
-          "Skoda Fabia",
-          "Volkswagen Polo"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Minor infotainment glitches (rare)",
-          "Occasional manufacturer recalls (check service history)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
         "idealTrim": "Design",
+        "idealMileage": "30,000\n–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Toyota Yaris Hybrid is a fantastic choice for a used car, especially if you do a lot of city driving or shorter journeys. It's renowned for its bulletproof reliability, which means fewer unexpected repair bills, and its hybrid powertrain delivers excellent fuel economy, keeping your running costs low. It's also surprisingly spacious for a supermini and comes with a good level of standard safety tech. Toyota's reputation for longevity means a well-maintained Yaris can easily handle 100,000+ miles.",
-        "priceAnalysis": "The Yaris, particularly the hybrid model, holds its value exceptionally well in the UK market. Our estimated price for a 2021 Hybrid Design with typical mileage is around \u00a312,000. You might find slightly cheaper examples, but be wary of very low prices as they could indicate higher mileage or poorer condition. Expect to pay towards the upper end of the market for a good example, as demand is consistently strong.",
-        "runningCosts": "Running costs are a major strong point for the Yaris Hybrid. Fuel economy is excellent, typically achieving 60-70 mpg in real-world driving. At current petrol prices (approx. \u00a31.45/litre), this works out to roughly 10-12 pence per mile. Road tax (VED) for a hybrid Yaris registered after April 2017 is \u00a3170 per year. Insurance costs are generally low, as the Yaris is considered a safe and sensible car, making it affordable for most drivers.",
-        "targetPrice": 12000,
-        "trimReasoning": "The 'Design' trim hits the sweet spot for value. It adds some really useful features over the entry-level 'Icon' without jumping up too much in price like the 'Excel' or 'GR Sport'. You'll typically get things like alloy wheels, a larger infotainment screen with smartphone integration (Apple CarPlay/Android Auto), and a reversing camera, which are all great to have for daily driving. It feels a bit more modern and comfortable without breaking the bank."
+        "targetPrice": 12250,
+        "modelReasoning": "The Toyota Yaris, especially the hybrid model from 2021, is a fantastic choice for a used car. It's incredibly reliable, super fuel-efficient, and really easy to drive around town. Toyota's hybrid system is tried and tested, meaning fewer worries about breakdowns and lower running costs. It's a sensible, no-fuss car that holds its value well.",
+        "trimReasoning": "The 'Design' trim hits a sweet spot. It gives you a good balance of modern features like a touchscreen infotainment system, reversing camera, and alloy wheels, without pushing the price up too much. You get a comfortable and well-equipped car for everyday use without paying for the top-spec extras you might not need.",
+        "commonIssues": [
+          "Toyota Yaris models are generally very robust. However, keep an eye out for minor issues like infotainment system glitches (software updates usually fix these).",
+          "Check for even brake wear, especially on the rear, as hybrids use regenerative braking more.",
+          "Also, listen for any unusual noises from the suspension over bumps, though this is rare."
+        ],
+        "runningCosts": "Running a Yaris Hybrid is one of its biggest strengths. You can expect real-world fuel economy of around 60-70 mpg, making it very cheap to fuel up. Road tax (VED) for a 2021 hybrid is low, often \n£10\n–\n£15 per year. Insurance groups are typically low, usually in groups 8-15, meaning affordable premiums. Overall, it's a very economical car to own.",
+        "alternatives": [
+          "Honda Jazz (Hybrid)",
+          "Ford Fiesta (1.0 EcoBoost)",
+          "Volkswagen Polo (1.0 TSI)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £12,250 for a 2021 Toyota Yaris Design with 30,000\n–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Icon Hybrid",
+          "priceNew": 20000,
+          "priceUsed": 11600,
           "features": [
-            "15-inch steel wheels",
-            "7-inch infotainment touchscreen",
+            "8-inch multimedia system",
             "DAB radio",
-            "Air conditioning",
-            "Toyota Safety Sense"
-          ],
-          "name": "Icon",
-          "priceNew": 19910,
-          "priceUsed": 10100
-        },
-        {
-          "features": [
-            "16-inch alloy wheels",
-            "8-inch infotainment touchscreen",
             "Apple CarPlay/Android Auto",
             "Reversing camera",
-            "Automatic wipers"
-          ],
-          "name": "Design",
-          "priceNew": 21010,
-          "priceUsed": 11200
+            "16-inch alloy wheels"
+          ]
         },
         {
+          "name": "Design Hybrid",
+          "priceNew": 21500,
+          "priceUsed": 12350,
           "features": [
-            "17-inch alloy wheels",
+            "Icon features plus:",
             "LED headlights",
-            "Keyless entry and start",
+            "Automatic air conditioning",
+            "Rear privacy glass",
+            "Smart entry and start"
+          ]
+        },
+        {
+          "name": "Excel Hybrid",
+          "priceNew": 23500,
+          "priceUsed": 13450,
+          "features": [
+            "Design features plus:",
+            "17-inch alloy wheels",
             "Front and rear parking sensors",
+            "Blind Spot Monitor",
             "Heated front seats"
-          ],
-          "name": "Excel",
-          "priceNew": 23010,
-          "priceUsed": 12500
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1050,
         "curve": [
           {
-            "percentage": 100,
-            "value": 12000,
-            "year": "2026"
+            "year": "2026",
+            "value": 12250,
+            "percentage": 0
           },
           {
-            "percentage": 89,
-            "value": 10650,
-            "year": "2027"
+            "year": "2027",
+            "value": 11350,
+            "percentage": 7.41
           },
           {
-            "percentage": 80,
-            "value": 9600,
-            "year": "2028"
+            "year": "2028",
+            "value": 10550,
+            "percentage": 14.07
           },
           {
-            "percentage": 72,
-            "value": 8650,
-            "year": "2029"
+            "year": "2029",
+            "value": 9800,
+            "percentage": 20
           },
           {
-            "percentage": 65,
-            "value": 7800,
-            "year": "2030"
+            "year": "2030",
+            "value": 9150,
+            "percentage": 25.19
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old Toyota Yaris like the 2021 model means you've let the first owner take the biggest hit of depreciation. While the Yaris holds its value well, the initial drop from new is always the steepest. From this point onwards, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. It's a great balance of modern features, remaining warranty (if applicable), and reduced value loss.",
-        "totalValueLostPercent": 43
+        "totalValueLostPercent": 25.19,
+        "annualProjectedLoss": 775,
+        "sweetSpotReasoning": "The Toyota Yaris holds its value exceptionally well, especially the hybrid models. You'll see the steepest depreciation in the first few years, but after 3-4 years (like a 2021 model now), the curve flattens out significantly. Buying a Yaris around this age means you've let the first owner take the biggest hit, and you can expect to lose less money annually compared to many other cars. It's a great car to buy and hold onto for several years."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 38500,
-          "price": 11850,
-          "source": "AutoTrader",
-          "title": "2021 Toyota Yaris 1.5 Hybrid Design 5dr CVT",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 45000,
-          "price": 11450,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Toyota Yaris 1.5 Hybrid Design 5dr",
-          "url": "https://www.motors.co.uk/car-details/202101011234568"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 32000,
-          "price": 12300,
-          "source": "Independent Dealer",
-          "title": "2021 Toyota Yaris 1.5 Hybrid Design Automatic",
-          "url": "https://www.cargurus.co.uk/car-details/202101011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

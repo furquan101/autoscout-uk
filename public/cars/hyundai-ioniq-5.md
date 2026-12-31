@@ -8,67 +8,66 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq-5
 
 - **Best value year**: 2022
 - **Ideal trim**: Premium
-- **Target mileage**: 30,000–50,000 miles
+- **Target mileage**: 35,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,000
+- **Target price**: £20,000
 
 ## Why this model
 
-The Hyundai IONIQ 5 is a fantastic choice if you're looking for a stylish, practical, and efficient electric family car. It stands out with its retro-futuristic design, spacious interior, and super-fast charging capabilities thanks to its 800V architecture. It's built on a dedicated EV platform (E-GMP), which means it's designed from the ground up as an electric car, offering excellent space and a flat floor. The liquid-cooled 72.6kWh battery is robust, with an expected degradation of only ~1.8% per year, meaning a 5-year-old model should still have around 91% of its original capacity, giving you plenty of usable range for years to come.
+The Hyundai IONIQ 5 is a fantastic choice for a used EV! It stands out with its unique retro-futuristic design, spacious interior, and super-fast charging capabilities thanks to its 800V architecture. It's practical for families, comfortable on long journeys, and Hyundai's 5-year warranty (transferable to subsequent owners) gives great peace of mind. The used EV market has softened a lot recently, making a 2022 model a real bargain compared to its original price. Its liquid-cooled 72.6kWh battery is robust, with an expected degradation of only about 1.8% per year, meaning a 2022 model should still have excellent health.
 
 ## What you should pay
 
-The used EV market has seen significant adjustments recently, making cars like the IONIQ 5 much more accessible. A 2022 model with around 30-50k miles is currently a sweet spot, typically trading around £22,000. This reflects the broader market softening, particularly after Tesla's price cuts, which has driven down values across the board. The IONIQ 5 offers excellent value at this price point, considering its advanced technology and premium feel. Its liquid-cooled battery system helps maintain battery health, which is a key factor in long-term value retention.
+As a rough estimate, expect to pay around £20,000 for a 2022 Hyundai IONIQ 5 Premium with 35,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The 'Premium' trim hits the sweet spot for value. It adds a lot of desirable features over the entry-level 'SE Connect' like heated front seats, a heated steering wheel, power-adjustable driver's seat, a larger 12.3-inch digital instrument cluster, and Vehicle-to-Load (V2L) capability, which lets you power external appliances. You get a significant upgrade in comfort and tech without jumping to the 'Ultimate' trim's higher price tag, which often includes features like a panoramic roof and ventilated seats that not everyone needs.
+The 'Premium' trim hits the sweet spot for value. It comes with loads of great features like a larger touchscreen, heated seats, a reversing camera, and adaptive cruise control, without jumping to the 'Ultimate' trim's higher price tag. You get most of the desirable tech and comfort features without overspending.
 
 ## What to check before you buy
 
-- 12V battery drain (common EV issue, often due to software or parasitic draw)
-- Infotainment system glitches (usually resolved with software updates)
-- Tyre wear (due to vehicle weight and instant torque, especially on larger wheels)
-- Some reports of charging port issues (rare, but worth checking for proper connection)
+- While generally reliable, keep an eye out for a few things. Some early models had minor software glitches, which should have been resolved with updates.
+- Check the 12V auxiliary battery, as some owners reported it draining unexpectedly (often fixed by a software update or replacement).
+- Also, ensure the charging port cover operates smoothly. Always check the service history to make sure all recalls and software updates have been performed. The battery's liquid cooling system is a big plus for longevity, so no major concerns there.
 
 ## Running costs
 
-Running an IONIQ 5 can be very cost-effective, especially if you can charge at home on a smart EV tariff. With a real-world efficiency of about 3.2 mi/kWh, charging on an Octopus Go or Intelligent Octopus tariff (around 9p/kWh overnight) will cost you roughly 2.8p per mile, or about £282 per year for 10,000 miles. On a standard home rate (Ofgem cap 24.5p/kWh), it's about 7.7p per mile, or £767 per year. That's a saving of £485 annually! Public rapid chargers (70-85p/kWh) are much more expensive (21.9-26.6p/mile), so try to avoid relying on them daily. Road tax for EVs is free until April 2025, after which it will be £195 per year. Insurance costs will vary but expect it to be moderate for a family EV, typically in the £600-£1000 range depending on your personal circumstances.
+Running an IONIQ 5 is super cheap, especially if you charge at home! With a smart EV tariff like Octopus Go or Intelligent Octopus, you could be paying around 2.8p per mile, which works out to about £282 a year for 10,000 miles. On a standard tariff (around 24.5p/kWh), it's still only about 7.7p per mile, or £767 a year. That's a huge saving compared to petrol! Road tax for EVs is free until April 2025, after which it'll be £195 a year. Insurance groups vary, but expect it to be in the mid-to-high range (e.g., Group 30-40) due to its performance and tech.
 
 ## Key stats
 
-- **Fuel Type**: Electric
-- **Horsepower**: 217 hp (RWD) or 305 hp (AWD)
 - **Mpg**: N/A (Electric)
-- **Reliability Score**: Excellent (4.5/5)
+- **Horsepower**: 217 hp
 - **Safety Rating**: 5-star Euro NCAP (2021)
+- **Reliability Score**: Excellent
+- **Fuel Type**: Electric
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Connect | £43,000 | £19,550 | 12.3" touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking sensors |
-| Premium | £46,000 | £22,000 | All SE Connect features plus:; Heated front seats; Heated steering wheel |
-| Ultimate | £50,000 | £25,400 | All Premium features plus:; Leather upholstery; Ventilated front seats |
+| SE Connect (72.6kWh) | £40,000 | £18,250 | 12.3-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Premium (72.6kWh) | £42,000 | £20,600 | All SE Connect features; Heated front seats; Heated steering wheel |
+| Ultimate (72.6kWh) | £45,000 | £22,950 | All Premium features; Leather upholstery; Ventilated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,000 | 0% |
-| 2027 | £19,600 | 11% |
-| 2028 | £17,600 | 20% |
-| 2029 | £15,700 | 29% |
-| 2030 | £14,150 | 36% |
+| 2026 | £20,500 | 100% |
+| 2027 | £18,800 | 91.87% |
+| 2028 | £17,300 | 84.41% |
+| 2029 | £15,900 | 77.52% |
+| 2030 | £14,700 | 71.78% |
 
-Buying a used IONIQ 5 now means you're past the steepest part of its depreciation curve. EVs, especially newer models, have seen significant value adjustments, so you're getting a lot of car for your money. The initial owner took the biggest hit, and now the depreciation rate is much more stable, making it a smart purchase for long-term ownership.
+Buying a 2022 IONIQ 5 in 2026 means you're letting the first owner take the biggest hit of depreciation. While EVs will continue to depreciate, the steepest drops have likely already occurred, making this a relatively stable point to buy in terms of future value retention.
 
-Total value lost since new: 52%.
+Total value lost since new: 28.22%.
 
 ## Alternatives to consider
 
 - [Kia EV6](https://autoscout.fyi/cars/kia-ev6.md)
-- [Skoda Enyaq](https://autoscout.fyi/cars/skoda-enyaq.md)
+- Skoda Enyaq iV
 - [VW ID.4](https://autoscout.fyi/cars/volkswagen-id4.md)
 
 ---

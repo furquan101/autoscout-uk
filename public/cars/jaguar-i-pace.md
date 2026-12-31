@@ -7,71 +7,70 @@ Live interactive report: https://autoscout.fyi/cars/jaguar-i-pace
 ## Verdict
 
 - **Best value year**: 2020
-- **Ideal trim**: HSE
-- **Target mileage**: 30,000–45,000 miles
+- **Ideal trim**: SE
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,500
+- **Target price**: £21,000
 
 ## Why this model
 
-The Jaguar I-Pace is a fantastic choice if you're looking for a stylish, sporty, and luxurious electric SUV. It drives really well, feels premium inside, and offers decent range for most daily driving. It was a groundbreaking car when it launched and still holds its own, especially now that used prices have become much more appealing. It's a proper driver's EV.
+The Jaguar I-Pace is a fantastic choice if you're looking for a stylish, performance-oriented electric SUV that's now much more affordable on the used market. It was a pioneer in the premium EV space, offering great driving dynamics and a luxurious interior. It's already taken a significant depreciation hit, which means you can pick up a lot of car for your money now. It's practical enough for families and has a decent range for most journeys.
 
 ## What you should pay
 
-The used EV market has seen significant adjustments, making the I-Pace a much more accessible premium EV. A 2020 model, which would have been around £65,000-£70,000 new, can now be found for around £18,000-£22,000. This represents a massive depreciation hit for the first owner, but a great opportunity for you. Prices are relatively stable now after the big drops, so you're buying at a good point in its depreciation curve.
+As a rough estimate, expect to pay around £21,000 for a 2020 Jaguar I-Pace SE with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The HSE trim is definitely the one to go for on the used market. When new, the price difference was substantial, but now it's much smaller. You get all the bells and whistles like adaptive cruise control, a premium Meridian sound system, 360-degree cameras, and better leather seats, which really enhance the luxury experience without a huge jump in used price.
+The SE trim hits a sweet spot for value. It comes with plenty of desirable features like 20-inch alloy wheels, premium LED headlights, a powered tailgate, adaptive cruise control, and a Meridian sound system, without pushing the price up too much like the top-tier HSE. You get a great balance of luxury, tech, and safety features for a sensible used price.
 
 ## What to check before you buy
 
-- Infotainment system glitches (slow, freezes)
-- 12V battery drain
-- Charging port issues
-- Suspension noises (especially air suspension)
-- Door handle mechanism failures
-- Occasional motor faults
+- 12V battery drain (often resolved with software updates or replacement)
+- Infotainment system glitches (can be slow or freeze, updates help)
+- Charging issues (check charging port and cable connections)
+- Air suspension problems (listen for unusual noises or uneven ride height)
+- Door handle mechanism issues (can stick or fail to present)
 
 ## Running costs
 
-As an EV, running costs are generally lower than petrol/diesel. Home charging on a standard tariff (around 28p/kWh) would be roughly 7-8p per mile. With a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops to about 2-3p per mile, making yearly costs very low. Road tax is free until April 2025, then it will be £195 per year. Insurance can be on the higher side due to its premium status and performance, so get quotes. Servicing is typically less frequent and cheaper than ICE cars.
+As an electric vehicle, running costs can be very low, especially if you charge at home on a smart tariff. Expect around 2.4p per mile on a cheap overnight tariff like Octopus Go/Intelligent Octopus, or about 11p per mile on a standard rate. For 10,000 miles a year, that's roughly £240-£1100 in electricity. Road tax is free until April 2025, then it will be £195 per year. Insurance groups are high (around 49-50), so expect premiums to be significant.
 
 ## Key stats
 
-- **Fuel Type**: Electric
+- **Mpg**: N/A (Electric Vehicle)
 - **Horsepower**: 394 hp
-- **Mpg**: N/A (Range: ~220-292 miles WLTP)
-- **Reliability Score**: Average for premium EV, some electrical and software glitches reported.
-- **Safety Rating**: 5 Stars (Euro NCAP 2018)
+- **Safety Rating**: 5-star Euro NCAP (2018)
+- **Reliability Score**: Mixed, early models had software glitches and 12V battery issues, but many have been resolved with updates. Battery reliability is generally good.
+- **Fuel Type**: Electric
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S | £64,495 | £17,000 | LED headlights; 18-inch alloy wheels; Touch Pro Duo infotainment |
-| SE | £69,495 | £19,000 | Premium LED headlights with DRL; 20-inch alloy wheels; Powered tailgate |
-| HSE | £74,495 | £21,000 | Matrix LED headlights with DRL; 20-inch diamond-turned alloy wheels; Windsor leather seats |
+| S | £64,000 | £19,250 | LED headlights; 18-inch alloy wheels; Pivi Pro infotainment |
+| SE | £69,000 | £21,000 | 20-inch alloy wheels; Premium LED headlights with signature DRL; Powered tailgate |
+| HSE | £74,000 | £22,750 | Matrix LED headlights with signature DRL; Windsor leather seats; Heated and cooled front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,500 | 100% |
-| 2027 | £17,355 | 89% |
-| 2028 | £15,800 | 81% |
-| 2029 | £14,536 | 74% |
-| 2030 | £13,518 | 69% |
+| 2026 | £21,000 | 0% |
+| 2027 | £18,100 | 13.9% |
+| 2028 | £15,150 | 27.8% |
+| 2029 | £12,850 | 38.9% |
+| 2030 | £11,100 | 47.2% |
 
-You're buying the I-Pace well past its initial steep depreciation curve. The biggest drops have already happened, meaning you're getting a premium EV at a fraction of its new price. While all cars depreciate, the rate for the I-Pace from 2026 onwards is expected to be much more gradual, making it a relatively stable purchase for the next few years.
+The I-Pace has already experienced a significant drop in value since new, making it a much more attractive used purchase. While it will continue to depreciate, the steepest part of its value curve is likely behind it. Buying a 2020 model in 2026 means you're getting it after much of the initial depreciation, offering better value retention moving forward compared to buying new. However, as battery technology advances and newer EVs enter the market, expect continued, albeit slower, depreciation.
 
-Total value lost since new: 30.7%.
+Total value lost since new: 70%.
 
 ## Alternatives to consider
 
-- [Audi e-tron](https://autoscout.fyi/cars/audi-e-tron.md)
-- [Polestar 2](https://autoscout.fyi/cars/polestar-2.md)
-- [BMW iX3](https://autoscout.fyi/cars/bmw-ix3.md)
+- Tesla Model 3 Long Range
+- Polestar 2 Long Range Dual Motor
+- Audi e-tron 50 quattro
 
 ---
 

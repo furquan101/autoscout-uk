@@ -18,7 +18,7 @@ const brandData = [
     ncapModels: 'Atto 3 ★★★★★ (2022), Dolphin ★★★★★ (2023), Seal ★★★★★ (2023)',
     ukModels: ['BYD Atto 2', 'BYD Atto 3', 'BYD Dolphin', 'BYD Han', 'BYD Seal', 'BYD Seal U', 'BYD Tang'],
     priceRange: '£18,000–£50,000 new',
-    usedFrom: '£14,000',
+    usedFrom: '£18,250',
     dealerNetwork: 'Growing. 60+ UK dealers by end 2025.',
     tech: 'Blade Battery (LFP chemistry). Own semiconductor division. Vertical integration from lithium mining to finished car.',
     risk: 'Limited UK used data (<3 years). Parts and aftersales network still building.',
@@ -33,7 +33,7 @@ const brandData = [
     ncapModels: 'MG4 ★★★★★ (2022), ZS EV ★★★★ (2022), Marvel R ★★★★ (2022)',
     ukModels: ['MG MG3', 'MG MG4', 'MG MG5', 'MG ZS', 'MG ZS EV', 'MG HS', 'MG Cyberster', 'MG Marvel R'],
     priceRange: '£16,000–£35,000 new',
-    usedFrom: '£10,000',
+    usedFrom: '£13,750',
     dealerNetwork: 'Largest Chinese brand network: 130+ UK dealers.',
     tech: 'Mix of Chinese SAIC platforms. MG4 uses Nebula platform with 135kW DC charging.',
     risk: 'Older MG ZS EV (pre-2022) had 50kW DC only. Used values dropped sharply 2023–2024.',
@@ -48,7 +48,7 @@ const brandData = [
     ncapModels: 'Smart #1 ★★★★★ (2023)',
     ukModels: ['Smart #1', 'Smart #3'],
     priceRange: '£29,000–£38,000 new',
-    usedFrom: '£17,000',
+    usedFrom: '£21,500',
     dealerNetwork: 'Mercedes dealer network: best aftersales of any Chinese-built brand.',
     tech: 'Geely SEA platform. 150kW DC charging. Co-developed with Mercedes-Benz engineers.',
     risk: 'Premium pricing for size. Some buyers surprised by Chinese manufacture.',
@@ -63,7 +63,7 @@ const brandData = [
     ncapModels: 'Not yet rated',
     ukModels: ['Omoda 5', 'Omoda E5'],
     priceRange: '£23,000–£30,000 new',
-    usedFrom: '£17,000',
+    usedFrom: '£22,500',
     dealerNetwork: '~30 UK dealers. Limited but growing.',
     tech: 'BYD-sourced blade batteries on E5. 80kW DC on E5.',
     risk: 'Very new to UK. No meaningful long-term reliability data yet.',
@@ -78,7 +78,7 @@ const brandData = [
     ncapModels: 'Not yet rated',
     ukModels: ['Leapmotor T03', 'Leapmotor C10'],
     priceRange: '£16,000–£27,000 new',
-    usedFrom: '£10,000',
+    usedFrom: '£13,000',
     dealerNetwork: 'Stellantis network (Vauxhall/Peugeot dealers): strongest distribution of any new entrant.',
     tech: 'Cell-to-chassis battery integration on C10. T03 is a city car with 45kW DC only.',
     risk: 'Very new. C10 launched 2025. T03 has limited range (~140 real-world miles).',
@@ -87,12 +87,12 @@ const brandData = [
 ];
 
 const modelComparison = [
-  { model: 'MG MG4 Standard', battery: '49 kWh', wltp: '217 mi', dc: '135kW', used: '~£10,000–£13,000', warranty: '7yr/80k', ncap: '★★★★★' },
-  { model: 'BYD Dolphin', battery: '44 kWh', wltp: '193 mi', dc: '60kW', used: '~£14,000–£18,000', warranty: '6yr/150k', ncap: '★★★★★' },
-  { model: 'BYD Atto 3', battery: '49 kWh', wltp: '199 mi', dc: '70kW', used: '~£17,000–£22,000', warranty: '6yr/150k', ncap: '★★★★★' },
-  { model: 'BYD Seal', battery: '61 kWh', wltp: '286 mi', dc: '110kW', used: '~£19,000–£25,000', warranty: '6yr/150k', ncap: '★★★★★' },
-  { model: 'Smart #1', battery: '62 kWh', wltp: '273 mi', dc: '150kW', used: '~£17,000–£22,000', warranty: '5yr/100k', ncap: '★★★★★' },
-  { model: 'MG ZS EV', battery: '50.3 kWh', wltp: '198 mi', dc: '76kW', used: '~£11,000–£15,000', warranty: '7yr/80k', ncap: '★★★★' },
+  { model: 'MG MG4 Standard', battery: '49 kWh', wltp: '217 mi', dc: '135kW', used: '~£14,000', warranty: '7yr/80k', ncap: '★★★★★' },
+  { model: 'BYD Dolphin', battery: '44 kWh', wltp: '193 mi', dc: '60kW', used: '~£18,250', warranty: '6yr/150k', ncap: '★★★★★' },
+  { model: 'BYD Atto 3', battery: '49 kWh', wltp: '199 mi', dc: '70kW', used: '~£21,000', warranty: '6yr/150k', ncap: '★★★★★' },
+  { model: 'BYD Seal', battery: '61 kWh', wltp: '286 mi', dc: '110kW', used: '~£25,500', warranty: '6yr/150k', ncap: '★★★★★' },
+  { model: 'Smart #1', battery: '62 kWh', wltp: '273 mi', dc: '150kW', used: '~£21,500', warranty: '5yr/100k', ncap: '★★★★★' },
+  { model: 'MG ZS EV', battery: '50.3 kWh', wltp: '198 mi', dc: '76kW', used: '~£15,750', warranty: '7yr/80k', ncap: '★★★★' },
 ];
 
 /* ─── component ─────────────────────────────────────────────── */
@@ -105,11 +105,11 @@ const ChineseElectricCarsGuide: React.FC = () => {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Chinese Electric Cars UK: BYD, MG, Smart — Complete Buyer\'s Guide 2026',
-    description: 'Complete guide to Chinese electric cars available in the UK. BYD 6yr warranty, MG4 from £10k used, all 5-star Euro NCAP. What to check before you buy.',
+    description: 'Complete guide to Chinese electric cars available in the UK. BYD 6yr warranty, MG4 about £14k used, all 5-star Euro NCAP. What to check before you buy.',
     author: { '@type': 'Organization', name: 'AutoScout', url: 'https://autoscout.fyi' },
     publisher: { '@type': 'Organization', name: 'AutoScout', logo: { '@type': 'ImageObject', url: 'https://autoscout.fyi/logo.png' } },
     datePublished: '2026-02-25',
-    dateModified: '2026-02-25',
+    dateModified: '2026-12-31',
     mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://autoscout.fyi/guides/chinese-electric-cars' },
     inLanguage: 'en-GB',
     image: { '@type': 'ImageObject', url: 'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=1200', width: 1200, height: 630, caption: 'Chinese electric cars available in the UK: BYD, MG, Smart' },
@@ -167,7 +167,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
         name: 'Is the MG4 a good used electric car to buy?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. The MG4 is currently the most affordable used Chinese EV in the UK. 2022/2023 examples with 30,000–50,000 miles start from around £10,000–£13,000. It scored ★★★★★ in Euro NCAP (2022), offers 135kW DC rapid charging, and comes with a 7-year/80,000-mile warranty (transferable to used buyers if the car is within the warranty period). The main limitations are real-world range (around 180 miles from the Standard battery) and the significant used value depreciation, which means early buyers lost money but now makes it excellent value for the next owner.',
+          text: 'Yes. The MG4 is currently the most affordable used Chinese EV in the UK. We estimate about £14,000 for a 2022 example with average mileage. It scored ★★★★★ in Euro NCAP (2022), offers 135kW DC rapid charging, and comes with a 7-year/80,000-mile warranty (transferable to used buyers if the car is within the warranty period). The main limitations are real-world range (around 180 miles from the Standard battery) and the significant used value depreciation, which means early buyers lost money but now makes it excellent value for the next owner.',
         },
       },
       {
@@ -175,7 +175,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
         name: 'How does BYD compare to MG for used EVs?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'BYD and MG are the two dominant Chinese EV brands in the UK used market. MG wins on price (MG4 from ~£10k used vs BYD Dolphin from ~£14k), dealer network size (130+ vs 60+ dealers), and longest time in market (MG since 2019, BYD since 2023). BYD wins on warranty length (6yr/150k miles vs 7yr/80k miles, with BYD allowing more mileage), battery chemistry (Blade Battery LFP is more heat-stable), and DC charging speed (BYD Seal: 110kW vs MG4: 135kW, roughly comparable). Both brands scored 5-star Euro NCAP across their core EV range.',
+          text: 'BYD and MG are the two dominant Chinese EV brands in the UK used market. MG wins on price (MG4 about £14k used vs BYD Dolphin about £18k, by our estimates), dealer network size (130+ vs 60+ dealers), and longest time in market (MG since 2019, BYD since 2023). BYD wins on warranty length (6yr/150k miles vs 7yr/80k miles, with BYD allowing more mileage), battery chemistry (Blade Battery LFP is more heat-stable), and DC charging speed (BYD Seal: 110kW vs MG4: 135kW, roughly comparable). Both brands scored 5-star Euro NCAP across their core EV range.',
         },
       },
       {
@@ -203,7 +203,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
     <div className="min-h-screen bg-white">
       <SEOMeta
         title="Chinese Electric Cars UK 2026: BYD, MG, Smart — Complete Buyer's Guide | AutoScout"
-        description="BYD 6yr/150k warranty. MG4 from £10k used. All 5-star Euro NCAP. Which Chinese EV to buy, what to check on a used one, and how BYD compares to MG."
+        description="BYD 6yr/150k warranty. MG4 about £14k used. All 5-star Euro NCAP. Which Chinese EV to buy, what to check on a used one, and how BYD compares to MG."
         canonical="https://autoscout.fyi/guides/chinese-electric-cars"
         schema={[articleSchema, faqSchema, breadcrumbSchema]}
       />
@@ -242,7 +242,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
           <span>·</span>
           <span>Backed by 33M DVSA MOT tests</span>
           <span>·</span>
-          <span>Updated February 2026</span>
+          <span>Updated December 2026</span>
           <span>·</span>
           <span>10 min read</span>
         </div>
@@ -262,7 +262,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
         <div className="bg-gray-50 border-l-4 border-[#1c3c95] p-5 mb-10 rounded-r-lg">
           <p className="font-bold text-gray-900 mb-2 text-xs uppercase tracking-wider">Quick answer</p>
           <p className="text-gray-800 leading-relaxed">
-            Chinese EVs in the UK are a real value play in 2026. <strong>BYD, MG, Smart, Omoda, GWM, Leapmotor, Jaecoo</strong> all sell here. Crash safety is excellent — the BYD Atto 3, Dolphin, Seal and MG4 all scored <strong>5 stars in Euro NCAP</strong>. Warranties beat European brands: <strong>BYD 6yr/150k miles</strong>, <strong>MG 7yr/80k miles</strong>. Used MG4 from £10k. Long-term reliability data is still thin (most models &lt;3 years on UK roads), so prioritise battery State-of-Health checks before buying.
+            Chinese EVs in the UK are a real value play in 2026. <strong>BYD, MG, Smart, Omoda, GWM, Leapmotor, Jaecoo</strong> all sell here. Crash safety is excellent — the BYD Atto 3, Dolphin, Seal and MG4 all scored <strong>5 stars in Euro NCAP</strong>. Warranties beat European brands: <strong>BYD 6yr/150k miles</strong>, <strong>MG 7yr/80k miles</strong>. A used MG4 is about £14k by our estimate. Long-term reliability data is still thin (most models &lt;3 years on UK roads), so prioritise battery State-of-Health checks before buying.
           </p>
         </div>
 
@@ -331,7 +331,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
                   <p className="text-gray-700 text-xs leading-relaxed">{brand.dealerNetwork}</p>
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 font-semibold uppercase tracking-wide mb-2">Used from</p>
+                  <p className="text-xs text-gray-400 font-semibold uppercase tracking-wide mb-2">Used from (estimate)</p>
                   <p className="text-gray-800 font-medium">{brand.usedFrom}</p>
                 </div>
                 <div className="md:col-span-2">
@@ -356,7 +356,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
 
         <div className="border border-gray-200 rounded-2xl overflow-hidden mb-3">
           <div className="bg-gray-50 border-b border-gray-200 px-5 py-3">
-            <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">Used Chinese EV comparison — UK Feb 2026</span>
+            <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">Used Chinese EV comparison — UK</span>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
@@ -385,7 +385,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
             </table>
           </div>
           <div className="border-t border-gray-100 px-5 py-3">
-            <p className="text-xs text-gray-400">Source: AutoTrader UK, Feb 2026 · WLTP is official figure; real-world typically 10–20% lower</p>
+            <p className="text-xs text-gray-400">Used prices are AutoScout's own estimates · WLTP is official figure; real-world typically 10–20% lower</p>
           </div>
         </div>
 
@@ -393,7 +393,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
           The MG4 is the obvious starting point on price. If you want the lowest entry into a five-star-rated Chinese EV that still has manufacturer warranty running, it's hard to argue with. The trade-off is range — you're realistically looking at 175–185 miles from the Standard battery in mixed conditions.
         </p>
         <p className="text-gray-600 leading-relaxed mb-12">
-          The BYD Seal is the one that kept catching my eye for longer trips: 61kWh, 286-mile WLTP, five stars, from around £19,000 used. The 110kW DC charging isn't class-leading but it's perfectly usable on the motorway network.
+          The BYD Seal is the one that kept catching my eye for longer trips: 61kWh, 286-mile WLTP, five stars, about £25,500 used by our estimate. The 110kW DC charging isn't class-leading but it's perfectly usable on the motorway network.
         </p>
 
         {/* Warranty deep-dive */}
@@ -547,7 +547,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
           <h3 className="text-lg font-bold mb-6">The short version</h3>
           <ul className="space-y-4">
             {[
-              'MG4 is the best-value entry point into Chinese EVs: from ~£10,000 used, 5-star NCAP, 7-year warranty, and the largest dealer network of any Chinese brand in the UK.',
+              'MG4 is the best-value entry point into Chinese EVs: about £14,000 used, 5-star NCAP, 7-year warranty, and the largest dealer network of any Chinese brand in the UK.',
               'BYD\'s Blade Battery (LFP) is genuinely different: more heat stable and better suited to frequent rapid charging than conventional NMC cells. The 6yr/150k warranty reflects real confidence in the chemistry.',
               'Smart #1 and #3 offer Chinese manufacturing with Mercedes-Benz dealer backing, making them the easiest path to Chinese EV ownership if aftersales peace of mind matters most to you.',
               'Leapmotor via Stellantis is the one to watch: Peugeot/Vauxhall dealer access, 8-year battery warranty, and competitive pricing. Very new, but structurally well-supported.',
@@ -650,7 +650,7 @@ const ChineseElectricCarsGuide: React.FC = () => {
             <li><a href="https://www.byd.com/en-gb/warranty" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">BYD UK: Vehicle and battery warranty terms</a></li>
             <li><a href="https://www.mg.co.uk/warranty" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">MG UK: 7-year warranty terms</a></li>
             <li><a href="https://www.geotab.com/blog/ev-battery-degradation/" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">Geotab: EV battery degradation study (22,000+ vehicles)</a></li>
-            <li>AutoTrader UK listing analysis: used Chinese EV pricing, February 2026.</li>
+            <li>Used prices: AutoScout's own estimates, not market prices.</li>
             <li><a href="https://www.gov.uk/check-mot-history" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">GOV.UK: Free MOT history check</a></li>
           </ul>
         </div>

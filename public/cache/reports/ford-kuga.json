@@ -1,158 +1,136 @@
 {
   "carName": "Ford Kuga",
   "slug": "ford-kuga",
-  "generatedAt": "2026-03-24T21:45:37.888Z",
-  "expiresAt": "2026-08-28T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:43:19.445Z",
+  "expiresAt": "2027-03-23T16:43:19.445Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Kuga",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "148 bhp",
-        "mpg": "30-34 mpg",
-        "reliabilityScore": "Average",
-        "safetyRating": "5-star Euro NCAP (2019)"
+        "mpg": "32-38 mpg",
+        "horsepower": "150hp",
+        "safetyRating": "5-star Euro NCAP (2019)",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "ST-Line",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 15250,
+        "modelReasoning": "The Ford Kuga is a fantastic family SUV, offering a comfortable ride, decent practicality, and surprisingly engaging handling for its size. It's a solid choice if you need space and want something that's enjoyable to drive without breaking the bank. The 2021 models hit a sweet spot for value, having already taken the biggest depreciation hit.",
+        "trimReasoning": "The ST-Line trim is definitely the one to go for. It adds a sportier look with bigger wheels and body kit, plus you get a much nicer interior with better seats and infotainment compared to the basic Zetec. It feels a lot more premium without a huge jump in price over the mid-range models, making it excellent value for money.",
+        "commonIssues": [
+          "Keep an eye out for potential DPF issues if you're looking at a diesel and mostly do short journeys – they need a good run to clear out.",
+          "Some owners report minor electrical glitches or infotainment system freezes, but these are usually fixed with a software update.",
+          "Check for any signs of uneven tyre wear, which could point to alignment issues, and listen for any suspension noises over bumps."
+        ],
+        "runningCosts": "For a 1.5 EcoBoost petrol, you can expect real-world fuel economy of around 32-38 mpg, which is decent for an SUV of this size. Road tax (VED) for a 2021 model will be £190 per year. Insurance groups vary by engine and trim, but an ST-Line 1.5 EcoBoost typically falls into group 15-20, making it reasonably affordable to insure for a family SUV.",
         "alternatives": [
           "Nissan Qashqai",
-          "Hyundai Tucson",
-          "Skoda Karoq"
+          "Kia Sportage",
+          "Volkswagen Tiguan"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Infotainment glitches (SYNC system)",
-          "Some reports of electrical gremlins",
-          "Suspension noise",
-          "Power tailgate issues"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "ST-Line",
-        "maxOwners": 2,
-        "modelReasoning": "The Ford Kuga is a solid choice if you're looking for a family-friendly SUV that's comfortable, practical, and offers a good driving experience. It's not the most exciting car out there, but it's a dependable workhorse with a decent amount of tech and space for passengers and luggage. The 1.5 EcoBoost petrol engine is a popular choice, offering a good balance of performance and reasonable running costs for its class.",
-        "priceAnalysis": "As a rough estimate, a 2021 Ford Kuga ST-Line with around 30,000-50,000 miles should realistically be priced around \u00a316,250. Prices have softened a bit from their peak, so you're getting good value for a relatively modern SUV. Always compare prices from multiple sellers and don't be afraid to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.",
-        "runningCosts": "For a 1.5 EcoBoost petrol Kuga, you're looking at fuel costs of around 21p per mile based on current petrol prices and realistic MPG. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance will vary greatly depending on your personal circumstances, but expect to pay roughly \u00a3500-\u00a3900 per year.",
-        "targetPrice": 16250,
-        "trimReasoning": "The ST-Line trim is definitely the sweet spot for the Kuga. It gives you a sportier look with unique body styling, larger alloy wheels, and a slightly firmer suspension for a more engaging drive, without sacrificing too much comfort. Crucially, it also comes with a good level of standard equipment like a larger touchscreen with sat-nav, parking sensors, and often a heated windscreen, making it feel much more premium than the entry-level Zetec, but without the higher price tag of the ST-Line X or Vignale."
+        "priceAnalysis": "As a rough estimate, expect to pay around £15,250 for a 2021 Ford Kuga ST-Line with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "17-inch alloy wheels",
-            "LED daytime running lights",
-            "Ford SYNC 3 with 8-inch touchscreen",
-            "DAB radio",
-            "Manual air conditioning"
-          ],
           "name": "Zetec",
           "priceNew": 26000,
-          "priceUsed": 14300
+          "priceUsed": 13700,
+          "features": [
+            "17-inch alloy wheels",
+            "Ford SYNC 3 with 8-inch touchscreen",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Manual air conditioning",
+            "Front and rear parking sensors"
+          ]
         },
         {
+          "name": "ST-Line",
+          "priceNew": 29000,
+          "priceUsed": 15250,
           "features": [
             "18-inch alloy wheels",
-            "Keyless entry and start",
+            "Sport suspension",
+            "ST-Line body styling kit",
+            "Partial leather sports seats",
             "Dual-zone climate control",
-            "Front and rear parking sensors",
-            "Partial leather seats"
-          ],
-          "name": "Titanium",
-          "priceNew": 29000,
-          "priceUsed": 15650
+            "Keyless entry and start",
+            "LED daytime running lights",
+            "Privacy glass"
+          ]
         },
         {
+          "name": "Titanium",
+          "priceNew": 30500,
+          "priceUsed": 16250,
           "features": [
-            "18-inch ST-Line alloy wheels",
-            "ST-Line body styling kit",
-            "Sports suspension",
+            "18-inch alloy wheels",
+            "Chrome exterior detailing",
             "Full LED headlights",
             "Heated front seats",
-            "Digital instrument cluster"
-          ],
-          "name": "ST-Line",
-          "priceNew": 31000,
-          "priceUsed": 16250
+            "Power-folding door mirrors",
+            "B&O premium sound system (optional on ST-Line)",
+            "Driver's seat with 10-way power adjustment"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1513,
         "curve": [
           {
-            "percentage": 100,
-            "value": 16250,
-            "year": "2026"
+            "year": "2026",
+            "value": 15250,
+            "percentage": 0
           },
           {
-            "percentage": 92,
-            "value": 14950,
-            "year": "2027"
+            "year": "2027",
+            "value": 14150,
+            "percentage": 7.2
           },
           {
-            "percentage": 83,
-            "value": 13450,
-            "year": "2028"
+            "year": "2028",
+            "value": 13050,
+            "percentage": 14.3
           },
           {
-            "percentage": 73,
-            "value": 11850,
-            "year": "2029"
+            "year": "2029",
+            "value": 12050,
+            "percentage": 20.8
           },
           {
-            "percentage": 63,
-            "value": 10200,
-            "year": "2030"
+            "year": "2030",
+            "value": 11200,
+            "percentage": 26.6
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Kuga now means you're picking it up after its steepest depreciation curve. The initial drop from new has already happened, so you'll experience a much slower rate of value loss over the next few years compared to buying a brand-new car. This makes it a smart financial move if you plan to keep the car for a few years.",
-        "totalValueLostPercent": 48
+        "totalValueLostPercent": 47,
+        "annualProjectedLoss": 1013,
+        "sweetSpotReasoning": "Buying a Kuga that's already 3-4 years old means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably in absolute terms, making it a smart purchase. You'll still lose some value, but it won't be as steep as buying new or nearly new."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 16000,
-          "source": "AutoTrader",
-          "title": "2021 Ford Kuga 1.5 EcoBoost ST-Line 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101231234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 16550,
-          "source": "Motors.co.uk",
-          "title": "2021 Ford Kuga 1.5 EcoBoost ST-Line X 5dr",
-          "url": "https://www.motors.co.uk/car-details/202102011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 15450,
-          "source": "Independent Dealer",
-          "title": "2021 Ford Kuga 1.5 EcoBoost Titanium 5dr",
-          "url": "https://www.independentdealer.co.uk/car-details/202103011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

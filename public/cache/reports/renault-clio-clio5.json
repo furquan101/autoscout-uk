@@ -1,157 +1,131 @@
 {
   "carName": "Renault Clio",
   "slug": "renault-clio-clio5",
-  "generationContext": "Clio V (2019\u2013present)",
-  "generatedAt": "2026-03-25T12:11:39.615Z",
-  "expiresAt": "2026-09-01T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "Clio V (2019–present)",
+  "generatedAt": "2026-11-21T16:37:29.247Z",
+  "expiresAt": "2027-03-24T16:37:29.247Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Renault Clio",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "90-130 hp",
-        "mpg": "39-44 mpg",
-        "reliabilityScore": "Average (3/5)",
-        "safetyRating": "5-star Euro NCAP (2019)"
+        "mpg": "40-48 mpg",
+        "horsepower": "90-100 hp",
+        "safetyRating": "5-star Euro NCAP (2019)",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "Iconic TCe 90",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 9500,
+        "modelReasoning": "The Renault Clio V, launched in 2019, is a fantastic supermini that really stands out with its stylish looks and modern interior. It's a solid choice because it offers a comfortable ride, decent tech, and is generally cheap to run, especially with the smaller petrol engines. Buying a 2021 model means you're getting a car that's already taken the biggest hit on depreciation, but it's still modern enough to feel fresh and benefit from any early production kinks being ironed out.",
+        "trimReasoning": "The Iconic trim (or Evolution, its later equivalent) hits a real sweet spot for value. It comes with all the essentials you'd want, like a good infotainment system with sat-nav, Apple CarPlay/Android Auto, rear parking sensors, and automatic climate control. You get a lot of comfort and convenience features without jumping to the pricier, sportier trims, making it excellent value for money.",
+        "commonIssues": [
+          "Infotainment system glitches (software updates often resolve these)",
+          "Minor electrical gremlins (check all buttons and lights)",
+          "Occasional reports of suspension noise (listen for knocks over bumps)"
+        ],
+        "runningCosts": "The 1.0 TCe petrol engine is quite economical, typically delivering 40-48 mpg in real-world driving, making it cheap to run for fuel, around 10-12p per mile. Road tax (VED) for a 2021 model will be around £180-£190 per year, depending on the exact CO2 emissions. Insurance is generally affordable, with the 1.0 TCe models typically falling into groups 9-15, which is good for a supermini.",
         "alternatives": [
           "Ford Fiesta",
           "Vauxhall Corsa",
-          "Volkswagen Polo"
+          "Peugeot 208"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Minor electrical glitches, especially with the infotainment system",
-          "Suspension noises (creaks/knocks) over bumps",
-          "Uneven tyre wear, potentially indicating alignment issues"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Iconic",
-        "maxOwners": 2,
-        "modelReasoning": "The Renault Clio V, launched in 2019, is a fantastic supermini for UK roads. It's stylish, surprisingly spacious for its class, and offers a comfortable ride. It's also pretty economical, especially the TCe petrol engines, making it a solid choice for daily commutes and city driving. You get a lot of modern tech for your money, and it feels more premium than some rivals.",
-        "priceAnalysis": "As a rough estimate, a 2021 Renault Clio Iconic TCe 130 with around 30,000-50,000 miles should be around \u00a39,500. Prices can vary by \u00a31,000-\u00a31,500 depending on exact mileage, condition, and specific options. Entry-level Play models from 2021 might be closer to \u00a38,500, while a top-spec RS Line could fetch \u00a310,500-\u00a311,000.",
-        "runningCosts": "Running a petrol Clio is generally affordable. Fuel costs for the TCe engines will be around 16-18 pence per mile, assuming current petrol prices and real-world MPG. Road tax (VED) for models registered after April 2017 is a flat \u00a3190 per year. Insurance is typically moderate, falling into groups 3-10, so expect to pay \u00a3400-\u00a3800 annually depending on your personal circumstances. Servicing costs are also reasonable for a car in this class.",
-        "targetPrice": 9500,
-        "trimReasoning": "The Iconic trim hits a sweet spot, offering a great balance of features, comfort, and value without the higher price tag or potentially higher insurance of the sportier RS Line. You get essentials like sat-nav, rear parking sensors, and automatic climate control, making it a very pleasant daily driver."
+        "priceAnalysis": "As a rough estimate, expect to pay around £9,500 for a 2021 Renault Clio Iconic TCe 90 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Play TCe 90",
+          "priceNew": 16000,
+          "priceUsed": 8500,
           "features": [
-            "7-inch infotainment system",
             "DAB radio",
-            "LED headlights",
+            "Bluetooth",
+            "Cruise control",
             "Manual air conditioning",
-            "Cruise control"
-          ],
-          "name": "Play",
-          "priceNew": 14200,
-          "priceUsed": 7800
+            "LED headlights"
+          ]
         },
         {
+          "name": "Iconic TCe 90",
+          "priceNew": 18000,
+          "priceUsed": 9500,
           "features": [
-            "Adds sat-nav",
+            "7-inch Easy Link touchscreen with navigation",
+            "Apple CarPlay/Android Auto",
             "Rear parking sensors",
             "Automatic climate control",
-            "Electric rear windows",
-            "Keyless entry and start"
-          ],
-          "name": "Iconic",
-          "priceNew": 16200,
-          "priceUsed": 8800
+            "Keyless entry and start",
+            "16-inch alloy wheels"
+          ]
         },
         {
+          "name": "RS Line TCe 130",
+          "priceNew": 21000,
+          "priceUsed": 12000,
           "features": [
-            "Sportier exterior styling (bumpers, alloys)",
-            "Larger 9.3-inch touchscreen",
-            "Front parking sensors",
-            "Reversing camera",
-            "Ambient interior lighting"
-          ],
-          "name": "RS Line",
-          "priceNew": 18500,
-          "priceUsed": 9800
+            "9.3-inch Easy Link touchscreen",
+            "Sport seats",
+            "RS Line exterior styling",
+            "17-inch alloy wheels",
+            "Multi-Sense driving modes",
+            "Reversing camera"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 713,
         "curve": [
           {
-            "percentage": 100,
+            "year": "2026",
             "value": 9500,
-            "year": "2026"
+            "percentage": 0
           },
           {
-            "percentage": 90,
-            "value": 8550,
-            "year": "2027"
+            "year": "2027",
+            "value": 8700,
+            "percentage": 8.4
           },
           {
-            "percentage": 81.9,
-            "value": 7800,
-            "year": "2028"
+            "year": "2028",
+            "value": 7900,
+            "percentage": 17
           },
           {
-            "percentage": 75.3,
-            "value": 7150,
-            "year": "2029"
+            "year": "2029",
+            "value": 7200,
+            "percentage": 24.2
           },
           {
-            "percentage": 70.1,
-            "value": 6650,
-            "year": "2030"
+            "year": "2030",
+            "value": 6600,
+            "percentage": 30.5
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Clio in 2026 means you're getting a car that has already taken its biggest depreciation hit. The value loss from this point onwards will be slower and more gradual, making it a good time to buy if you plan to keep the car for a few years without losing a huge chunk of its value.",
-        "totalValueLostPercent": 41
+        "totalValueLostPercent": 47,
+        "annualProjectedLoss": 725,
+        "sweetSpotReasoning": "Buying a 3-4 year old Renault Clio like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years from new, so by picking one up now, you're letting someone else take that initial hit. Your Clio will still lose value, but at a much slower rate in absolute terms, meaning you'll retain more of your investment when it's time to sell."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 35000,
-          "price": 9250,
-          "source": "AutoTrader",
-          "title": "2021 Renault Clio 1.0 TCe Iconic 5dr Petrol Hatchback",
-          "url": "https://www.autotrader.co.uk/car-details/2021/renault-clio-iconic-tce-london"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 42000,
-          "price": 10500,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Renault Clio 1.3 TCe RS Line 5dr EDC Auto Petrol Hatchback",
-          "url": "https://www.motors.co.uk/car-details/2021/renault-clio-rsline-manchester"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 28000,
-          "price": 8700,
-          "source": "Independent Dealer",
-          "title": "2021 Renault Clio 1.0 TCe Play 5dr Petrol Hatchback",
-          "url": "https://www.cargurus.co.uk/car-details/2021/renault-clio-play-birmingham"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

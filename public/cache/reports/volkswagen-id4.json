@@ -1,156 +1,131 @@
 {
   "carName": "Volkswagen ID.4",
   "slug": "volkswagen-id4",
-  "generatedAt": "2026-03-24T15:56:17.507Z",
-  "expiresAt": "2026-08-29T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-24T13:44:40.823Z",
+  "expiresAt": "2027-03-28T13:44:40.823Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Volkswagen ID.4",
       "year": 2022,
       "keyStats": {
-        "fuelType": "Electric",
-        "horsepower": "201 hp",
         "mpg": "N/A (Electric)",
-        "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP"
+        "horsepower": "201 hp",
+        "safetyRating": "5-star Euro NCAP",
+        "reliabilityScore": "Good, with typical EV software quirks",
+        "fuelType": "Electric"
       },
       "recommendation": {
+        "bestValueYear": "2022",
+        "idealTrim": "Life Pro Performance",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 20000,
+        "modelReasoning": "The Volkswagen ID.4 is a fantastic choice if you're looking for a practical, comfortable, and family-friendly electric SUV. It offers a good real-world range, a spacious interior, and a smooth, quiet driving experience. Plus, its 77kWh battery is liquid-cooled, which is great for battery longevity and consistent charging performance, with an expected degradation of only about 1.8% per year.",
+        "trimReasoning": "The Life Pro Performance trim hits a sweet spot. You get the larger 77kWh battery for excellent range (around 230-250 real-world miles), plus a good level of standard kit like navigation, adaptive cruise control, and parking sensors, without paying for the fancier extras of the higher trims. It's the best balance of features and value.",
+        "commonIssues": [
+          "Some owners report occasional software glitches, especially with the infotainment system. These are often fixed with updates, but check that everything works smoothly during a test drive.",
+          "Like many modern EVs, the 12V auxiliary battery can sometimes fail prematurely, leading to a 'bricked' car – ensure it starts reliably.",
+          "Check for any minor interior rattles, which some early ID.4s experienced."
+        ],
+        "runningCosts": "If you can charge at home on a standard rate (around 24.5p/kWh), expect to pay about 8.1p per mile, which works out to roughly £813 a year for 10,000 miles. But the real savings come with a smart EV tariff like Octopus Go or Intelligent Octopus, where overnight rates around 9p/kWh drop your costs to about 3p per mile – that's only around £299 a year for 10,000 miles! That's a huge saving of over £500 annually. Road tax is free until April 2025, after which it's £195 per year. Insurance groups vary, but expect it to be in the mid-to-high range, typically Group 20-30, so get a few quotes.",
         "alternatives": [
           "Skoda Enyaq iV",
-          "Hyundai IONIQ 5",
-          "Kia EV6"
+          "Cupra Born",
+          "Hyundai IONIQ 5"
         ],
-        "bestValueYear": "2022",
-        "commonIssues": [
-          "Early models experienced software glitches and infotainment freezing, though many should be resolved with updates.",
-          "Some owners report minor interior rattles or trim issues.",
-          "Due to the weight and instant torque, tyre wear can be higher than average."
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Life Pro Performance",
-        "maxOwners": 2,
-        "modelReasoning": "The Volkswagen ID.4 is a fantastic choice if you're looking for a practical, comfortable, and spacious electric SUV. It offers a good real-world range of around 230 miles from its 77kWh usable battery, which is liquid-cooled for better longevity and consistent performance. It's a solid family car with a smooth ride and plenty of tech. The used EV market has softened a lot recently, making a 2022 ID.4 a really attractive buy right now.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments, with models like the 2022 VW ID.4 now typically trading around \u00a319,000. This represents excellent value compared to their new price, as the initial steep depreciation has already occurred. While the market is still softening slightly, the ID.4's blend of practicality and range makes it a strong contender at this price point. We're seeing a 2022 model with 30-50k miles hitting this sweet spot.",
-        "runningCosts": "Running an ID.4 can be very affordable, especially if you charge at home on a smart EV tariff. With a real-world efficiency of about 3 miles per kWh, charging on a standard home rate (around 24.5p/kWh) would cost about 8.1p/mile, or roughly \u00a3813 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 3p/mile, or just \u00a3299 per year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are moderate for an electric SUV, varying based on your personal circumstances.",
-        "targetPrice": 19000,
-        "trimReasoning": "The 'Life Pro Performance' trim offers the best value for money. It comes with the larger 77kWh battery, giving you that excellent range, and includes essential features like a 10-inch infotainment system, heated front seats, adaptive cruise control, and parking sensors. You get all the core benefits of the ID.4 without paying extra for features you might not need from the higher trims, which often just add cosmetic upgrades or tech that doesn't significantly improve the driving experience."
+        "priceAnalysis": "As a rough estimate, expect to pay around £20,000 for a 2022 Volkswagen ID.4 Life Pro Performance with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "VW ID.4 Pure (52kWh)",
+          "priceNew": 35000,
+          "priceUsed": 16850,
+          "features": [
+            "52kWh battery",
+            "10-inch infotainment",
+            "LED headlights",
+            "Cloth seats",
+            "Rear parking sensors"
+          ]
+        },
+        {
+          "name": "VW ID.4 Life Pro Performance (77kWh)",
+          "priceNew": 42000,
+          "priceUsed": 20000,
           "features": [
             "77kWh battery",
-            "10-inch 'Discover Pro' infotainment",
+            "201hp",
+            "10-inch infotainment with navigation",
+            "Adaptive cruise control",
             "Heated front seats",
-            "Adaptive Cruise Control",
-            "Front and rear parking sensors"
-          ],
-          "name": "Life Pro Performance",
-          "priceNew": 41500,
-          "priceUsed": 18000
-        },
-        {
-          "features": [
-            "All Life features plus:",
-            "Panoramic glass roof",
-            "3-zone climate control",
-            "Rear-view camera",
-            "Keyless entry and start"
-          ],
-          "name": "Family Pro Performance",
-          "priceNew": 44000,
-          "priceUsed": 19500
-        },
-        {
-          "features": [
-            "All Family features plus:",
-            "Augmented Reality Head-up Display",
-            "Premium sound system",
-            "Electric adjustable front seats with massage function",
+            "Front and rear parking sensors",
             "Larger alloy wheels"
-          ],
-          "name": "Max Pro Performance",
-          "priceNew": 49000,
-          "priceUsed": 22000
+          ]
+        },
+        {
+          "name": "VW ID.4 Family Pro Performance (77kWh)",
+          "priceNew": 45000,
+          "priceUsed": 22650,
+          "features": [
+            "All Life features plus panoramic glass roof",
+            "3-zone climate control",
+            "Rear view camera",
+            "Tinted rear windows",
+            "Upgraded interior lighting"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1599,
         "curve": [
           {
-            "percentage": 0,
-            "value": 19000,
-            "year": "2026"
+            "year": "2026",
+            "value": 20000,
+            "percentage": 0
           },
           {
-            "percentage": 12,
-            "value": 16720,
-            "year": "2027"
+            "year": "2027",
+            "value": 18100,
+            "percentage": 9.5
           },
           {
-            "percentage": 21,
-            "value": 15048,
-            "year": "2028"
+            "year": "2028",
+            "value": 16550,
+            "percentage": 8.7
           },
           {
-            "percentage": 28,
-            "value": 13700,
-            "year": "2029"
+            "year": "2029",
+            "value": 15150,
+            "percentage": 8.3
           },
           {
-            "percentage": 34,
-            "value": 12604,
-            "year": "2030"
+            "year": "2030",
+            "value": 13900,
+            "percentage": 8
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old ID.4 like a 2022 model is a smart move for depreciation. The steepest drop in value has already occurred during its first few years. While EVs have seen significant depreciation recently, buying at this point means you're absorbing less of that initial loss and can expect a more gradual decline in value over your ownership period, making it a better long-term investment.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 30.5,
+        "annualProjectedLoss": 1525,
+        "sweetSpotReasoning": "The ID.4 has already taken its biggest depreciation hit in its early years, especially with the recent EV market adjustments. Buying a 2022 model in 2026 means you're getting it after the steepest part of its value curve. While it will continue to depreciate, the annual loss in pounds should be more manageable, making it a good value proposition for several years of ownership."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 35000,
-          "price": 18500,
-          "source": "AutoTrader",
-          "title": "2022 Volkswagen ID.4 Life Pro Performance 77kWh",
-          "url": "https://www.autotrader.co.uk/car-details/example1"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 42000,
-          "price": 19800,
-          "source": "Motors.co.uk",
-          "title": "2022 Volkswagen ID.4 Family Pro Performance 77kWh",
-          "url": "https://www.motors.co.uk/car-details/example2"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 28000,
-          "price": 19200,
-          "source": "Independent Dealer",
-          "title": "2022 Volkswagen ID.4 Life Pro Performance 77kWh",
-          "url": "https://www.autotrader.co.uk/car-details/example3"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

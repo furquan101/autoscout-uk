@@ -1,161 +1,130 @@
 {
   "carName": "Kia Sorento",
   "slug": "kia-sorento",
-  "generatedAt": "2026-03-24T16:16:08.153Z",
-  "expiresAt": "2026-08-23T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:32:39.967Z",
+  "expiresAt": "2027-03-26T16:32:39.967Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Kia Sorento",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Hybrid",
+        "mpg": "38-45 mpg",
         "horsepower": "227 bhp",
-        "mpg": "40-42 mpg",
+        "safetyRating": "5 stars (Euro NCAP 2020)",
         "reliabilityScore": "Excellent",
-        "safetyRating": "5-star Euro NCAP (2020)"
+        "fuelType": "Hybrid"
       },
       "recommendation": {
-        "alternatives": [
-          "Hyundai Santa Fe",
-          "Skoda Kodiaq",
-          "SEAT Tarraco"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Check for even tyre wear, especially on larger alloy wheels.",
-          "Ensure all infotainment features (especially the large screen and navigation) are working correctly.",
-          "Listen for any unusual noises from the suspension, particularly over bumps.",
-          "Verify all seven seats fold and unfold smoothly.",
-          "Check for any warning lights on the dashboard, particularly for the hybrid system."
-        ],
-        "idealMileage": "30,000\u201345,000 miles",
-        "idealTrim": "GT-Line",
+        "idealTrim": "GT-Line 1.6 HEV",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Kia Sorento is a fantastic choice if you need a practical, stylish, and reliable seven-seater SUV. It's known for its spacious and well-built interior, generous standard equipment, and Kia's excellent 7-year warranty (which transfers to subsequent owners, giving you peace of mind on a used model). The hybrid powertrain offers a good balance of performance and fuel economy for a car of its size, making it a sensible family hauler.",
-        "priceAnalysis": "As a rough estimate, a 2021 Kia Sorento GT-Line 1.6 HEV with around 30-50k miles typically sells for around \u00a323,500. This represents excellent value for a relatively new, well-equipped, and spacious SUV, especially considering its original new price. Prices can vary slightly based on exact mileage, condition, and optional extras, but aiming for this figure should get you a great example.",
-        "runningCosts": "Running costs for the 1.6 HEV Sorento are quite reasonable for a large SUV. Fuel economy is around 40-42 mpg, which at current petrol prices (approx. \u00a31.50/litre) works out to roughly 17 pence per mile. Road tax (VED) for a 2021 hybrid model is currently \u00a3170 per year. Insurance costs will vary widely based on your personal circumstances, but expect it to be in the mid-range for a family SUV.",
         "targetPrice": 23500,
-        "trimReasoning": "The GT-Line trim is definitely the sweet spot for the Sorento. While the '2' and '3' trims are well-equipped, the GT-Line adds a sportier aesthetic with unique styling, larger alloys, and a more premium feel inside. You also get desirable features like a panoramic sunroof, ventilated front seats, heated rear seats, and a Bose sound system, making it a much more enjoyable and luxurious experience without a huge jump in price compared to the '3' trim. It offers the best blend of features, style, and value on the used market."
+        "modelReasoning": "The Kia Sorento is a fantastic choice if you need a spacious, practical, and reliable 7-seater SUV. The 2021 model is part of the latest generation, meaning you get modern tech, a comfortable ride, and that excellent Kia 7-year warranty (which will still have plenty of life left!). The hybrid engine offers a good balance of power and decent fuel economy for a car of its size, making it a solid family hauler.",
+        "trimReasoning": "The GT-Line trim is the sweet spot for the Sorento. It adds a sporty look with unique bumpers and alloys, plus you get a lot of premium features like a larger infotainment screen, heated seats, and advanced driver aids, without jumping to the top-tier GT-Line S which can be significantly more expensive for marginal gains. It feels much more premium than the entry-level models.",
+        "commonIssues": [
+          "Check the infotainment system for any glitches; some early models had minor software bugs, often fixed with updates.",
+          "Listen for any unusual noises from the suspension, especially over bumps, though issues are rare.",
+          "Ensure all electrical features (like heated seats, parking sensors, cameras) are working correctly.",
+          "As with any large SUV, check for uneven tyre wear, which can indicate alignment issues or heavy driving."
+        ],
+        "runningCosts": "For a large 7-seater SUV, the Sorento 1.6 HEV is surprisingly economical. You can expect real-world fuel economy of 38-45 mpg. Road tax (VED) for this hybrid model is £170 per year. Insurance groups typically range from 25-28 for the GT-Line, so it's not the cheapest to insure but reasonable for its class. Overall, running costs are competitive thanks to the hybrid system and Kia's strong reliability.",
+        "alternatives": [
+          "Hyundai Santa Fe (sister car, similar tech)",
+          "Skoda Kodiaq (another great 7-seater, more conventional engines)",
+          "Toyota RAV4 (smaller, but excellent hybrid reliability)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £23,500 for a 2021 Kia Sorento GT-Line 1.6 HEV with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "8\" touchscreen infotainment with Apple CarPlay/Android Auto",
-            "Reversing camera",
-            "LED headlights",
-            "Adaptive cruise control",
-            "17\" alloy wheels",
-            "Seven seats"
-          ],
-          "name": "2",
-          "priceNew": 39000,
-          "priceUsed": 21500
-        },
-        {
-          "features": [
-            "10.25\" touchscreen with navigation",
-            "Leather upholstery",
-            "Heated front seats",
-            "Smart key with push-button start",
-            "19\" alloy wheels",
-            "Power tailgate"
-          ],
-          "name": "3",
+          "name": "Sorento '3' 1.6 HEV",
           "priceNew": 42000,
-          "priceUsed": 23700
+          "priceUsed": 22150,
+          "features": [
+            "10.25-inch touchscreen with sat-nav",
+            "Heated front seats and steering wheel",
+            "Leather upholstery",
+            "Smart cruise control",
+            "Rear parking sensors and camera"
+          ]
         },
         {
+          "name": "Sorento GT-Line 1.6 HEV",
+          "priceNew": 45000,
+          "priceUsed": 24200,
           "features": [
             "GT-Line exterior styling pack",
+            "19-inch alloy wheels",
+            "Black leather upholstery with grey stitching",
+            "LED headlights",
+            "Blind-spot collision avoidance assist"
+          ]
+        },
+        {
+          "name": "Sorento GT-Line S 1.6 HEV",
+          "priceNew": 48000,
+          "priceUsed": 26650,
+          "features": [
+            "20-inch alloy wheels",
             "Panoramic sunroof",
-            "Ventilated front seats",
-            "Heated rear seats",
+            "Head-up display",
             "Bose premium sound system",
-            "20\" alloy wheels"
-          ],
-          "name": "GT-Line",
-          "priceNew": 45000,
-          "priceUsed": 25000
+            "Remote smart park assist"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1975,
         "curve": [
           {
-            "percentage": 100,
+            "year": "2026",
             "value": 23500,
-            "year": "2026"
+            "percentage": 0
           },
           {
-            "percentage": 88,
-            "value": 20700,
-            "year": "2027"
+            "year": "2027",
+            "value": 21250,
+            "percentage": 9.6
           },
           {
-            "percentage": 79,
-            "value": 18600,
-            "year": "2028"
+            "year": "2028",
+            "value": 19150,
+            "percentage": 18.4
           },
           {
-            "percentage": 72,
-            "value": 16950,
-            "year": "2029"
+            "year": "2029",
+            "value": 17350,
+            "percentage": 26.1
           },
           {
-            "percentage": 66,
-            "value": 15600,
-            "year": "2030"
+            "year": "2030",
+            "value": 15800,
+            "percentage": 32.7
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old Kia Sorento like the 2021 model means you're letting the first owner take the biggest hit on depreciation. The steepest drop in value happens in the first few years. From here on, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. This makes it a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 48
+        "totalValueLostPercent": 32.7,
+        "annualProjectedLoss": 1925,
+        "sweetSpotReasoning": "Buying a 3-4 year old Kia Sorento like this 2021 model means you've let the first owner take the biggest hit of depreciation. While it will continue to lose value, the rate slows down considerably after the initial years. You're getting a nearly new car feel with a significant saving off the new price, making it a smart financial move for a long-term keeper."
       },
-      "listings": [
-        {
-          "condition": "Excellent",
-          "location": "Birmingham",
-          "mileage": 38500,
-          "price": 23950,
-          "source": "AutoTrader",
-          "title": "2021 Kia Sorento 1.6 T-GDi HEV GT-Line 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Very Good",
-          "location": "Manchester",
-          "mileage": 42000,
-          "price": 23250,
-          "source": "Motors.co.uk Dealer",
-          "title": "Kia Sorento 1.6 T-GDi HEV GT-Line Auto (7 Seat)",
-          "url": "https://www.motors.co.uk/car-details/202101011234568"
-        },
-        {
-          "condition": "Good",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 22800,
-          "source": "Independent Dealer",
-          "title": "2021 Kia Sorento GT-Line Hybrid Automatic",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

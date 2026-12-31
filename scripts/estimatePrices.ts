@@ -19,6 +19,7 @@
  *   --check  fail if the files don't match the formula, and change nothing
  */
 import { existsSync, readFileSync, writeFileSync } from 'fs';
+import { valueLeft } from '../utils/carDepreciation';
 import { slugify } from '../utils/slugify';
 
 export const PRICE_YEAR = 2026;
@@ -46,7 +47,6 @@ const NEW_PRICES: Record<string, [number, number]> = {
   'kia niro ev': [37000, 2022],
   'kia soul ev': [34000, 2021],
   'lexus ux 300e': [44000, 2021],
-  'mg4': [28000, 2023],
   'mini cooper se': [30000, 2021],
   'mini aceman': [32000, 2024],
   'peugeot e-3008': [46000, 2024],
@@ -62,24 +62,8 @@ const NEW_PRICES: Record<string, [number, number]> = {
   'smart fortwo electric': [21000, 2019],
 };
 
-const HOLDS_VALUE = /^(toyota|lexus|honda|mazda|suzuki|porsche)\b/;
-/** Sought-after or scarce models that are well known for losing little. */
-const BARELY_LOSES =
-  /^(suzuki jimny|porsche 911|porsche 718|alpine a110|toyota gr|toyota land cruiser|toyota supra|land rover defender|mercedes g.class|ford mustang|volkswagen amarok|honda civic type r)/;
-const LOSES_FASTER = /^(land rover|range rover|jaguar|alfa romeo|maserati|jeep|ds)\b/;
-
-/**
- * Share of the new price left after `age` years. Petrol, diesel and hybrid
- * lose 20% in year one, then 10% a year. Electric cars lose 25%, then 14%.
- * Brands known for holding value get 5 points more, faster losers 5 fewer,
- * and a few scarce models 20 more.
- */
-export function valueLeft(age: number, electric: boolean, car: string): number {
-  const [first, later] = electric ? [0.25, 0.14] : [0.2, 0.1];
-  const base = (1 - first) * (1 - later) ** Math.max(0, age - 1);
-  const brand = BARELY_LOSES.test(car) ? 0.2 : HOLDS_VALUE.test(car) ? 0.05 : LOSES_FASTER.test(car) ? -0.05 : 0;
-  return Math.min(1, Math.max(0.08, base + brand));
-}
+/** Different names for one car, so both get the same estimate. */
+const SAME_CAR: Record<string, string> = { 'mg4': 'mg mg4', 'mg 5': 'mg mg5' };
 
 export function roundEstimate(value: number): number {
   const step = value < 20000 ? 250 : 500;
@@ -104,7 +88,7 @@ function savedReport(car: string): { newPrice: number; year: number } | null {
 }
 
 export function estimateFor(rawCar: string, electricFile: boolean, refYear?: number): { price: number; year: number } | null {
-  const car = rawCar.replace(/^vw /, 'volkswagen ');
+  const car = SAME_CAR[rawCar] ?? rawCar.replace(/^vw /, 'volkswagen ');
   const electric = electricFile || car === 'mazda mx-30'; // electric, but listed in both files
   let newPrice: number;
   let year: number;

@@ -1,153 +1,132 @@
 {
   "carName": "Nissan Qashqai",
   "slug": "nissan-qashqai-j11",
-  "generationContext": "J11 (2013\u20132021)",
-  "generatedAt": "2026-03-25T07:46:15.009Z",
-  "expiresAt": "2026-09-02T21:18:17.128218Z",
+  "generationContext": "J11 (2013–2021)",
+  "generatedAt": "2026-11-21T16:39:33.102Z",
+  "expiresAt": "2027-03-23T16:39:33.102Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Nissan Qashqai",
-      "year": 2021,
+      "year": 2018,
       "keyStats": {
-        "fuelType": "Petrol",
+        "mpg": "32-38 mpg (petrol)",
         "horsepower": "140-160 hp",
-        "mpg": "32-36 mpg",
-        "reliabilityScore": "Above Average",
-        "safetyRating": "5 Stars (Euro NCAP 2014)"
+        "safetyRating": "5-star Euro NCAP (2014)",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2018",
+        "idealTrim": "N-Connecta",
+        "idealMileage": "40,000\n–60,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 9250,
+        "modelReasoning": "The Nissan Qashqai is a fantastic choice if you're looking for a practical, comfortable, and generally reliable family SUV. We're focusing on the J11 generation (2013-2021), and specifically recommending a 2018 model. This is because it benefits from the 2017 facelift, which brought in some nice styling tweaks, improved interior materials, and better infotainment. By 2018, many of the early build niggles were sorted, and you're buying it after the steepest part of its depreciation curve, making it great value for money.",
+        "trimReasoning": "The N-Connecta trim hits a real sweet spot for the Qashqai. It adds some great features over the entry-level models without pushing the price too high. You'll typically get a larger infotainment screen with navigation, a 360-degree camera system (super handy for parking!), and nicer alloy wheels. It feels a bit more premium than the Acenta but isn't as pricey as the top-spec Tekna, giving you the best bang for your buck.",
+        "commonIssues": [
+          "Check for any signs of DPF issues if it's a diesel model (especially if it's only done short journeys).",
+          "Listen for any unusual noises from the suspension, as anti-roll bar links can wear.",
+          "Test all the infotainment features, as some earlier J11 models had occasional glitches.",
+          "Inspect the rear brake calipers for seizing, a known issue on some models.",
+          "Ensure the 12V battery holds charge well, as some owners report premature battery drain."
+        ],
+        "runningCosts": "Running costs for a 2018 1.3 DIG-T petrol Qashqai are pretty reasonable for an SUV. You can expect real-world fuel economy of around 32-38 mpg. Road tax (VED) will be £180 per year. Insurance groups typically range from 14-18, so it's not overly expensive to insure, but always get a quote for your specific circumstances.",
         "alternatives": [
           "Kia Sportage",
           "Hyundai Tucson",
           "Ford Kuga"
         ],
-        "bestValueYear": "2019",
-        "commonIssues": [
-          "Clutch wear on manual models (especially 1.5/1.6 dCi), occasional infotainment system glitches, and some reports of suspension component wear (bushes, drop links)."
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Tekna",
-        "maxOwners": 2,
-        "modelReasoning": "The Nissan Qashqai is a fantastic choice for a used family SUV in the UK. It's been a best-seller for years because it hits all the right notes: practical, comfortable, and generally reliable. The J11 generation (2013-2021) is particularly popular, offering a good balance of modern features without the higher price tag of the latest model. It's easy to drive, has a decent boot, and the elevated driving position gives you a great view of the road. The 2017 facelift brought some nice improvements, making later J11 models even better.",
-        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Nissan Qashqai 1.3 DIG-T Tekna with around 30,000-50,000 miles typically sells for around \u00a315,650-\u00a316,900. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk. Don't be afraid to negotiate, especially if you find similar cars for less or if the car has minor cosmetic imperfections.",
-        "runningCosts": "At current UK petrol prices (approx. \u00a31.45/litre or \u00a36.59/gallon), with a real-world MPG of 32-36, you're looking at roughly 18-20 pence per mile for fuel. For a 2021 1.3 DIG-T, VED (Road Tax) is \u00a3180 per year. Insurance costs vary wildly based on your age, location, and driving history, but expect to pay anywhere from \u00a3400-\u00a3800+ annually for a comprehensive policy. Overall, running costs are competitive for its class, making it an economical family SUV.",
-        "targetPrice": 16250,
-        "trimReasoning": "The Tekna trim is often considered the sweet spot for the Qashqai. It comes packed with features like a panoramic glass roof, leather upholstery, heated front seats, a 360-degree camera, and advanced safety tech like blind-spot monitoring. You get a real premium feel without stepping up to the much higher price of a brand new car. It offers excellent value for money, combining comfort, convenience, and safety features that make everyday driving much more enjoyable."
+        "priceAnalysis": "As a rough estimate, expect to pay around £9,250 for a 2018 Nissan Qashqai N-Connecta with 40,000\n–60,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Acenta",
+          "priceNew": 21000,
+          "priceUsed": 9250,
           "features": [
-            "7-inch touchscreen infotainment with navigation",
+            "17-inch alloy wheels",
             "Dual-zone climate control",
-            "Rear parking camera",
-            "DAB radio"
-          ],
-          "name": "Acenta Premium",
-          "priceNew": 23000,
-          "priceUsed": 11900
+            "Cruise control",
+            "DAB radio with Bluetooth",
+            "Front and rear parking sensors"
+          ]
         },
         {
-          "features": [
-            "360-degree Around View Monitor",
-            "Front and rear parking sensors",
-            "Keyless entry and start",
-            "Larger alloy wheels"
-          ],
           "name": "N-Connecta",
-          "priceNew": 25000,
-          "priceUsed": 13800
+          "priceNew": 24000,
+          "priceUsed": 9250,
+          "features": [
+            "18-inch alloy wheels",
+            "NissanConnect infotainment with satellite navigation",
+            "360-degree Around View Monitor",
+            "Keyless entry and start",
+            "Privacy glass"
+          ]
         },
         {
+          "name": "Tekna",
+          "priceNew": 27000,
+          "priceUsed": 11900,
           "features": [
-            "Full leather upholstery",
+            "19-inch alloy wheels",
+            "Leather upholstery",
             "Heated front seats",
             "Panoramic glass roof",
             "LED headlights",
-            "Advanced safety shield pack"
-          ],
-          "name": "Tekna",
-          "priceNew": 28000,
-          "priceUsed": 15650
+            "Bose premium audio system"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1400,
         "curve": [
           {
-            "percentage": 0,
-            "value": 16250,
-            "year": "2026"
+            "year": "2026",
+            "value": 9250,
+            "percentage": 0
           },
           {
-            "percentage": 10,
-            "value": 14600,
-            "year": "2027"
+            "year": "2027",
+            "value": 8450,
+            "percentage": 8.6
           },
           {
-            "percentage": 19,
-            "value": 13150,
-            "year": "2028"
+            "year": "2028",
+            "value": 7750,
+            "percentage": 7.8
           },
           {
-            "percentage": 27,
-            "value": 11850,
-            "year": "2029"
+            "year": "2029",
+            "value": 7150,
+            "percentage": 8
           },
           {
-            "percentage": 34,
-            "value": 10650,
-            "year": "2030"
+            "year": "2030",
+            "value": 6600,
+            "percentage": 7.4
           }
         ],
-        "sweetSpotReasoning": "The 2019 model year for the Qashqai J11 is a sweet spot because it benefits from the significant 2017 facelift, which improved styling, interior quality, and added more advanced safety features. By 2019, any early post-facelift kinks would have been ironed out. Crucially, it has already taken the biggest hit in depreciation from new, offering a much better value proposition than a newer model, while still being modern enough to feel current and have plenty of life left.",
-        "totalValueLostPercent": 42
+        "totalValueLostPercent": 61,
+        "annualProjectedLoss": 663,
+        "sweetSpotReasoning": "Buying a 2018 Qashqai means you're getting a car that has already gone through its most significant depreciation. From here, the value loss will be much slower in absolute terms, making it a smart buy. You'll likely lose around £750 per year on average over the next few years, which is quite manageable for a car in this price bracket. It's a great sweet spot where you get modern features without the new car price tag or the steepest depreciation hit."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 28000,
-          "price": 16900,
-          "source": "AutoTrader",
-          "title": "2021 Nissan Qashqai 1.3 DiG-T Tekna 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 45000,
-          "price": 15050,
-          "source": "Motors.co.uk",
-          "title": "2020 Nissan Qashqai 1.3 DiG-T N-Connecta 5dr",
-          "url": "https://www.motors.co.uk/search/?make=nissan&model=qashqai"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 60000,
-          "price": 12300,
-          "source": "Independent Dealer",
-          "title": "2019 Nissan Qashqai 1.3 DiG-T Acenta Premium 5dr",
-          "url": "https://www.cargurus.co.uk/car-details/201901011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

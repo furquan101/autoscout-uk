@@ -1,160 +1,131 @@
 {
   "carName": "Ford Focus",
   "slug": "ford-focus-mk1",
-  "generationContext": "Mk1 (1998\u20132004)",
-  "generatedAt": "2026-03-25T07:43:55.085Z",
-  "expiresAt": "2026-08-24T21:18:17.128218Z",
+  "generationContext": "Mk1 (1998–2004)",
+  "generatedAt": "2026-11-21T16:50:54.143Z",
+  "expiresAt": "2027-04-02T16:50:54.143Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Focus",
-      "year": 2002,
+      "year": 2003,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "98\u2013113 hp",
-        "mpg": "39\u201344 mpg",
-        "reliabilityScore": "Good for its age, but expect wear and tear",
-        "safetyRating": "4-star Euro NCAP (1999)"
+        "mpg": "35-45 mpg",
+        "horsepower": "100-115 hp",
+        "safetyRating": "4-star Euro NCAP (2001)",
+        "reliabilityScore": "Good for its age",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2003",
+        "idealTrim": "Zetec",
+        "idealMileage": "80,000–120,000 miles",
+        "maxOwners": 4,
+        "targetPrice": 1000,
+        "modelReasoning": "The Ford Focus Mk1 (1998-2004) is a fantastic choice if you're looking for a super affordable, fun-to-drive, and practical car. It was revolutionary for its time, offering brilliant handling that still holds up today. It's a solid, reliable workhorse, especially the post-facelift models from 2002-2004, which ironed out some early kinks. The prices here are rough estimates for a well-maintained Mk1. You're getting a lot of car for very little money here, making it an excellent budget option.",
+        "trimReasoning": "The Zetec trim hits a sweet spot for the Mk1 Focus. It adds a sportier feel with alloy wheels, front fog lights, and a slightly firmer suspension setup compared to the basic LX, without pushing the price too high. You get a bit more style and a nicer driving experience without sacrificing practicality or affordability. It's generally easier to find well-maintained Zetec models too.",
+        "commonIssues": [
+          "Rear suspension bushes can wear, leading to knocking noises",
+          "Rust around the wheel arches and sills (common on older Fords)",
+          "Ignition coil pack failures (can cause misfires)",
+          "Power steering pump leaks (check fluid levels)",
+          "Central locking issues (failing actuators)"
+        ],
+        "runningCosts": "Running costs for a Mk1 Focus are generally low. The 1.6L petrol engine typically achieves 35-45 mpg in real-world driving. Road tax (VED) will depend on the specific engine and CO2 emissions, but for a 2003 1.6L, expect around £200-£250 per year. Insurance groups are usually low, often in groups 8-12, making it affordable for most drivers. Parts are plentiful and cheap, and most independent garages are very familiar with them, keeping maintenance costs down.",
         "alternatives": [
           "Vauxhall Astra (Mk4/G)",
           "Volkswagen Golf (Mk4)",
-          "Honda Civic (7th Gen)"
+          "Peugeot 307"
         ],
-        "bestValueYear": "2002",
-        "commonIssues": [
-          "Rust on sills, wheel arches, and tailgate",
-          "Worn suspension bushes (especially rear)",
-          "Power steering pump leaks or failure",
-          "Central locking issues",
-          "Ignition coil pack failure (petrol engines)",
-          "Rear brake caliper seizing"
-        ],
-        "idealMileage": "80,000\u2013120,000 miles",
-        "idealTrim": "Zetec",
-        "maxOwners": 4,
-        "modelReasoning": "The Ford Focus Mk1 (1998-2004) is a fantastic choice if you're looking for a cheap, reliable, and surprisingly fun-to-drive car. It was revolutionary for its time, offering brilliant handling that still holds up today, making it a joy on twisty B-roads. It's also very practical, with a decent boot and enough space for a small family. Parts are plentiful and cheap, and most mechanics know them inside out, keeping running costs down. It's a solid, honest car that delivers a lot for very little money.",
-        "priceAnalysis": "For a 2002 Ford Focus Mk1, prices are significantly lower than the \u00a311,750 our estimated price for a much newer 2021 model. You're looking at a car that's over 20 years old, so prices are driven more by condition and mileage than by typical depreciation curves. A well-maintained 2002 Mk1 Focus in good condition typically sells for between \u00a31,000 and \u00a32,500 in the current UK market (February 2026). The key is finding one that has been looked after, as neglected examples can quickly become money pits.",
-        "runningCosts": "Running costs for a 2002 Ford Focus 1.6L petrol are generally low. Fuel will be around 15-18 pence per mile (based on 40 mpg and current petrol prices of ~\u00a31.45/litre). Road tax (VED) for a 1.6L engine from 2002 is typically around \u00a3255-\u00a3290 per year. Insurance will vary greatly by driver, but it's generally in a lower group, making it affordable for many. Maintenance is cheap due to readily available and inexpensive parts.",
-        "targetPrice": 1500,
-        "trimReasoning": "The Zetec trim is the sweet spot for the Mk1 Focus. It adds a sportier feel with alloy wheels, front fog lights, and a slightly firmer suspension setup compared to the base LX, without making it uncomfortable. You also get a few more creature comforts like air conditioning (though check if it still works on older models!) and electric front windows. It strikes a great balance between equipment, looks, and affordability, making it the most desirable trim for a used Mk1."
+        "priceAnalysis": "As a rough estimate, expect to pay around £1,000 for a 2003 Ford Focus Zetec with 80,000–120,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "Steel wheels",
-            "Manual windows",
-            "Basic radio/cassette player",
-            "Power steering"
-          ],
           "name": "LX",
-          "priceNew": 0,
-          "priceUsed": 1000
+          "priceNew": 12000,
+          "priceUsed": 800,
+          "features": [
+            "Power steering",
+            "Electric front windows",
+            "Central locking",
+            "Driver's airbag",
+            "Radio/CD player"
+          ]
         },
         {
+          "name": "Zetec",
+          "priceNew": 13500,
+          "priceUsed": 1000,
           "features": [
-            "Alloy wheels",
+            "15-inch alloy wheels",
+            "Sport seats",
             "Front fog lights",
             "Air conditioning",
-            "Electric front windows",
-            "Sport seats",
-            "CD player"
-          ],
-          "name": "Zetec",
-          "priceNew": 0,
-          "priceUsed": 1500
+            "Heated windscreen"
+          ]
         },
         {
-          "features": [
-            "Luxury interior trim",
-            "Climate control",
-            "Electric rear windows",
-            "Wood-effect trim",
-            "Rear armrest"
-          ],
           "name": "Ghia",
-          "priceNew": 0,
-          "priceUsed": 1700
+          "priceNew": 15000,
+          "priceUsed": 1150,
+          "features": [
+            "Automatic climate control",
+            "Electric rear windows",
+            "Passenger airbag",
+            "Leather steering wheel",
+            "Wood-effect interior trim"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 150,
         "curve": [
           {
-            "percentage": 0,
-            "value": 1500,
-            "year": "2026"
-          },
-          {
-            "percentage": 10,
-            "value": 1350,
-            "year": "2027"
-          },
-          {
-            "percentage": 11,
-            "value": 1200,
-            "year": "2028"
-          },
-          {
-            "percentage": 16,
+            "year": "2026",
             "value": 1000,
-            "year": "2029"
+            "percentage": 0
           },
           {
-            "percentage": 20,
-            "value": 800,
-            "year": "2030"
+            "year": "2027",
+            "value": 850,
+            "percentage": 13.6
+          },
+          {
+            "year": "2028",
+            "value": 750,
+            "percentage": 25
+          },
+          {
+            "year": "2029",
+            "value": 650,
+            "percentage": 34.2
+          },
+          {
+            "year": "2030",
+            "value": 550,
+            "percentage": 43.2
           }
         ],
-        "sweetSpotReasoning": "For a car this old, the 'sweet spot' for depreciation passed many years ago. You're buying at the bottom of the curve where absolute value loss is minimal. The main financial consideration now is maintenance and repair costs, not depreciation. The value will likely hover around the \u00a3500-\u00a31500 mark depending on condition, until it reaches end-of-life or classic status.",
-        "totalValueLostPercent": 95
+        "totalValueLostPercent": 93,
+        "annualProjectedLoss": 113,
+        "sweetSpotReasoning": "Buying a Mk1 Focus means you've already bypassed the steepest part of its depreciation curve. These cars are now at the bottom of their value, losing only a few hundred pounds a year rather than thousands. You're essentially buying a car that has already lost most of its value, so future losses will be minimal in absolute terms. This makes it a very cost-effective option for long-term ownership, as you won't take a big hit when you eventually sell it."
       },
-      "listings": [
-        {
-          "condition": "Good",
-          "location": "Birmingham",
-          "mileage": 98000,
-          "price": 1495,
-          "source": "AutoTrader",
-          "title": "2002 Ford Focus 1.6 Zetec 5dr, FSH",
-          "url": "https://www.autotrader.co.uk/car-details/202602011234567"
-        },
-        {
-          "condition": "Fair",
-          "location": "Manchester",
-          "mileage": 115000,
-          "price": 1100,
-          "source": "Motors.co.uk",
-          "title": "2002 Ford Focus 1.6 LX, MOT till Nov 2026",
-          "url": "https://www.motors.co.uk/car-details/202602011234568"
-        },
-        {
-          "condition": "Excellent",
-          "location": "Bristol",
-          "mileage": 85000,
-          "price": 1999,
-          "source": "Independent Dealer",
-          "title": "2002 Ford Focus 1.8 Ghia, Low Miles for Age",
-          "url": "https://www.independentdealer.co.uk/car-details/202602011234569"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

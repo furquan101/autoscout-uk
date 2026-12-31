@@ -30,12 +30,12 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
 
   // ── FORD ──────────────────────────────────────────────────────────────────
   'ford fiesta': {
-    typicalUsedPrice2026: 10000,
+    typicalUsedPrice2026: 10500,
     ref: '1.0T EcoBoost Titanium 2021',
     note: 'Ford discontinued Fiesta in 2023 — supply is finite, expect prices to hold or rise slightly.',
   },
   'ford focus': {
-    typicalUsedPrice2026: 11750,
+    typicalUsedPrice2026: 12000,
     ref: '1.0T EcoBoost ST-Line 2021',
   },
   'ford focus st': {
@@ -47,7 +47,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: '1.0T ST-Line X 2021',
   },
   'ford kuga': {
-    typicalUsedPrice2026: 16250,
+    typicalUsedPrice2026: 15250,
     ref: 'ST-Line 1.5T 2021',
   },
   'ford mondeo': {
@@ -85,11 +85,11 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: '2.0 TSI GTI 2021',
   },
   'volkswagen golf': {
-    typicalUsedPrice2026: 12750,
+    typicalUsedPrice2026: 12500,
     ref: 'Life 1.5 TSI 2021',
   },
   'vw golf': {
-    typicalUsedPrice2026: 12750,
+    typicalUsedPrice2026: 12500,
     ref: 'Life 1.5 TSI 2021',
   },
   'volkswagen golf gti': {
@@ -163,11 +163,11 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
 
   // ── VAUXHALL ──────────────────────────────────────────────────────────────
   'vauxhall corsa': {
-    typicalUsedPrice2026: 9750,
+    typicalUsedPrice2026: 9000,
     ref: 'SE 1.2T 100ps 2021',
   },
   'vauxhall astra': {
-    typicalUsedPrice2026: 12000,
+    typicalUsedPrice2026: 11500,
     ref: 'SE 1.2T 2021',
   },
   'vauxhall mokka': {
@@ -197,7 +197,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: 'Sport Coupe 218i 2021',
   },
   'bmw 3 series': {
-    typicalUsedPrice2026: 18250,
+    typicalUsedPrice2026: 19000,
     ref: 'Sport 320d 2021',
   },
   'bmw 4 series': {
@@ -371,7 +371,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: 'Aygo X Pure 2022',
   },
   'toyota yaris': {
-    typicalUsedPrice2026: 12000,
+    typicalUsedPrice2026: 12250,
     ref: 'Hybrid Design 2021',
     note: 'Toyota Yaris holds value better than average — expect to pay nearer upper end of range.',
   },
@@ -503,11 +503,11 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: 'Acenta 1.0 IG-T 2020',
   },
   'nissan juke': {
-    typicalUsedPrice2026: 12000,
+    typicalUsedPrice2026: 11000,
     ref: 'Tekna 1.0 DIG-T 2021',
   },
   'nissan qashqai': {
-    typicalUsedPrice2026: 16250,
+    typicalUsedPrice2026: 14750,
     ref: 'Tekna 1.3 DIG-T 2021',
   },
   'nissan x-trail': {
@@ -611,7 +611,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
 
   // ── PEUGEOT ───────────────────────────────────────────────────────────────
   'peugeot 208': {
-    typicalUsedPrice2026: 16000,
+    typicalUsedPrice2026: 10500,
     ref: 'Allure 1.2 PureTech 2021',
   },
   'peugeot 2008': {
@@ -623,7 +623,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: 'GT Line 1.2 PureTech 2021',
   },
   'peugeot 3008': {
-    typicalUsedPrice2026: 16000,
+    typicalUsedPrice2026: 16750,
     ref: 'GT 1.2 PureTech 2021',
   },
   'peugeot 408': {
@@ -799,7 +799,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
 
   // ── LAND ROVER ────────────────────────────────────────────────────────────
   'land rover defender': {
-    typicalUsedPrice2026: 43500,
+    typicalUsedPrice2026: 40000,
     ref: 'Defender 110 S D200 2021',
     note: 'Defender holds value extremely well — expect firm prices and limited negotiation.',
   },
@@ -995,7 +995,7 @@ const ICE_ANCHORS: Record<string, ICEPriceAnchor> = {
     ref: 'F-Sport 2.0 Turbo 2021',
   },
   'lexus nx': {
-    typicalUsedPrice2026: 26500,
+    typicalUsedPrice2026: 28500,
     ref: 'F-Sport 2.5 Hybrid 2022',
   },
   'lexus rx': {

@@ -1,158 +1,129 @@
 {
   "carName": "Ford Focus",
   "slug": "ford-focus-mk2",
-  "generationContext": "Mk2 (2004\u20132011)",
-  "generatedAt": "2026-03-25T07:44:17.222Z",
-  "expiresAt": "2026-08-31T21:18:17.128218Z",
+  "generationContext": "Mk2 (2004–2011)",
+  "generatedAt": "2026-11-21T16:51:13.666Z",
+  "expiresAt": "2027-04-01T16:51:13.666Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Focus",
       "year": 2009,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "100-145 bhp (1.6L to 2.0L)",
-        "mpg": "38\u201345 mpg (real-world combined)",
-        "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP (adult occupant, 2004)"
+        "mpg": "38-45 mpg",
+        "horsepower": "100hp",
+        "safetyRating": "4 stars (Euro NCAP 2004)",
+        "reliabilityScore": "Solid, but watch for common age-related issues",
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Vauxhall Astra (2009-2011)",
-          "Volkswagen Golf Mk5/Mk6 (2008-2010)",
-          "Honda Civic (2006-2011)"
-        ],
         "bestValueYear": "2009",
-        "commonIssues": [
-          "Power steering pump failure (electric hydraulic system)",
-          "Rust on rear wheel arches and sills",
-          "Rear suspension bushes wearing out",
-          "Air conditioning condenser leaks",
-          "Instrument cluster faults (intermittent power loss or flickering)"
-        ],
-        "idealMileage": "80,000\u2013110,000 miles",
         "idealTrim": "Zetec",
-        "maxOwners": 4,
-        "modelReasoning": "The Ford Focus Mk2 (2004-2011) is a fantastic choice if you're looking for a reliable, fun-to-drive, and practical used car on a budget. It's known for its excellent handling, making it enjoyable even on everyday commutes. Parts are plentiful and affordable, and most mechanics are very familiar with them, which keeps maintenance costs down. We're recommending a 2009 model as it benefits from the mid-life facelift (Mk2.5) which brought updated styling and some interior improvements, ironing out a few early niggles without significantly increasing the price over older Mk2s.",
-        "priceAnalysis": "For a 2009 Ford Focus, you should aim to pay around \u00a32,800-\u00a33,500 for a well-maintained Zetec model with average mileage. Prices can vary based on condition, service history, and exact mileage, but anything significantly above \u00a34,000 for this age and trim would be too high. Be wary of anything much cheaper, as it might indicate underlying issues or a lack of service history.",
-        "runningCosts": "Running a petrol Ford Focus Mk2 is generally affordable. Fuel costs will be around 16-18p per mile, based on current petrol prices and a realistic 38-45 mpg. Road tax (VED) for a 2009 1.6L petrol model typically falls into the \u00a3190-\u00a3220 per year bracket, depending on the exact CO2 emissions. Insurance is usually reasonable for the Focus, placing it in lower groups, but always get a personalised quote. Servicing and parts are inexpensive due to the car's popularity and widespread availability.",
-        "targetPrice": 3200,
-        "trimReasoning": "The Zetec trim is the sweet spot for the Mk2 Focus. It adds a good amount of desirable features over the basic Studio or Style models, like alloy wheels, front fog lights, a heated front windscreen (a lifesaver in winter!), and sportier seats, without pushing the price up too much. It strikes a great balance between comfort, looks, and value, making it the most popular and easiest to sell on later."
+        "idealMileage": "80,000–120,000 miles",
+        "maxOwners": 3,
+        "targetPrice": 2250,
+        "modelReasoning": "The Ford Focus Mk2 (2004-2011) is a fantastic choice if you're looking for a reliable, fun-to-drive, and affordable used car. The 2009 model year is a sweet spot because it benefits from the mid-life facelift (introduced in late 2007/early 2008), which ironed out some early niggles and gave it a fresher look. It's known for its excellent handling, practical interior, and generally robust engines, making it a great everyday car that won't break the bank.",
+        "trimReasoning": "The Zetec trim is usually the best value for the Mk2 Focus. It comes with a good level of standard equipment like alloy wheels, air conditioning, and a heated front windscreen, without pushing the price too high. You get a comfortable and well-equipped car that's still easy to maintain and insure, making it a smart choice over the more basic Studio/Style or the slightly pricier Titanium/Ghia.",
+        "commonIssues": [
+          "Rear suspension bushes can wear, leading to knocking noises",
+          "Power steering pump issues (more common on earlier pre-facelift models, but worth checking)",
+          "Rust around the wheel arches and sills, especially on older, less well-maintained examples",
+          "Electrical gremlins (e.g., central locking, dashboard warning lights) can occur with age",
+          "Air conditioning condenser leaks"
+        ],
+        "runningCosts": "For a 2009 1.6L petrol Focus, running costs are generally affordable. You can expect real-world fuel economy of around 38-45 mpg. Road tax (VED) for this age and engine size will likely be in the Band G/H range, costing around £240 per year. Insurance groups are typically low, often in Group 12-15, making premiums reasonable. Parts are plentiful and relatively cheap, and most independent garages are very familiar with them, keeping servicing costs down.",
+        "alternatives": [
+          "Vauxhall Astra (2004-2009)",
+          "Honda Civic (2006-2011)",
+          "Volkswagen Golf Mk5 (2003-2008)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £2,250 for a 2009 Ford Focus Zetec with 80,000–120,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Studio",
+          "priceNew": 12500,
+          "priceUsed": 1750,
           "features": [
             "Steel wheels",
             "CD player",
-            "Electric front windows",
-            "Remote central locking"
-          ],
-          "name": "Studio",
-          "priceNew": 13000,
-          "priceUsed": 2200
+            "Electric front windows"
+          ]
         },
         {
+          "name": "Zetec",
+          "priceNew": 14500,
+          "priceUsed": 2250,
           "features": [
             "16-inch alloy wheels",
             "Air conditioning",
             "Heated front windscreen",
-            "Sport seats",
+            "Sports seats",
             "Front fog lights"
-          ],
-          "name": "Zetec",
-          "priceNew": 15500,
-          "priceUsed": 3200
+          ]
         },
         {
+          "name": "Titanium",
+          "priceNew": 16500,
+          "priceUsed": 2650,
           "features": [
             "17-inch alloy wheels",
             "Dual-zone climate control",
             "Automatic headlights and wipers",
-            "Keyless entry and start",
-            "Cruise control"
-          ],
-          "name": "Titanium",
-          "priceNew": 17500,
-          "priceUsed": 3800
+            "Cruise control",
+            "Sony audio system"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 400,
         "curve": [
           {
-            "percentage": 0,
-            "value": 3200,
-            "year": "2026"
+            "year": "2026",
+            "value": 2250,
+            "percentage": 0
           },
           {
-            "percentage": 15.6,
-            "value": 2700,
-            "year": "2027"
+            "year": "2027",
+            "value": 2050,
+            "percentage": 9.4
           },
           {
-            "percentage": 14.8,
-            "value": 2300,
-            "year": "2028"
+            "year": "2028",
+            "value": 1850,
+            "percentage": 17.2
           },
           {
-            "percentage": 13,
-            "value": 2000,
-            "year": "2029"
+            "year": "2029",
+            "value": 1700,
+            "percentage": 23.5
           },
           {
-            "percentage": 10,
-            "value": 1800,
-            "year": "2030"
+            "year": "2030",
+            "value": 1600,
+            "percentage": 28.1
           }
         ],
-        "sweetSpotReasoning": "Buying a Ford Focus Mk2 at this age means you're getting a car that has already gone through the steepest part of its depreciation curve. While it will continue to lose value, the absolute monetary loss each year will be much smaller compared to a newer car. You're essentially buying at the 'sweet spot' where the initial big drops in value are over, making it a very cost-effective way to own a reliable car.",
-        "totalValueLostPercent": 80
+        "totalValueLostPercent": 84,
+        "annualProjectedLoss": 163,
+        "sweetSpotReasoning": "Buying a 2009 Ford Focus now means you're well past the steepest part of its depreciation curve. While it will continue to lose value, the absolute monetary loss each year will be relatively small compared to a newer car. You're essentially buying at the 'floor' of its value, making it a very cost-effective choice for long-term ownership with minimal further depreciation."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 98000,
-          "price": 2995,
-          "source": "AutoTrader",
-          "title": "2009 Ford Focus 1.6 Zetec 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 112000,
-          "price": 2650,
-          "source": "Motors.co.uk Dealer",
-          "title": "Ford Focus 1.6 Style 2009 (59 reg)",
-          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 85000,
-          "price": 3499,
-          "source": "Independent Dealer",
-          "title": "2009 Ford Focus 1.8 Titanium 5dr",
-          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXX"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }
