@@ -163,6 +163,7 @@ const loadPriceHistoryData = () => {
     return priceHistoryCache;
   } catch (error) {
     console.warn('⚠️  Could not load scraped price history:', error.message);
+    console.warn('   No car can be recommended without it. Run backend/benchmark/scrapeAllPrices.mjs, then scripts/updatePriceAnchors.mjs.');
     priceHistoryCache = {};
     return priceHistoryCache;
   }

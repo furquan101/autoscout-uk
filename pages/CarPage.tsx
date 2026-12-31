@@ -2337,7 +2337,7 @@ const CarPage: React.FC = () => {
                       </p>
                     </div>
 
-                    <div className="relative w-full mt-6" style={{ height: '90px' }}>
+                    <div className="relative w-full mt-6" style={{ height: '98px' }}>
                       {/* Today label with price */}
                       <div className="absolute transform -translate-x-1/2 flex flex-col items-center z-10" style={{ top: '0px', left: `${pricePct}%` }}>
                         <div className="text-xs text-gray-500 font-semibold uppercase tracking-wide mb-1">{hasExactVehicleValue ? 'FAIR VALUE' : 'TODAY'}</div>
@@ -2347,19 +2347,19 @@ const CarPage: React.FC = () => {
                       </div>
 
                       {/* Arrow pointing down */}
-                      <div className="absolute transform -translate-x-1/2 flex flex-col items-center z-10" style={{ top: '44px', left: `${pricePct}%` }}>
+                      <div className="absolute transform -translate-x-1/2 flex flex-col items-center z-10" style={{ top: '50px', left: `${pricePct}%` }}>
                         <div className="w-0 h-0 border-l-[6px] border-r-[6px] border-t-[8px] border-transparent border-t-[#1c3c95]"></div>
                       </div>
 
                       {/* Price bar */}
-                      <div className="absolute left-0 right-0 flex h-6 rounded-[4px] overflow-hidden" style={{ top: '52px' }}>
+                      <div className="absolute left-0 right-0 flex h-6 rounded-[4px] overflow-hidden" style={{ top: '60px' }}>
                         <div className="h-full" style={{ width: '40%', backgroundColor: '#bfdbfe' }} />
                         <div className="h-full" style={{ width: '30%', backgroundColor: '#60a5fa' }} />
                         <div className="h-full" style={{ width: '30%', backgroundColor: '#1c3c95' }} />
                       </div>
 
                       {/* Price range labels */}
-                      <div className="absolute left-0 right-0 flex justify-between" style={{ top: '80px' }}>
+                      <div className="absolute left-0 right-0 flex justify-between" style={{ top: '88px' }}>
                         <div className="text-xs font-medium text-gray-700">
                           £{rangeMin.toLocaleString()}
                         </div>

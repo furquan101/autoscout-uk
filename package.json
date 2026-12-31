@@ -15,6 +15,7 @@
     "generate:routes": "tsx scripts/generateRouteHtml.ts",
     "verify:seo": "tsx scripts/verifySeo.ts",
     "verify:agent-discovery": "tsx scripts/verifyAgentDiscovery.ts",
+    "design:check": "node scripts/designCheck.mjs",
     "verify:homepage-cache": "tsx scripts/verifyHomepageCache.ts",
     "test": "playwright test",
     "test:depreciation": "node --test backend/benchmark/computeDepreciation.test.mjs",

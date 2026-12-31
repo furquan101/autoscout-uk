@@ -57,4 +57,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore: manual price anchor refresh [skip ci]'
-          file_pattern: 'data/priceAnchors.ts data/evData.ts data/priceHistory.json'
+          file_pattern: 'data/priceAnchors.ts data/evData.ts'

@@ -1991,9 +1991,6 @@ export const fetchCarReportCombined = async (
         // Build WLTP MPG anchor block (null for EVs and unknown models)
         const { buildWLTPBlock } = await import('../data/wltpAnchors');
         const wltpBlock = buildWLTPBlock(baseCarName);
-        // Build AutoTrader scraped-median anchor (covers 24 benchmark cars, empty otherwise)
-        const { buildAutoTraderBlock } = await import('../data/autoTraderBenchmark');
-        const autoTraderBlock = buildAutoTraderBlock(baseCarName);
         // Build manufacturer origin/context block for newer or less-familiar brands
         const manufacturerContextBlock = buildManufacturerContextBlock(baseCarName);
         // Build Parkers / NHTSA / DVSA anchor blocks in parallel — they're
@@ -2182,7 +2179,6 @@ export const fetchCarReportCombined = async (
     ${manufacturerContextBlock ? `\n    ── MANUFACTURER BACKGROUND ───────────────────────────────\n    ${manufacturerContextBlock}\n    Include 1-2 sentences about this in your modelReasoning — help buyers understand who makes this car and what that means for them.\n    ─────────────────────────────────────────────────────────` : ''}
     ${nhtsaBlock ? `\n    ── NHTSA RECALL SAFETY DATA ──────────────────────────────\n    ${nhtsaBlock}\n    Include the most serious recall consequence in commonIssues if safety-critical.\n    ─────────────────────────────────────────────────────────` : ''}
     ${dvsaBlock ? `\n    ── UK DVSA RECALL DATA ───────────────────────────────────\n    ${dvsaBlock}\n    Name the most safety-critical recall from this list in commonIssues (e.g. "ICCU 12V charging failure", "suspension lateral link", "power steering assist loss"). Do NOT invent recalls — only use items from the list above.\n    ─────────────────────────────────────────────────────────` : ''}
-    ${autoTraderBlock ? `\n    ── AUTOTRADER MARKET PRICE REFERENCE (SCRAPED) ───────────\n    ${autoTraderBlock.split('\n').join('\n    ')}\n    Use these real scraped medians to ground targetPrice and the trim priceUsed figures. Reference the p25-p75 band when discussing bargaining room in priceAnalysis.\n    ─────────────────────────────────────────────────────────` : ''}
     ${(() => { const mb = buildMOTHistoryBlock(opts?.motHistory); return mb ? `\n    ── THIS SPECIFIC VEHICLE'S MOT HISTORY ───────────────────\n    ${mb.split('\n').join('\n    ')}\n    Use this to personalise the advice. In commonIssues, surface items that have actually shown up on THIS car (recurring failures or repeated advisories) ahead of generic model-wide faults. In priceAnalysis, account for the actual mileage above. Speak to the owner about their specific car, not the model in the abstract.\n    ─────────────────────────────────────────────────────────` : ''; })()}
     ${exactVehiclePricingBlock ? `\n    ── EXACT VEHICLE PRICING REQUIRED ─────────────────────────\n    ${exactVehiclePricingBlock.split('\n').join('\n    ')}\n    ─────────────────────────────────────────────────────────` : ''}
     ${(() => { const fb = buildFuelPriceBlock(opts?.fuelPrices); return fb ? `\n    ── CURRENT UK FUEL PRICES ────────────────────────────────\n    ${fb}\n    ─────────────────────────────────────────────────────────` : ''; })()}

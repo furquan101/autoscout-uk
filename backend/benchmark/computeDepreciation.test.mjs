@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import test from 'node:test';
 import {
   assessScrapeHealth,
   buildDepreciationData,
+  toPublishedData,
 } from './computeDepreciation.mjs';
 
 const ROOT = join(import.meta.dirname, '..', '..');
@@ -13,12 +14,18 @@ function readJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'));
 }
 
+// Scraped prices aren't published in this repo. These tests run only if you have
+// the matching scrape files locally.
+const MARCH_SCRAPE = join(ROOT, 'backend', 'benchmark', 'depreciation-prices-2026-03-29.json');
+const APRIL_SCRAPE = join(ROOT, 'backend', 'benchmark', 'depreciation-prices-2026-04-12.json');
+const needs = path => ({ skip: existsSync(path) ? false : 'scrape file not in repo' });
+
 const msrpTable = readJson(join(ROOT, 'backend', 'data', 'depreciationMSRP.json'));
 const msrpAuditTable = readJson(join(ROOT, 'backend', 'data', 'depreciationMsrpAudit.json'));
 const valueCitationTable = readJson(join(ROOT, 'backend', 'data', 'depreciationValueCitations.json'));
 
-test('March scrape only recommends externally cited value-retention cars', () => {
-  const scrape = readJson(join(ROOT, 'backend', 'benchmark', 'depreciation-prices-2026-03-29.json'));
+test('March scrape only recommends externally cited value-retention cars', needs(MARCH_SCRAPE), () => {
+  const scrape = readJson(MARCH_SCRAPE);
   const output = buildDepreciationData(
     scrape,
     msrpTable,
@@ -71,8 +78,8 @@ test('March scrape only recommends externally cited value-retention cars', () =>
   }
 });
 
-test('April scrape is refused by health checks because infrastructure failures dominate', () => {
-  const scrape = readJson(join(ROOT, 'backend', 'benchmark', 'depreciation-prices-2026-04-12.json'));
+test('April scrape is refused by health checks because infrastructure failures dominate', needs(APRIL_SCRAPE), () => {
+  const scrape = readJson(APRIL_SCRAPE);
   const health = assessScrapeHealth(scrape, msrpTable);
 
   assert.equal(health.healthy, false);
@@ -81,4 +88,57 @@ test('April scrape is refused by health checks because infrastructure failures d
     health.infrastructureErrorRate > 0.2,
     `expected infrastructure error rate above 20%, got ${health.infrastructureErrorRate}`
   );
+});
+
+// Made-up prices, so these run without any scrape files.
+const syntheticScrape = overrides => ({
+  scrapedAt: '2026-01-01T00:00:00.000Z',
+  ageWindow: { yearFrom: 2022, yearTo: 2024 },
+  mileage: { from: 20000, to: 50000 },
+  sellerType: 'trade',
+  results: msrpTable.map(({ car, msrp }) => {
+    const atMedian = Math.round((msrp ?? 20000) * 0.7);
+    return {
+      car,
+      atMedian,
+      atP25: Math.round(atMedian * 0.95),
+      atP75: Math.round(atMedian * 1.05),
+      priceCount: 50,
+      listingCount: 300,
+      lowConfidence: false,
+      ...overrides,
+    };
+  }),
+});
+
+test('a healthy scrape ranks only audited, cited cars within the price cap', () => {
+  const scrape = syntheticScrape();
+  assert.equal(assessScrapeHealth(scrape, msrpTable).healthy, true);
+
+  const output = buildDepreciationData(scrape, msrpTable, msrpAuditTable, valueCitationTable);
+  const audited = new Set(msrpAuditTable.map(entry => entry.car));
+  const cited = new Set(valueCitationTable.map(entry => entry.car));
+
+  assert.ok(output.cars.length > 0);
+  for (const car of output.cars) {
+    assert.ok(audited.has(car.name), `${car.name} has no audited new price`);
+    assert.ok(cited.has(car.name), `${car.name} has no outside citation`);
+    assert.ok(car.msrp <= output.eligibility.maxMsrp);
+  }
+});
+
+test('a scrape full of timeouts is refused', () => {
+  const scrape = syntheticScrape({ atMedian: null, priceCount: 0, error: 'timeout' });
+  assert.equal(assessScrapeHealth(scrape, msrpTable).healthy, false);
+});
+
+test('published data leaves out prices for cars the site does not show', () => {
+  const output = buildDepreciationData(syntheticScrape(), msrpTable, msrpAuditTable, valueCitationTable);
+  assert.ok(output.excludedFromHomepage.length > 0);
+
+  const published = toPublishedData(output);
+  assert.deepEqual(published.cars, output.cars);
+  assert.deepEqual(published.fullRanking, []);
+  assert.deepEqual(published.excludedFromHomepage, []);
+  assert.deepEqual(published.lowConfidence, []);
 });
