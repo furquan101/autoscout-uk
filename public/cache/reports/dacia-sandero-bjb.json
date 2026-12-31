@@ -32,9 +32,9 @@
         "idealTrim": "Expression TCe 90",
         "maxOwners": 2,
         "modelReasoning": "The Dacia Sandero, especially the third generation from 2021 onwards, is a fantastic choice if you're looking for maximum bang for your buck. It's incredibly practical, surprisingly spacious for a supermini, and offers genuinely low running costs. While its 2-star Euro NCAP rating might seem concerning, it's largely due to a lack of advanced driver-assist systems (ADAS) that are standard on more expensive rivals, rather than poor structural integrity. For a no-frills, honest car that gets the job done reliably and cheaply, it's hard to beat.",
-        "priceAnalysis": "The Dacia Sandero holds its value remarkably well for a budget car. While its new price is low, its desirability in the used market keeps prices firm. Our target price of \u00a38,895 for a 2021 Expression TCe 90 with 30-50k miles reflects its strong retention and current market value in early 2026. You might find slightly cheaper Essential models, but they lack some key comfort features.",
+        "priceAnalysis": "The Dacia Sandero holds its value remarkably well for a budget car. While its new price is low, its desirability in the used market keeps prices firm. Our target price of \u00a36,250 for a 2021 Expression TCe 90 with 30-50k miles reflects its strong retention and current market value in early 2026. You might find slightly cheaper Essential models, but they lack some key comfort features.",
         "runningCosts": "Running a Dacia Sandero TCe 90 is very affordable. You can expect real-world fuel economy of around 40 mpg, which at current petrol prices (approx. \u00a31.45/litre) works out to about 16.5p per mile. Road tax (VED) for this model is \u00a3190 per year. Insurance costs are generally low for the Sandero, typically ranging from \u00a3400-\u00a3700 annually depending on your age, location, and driving history. Overall, budget around \u00a32,500-\u00a32,800 per year for fuel, tax, and insurance.",
-        "targetPrice": 8895,
+        "targetPrice": 6250,
         "trimReasoning": "The Expression TCe 90 (previously called Comfort) is the sweet spot in the Sandero range. It comes with essential features like an 8-inch touchscreen with Apple CarPlay/Android Auto, air conditioning, and rear parking sensors, which significantly improve the daily driving experience without pushing the price too high. The TCe 90 engine is a peppy 1.0-litre turbo-petrol that offers a great balance of performance and fuel economy for city and occasional motorway driving."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Essential TCe 90",
           "priceNew": 11000,
-          "priceUsed": 7500
+          "priceUsed": 5250
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Expression TCe 90",
           "priceNew": 12500,
-          "priceUsed": 8895
+          "priceUsed": 6250
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Extreme TCe 90",
           "priceNew": 14000,
-          "priceUsed": 10500
+          "priceUsed": 7400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 934,
+        "annualProjectedLoss": 663,
         "curve": [
           {
             "percentage": 100,
-            "value": 8895,
+            "value": 6250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 7828,
+            "value": 5500,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 6938,
+            "value": 4850,
             "year": "2028"
           },
           {
             "percentage": 68,
-            "value": 6049,
+            "value": 4250,
             "year": "2029"
           },
           {
             "percentage": 58,
-            "value": 5159,
+            "value": 3600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Dacia Sandero has excellent value retention, especially for a budget brand. Its low initial purchase price and reputation for reliability and low running costs mean it doesn't depreciate as steeply as some rivals. This makes it a smart buy as you won't lose a huge chunk of money when it comes time to sell.",
-        "totalValueLostPercent": 42
+        "totalValueLostPercent": 50
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 8750,
+          "price": 6150,
           "source": "AutoTrader",
           "title": "2021 Dacia Sandero 1.0 TCe Expression 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 8995,
+          "price": 6300,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Dacia Sandero 1.0 TCe Expression (Comfort) 5dr Petrol Hatchback",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 8499,
+          "price": 5950,
           "source": "Independent Dealer",
           "title": "Dacia Sandero 1.0 TCe 90 Expression 2021, Low Mileage",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

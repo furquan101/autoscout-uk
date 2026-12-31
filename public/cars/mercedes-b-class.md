@@ -1,6 +1,6 @@
 # Mercedes B-Class — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes B-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes B-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-b-class
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-b-class
 - **Ideal trim**: SE
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,000
+- **Target price**: £15,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes B-Class is a really practical and comfortable family car, often ove
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Mercedes B200d SE with around 30,000-50,000 miles typically sits around £19,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. You might find slightly cheaper ones with higher mileage or more owners, but this price point offers a good balance of age, condition, and remaining life.
+As a rough estimate, a 2021 Mercedes B200d SE with around 30,000-50,000 miles typically sits around £15,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. You might find slightly cheaper ones with higher mileage or more owners, but this price point offers a good balance of age, condition, and remaining life.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ For a B200d diesel, you're looking at decent fuel economy, typically around 50-5
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| B180 SE (Petrol) | £27,000 | £14,000 | MBUX infotainment system with 7-inch touchscreen; Comfort seats; LED headlights |
-| B200d Sport (Diesel) | £30,000 | £16,000 | MBUX infotainment system with 10.25-inch touchscreen; Sport seats; Dual-zone climate control |
-| B200 AMG Line (Petrol) | £32,000 | £18,500 | AMG body styling; Sports suspension; Artico leather/Dinamica microfibre upholstery |
+| B180 SE (Petrol) | £27,000 | £11,600 | MBUX infotainment system with 7-inch touchscreen; Comfort seats; LED headlights |
+| B200d Sport (Diesel) | £30,000 | £13,250 | MBUX infotainment system with 10.25-inch touchscreen; Sport seats; Dual-zone climate control |
+| B200 AMG Line (Petrol) | £32,000 | £15,350 | AMG body styling; Sports suspension; Artico leather/Dinamica microfibre upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,000 | 100% |
-| 2027 | £16,910 | 89% |
-| 2028 | £15,388 | 81% |
-| 2029 | £14,157 | 75% |
-| 2030 | £13,166 | 69% |
+| 2026 | £15,750 | 100% |
+| 2027 | £14,000 | 89% |
+| 2028 | £12,750 | 81% |
+| 2029 | £11,750 | 75% |
+| 2030 | £10,900 | 69% |
 
 The B-Class, like many premium compacts, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model (like a 2021 in 2026) means someone else has taken the biggest hit. You'll still see a steady decline in value, but it's much slower. The sweet spot for selling would likely be around the 6-8 year mark, before major components might need replacing and while it still feels relatively modern.
 

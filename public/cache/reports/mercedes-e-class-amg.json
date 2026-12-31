@@ -33,9 +33,9 @@
         "idealTrim": "E300de AMG Line",
         "maxOwners": 3,
         "modelReasoning": "The Mercedes E-Class AMG Line, specifically the E300de plug-in hybrid, is a fantastic choice if you're looking for a blend of luxury, efficiency, and sporty looks without the full-fat AMG running costs. It offers a super comfortable ride, a high-quality interior, and enough power for most situations, especially with the electric boost. Plus, the plug-in hybrid system means you can do shorter commutes on electric power alone, saving on fuel.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Mercedes E300de AMG Line with around 30,000-50,000 miles typically sells for around \u00a328,000. This is a great price point as the car has already taken its biggest depreciation hit. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 2020 Mercedes E300de AMG Line with around 30,000-50,000 miles typically sells for around \u00a321,000. This is a great price point as the car has already taken its biggest depreciation hit. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage, but aim for this figure.",
         "runningCosts": "Running costs for the E300de can be quite good if you charge regularly. On a standard home tariff (around 28p/kWh), it might cost about 10-12p per mile for electric driving. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops to about 3-4p per mile. For longer journeys, expect petrol consumption of around 40-50 MPG. Road tax is free until April 2025, then it's \u00a3195 per year. Insurance will be on the higher side for a premium car with AMG styling, likely \u00a3800-\u00a31500+ annually depending on your personal circumstances.",
-        "targetPrice": 28000,
+        "targetPrice": 21000,
         "trimReasoning": "The E300de AMG Line is the sweet spot. You get the aggressive AMG styling, larger wheels, and a sportier interior without the much higher purchase price and running costs of a full-blown AMG model like the E53 or E63. The 'de' means it's a diesel plug-in hybrid, offering excellent torque and impressive fuel economy when you utilise the electric range. It's a very practical and luxurious daily driver."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "E220d AMG Line",
           "priceNew": 45000,
-          "priceUsed": 25000
+          "priceUsed": 18750
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "E300de AMG Line",
           "priceNew": 50000,
-          "priceUsed": 28000
+          "priceUsed": 21000
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "E400d AMG Line",
           "priceNew": 55000,
-          "priceUsed": 33000
+          "priceUsed": 24750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2625,
+        "annualProjectedLoss": 1963,
         "curve": [
           {
             "percentage": 0,
-            "value": 28000,
+            "value": 21000,
             "year": "2026"
           },
           {
             "percentage": 10.7,
-            "value": 25000,
+            "value": 18750,
             "year": "2027"
           },
           {
             "percentage": 12,
-            "value": 22000,
+            "value": 16500,
             "year": "2028"
           },
           {
             "percentage": 11.4,
-            "value": 19500,
+            "value": 14650,
             "year": "2029"
           },
           {
             "percentage": 10.2,
-            "value": 17500,
+            "value": 13150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old E-Class AMG Line like the 2020 E300de is often considered the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to lose value, the rate of loss will be slower than a brand new car, offering better value retention for your ownership period.",
-        "totalValueLostPercent": 37.5
+        "totalValueLostPercent": 58
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 27895,
+          "price": 20900,
           "source": "AutoTrader",
           "title": "2020 Mercedes-Benz E300de AMG Line 2.0 4dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 28499,
+          "price": 21350,
           "source": "Motors.co.uk",
           "title": "Mercedes-Benz E Class E300de AMG Line Saloon 2.0 Plug-in Hybrid",
           "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 49000,
-          "price": 26990,
+          "price": 20250,
           "source": "Independent Dealer",
           "title": "2020 Mercedes E300de AMG Line Premium Auto (PHEV)",
           "url": "https://www.independentdealer.co.uk/car-details/2020XXXXXXXXXXX"

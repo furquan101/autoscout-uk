@@ -1,6 +1,6 @@
 # Dacia Sandero Stepway — Used Car Buying Guide
 
-AutoScout's analysis of the Dacia Sandero Stepway on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Dacia Sandero Stepway on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/dacia-sandero-stepway
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/dacia-sandero-stepway
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,125
+- **Target price**: £6,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Dacia Sandero Stepway is a fantastic choice if you're looking for a practica
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Dacia Sandero Stepway Comfort TCe 90 with around 30,000-50,000 miles typically sells for around £10,125. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example.
+As a rough estimate, a 2021 Dacia Sandero Stepway Comfort TCe 90 with around 30,000-50,000 miles typically sells for around £6,500. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Expect around 17 pence per mile for fuel, based on current petrol prices and rea
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Essential TCe 90 | £11,500 | £9,000 | LED headlights; DAB radio; Electric front windows |
-| Comfort TCe 90 | £12,500 | £10,125 | 8-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; Rear parking sensors |
-| Prestige TCe 90 | £13,500 | £11,200 | Automatic climate control; Keyless entry; Reversing camera |
+| Essential TCe 90 | £11,500 | £5,800 | LED headlights; DAB radio; Electric front windows |
+| Comfort TCe 90 | £12,500 | £6,500 | 8-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; Rear parking sensors |
+| Prestige TCe 90 | £13,500 | £7,200 | Automatic climate control; Keyless entry; Reversing camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,125 | 0% |
-| 2027 | £9,400 | 7.16% |
-| 2028 | £8,700 | 7.45% |
-| 2029 | £8,000 | 8.05% |
-| 2030 | £7,350 | 8.13% |
+| 2026 | £6,500 | 0% |
+| 2027 | £6,050 | 7.16% |
+| 2028 | £5,600 | 7.45% |
+| 2029 | £5,150 | 8.05% |
+| 2030 | £4,700 | 8.13% |
 
 The Sandero Stepway, being a budget-friendly car, tends to hold its value quite well in percentage terms compared to more expensive cars, especially in its early years. The sweet spot for buying is often around 3-5 years old, like the 2021 model we're looking at, as the initial steep depreciation has already occurred. Selling after another 3-4 years will still see a decent return, though the annual percentage loss might increase slightly as it gets older and mileage climbs.
 

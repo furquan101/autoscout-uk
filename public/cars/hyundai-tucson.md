@@ -1,6 +1,6 @@
 # Hyundai Tucson — Used Car Buying Guide
 
-AutoScout's analysis of the Hyundai Tucson on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Hyundai Tucson on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/hyundai-tucson
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-tucson
 - **Ideal trim**: Premium
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,450
+- **Target price**: £16,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Look, I need to be straight with you – the Hyundai Tucson, especially the 2021
 
 ## What you should pay
 
-The target price of around £15,450 for a 2021 Premium model might seem tempting for an SUV of this size, but it reflects the market's awareness of its underlying problems. While it's a significant drop from new, the depreciation will continue to be steeper than more reliable rivals because of its reputation for unreliability. You're buying into a potential money pit, and selling it on will likely mean taking a bigger hit than you'd expect, as future buyers will also be wary of its known faults.
+The target price of around £16,000 for a 2021 Premium model might seem tempting for an SUV of this size, but it reflects the market's awareness of its underlying problems. While it's a significant drop from new, the depreciation will continue to be steeper than more reliable rivals because of its reputation for unreliability. You're buying into a potential money pit, and selling it on will likely mean taking a bigger hit than you'd expect, as future buyers will also be wary of its known faults.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Expect to pay significant amounts for repairs. Engine issues can easily run into
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Connect | £28,000 | £13,500 | 8-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
-| Premium | £30,500 | £15,450 | 10.25-inch touchscreen; Heated front seats; Keyless entry and start |
-| Ultimate | £33,000 | £17,500 | Panoramic sunroof; Ventilated front seats; Heated rear seats |
+| SE Connect | £28,000 | £14,000 | 8-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Premium | £30,500 | £16,000 | 10.25-inch touchscreen; Heated front seats; Keyless entry and start |
+| Ultimate | £33,000 | £18,100 | Panoramic sunroof; Ventilated front seats; Heated rear seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,450 | 0% |
-| 2027 | £12,360 | 20% |
-| 2028 | £10,506 | 32% |
-| 2029 | £9,245 | 40% |
-| 2030 | £8,320 | 46% |
+| 2026 | £16,000 | 0% |
+| 2027 | £12,800 | 20% |
+| 2028 | £10,900 | 32% |
+| 2029 | £9,550 | 40% |
+| 2030 | £8,600 | 46% |
 
 Honestly, there isn't really a 'sweet spot' for the Hyundai Tucson. Its known reliability issues mean it depreciates faster than many rivals, and the risk of expensive repairs outweighs any perceived savings from a lower purchase price. While buying it at a very low price might seem like a bargain, the high risk of expensive repairs means any savings on the purchase price could quickly be swallowed up, and then some. You're better off avoiding it entirely, as the depreciation curve reflects its problematic nature.
 
-Total value lost since new: 46.1%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

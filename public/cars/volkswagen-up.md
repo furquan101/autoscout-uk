@@ -1,6 +1,6 @@
 # Volkswagen Up! — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Up! on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Up! on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-up
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-up
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,595
+- **Target price**: £6,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Volkswagen Up is a fantastic little city car, perfect for navigating tight U
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2020 Volkswagen Up! Move 1.0 with around 30,000-50,000 miles typically sells for around £11,595. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate a little, especially if you spot any minor imperfections.
+As a rough estimate, a 2020 Volkswagen Up! Move 1.0 with around 30,000-50,000 miles typically sells for around £6,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate a little, especially if you spot any minor imperfections.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running costs for the Up are very low, which is one of its biggest appeals. For 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Take Up | £9,500 | £10,250 | 14-inch steel wheels; Remote central locking; Radio with CD player |
-| Move Up | £10,500 | £11,595 | 15-inch steel wheels; Air conditioning; Electric front windows |
-| High Up | £11,800 | £12,850 | 15-inch alloy wheels; Front fog lights; Heated front seats |
+| Take Up | £9,500 | £5,750 | 14-inch steel wheels; Remote central locking; Radio with CD player |
+| Move Up | £10,500 | £6,500 | 15-inch steel wheels; Air conditioning; Electric front windows |
+| High Up | £11,800 | £7,200 | 15-inch alloy wheels; Front fog lights; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,595 | 0% |
-| 2027 | £10,667 | 8% |
-| 2028 | £9,910 | 7% |
-| 2029 | £9,315 | 6% |
-| 2030 | £8,849 | 5% |
+| 2026 | £6,500 | 0% |
+| 2027 | £6,000 | 8% |
+| 2028 | £5,550 | 7% |
+| 2029 | £5,200 | 6% |
+| 2030 | £4,950 | 5% |
 
 Buying a 3-4 year old Volkswagen Up like the 2020 model means you're past the steepest part of its depreciation curve. New cars lose a significant chunk of their value in the first few years, so by buying used, you're letting someone else take that initial hit. The Up holds its value relatively well for a city car, so while it will continue to depreciate, the rate will be much slower, making it a smart long-term purchase.
 
-Total value lost since new: 23.68%.
+Total value lost since new: 38%.
 
 ## Alternatives to consider
 

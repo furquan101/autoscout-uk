@@ -31,10 +31,10 @@
         "idealMileage": "30,000\u201350,000 miles",
         "idealTrim": "SZ-T",
         "maxOwners": 2,
-        "modelReasoning": "You asked about the Suzuki Grand Vitara, but the price anchor and 'BoosterJet' engine actually point to the more modern Suzuki Vitara compact SUV, which is what we'll focus on here. The Suzuki Vitara is a fantastic choice if you're looking for a reliable, practical, and affordable compact SUV. It's known for its robust build quality, excellent reliability scores, and surprisingly spacious interior for its class. It's not the most exciting car to drive, but it's comfortable, easy to manoeuvre, and offers good visibility, making it perfect for city driving and longer journeys alike. The mild-hybrid system on the 2021 1.4 BoosterJet models also helps keep running costs down.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Suzuki Vitara SZ-T with 30,000-50,000 miles typically sells for around \u00a312,495. This price reflects a good sweet spot in its depreciation curve, offering excellent value compared to buying new. Prices can vary slightly based on condition, exact mileage, and optional extras, but this is a solid target.",
+        "modelReasoning": "You asked about the Suzuki Grand Vitara, but our estimated price and 'BoosterJet' engine actually point to the more modern Suzuki Vitara compact SUV, which is what we'll focus on here. The Suzuki Vitara is a fantastic choice if you're looking for a reliable, practical, and affordable compact SUV. It's known for its robust build quality, excellent reliability scores, and surprisingly spacious interior for its class. It's not the most exciting car to drive, but it's comfortable, easy to manoeuvre, and offers good visibility, making it perfect for city driving and longer journeys alike. The mild-hybrid system on the 2021 1.4 BoosterJet models also helps keep running costs down.",
+        "priceAnalysis": "As a rough estimate, a 2021 Suzuki Vitara SZ-T with 30,000-50,000 miles typically sells for around \u00a312,000. This price reflects a good sweet spot in its depreciation curve, offering excellent value compared to buying new. Prices can vary slightly based on condition, exact mileage, and optional extras, but this is a solid target.",
         "runningCosts": "Running costs for the 2021 Suzuki Vitara 1.4 BoosterJet Mild Hybrid are quite reasonable. Fuel economy is good, averaging around 52-53 mpg, which works out to about 12.7p per mile with current petrol prices. Road tax (VED) for this mild hybrid model is \u00a3190 per year. Insurance costs are generally moderate for the Vitara, making it an economical choice overall.",
-        "targetPrice": 12495,
+        "targetPrice": 12000,
         "trimReasoning": "The SZ-T trim is definitely the sweet spot for the Vitara. It builds on the entry-level SZ4 by adding some really useful features like satellite navigation, a rear parking camera, and smartphone integration (Apple CarPlay/Android Auto). You also get nicer 17-inch polished alloy wheels, which give it a bit more curb appeal. It offers a great balance of essential tech and comfort without jumping to the higher price point of the top-spec SZ5, making it the best value for money."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SZ4",
           "priceNew": 19000,
-          "priceUsed": 11000
+          "priceUsed": 10550
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "SZ-T",
           "priceNew": 20500,
-          "priceUsed": 12495
+          "priceUsed": 12000
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "SZ5",
           "priceNew": 23000,
-          "priceUsed": 13800
+          "priceUsed": 13250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1148.75,
+        "annualProjectedLoss": 1100,
         "curve": [
           {
             "percentage": 100,
-            "value": 12495,
+            "value": 12000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 11000,
+            "value": 10550,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 9800,
+            "value": 9400,
             "year": "2028"
           },
           {
             "percentage": 70,
-            "value": 8800,
+            "value": 8450,
             "year": "2029"
           },
           {
             "percentage": 63,
-            "value": 7900,
+            "value": 7600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Suzuki Vitara in 2026 means you're picking it up after the steepest part of its depreciation curve. New cars lose a significant chunk of their value in the first few years, so by choosing a 3-4 year old model, you're letting the first owner take that hit. The Vitara holds its value reasonably well for its class, so you can expect a more gradual decline in value over your ownership period compared to many rivals.",
-        "totalValueLostPercent": 36.8
+        "totalValueLostPercent": 41
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 12495,
+          "price": 12000,
           "source": "AutoTrader",
           "title": "2021 Suzuki Vitara 1.4 BoosterJet SZ-T Mild Hybrid 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 12100,
+          "price": 11600,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Suzuki Vitara 1.4 BoosterJet SZ-T Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 13750,
+          "price": 13200,
           "source": "Independent Dealer",
           "title": "2021 Suzuki Vitara 1.4 BoosterJet SZ5 Mild Hybrid Auto",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

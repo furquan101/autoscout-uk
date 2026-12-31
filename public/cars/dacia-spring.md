@@ -1,6 +1,6 @@
 # Dacia Spring — Used Car Buying Guide
 
-AutoScout's analysis of the Dacia Spring on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Dacia Spring on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/dacia-spring
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/dacia-spring
 - **Ideal trim**: Expression
 - **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £7,000
+- **Target price**: £8,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Dacia Spring is a no-frills electric city car, designed for maximum affordab
 
 ## What you should pay
 
-The Dacia Spring is a unique proposition as a budget EV. For a 2023 model (likely an early import), we're targeting around £7,000. This price reflects the general softening of the used EV market and the Spring's positioning as an ultra-affordable option. Given its recent arrival in the UK and the general volatility in used EV pricing, expect a potential price range of £5,600-£8,400. This represents significant value for a relatively new EV, but it's crucial to factor in its limitations.
+The Dacia Spring is a unique proposition as a budget EV. For a 2023 model (likely an early import), we're targeting around £8,750. This price reflects the general softening of the used EV market and the Spring's positioning as an ultra-affordable option. Given its recent arrival in the UK and the general volatility in used EV pricing, expect a potential price range of £7,000-£10,500. This represents significant value for a relatively new EV, but it's crucial to factor in its limitations.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an electric Dacia Spring is super cheap, especially if you can charge at
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Essential | £14,995 | £6,500 | 44 hp electric motor; DAB radio; Manual air conditioning |
-| Expression | £15,995 | £7,000 | 44 hp electric motor; 7-inch touchscreen infotainment; Rear parking sensors |
-| Extreme | £16,995 | £7,500 | 65 hp electric motor; Copper interior accents; Specific exterior styling |
+| Essential | £14,995 | £8,150 | 44 hp electric motor; DAB radio; Manual air conditioning |
+| Expression | £15,995 | £8,750 | 44 hp electric motor; 7-inch touchscreen infotainment; Rear parking sensors |
+| Extreme | £16,995 | £9,400 | 65 hp electric motor; Copper interior accents; Specific exterior styling |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £7,000 | 0% |
-| 2027 | £6,000 | 14.3% |
-| 2028 | £5,000 | 16.7% |
-| 2029 | £4,200 | 16% |
-| 2030 | £3,500 | 16.7% |
+| 2026 | £8,750 | 0% |
+| 2027 | £7,500 | 14.3% |
+| 2028 | £6,250 | 16.7% |
+| 2029 | £5,250 | 16% |
+| 2030 | £4,400 | 16.7% |
 
 The Dacia Spring, especially a 2023 model, has already taken a significant hit in depreciation from its new price, making now a good 'sweet spot' to buy. However, as a budget EV with an air-cooled battery, it will likely continue to depreciate steadily, so don't expect it to hold its value like some premium EVs. Buying it at this stage means you're letting the first owner absorb the steepest drop.
 
-Total value lost since new: 50%.
+Total value lost since new: 45%.
 
 ## Alternatives to consider
 

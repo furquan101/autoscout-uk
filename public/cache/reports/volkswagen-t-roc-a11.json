@@ -32,9 +32,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The T-Roc is a really popular compact SUV in the UK, and for good reason! It's stylish, practical for families, and offers that solid Volkswagen build quality. The 2021 model is a sweet spot because it's part of the first generation but benefits from any early build issues being ironed out, and it's now hit a great point in its depreciation curve, offering excellent value.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old Volkswagen T-Roc 1.5 TSI SE with around 30-50k miles typically sells for about \u00a316,180. Prices can vary by a few thousand pounds depending on the exact mileage, condition, and specific optional extras, but this is a solid benchmark for a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Volkswagen T-Roc 1.5 TSI SE with around 30-50k miles typically sells for about \u00a312,500. Prices can vary by a few thousand pounds depending on the exact mileage, condition, and specific optional extras, but this is a solid benchmark for a well-maintained example.",
         "runningCosts": "Running a 2021 T-Roc 1.5 TSI is pretty reasonable. Fuel costs will be around 14p per mile based on current petrol prices and its average 47 mpg. Road tax (VED) is \u00a3180 per year for cars registered after April 2017. Insurance is generally moderate, falling into groups 10-20, so it shouldn't break the bank, but always get a personalised quote.",
-        "targetPrice": 16180,
+        "targetPrice": 12500,
         "trimReasoning": "The SE trim is our top pick for value. While it's an entry-level trim, VW equips it really well. You get a great 8-inch touchscreen with Apple CarPlay/Android Auto, adaptive cruise control, and important safety features like Front Assist and Lane Assist. It feels modern and comfortable without the price premium of the higher trims, making it the smartest buy on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE",
           "priceNew": 24000,
-          "priceUsed": 16180
+          "priceUsed": 12500
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "SEL",
           "priceNew": 26500,
-          "priceUsed": 18000
+          "priceUsed": 13900
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "R-Line",
           "priceNew": 29000,
-          "priceUsed": 19500
+          "priceUsed": 15050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1245,
+        "annualProjectedLoss": 963,
         "curve": [
           {
             "percentage": 0,
-            "value": 16180,
+            "value": 12500,
             "year": "2026"
           },
           {
             "percentage": 11,
-            "value": 14400,
+            "value": 11100,
             "year": "2027"
           },
           {
             "percentage": 9,
-            "value": 13100,
+            "value": 10100,
             "year": "2028"
           },
           {
             "percentage": 8,
-            "value": 12050,
+            "value": 9300,
             "year": "2029"
           },
           {
             "percentage": 7,
-            "value": 11200,
+            "value": 8650,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a T-Roc that's 3-4 years old, like a 2021 model, is a smart move for depreciation. The steepest drop in value has already happened, so you're getting a car that's still relatively modern but at a significantly reduced price. From here, the depreciation curve flattens out, meaning you'll lose less money each year compared to buying new.",
-        "totalValueLostPercent": 30.78
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 15995,
+          "price": 12350,
           "source": "AutoTrader",
           "title": "2021 Volkswagen T-Roc 1.5 TSI SE 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021-vw-t-roc-se-petrol-birmingham"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 15450,
+          "price": 11950,
           "source": "Motors.co.uk Dealer",
           "title": "2021 VW T-Roc 1.5 TSI 150PS SE Manual",
           "url": "https://www.motors.co.uk/car-details/2021-vw-t-roc-se-manchester"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 16800,
+          "price": 13000,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen T-Roc 1.5 TSI SE DSG Auto",
           "url": "https://www.independentdealer.co.uk/car-details/2021-vw-t-roc-se-london"

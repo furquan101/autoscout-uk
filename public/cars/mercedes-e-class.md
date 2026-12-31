@@ -1,6 +1,6 @@
 # Mercedes E-Class — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes E-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes E-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-e-class
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-e-class
 - **Ideal trim**: E300de AMG Line
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 3
-- **Target price**: £28,000
+- **Target price**: £21,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes E-Class, especially the 2020 model, is a fantastic choice if you're
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2020 Mercedes E300de AMG Line with around 30-50k miles typically sells for about £28,000. This price reflects a significant depreciation from new, making it a great value proposition. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but £28,000 is a good target for a well-maintained example.
+As a rough estimate, a 2020 Mercedes E300de AMG Line with around 30-50k miles typically sells for about £21,000. This price reflects a significant depreciation from new, making it a great value proposition. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but £21,000 is a good target for a well-maintained example.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an E300de Plug-in Hybrid can be surprisingly economical if you utilise t
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| E300de SE | £40,000 | £24,000 | LED High Performance headlights; Heated front seats; MBUX infotainment system with 12.3-inch display |
-| E300de AMG Line | £44,000 | £28,000 | AMG body styling; 19-inch AMG alloy wheels; Sports suspension |
-| E300de AMG Line Premium | £47,000 | £31,000 | Multibeam LED headlights; Burmester surround sound system; Wireless charging |
+| E300de SE | £40,000 | £18,000 | LED High Performance headlights; Heated front seats; MBUX infotainment system with 12.3-inch display |
+| E300de AMG Line | £44,000 | £21,000 | AMG body styling; 19-inch AMG alloy wheels; Sports suspension |
+| E300de AMG Line Premium | £47,000 | £23,250 | Multibeam LED headlights; Burmester surround sound system; Wireless charging |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,000 | 0% |
-| 2027 | £24,080 | 14% |
-| 2028 | £21,190 | 12% |
-| 2029 | £19,071 | 10% |
-| 2030 | £17,545 | 8% |
+| 2026 | £21,000 | 0% |
+| 2027 | £18,050 | 14% |
+| 2028 | £15,900 | 12% |
+| 2029 | £14,300 | 10% |
+| 2030 | £13,150 | 8% |
 
 Buying a 2020 E-Class in 2026 means you're getting a car that has already taken its biggest depreciation hit. The initial steep drop in value from new has passed, so while it will continue to depreciate, the rate will be much slower. This makes it a great time to buy if you plan to keep the car for a few years, as you'll lose less money on depreciation compared to buying a newer model.
 
-Total value lost since new: 37.3%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

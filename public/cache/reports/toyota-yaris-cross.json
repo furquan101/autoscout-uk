@@ -32,9 +32,9 @@
         "idealTrim": "Design",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Yaris Cross is a fantastic choice if you're looking for a reliable, economical, and practical small SUV. It combines Toyota's legendary hybrid technology with a slightly raised driving position and more spacious interior than the standard Yaris. It's cheap to run, holds its value well, and is easy to drive around town or on longer trips. Plus, Toyota's reputation for bulletproof reliability means you're unlikely to face unexpected repair bills.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Toyota Yaris Cross Design Hybrid with around 30-50k miles typically sells for around \u00a317,863. The used car market has softened a bit since the pandemic peaks, so you might find some good deals. Always compare prices across multiple platforms and be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections. Aim for a well-maintained example with a full service history.",
+        "priceAnalysis": "As a rough estimate, a 2021 Toyota Yaris Cross Design Hybrid with around 30-50k miles typically sells for around \u00a314,000. The used car market has softened a bit since the pandemic peaks, so you might find some good deals. Always compare prices across multiple platforms and be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections. Aim for a well-maintained example with a full service history.",
         "runningCosts": "Running costs for the Yaris Cross Hybrid are impressively low. You can expect to achieve around 50-55 mpg in real-world mixed driving, which at current petrol prices (around \u00a31.50/litre) works out to roughly 12-14 pence per mile. Road tax (VED) for this hybrid model was free until April 2025, but from then on, it will cost \u00a3195 per year. Insurance costs are generally reasonable for a car of this size and type, but always get a few quotes to compare.",
-        "targetPrice": 17863,
+        "targetPrice": 14000,
         "trimReasoning": "The 'Design' trim hits the sweet spot for value. It adds some really useful features over the entry-level 'Icon' without jumping to the higher price of the 'Excel' or 'Dynamic' trims. You'll typically get things like 17-inch alloy wheels, automatic air conditioning, an 8-inch infotainment screen with Apple CarPlay/Android Auto, and a reversing camera. It feels modern and well-equipped without breaking the bank, offering the best balance of features and affordability on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Icon",
           "priceNew": 22515,
-          "priceUsed": 16200
+          "priceUsed": 12700
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Design",
           "priceNew": 24140,
-          "priceUsed": 17863
+          "priceUsed": 14000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Excel",
           "priceNew": 27040,
-          "priceUsed": 19800
+          "priceUsed": 15500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1216,
+        "annualProjectedLoss": 950,
         "curve": [
           {
             "percentage": 100,
-            "value": 17863,
+            "value": 14000,
             "year": "2026"
           },
           {
             "percentage": 91,
-            "value": 16250,
+            "value": 12750,
             "year": "2027"
           },
           {
             "percentage": 83,
-            "value": 14950,
+            "value": 11700,
             "year": "2028"
           },
           {
             "percentage": 78,
-            "value": 13900,
+            "value": 10900,
             "year": "2029"
           },
           {
             "percentage": 73,
-            "value": 13000,
+            "value": 10200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Toyota Yaris Cross like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. Toyota hybrids are known for holding their value exceptionally well compared to many rivals, so while it will continue to depreciate, the rate will be much slower from this point onwards. This means you'll lose less money when you eventually come to sell it.",
-        "totalValueLostPercent": 27
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 32500,
-          "price": 17995,
+          "price": 14100,
           "source": "AutoTrader",
           "title": "2021 Toyota Yaris Cross 1.5 Hybrid Design 5dr CVT",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXX"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 41000,
-          "price": 17450,
+          "price": 13700,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Toyota Yaris Cross 1.5 Hybrid Design Auto",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXX"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 28000,
-          "price": 18500,
+          "price": 14500,
           "source": "Independent Dealer",
           "title": "2021 Toyota Yaris Cross 1.5 Hybrid Design (Premium Pack)",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXX"

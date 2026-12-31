@@ -1,6 +1,6 @@
 # Audi Q8 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi Q8 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi Q8 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-q8
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-q8
 - **Ideal trim**: S Line 50 TDI
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £37,690
+- **Target price**: £35,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi Q8 is a fantastic choice if you're looking for a premium SUV that combi
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi Q8 S Line 50 TDI with around 30,000-50,000 miles typically sells for around £37,690. This price reflects the significant depreciation from new, making it a much more accessible luxury SUV. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition, so be prepared to negotiate within a small range.
+As a rough estimate, a 2021 Audi Q8 S Line 50 TDI with around 30,000-50,000 miles typically sells for around £35,500. This price reflects the significant depreciation from new, making it a much more accessible luxury SUV. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition, so be prepared to negotiate within a small range.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an Audi Q8 50 TDI involves a few key costs. Fuel will be your biggest ex
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S Line 50 TDI | £68,000 | £37,690 | 21-inch alloy wheels; S line exterior styling; LED headlights |
-| Black Edition 50 TDI | £72,000 | £40,500 | All S Line features; Black styling package (grille, window surrounds, roof rails); 22-inch alloy wheels (usually) |
-| Vorsprung 50 TDI | £88,000 | £52,000 | All Black Edition features; HD Matrix LED headlights; Panoramic glass sunroof |
+| S Line 50 TDI | £68,000 | £35,500 | 21-inch alloy wheels; S line exterior styling; LED headlights |
+| Black Edition 50 TDI | £72,000 | £38,150 | All S Line features; Black styling package (grille, window surrounds, roof rails); 22-inch alloy wheels (usually) |
+| Vorsprung 50 TDI | £88,000 | £49,000 | All Black Edition features; HD Matrix LED headlights; Panoramic glass sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £37,690 | 100% |
-| 2027 | £33,500 | 89% |
-| 2028 | £30,150 | 80% |
-| 2029 | £27,436 | 73% |
-| 2030 | £25,241 | 67% |
+| 2026 | £35,500 | 100% |
+| 2027 | £31,550 | 89% |
+| 2028 | £28,400 | 80% |
+| 2029 | £25,850 | 73% |
+| 2030 | £23,750 | 67% |
 
 The Audi Q8, like many premium SUVs, experiences its steepest depreciation in the first three years. By 2026, a 2021 model will be around five years old, meaning the initial big drops in value have already occurred. This makes it a great time to buy, as you're getting a lot of car for a significantly reduced price. While it will continue to depreciate, the rate will be much slower, offering better value retention for your ownership period compared to buying a newer model.
 
-Total value lost since new: 33%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

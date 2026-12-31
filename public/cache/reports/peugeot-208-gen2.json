@@ -33,9 +33,9 @@
         "idealTrim": "Allure Premium",
         "maxOwners": 2,
         "modelReasoning": "The Peugeot e-208 is a fantastic choice if you're looking for a stylish, compact electric car for city driving and shorter commutes. It stands out with its distinctive looks, comfortable interior, and a decent real-world range for its class. Being electric, it's also super cheap to run, especially if you can charge at home overnight. The 2021 model is a sweet spot because it's already taken the steepest depreciation hit, but it's still new enough to benefit from modern tech and good battery health.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a typical 3-4 year old Peugeot e-208 in a mid-trim level with around 30,000-50,000 miles should be around \u00a311,895. The EV market has seen some price adjustments, making these cars much more affordable than they were a year or two ago. The e-208's liquid-cooled battery helps maintain its health, with an expected degradation of about 1.8% per year, meaning a 2021 model should still have around 91% of its original 46kWh usable capacity.",
+        "priceAnalysis": "As a rough estimate, a typical 3-4 year old Peugeot e-208 in a mid-trim level with around 30,000-50,000 miles should be around \u00a312,500. The EV market has seen some price adjustments, making these cars much more affordable than they were a year or two ago. The e-208's liquid-cooled battery helps maintain its health, with an expected degradation of about 1.8% per year, meaning a 2021 model should still have around 91% of its original 46kWh usable capacity.",
         "runningCosts": "Running an e-208 is one of its biggest advantages. At home, on a standard electricity tariff (around 24.5p/kWh), you're looking at about 6.4p per mile, which is roughly \u00a3640 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super-low 2.4p per mile, costing only about \u00a3235 a year for 10,000 miles \u2013 a huge saving of over \u00a3400! Road tax for EVs is free until April 2025, after which it's \u00a3195 per year. Insurance costs will vary, but expect it to be comparable to a petrol supermini, perhaps slightly higher due to the battery tech.",
-        "targetPrice": 11895,
+        "targetPrice": 12500,
         "trimReasoning": "The Allure Premium trim hits a sweet spot for value. It adds some really nice features over the entry-level models, like a larger infotainment screen, rear parking sensors, and automatic wipers, without jumping up to the pricier GT trim. You get a good balance of comfort, tech, and style for your money."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Active Premium",
           "priceNew": 28000,
-          "priceUsed": 10500
+          "priceUsed": 11050
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Allure Premium",
           "priceNew": 29500,
-          "priceUsed": 11800
+          "priceUsed": 12400
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "GT",
           "priceNew": 32000,
-          "priceUsed": 13500
+          "priceUsed": 14200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1338.25,
+        "annualProjectedLoss": 1413,
         "curve": [
           {
             "percentage": 100,
-            "value": 11895,
+            "value": 12500,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 10110,
+            "value": 10600,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 8921,
+            "value": 9350,
             "year": "2028"
           },
           {
             "percentage": 65,
-            "value": 7735,
+            "value": 8150,
             "year": "2029"
           },
           {
             "percentage": 55,
-            "value": 6542,
+            "value": 6850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model now means you're getting a car that's already taken the steepest part of its depreciation hit. The initial drop from new is significant for EVs, but the curve flattens out after 3-4 years. This makes a 2021 e-208 a smart buy, as you'll lose less money over the next few years compared to buying a brand new one.",
-        "totalValueLostPercent": 45
+        "totalValueLostPercent": 58
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 11995,
+          "price": 12600,
           "source": "AutoTrader",
           "title": "2021 Peugeot e-208 Allure Premium 50kWh Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 12800,
+          "price": 13450,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Peugeot e-208 GT 50kWh Auto 5dr",
           "url": "https://www.motors.co.uk/search/?make=peugeot&model=208"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 10750,
+          "price": 11300,
           "source": "Independent Dealer",
           "title": "2021 Peugeot e-208 Active Premium 50kWh Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234568"

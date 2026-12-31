@@ -1,6 +1,6 @@
 # Audi Q3 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi Q3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi Q3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-q3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-q3
 - **Ideal trim**: S Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,783
+- **Target price**: £17,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi Q3 is a fantastic choice if you're looking for a premium compact SUV th
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi Q3 S Line 35 TFSI with around 30,000-50,000 miles typically sells for around £19,783. This price reflects the car being 3-4 years old, past its steepest depreciation, but still modern enough to feel current and have plenty of life left. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark.
+As a rough estimate, a 2021 Audi Q3 S Line 35 TFSI with around 30,000-50,000 miles typically sells for around £17,500. This price reflects the car being 3-4 years old, past its steepest depreciation, but still modern enough to feel current and have plenty of life left. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a petrol 35 TFSI model, you can expect fuel costs of around 20-22 pence per 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £30,500 | £16,500 | 18-inch alloy wheels; LED headlights; Audi MMI Navigation Plus |
-| S Line | £33,500 | £18,500 | 19-inch '5-twin-spoke dynamic' alloy wheels; S Line exterior styling (sportier bumpers, side skirts); Sport suspension |
-| Black Edition | £36,500 | £20,500 | 20-inch '5-twin-spoke module' alloy wheels in matt grey; Black styling pack (grille, window surrounds, roof rails); Full leather upholstery |
+| Sport | £30,500 | £14,600 | 18-inch alloy wheels; LED headlights; Audi MMI Navigation Plus |
+| S Line | £33,500 | £16,350 | 19-inch '5-twin-spoke dynamic' alloy wheels; S Line exterior styling (sportier bumpers, side skirts); Sport suspension |
+| Black Edition | £36,500 | £18,150 | 20-inch '5-twin-spoke module' alloy wheels in matt grey; Black styling pack (grille, window surrounds, roof rails); Full leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,783 | 100% |
-| 2027 | £18,299 | 92.5% |
-| 2028 | £16,926 | 85.6% |
-| 2029 | £15,826 | 79.9% |
-| 2030 | £14,798 | 74.8% |
+| 2026 | £17,500 | 100% |
+| 2027 | £16,200 | 92.5% |
+| 2028 | £14,950 | 85.6% |
+| 2029 | £14,000 | 79.9% |
+| 2030 | £13,100 | 74.8% |
 
 Buying a 2021 Q3 in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and while it will continue to lose value, the annual percentage loss will be much slower. This makes it a smart buy for retaining more of your investment over the next few years compared to buying a newer model.
 
-Total value lost since new: 25.1%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

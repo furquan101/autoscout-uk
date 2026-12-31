@@ -31,9 +31,9 @@
         "idealTrim": "Excel",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Prius is a fantastic choice if you're looking for a super reliable, incredibly fuel-efficient, and practical car. It's renowned for its bulletproof hybrid system, which means fewer trips to the petrol station and generally lower running costs. It's also very comfortable for daily driving and surprisingly spacious inside. Toyota's reputation for longevity means these cars can easily handle high mileage, so don't be put off by a car with 80,000+ miles if it has a full service history.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Toyota Prius Excel with around 30-50k miles typically sells for about \u00a313,247. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. You might find slightly cheaper models for the Active or Business Edition trims, but the Excel offers the best balance of features and value.",
+        "priceAnalysis": "As a rough estimate, a 2020 Toyota Prius Excel with around 30-50k miles typically sells for about \u00a314,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. You might find slightly cheaper models for the Active or Business Edition trims, but the Excel offers the best balance of features and value.",
         "runningCosts": "Running a Prius is where it really shines! Fuel costs are low thanks to its excellent hybrid MPG, typically around 65-70 mpg. At current UK petrol prices (approx. \u00a31.50/litre), you're looking at roughly 10-11 pence per mile. Road tax (VED) for a 2020 hybrid is \u00a3140 per year. Insurance is generally reasonable, often falling into lower groups, so expect to pay around \u00a3400-\u00a3700 annually depending on your personal circumstances. Servicing costs are also competitive for a Toyota.",
-        "targetPrice": 13247,
+        "targetPrice": 14750,
         "trimReasoning": "The Excel trim is definitely the one to go for. It adds a lot of nice-to-have features that make daily driving much more pleasant, like larger alloy wheels, heated front seats, a better infotainment system with navigation, and more advanced safety tech. While the Business Edition is also good, the Excel just feels a bit more premium without a huge jump in price on the used market, making it the best value for money."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Active",
           "priceNew": 24295,
-          "priceUsed": 10500
+          "priceUsed": 11700
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Business Edition",
           "priceNew": 26295,
-          "priceUsed": 12000
+          "priceUsed": 13350
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "Excel",
           "priceNew": 28295,
-          "priceUsed": 13247
+          "priceUsed": 14750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 750,
+        "annualProjectedLoss": 1100,
         "curve": [
           {
             "percentage": 100,
-            "value": 13247,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 91,
-            "value": 12055,
+            "value": 13400,
             "year": "2027"
           },
           {
             "percentage": 83,
-            "value": 10970,
+            "value": 12200,
             "year": "2028"
           },
           {
             "percentage": 76,
-            "value": 10092,
+            "value": 11250,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 9285,
+            "value": 10350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Toyota Prius like a 2020 model is the sweet spot. The initial steep depreciation has already been absorbed by the first owner, but you're still getting a relatively modern car with plenty of life left. Toyota hybrids hold their value exceptionally well compared to many other cars, so while it will continue to depreciate, the rate slows down significantly after the first few years.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 12995,
+          "price": 14450,
           "source": "AutoTrader",
           "title": "2020 Toyota Prius 1.8 VVT-h Excel CVT Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-search?make=toyota&model=prius&year-from=2020"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 11850,
+          "price": 13200,
           "source": "Motors.co.uk",
           "title": "2020 Toyota Prius 1.8 VVT-h Business Edition CVT Euro 6 (s/s) 5dr",
           "url": "https://www.motors.co.uk/search/?make=toyota&model=prius"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 39000,
-          "price": 13500,
+          "price": 15050,
           "source": "Independent Dealer",
           "title": "2020 Toyota Prius 1.8 VVT-h Excel CVT Euro 6 (s/s) 5dr Low Mileage",
           "url": "https://www.autotrader.co.uk/car-search?make=toyota&model=prius&year-from=2020"

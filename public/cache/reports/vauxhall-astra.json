@@ -31,9 +31,9 @@
         "idealTrim": "SRi Nav",
         "maxOwners": 2,
         "modelReasoning": "The Vauxhall Astra is a really solid choice if you're looking for a dependable, practical, and good-value family hatchback. It's comfortable, handles well enough for most daily driving, and generally has a decent reliability record. Parts are readily available and servicing costs are reasonable, making it a sensible long-term buy. It might not be the flashiest car out there, but it does everything you need without fuss.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Vauxhall Astra 1.2T in SE trim with around 30-50k miles typically sells for around \u00a39,943. You might pay a bit more for higher trims like SRi Nav or Ultimate, or less for a car with higher mileage or minor cosmetic issues. Always factor in the car's condition and service history when negotiating.",
+        "priceAnalysis": "As a rough estimate, a 2021 Vauxhall Astra 1.2T in SE trim with around 30-50k miles typically sells for around \u00a312,000. You might pay a bit more for higher trims like SRi Nav or Ultimate, or less for a car with higher mileage or minor cosmetic issues. Always factor in the car's condition and service history when negotiating.",
         "runningCosts": "For a 2021 1.2T petrol Astra, you're looking at fuel costs of around 17-19 pence per mile, assuming current petrol prices and real-world MPG. Road tax (VED) will be around \u00a3190 per year. Insurance costs can vary a lot depending on your age, location, and driving history, but expect to pay roughly \u00a3400-\u00a3800 annually for a typical driver.",
-        "targetPrice": 9943,
+        "targetPrice": 12000,
         "trimReasoning": "The SRi Nav trim is our top pick because it hits a sweet spot between features and value. You get a sportier look with bigger alloys and LED daytime running lights, plus essential tech like built-in sat-nav, climate control, and parking sensors. It feels a bit more special than the base SE without jumping to the much pricier Ultimate trim, which often doesn't hold its extra value as well on the used market."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE",
           "priceNew": 20000,
-          "priceUsed": 9000
+          "priceUsed": 10850
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "SRi Nav",
           "priceNew": 23000,
-          "priceUsed": 10500
+          "priceUsed": 12650
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Ultimate Nav",
           "priceNew": 27000,
-          "priceUsed": 12500
+          "priceUsed": 15100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1235.75,
+        "annualProjectedLoss": 1488,
         "curve": [
           {
             "percentage": 100,
-            "value": 9943,
+            "value": 12000,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 8500,
+            "value": 10250,
             "year": "2027"
           },
           {
             "percentage": 72,
-            "value": 7200,
+            "value": 8700,
             "year": "2028"
           },
           {
             "percentage": 60,
-            "value": 6000,
+            "value": 7250,
             "year": "2029"
           },
           {
             "percentage": 50,
-            "value": 5000,
+            "value": 6050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "For a Vauxhall Astra, the sweet spot for buying used is typically when it's 3-5 years old, as the steepest depreciation has already occurred. Selling after 2-3 years of ownership (when it's 5-8 years old) means you'll still get a decent return before it drops into the lower value bracket where maintenance costs can start to outweigh its market price.",
-        "totalValueLostPercent": 49.6
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 9750,
+          "price": 11750,
           "source": "AutoTrader",
           "title": "2021 Vauxhall Astra 1.2T SRi Nav 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/search?make=Vauxhall&model=Astra&year=2021&trim=SRi%20Nav"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 10200,
+          "price": 12300,
           "source": "Motors.co.uk",
           "title": "2021 Vauxhall Astra 1.2T SRi Nav Hatchback",
           "url": "https://www.motors.co.uk/car-details/search?make=Vauxhall&model=Astra&year=2021&trim=SRi%20Nav"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 9200,
+          "price": 11100,
           "source": "Independent Dealer",
           "title": "2021 Vauxhall Astra 1.2T SE 5dr Manual",
           "url": "https://www.autotrader.co.uk/car-details/search?make=Vauxhall&model=Astra&year=2021&trim=SE"

@@ -1,6 +1,6 @@
 # Volvo V90 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo V90 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo V90 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-v90
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volvo-v90
 - **Ideal trim**: Momentum Pro
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,900
+- **Target price**: £22,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volvo V90 is a fantastic choice if you're looking for a safe, comfortable, a
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 3-4 year old Volvo V90, like a 2021 Momentum Pro B4 with around 30-50k miles, typically sells for around £20,900. Used car prices have softened a bit since their peak, so you're getting good value for a premium estate. Expect to pay slightly less for a basic Momentum trim or a bit more for a top-spec Inscription or R-Design.
+As a rough estimate, a 3-4 year old Volvo V90, like a 2021 Momentum Pro B4 with around 30-50k miles, typically sells for around £22,500. Used car prices have softened a bit since their peak, so you're getting good value for a premium estate. Expect to pay slightly less for a basic Momentum trim or a bit more for a top-spec Inscription or R-Design.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2021 V90 B4 Mild Hybrid Diesel, you're looking at decent running costs. Fu
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Momentum | £39,500 | £19,000 | 18-inch alloy wheels; LED headlights; Sensus Connect infotainment with 9-inch touchscreen |
-| Momentum Pro | £42,500 | £20,900 | Power operated tailgate; Active bending LED headlights; Front parking sensors |
-| Inscription | £46,000 | £22,500 | Nappa leather upholstery; Ventilated front seats; Larger 19-inch alloy wheels |
+| Momentum | £39,500 | £20,450 | 18-inch alloy wheels; LED headlights; Sensus Connect infotainment with 9-inch touchscreen |
+| Momentum Pro | £42,500 | £22,500 | Power operated tailgate; Active bending LED headlights; Front parking sensors |
+| Inscription | £46,000 | £24,200 | Nappa leather upholstery; Ventilated front seats; Larger 19-inch alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,900 | 100% |
-| 2027 | £18,392 | 88% |
-| 2028 | £16,553 | 80% |
-| 2029 | £14,898 | 72% |
-| 2030 | £13,408 | 64% |
+| 2026 | £22,500 | 100% |
+| 2027 | £19,800 | 88% |
+| 2028 | £17,800 | 80% |
+| 2029 | £16,050 | 72% |
+| 2030 | £14,450 | 64% |
 
 Buying a 3-4 year old V90 means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart purchase. You'll still see some depreciation, but it's much more manageable than buying new.
 
-Total value lost since new: 36%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

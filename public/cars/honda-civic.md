@@ -1,6 +1,6 @@
 # Honda Civic — Used Car Buying Guide
 
-AutoScout's analysis of the Honda Civic on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Honda Civic on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/honda-civic
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/honda-civic
 - **Target mileage**: 40,000
 –50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £13,999
+- **Target price**: £13,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Honda Civic is a fantastic choice if you're looking for a reliable, practica
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Honda Civic 1.0 VTEC Turbo in a mid-range trim like SR or Elegance, with around 30,000-50,000 miles, typically sells for around £13,999. You might find slightly older models (2019-2020) for a bit less, or lower mileage/higher spec 2021 models for up to £15,500. Always be ready to negotiate a few hundred pounds off the asking price, especially if you find any minor imperfections.
+As a rough estimate, a 2021 Honda Civic 1.0 VTEC Turbo in a mid-range trim like SR or Elegance, with around 30,000-50,000 miles, typically sells for around £13,000. You might find slightly older models (2019-2020) for a bit less, or lower mileage/higher spec 2021 models for up to £14,400. Always be ready to negotiate a few hundred pounds off the asking price, especially if you find any minor imperfections.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ For a 1.0 VTEC Turbo petrol model, running costs are quite reasonable. Fuel will
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £20,500 | £11,500 | DAB radio; Bluetooth; Climate control |
-| SR | £22,500 | £13,000 | 7-inch touchscreen with Apple CarPlay/Android Auto; Dual-zone climate control; Parking sensors (front and rear) |
-| EX | £24,500 | £14,500 | Leather upholstery; Heated front seats; LED headlights |
+| SE | £20,500 | £10,700 | DAB radio; Bluetooth; Climate control |
+| SR | £22,500 | £12,050 | 7-inch touchscreen with Apple CarPlay/Android Auto; Dual-zone climate control; Parking sensors (front and rear) |
+| EX | £24,500 | £13,450 | Leather upholstery; Heated front seats; LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,999 | 0% |
-| 2027 | £12,500 | 10.7% |
-| 2028 | £11,000 | 21.3% |
-| 2029 | £9,800 | 30% |
-| 2030 | £8,500 | 39.3% |
+| 2026 | £13,000 | 0% |
+| 2027 | £11,600 | 10.7% |
+| 2028 | £10,200 | 21.3% |
+| 2029 | £9,100 | 30% |
+| 2030 | £7,900 | 39.3% |
 
 The 2021 model year is a great sweet spot because the initial steep depreciation from new has already been absorbed by the first owner. You're getting a relatively modern car with up-to-date tech and safety features, but at a significantly reduced price. Honda Civics tend to hold their value well compared to some rivals, so while it will continue to depreciate, the biggest hit is already out of the way.
 
-Total value lost since new: 39.3%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

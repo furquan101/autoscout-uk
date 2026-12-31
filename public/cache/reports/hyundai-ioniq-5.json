@@ -33,9 +33,9 @@
         "idealTrim": "Premium",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai IONIQ 5 is a fantastic choice if you're looking for a stylish, practical, and efficient electric family car. It stands out with its retro-futuristic design, spacious interior, and super-fast charging capabilities thanks to its 800V architecture. It's built on a dedicated EV platform (E-GMP), which means it's designed from the ground up as an electric car, offering excellent space and a flat floor. The liquid-cooled 72.6kWh battery is robust, with an expected degradation of only ~1.8% per year, meaning a 5-year-old model should still have around 91% of its original capacity, giving you plenty of usable range for years to come.",
-        "priceAnalysis": "The used EV market has seen significant adjustments recently, making cars like the IONIQ 5 much more accessible. A 2022 model with around 30-50k miles is currently a sweet spot, typically trading around \u00a316,900. This reflects the broader market softening, particularly after Tesla's price cuts, which has driven down values across the board. The IONIQ 5 offers excellent value at this price point, considering its advanced technology and premium feel. Its liquid-cooled battery system helps maintain battery health, which is a key factor in long-term value retention.",
+        "priceAnalysis": "The used EV market has seen significant adjustments recently, making cars like the IONIQ 5 much more accessible. A 2022 model with around 30-50k miles is currently a sweet spot, typically trading around \u00a322,000. This reflects the broader market softening, particularly after Tesla's price cuts, which has driven down values across the board. The IONIQ 5 offers excellent value at this price point, considering its advanced technology and premium feel. Its liquid-cooled battery system helps maintain battery health, which is a key factor in long-term value retention.",
         "runningCosts": "Running an IONIQ 5 can be very cost-effective, especially if you can charge at home on a smart EV tariff. With a real-world efficiency of about 3.2 mi/kWh, charging on an Octopus Go or Intelligent Octopus tariff (around 9p/kWh overnight) will cost you roughly 2.8p per mile, or about \u00a3282 per year for 10,000 miles. On a standard home rate (Ofgem cap 24.5p/kWh), it's about 7.7p per mile, or \u00a3767 per year. That's a saving of \u00a3485 annually! Public rapid chargers (70-85p/kWh) are much more expensive (21.9-26.6p/mile), so try to avoid relying on them daily. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary but expect it to be moderate for a family EV, typically in the \u00a3600-\u00a31000 range depending on your personal circumstances.",
-        "targetPrice": 16900,
+        "targetPrice": 22000,
         "trimReasoning": "The 'Premium' trim hits the sweet spot for value. It adds a lot of desirable features over the entry-level 'SE Connect' like heated front seats, a heated steering wheel, power-adjustable driver's seat, a larger 12.3-inch digital instrument cluster, and Vehicle-to-Load (V2L) capability, which lets you power external appliances. You get a significant upgrade in comfort and tech without jumping to the 'Ultimate' trim's higher price tag, which often includes features like a panoramic roof and ventilated seats that not everyone needs."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE Connect",
           "priceNew": 43000,
-          "priceUsed": 15000
+          "priceUsed": 19550
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "Premium",
           "priceNew": 46000,
-          "priceUsed": 16900
+          "priceUsed": 22000
         },
         {
           "features": [
@@ -88,47 +88,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 50000,
-          "priceUsed": 19500
+          "priceUsed": 25400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1512,
+        "annualProjectedLoss": 1963,
         "curve": [
           {
             "percentage": 0,
-            "value": 16900,
+            "value": 22000,
             "year": "2026"
           },
           {
             "percentage": 11,
-            "value": 15041,
+            "value": 19600,
             "year": "2027"
           },
           {
             "percentage": 20,
-            "value": 13537,
+            "value": 17600,
             "year": "2028"
           },
           {
             "percentage": 29,
-            "value": 12058,
+            "value": 15700,
             "year": "2029"
           },
           {
             "percentage": 36,
-            "value": 10852,
+            "value": 14150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a used IONIQ 5 now means you're past the steepest part of its depreciation curve. EVs, especially newer models, have seen significant value adjustments, so you're getting a lot of car for your money. The initial owner took the biggest hit, and now the depreciation rate is much more stable, making it a smart purchase for long-term ownership.",
-        "totalValueLostPercent": 36
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 16995,
+          "price": 22100,
           "source": "AutoTrader",
           "title": "2022 Hyundai IONIQ 5 Premium 72.6kWh RWD",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 16450,
+          "price": 21400,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Hyundai IONIQ 5 Premium 72.6kWh RWD",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 17200,
+          "price": 22400,
           "source": "Independent Dealer",
           "title": "2022 Hyundai IONIQ 5 Premium 72.6kWh RWD",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

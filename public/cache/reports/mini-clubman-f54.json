@@ -33,9 +33,9 @@
         "idealTrim": "Cooper S Sport",
         "maxOwners": 2,
         "modelReasoning": "The Mini Clubman is a fantastic choice if you want something a bit different from the usual hatchback or estate. It offers that iconic Mini go-kart handling and premium feel, but with much more practicality thanks to its longer body and split rear doors. It's stylish, fun to drive, and the Cooper S engine provides a great balance of performance for everyday driving and longer trips.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mini Clubman Cooper S Sport with around 30-50k miles should be available for around \u00a315,870. This represents excellent value, as the steepest depreciation from new has already occurred, and you're getting a relatively modern car with a good spec for a sensible price. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, so be prepared to negotiate.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mini Clubman Cooper S Sport with around 30-50k miles should be available for around \u00a314,750. This represents excellent value, as the steepest depreciation from new has already occurred, and you're getting a relatively modern car with a good spec for a sensible price. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, so be prepared to negotiate.",
         "runningCosts": "For a 2021 Cooper S Petrol, you're looking at fuel costs of around 16.5p per mile (based on 42 mpg and current petrol prices of ~\u00a31.45/litre). Vehicle Excise Duty (road tax) will be \u00a3180 per year. Insurance costs will vary significantly based on your age, location, and driving history, but expect to pay anywhere from \u00a3600-\u00a3900 annually for a Cooper S model.",
-        "targetPrice": 15870,
+        "targetPrice": 14750,
         "trimReasoning": "The Cooper S Sport trim is the sweet spot for the Clubman. The 'S' engine gives you a lively 178bhp, making it genuinely fun to drive without being overly thirsty. The 'Sport' package adds the John Cooper Works (JCW) styling kit, sport suspension, and usually larger JCW alloy wheels, giving it a much more aggressive and premium look both inside and out. It really elevates the driving experience and aesthetic without the higher running costs of the full JCW model."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Cooper",
           "priceNew": 23000,
-          "priceUsed": 13000
+          "priceUsed": 12100
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Cooper S",
           "priceNew": 27000,
-          "priceUsed": 15500
+          "priceUsed": 14400
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Cooper S Sport",
           "priceNew": 29000,
-          "priceUsed": 16500
+          "priceUsed": 15350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1334,
+        "annualProjectedLoss": 1238,
         "curve": [
           {
             "percentage": 100,
-            "value": 15870,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 13965,
+            "value": 13000,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 12570,
+            "value": 11700,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 11450,
+            "value": 10650,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 10535,
+            "value": 9800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 model year is a great sweet spot because it has already absorbed the initial, steepest depreciation from new. You're buying a car that's 3-4 years old, meaning it's still modern in terms of features and styling, but at a significantly reduced price. From this point, the depreciation curve flattens out, so you'll lose less value year-on-year compared to buying a newer model, making it a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 49
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 15995,
+          "price": 14850,
           "source": "AutoTrader",
           "title": "2021 Mini Clubman 2.0 Cooper S Sport Auto",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 15450,
+          "price": 14350,
           "source": "Motors.co.uk",
           "title": "2021 Mini Clubman 2.0 Cooper S Sport Manual",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 16700,
+          "price": 15500,
           "source": "Independent Dealer",
           "title": "2021 Mini Clubman 2.0 Cooper S Sport with Premium Pack",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

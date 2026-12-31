@@ -1,6 +1,6 @@
 # SEAT Tarraco — Used Car Buying Guide
 
-AutoScout's analysis of the SEAT Tarraco on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the SEAT Tarraco on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-tarraco
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-tarraco
 - **Ideal trim**: FR
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,490
+- **Target price**: £17,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Seat Tarraco is a fantastic choice if you're looking for a practical, stylis
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Seat Tarraco FR 2.0 TDI with 30,000-50,000 miles should be around £18,490. Prices can vary slightly depending on the exact mileage, condition, and any optional extras fitted, but this figure gives you a strong benchmark to negotiate from. Don't be afraid to haggle a bit, especially if a car has been on the forecourt for a while.
+As a rough estimate, a 2021 Seat Tarraco FR 2.0 TDI with 30,000-50,000 miles should be around £17,250. Prices can vary slightly depending on the exact mileage, condition, and any optional extras fitted, but this figure gives you a strong benchmark to negotiate from. Don't be afraid to haggle a bit, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 2.0 TDI diesel Tarraco, you're looking at fuel costs of around 15.6p per m
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Technology | £29,500 | £16,500 | 8-inch touchscreen infotainment with Apple CarPlay/Android Auto; LED headlights; Cruise control |
-| FR | £33,000 | £18,490 | 19-inch alloy wheels; Sporty FR styling kit; Digital Cockpit (virtual instrument cluster) |
-| Xcellence Lux | £36,000 | £21,000 | Leather upholstery; Heated front seats; Panoramic sunroof |
+| SE Technology | £29,500 | £15,400 | 8-inch touchscreen infotainment with Apple CarPlay/Android Auto; LED headlights; Cruise control |
+| FR | £33,000 | £17,250 | 19-inch alloy wheels; Sporty FR styling kit; Digital Cockpit (virtual instrument cluster) |
+| Xcellence Lux | £36,000 | £19,600 | Leather upholstery; Heated front seats; Panoramic sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,490 | 100% |
-| 2027 | £16,641 | 90% |
-| 2028 | £15,143 | 81% |
-| 2029 | £13,931 | 75% |
-| 2030 | £12,956 | 70% |
+| 2026 | £17,250 | 100% |
+| 2027 | £15,550 | 90% |
+| 2028 | £14,150 | 81% |
+| 2029 | £13,000 | 75% |
+| 2030 | £12,100 | 70% |
 
 Buying a 2021 Tarraco means you're letting the first owner absorb the steepest part of the depreciation curve. These cars have already lost a significant chunk of their new value, but are still modern enough to feel fresh and have plenty of life left. From this point, the value loss slows down considerably, making it a smart financial move. You'll get a great car at a much more accessible price, and it won't plummet in value as quickly as a brand-new one.
 
-Total value lost since new: 29.93%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

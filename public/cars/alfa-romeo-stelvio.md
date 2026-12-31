@@ -1,6 +1,6 @@
 # Alfa Romeo Stelvio — Used Car Buying Guide
 
-AutoScout's analysis of the Alfa Romeo Stelvio on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Alfa Romeo Stelvio on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/alfa-romeo-stelvio
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/alfa-romeo-stelvio
 - **Ideal trim**: Sprint
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,960
+- **Target price**: £18,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Alfa Romeo Stelvio is a fantastic choice if you're looking for an SUV that s
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Alfa Romeo Stelvio Sprint 2.0 Turbo with around 30,000-50,000 miles should be around £23,960. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a solid benchmark. Always be prepared to negotiate slightly, especially if you find a car that's been on the forecourt for a while.
+As a rough estimate, a 2021 Alfa Romeo Stelvio Sprint 2.0 Turbo with around 30,000-50,000 miles should be around £18,750. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a solid benchmark. Always be prepared to negotiate slightly, especially if you find a car that's been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2.0-litre petrol Stelvio, you're looking at fuel costs of roughly 19-22 pe
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Super | £36,000 | £19,500 | 17-inch alloy wheels; 8.8-inch infotainment system with DAB radio; Dual-zone climate control |
-| Sprint | £39,500 | £22,000 | 19-inch alloy wheels; Sporty exterior styling kit; Apple CarPlay/Android Auto |
-| Veloce | £43,000 | £25,000 | 20-inch alloy wheels; Limited-slip differential; Red brake calipers |
+| Super | £36,000 | £15,250 | 17-inch alloy wheels; 8.8-inch infotainment system with DAB radio; Dual-zone climate control |
+| Sprint | £39,500 | £17,200 | 19-inch alloy wheels; Sporty exterior styling kit; Apple CarPlay/Android Auto |
+| Veloce | £43,000 | £19,550 | 20-inch alloy wheels; Limited-slip differential; Red brake calipers |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,960 | 100% |
-| 2027 | £21,085 | 88% |
-| 2028 | £18,976 | 79.2% |
-| 2029 | £17,268 | 72% |
-| 2030 | £15,886 | 66.3% |
+| 2026 | £18,750 | 100% |
+| 2027 | £16,500 | 88% |
+| 2028 | £14,850 | 79.2% |
+| 2029 | £13,500 | 72% |
+| 2030 | £12,450 | 66.3% |
 
 Buying a 3-4 year old Stelvio like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by picking one up now, you're letting the first owner take that hit. While Alfa Romeos can depreciate a bit quicker than some German rivals initially, the curve tends to flatten out after this point, meaning your future losses should be more manageable.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

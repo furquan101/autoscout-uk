@@ -1,6 +1,6 @@
 # Mercedes A-Class AMG — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes A-Class AMG on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes A-Class AMG on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-a-class-amg
 
@@ -18,7 +18,7 @@ The Mercedes A-Class AMG, specifically the A35, is a fantastic choice if you're 
 
 ## What you should pay
 
-For a 2021 Mercedes-AMG A35 with around 30,000-50,000 miles, you should aim to pay around £30,000. This is a significant step up from the £20,000 anchor for an A200d AMG Line, but that's because the A35 is a full-fat AMG performance model, not just an A-Class with AMG styling. The A35 offers a great balance of performance and value compared to the more extreme A45 S, which would be considerably more expensive. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk, and don't be afraid to negotiate, especially if you find a car that's been on the market for a while.
+For a 2021 Mercedes-AMG A35 with around 30,000-50,000 miles, you should aim to pay around £30,000. This is a significant step up from the £16,750 our estimated price for an A200d AMG Line, but that's because the A35 is a full-fat AMG performance model, not just an A-Class with AMG styling. The A35 offers a great balance of performance and value compared to the more extreme A45 S, which would be considerably more expensive. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk, and don't be afraid to negotiate, especially if you find a car that's been on the market for a while.
 
 ## Which trim to buy
 
@@ -47,7 +47,7 @@ Running an A35 isn't cheap, but it's manageable for a performance car. Fuel cost
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| A200d AMG Line (2020) | £30,000 | £20,000 | AMG body styling; 18-inch AMG alloy wheels; Artico leather/Dinamica microfibre upholstery |
+| A200d AMG Line (2020) | £30,000 | £16,750 | AMG body styling; 18-inch AMG alloy wheels; Artico leather/Dinamica microfibre upholstery |
 | Mercedes-AMG A35 Premium (2020) | £38,000 | £29,500 | 302hp 2.0L turbo engine; AMG Performance 4MATIC all-wheel drive; AMG SPEEDSHIFT DCT 7G transmission |
 | Mercedes-AMG A45 S (2020) | £52,000 | £40,000 | 421hp 2.0L turbo engine; AMG Performance 4MATIC+ all-wheel drive; AMG SPEEDSHIFT DCT 8G transmission |
 

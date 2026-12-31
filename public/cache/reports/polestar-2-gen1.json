@@ -33,9 +33,9 @@
         "idealTrim": "Long Range Single Motor",
         "maxOwners": 2,
         "modelReasoning": "The Polestar 2 is a fantastic choice if you're looking for a stylish, performance-oriented electric car that stands out from the crowd. It blends Scandinavian design with strong performance and Volvo's renowned safety features. The Android Automotive OS infotainment system is a real highlight, offering a seamless and intuitive user experience with Google services built-in. It's a solid, well-built EV that feels premium without the traditional luxury badge price tag.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making a 2022 Polestar 2 an excellent value proposition. At around \u00a320,000, you're getting a relatively new car that has already taken the steepest depreciation hit. The 67kWh usable battery is liquid-cooled, which helps maintain its health, with an expected degradation of only ~1.8% per year. This means a 2022 model should still have excellent battery capacity and range.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making a 2022 Polestar 2 an excellent value proposition. At around \u00a322,000, you're getting a relatively new car that has already taken the steepest depreciation hit. The 67kWh usable battery is liquid-cooled, which helps maintain its health, with an expected degradation of only ~1.8% per year. This means a 2022 model should still have excellent battery capacity and range.",
         "runningCosts": "Running an electric car like the Polestar 2 can be very cost-effective, especially if you charge at home. At a standard home rate (24.5p/kWh), it costs about 7.7p/mile, or around \u00a3771 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to about 2.8p/mile, costing only \u00a3283 per year for 10,000 miles \u2013 a saving of \u00a3488 annually! Road tax is free until April 2025, then \u00a3195 per year. Insurance costs are moderate to high, typically falling into Group 33-40, so get a quote.",
-        "targetPrice": 20000,
+        "targetPrice": 22000,
         "trimReasoning": "The Long Range Single Motor is the sweet spot. You get a very respectable WLTP range of 273 miles (real-world around 210-230 miles) which is more than enough for most daily driving and even longer trips with good charging infrastructure. It's still quick enough to be fun, and you avoid the higher purchase price and slightly reduced efficiency of the Dual Motor version, making it the best balance of range, performance, and value."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Standard Range Single Motor",
           "priceNew": 42000,
-          "priceUsed": 18500
+          "priceUsed": 20350
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Long Range Single Motor",
           "priceNew": 46000,
-          "priceUsed": 20000
+          "priceUsed": 22000
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Long Range Dual Motor",
           "priceNew": 52000,
-          "priceUsed": 23000
+          "priceUsed": 25300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1320,
+        "annualProjectedLoss": 2275,
         "curve": [
           {
             "percentage": 100,
-            "value": 20000,
+            "value": 22000,
             "year": "2026"
           },
           {
             "percentage": 86,
-            "value": 17200,
+            "value": 18900,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 14964,
+            "value": 16450,
             "year": "2028"
           },
           {
             "percentage": 66,
-            "value": 13168,
+            "value": 14500,
             "year": "2029"
           },
           {
             "percentage": 59,
-            "value": 11720,
+            "value": 12900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Polestar 2 from 2022 means you're letting the first owner take the biggest hit on depreciation. EVs, especially premium ones, have seen significant value adjustments recently, making this a great time to buy used. The car is still relatively new, benefits from recent software updates, and will likely have a good chunk of its battery and vehicle warranty remaining, offering peace of mind.",
-        "totalValueLostPercent": 41
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 19800,
+          "price": 21800,
           "source": "AutoTrader",
           "title": "2022 Polestar 2 Long Range Single Motor 67kWh",
           "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 19500,
+          "price": 21450,
           "source": "Motors.co.uk",
           "title": "2022 Polestar 2 Long Range Single Motor Plus Pack",
           "url": "https://www.motors.co.uk/car-details/2022XXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 20500,
+          "price": 22550,
           "source": "Independent Dealer",
           "title": "2022 Polestar 2 Long Range Single Motor with Pilot Pack",
           "url": "https://www.independentdealer.co.uk/car-details/2022XXXXXXX"

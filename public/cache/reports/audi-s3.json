@@ -33,9 +33,9 @@
         "idealTrim": "S3 Black Edition Saloon",
         "maxOwners": 2,
         "modelReasoning": "The Audi S3 is a fantastic choice if you're looking for a performance car that's also practical for everyday use. It offers a brilliant blend of speed, quattro all-wheel drive grip, and a premium interior. It's quick off the line, handles really well, and still looks sharp. Plus, it's an Audi, so you get that high-quality feel and a decent level of tech.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi S3 Saloon with around 30-50k miles typically sits around the \u00a326,500 mark. This price reflects a good balance of depreciation having already occurred, but still offering a relatively modern car with plenty of life left. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, so be prepared to haggle slightly.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi S3 Saloon with around 30-50k miles typically sits around the \u00a322,500 mark. This price reflects a good balance of depreciation having already occurred, but still offering a relatively modern car with plenty of life left. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, so be prepared to haggle slightly.",
         "runningCosts": "Running an S3 isn't super cheap, but it's manageable for a performance car. Fuel economy is around 34-39 MPG, so at current petrol prices (approx. \u00a31.50/litre), you're looking at about 19-20 pence per mile. Road tax for a 2021 model will be around \u00a3180-\u00a3200 per year. Insurance will be higher than a standard A3 due to its performance, so get some quotes before you buy. Servicing at an Audi main dealer can be pricey, but independent VAG specialists offer a more affordable option.",
-        "targetPrice": 26495,
+        "targetPrice": 22500,
         "trimReasoning": "The Black Edition trim is often the sweet spot for the S3. It adds some really desirable styling upgrades like the black exterior package, privacy glass, and usually larger 19-inch wheels, which make the car look much more aggressive and sporty without a huge jump in price. You also often get the Bang & Olufsen sound system, which is a nice bonus. The Saloon body style offers a slightly more mature and sleek look compared to the Sportback, while still being practical enough for most needs."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "S3 Sportback",
           "priceNew": 38500,
-          "priceUsed": 22000
+          "priceUsed": 18700
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "S3 Black Edition Saloon",
           "priceNew": 42500,
-          "priceUsed": 25000
+          "priceUsed": 21250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "S3 Vorsprung Sportback",
           "priceNew": 46000,
-          "priceUsed": 28000
+          "priceUsed": 23800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2500,
+        "annualProjectedLoss": 1688,
         "curve": [
           {
             "percentage": 0,
-            "value": 26495,
+            "value": 22500,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 23845,
+            "value": 20250,
             "year": "2027"
           },
           {
             "percentage": 9,
-            "value": 21690,
+            "value": 18400,
             "year": "2028"
           },
           {
             "percentage": 8,
-            "value": 19955,
+            "value": 16950,
             "year": "2029"
           },
           {
             "percentage": 7,
-            "value": 18550,
+            "value": 15750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Audi S3, like many premium performance cars, experiences its steepest depreciation in the first 3-4 years. By buying a 2021 model in 2026, you're past that initial drop. From here, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying new or a much younger used model. It's a good balance of getting a modern car without taking the biggest hit.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 25995,
+          "price": 22100,
           "source": "AutoTrader",
           "title": "2021 Audi S3 2.0 TFSI Black Edition Saloon S Tronic quattro",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 26800,
+          "price": 22750,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi S3 2.0 TFSI Sportback S Tronic quattro",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 51000,
-          "price": 24990,
+          "price": 21200,
           "source": "Independent Dealer",
           "title": "2021 Audi S3 2.0 TFSI Saloon S Tronic quattro",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

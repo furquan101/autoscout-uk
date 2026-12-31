@@ -1,6 +1,6 @@
 # Citroen C3 — Used Car Buying Guide
 
-AutoScout's analysis of the Citroen C3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Citroen C3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/citroen-c3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/citroen-c3
 - **Ideal trim**: Flair
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,900
+- **Target price**: £9,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Citroen C3 is a fantastic choice if you're looking for a comfortable, stylis
 
 ## What you should pay
 
-Based on current UK market data for a 2021 Citroen C3 Flair with typical mileage (30k-50k), you should aim to pay around £8,900. Prices can vary slightly based on exact mileage, condition, and optional extras, but this figure represents a fair market price in early 2026. Be wary of anything significantly higher unless it's exceptionally low mileage or a higher trim.
+As a rough estimate, you should aim to pay around £9,000. Prices can vary slightly based on exact mileage, condition, and optional extras, but this figure represents a fair market price in early 2026. Be wary of anything significantly higher unless it's exceptionally low mileage or a higher trim.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for a 2021 Citroen C3 1.2 PureTech are quite reasonable. Fuel will
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Feel | £15,000 | £8,200 | DAB radio; Bluetooth; Cruise control |
-| Flair | £17,000 | £8,900 | 7-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; Automatic air conditioning |
-| Shine | £19,000 | £9,800 | ConnectedCAM Citroen; Satellite navigation; Reversing camera |
+| Feel | £15,000 | £8,250 | DAB radio; Bluetooth; Cruise control |
+| Flair | £17,000 | £9,000 | 7-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; Automatic air conditioning |
+| Shine | £19,000 | £9,900 | ConnectedCAM Citroen; Satellite navigation; Reversing camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,900 | 100% |
-| 2027 | £8,277 | 93% |
-| 2028 | £7,698 | 86% |
-| 2029 | £7,159 | 80% |
-| 2030 | £6,658 | 74% |
+| 2026 | £9,000 | 100% |
+| 2027 | £8,350 | 93% |
+| 2028 | £7,750 | 86% |
+| 2029 | £7,200 | 80% |
+| 2030 | £6,700 | 74% |
 
 Buying a 2021 C3 now means you're past the steepest part of its depreciation curve. The initial drop in value from new has already happened, so you'll lose less money each year compared to buying a brand new car. It's a great time to pick one up as it still feels modern but offers significant savings.
 
-Total value lost since new: 25.2%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

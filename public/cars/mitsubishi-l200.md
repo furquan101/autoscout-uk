@@ -1,6 +1,6 @@
 # Mitsubishi L200 — Used Car Buying Guide
 
-AutoScout's analysis of the Mitsubishi L200 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mitsubishi L200 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mitsubishi-l200
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/mitsubishi-l200
 
 –60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,880
+- **Target price**: £15,750
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The Mitsubishi L200 is a fantastic choice if you need a tough, reliable pickup t
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 L200 Warrior 2.4D with around 30-50k miles typically sells for about £17,880. This is a really competitive price for a capable and relatively modern pickup. Prices for pickups have held up better than some passenger cars, but the L200 offers excellent value compared to rivals like the Ranger or Hilux, often being a bit more affordable while still delivering on performance and reliability.
+As a rough estimate, a 2021 L200 Warrior 2.4D with around 30-50k miles typically sells for about £15,750. This is a really competitive price for a capable and relatively modern pickup. Prices for pickups have held up better than some passenger cars, but the L200 offers excellent value compared to rivals like the Ranger or Hilux, often being a bit more affordable while still delivering on performance and reliability.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an L200 means diesel costs. With an average of 32-36 mpg, you're looking
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 4Life | £25,000 | £14,500 | 16-inch steel wheels; Manual air conditioning; DAB radio |
-| Warrior | £30,000 | £17,000 | 18-inch alloy wheels; Heated leather seats; Dual-zone climate control |
-| Barbarian X | £34,000 | £19,500 | Unique 18-inch alloy wheels; Upgraded leather interior; 360-degree camera |
+| 4Life | £25,000 | £12,750 | 16-inch steel wheels; Manual air conditioning; DAB radio |
+| Warrior | £30,000 | £14,950 | 18-inch alloy wheels; Heated leather seats; Dual-zone climate control |
+| Barbarian X | £34,000 | £17,200 | Unique 18-inch alloy wheels; Upgraded leather interior; 360-degree camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,880 | 100% |
-| 2027 | £16,000 | 89.5% |
-| 2028 | £14,500 | 81.1% |
-| 2029 | £13,200 | 73.8% |
-| 2030 | £12,000 | 67.1% |
+| 2026 | £15,750 | 100% |
+| 2027 | £14,100 | 89.5% |
+| 2028 | £12,750 | 81.1% |
+| 2029 | £11,650 | 73.8% |
+| 2030 | £10,550 | 67.1% |
 
 Buying a 3-5 year old L200 like the 2021 model is a great move for depreciation. The steepest drop in value happens in the first few years. By buying now, you're letting the first owner take that hit. Pickups tend to hold their value better than many passenger cars due to their utility, but buying at this age means you'll see a slower rate of depreciation over your ownership period, making it a more financially sound long-term purchase.
 
-Total value lost since new: 32.9%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

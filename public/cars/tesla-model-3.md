@@ -1,6 +1,6 @@
 # Tesla Model 3 — Used Car Buying Guide
 
-AutoScout's analysis of the Tesla Model 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Tesla Model 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/tesla-model-3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/tesla-model-3
 - **Ideal trim**: Standard Range
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,500
+- **Target price**: £16,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Tesla Model 3 is a fantastic choice if you're looking for a modern, tech-fil
 
 ## What you should pay
 
-For a 2021 Tesla Model 3 Standard Range, you should be looking to pay around £15,500. Long Range models from the same year will be closer to £20,000. The significant price adjustments by Tesla in recent years mean that these cars offer a lot of technology and performance for their current used price. The 57kWh usable battery in the Standard Range, combined with its liquid cooling, means you're getting a robust and efficient EV. Expect around 91% State of Health (SoH) at 5 years old, which is excellent.
+For a 2021 Tesla Model 3 Standard Range, you should be looking to pay around £16,200. Long Range models from the same year will be closer to £20,900. The significant price adjustments by Tesla in recent years mean that these cars offer a lot of technology and performance for their current used price. The 57kWh usable battery in the Standard Range, combined with its liquid cooling, means you're getting a robust and efficient EV. Expect around 91% State of Health (SoH) at 5 years old, which is excellent.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For 10,000 miles a year, home charging on a standard rate (Ofgem cap 24.5p/kWh) 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Standard Range | £40,500 | £15,500 | Rear-wheel drive; Partial Premium Interior; Autopilot |
-| Long Range | £49,500 | £20,000 | All-wheel drive; Premium Interior; Longer range battery |
-| Performance | £59,500 | £24,000 | All-wheel drive; Performance brakes; Lowered suspension |
+| Standard Range | £40,500 | £16,250 | Rear-wheel drive; Partial Premium Interior; Autopilot |
+| Long Range | £49,500 | £20,900 | All-wheel drive; Premium Interior; Longer range battery |
+| Performance | £59,500 | £25,050 | All-wheel drive; Performance brakes; Lowered suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,500 | 100% |
-| 2027 | £13,640 | 88% |
-| 2028 | £12,276 | 79% |
-| 2029 | £11,048 | 71% |
-| 2030 | £9,943 | 64% |
+| 2026 | £16,250 | 100% |
+| 2027 | £14,250 | 88% |
+| 2028 | £12,800 | 79% |
+| 2029 | £11,550 | 71% |
+| 2030 | £10,400 | 64% |
 
 Buying a 2021 Model 3 now means you're getting it after the steepest part of its depreciation curve, especially given the recent market adjustments for EVs. The initial big drop in value has already happened, so while it will continue to depreciate, the rate should be slower, making it a more stable investment for the next few years.
 
-Total value lost since new: 35.98%.
+Total value lost since new: 60%.
 
 ## Alternatives to consider
 

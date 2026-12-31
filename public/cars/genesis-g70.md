@@ -1,6 +1,6 @@
 # Genesis G70 — Used Car Buying Guide
 
-AutoScout's analysis of the Genesis G70 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Genesis G70 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/genesis-g70
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/genesis-g70
 - **Ideal trim**: 2.0T Sport Line
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,990
+- **Target price**: £20,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/genesis-g70
 
 ## What you should pay
 
-The Genesis G70 has seen significant depreciation from new, which is great news for used buyers. Our target price of £18,990 for a 2021 2.0T Sport Line with around 40-60k miles reflects the current softening in the used luxury car market and the brand's relative newness in the UK. This price point offers excellent value compared to its German rivals, which would typically be several thousand pounds more for a similar age and spec.
+The Genesis G70 has seen significant depreciation from new, which is great news for used buyers. Our target price of £20,000 for a 2021 2.0T Sport Line with around 40-60k miles reflects the current softening in the used luxury car market and the brand's relative newness in the UK. This price point offers excellent value compared to its German rivals, which would typically be several thousand pounds more for a similar age and spec.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Genesis G70 2.0T involves a few costs. Fuel will be around 21p per mil
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 2.0T Premium Line | £35,000 | £17,000 | 18-inch alloy wheels; Leather upholstery; Heated front seats |
-| 2.0T Sport Line | £38,000 | £18,990 | 19-inch sport alloy wheels; Brembo brakes; Limited-slip differential |
-| 3.3T Sport Line | £43,000 | £22,000 | 3.3L Twin-Turbo V6 engine (365 hp); Electronically controlled suspension; Head-up display |
+| 2.0T Premium Line | £35,000 | £17,900 | 18-inch alloy wheels; Leather upholstery; Heated front seats |
+| 2.0T Sport Line | £38,000 | £20,000 | 19-inch sport alloy wheels; Brembo brakes; Limited-slip differential |
+| 3.3T Sport Line | £43,000 | £23,150 | 3.3L Twin-Turbo V6 engine (365 hp); Electronically controlled suspension; Head-up display |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,990 | 100% |
-| 2027 | £17,091 | 90% |
-| 2028 | £15,040 | 79% |
-| 2029 | £13,235 | 70% |
-| 2030 | £11,646 | 61% |
+| 2026 | £20,000 | 100% |
+| 2027 | £18,000 | 90% |
+| 2028 | £15,850 | 79% |
+| 2029 | £13,950 | 70% |
+| 2030 | £12,250 | 61% |
 
 Buying a Genesis G70 at 5 years old means you're letting the first owner take the biggest hit of depreciation. The steepest part of the depreciation curve has already passed. While it will continue to lose value, the annual percentage loss will be much lower than buying new, making it a smart financial move for a luxury car.
 
-Total value lost since new: 38.7%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

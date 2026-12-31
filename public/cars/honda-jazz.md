@@ -1,6 +1,6 @@
 # Honda Jazz — Used Car Buying Guide
 
-AutoScout's analysis of the Honda Jazz on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Honda Jazz on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/honda-jazz
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/honda-jazz
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,150
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Honda Jazz is a fantastic choice if you're looking for a super practical, re
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Honda Jazz e:HEV Elegance with 30-50k miles typically sells for around £14,150. This is a great price for a relatively new, highly efficient, and reliable car that still has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.
+As a rough estimate, a 2021 Honda Jazz e:HEV Elegance with 30-50k miles typically sells for around £11,500. This is a great price for a relatively new, highly efficient, and reliable car that still has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the Jazz e:HEV are very low. You can expect to get 55-65 mpg i
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £18,995 | £13,000 | DAB radio; Bluetooth; Air conditioning |
-| Elegance | £20,195 | £14,150 | 9-inch Honda CONNECT infotainment; Apple CarPlay/Android Auto; Front and rear parking sensors |
-| EX | £22,495 | £15,500 | Satellite navigation; LED fog lights; Blind-spot monitoring |
+| SE | £18,995 | £10,550 | DAB radio; Bluetooth; Air conditioning |
+| Elegance | £20,195 | £11,500 | 9-inch Honda CONNECT infotainment; Apple CarPlay/Android Auto; Front and rear parking sensors |
+| EX | £22,495 | £12,600 | Satellite navigation; LED fog lights; Blind-spot monitoring |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,150 | 0% |
-| 2027 | £12,876 | 9% |
-| 2028 | £11,717 | 18.2% |
-| 2029 | £10,663 | 24.7% |
-| 2030 | £9,700 | 31.45% |
+| 2026 | £11,500 | 0% |
+| 2027 | £10,450 | 9% |
+| 2028 | £9,500 | 18.2% |
+| 2029 | £8,650 | 24.7% |
+| 2030 | £7,900 | 31.45% |
 
 Buying a 2021 Honda Jazz means you're getting a car that's already taken its biggest depreciation hit. From here, the value loss slows down considerably. You're essentially buying at a point where you can enjoy the car for several years without seeing a massive drop in its resale value, making it a smart financial move.
 
-Total value lost since new: 31.45%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

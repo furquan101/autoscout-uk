@@ -1,6 +1,6 @@
 # BMW X6 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW X6 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW X6 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-x6
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-x6
 
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £39,890
+- **Target price**: £38,500
 
 ## Why this model
 
@@ -20,9 +20,9 @@ The BMW X6 is a fantastic choice if you're looking for a luxury SUV that stands 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 BMW X6 xDrive40d M Sport with around 30,000-50,000 miles typically sells for around 
+As a rough estimate, a 2021 BMW X6 xDrive40d M Sport with around 30,000-50,000 miles typically sells for around 
 
-£39,890. This price reflects the significant depreciation from new, making it a much more accessible luxury SUV. Prices can vary by 
+£38,500. This price reflects the significant depreciation from new, making it a much more accessible luxury SUV. Prices can vary by 
 
 £2,000-£4,000 depending on specific mileage, condition, and optional extras, but this is a solid target for a well-maintained example.
 
@@ -64,23 +64,23 @@ Running an X6, even a diesel, isn't cheap, but it's manageable for a luxury SUV.
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| xDrive30d M Sport | £68,000 | £37,500 | 20-inch alloy wheels; M Sport exterior styling; Vernasca leather upholstery |
-| xDrive40d M Sport | £73,000 | £39,890 | All xDrive30d M Sport features plus:; More powerful 3.0-litre six-cylinder diesel engine; Adaptive M suspension |
-| xDrive40i M Sport | £75,000 | £42,500 | All xDrive40d M Sport features plus:; 3.0-litre six-cylinder petrol engine; Increased horsepower |
+| xDrive30d M Sport | £68,000 | £36,200 | 20-inch alloy wheels; M Sport exterior styling; Vernasca leather upholstery |
+| xDrive40d M Sport | £73,000 | £38,500 | All xDrive30d M Sport features plus:; More powerful 3.0-litre six-cylinder diesel engine; Adaptive M suspension |
+| xDrive40i M Sport | £75,000 | £41,000 | All xDrive40d M Sport features plus:; 3.0-litre six-cylinder petrol engine; Increased horsepower |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £39,890 | 0% |
-| 2027 | £35,901 | 10% |
-| 2028 | £33,029 | 17.2% |
-| 2029 | £30,717 | 23% |
-| 2030 | £28,874 | 27.6% |
+| 2026 | £38,500 | 0% |
+| 2027 | £34,650 | 10% |
+| 2028 | £31,900 | 17.2% |
+| 2029 | £29,650 | 23% |
+| 2030 | £27,850 | 27.6% |
 
 Buying a 3-5 year old BMW X6 like the 2021 model is often the sweet spot. The initial steep depreciation from new has already occurred, meaning you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out, so you'll lose less money year-on-year compared to buying new. It also means you get a modern car with plenty of life left, often still covered by some manufacturer warranty or with a good dealer warranty.
 
-Total value lost since new: 27.6%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

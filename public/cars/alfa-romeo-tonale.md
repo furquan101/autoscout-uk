@@ -1,6 +1,6 @@
 # Alfa Romeo Tonale — Used Car Buying Guide
 
-AutoScout's analysis of the Alfa Romeo Tonale on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Alfa Romeo Tonale on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/alfa-romeo-tonale
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/alfa-romeo-tonale
 - **Ideal trim**: Sprint
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,495
+- **Target price**: £18,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Alfa Romeo Tonale is a fantastic choice if you're looking for an SUV that st
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2022 Alfa Romeo Tonale 1.5 Hybrid in Sprint trim with around 30,000-50,000 miles should be around £22,495. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras. Higher trims like Veloce will naturally command a premium.
+As a rough estimate, a 2022 Alfa Romeo Tonale 1.5 Hybrid in Sprint trim with around 30,000-50,000 miles should be around £18,750. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras. Higher trims like Veloce will naturally command a premium.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 1.5 Mild Hybrid, you can expect fuel costs of around 15-16 pence per mile,
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sprint | £35,000 | £22,495 | 18-inch alloy wheels; 10.25-inch touchscreen infotainment with Apple CarPlay/Android Auto; 12.3-inch digital instrument cluster |
-| Ti | £37,500 | £24,500 | 19-inch alloy wheels; Leather and Alcantara seats; Heated front seats and steering wheel |
-| Veloce | £40,000 | £26,500 | 20-inch alloy wheels; Adaptive suspension (Alfa Active Suspension); Red Brembo brake calipers |
+| Sprint | £35,000 | £18,750 | 18-inch alloy wheels; 10.25-inch touchscreen infotainment with Apple CarPlay/Android Auto; 12.3-inch digital instrument cluster |
+| Ti | £37,500 | £20,400 | 19-inch alloy wheels; Leather and Alcantara seats; Heated front seats and steering wheel |
+| Veloce | £40,000 | £22,100 | 20-inch alloy wheels; Adaptive suspension (Alfa Active Suspension); Red Brembo brake calipers |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,495 | 100% |
-| 2027 | £20,246 | 90% |
-| 2028 | £18,221 | 81% |
-| 2029 | £16,399 | 73% |
-| 2030 | £14,759 | 65% |
+| 2026 | £18,750 | 100% |
+| 2027 | £16,900 | 90% |
+| 2028 | £15,200 | 81% |
+| 2029 | £13,650 | 73% |
+| 2030 | £12,300 | 65% |
 
 Buying a 2022 Tonale in 2026 means you're letting the first owner take the biggest hit of depreciation. While Alfa Romeos can depreciate quicker than some rivals, the Tonale's SUV appeal helps. From 2026 onwards, the depreciation curve flattens out, meaning you'll lose less money each year compared to buying new or nearly new.
 
-Total value lost since new: 34.4%.
+Total value lost since new: 46%.
 
 ## Alternatives to consider
 

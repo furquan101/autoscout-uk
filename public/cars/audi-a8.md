@@ -1,6 +1,6 @@
 # Audi A8 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A8 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A8 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a8
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a8
 - **Ideal trim**: Sport 50 TDI
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £28,773
+- **Target price**: £39,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A8 is a fantastic choice if you're looking for a luxurious, comfortable
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi A8 Sport 50 TDI with around 30-50k miles typically sells for around £28,773. Luxury saloons like the A8 depreciate heavily in their first few years, which is great news for used buyers. You're getting a car that cost upwards of £75,000 new for a fraction of the price, offering incredible value for money.
+As a rough estimate, a 2021 Audi A8 Sport 50 TDI with around 30-50k miles typically sells for around £39,500. Luxury saloons like the A8 depreciate heavily in their first few years, which is great news for used buyers. You're getting a car that cost upwards of £75,000 new for a fraction of the price, offering incredible value for money.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an A8 isn't cheap, but it's manageable for a luxury car. For a 50 TDI di
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport 50 TDI | £75,000 | £28,773 | LED headlights; MMI Navigation Plus with MMI Touch Response; Audi Virtual Cockpit |
-| S Line 50 TDI | £80,000 | £31,500 | Matrix LED headlights; S Line exterior styling (sportier bumpers, side skirts); 20-inch alloy wheels |
-| Vorsprung 50 TDI | £95,000 | £38,000 | OLED rear lights; Panoramic glass sunroof; Bang & Olufsen 3D Sound System |
+| Sport 50 TDI | £75,000 | £39,500 | LED headlights; MMI Navigation Plus with MMI Touch Response; Audi Virtual Cockpit |
+| S Line 50 TDI | £80,000 | £43,250 | Matrix LED headlights; S Line exterior styling (sportier bumpers, side skirts); 20-inch alloy wheels |
+| Vorsprung 50 TDI | £95,000 | £52,150 | OLED rear lights; Panoramic glass sunroof; Bang & Olufsen 3D Sound System |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,773 | 0% |
-| 2027 | £24,000 | 16.5% |
-| 2028 | £19,500 | 18.75% |
-| 2029 | £16,000 | 17.9% |
-| 2030 | £13,000 | 18.75% |
+| 2026 | £39,500 | 0% |
+| 2027 | £32,950 | 16.5% |
+| 2028 | £26,750 | 18.75% |
+| 2029 | £21,950 | 17.9% |
+| 2030 | £17,850 | 18.75% |
 
 The Audi A8 has already taken its biggest depreciation hit in its early years, making it an excellent used buy right now. While it will continue to lose value, the rate of depreciation slows down significantly after the initial drop. Buying a 3-5 year old model means you're letting the first owner absorb the steepest part of the curve, offering you a luxurious car at a much more accessible price point. However, be aware that luxury cars, especially diesels, will continue to depreciate steadily.
 
-Total value lost since new: 54.8%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

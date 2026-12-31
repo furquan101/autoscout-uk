@@ -58,7 +58,7 @@ Owner-satisfaction surveys (JD Power, Which?) rely on self-reported memory and s
 
 A cheap unreliable car often costs more over three years than a reliable one a few thousand pounds dearer. Each car report combines the reliability score with a depreciation forecast and typical repair costs for the common faults, producing a single "total cost to own" view.
 
-Data sources: DVSA MOT history (gov.uk), AutoTrader UK pricing, CAP / Glass's Guide depreciation logic, manufacturer recall data.
+Data sources: DVSA MOT history (gov.uk), AutoScout's own price estimates, manufacturer recall data.
 `,
 
   'check-paperwork': `# How to check the paperwork before you buy a used car

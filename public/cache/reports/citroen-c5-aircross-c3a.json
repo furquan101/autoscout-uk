@@ -33,9 +33,9 @@
         "idealTrim": "Shine Plus",
         "maxOwners": 2,
         "modelReasoning": "The Citroen C5 Aircross is a fantastic choice if you're looking for a comfortable, practical, and stylish family SUV. It really stands out with its 'Advanced Comfort' suspension, which makes for a super smooth ride, great for longer journeys or bumpy UK roads. It's also got a spacious and versatile interior, making it perfect for families. The 2021 model hits a sweet spot, having had a few years to iron out any early production kinks, but before the price jump of the 2022 facelift models. It offers great value for money in the used market right now.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Citroen C5 Aircross 1.5 BlueHDi Shine Plus with around 30-50k miles typically sells for about \u00a312,325. Used car prices have softened a bit since their peak, so you're getting more for your money now. This price reflects a well-depreciated car that still has plenty of life left.",
+        "priceAnalysis": "As a rough estimate, a 2021 Citroen C5 Aircross 1.5 BlueHDi Shine Plus with around 30-50k miles typically sells for about \u00a314,750. Used car prices have softened a bit since their peak, so you're getting more for your money now. This price reflects a well-depreciated car that still has plenty of life left.",
         "runningCosts": "For the 1.5 BlueHDi diesel, you can expect fuel costs to be around 15-17p per mile, depending on current diesel prices and your driving style. VED (road tax) for a 2021 model with 155 g/km CO2 will be around \u00a3190-\u00a3200 annually. Insurance is moderate for this class of car, typically ranging from \u00a3500-\u00a3900 per year depending on your personal circumstances.",
-        "targetPrice": 12325,
+        "targetPrice": 14750,
         "trimReasoning": "The Shine Plus trim is definitely the one to go for. It builds on the already well-equipped Shine model by adding some really useful features like advanced safety tech (blind spot monitoring, active safety brake), keyless entry and start, an electric tailgate, and Citroen's 'Grip Control' for better traction in tricky conditions. It offers a significant upgrade in comfort and convenience without a huge jump in price compared to the lower trims, making it excellent value on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Sense",
           "priceNew": 23000,
-          "priceUsed": 10500
+          "priceUsed": 12550
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Shine",
           "priceNew": 25000,
-          "priceUsed": 11500
+          "priceUsed": 13750
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Shine Plus",
           "priceNew": 27000,
-          "priceUsed": 12325
+          "priceUsed": 14750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 950,
+        "annualProjectedLoss": 1138,
         "curve": [
           {
             "percentage": 100,
-            "value": 12325,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 10970,
+            "value": 13150,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 9982,
+            "value": 11950,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 9183,
+            "value": 11000,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 8539,
+            "value": 10200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 C5 Aircross in 2026 means you're getting a car that has already taken its biggest depreciation hit. The initial steep drop from new has passed, and while it will continue to lose value, the rate of loss will be much slower. This makes it a smart buy for long-term ownership, as you'll retain a larger percentage of your purchase price.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 45
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 12495,
+          "price": 14950,
           "source": "AutoTrader",
           "title": "2021 Citroen C5 Aircross 1.5 BlueHDi Shine Plus EAT8",
           "url": "https://www.autotrader.co.uk/car-details/2021/citroen-c5-aircross-shine-plus-diesel"
@@ -132,7 +132,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 11999,
+          "price": 14350,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Citroen C5 Aircross 1.5 BlueHDi Shine EAT8",
           "url": "https://www.motors.co.uk/car-details/2021/citroen-c5-aircross-shine-diesel"
@@ -141,7 +141,7 @@
           "condition": "Very Good",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 12950,
+          "price": 15500,
           "source": "Independent Dealer",
           "title": "2021 Citroen C5 Aircross 1.5 BlueHDi Shine Plus Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021/citroen-c5-aircross-shine-plus-diesel-low-mileage"

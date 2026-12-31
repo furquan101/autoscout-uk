@@ -32,9 +32,9 @@
         "idealTrim": "GT-Line",
         "maxOwners": 2,
         "modelReasoning": "The 5th generation Kia Sportage (launched in 2021) is a fantastic choice for a used family SUV. It looks really sharp, feels modern inside, and comes packed with technology. Kia's reputation for reliability is excellent, and they offer a generous 7-year warranty from new, meaning a 2021 model still has plenty of manufacturer warranty left, which is a huge peace of mind. It's practical, comfortable, and offers a good driving experience, making it a solid all-rounder.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Kia Sportage GT-Line 1.6 T-GDi with around 30,000-50,000 miles typically sells for around \u00a315,450. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. The market has softened a bit since 2022-2023 peaks, so you're getting good value now.",
+        "priceAnalysis": "As a rough estimate, a 2021 Kia Sportage GT-Line 1.6 T-GDi with around 30,000-50,000 miles typically sells for around \u00a313,750. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. The market has softened a bit since 2022-2023 peaks, so you're getting good value now.",
         "runningCosts": "For a 1.6 T-GDi petrol model, expect fuel costs of around 22 pence per mile, assuming current petrol prices and a realistic 30 mpg. Road tax (VED) for a 2021 model will be the standard rate for petrol cars, which is \u00a3195 per year from April 2025. Insurance costs will vary widely based on your age, location, and driving history, but budget roughly \u00a3500-\u00a3800 per year for comprehensive cover.",
-        "targetPrice": 15450,
+        "targetPrice": 13750,
         "trimReasoning": "The GT-Line trim hits a sweet spot for value and features. While the entry-level '2' trim is well-equipped, the GT-Line adds a much more premium feel with its sportier styling, larger 12.3-inch infotainment screen, bigger alloy wheels, heated seats, and privacy glass. It makes the car feel significantly more upmarket without jumping to the 'GT-Line S' which, while luxurious, often carries a price premium that doesn't always translate to better resale value proportionally. The GT-Line offers the best blend of desirability and affordability."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "2",
           "priceNew": 26745,
-          "priceUsed": 13800
+          "priceUsed": 12300
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "GT-Line",
           "priceNew": 30945,
-          "priceUsed": 15450
+          "priceUsed": 13750
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 34945,
-          "priceUsed": 17800
+          "priceUsed": 15850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1112.5,
+        "annualProjectedLoss": 988,
         "curve": [
           {
             "percentage": 100,
-            "value": 15450,
+            "value": 13750,
             "year": "2026"
           },
           {
             "percentage": 90.6,
-            "value": 14000,
+            "value": 12450,
             "year": "2027"
           },
           {
             "percentage": 82.8,
-            "value": 12800,
+            "value": 11400,
             "year": "2028"
           },
           {
             "percentage": 76.4,
-            "value": 11800,
+            "value": 10500,
             "year": "2029"
           },
           {
             "percentage": 71.2,
-            "value": 11000,
+            "value": 9800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Sportage in 2026 means you're picking it up after its steepest depreciation curve (the first 3-4 years). From this point, the value loss slows down considerably. You'll benefit from a modern car that's still under manufacturer warranty, but at a significantly reduced price compared to new, making it a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 28.8
+        "totalValueLostPercent": 56
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 15200,
+          "price": 13550,
           "source": "AutoTrader",
           "title": "2021 Kia Sportage 1.6 T-GDi GT-Line 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101231234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 14995,
+          "price": 13350,
           "source": "Motors.co.uk",
           "title": "Kia Sportage 1.6 T-GDi GT-Line (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/202102019876543"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 15850,
+          "price": 14100,
           "source": "Independent Dealer",
           "title": "2021 Kia Sportage 1.6 T-GDi GT-Line 5dr Petrol",
           "url": "https://www.independentdealer.co.uk/car-details/202103154567890"

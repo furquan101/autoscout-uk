@@ -32,9 +32,9 @@
         "idealTrim": "Performance Line",
         "maxOwners": 2,
         "modelReasoning": "The DS 3 Crossback is a stylish and distinctive compact SUV that stands out from the crowd. It offers a comfortable ride, a well-appointed interior with unique design touches, and a decent amount of tech for the money. While it might not be the most practical or dynamically thrilling option, it's a solid choice if you value comfort, design, and a touch of French flair in your daily drive. The 1.2 PureTech 130 engine offers a good balance of performance and economy for most drivers.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 DS 3 Crossback Performance Line with 30,000-50,000 miles typically sells for around \u00a316,000. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. Entry-level trims will be a bit less, and top-spec models slightly more.",
+        "priceAnalysis": "As a rough estimate, a 2022 DS 3 Crossback Performance Line with 30,000-50,000 miles typically sells for around \u00a313,250. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. Entry-level trims will be a bit less, and top-spec models slightly more.",
         "runningCosts": "For the 1.2 PureTech petrol engine, expect fuel costs of around 14-15 pence per mile, assuming current petrol prices of \u00a31.45/litre and 45-50 mpg. Road tax (VED) for a 2022 model is \u00a3180 per year. Insurance costs are highly variable but typically range from \u00a3500-\u00a3900 annually depending on your age, location, and driving history. Remember that the 1.2 PureTech engine requires specific maintenance, particularly regarding its 'wet' timing belt, which can lead to higher service costs if not properly adhered to.",
-        "targetPrice": 16000,
+        "targetPrice": 13250,
         "trimReasoning": "The 'Performance Line' trim hits a real sweet spot for value. It brings a sportier look with unique Alcantara interior trim, larger alloy wheels, and a good level of standard equipment like the DS Connect Nav and smartphone integration (Apple CarPlay/Android Auto). You get a much more premium feel and better aesthetics than the entry-level Elegance, without paying the significant premium for the top-tier Prestige or Ultra Prestige trims, which often don't hold their value quite as well on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Elegance",
           "priceNew": 23000,
-          "priceUsed": 14000
+          "priceUsed": 11600
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Performance Line",
           "priceNew": 26000,
-          "priceUsed": 16000
+          "priceUsed": 13250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Prestige",
           "priceNew": 28000,
-          "priceUsed": 18000
+          "priceUsed": 14900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1350,
+        "annualProjectedLoss": 1113,
         "curve": [
           {
             "percentage": 100,
-            "value": 16000,
+            "value": 13250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 14080,
+            "value": 11650,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 12672,
+            "value": 10500,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 11521,
+            "value": 9550,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 10599,
+            "value": 8800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old DS 3 Crossback like a 2022 model means you've let the first owner take the biggest hit on depreciation. The steepest part of the depreciation curve has already passed, so your annual loss will be significantly less than buying new. While it will continue to lose value, the percentage loss year-on-year will slow down, making it a more financially sensible purchase.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 49
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 15750,
+          "price": 13050,
           "source": "AutoTrader",
           "title": "2022 DS 3 Crossback 1.2 PureTech Performance Line EAT8",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 15200,
+          "price": 12600,
           "source": "Motors.co.uk",
           "title": "DS 3 Crossback 1.2 PureTech 130 Performance Line 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 16495,
+          "price": 13650,
           "source": "Independent Dealer",
           "title": "2022 DS 3 Crossback 1.2 PureTech Performance Line Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

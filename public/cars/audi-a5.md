@@ -1,6 +1,6 @@
 # Audi A5 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a5
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a5
 - **Ideal trim**: S Line 40 TFSI
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,923
+- **Target price**: £23,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A5 is a fantastic choice if you're looking for a stylish, premium coupe
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Audi A5 S Line 40 TFSI with 30-50k miles typically sells for around £20,923. You might find slight variations depending on exact mileage, condition, and optional extras, but this is a strong target price. Prices have softened a bit since the 2022-2023 peaks, making it a good time to buy.
+As a rough estimate, a 2021 Audi A5 S Line 40 TFSI with 30-50k miles typically sells for around £23,000. You might find slight variations depending on exact mileage, condition, and optional extras, but this is a strong target price. Prices have softened a bit since the 2022-2023 peaks, making it a good time to buy.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an Audi A5 40 TFSI will involve: Fuel: Expect around 15-16 pence per mil
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport 40 TFSI | £40,000 | £19,000 | 18-inch alloy wheels; LED headlights; MMI Navigation Plus with 10.1-inch touchscreen |
-| S Line 40 TFSI | £43,500 | £20,923 | 19-inch '5-spoke' alloy wheels; S Line exterior styling (sportier bumpers, side skirts); S Line interior with Alcantara/leather sports seats |
-| Black Edition 40 TFSI | £47,000 | £23,500 | 20-inch '5-arm rotor' alloy wheels in gloss black; Black styling pack (grille, window surrounds, door mirrors); Flat-bottomed steering wheel |
+| Sport 40 TFSI | £40,000 | £20,900 | 18-inch alloy wheels; LED headlights; MMI Navigation Plus with 10.1-inch touchscreen |
+| S Line 40 TFSI | £43,500 | £23,000 | 19-inch '5-spoke' alloy wheels; S Line exterior styling (sportier bumpers, side skirts); S Line interior with Alcantara/leather sports seats |
+| Black Edition 40 TFSI | £47,000 | £25,850 | 20-inch '5-arm rotor' alloy wheels in gloss black; Black styling pack (grille, window surrounds, door mirrors); Flat-bottomed steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,923 | 100% |
-| 2027 | £17,575 | 84% |
-| 2028 | £15,114 | 72% |
-| 2029 | £13,300 | 64% |
-| 2030 | £11,970 | 57% |
+| 2026 | £23,000 | 100% |
+| 2027 | £19,300 | 84% |
+| 2028 | £16,600 | 72% |
+| 2029 | £14,600 | 64% |
+| 2030 | £13,150 | 57% |
 
 Buying a 3-4 year old Audi A5 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, offering a much better return on your investment. The depreciation curve shows that while it will continue to lose value, the percentage loss each year is much less severe than when it was new.
 
-Total value lost since new: 42.7%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

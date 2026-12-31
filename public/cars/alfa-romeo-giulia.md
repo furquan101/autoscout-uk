@@ -1,6 +1,6 @@
 # Alfa Romeo Giulia — Used Car Buying Guide
 
-AutoScout's analysis of the Alfa Romeo Giulia on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Alfa Romeo Giulia on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/alfa-romeo-giulia
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/alfa-romeo-giulia
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,345
+- **Target price**: £16,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Alfa Romeo Giulia is a fantastic choice if you're looking for a stylish salo
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 3-4 year old Alfa Romeo Giulia 2.0 Turbo Sprint from 2021 with around 30,000-50,000 miles typically sells for around £26,345. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Expect to pay slightly more for the more powerful Veloce trim and a bit less for the entry-level Super.
+As a rough estimate, a 3-4 year old Alfa Romeo Giulia 2.0 Turbo Sprint from 2021 with around 30,000-50,000 miles typically sells for around £16,500. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Expect to pay slightly more for the more powerful Veloce trim and a bit less for the entry-level Super.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running a petrol Giulia will cost you roughly 23-26p per mile in fuel, based on 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Super | £32,500 | £20,000 | 18-inch alloy wheels; Bi-Xenon headlights; 8.8-inch infotainment system with Apple CarPlay/Android Auto |
-| Sprint | £34,500 | £22,000 | 18-inch alloy wheels (sport design); Sport front bumper and rear diffuser; Aluminium interior trim |
-| Veloce | £39,000 | £25,000 | 19-inch alloy wheels; 280hp engine; Limited-slip differential |
+| Super | £32,500 | £12,550 | 18-inch alloy wheels; Bi-Xenon headlights; 8.8-inch infotainment system with Apple CarPlay/Android Auto |
+| Sprint | £34,500 | £13,800 | 18-inch alloy wheels (sport design); Sport front bumper and rear diffuser; Aluminium interior trim |
+| Veloce | £39,000 | £15,650 | 19-inch alloy wheels; 280hp engine; Limited-slip differential |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,345 | 100% |
-| 2027 | £23,200 | 88% |
-| 2028 | £20,900 | 79.3% |
-| 2029 | £19,000 | 72.1% |
-| 2030 | £17,500 | 66.4% |
+| 2026 | £16,500 | 100% |
+| 2027 | £14,550 | 88% |
+| 2028 | £13,100 | 79.3% |
+| 2029 | £11,900 | 72.1% |
+| 2030 | £10,950 | 66.4% |
 
 The Giulia, like many premium saloons, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model, like a 2021 car in 2026, means someone else has taken the biggest hit. While it will continue to depreciate, the rate slows down significantly. This makes the 3-5 year old mark the sweet spot for value, offering a great car at a much more accessible price point with more manageable future depreciation.
 
-Total value lost since new: 33.6%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

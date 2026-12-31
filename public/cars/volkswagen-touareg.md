@@ -1,6 +1,6 @@
 # Volkswagen Touareg — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Touareg on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Touareg on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-touareg
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-touareg
 - **Ideal trim**: R-Line Tech
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £31,499
+- **Target price**: £32,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Touareg is a fantastic choice if you're looking for a large, comf
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Touareg R-Line 3.0 TDI with 30-50k miles typically sells for around £31,499. Prices have softened slightly from their pandemic peaks, making now a decent time to buy. Expect to pay a bit more for lower mileage or higher-spec trims like the Black Edition, and a bit less for earlier models or higher mileage.
+As a rough estimate, a 2021 Touareg R-Line 3.0 TDI with 30-50k miles typically sells for around £32,500. Prices have softened slightly from their pandemic peaks, making now a decent time to buy. Expect to pay a bit more for lower mileage or higher-spec trims like the Black Edition, and a bit less for earlier models or higher mileage.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Touareg isn't cheap, but it's competitive for a large premium SUV. Fue
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SEL | £52,000 | £26,500 | Leather upholstery; Discover Premium Navigation; Adaptive Cruise Control |
-| R-Line | £57,000 | £29,500 | R-Line body styling kit; 20-inch 'Braga' alloy wheels; R-Line specific interior trim |
-| R-Line Tech | £62,000 | £32,000 | Innovision Cockpit (digital dash and 15-inch infotainment); 21-inch 'Suzuka' alloy wheels; Panoramic sunroof |
+| SEL | £52,000 | £27,350 | Leather upholstery; Discover Premium Navigation; Adaptive Cruise Control |
+| R-Line | £57,000 | £30,450 | R-Line body styling kit; 20-inch 'Braga' alloy wheels; R-Line specific interior trim |
+| R-Line Tech | £62,000 | £33,000 | Innovision Cockpit (digital dash and 15-inch infotainment); 21-inch 'Suzuka' alloy wheels; Panoramic sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £31,499 | 100% |
-| 2027 | £29,000 | 92% |
-| 2028 | £27,000 | 86% |
-| 2029 | £25,400 | 81% |
-| 2030 | £24,100 | 77% |
+| 2026 | £32,500 | 100% |
+| 2027 | £29,900 | 92% |
+| 2028 | £27,850 | 86% |
+| 2029 | £26,200 | 81% |
+| 2030 | £24,850 | 77% |
 
 Buying a Touareg at 3-4 years old is a smart move for depreciation. The steepest drop in value has already occurred, meaning you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out considerably, so you'll lose less money each year compared to buying new.
 
-Total value lost since new: 23.5%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

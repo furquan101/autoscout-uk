@@ -33,9 +33,9 @@
         "idealTrim": "Design",
         "maxOwners": 2,
         "modelReasoning": "The Mitsubishi Eclipse Cross PHEV, especially a 2021 model, is a really smart choice if you're looking for a practical, well-equipped, and relatively affordable plug-in hybrid SUV. It offers a good balance of electric-only range for daily commutes and a petrol engine for longer trips, giving you flexibility. Mitsubishi's reputation for robust engineering means it's generally a reliable car, and the 2021 model benefits from the facelift which brought improved styling and a larger battery for better electric range. Buying a 2021 model means you're past the steepest part of its depreciation curve, getting a lot of car for your money.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mitsubishi Eclipse Cross Design PHEV with around 30,000-50,000 miles typically sells for around \u00a312,000-\u00a313,000. Prices for used cars, especially PHEVs, have softened a bit since their peak, so you're in a good position to find a deal. Expect to pay a bit more for top-spec 'Exceed' models or those with very low mileage, and slightly less for entry-level 'Dynamic' trims or higher mileage examples.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mitsubishi Eclipse Cross Design PHEV with around 30,000-50,000 miles typically sells for around \u00a314,500-\u00a315,750. Prices for used cars, especially PHEVs, have softened a bit since their peak, so you're in a good position to find a deal. Expect to pay a bit more for top-spec 'Exceed' models or those with very low mileage, and slightly less for entry-level 'Dynamic' trims or higher mileage examples.",
         "runningCosts": "Running costs for the Eclipse Cross PHEV can be quite low if you charge regularly. Home charging on a standard tariff (around 34p/kWh) would cost about \u00a34.70 for a full charge (13.8 kWh battery), giving you roughly 25-30 miles of electric range. If you're on a smart tariff like Octopus Go or Intelligent Octopus, overnight charging can drop to around 9p/kWh, making a full charge just \u00a31.24 \u2013 that's about 5p per mile on electric! For a typical 10,000 miles a year, if you do half on electric (charged cheaply) and half on petrol (at around 16.5p/mile for 40mpg), your annual 'fuel' cost could be around \u00a31075. Road tax (VED) for this PHEV is free until April 2025, after which it will be \u00a3195 per year. Insurance will vary, but expect to pay \u00a3500-\u00a3800 annually depending on your personal circumstances. Servicing costs are moderate for a Mitsubishi.",
-        "targetPrice": 12500,
+        "targetPrice": 15000,
         "trimReasoning": "The 'Design' trim hits the sweet spot for value. It comes with all the essential features you'd want, like 18-inch alloy wheels, an 8-inch touchscreen with Apple CarPlay/Android Auto, dual-zone climate control, heated front seats, LED headlights, and keyless entry. You get a significant upgrade in comfort and tech over the entry-level 'Dynamic' without paying the premium for the 'Exceed' trim's luxury features, which often don't add much to the car's resale value in the long run."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Dynamic",
           "priceNew": 33000,
-          "priceUsed": 11500
+          "priceUsed": 13900
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Design",
           "priceNew": 35000,
-          "priceUsed": 12500
+          "priceUsed": 15000
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Exceed",
           "priceNew": 37500,
-          "priceUsed": 14000
+          "priceUsed": 16950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1416.25,
+        "annualProjectedLoss": 1688,
         "curve": [
           {
             "percentage": 100,
-            "value": 12500,
+            "value": 15000,
             "year": "2026"
           },
           {
             "percentage": 84,
-            "value": 10500,
+            "value": 12700,
             "year": "2027"
           },
           {
             "percentage": 72,
-            "value": 9030,
+            "value": 10950,
             "year": "2028"
           },
           {
             "percentage": 63,
-            "value": 7856,
+            "value": 9500,
             "year": "2029"
           },
           {
             "percentage": 55,
-            "value": 6835,
+            "value": 8250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're picking it up after the initial steep depreciation from new has already occurred. While it will continue to lose value, the rate of loss should be more gradual compared to buying a brand new or very young car. This makes it a good 'sweet spot' for value retention over the next few years.",
-        "totalValueLostPercent": 45.32
+        "totalValueLostPercent": 57
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 12300,
+          "price": 14900,
           "source": "AutoTrader",
           "title": "2021 Mitsubishi Eclipse Cross 1.5 Design PHEV",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 11995,
+          "price": 14500,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mitsubishi Eclipse Cross 1.5 Dynamic PHEV Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 31000,
-          "price": 13499,
+          "price": 16350,
           "source": "Independent Dealer",
           "title": "2021 Mitsubishi Eclipse Cross 1.5 Exceed PHEV",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

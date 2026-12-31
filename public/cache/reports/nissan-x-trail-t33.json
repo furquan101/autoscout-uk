@@ -33,9 +33,9 @@
         "idealTrim": "Tekna",
         "maxOwners": 2,
         "modelReasoning": "The 2022 Nissan X-Trail (Gen 4, T33) is a fantastic choice if you're looking for a practical, family-friendly SUV with a modern hybrid powertrain. It offers a comfortable ride, a spacious interior (with optional seven seats), and a good level of standard equipment. The e-POWER hybrid system is unique, using the petrol engine primarily as a generator for the electric motor, which gives it a smooth, EV-like driving experience around town while still offering good fuel economy on longer runs. It's a solid, reliable choice for UK families.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2022 Nissan X-Trail Tekna 1.5 VC-T HEV with around 30-40k miles should be around \u00a322,990. Prices for used cars have softened a bit since the pandemic peaks, so you're getting good value for a relatively new, well-equipped SUV. Expect to pay slightly less for lower trims like N-Connecta or Acenta Premium, and a bit more for very low mileage examples or the e-4ORCE AWD versions.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2022 Nissan X-Trail Tekna 1.5 VC-T HEV with around 30-40k miles should be around \u00a322,500. Prices for used cars have softened a bit since the pandemic peaks, so you're getting good value for a relatively new, well-equipped SUV. Expect to pay slightly less for lower trims like N-Connecta or Acenta Premium, and a bit more for very low mileage examples or the e-4ORCE AWD versions.",
         "runningCosts": "Running costs for the X-Trail e-POWER are quite reasonable. Fuel economy is around 45-50 mpg, which at current petrol prices (approx. \u00a31.50/litre) works out to about 15 pence per mile. For 10,000 miles a year, that's roughly \u00a31,500 in fuel. Vehicle Excise Duty (road tax) for a hybrid registered after April 2017 is the standard rate of \u00a3190 per year. Insurance will vary, but expect to pay between \u00a3500-\u00a3800 annually for a comprehensive policy. Servicing costs are in line with other family SUVs, typically \u00a3250-\u00a3400 for a minor service and \u00a3400-\u00a3600 for a major one.",
-        "targetPrice": 22990,
+        "targetPrice": 22500,
         "trimReasoning": "The Tekna trim is definitely the sweet spot for the 2022 X-Trail. While the N-Connecta offers a great balance of features, the Tekna adds a touch of luxury and advanced tech that makes it feel much more premium without a huge jump in price on the used market. You get features like 19-inch alloys, a head-up display, ProPILOT Assist (Nissan's advanced driver assistance system), a panoramic sunroof, heated seats and steering wheel, and a Bose sound system. These features significantly enhance comfort, safety, and the overall driving experience, making it excellent value for money as a used purchase."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Acenta Premium",
           "priceNew": 32000,
-          "priceUsed": 15990
+          "priceUsed": 15650
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "N-Connecta",
           "priceNew": 35000,
-          "priceUsed": 18990
+          "priceUsed": 18600
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "Tekna",
           "priceNew": 39000,
-          "priceUsed": 22990
+          "priceUsed": 22500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1213.25,
+        "annualProjectedLoss": 1188,
         "curve": [
           {
             "percentage": 100,
-            "value": 22990,
+            "value": 22500,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 21380,
+            "value": 20900,
             "year": "2027"
           },
           {
             "percentage": 87,
-            "value": 20097,
+            "value": 19650,
             "year": "2028"
           },
           {
             "percentage": 83,
-            "value": 19092,
+            "value": 18700,
             "year": "2029"
           },
           {
             "percentage": 79,
-            "value": 18137,
+            "value": 17750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 Nissan X-Trail now means you're getting a car that's already taken the biggest hit in depreciation from its new price. The steepest part of the value curve has passed. From here, the depreciation slows down considerably, meaning you'll lose less money each year compared to buying new. It's a great way to get a modern, well-equipped SUV at a significantly reduced cost, and you'll retain a good portion of its value over the next few years.",
-        "totalValueLostPercent": 21.1
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32500,
-          "price": 22495,
+          "price": 22000,
           "source": "AutoTrader",
           "title": "2022 Nissan X-Trail 1.5 VC-T e-POWER Tekna 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 19250,
+          "price": 18850,
           "source": "Motors.co.uk",
           "title": "2022 Nissan X-Trail 1.5 VC-T e-POWER N-Connecta 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 29800,
-          "price": 23500,
+          "price": 23000,
           "source": "Independent Dealer",
           "title": "2022 Nissan X-Trail 1.5 VC-T e-POWER Tekna e-4ORCE 5dr Auto",
           "url": "https://www.independentdealer.co.uk/car-details/202201011234569"

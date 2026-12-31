@@ -32,9 +32,9 @@
         "idealTrim": "Momentum Pro",
         "maxOwners": 2,
         "modelReasoning": "The Volvo V90 is a fantastic choice if you're looking for a safe, comfortable, and practical family estate. It's known for its incredibly supportive seats, refined ride, and a huge boot. Volvo's build quality is solid, and the mild-hybrid engines offer a good balance of performance and fuel economy. It feels premium without being overly flashy, and it's a great long-distance cruiser.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 3-4 year old Volvo V90, like a 2021 Momentum Pro B4 with around 30-50k miles, typically sells for around \u00a320,900. Used car prices have softened a bit since their peak, so you're getting good value for a premium estate. Expect to pay slightly less for a basic Momentum trim or a bit more for a top-spec Inscription or R-Design.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Volvo V90, like a 2021 Momentum Pro B4 with around 30-50k miles, typically sells for around \u00a322,500. Used car prices have softened a bit since their peak, so you're getting good value for a premium estate. Expect to pay slightly less for a basic Momentum trim or a bit more for a top-spec Inscription or R-Design.",
         "runningCosts": "For a 2021 V90 B4 Mild Hybrid Diesel, you're looking at decent running costs. Fuel will be around 14.7p per mile, assuming 48 mpg and diesel at \u00a31.55/litre. Road tax (VED) for a car registered in 2021 will be \u00a3190 per year. Insurance can vary quite a bit, but expect to pay between \u00a3600-\u00a31200 annually depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 20900,
+        "targetPrice": 22500,
         "trimReasoning": "The Momentum Pro trim hits a real sweet spot for value. It builds on the already well-equipped Momentum by adding some lovely extras like a power tailgate, active bending LED headlights, front parking sensors, and often heated rear seats and a heated steering wheel. You get a lot of premium features without jumping to the top-tier Inscription, which can be significantly more expensive for features you might not use daily. It feels luxurious and practical for the price."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Momentum",
           "priceNew": 39500,
-          "priceUsed": 19000
+          "priceUsed": 20450
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Momentum Pro",
           "priceNew": 42500,
-          "priceUsed": 20900
+          "priceUsed": 22500
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Inscription",
           "priceNew": 46000,
-          "priceUsed": 22500
+          "priceUsed": 24200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1850,
+        "annualProjectedLoss": 2013,
         "curve": [
           {
             "percentage": 100,
-            "value": 20900,
+            "value": 22500,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 18392,
+            "value": 19800,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 16553,
+            "value": 17800,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 14898,
+            "value": 16050,
             "year": "2029"
           },
           {
             "percentage": 64,
-            "value": 13408,
+            "value": 14450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old V90 means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart purchase. You'll still see some depreciation, but it's much more manageable than buying new.",
-        "totalValueLostPercent": 36
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 20750,
+          "price": 22350,
           "source": "AutoTrader",
           "title": "2021 Volvo V90 2.0 B4D Momentum Pro Auto (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 49000,
-          "price": 19200,
+          "price": 20650,
           "source": "Motors.co.uk",
           "title": "2021 Volvo V90 2.0 B4D Momentum Automatic 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 55000,
-          "price": 22000,
+          "price": 23700,
           "source": "Independent Dealer",
           "title": "2020 Volvo V90 2.0 B5P Inscription Auto (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-search?make=volvo&year-from=2021"

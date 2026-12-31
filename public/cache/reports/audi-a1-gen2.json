@@ -33,9 +33,9 @@
         "idealTrim": "Sport",
         "maxOwners": 2,
         "modelReasoning": "The Audi A1 is a fantastic choice if you're looking for a premium supermini that feels a bit more special than its rivals. It's built on the same solid platform as the VW Polo, so it's reliable and efficient, but with a much nicer interior and a more upmarket badge. It's great to drive, nimble around town, and comfortable enough for longer journeys. Plus, it holds its value pretty well for a small car.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Audi A1 Sport 1.0 TFSI with around 30-50k miles typically sells for around \u00a314,199. Prices can vary a bit depending on exact mileage, condition, and specific options, but this is a solid benchmark. You might find slightly cheaper SE models or pay a bit more for an S Line.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi A1 Sport 1.0 TFSI with around 30-50k miles typically sells for around \u00a311,250. Prices can vary a bit depending on exact mileage, condition, and specific options, but this is a solid benchmark. You might find slightly cheaper SE models or pay a bit more for an S Line.",
         "runningCosts": "For a 1.0 TFSI petrol engine, you can expect around 50-55 mpg, which works out to about 13p per mile in fuel costs at current petrol prices. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance costs will vary, but expect to pay between \u00a3500-\u00a3900 annually depending on your age, location, and driving history.",
-        "targetPrice": 14199,
+        "targetPrice": 11250,
         "trimReasoning": "The 'Sport' trim hits the sweet spot for the A1. It adds some nice touches over the entry-level SE, like more comfortable sport seats, 16-inch alloy wheels, and the Audi Smartphone Interface (Apple CarPlay/Android Auto), without jumping to the higher price tag and potentially stiffer ride of the S Line. It gives you that premium feel and essential tech without breaking the bank."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE",
           "priceNew": 19000,
-          "priceUsed": 12500
+          "priceUsed": 9900
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "Sport",
           "priceNew": 21000,
-          "priceUsed": 14199
+          "priceUsed": 11250
         },
         {
           "features": [
@@ -79,47 +79,47 @@
           ],
           "name": "S Line",
           "priceNew": 23500,
-          "priceUsed": 16500
+          "priceUsed": 13050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 840,
+        "annualProjectedLoss": 663,
         "curve": [
           {
             "percentage": 100,
-            "value": 14199,
+            "value": 11250,
             "year": "2026"
           },
           {
             "percentage": 92,
-            "value": 13063,
+            "value": 10350,
             "year": "2027"
           },
           {
             "percentage": 85,
-            "value": 12148,
+            "value": 9600,
             "year": "2028"
           },
           {
             "percentage": 80,
-            "value": 11419,
+            "value": 9050,
             "year": "2029"
           },
           {
             "percentage": 76,
-            "value": 10848,
+            "value": 8600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-5 year old Audi A1 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying it now, you're letting the first owner take that hit. From here on, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new.",
-        "totalValueLostPercent": 23.6
+        "totalValueLostPercent": 46
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13995,
+          "price": 11100,
           "source": "AutoTrader",
           "title": "2021 Audi A1 1.0 TFSI Sport 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 14250,
+          "price": 11300,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi A1 25 TFSI Sport Hatchback 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 14799,
+          "price": 11750,
           "source": "Independent Dealer",
           "title": "2021 Audi A1 1.0 TFSI Sport S Tronic (Auto)",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

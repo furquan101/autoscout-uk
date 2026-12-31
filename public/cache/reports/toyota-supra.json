@@ -31,9 +31,9 @@
         "idealTrim": "3.0 Pro",
         "maxOwners": 3,
         "modelReasoning": "The Toyota Supra (A90 generation) is a fantastic sports car that blends iconic styling with serious performance. It shares its platform and engine with the BMW Z4, meaning you get BMW's excellent B58 straight-six engine, which is known for its power and reliability, wrapped in a distinctive Toyota body. It's a proper driver's car, offering a thrilling experience, and while it uses BMW components, Toyota's reputation for build quality still shines through. It's a solid choice if you want a fun, engaging coupe that also benefits from a strong brand image.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a well-maintained 2021 Supra 3.0 Pro with around 30,000-50,000 miles typically sells for around \u00a338,705. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and dealer. You might find slightly cheaper examples if they have higher mileage or minor cosmetic imperfections, but be wary of anything significantly below this price without a clear reason.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Supra 3.0 Pro with around 30,000-50,000 miles typically sells for around \u00a338,500. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and dealer. You might find slightly cheaper examples if they have higher mileage or minor cosmetic imperfections, but be wary of anything significantly below this price without a clear reason.",
         "runningCosts": "Running a Supra isn't cheap, but it's manageable for a performance car. Fuel costs will be around 13-15p per mile (based on ~\u00a31.50/litre petrol and 36 MPG). Road tax (VED) for a 2021 model will be around \u00a3580 annually for the first 5 years from new (due to its new price being over \u00a340k), then it drops to \u00a3190 per year. Insurance will be the biggest variable, expect to pay anywhere from \u00a3800 to \u00a31500+ annually, depending on your age, location, and driving history.",
-        "targetPrice": 38705,
+        "targetPrice": 38500,
         "trimReasoning": "The 3.0 Pro trim is the sweet spot for the Supra. It comes with the more powerful 3.0-litre engine, which is really what this car is all about, and includes desirable features like adaptive suspension, an active differential, and a premium JBL sound system. It offers the full Supra experience without needing to hunt for rare special editions, and it holds its value well. The 2.0-litre is good, but the 3.0-litre engine truly unlocks the car's potential."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "2.0",
           "priceNew": 45000,
-          "priceUsed": 32000
+          "priceUsed": 31850
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "3.0 (Standard)",
           "priceNew": 50000,
-          "priceUsed": 36000
+          "priceUsed": 35800
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "3.0 Pro",
           "priceNew": 53000,
-          "priceUsed": 38705
+          "priceUsed": 38500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3301.25,
+        "annualProjectedLoss": 3288,
         "curve": [
           {
             "percentage": 100,
-            "value": 38705,
+            "value": 38500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 34834,
+            "value": 34650,
             "year": "2027"
           },
           {
             "percentage": 80.1,
-            "value": 31000,
+            "value": 30850,
             "year": "2028"
           },
           {
             "percentage": 72.3,
-            "value": 28000,
+            "value": 27850,
             "year": "2029"
           },
           {
             "percentage": 65.9,
-            "value": 25500,
+            "value": 25350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Supra means you've let the first owner take the biggest hit of depreciation. From this point, the car should hold its value relatively well, especially for a desirable sports car. While it will continue to depreciate, the annual loss will be less steep than in its first few years, making it a smarter buy for long-term ownership.",
-        "totalValueLostPercent": 34.1
+        "totalValueLostPercent": 27
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 37995,
+          "price": 37800,
           "source": "AutoTrader",
           "title": "2021 Toyota Supra 3.0 Pro Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 39500,
+          "price": 39300,
           "source": "Motors.co.uk",
           "title": "Toyota Supra 3.0 Pro 2dr Auto 2021",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 36990,
+          "price": 36800,
           "source": "Independent Dealer",
           "title": "2021 Toyota Supra 3.0 Pro Coupe Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

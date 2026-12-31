@@ -1,6 +1,6 @@
 # Volkswagen Sharan — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Sharan on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Sharan on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-sharan
 
@@ -19,7 +19,7 @@ The Volkswagen Sharan is a fantastic choice if you need serious space and practi
 
 ## What you should pay
 
-Based on current UK market trends (February 2026) and the verified price anchor for a 3-4 year old model, a 2020 Sharan SE Nav 2.0 TDI DSG with around 40,000-60,000 miles should be achievable for around £17,000. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a realistic target. The used market has softened a bit since the pandemic peaks, so there are good deals to be had.
+As a rough estimate, a 2020 Sharan SE Nav 2.0 TDI DSG with around 40,000-60,000 miles should be achievable for around £17,000. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a realistic target. The used market has softened a bit since the pandemic peaks, so there are good deals to be had.
 
 ## Which trim to buy
 

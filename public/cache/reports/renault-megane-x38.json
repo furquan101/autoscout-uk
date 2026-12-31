@@ -33,9 +33,9 @@
         "idealTrim": "Iconic",
         "maxOwners": 2,
         "modelReasoning": "The Renault Megane IV (2016-2024) is a really solid choice if you're looking for a comfortable, stylish, and well-equipped family hatchback without breaking the bank. It offers a smooth ride, a surprisingly spacious interior for its class, and a decent boot. While it might not be as sporty as some rivals, it's a pleasant car to drive daily, especially on longer journeys. The 2021 model is a sweet spot because it benefits from mid-cycle updates, meaning improved tech and refinement, but has already taken the biggest hit on depreciation.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Renault Megane Iconic TCe 115 with around 30,000-50,000 miles should be available for around \u00a310,999. Prices have softened across the used car market, making this a good time to buy. You might find slightly cheaper Play models or pay a bit more for a sportier GT Line, but the Iconic offers the best balance of features and value.",
+        "priceAnalysis": "As a rough estimate, a 2021 Renault Megane Iconic TCe 115 with around 30,000-50,000 miles should be available for around \u00a311,500. Prices have softened across the used car market, making this a good time to buy. You might find slightly cheaper Play models or pay a bit more for a sportier GT Line, but the Iconic offers the best balance of features and value.",
         "runningCosts": "Running a 2021 Renault Megane TCe 115 is pretty reasonable. Fuel costs will be around 14.6p per mile, based on current petrol prices and its 45mpg average. For 10,000 miles a year, that's roughly \u00a31,460. Road tax (VED) for a 2021 model is typically \u00a3180 per year. Insurance will vary a lot depending on your age, location, and driving history, but expect it to be competitive for a family hatchback.",
-        "targetPrice": 10999,
+        "targetPrice": 11500,
         "trimReasoning": "The 'Iconic' trim is definitely the one to go for. It hits that sweet spot between affordability and features. You get a much nicer interior with better materials, a larger touchscreen infotainment system (usually 8.7-inch with sat-nav), automatic climate control, rear parking sensors, and nicer alloy wheels compared to the entry-level Play. It feels a lot more premium without a huge jump in price, making it excellent value on the used market."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Play",
           "priceNew": 20000,
-          "priceUsed": 9200
+          "priceUsed": 9600
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Iconic",
           "priceNew": 22500,
-          "priceUsed": 10999
+          "priceUsed": 11500
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "GT Line",
           "priceNew": 25000,
-          "priceUsed": 12750
+          "priceUsed": 13350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 700,
+        "annualProjectedLoss": 813,
         "curve": [
           {
             "percentage": 0,
-            "value": 10999,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 9.08,
-            "value": 10000,
+            "value": 10450,
             "year": "2027"
           },
           {
             "percentage": 16.36,
-            "value": 9200,
+            "value": 9600,
             "year": "2028"
           },
           {
             "percentage": 22.72,
-            "value": 8500,
+            "value": 8900,
             "year": "2029"
           },
           {
             "percentage": 28.27,
-            "value": 7900,
+            "value": 8250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Megane means you're getting a car that's already gone through its steepest depreciation curve. The initial drop in value from new is significant, but by buying a 3-4 year old model, you're now in the slower depreciation phase. This means you'll lose less money each year compared to buying a newer car, making it a smart financial move.",
-        "totalValueLostPercent": 28.27
+        "totalValueLostPercent": 49
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 10750,
+          "price": 11250,
           "source": "AutoTrader",
           "title": "2021 Renault Megane 1.3 TCe Iconic 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/2021/renault-megane-iconic-birmingham"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 11200,
+          "price": 11700,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Renault Megane 1.3 TCe 115 Iconic Hatchback",
           "url": "https://www.motors.co.uk/car-details/2021/renault-megane-iconic-manchester"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 9995,
+          "price": 10450,
           "source": "Independent Dealer",
           "title": "2021 Renault Megane 1.3 TCe Play 5dr Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/2021/renault-megane-play-bristol"

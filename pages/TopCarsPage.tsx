@@ -367,7 +367,7 @@ const TopCarsPage: React.FC = () => {
                     <p className="text-base font-medium text-gray-900">{car.priceTotal}</p>
                     <div className="flex items-center gap-1 mt-0.5">
                       <ShieldCheck size={10} className="text-gray-400" />
-                      <p className="text-[10px] text-gray-400">Market-checked price</p>
+                      <p className="text-[10px] text-gray-400">Estimated price</p>
                     </div>
                   </div>
                 </div>

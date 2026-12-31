@@ -1,6 +1,6 @@
 # Mazda 6 — Used Car Buying Guide
 
-AutoScout's analysis of the Mazda 6 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mazda 6 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mazda-6
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/mazda-6
 - **Target mileage**: 40,000
 –60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,000
+- **Target price**: £14,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Mazda 6 is a fantastic choice if you're looking for a stylish, reliable, and
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2020 Mazda 6 Sport Nav 2.0 SkyActiv with around 30-50k miles typically sells for about £17,000. This is a sweet spot where the initial depreciation has slowed significantly, offering great value for money. You might find slightly cheaper SE-L models or pay a bit more for the top-spec GT Sport Nav, but £17,000 is a fair target for a well-equipped mid-range model.
+As a rough estimate, a 2020 Mazda 6 Sport Nav 2.0 SkyActiv with around 30-50k miles typically sells for about £14,500. This is a sweet spot where the initial depreciation has slowed significantly, offering great value for money. You might find slightly cheaper SE-L models or pay a bit more for the top-spec GT Sport Nav, but £14,500 is a fair target for a well-equipped mid-range model.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2.0 SkyActiv Petrol engine, you can expect around 40-45 mpg. At current pe
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE-L Nav | £24,995 | £15,500 | 17-inch alloy wheels; LED headlights; 8-inch infotainment with Apple CarPlay/Android Auto |
-| Sport Nav | £27,995 | £17,000 | 19-inch alloy wheels; Bose surround sound system; Heated front seats |
-| GT Sport Nav | £30,995 | £18,500 | Nappa leather upholstery; Ventilated front seats; Heated steering wheel |
+| SE-L Nav | £24,995 | £13,200 | 17-inch alloy wheels; LED headlights; 8-inch infotainment with Apple CarPlay/Android Auto |
+| Sport Nav | £27,995 | £14,500 | 19-inch alloy wheels; Bose surround sound system; Heated front seats |
+| GT Sport Nav | £30,995 | £15,800 | Nappa leather upholstery; Ventilated front seats; Heated steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,000 | 100% |
-| 2027 | £14,500 | 85% |
-| 2028 | £12,500 | 73% |
-| 2029 | £10,800 | 63% |
-| 2030 | £9,500 | 56% |
+| 2026 | £14,500 | 100% |
+| 2027 | £12,350 | 85% |
+| 2028 | £10,650 | 73% |
+| 2029 | £9,200 | 63% |
+| 2030 | £8,100 | 56% |
 
 Buying a 2020 Mazda 6 now means you're getting it past its steepest depreciation curve. The initial big drops in value have already happened, so while it will continue to depreciate, the rate will be much slower. This makes it a smart buy for long-term ownership, as you'll lose less money year-on-year compared to buying a newer model.
 
-Total value lost since new: 44%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

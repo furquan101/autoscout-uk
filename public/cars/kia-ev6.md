@@ -1,6 +1,6 @@
 # Kia EV6 — Used Car Buying Guide
 
-AutoScout's analysis of the Kia EV6 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia EV6 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-ev6
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-ev6
 
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,000
+- **Target price**: £23,000
 
 ## Why this model
 
@@ -22,7 +22,7 @@ The Kia EV6 is a fantastic choice if you're looking for a stylish, practical, an
 
 The used EV market has seen significant adjustments, making the Kia EV6 a much more affordable option now than it was a year or two ago. A 2022 model with around 30,000-50,000 miles is currently a sweet spot, offering excellent value. Our target price of around 
 
-£20,000 reflects the current softening of the market, driven by new car price cuts and increased supply. This is a great price for a car that was significantly more expensive new.
+£23,000 reflects the current softening of the market, driven by new car price cuts and increased supply. This is a great price for a car that was significantly more expensive new.
 
 ## Which trim to buy
 
@@ -59,23 +59,23 @@ Running an EV6 can be incredibly cheap, especially if you can charge at home on 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Air | £45,245 | £18,500 | 19-inch alloy wheels; LED headlights; Dual 12.3-inch curved displays |
-| GT-Line | £48,545 | £20,000 | 20-inch alloy wheels; Sporty exterior styling; GT-Line specific bumpers |
-| GT-Line S | £53,545 | £22,500 | 20-inch alloy wheels (different design); Electric sunroof; Heated rear seats |
+| Air | £45,245 | £21,300 | 19-inch alloy wheels; LED headlights; Dual 12.3-inch curved displays |
+| GT-Line | £48,545 | £23,000 | 20-inch alloy wheels; Sporty exterior styling; GT-Line specific bumpers |
+| GT-Line S | £53,545 | £25,850 | 20-inch alloy wheels (different design); Electric sunroof; Heated rear seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,000 | 100% |
-| 2027 | £17,500 | 87.5% |
-| 2028 | £15,500 | 77.5% |
-| 2029 | £13,800 | 69% |
-| 2030 | £12,300 | 61.5% |
+| 2026 | £23,000 | 100% |
+| 2027 | £20,150 | 87.5% |
+| 2028 | £17,850 | 77.5% |
+| 2029 | £15,850 | 69% |
+| 2030 | £14,150 | 61.5% |
 
 The Kia EV6 has already experienced its steepest depreciation curve in its first few years. Buying a 2022 model in 2026 means you're getting it after this initial drop, making it a 'sweet spot' for value retention going forward. While it will continue to depreciate, the rate should be more gradual compared to buying new, meaning you'll lose less money proportionally over your ownership period.
 
-Total value lost since new: 38.5%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

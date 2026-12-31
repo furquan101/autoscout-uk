@@ -33,9 +33,9 @@
         "idealTrim": "Excel",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Proace Verso is a fantastic choice if you need serious space and practicality. It's essentially a rebadged version of the Citro\u00ebn Dispatch/Peugeot Expert/Vauxhall Vivaro Life, but with Toyota's excellent warranty and quality control backing it up. It's super versatile, great for large families, or even as a comfortable executive shuttle. You get a smooth ride, decent fuel economy from the diesel engines, and a really flexible interior with plenty of seating options. It's a solid, dependable workhorse that doesn't feel too much like a commercial van inside.",
-        "priceAnalysis": "Based on the current UK market in February 2026, a 2021 Toyota Proace Verso Excel 1.5D with around 30,000-50,000 miles should realistically be bought for around \u00a319,000. Prices have softened a bit since the peak, so there's room to negotiate, but Toyota models generally hold their value well. Expect to pay a bit less for lower trims like Shuttle or Design, and slightly more for very low mileage or the more powerful 2.0D engine.",
+        "priceAnalysis": "As a rough estimate, a 2021 Toyota Proace Verso Excel 1.5D with around 30,000-50,000 miles should realistically be bought for around \u00a315,500. Prices have softened a bit since the peak, so there's room to negotiate, but Toyota models generally hold their value well. Expect to pay a bit less for lower trims like Shuttle or Design, and slightly more for very low mileage or the more powerful 2.0D engine.",
         "runningCosts": "Running costs for a 2021 1.5D Proace Verso are pretty reasonable for its size. Fuel will be your biggest expense, averaging around 15p per mile based on 48 mpg and current diesel prices. Road tax (VED) for a 2021 diesel will be around \u00a3190 per year. Insurance can vary a lot, but budget for roughly \u00a3650 per year for a typical family policy. Servicing costs are generally competitive, especially with Toyota's network.",
-        "targetPrice": 19000,
+        "targetPrice": 15500,
         "trimReasoning": "The Excel trim is definitely the sweet spot for the Proace Verso. It comes packed with features that make a huge difference for comfort and convenience, like leather upholstery, a panoramic roof, satellite navigation, and often power-sliding doors. These aren't just luxuries; they genuinely enhance the experience for passengers and make it feel much more premium than a basic van-derived MPV. It also tends to hold its value better than the lower trims due to its desirability."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Shuttle",
           "priceNew": 32000,
-          "priceUsed": 16500
+          "priceUsed": 13450
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Design",
           "priceNew": 36000,
-          "priceUsed": 18000
+          "priceUsed": 14700
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "Excel",
           "priceNew": 40000,
-          "priceUsed": 19500
+          "priceUsed": 15900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1600,
+        "annualProjectedLoss": 1338,
         "curve": [
           {
             "percentage": 100,
-            "value": 19000,
+            "value": 15500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 17100,
+            "value": 13950,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 15390,
+            "value": 12550,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 13851,
+            "value": 11300,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 12466,
+            "value": 10150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model now means you're getting a car that's already taken the biggest hit in depreciation. The initial drop from new is significant, but by buying a 3-5 year old model, you're entering the market at a point where the value loss slows down considerably. This means you'll lose less money year-on-year compared to buying new, making it a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 34.39
+        "totalValueLostPercent": 61
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 18750,
+          "price": 15300,
           "source": "AutoTrader",
           "title": "2021 Toyota Proace Verso 1.5D Design 9 Seat MPV",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 19200,
+          "price": 15650,
           "source": "Motors.co.uk",
           "title": "2021 Toyota Proace Verso 2.0D Excel 8 Seat Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 17995,
+          "price": 14700,
           "source": "Independent Dealer",
           "title": "2021 Toyota Proace Verso 1.5D Shuttle 9 Seat",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

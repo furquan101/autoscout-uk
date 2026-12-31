@@ -1,6 +1,6 @@
 # Mercedes GLC — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes GLC on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes GLC on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-glc
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-glc
 - **Ideal trim**: AMG Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,694
+- **Target price**: £24,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes GLC is a fantastic choice if you're looking for a premium SUV that 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mercedes GLC 300d AMG Line with around 40,000-50,000 miles should be around £26,694. Prices can vary a bit depending on specific options, condition, and exact mileage, but this is a solid benchmark. Be prepared to negotiate slightly, but don't expect huge discounts on well-maintained examples.
+As a rough estimate, a 2021 Mercedes GLC 300d AMG Line with around 40,000-50,000 miles should be around £24,000. Prices can vary a bit depending on specific options, condition, and exact mileage, but this is a solid benchmark. Be prepared to negotiate slightly, but don't expect huge discounts on well-maintained examples.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ For a 2021 GLC 300d, fuel costs will be around 16-18p per mile (based on ~£1.50
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| GLC 220d 4MATIC SE | £40,000 | £23,000 | 17-inch alloy wheels; LED headlights; Heated front seats |
-| GLC 300d 4MATIC AMG Line | £46,000 | £26,694 | AMG body styling; 19-inch AMG alloy wheels; Sports suspension |
-| GLC 300d 4MATIC AMG Line Premium Plus | £52,000 | £30,500 | All AMG Line features; 20-inch alloy wheels; Panoramic glass sunroof |
+| GLC 220d 4MATIC SE | £40,000 | £20,700 | 17-inch alloy wheels; LED headlights; Heated front seats |
+| GLC 300d 4MATIC AMG Line | £46,000 | £24,000 | AMG body styling; 19-inch AMG alloy wheels; Sports suspension |
+| GLC 300d 4MATIC AMG Line Premium Plus | £52,000 | £27,400 | All AMG Line features; 20-inch alloy wheels; Panoramic glass sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,694 | 100% |
-| 2027 | £24,025 | 90% |
-| 2028 | £21,622 | 81% |
-| 2029 | £19,676 | 73.7% |
-| 2030 | £18,102 | 67.8% |
+| 2026 | £24,000 | 100% |
+| 2027 | £21,600 | 90% |
+| 2028 | £19,450 | 81% |
+| 2029 | £17,700 | 73.7% |
+| 2030 | £16,300 | 67.8% |
 
 Buying a 3-4 year old Mercedes GLC like the 2021 model is a smart move because the steepest part of its depreciation curve has already passed. New cars lose a huge chunk of their value in the first few years, so by buying used, you're letting someone else take that initial hit. From this point, the depreciation slows down, meaning you'll lose less money year-on-year compared to buying new or a much younger used model.
 

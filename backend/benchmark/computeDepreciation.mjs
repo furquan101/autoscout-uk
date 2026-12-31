@@ -414,6 +414,7 @@ export function buildDepreciationData(
       externalCitedRetainedPct: valueCitation?.citedRetainedPct ?? null,
       msrpYear: msrp.msrpYear,
       atMedian: result.atMedian,
+      estimatedUsedPrice: result.atMedian,
       retainedPct,
       depreciationPct,
       priceSampleSize: result.priceCount ?? null,

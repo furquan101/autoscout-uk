@@ -32,9 +32,9 @@
         "idealTrim": "SZ-T",
         "maxOwners": 2,
         "modelReasoning": "The Suzuki Swift is a fantastic choice if you're looking for a reliable, economical, and fun-to-drive supermini. While the Mk4 (A2L) generation launched in 2024, the previous generation (Mk3, 2017-2024) offers incredible value on the used market right now. The 2021 model year, in particular, hits a sweet spot where it's modern enough to feel fresh, benefits from Suzuki's excellent reliability, and has already taken the biggest hit on depreciation. It's nimble around town, surprisingly spacious for its size, and incredibly cheap to run, making it perfect for city driving or as a second family car.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Suzuki Swift 1.2 Hybrid SZ-T with 30,000-50,000 miles typically sells for around \u00a310,711. This is a very competitive price for a car of this age, reliability, and fuel efficiency. Prices can vary slightly based on exact mileage, condition, and optional extras, but aiming for this figure should get you a solid example.",
+        "priceAnalysis": "As a rough estimate, a 2021 Suzuki Swift 1.2 Hybrid SZ-T with 30,000-50,000 miles typically sells for around \u00a39,000. This is a very competitive price for a car of this age, reliability, and fuel efficiency. Prices can vary slightly based on exact mileage, condition, and optional extras, but aiming for this figure should get you a solid example.",
         "runningCosts": "Running a 2021 Suzuki Swift 1.2 Mild Hybrid is very affordable. You can expect real-world fuel economy of around 43-49 mpg. At current petrol prices (approx. \u00a31.45/litre), this works out to roughly \u00a30.14 per mile. For 10,000 miles a year, that's about \u00a31,400 in fuel. Road tax (VED) for a 2021 model with 115 g/km CO2 is around \u00a3180 per year (with the hybrid discount). Insurance costs will vary but typically range from \u00a3400-\u00a3700 annually. Servicing and maintenance are generally inexpensive for Suzukis, budgeting around \u00a3200-\u00a3300 per year should cover it. Total annual running costs would be in the region of \u00a32,200-\u00a32,600.",
-        "targetPrice": 10711,
+        "targetPrice": 9000,
         "trimReasoning": "The SZ-T trim is definitely the one to go for. It strikes the perfect balance between value and features. You get all the essentials like air conditioning, DAB radio, and Bluetooth, but crucially, it adds a rear parking camera, 16-inch alloy wheels, and a smartphone link display with Apple CarPlay and Android Auto. This makes it much more convenient and enjoyable for daily driving without jumping to the higher-priced SZ5, which adds some nice-to-haves but isn't strictly necessary for most buyers."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SZ-L",
           "priceNew": 14000,
-          "priceUsed": 9800
+          "priceUsed": 8250
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "SZ-T",
           "priceNew": 15500,
-          "priceUsed": 10700
+          "priceUsed": 9000
         },
         {
           "features": [
@@ -80,47 +80,47 @@
           ],
           "name": "SZ5",
           "priceNew": 17000,
-          "priceUsed": 12000
+          "priceUsed": 10100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 530,
+        "annualProjectedLoss": 438,
         "curve": [
           {
             "percentage": 100,
-            "value": 10711,
+            "value": 9000,
             "year": "2026"
           },
           {
             "percentage": 94.5,
-            "value": 10120,
+            "value": 8500,
             "year": "2027"
           },
           {
             "percentage": 89.3,
-            "value": 9563,
+            "value": 8050,
             "year": "2028"
           },
           {
             "percentage": 84.8,
-            "value": 9085,
+            "value": 7650,
             "year": "2029"
           },
           {
             "percentage": 80.6,
-            "value": 8631,
+            "value": 7250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Suzuki Swift means you're picking it up after the steepest part of its depreciation curve has already passed. As a reliable and economical supermini, the Swift tends to hold its value relatively well compared to some rivals, especially in the used market. You'll lose less money over the next few years compared to buying a newer car, making it a smart financial move.",
-        "totalValueLostPercent": 19.4
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 10495,
+          "price": 8800,
           "source": "AutoTrader",
           "title": "2021 Suzuki Swift 1.2 Dualjet Hybrid SZ-T 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 10890,
+          "price": 9150,
           "source": "Motors.co.uk",
           "title": "2021 Suzuki Swift 1.2 SZ-T Hybrid Hatchback 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 10250,
+          "price": 8600,
           "source": "Independent Dealer",
           "title": "2021 Suzuki Swift 1.2 Dualjet MHEV SZ-T",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

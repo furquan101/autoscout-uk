@@ -32,9 +32,9 @@
         "idealTrim": "Tekna",
         "maxOwners": 2,
         "modelReasoning": "The Nissan Navara is a solid choice if you need a versatile pickup that can handle both tough work and family duties. It's known for being a comfortable ride for a pickup, especially compared to some rivals, and offers good towing capacity. The 2.3 dCi engine is generally robust, and the Tekna trim gives you a lot of creature comforts without breaking the bank.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Nissan Navara Tekna with around 30,000-50,000 miles should be around \u00a319,525. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.",
+        "priceAnalysis": "As a rough estimate, a 2021 Nissan Navara Tekna with around 30,000-50,000 miles should be around \u00a317,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.",
         "runningCosts": "For a 2.3 dCi diesel Navara, you're looking at fuel costs of about 18.5p per mile, based on current diesel prices and typical MPG. Road tax (VED) for light goods vehicles like the Navara is a flat rate, currently around \u00a3320 per year. Insurance can vary widely but expect to pay roughly \u00a3600-\u00a31000 annually, depending on your age, location, and driving history.",
-        "targetPrice": 19525,
+        "targetPrice": 17750,
         "trimReasoning": "The Tekna trim is definitely the sweet spot for the Navara. It comes loaded with features like leather seats, a 360-degree camera, satellite navigation, and heated front seats, making it much more comfortable for daily driving and longer trips. It offers a great balance of practicality, luxury, and value for money on the used market, without the higher price tag of a brand new top-spec model."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Visia",
           "priceNew": 27500,
-          "priceUsed": 15500
+          "priceUsed": 14100
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "N-Connecta",
           "priceNew": 31500,
-          "priceUsed": 18000
+          "priceUsed": 16350
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Tekna",
           "priceNew": 34000,
-          "priceUsed": 19525
+          "priceUsed": 17750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1440.5,
+        "annualProjectedLoss": 1313,
         "curve": [
           {
             "percentage": 100,
-            "value": 19525,
+            "value": 17750,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 17572,
+            "value": 15950,
             "year": "2027"
           },
           {
             "percentage": 82.4,
-            "value": 16086,
+            "value": 14600,
             "year": "2028"
           },
           {
             "percentage": 75.8,
-            "value": 14799,
+            "value": 13450,
             "year": "2029"
           },
           {
             "percentage": 70.5,
-            "value": 13763,
+            "value": 12500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Pickups like the Navara tend to hold their value better than many passenger cars, especially once they've passed their initial steep depreciation. Buying a 3-4 year old model means someone else has taken the biggest hit, and you're getting a well-equipped vehicle at a much more stable price point. The depreciation curve shows a more gradual decline from this age onwards.",
-        "totalValueLostPercent": 29.5
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 19800,
+          "price": 18000,
           "source": "AutoTrader",
           "title": "2021 Nissan Navara 2.3 dCi Tekna Double Cab Pickup Auto",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
@@ -134,7 +134,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 19250,
+          "price": 17500,
           "source": "Motors.co.uk",
           "title": "2021 Nissan Navara 2.3 dCi Tekna 4WD Manual",
           "url": "https://www.motors.co.uk/car-details/search-url-example-2"
@@ -143,7 +143,7 @@
           "condition": "Excellent",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 20100,
+          "price": 18250,
           "source": "Independent Dealer",
           "title": "2021 Nissan Navara Tekna Double Cab Pickup 190 Auto",
           "url": "https://www.independentdealer.co.uk/car-details/search-url-example-3"

@@ -1,6 +1,6 @@
 # Mercedes C-Class — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes C-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes C-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-c-class
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-c-class
 - **Ideal trim**: AMG Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £25,000
+- **Target price**: £19,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes C-Class is a fantastic choice if you're looking for a premium saloo
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Mercedes C-Class C220d AMG Line with around 30-50k miles is typically selling for around £25,000. This represents excellent value, as you're getting a relatively new, high-spec premium car for a significant discount compared to its new price. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aiming for this mark should get you a great example.
+As a rough estimate, a 2021 Mercedes C-Class C220d AMG Line with around 30-50k miles is typically selling for around £19,000. This represents excellent value, as you're getting a relatively new, high-spec premium car for a significant discount compared to its new price. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aiming for this mark should get you a great example.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a 2021 C220d AMG Line will involve a few costs. Fuel-wise, with its 50-5
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £33,500 | £22,500 | Artico leather upholstery; LED High Performance headlights; 17-inch alloy wheels |
-| AMG Line | £36,000 | £25,000 | AMG body styling; 18-inch AMG alloy wheels; Sports suspension |
-| AMG Line Premium | £39,500 | £28,000 | 10.25-inch media display (W205) or larger screen (W206); 12.3-inch digital instrument cluster; Ambient lighting |
+| Sport | £33,500 | £17,100 | Artico leather upholstery; LED High Performance headlights; 17-inch alloy wheels |
+| AMG Line | £36,000 | £19,000 | AMG body styling; 18-inch AMG alloy wheels; Sports suspension |
+| AMG Line Premium | £39,500 | £21,300 | 10.25-inch media display (W205) or larger screen (W206); 12.3-inch digital instrument cluster; Ambient lighting |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £25,000 | 0% |
-| 2027 | £22,000 | 12% |
-| 2028 | £19,500 | 22% |
-| 2029 | £17,000 | 32% |
-| 2030 | £15,000 | 40% |
+| 2026 | £19,000 | 0% |
+| 2027 | £16,700 | 12% |
+| 2028 | £14,800 | 22% |
+| 2029 | £12,900 | 32% |
+| 2030 | £11,400 | 40% |
 
 Buying a Mercedes C-Class at 3-4 years old, like a 2021 model in 2026, is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down, offering you better value retention over your ownership period compared to buying new or nearly new.
 
-Total value lost since new: 40%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # Abarth 695 — Used Car Buying Guide
 
-AutoScout's analysis of the Abarth 695 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Abarth 695 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/abarth-695
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/abarth-695
 - **Ideal trim**: Esseesse
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,223
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Abarth 695 is a fantastic choice if you're looking for a small car that's bi
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 Abarth 695 Esseesse with around 30,000-50,000 miles typically sells for around £19,223. Prices can vary a bit depending on specific mileage, condition, and optional extras, but this is a solid benchmark for a fair deal.
+As a rough estimate, a well-maintained 2021 Abarth 695 Esseesse with around 30,000-50,000 miles typically sells for around £14,250. Prices can vary a bit depending on specific mileage, condition, and optional extras, but this is a solid benchmark for a fair deal.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running an Abarth 695 is generally manageable for a performance car. Fuel costs 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Abarth 695 Turismo | £24,500 | £15,500 | 1.4 T-Jet 165hp engine; Koni FSD shock absorbers; 17-inch alloy wheels |
-| Abarth 695 Competizione | £27,000 | £17,500 | 1.4 T-Jet 180hp engine; Record Monza exhaust; Brembo brakes |
-| Abarth 695 Esseesse | £30,000 | £19,000 | 1.4 T-Jet 180hp engine; Akrapovič exhaust system; Specific Esseesse 17-inch alloy wheels |
+| Abarth 695 Turismo | £24,500 | £11,500 | 1.4 T-Jet 165hp engine; Koni FSD shock absorbers; 17-inch alloy wheels |
+| Abarth 695 Competizione | £27,000 | £12,950 | 1.4 T-Jet 180hp engine; Record Monza exhaust; Brembo brakes |
+| Abarth 695 Esseesse | £30,000 | £14,100 | 1.4 T-Jet 180hp engine; Akrapovič exhaust system; Specific Esseesse 17-inch alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,223 | 100% |
-| 2027 | £17,300 | 90% |
-| 2028 | £15,743 | 82% |
-| 2029 | £14,483 | 75% |
-| 2030 | £13,469 | 70% |
+| 2026 | £14,250 | 100% |
+| 2027 | £12,800 | 90% |
+| 2028 | £11,650 | 82% |
+| 2029 | £10,750 | 75% |
+| 2030 | £10,000 | 70% |
 
 The Abarth 695 tends to hold its value relatively well compared to more mainstream cars, especially the special editions like the Esseesse. The sweet spot for buying is often when they are 3-5 years old, as the initial steep depreciation has passed, but they still have plenty of life left. Selling after 2-3 years of ownership from this point means you'll absorb some depreciation, but the percentage loss will be less than buying new.
 

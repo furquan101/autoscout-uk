@@ -1,6 +1,6 @@
 # Honda e — Used Car Buying Guide
 
-AutoScout's analysis of the Honda e on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Honda e on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/honda-e
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/honda-e
 - **Ideal trim**: Advance
 - **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,000
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Honda e is a fantastic choice if you're looking for a stylish, quirky, and w
 
 ## What you should pay
 
-Used Honda e prices have fallen significantly in line with the broader EV market, making them a great value buy right now. A 2020-2021 Advance model with around 30-40k miles is typically found for about £12,000. This is a sweet spot, as the initial depreciation hit has been absorbed. The 28.5kWh usable battery, being liquid-cooled, maintains its health well, with typical 5-year-old models expected to retain around 91% State of Health (SoH), or about 25.94kWh remaining. This means you're getting a reliable battery that's still very capable for its intended city use.
+Used Honda e prices have fallen significantly in line with the broader EV market, making them a great value buy right now. A 2020-2021 Advance model with around 30-40k miles is typically found for about £11,500. This is a sweet spot, as the initial depreciation hit has been absorbed. The 28.5kWh usable battery, being liquid-cooled, maintains its health well, with typical 5-year-old models expected to retain around 91% State of Health (SoH), or about 25.94kWh remaining. This means you're getting a reliable battery that's still very capable for its intended city use.
 
 ## Which trim to buy
 
@@ -46,18 +46,18 @@ Running a Honda e is very affordable, especially if you can charge at home. Base
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Honda e (Base) | £26,160 | £10,500 | 16" alloy wheels; Single pedal driving; 8.8" driver display |
-| Honda e Advance | £28,660 | £12,000 | All Base features; 17" alloy wheels; More powerful 152hp motor |
+| Honda e (Base) | £26,160 | £10,050 | 16" alloy wheels; Single pedal driving; 8.8" driver display |
+| Honda e Advance | £28,660 | £11,500 | All Base features; 17" alloy wheels; More powerful 152hp motor |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,000 | 100% |
-| 2027 | £9,800 | 81.7% |
-| 2028 | £8,000 | 66.7% |
-| 2029 | £6,500 | 54.2% |
-| 2030 | £5,500 | 45.8% |
+| 2026 | £11,500 | 100% |
+| 2027 | £9,400 | 81.7% |
+| 2028 | £7,650 | 66.7% |
+| 2029 | £6,250 | 54.2% |
+| 2030 | £5,250 | 45.8% |
 
 The Honda e has already taken a significant depreciation hit since new, especially with the general softening of the used EV market. Buying a 2020-2021 model now means you're entering the market at a 'sweet spot' where the steepest part of the depreciation curve has passed. While it will continue to lose value, the rate should be more gradual, offering good value retention for its segment over the next few years.
 

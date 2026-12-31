@@ -32,9 +32,9 @@
         "idealTrim": "Exclusive 1.5 T-GDI",
         "maxOwners": 2,
         "modelReasoning": "The MG HS is a fantastic choice if you're looking for a spacious, well-equipped family SUV without breaking the bank. It offers incredible value for money, especially on the used market, and comes with a generous 7-year/80,000-mile warranty from new, which often transfers to subsequent owners, giving you peace of mind. It's comfortable, practical, and has a decent amount of tech for the price. While it might not have the premium feel of some European rivals, it more than makes up for it with its affordability and features.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 MG HS Exclusive 1.5 T-GDI with around 30-50k miles typically sells for around \u00a316,000. This is an excellent price for a relatively new, well-specified SUV, significantly less than its new price and often undercutting comparable models from more established brands. Prices can vary by about \u00b115% depending on exact mileage, condition, and specific optional extras.",
+        "priceAnalysis": "As a rough estimate, a 2021 MG HS Exclusive 1.5 T-GDI with around 30-50k miles typically sells for around \u00a312,750. This is an excellent price for a relatively new, well-specified SUV, significantly less than its new price and often undercutting comparable models from more established brands. Prices can vary by about \u00b115% depending on exact mileage, condition, and specific optional extras.",
         "runningCosts": "For the 1.5 T-GDI petrol model, you can expect fuel costs of around 18p per mile, assuming petrol at \u00a31.50/litre and achieving roughly 38 mpg. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs are generally competitive for the HS, typically ranging from \u00a3500-\u00a3800 annually, depending on your personal circumstances and no-claims bonus. Servicing costs are also reasonable, and MG offers competitive service plans.",
-        "targetPrice": 16000,
+        "targetPrice": 12750,
         "trimReasoning": "The Exclusive trim is definitely the sweet spot for the MG HS. It builds on the already well-equipped Excite by adding some really desirable features like a panoramic sunroof, leather-style upholstery, a larger 10.1-inch infotainment screen, and a power tailgate. These additions significantly enhance the comfort and convenience without pushing the price up too much, offering the best balance of features and value on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Excite 1.5 T-GDI",
           "priceNew": 21000,
-          "priceUsed": 14750
+          "priceUsed": 11750
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Exclusive 1.5 T-GDI",
           "priceNew": 23000,
-          "priceUsed": 16000
+          "priceUsed": 12750
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Trophy 1.5 T-GDI",
           "priceNew": 25000,
-          "priceUsed": 17250
+          "priceUsed": 13750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1925,
+        "annualProjectedLoss": 1538,
         "curve": [
           {
             "percentage": 0,
-            "value": 16000,
+            "value": 12750,
             "year": "2026"
           },
           {
             "percentage": 13.75,
-            "value": 13800,
+            "value": 11000,
             "year": "2027"
           },
           {
             "percentage": 14.5,
-            "value": 11800,
+            "value": 9400,
             "year": "2028"
           },
           {
             "percentage": 16.1,
-            "value": 9900,
+            "value": 7900,
             "year": "2029"
           },
           {
             "percentage": 16.2,
-            "value": 8300,
+            "value": 6600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 MG HS in 2026 means you're picking it up when it's around 5 years old. This is often the sweet spot for depreciation, as the steepest drops in value have already occurred during its first few years. You benefit from a significantly lower purchase price compared to new, while still getting a relatively modern car with potentially some manufacturer warranty remaining, offering a good balance of value and longevity.",
-        "totalValueLostPercent": 48.125
+        "totalValueLostPercent": 45
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 15750,
+          "price": 12550,
           "source": "AutoTrader",
           "title": "2021 MG HS 1.5 T-GDI Exclusive 5dr Petrol SUV",
           "url": "https://www.autotrader.co.uk/car-details/2021/mg/hs/exclusive/petrol/birmingham"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45200,
-          "price": 14995,
+          "price": 11950,
           "source": "Motors.co.uk Dealer",
           "title": "MG HS 1.5 T-GDI Excite SUV 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/2021/mg/hs/excite/petrol/manchester"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32100,
-          "price": 16990,
+          "price": 13550,
           "source": "Independent Dealer",
           "title": "2021 MG HS 1.5 T-GDI Trophy 5dr Petrol Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021/mg/hs/trophy/petrol/london"

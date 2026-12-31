@@ -1,6 +1,6 @@
 # DS 7 Crossback — Used Car Buying Guide
 
-AutoScout's analysis of the DS 7 Crossback on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the DS 7 Crossback on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ds-7-crossback
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ds-7-crossback
 - **Ideal trim**: Performance Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,000
+- **Target price**: £16,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The DS 7 Crossback is a stylish and comfortable SUV that offers a touch of Frenc
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 DS 7 Crossback 1.5 BlueHDi Performance Line with 30-50k miles typically sells for around £22,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a strong target.
+As a rough estimate, a 2021 DS 7 Crossback 1.5 BlueHDi Performance Line with 30-50k miles typically sells for around £16,250. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a strong target.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 1.5 BlueHDi diesel, you're looking at decent fuel economy, around 55-58 mp
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Elegance | £31,500 | £19,500 | 18-inch alloy wheels; DS Connect Nav; Rear parking sensors |
-| Performance Line | £34,500 | £22,000 | 19-inch 'Beijing' alloy wheels; Alcantara interior trim; DS Active LED Vision headlights |
-| Prestige | £37,500 | £24,500 | 20-inch 'Tokyo' alloy wheels; Leather upholstery; Electric front seats with massage function |
+| Elegance | £31,500 | £14,400 | 18-inch alloy wheels; DS Connect Nav; Rear parking sensors |
+| Performance Line | £34,500 | £16,250 | 19-inch 'Beijing' alloy wheels; Alcantara interior trim; DS Active LED Vision headlights |
+| Prestige | £37,500 | £18,100 | 20-inch 'Tokyo' alloy wheels; Leather upholstery; Electric front seats with massage function |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,000 | 100% |
-| 2027 | £19,360 | 88% |
-| 2028 | £17,424 | 79.2% |
-| 2029 | £15,856 | 71.3% |
-| 2030 | £14,588 | 64.1% |
+| 2026 | £16,250 | 100% |
+| 2027 | £14,300 | 88% |
+| 2028 | £12,850 | 79.2% |
+| 2029 | £11,700 | 71.3% |
+| 2030 | £10,800 | 64.1% |
 
 Buying a 2021 model means you're getting a car that's already taken the steepest hit in depreciation. The initial years are when cars lose the most value, so by picking a 5-year-old model, you're letting the first owner absorb that cost. From here, the depreciation curve flattens out, meaning your car will hold its value more steadily over the next few years.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

@@ -31,17 +31,17 @@
         "idealTrim": "Performance Line",
         "maxOwners": 2,
         "modelReasoning": "The DS 3 Crossback is a stylish and distinctive compact SUV that stands out from the crowd. It offers a comfortable ride, a well-appointed interior with a premium feel for its class, and decent fuel economy from the 1.2 PureTech petrol engine. It's a good choice if you want something a bit different from the usual suspects like a Puma or Juke, with a focus on design and comfort.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2022 DS 3 Crossback 1.2 PureTech Performance Line with around 30,000-50,000 miles should be around \n\n16,000. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. Be wary of anything significantly cheaper without a good reason.",
+        "priceAnalysis": "As a rough estimate, a 2022 DS 3 Crossback 1.2 PureTech Performance Line with around 30,000-50,000 miles should be around \n\n16,000. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. Be wary of anything significantly cheaper without a good reason.",
         "runningCosts": "For a 1.2 PureTech petrol model, you can expect around 45-55 mpg, which works out to roughly 13-15 pence per mile for fuel at current prices. Road tax (VED) for a 2022 petrol car is \n\n190 per year. Insurance costs will vary widely based on your age, location, and driving history, but budget for \n\n400-\n\n700 annually for a typical driver.",
-        "targetPrice": 16000,
+        "targetPrice": 13250,
         "trimReasoning": "The Performance Line trim is often the sweet spot for the DS 3 Crossback. It gives you those sporty looks with black alloy wheels, contrasting roof, and Alcantara interior accents, making it feel much more special than the entry-level models, without pushing the price too high like the top-spec Ultra Prestige. You get a great balance of style, features, and value."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
@@ -58,7 +58,7 @@
           ],
           "name": "Elegance PureTech 100",
           "priceNew": 22000,
-          "priceUsed": 9000
+          "priceUsed": 7450
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Performance Line PureTech 130",
           "priceNew": 25000,
-          "priceUsed": 11000
+          "priceUsed": 9100
         },
         {
           "features": [
@@ -87,35 +87,35 @@
           ],
           "name": "Ultra Prestige PureTech 130",
           "priceNew": 28000,
-          "priceUsed": 13000
+          "priceUsed": 10750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1200,
+        "annualProjectedLoss": 988,
         "curve": [
           {
             "percentage": 100,
-            "value": 16000,
+            "value": 13250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 14400,
+            "value": 11950,
             "year": "2027"
           },
           {
             "percentage": 81.9,
-            "value": 13100,
+            "value": 10850,
             "year": "2028"
           },
           {
             "percentage": 75.3,
-            "value": 12050,
+            "value": 10000,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 11200,
+            "value": 9300,
             "year": "2030"
           }
         ],
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 15800,
+          "price": 13100,
           "source": "AutoTrader",
           "title": "2022 DS 3 Crossback 1.2 PureTech Performance Line",
           "url": "https://www.autotrader.co.uk/car-details/DS3-Crossback-2022-Petrol-PerformanceLine"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 15500,
+          "price": 12850,
           "source": "Motors.co.uk Dealer",
           "title": "2022 DS 3 Crossback 1.2 PureTech Performance Line",
           "url": "https://www.motors.co.uk/car-details/DS3-Crossback-2022-Petrol-PerformanceLine"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 16200,
+          "price": 13400,
           "source": "Independent Dealer",
           "title": "2022 DS 3 Crossback 1.2 PureTech Performance Line",
           "url": "https://www.cargurus.co.uk/car-details/DS3-Crossback-2022-Petrol-PerformanceLine"
@@ -155,8 +155,8 @@
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

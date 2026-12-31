@@ -34,9 +34,9 @@
         "idealTrim": "R-Dynamic SE D200",
         "maxOwners": 2,
         "modelReasoning": "The Jaguar XF, particularly the 2020 model from the second generation, is a fantastic choice if you're looking for a premium saloon that stands out from the usual German crowd. It offers a brilliant blend of elegant styling, a comfortable and luxurious interior, and genuinely engaging driving dynamics. By buying a 3-4 year old model like the 2020, you're letting someone else take the biggest hit on depreciation, making it excellent value for money. The D200 diesel engine is smooth, refined, and offers a good balance of performance and fuel economy for longer journeys.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Jaguar XF R-Dynamic SE D200 with around 30,000-50,000 miles typically sells for around \u00a318,393. This represents a significant saving over new and offers a lot of car for your money compared to its German rivals at a similar age and mileage. Prices can vary by a few thousand pounds depending on specific condition, optional extras, and exact mileage, but aim for this figure as a strong starting point.",
+        "priceAnalysis": "As a rough estimate, a 2020 Jaguar XF R-Dynamic SE D200 with around 30,000-50,000 miles typically sells for around \u00a317,000. This represents a significant saving over new and offers a lot of car for your money compared to its German rivals at a similar age and mileage. Prices can vary by a few thousand pounds depending on specific condition, optional extras, and exact mileage, but aim for this figure as a strong starting point.",
         "runningCosts": "Running costs for the D200 diesel are quite reasonable for a premium car. Fuel will be around 15p per mile, assuming current diesel prices and an average of 48 mpg. Road tax (VED) for a 2020 model will be around \u00a3180 per year. Insurance can be moderate to high, depending on your age, location, and driving history, so always get a quote before buying. Servicing costs are in line with other premium brands.",
-        "targetPrice": 18393,
+        "targetPrice": 17000,
         "trimReasoning": "The R-Dynamic SE D200 trim is the sweet spot for the XF. It gives you that sporty R-Dynamic styling with more aggressive bumpers and side skirts, along with upgraded alloy wheels, which really enhances the car's visual appeal. The 'SE' part means you get a good level of standard equipment, including a larger infotainment screen, leather upholstery, heated seats, and advanced driver assistance features, without pushing the price too high. The D200 engine is powerful enough for most situations while still being economical, making it a great all-rounder."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Prestige D200",
           "priceNew": 39500,
-          "priceUsed": 16950
+          "priceUsed": 15650
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "R-Dynamic SE D200",
           "priceNew": 44000,
-          "priceUsed": 18393
+          "priceUsed": 17000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Portfolio D200",
           "priceNew": 49000,
-          "priceUsed": 20500
+          "priceUsed": 18950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1549.5,
+        "annualProjectedLoss": 1438,
         "curve": [
           {
             "percentage": 100,
-            "value": 18393,
+            "value": 17000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 16185,
+            "value": 14950,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 14567,
+            "value": 13450,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 13256,
+            "value": 12250,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 12195,
+            "value": 11250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The sweet spot for buying a used Jaguar XF is typically when it's around 3-4 years old. At this point, the initial steep depreciation from new has already occurred, meaning you get a significantly lower purchase price. While premium cars like the XF do continue to depreciate, the rate slows down considerably after this initial period. This means you're buying at a point where you get maximum value for your money and a more stable ownership cost in terms of depreciation.",
-        "totalValueLostPercent": 33.7
+        "totalValueLostPercent": 61
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 17995,
+          "price": 16650,
           "source": "AutoTrader",
           "title": "2020 Jaguar XF 2.0d R-Dynamic SE Auto (204ps)",
           "url": "https://www.autotrader.co.uk/car-details/2020/jaguar/xf/example1"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 18500,
+          "price": 17100,
           "source": "Motors.co.uk Dealer",
           "title": "Jaguar XF 2.0 D200 R-Dynamic SE Automatic Saloon",
           "url": "https://www.motors.co.uk/car-details/2020/jaguar/xf/example2"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 49000,
-          "price": 17490,
+          "price": 16150,
           "source": "Independent Dealer",
           "title": "2020 Jaguar XF 2.0 D R-Dynamic SE 4dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2020/jaguar/xf/example3"

@@ -1,6 +1,6 @@
 # Toyota Land Cruiser — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Land Cruiser on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Land Cruiser on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-land-cruiser
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-land-cruiser
 - **Ideal trim**: Invincible
 - **Target mileage**: 30,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £43,776
+- **Target price**: £36,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota Land Cruiser is an absolute legend in the UK, especially if you need 
 
 ## What you should pay
 
-Land Cruisers command a premium in the used market due to their legendary reliability and high demand. The £43,776 target price for a 2021 Invincible with typical mileage reflects this strong market position. While it might seem high, you're investing in a vehicle that will continue to hold its value exceptionally well, making it a smart long-term purchase. Prices can vary by a few thousand pounds based on exact mileage, condition, and optional extras, but don't expect huge discounts.
+Land Cruisers command a premium in the used market due to their legendary reliability and high demand. The £36,000 target price for a 2021 Invincible with typical mileage reflects this strong market position. While it might seem high, you're investing in a vehicle that will continue to hold its value exceptionally well, making it a smart long-term purchase. Prices can vary by a few thousand pounds based on exact mileage, condition, and optional extras, but don't expect huge discounts.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Fuel: Expect around 22p per mile for diesel, based on current prices and its 31.
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active | £40,000 | £37,000 | 17-inch alloy wheels; LED headlights; 8-inch infotainment system |
-| Icon | £45,000 | £41,000 | 19-inch alloy wheels; Leather upholstery; Heated front seats |
-| Invincible | £50,000 | £44,000 | JBL premium sound system; Electric sunroof; Ventilated front seats |
+| Active | £40,000 | £30,450 | 17-inch alloy wheels; LED headlights; 8-inch infotainment system |
+| Icon | £45,000 | £33,700 | 19-inch alloy wheels; Leather upholstery; Heated front seats |
+| Invincible | £50,000 | £36,200 | JBL premium sound system; Electric sunroof; Ventilated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £43,776 | 0% |
-| 2027 | £41,587 | 5% |
-| 2028 | £39,508 | 5% |
-| 2029 | £37,533 | 5% |
-| 2030 | £35,656 | 5% |
+| 2026 | £36,000 | 0% |
+| 2027 | £34,200 | 5% |
+| 2028 | £32,500 | 5% |
+| 2029 | £30,850 | 5% |
+| 2030 | £29,300 | 5% |
 
 The Land Cruiser holds its value incredibly well, making any purchase a relatively safe bet against heavy depreciation. Buying a 3-4 year old model like the 2021 means you've already let the initial steepest drop happen, but you're still getting a modern, capable vehicle. Its strong demand and reputation ensure it will continue to be a desirable vehicle for years to come, leading to a very flat depreciation curve.
 
-Total value lost since new: 18.55%.
+Total value lost since new: 28%.
 
 ## Alternatives to consider
 

@@ -32,9 +32,9 @@
         "idealTrim": "Elegance",
         "maxOwners": 2,
         "modelReasoning": "The 10th generation Honda Civic (2017-2021) is a fantastic choice if you're looking for a reliable, practical, and surprisingly fun-to-drive family car. Honda's reputation for bulletproof reliability really shines here, meaning fewer unexpected repair bills. It's got a distinctive, sporty design that still looks fresh, and the interior is spacious and well-built. The 1.0 VTEC Turbo engine, while small, is surprisingly punchy and very economical, making it cheap to run day-to-day. It's a solid all-rounder that holds its value well.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Honda Civic Elegance 1.0 VTEC Turbo with around 30,000-50,000 miles typically sells for around \u00a313,999. This is a very competitive price for a car of this age, reliability, and specification, especially considering how well Civics hold their value. You might find slightly cheaper examples with higher mileage or basic trims, but this price point offers a great balance.",
+        "priceAnalysis": "As a rough estimate, a 2021 Honda Civic Elegance 1.0 VTEC Turbo with around 30,000-50,000 miles typically sells for around \u00a313,000. This is a very competitive price for a car of this age, reliability, and specification, especially considering how well Civics hold their value. You might find slightly cheaper examples with higher mileage or basic trims, but this price point offers a great balance.",
         "runningCosts": "Running costs for the 1.0 VTEC Turbo Civic are quite reasonable. You can expect around 45-50 mpg in real-world driving, which at current petrol prices (around \u00a31.45/litre) works out to about 13-14 pence per mile. Road tax (VED) for cars registered after April 2017 is \u00a3180 per year. Insurance costs are generally moderate for a Civic, but will depend on your personal circumstances and postcode. Overall, it's an economical car to keep on the road.",
-        "targetPrice": 13999,
+        "targetPrice": 13000,
         "trimReasoning": "The Elegance trim hits a real sweet spot for value. It comes with a great set of features like Honda Connect infotainment with navigation, a reversing camera, front and rear parking sensors, dual-zone climate control, and 17-inch alloy wheels. It feels a step up from the basic models without jumping to the much pricier top-spec trims, giving you a lot of comfort and tech for your money. It's practical for families and comfortable for longer journeys."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE",
           "priceNew": 21000,
-          "priceUsed": 12500
+          "priceUsed": 11600
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "Elegance",
           "priceNew": 22500,
-          "priceUsed": 13999
+          "priceUsed": 13000
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "SR",
           "priceNew": 24000,
-          "priceUsed": 15500
+          "priceUsed": 14400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1200,
+        "annualProjectedLoss": 1113,
         "curve": [
           {
             "percentage": 0,
-            "value": 13999,
+            "value": 13000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 12599,
+            "value": 11700,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 11339,
+            "value": 10550,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 10205,
+            "value": 9500,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 9184,
+            "value": 8550,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Honda Civic like a 2021 model is a great sweet spot for depreciation. The steepest drop in value has already occurred in its first few years. From this point, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. Civics are known for holding their value well, so you can expect a relatively stable resale value when it's time to sell.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13850,
+          "price": 12850,
           "source": "AutoTrader",
           "title": "2021 Honda Civic 1.0 VTEC Turbo Elegance 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 31000,
-          "price": 14200,
+          "price": 13200,
           "source": "Motors.co.uk",
           "title": "Honda Civic 1.0 VTEC Turbo Elegance (2021) Low Mileage",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 45000,
-          "price": 13500,
+          "price": 12550,
           "source": "Independent Dealer",
           "title": "2021 Honda Civic 1.0 VTEC Turbo Elegance Hatchback",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

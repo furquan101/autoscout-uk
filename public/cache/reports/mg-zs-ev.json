@@ -31,9 +31,9 @@
         "idealTrim": "Trophy Long Range",
         "maxOwners": 2,
         "modelReasoning": "The MG ZS EV is a fantastic choice if you're looking for an affordable, practical, and well-equipped electric SUV. The 2022 model with the 50.3kWh battery offers a much more usable real-world range (around 150-160 miles) than the older 44kWh version. It's spacious enough for a family, comes with a generous 7-year/80,000-mile warranty for peace of mind, and is packed with features for the price. It's a solid, no-nonsense EV that delivers great value.",
-        "priceAnalysis": "Used EV prices have softened significantly, making the MG ZS EV an even more attractive proposition. A 2022 model with the 50.3kWh battery and around 30-50k miles is currently sitting around the \u00a313,000 mark. This represents excellent value for a relatively new electric SUV, especially considering its original new price.",
+        "priceAnalysis": "Used EV prices have softened significantly, making the MG ZS EV an even more attractive proposition. A 2022 model with the 50.3kWh battery and around 30-50k miles is currently sitting around the \u00a315,750 mark. This represents excellent value for a relatively new electric SUV, especially considering its original new price.",
         "runningCosts": "Running an MG ZS EV is very cheap, especially if you can charge at home overnight. On a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh), you're looking at roughly \u00a3294/year (2.9p/mile) for 10,000 miles. On a standard home rate (around 24.5p/kWh), it's about \u00a3800/year (8p/mile). That's a saving of over \u00a3500 a year if you use a smart tariff! Road tax is free until April 2025, then it will be \u00a3195/year. Insurance costs are mid-range for an EV, so always get a few quotes.",
-        "targetPrice": 13000,
+        "targetPrice": 15750,
         "trimReasoning": "The 'Trophy Long Range' trim hits the sweet spot for value and features. It adds some really nice-to-haves over the base SE, like a panoramic sunroof, wireless phone charging, heated front seats, and a 360-degree parking camera, without a huge jump in price. These features make daily driving much more comfortable and convenient, making it feel like a much more premium car than its price suggests."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE Long Range",
           "priceNew": 30495,
-          "priceUsed": 11500
+          "priceUsed": 13950
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Trophy Long Range",
           "priceNew": 32995,
-          "priceUsed": 13000
+          "priceUsed": 15750
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Trophy Connect Long Range",
           "priceNew": 34495,
-          "priceUsed": 14500
+          "priceUsed": 17550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1500,
+        "annualProjectedLoss": 1813,
         "curve": [
           {
             "percentage": 0,
-            "value": 13000,
+            "value": 15750,
             "year": "2026"
           },
           {
             "percentage": 15.4,
-            "value": 11000,
+            "value": 13350,
             "year": "2027"
           },
           {
             "percentage": 13.6,
-            "value": 9500,
+            "value": 11500,
             "year": "2028"
           },
           {
             "percentage": 13.6,
-            "value": 8200,
+            "value": 9950,
             "year": "2029"
           },
           {
             "percentage": 14.6,
-            "value": 7000,
+            "value": 8500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old MG ZS EV means you're past the steepest part of its depreciation curve. EVs have seen significant value drops recently, so you're getting a lot of car for your money. While it will continue to depreciate, the rate should slow down, offering a more stable ownership experience in terms of retained value compared to buying new.",
-        "totalValueLostPercent": 46.15
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 12895,
+          "price": 15600,
           "source": "AutoTrader",
           "title": "2022 MG ZS EV 50.3kWh Trophy Long Range 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 12499,
+          "price": 15150,
           "source": "Motors.co.uk Dealer",
           "title": "2022 MG ZS EV 50.3kWh SE Long Range 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/202201011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 13500,
+          "price": 16350,
           "source": "Independent Dealer",
           "title": "2022 MG ZS EV 50.3kWh Trophy Connect Long Range Auto",
           "url": "https://www.cargurus.co.uk/car-details/202201011234567"

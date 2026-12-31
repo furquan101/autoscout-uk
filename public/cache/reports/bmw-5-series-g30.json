@@ -33,9 +33,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The BMW 5 Series (G30 generation, 2017-2023) is a fantastic executive saloon, offering a brilliant blend of comfort, refinement, and that classic BMW driving feel. It's a solid choice if you're after a premium car that handles long journeys with ease and still feels agile around town. The 2020 model is a sweet spot, as it benefits from the mid-cycle refresh (LCI) which brought subtle styling tweaks and updated tech, while still being several years old enough to have taken a significant chunk of its initial depreciation hit.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2020 BMW 520d SE with around 30,000-50,000 miles should be around \u00a323,233. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and whether it's an SE or the sportier M Sport trim. Always check service history and condition thoroughly.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2020 BMW 520d SE with around 30,000-50,000 miles should be around \u00a318,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and whether it's an SE or the sportier M Sport trim. Always check service history and condition thoroughly.",
         "runningCosts": "For a 2020 BMW 520d, running costs are reasonable for an executive car. Fuel will be around 17-18p per mile (based on current diesel prices and 38-42 mpg). Road tax (VED) for cars registered after April 2017 is \u00a3180 per year. Insurance will vary greatly based on your personal circumstances, but expect it to be moderate for a premium saloon. Servicing costs can be higher than mainstream brands, so look for a car with a good service history, ideally from a BMW specialist.",
-        "targetPrice": 23233,
+        "targetPrice": 18000,
         "trimReasoning": "The SE trim is often the best value. It comes with plenty of standard features like leather seats, sat-nav, parking sensors, and LED headlights, offering a very comfortable and luxurious experience without the higher price tag or firmer ride of the M Sport. Unless you specifically want the sportier looks and slightly stiffer suspension of the M Sport, the SE is a brilliant all-rounder."
       },
       "dataConfidence": {
@@ -62,7 +62,7 @@
           ],
           "name": "520d SE",
           "priceNew": 38000,
-          "priceUsed": 23233
+          "priceUsed": 18000
         },
         {
           "features": [
@@ -76,7 +76,7 @@
           ],
           "name": "520d M Sport",
           "priceNew": 42000,
-          "priceUsed": 26500
+          "priceUsed": 20550
         },
         {
           "features": [
@@ -90,35 +90,35 @@
           ],
           "name": "530d M Sport",
           "priceNew": 48000,
-          "priceUsed": 31000
+          "priceUsed": 24000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3393,
+        "annualProjectedLoss": 2625,
         "curve": [
           {
             "percentage": 100,
-            "value": 23233,
+            "value": 18000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 20445,
+            "value": 15850,
             "year": "2027"
           },
           {
             "percentage": 73,
-            "value": 16970,
+            "value": 13150,
             "year": "2028"
           },
           {
             "percentage": 57,
-            "value": 13236,
+            "value": 10250,
             "year": "2029"
           },
           {
             "percentage": 41,
-            "value": 9662,
+            "value": 7500,
             "year": "2030"
           }
         ],
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 24500,
+          "price": 19000,
           "source": "AutoTrader",
           "title": "2020 BMW 5 Series 520d SE Auto",
           "url": "https://www.autotrader.co.uk/car-search?make=bmw&model=5+series&year-from=2020"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 26995,
+          "price": 20900,
           "source": "Motors.co.uk",
           "title": "2020 BMW 5 Series 520d M Sport Auto",
           "url": "https://www.motors.co.uk/search/?make=bmw&model=5+series"
@@ -148,7 +148,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 58000,
-          "price": 21900,
+          "price": 16950,
           "source": "Independent Dealer",
           "title": "2019 BMW 5 Series 520d SE Auto",
           "url": "https://www.autotrader.co.uk/car-details/201901011234569"

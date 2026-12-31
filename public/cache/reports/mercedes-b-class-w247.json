@@ -33,9 +33,9 @@
         "idealTrim": "B200d Sport",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes B-Class is a fantastic choice if you're looking for a practical, comfortable, and premium family car. It offers more space than a regular A-Class hatchback, especially for rear passengers and boot capacity, making it great for families or those needing extra room. It drives smoothly, feels refined on the motorway, and has that desirable Mercedes badge. The B200d diesel engine is particularly strong, offering excellent fuel economy without feeling sluggish, which is perfect for UK roads and longer journeys.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Mercedes B200d Sport with around 30,000-50,000 miles should realistically be bought for around \u00a319,000. This price reflects the recent softening in the used car market and offers a good balance of age, mileage, and remaining warranty (if applicable). You might see asking prices slightly higher, but there's usually room for negotiation.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Mercedes B200d Sport with around 30,000-50,000 miles should realistically be bought for around \u00a315,750. This price reflects the recent softening in the used car market and offers a good balance of age, mileage, and remaining warranty (if applicable). You might see asking prices slightly higher, but there's usually room for negotiation.",
         "runningCosts": "Running a B200d Sport is quite reasonable for a premium car. Fuel costs for the B200d, averaging around 55-60 mpg, would be approximately \u00a30.12-\u00a30.13 per mile with current diesel prices. Road tax (VED) for a 2021 model is typically around \u00a3180 per year due to its lower CO2 emissions. Insurance will vary based on your personal circumstances, but expect it to be in a mid-range bracket for a premium family car.",
-        "targetPrice": 19000,
+        "targetPrice": 15750,
         "trimReasoning": "We recommend the B200d Sport trim from 2021 as the sweet spot. The 'd' means it's a diesel, giving you fantastic fuel economy, especially on longer runs, which helps keep running costs down. The '200' engine offers a great balance of power and efficiency \u2013 it's punchy enough for daily driving but won't break the bank at the pumps. The Sport trim adds a bit more style with larger alloy wheels and sportier interior touches compared to the entry-level SE, without pushing the price up too much like the AMG Line. It also usually comes with a good level of standard equipment, making it feel premium without being excessive."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "B200d SE",
           "priceNew": 27000,
-          "priceUsed": 16500
+          "priceUsed": 13700
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "B200d Sport",
           "priceNew": 29000,
-          "priceUsed": 18000
+          "priceUsed": 14900
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "B200d AMG Line",
           "priceNew": 32000,
-          "priceUsed": 20000
+          "priceUsed": 16600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1800,
+        "annualProjectedLoss": 1488,
         "curve": [
           {
             "percentage": 100,
-            "value": 19000,
+            "value": 15750,
             "year": "2026"
           },
           {
             "percentage": 88.4,
-            "value": 16800,
+            "value": 13950,
             "year": "2027"
           },
           {
             "percentage": 78.4,
-            "value": 14900,
+            "value": 12350,
             "year": "2028"
           },
           {
             "percentage": 69.5,
-            "value": 13200,
+            "value": 10950,
             "year": "2029"
           },
           {
             "percentage": 62.1,
-            "value": 11800,
+            "value": 9800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 B-Class means you're letting the first owner take the biggest hit of depreciation. Cars lose the most value in their first three years, so by picking a 3-4 year old model, you're getting a much better deal. While it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money year-on-year compared to buying new or nearly new.",
-        "totalValueLostPercent": 37.9
+        "totalValueLostPercent": 46
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 18750,
+          "price": 15550,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz B-Class B200d Sport 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 18200,
+          "price": 15100,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes B-Class B200d Sport Executive 5dr Diesel Auto",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 19500,
+          "price": 16150,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz B200d Sport Premium 5-door Automatic",
           "url": "https://www.cardealer.co.uk/listing/mercedes-b-class-2021-XXXXXXX"

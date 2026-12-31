@@ -34,9 +34,9 @@
         "idealTrim": "GT-Line",
         "maxOwners": 2,
         "modelReasoning": "The Kia EV6 is a fantastic choice for a used EV in the UK. It stands out with its striking design, impressive real-world range, and super-fast charging capabilities thanks to its 800V architecture. It's built on a dedicated EV platform, which means great interior space and a low centre of gravity for a stable drive. Kia also offers an excellent 7-year warranty from new, so a 2022 model will still have a good chunk of that remaining, giving you peace of mind. It's a very practical and stylish family car.",
-        "priceAnalysis": "The used EV market has seen some significant adjustments recently, making the Kia EV6 a brilliant buy. At around \u00a320,000 for a 2022 model, you're getting a lot of car for your money. This price point means the steepest depreciation from new has already happened. The 74kWh liquid-cooled battery is robust, with an expected degradation of only about 1.8% per year, so a 3-4 year old model should still have excellent battery health (around 91% SoH). This makes it a smart investment for long-term ownership.",
+        "priceAnalysis": "The used EV market has seen some significant adjustments recently, making the Kia EV6 a brilliant buy. At around \u00a323,000 for a 2022 model, you're getting a lot of car for your money. This price point means the steepest depreciation from new has already happened. The 74kWh liquid-cooled battery is robust, with an expected degradation of only about 1.8% per year, so a 3-4 year old model should still have excellent battery health (around 91% SoH). This makes it a smart investment for long-term ownership.",
         "runningCosts": "Running an EV6 is generally very cheap, especially if you can charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 7.5p per mile, which is roughly \u00a3749 per year if you drive 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 2.8p per mile, or just \u00a3275 per year for 10,000 miles \u2013 saving you around \u00a3474 annually! Road tax is free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance can be a bit higher for EVs due to repair costs, so always get a few quotes.",
-        "targetPrice": 20000,
+        "targetPrice": 23000,
         "trimReasoning": "The GT-Line trim is definitely the sweet spot for the EV6. It adds a sportier look both inside and out, with more aggressive bumpers and stylish interior finishes like suede and vegan leather seats. You also get some really useful tech upgrades like a wireless phone charger, front parking sensors, and a blind-spot monitor, which are great for daily driving. It offers a fantastic balance of features, comfort, and aesthetics without jumping to the top-tier GT-Line S price."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Air",
           "priceNew": 44000,
-          "priceUsed": 18000
+          "priceUsed": 20700
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "GT-Line",
           "priceNew": 47000,
-          "priceUsed": 20000
+          "priceUsed": 23000
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 52000,
-          "priceUsed": 23500
+          "priceUsed": 27000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1903.25,
+        "annualProjectedLoss": 2188,
         "curve": [
           {
             "percentage": 0,
-            "value": 20000,
+            "value": 23000,
             "year": "2026"
           },
           {
             "percentage": 15,
-            "value": 17000,
+            "value": 19550,
             "year": "2027"
           },
           {
             "percentage": 12,
-            "value": 14960,
+            "value": 17200,
             "year": "2028"
           },
           {
             "percentage": 10,
-            "value": 13464,
+            "value": 15500,
             "year": "2029"
           },
           {
             "percentage": 8,
-            "value": 12387,
+            "value": 14250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 Kia EV6 in 2026 means you're past the steepest part of its depreciation curve. EVs, especially newer models, have seen significant value drops from new, but by buying a 3-4 year old car, you're getting it at a much more stable price point. The future depreciation will be less dramatic in percentage terms compared to buying new, meaning you'll lose less money over the next few years of ownership.",
-        "totalValueLostPercent": 38.07
+        "totalValueLostPercent": 51
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 19995,
+          "price": 23000,
           "source": "AutoTrader",
           "title": "2022 Kia EV6 GT-Line 77.4kWh Auto",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 18500,
+          "price": 21300,
           "source": "Motors.co.uk",
           "title": "2022 Kia EV6 Air 77.4kWh Auto",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 30000,
-          "price": 23000,
+          "price": 26450,
           "source": "Independent Dealer",
           "title": "2022 Kia EV6 GT-Line S 77.4kWh Auto",
           "url": "https://www.independentdealer.co.uk/car-details/202201011234569"

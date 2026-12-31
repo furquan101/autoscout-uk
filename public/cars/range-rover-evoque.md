@@ -1,6 +1,6 @@
 # Range Rover Evoque — Used Car Buying Guide
 
-AutoScout's analysis of the Range Rover Evoque on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Range Rover Evoque on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/range-rover-evoque
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/range-rover-evoque
 - **Ideal trim**: SE D165
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,100
+- **Target price**: £19,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Range Rover Evoque is a fantastic choice if you're looking for a stylish, pr
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Range Rover Evoque SE D165 with around 30,000-50,000 miles typically sells for around £17,100. This represents excellent value, as these cars were significantly more expensive new. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but aiming for this figure should get you a well-maintained example.
+As a rough estimate, a 2021 Range Rover Evoque SE D165 with around 30,000-50,000 miles typically sells for around £19,500. This represents excellent value, as these cars were significantly more expensive new. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but aiming for this figure should get you a well-maintained example.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 2021 D165 diesel Evoque, expect fuel costs of around 21p per mile based on
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S D165 | £37,500 | £15,800 | 18" alloy wheels; LED headlights; Pivi Pro infotainment system with 10" touchscreen |
-| SE D165 | £41,000 | £17,100 | 20" alloy wheels; Powered tailgate; Interactive Driver Display |
-| HSE D165 | £46,500 | £20,000 | Matrix LED headlights with signature DRL; Meridian Sound System; Windsor leather seats |
+| S D165 | £37,500 | £18,000 | 18" alloy wheels; LED headlights; Pivi Pro infotainment system with 10" touchscreen |
+| SE D165 | £41,000 | £19,500 | 20" alloy wheels; Powered tailgate; Interactive Driver Display |
+| HSE D165 | £46,500 | £22,800 | Matrix LED headlights with signature DRL; Meridian Sound System; Windsor leather seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,100 | 0% |
-| 2027 | £15,048 | 12% |
-| 2028 | £13,543 | 10% |
-| 2029 | £12,324 | 9% |
-| 2030 | £11,338 | 8% |
+| 2026 | £19,500 | 0% |
+| 2027 | £17,150 | 12% |
+| 2028 | £15,450 | 10% |
+| 2029 | £14,050 | 9% |
+| 2030 | £12,950 | 8% |
 
 Buying a 3-5 year old Evoque is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying a 2021 model now, you're letting the first owner take that hit. While it will continue to depreciate, the rate slows down considerably, meaning you'll lose less money over your ownership period compared to buying new.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

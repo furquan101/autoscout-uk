@@ -1,6 +1,6 @@
 # Vauxhall Astra — Used Car Buying Guide
 
-AutoScout's analysis of the Vauxhall Astra on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Vauxhall Astra on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/vauxhall-astra
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/vauxhall-astra
 - **Ideal trim**: SRi Nav
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,943
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Vauxhall Astra is a really solid choice if you're looking for a dependable, 
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Vauxhall Astra 1.2T in SE trim with around 30-50k miles typically sells for around £9,943. You might pay a bit more for higher trims like SRi Nav or Ultimate, or less for a car with higher mileage or minor cosmetic issues. Always factor in the car's condition and service history when negotiating.
+As a rough estimate, a 2021 Vauxhall Astra 1.2T in SE trim with around 30-50k miles typically sells for around £12,000. You might pay a bit more for higher trims like SRi Nav or Ultimate, or less for a car with higher mileage or minor cosmetic issues. Always factor in the car's condition and service history when negotiating.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 2021 1.2T petrol Astra, you're looking at fuel costs of around 17-19 pence
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £20,000 | £9,000 | Air Conditioning; DAB Radio; Cruise Control |
-| SRi Nav | £23,000 | £10,500 | Sat Nav; Sports Seats; 17-inch Alloy Wheels |
-| Ultimate Nav | £27,000 | £12,500 | Leather Upholstery; Heated Front and Rear Seats; Matrix LED Headlights |
+| SE | £20,000 | £10,850 | Air Conditioning; DAB Radio; Cruise Control |
+| SRi Nav | £23,000 | £12,650 | Sat Nav; Sports Seats; 17-inch Alloy Wheels |
+| Ultimate Nav | £27,000 | £15,100 | Leather Upholstery; Heated Front and Rear Seats; Matrix LED Headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,943 | 100% |
-| 2027 | £8,500 | 85% |
-| 2028 | £7,200 | 72% |
-| 2029 | £6,000 | 60% |
-| 2030 | £5,000 | 50% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,250 | 85% |
+| 2028 | £8,700 | 72% |
+| 2029 | £7,250 | 60% |
+| 2030 | £6,050 | 50% |
 
 For a Vauxhall Astra, the sweet spot for buying used is typically when it's 3-5 years old, as the steepest depreciation has already occurred. Selling after 2-3 years of ownership (when it's 5-8 years old) means you'll still get a decent return before it drops into the lower value bracket where maintenance costs can start to outweigh its market price.
 
-Total value lost since new: 49.6%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

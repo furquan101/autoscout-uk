@@ -1,6 +1,6 @@
 # BYD Tang — Used Car Buying Guide
 
-AutoScout's analysis of the BYD Tang on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BYD Tang on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/byd-tang
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-tang
 - **Target mileage**: 10,000
 –20,000 miles
 - **Max previous owners**: 2
-- **Target price**: £32,000
+- **Target price**: £36,000
 
 ## Why this model
 
@@ -20,7 +20,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-tang
 
 ## What you should pay
 
-Based on current market trends for a 2023 BYD Tang, you should aim to pay around £32,000. However, due to limited UK data for this relatively new model, expect a wider price range of £25,600 to £38,400. The 83.5kWh liquid-cooled battery is a big plus, as it helps maintain battery health and performance over time, with an expected degradation of only about 1.8% per year. This means good long-term value for the battery.
+As a rough estimate, you should aim to pay around £36,000. However, due to limited UK data for this relatively new model, expect a wider price range of £28,800 to £43,200. The 83.5kWh liquid-cooled battery is a big plus, as it helps maintain battery health and performance over time, with an expected degradation of only about 1.8% per year. This means good long-term value for the battery.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an electric car like the Tang is generally much cheaper than petrol or d
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Flagship | £65,000 | £34,000 | 83.5kWh battery; Dual-motor AWD; Panoramic sunroof |
-| Executive | £62,000 | £32,000 | 83.5kWh battery; Dual-motor AWD; Adaptive cruise control |
-| Premium | £59,000 | £30,000 | 83.5kWh battery; Dual-motor AWD; Standard cruise control |
+| Flagship | £65,000 | £38,250 | 83.5kWh battery; Dual-motor AWD; Panoramic sunroof |
+| Executive | £62,000 | £36,000 | 83.5kWh battery; Dual-motor AWD; Adaptive cruise control |
+| Premium | £59,000 | £33,750 | 83.5kWh battery; Dual-motor AWD; Standard cruise control |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £32,000 | 0% |
-| 2027 | £27,200 | 15% |
-| 2028 | £23,120 | 29% |
-| 2029 | £19,652 | 42% |
-| 2030 | £16,704 | 48% |
+| 2026 | £36,000 | 0% |
+| 2027 | £30,600 | 15% |
+| 2028 | £26,000 | 29% |
+| 2029 | £22,100 | 42% |
+| 2030 | £18,800 | 48% |
 
 The BYD Tang has already experienced significant initial depreciation from its new price, making a 2023 model in 2026 a good 'sweet spot' for buying. While it will continue to depreciate, the steepest drop has likely occurred. Holding onto it for 3-4 years should see a more gradual loss in value compared to buying new. Selling around 2029-2030 would mean you've maximised your ownership period while still retaining a reasonable portion of its value.
 
-Total value lost since new: 74.3%.
+Total value lost since new: 45%.
 
 ## Alternatives to consider
 

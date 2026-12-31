@@ -33,9 +33,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes A-Class Saloon, especially from the V177 generation (2018-present), is a fantastic choice if you're looking for a compact premium car that blends style, technology, and efficiency. It offers a more sophisticated and grown-up look than the hatchback, with a surprisingly practical boot. The interior feels really special, especially with the MBUX infotainment system, which is intuitive and looks great. It's a solid choice because it gives you that Mercedes badge appeal and a comfortable, refined driving experience without being overly large or expensive to run, particularly in the A200d diesel variant.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mercedes A200d AMG Line with around 30,000-50,000 miles typically sells for about \u00a320,000. This is a sweet spot, as the steepest depreciation has already occurred, offering excellent value for a relatively new premium car. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition, but \u00a320,000 is a good target price for a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mercedes A200d AMG Line with around 30,000-50,000 miles typically sells for about \u00a316,750. This is a sweet spot, as the steepest depreciation has already occurred, offering excellent value for a relatively new premium car. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition, but \u00a316,750 is a good target price for a well-maintained example.",
         "runningCosts": "For an A200d diesel, running costs are quite reasonable. Fuel will be around \u00a30.12 per mile, assuming current diesel prices of \u00a31.55/litre and 55 mpg. Road tax (VED) for a 2021 model is typically around \u00a3180 per year. Insurance costs can vary widely but expect to pay anywhere from \u00a3600 to \u00a31200+ annually, depending on your age, location, and driving history.",
-        "targetPrice": 20000,
+        "targetPrice": 16750,
         "trimReasoning": "The AMG Line trim is definitely the one to go for. It strikes the perfect balance between sporty looks and premium features without the higher running costs of the full-fat AMG models. You get the aggressive AMG body styling, larger alloy wheels, and a sportier interior with comfortable sports seats and a flat-bottom steering wheel. It really enhances the car's curb appeal and makes it feel much more special than the entry-level trims, making it a great value proposition on the used market."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport",
           "priceNew": 28000,
-          "priceUsed": 17500
+          "priceUsed": 14650
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "AMG Line",
           "priceNew": 31000,
-          "priceUsed": 20000
+          "priceUsed": 16750
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "AMG Line Premium",
           "priceNew": 33500,
-          "priceUsed": 22500
+          "priceUsed": 18850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2250,
+        "annualProjectedLoss": 1888,
         "curve": [
           {
             "percentage": 100,
-            "value": 20000,
+            "value": 16750,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 17000,
+            "value": 14250,
             "year": "2027"
           },
           {
             "percentage": 72.5,
-            "value": 14500,
+            "value": 12150,
             "year": "2028"
           },
           {
             "percentage": 62.5,
-            "value": 12500,
+            "value": 10450,
             "year": "2029"
           },
           {
             "percentage": 55,
-            "value": 11000,
+            "value": 9200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're picking it up after the initial steep depreciation curve has flattened out. Mercedes cars, like most premium brands, lose a significant chunk of their value in the first few years. By buying at this point, you're letting the first owner take the biggest hit, and you'll experience a much slower rate of value loss over your ownership period.",
-        "totalValueLostPercent": 45
+        "totalValueLostPercent": 46
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 19750,
+          "price": 16550,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line Saloon",
           "url": "https://www.autotrader.co.uk/car-details/2021-mercedes-a-class-saloon-amg-line-birmingham"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 20200,
+          "price": 16900,
           "source": "Motors.co.uk",
           "title": "2021 Mercedes A200d AMG Line Premium Saloon Auto",
           "url": "https://www.motors.co.uk/car-details/2021-mercedes-a-class-saloon-amg-line-premium-manchester"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 18995,
+          "price": 15900,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line Saloon",
           "url": "https://www.independentdealer.co.uk/car-details/2021-mercedes-a-class-saloon-amg-line-london"

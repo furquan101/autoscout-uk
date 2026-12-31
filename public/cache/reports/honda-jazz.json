@@ -31,9 +31,9 @@
         "idealTrim": "Elegance",
         "maxOwners": 2,
         "modelReasoning": "The Honda Jazz is a fantastic choice if you're looking for a super practical, reliable, and incredibly fuel-efficient small car. It's known for its 'Magic Seats' which offer amazing versatility for carrying awkward loads, and the hybrid powertrain means you'll save a lot on fuel, especially around town. Hondas are built to last, so you can expect many years of trouble-free motoring.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Honda Jazz e:HEV Elegance with 30-50k miles typically sells for around \u00a314,150. This is a great price for a relatively new, highly efficient, and reliable car that still has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Honda Jazz e:HEV Elegance with 30-50k miles typically sells for around \u00a311,500. This is a great price for a relatively new, highly efficient, and reliable car that still has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.",
         "runningCosts": "Running costs for the Jazz e:HEV are very low. You can expect to get 55-65 mpg in real-world driving. At current petrol prices (~\u00a31.45/litre), that works out to roughly 10-11 pence per mile. Road tax (VED) for hybrids registered after April 2017 is currently \u00a3180 per year. Insurance is generally on the lower side for a Jazz, making it an affordable car to keep on the road.",
-        "targetPrice": 14150,
+        "targetPrice": 11500,
         "trimReasoning": "The Elegance trim hits a real sweet spot for value. It comes with all the essential features like the 9-inch Honda CONNECT infotainment system with Apple CarPlay and Android Auto, front and rear parking sensors, and a rear-view camera, which are really handy. You also get heated front seats for those chilly mornings. It offers a significant upgrade over the base SE without jumping to the top-spec EX/Advance, which adds features you might not strictly need for the extra cost."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE",
           "priceNew": 18995,
-          "priceUsed": 13000
+          "priceUsed": 10550
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Elegance",
           "priceNew": 20195,
-          "priceUsed": 14150
+          "priceUsed": 11500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "EX",
           "priceNew": 22495,
-          "priceUsed": 15500
+          "priceUsed": 12600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1112.5,
+        "annualProjectedLoss": 900,
         "curve": [
           {
             "percentage": 0,
-            "value": 14150,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 9,
-            "value": 12876,
+            "value": 10450,
             "year": "2027"
           },
           {
             "percentage": 18.2,
-            "value": 11717,
+            "value": 9500,
             "year": "2028"
           },
           {
             "percentage": 24.7,
-            "value": 10663,
+            "value": 8650,
             "year": "2029"
           },
           {
             "percentage": 31.45,
-            "value": 9700,
+            "value": 7900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Honda Jazz means you're getting a car that's already taken its biggest depreciation hit. From here, the value loss slows down considerably. You're essentially buying at a point where you can enjoy the car for several years without seeing a massive drop in its resale value, making it a smart financial move.",
-        "totalValueLostPercent": 31.45
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13995,
+          "price": 11350,
           "source": "AutoTrader",
           "title": "2021 Honda Jazz 1.5 i-MMD Hybrid Elegance 5dr eCVT",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 13500,
+          "price": 10950,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Honda Jazz 1.5 i-MMD Hybrid SE 5dr eCVT",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 14995,
+          "price": 12200,
           "source": "Independent Dealer",
           "title": "2021 Honda Jazz 1.5 i-MMD Hybrid EX 5dr eCVT",
           "url": "https://www.cargurus.co.uk/car-details/202101011234567"

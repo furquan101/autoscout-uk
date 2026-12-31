@@ -1,6 +1,6 @@
 # Land Rover Discovery Sport — Used Car Buying Guide
 
-AutoScout's analysis of the Land Rover Discovery Sport on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Land Rover Discovery Sport on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/land-rover-discovery-sport
 
@@ -18,7 +18,7 @@ The Land Rover Discovery Sport is a fantastic choice if you're looking for a pre
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Discovery Sport SE D150 with 30-50k miles typically sells for around £18,395. For the more desirable R-Dynamic SE D180 trim, which offers more power and a sportier look, you should expect to pay a bit more. Our target price of £22,000 reflects a well-maintained 2021 R-Dynamic SE D180 with a sensible mileage, offering a good balance of features and value.
+As a rough estimate, a 2021 Discovery Sport SE D150 with 30-50k miles typically sells for around £19,500. For the more desirable R-Dynamic SE D180 trim, which offers more power and a sportier look, you should expect to pay a bit more. Our target price of £22,000 reflects a well-maintained 2021 R-Dynamic SE D180 with a sensible mileage, offering a good balance of features and value.
 
 ## Which trim to buy
 

@@ -33,9 +33,9 @@
         "idealTrim": "Titanium",
         "maxOwners": 2,
         "modelReasoning": "The Ford Fiesta is a fantastic choice for a used car in the UK, especially if you're looking for something reliable, fun to drive, and cheap to run. It's been a best-seller for years for good reason \u2013 it handles brilliantly, feels nimble around town, and is comfortable enough for longer journeys. The 1.0 EcoBoost engine is a real highlight, offering a great balance of power and fuel efficiency. Ford sadly discontinued the Fiesta in 2023, which means supply is finite, and good examples are likely to hold their value well.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Ford Fiesta 1.0T EcoBoost Titanium with around 30-50k miles should realistically cost you around \u00a310,625. This is a solid price for a car that offers so much, especially considering its strong reputation and the fact it's no longer in production. You might find slightly cheaper models, but be wary of higher mileage or lower trims. Don't be afraid to haggle a little, but good Fiestas are in demand.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Ford Fiesta 1.0T EcoBoost Titanium with around 30-50k miles should realistically cost you around \u00a310,000. This is a solid price for a car that offers so much, especially considering its strong reputation and the fact it's no longer in production. You might find slightly cheaper models, but be wary of higher mileage or lower trims. Don't be afraid to haggle a little, but good Fiestas are in demand.",
         "runningCosts": "Running a 2021 Ford Fiesta 1.0 EcoBoost is pretty affordable. Fuel costs will be around 16-17 pence per mile, assuming petrol at \u00a31.45/litre and getting about 40 mpg. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance can vary a lot, but expect to pay roughly \u00a3400-\u00a3800 annually depending on your age, location, and driving history. Overall, you're looking at an estimated total running cost of around \u00a32,200-\u00a32,700 per year for 10,000 miles.",
-        "targetPrice": 10625,
+        "targetPrice": 10000,
         "trimReasoning": "The Titanium trim is definitely the sweet spot for the Fiesta. It strikes a perfect balance between value and features. You get a much nicer interior feel than the entry-level models, with things like climate control, built-in sat nav, cruise control, and rear parking sensors. It also comes with nicer alloy wheels and keyless start, making it feel a bit more premium without pushing the price too high. It's comfortable, well-equipped, and still very affordable to buy and run."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Zetec",
           "priceNew": 17000,
-          "priceUsed": 8500
+          "priceUsed": 8000
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Titanium",
           "priceNew": 19000,
-          "priceUsed": 10000
+          "priceUsed": 9400
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "ST-Line",
           "priceNew": 20000,
-          "priceUsed": 11500
+          "priceUsed": 10800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 736.06,
+        "annualProjectedLoss": 688,
         "curve": [
           {
             "percentage": 100,
-            "value": 10625,
+            "value": 10000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 9562.5,
+            "value": 9000,
             "year": "2027"
           },
           {
             "percentage": 82.8,
-            "value": 8797.5,
+            "value": 8300,
             "year": "2028"
           },
           {
             "percentage": 77,
-            "value": 8181.68,
+            "value": 7700,
             "year": "2029"
           },
           {
             "percentage": 72.3,
-            "value": 7680.77,
+            "value": 7250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Fiesta in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and as a popular, now-discontinued model, its value should hold relatively well compared to newer cars. This sweet spot allows you to enjoy a modern, well-equipped car without losing a huge chunk of money when you eventually sell it.",
-        "totalValueLostPercent": 27.71
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 10495,
+          "price": 9900,
           "source": "AutoTrader",
           "title": "2021 Ford Fiesta 1.0 EcoBoost Titanium 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 10750,
+          "price": 10100,
           "source": "Motors.co.uk Dealer",
           "title": "Ford Fiesta 1.0 EcoBoost Titanium (Nav) 2021",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 9999,
+          "price": 9400,
           "source": "Independent Dealer",
           "title": "2021 Ford Fiesta 1.0T EcoBoost Titanium Hatchback",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

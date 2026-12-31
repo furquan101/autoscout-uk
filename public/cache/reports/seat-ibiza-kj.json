@@ -32,9 +32,9 @@
         "idealTrim": "FR",
         "maxOwners": 2,
         "modelReasoning": "The Seat Ibiza (Mk5, 2017-present) is a fantastic choice if you're looking for a stylish, fun-to-drive supermini that's also practical and economical. It shares its platform with the highly-regarded VW Polo and Skoda Fabia, meaning you get solid engineering and reliability for your money. It's a great all-rounder for city driving and comfortable enough for longer trips, making it a solid choice for many UK buyers.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Seat Ibiza FR 1.0 TSI with around 30,000-50,000 miles typically sells for about \u00a310,994. This price reflects a good balance, as the car has already taken its biggest depreciation hit but is still modern enough to feel fresh and benefit from lower running costs and good features. You might find slightly cheaper options with higher mileage or basic trims, but this is the sweet spot for value.",
+        "priceAnalysis": "As a rough estimate, a 2021 Seat Ibiza FR 1.0 TSI with around 30,000-50,000 miles typically sells for about \u00a39,500. This price reflects a good balance, as the car has already taken its biggest depreciation hit but is still modern enough to feel fresh and benefit from lower running costs and good features. You might find slightly cheaper options with higher mileage or basic trims, but this is the sweet spot for value.",
         "runningCosts": "Running a 2021 Seat Ibiza 1.0 TSI is pretty affordable. For fuel, at current petrol prices, you're looking at around 16-17 pence per mile, assuming you get about 40 mpg in real-world mixed driving. Road tax (VED) for a 2021 petrol model is \u00a3190 per year. Insurance will vary depending on your personal circumstances, but the Ibiza generally falls into lower insurance groups (typically 9-18), making it reasonable for a supermini.",
-        "targetPrice": 10994,
+        "targetPrice": 9500,
         "trimReasoning": "The FR trim is definitely the one to go for. It strikes a perfect balance between sportiness and value. You get a more dynamic look with bigger alloy wheels and sportier bumpers, plus a slightly firmer (but still comfortable) suspension setup that makes it more engaging to drive. Inside, you'll usually find an upgraded infotainment system, LED daytime running lights, cruise control, and rear parking sensors, which are all great features without pushing the price too high like the top-spec Xcellence models."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE",
           "priceNew": 15000,
-          "priceUsed": 8500
+          "priceUsed": 7350
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "FR",
           "priceNew": 18000,
-          "priceUsed": 10500
+          "priceUsed": 9050
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Xcellence",
           "priceNew": 19000,
-          "priceUsed": 11500
+          "priceUsed": 9950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 773.5,
+        "annualProjectedLoss": 663,
         "curve": [
           {
             "percentage": 100,
-            "value": 10994,
+            "value": 9500,
             "year": "2026"
           },
           {
             "percentage": 91,
-            "value": 10000,
+            "value": 8650,
             "year": "2027"
           },
           {
             "percentage": 83.7,
-            "value": 9200,
+            "value": 7950,
             "year": "2028"
           },
           {
             "percentage": 77.3,
-            "value": 8500,
+            "value": 7350,
             "year": "2029"
           },
           {
             "percentage": 71.9,
-            "value": 7900,
+            "value": 6850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Ibiza in 2026 means you're getting a car that's already gone through its steepest depreciation curve. The initial big drop in value has happened, so you'll lose less money year-on-year compared to buying a brand new or nearly new model. It's a great sweet spot for getting a modern car at a significantly reduced price.",
-        "totalValueLostPercent": 28.14
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 11250,
+          "price": 9700,
           "source": "AutoTrader",
           "title": "2021 SEAT Ibiza 1.0 TSI FR (110ps) Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXX"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 40500,
-          "price": 10890,
+          "price": 9400,
           "source": "Motors.co.uk Dealer",
           "title": "SEAT Ibiza 1.0 TSI FR 5dr Petrol Hatchback",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXX"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 10495,
+          "price": 9050,
           "source": "Independent Dealer",
           "title": "2021 SEAT Ibiza 1.0 TSI FR Sport Hatchback",
           "url": "https://www.independentdealer.co.uk/car-details/2021XXXXXXX"

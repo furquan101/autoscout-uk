@@ -1,6 +1,6 @@
 # Mitsubishi Eclipse Cross — Used Car Buying Guide
 
-AutoScout's analysis of the Mitsubishi Eclipse Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mitsubishi Eclipse Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mitsubishi-eclipse-cross
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mitsubishi-eclipse-cross
 - **Ideal trim**: Design
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,397
+- **Target price**: £15,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mitsubishi Eclipse Cross PHEV is a solid choice if you're looking for a reli
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mitsubishi Eclipse Cross Design PHEV with around 30,000-50,000 miles typically sells for around £12,397. This represents excellent value, as the initial depreciation hit has already been absorbed. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark figure. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
+As a rough estimate, a 2021 Mitsubishi Eclipse Cross Design PHEV with around 30,000-50,000 miles typically sells for around £15,000. This represents excellent value, as the initial depreciation hit has already been absorbed. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark figure. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs for the Eclipse Cross PHEV can be very low if you utilise its elec
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Verve | £26,000 | £10,500 | 16-inch alloy wheels; DAB radio; Bluetooth connectivity |
-| Design | £28,500 | £11,800 | 18-inch alloy wheels; 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors |
-| Exceed | £31,000 | £13,200 | Leather upholstery; Heated front seats; 360-degree camera |
+| Verve | £26,000 | £12,700 | 16-inch alloy wheels; DAB radio; Bluetooth connectivity |
+| Design | £28,500 | £14,300 | 18-inch alloy wheels; 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors |
+| Exceed | £31,000 | £15,950 | Leather upholstery; Heated front seats; 360-degree camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,397 | 0% |
-| 2027 | £11,281 | 9% |
-| 2028 | £10,175 | 18% |
-| 2029 | £9,174 | 26% |
-| 2030 | £8,300 | 33% |
+| 2026 | £15,000 | 0% |
+| 2027 | £13,650 | 9% |
+| 2028 | £12,300 | 18% |
+| 2029 | £11,100 | 26% |
+| 2030 | £10,050 | 33% |
 
 The 2021 model year is a great sweet spot because it's already taken the steepest depreciation hit from new. You're buying it at a point where its value will decline more gradually, meaning you'll lose less money over your ownership period compared to buying a newer model. It's also recent enough to have modern features and lower mileage.
 
-Total value lost since new: 33%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

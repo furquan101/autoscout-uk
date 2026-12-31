@@ -32,9 +32,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Polo Mk6 (2017-present) is a fantastic choice if you're looking for a reliable, economical, and well-built supermini. It feels more grown-up than many rivals, offering a comfortable ride, a high-quality interior, and a refined driving experience. It's practical enough for small families or as a main car for singles/couples, and its compact size makes it great for city driving and parking. The 1.0 TSI petrol engines are particularly efficient and punchy enough for most needs.",
-        "priceAnalysis": "The used car market has seen some softening since the pandemic peaks, and the Polo is no exception. A 2021 SE model with around 30-50k miles is currently a sweet spot, offering excellent value. You should aim to pay around \u00a311,900 for a well-maintained example, though prices can vary by a few hundred pounds depending on condition, exact mileage, and optional extras.",
+        "priceAnalysis": "The used car market has seen some softening since the pandemic peaks, and the Polo is no exception. A 2021 SE model with around 30-50k miles is currently a sweet spot, offering excellent value. You should aim to pay around \u00a39,500 for a well-maintained example, though prices can vary by a few hundred pounds depending on condition, exact mileage, and optional extras.",
         "runningCosts": "Running costs for a 2021 Polo 1.0 TSI are quite reasonable. You can expect fuel costs of around 17p per mile, based on current petrol prices (approx. \u00a31.50/litre) and a realistic 40 mpg. Road tax is \u00a3190 per year for a 2021 petrol car. Insurance is typically affordable for a supermini, though this will vary based on your personal circumstances. Servicing costs are average for a Volkswagen, with many independent specialists available.",
-        "targetPrice": 11900,
+        "targetPrice": 9500,
         "trimReasoning": "The SE trim hits the sweet spot for value. It comes with all the essentials like air conditioning, an 8-inch touchscreen infotainment system with Apple CarPlay/Android Auto, automatic headlights, and alloy wheels, without pushing the price up too much. You get a comfortable and well-equipped car that feels premium without paying for the sportier styling or extra tech of the higher R-Line or SEL trims, which often don't add much to the day-to-day driving experience."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "S",
           "priceNew": 17000,
-          "priceUsed": 10500
+          "priceUsed": 8400
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "SE",
           "priceNew": 18500,
-          "priceUsed": 11900
+          "priceUsed": 9500
         },
         {
           "features": [
@@ -80,47 +80,47 @@
           ],
           "name": "R-Line",
           "priceNew": 21000,
-          "priceUsed": 13500
+          "priceUsed": 10800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1023.25,
+        "annualProjectedLoss": 813,
         "curve": [
           {
             "percentage": 100,
-            "value": 11900,
+            "value": 9500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 10710,
+            "value": 8550,
             "year": "2027"
           },
           {
             "percentage": 80.9,
-            "value": 9639,
+            "value": 7700,
             "year": "2028"
           },
           {
             "percentage": 72.9,
-            "value": 8675,
+            "value": 6950,
             "year": "2029"
           },
           {
             "percentage": 65.6,
-            "value": 7807,
+            "value": 6250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Polo like a 2021 model means you've bypassed the steepest part of its depreciation curve. The initial drop in value from new has already occurred, so you'll lose less money over your ownership period compared to buying a newer car. The Polo holds its value relatively well for a supermini, especially the popular 1.0 TSI petrol models.",
-        "totalValueLostPercent": 34.4
+        "totalValueLostPercent": 49
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 11800,
+          "price": 9400,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Polo 1.0 TSI SE 5dr",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 11500,
+          "price": 9200,
           "source": "Motors.co.uk",
           "title": "2021 Volkswagen Polo 1.0 TSI Match 5dr",
           "url": "https://www.motors.co.uk/car-details/search-url-example-2"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 30000,
-          "price": 13200,
+          "price": 10550,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Polo 1.0 TSI R-Line 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/search-url-example-3"

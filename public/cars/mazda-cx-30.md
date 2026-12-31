@@ -1,6 +1,6 @@
 # Mazda CX-30 — Used Car Buying Guide
 
-AutoScout's analysis of the Mazda CX-30 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mazda CX-30 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mazda-cx-30
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/mazda-cx-30
 - **Target mileage**: 30,000
 –45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,799
+- **Target price**: £15,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Mazda CX-30 is a fantastic choice if you're looking for a compact SUV that f
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Mazda CX-30 Sport Lux with around 30-50k miles typically sells for around £13,799. This represents excellent value for money, as you're getting a relatively new car with a premium feel for a price that's significantly less than new, and it's past its steepest depreciation curve. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.
+As a rough estimate, a 2021 Mazda CX-30 Sport Lux with around 30-50k miles typically sells for around £15,000. This represents excellent value for money, as you're getting a relatively new car with a premium feel for a price that's significantly less than new, and it's past its steepest depreciation curve. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 2.0 Skyactiv-G Mild Hybrid, you can expect decent running costs. Fuel will
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE-L Lux | £23,000 | £12,500 | 8.8-inch infotainment system; Apple CarPlay/Android Auto; LED headlights |
-| Sport Lux | £26,000 | £13,799 | Powered tailgate; Heated front seats; Reversing camera |
-| GT Sport Tech | £29,500 | £15,500 | 360-degree camera; Adaptive LED headlights; Leather upholstery |
+| SE-L Lux | £23,000 | £13,600 | 8.8-inch infotainment system; Apple CarPlay/Android Auto; LED headlights |
+| Sport Lux | £26,000 | £15,000 | Powered tailgate; Heated front seats; Reversing camera |
+| GT Sport Tech | £29,500 | £16,850 | 360-degree camera; Adaptive LED headlights; Leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,799 | 0% |
-| 2027 | £12,419 | 10% |
-| 2028 | £11,301 | 18.2% |
-| 2029 | £10,397 | 24.7% |
-| 2030 | £9,669 | 29.9% |
+| 2026 | £15,000 | 0% |
+| 2027 | £13,500 | 10% |
+| 2028 | £12,300 | 18.2% |
+| 2029 | £11,300 | 24.7% |
+| 2030 | £10,500 | 29.9% |
 
 Buying a 3-4 year old Mazda CX-30 like the 2021 model is a smart move because the car has already taken its biggest depreciation hit. From this point, the value loss slows down considerably, meaning you'll lose less money each year compared to buying new or a much younger used model. It's the sweet spot for getting a great car at a good price without suffering massive future depreciation.
 
-Total value lost since new: 29.9%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

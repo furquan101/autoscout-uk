@@ -31,9 +31,9 @@
         "idealTrim": "Premium",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai i30 is a really solid choice if you're looking for a reliable, practical, and well-equipped family hatchback without breaking the bank. It's known for its decent build quality, comfortable ride, and a good amount of tech, especially in the higher trims. It might not be the most exciting car to drive, but it's dependable and handles everyday life with ease. Plus, Hyundai's reputation for reliability means fewer headaches down the line.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Hyundai i30 Premium with around 30,000-50,000 miles should realistically be bought for around \u00a311,995. This price reflects the car's age, mileage, and the general softening of the used car market since its peak. You might see asking prices slightly higher, but don't be afraid to negotiate, especially if you find a few similar models on the market.",
+        "priceAnalysis": "As a rough estimate, a 2021 Hyundai i30 Premium with around 30,000-50,000 miles should realistically be bought for around \u00a311,500. This price reflects the car's age, mileage, and the general softening of the used car market since its peak. You might see asking prices slightly higher, but don't be afraid to negotiate, especially if you find a few similar models on the market.",
         "runningCosts": "Running an i30 1.0 T-GDi is pretty affordable. Fuel costs will be around 14p per mile, assuming current petrol prices and 48 mpg. Road tax (VED) for a 2021 petrol model is typically \u00a3180 per year. Insurance costs can vary a lot based on your personal circumstances, but expect to pay roughly \u00a3400-\u00a3700 annually for a mid-range policy.",
-        "targetPrice": 11995,
+        "targetPrice": 11500,
         "trimReasoning": "The 'Premium' trim is definitely the sweet spot for value. It comes packed with features that make daily driving much more enjoyable, like built-in satellite navigation, a reversing camera, heated front seats, keyless entry, and dual-zone climate control. You get a lot of comfort and tech for your money without jumping to the sportier (and often pricier) N Line, which mainly adds cosmetic changes and stiffer suspension that might not be ideal for everyone."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE Connect",
           "priceNew": 19000,
-          "priceUsed": 10500
+          "priceUsed": 10050
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Premium",
           "priceNew": 22000,
-          "priceUsed": 11995
+          "priceUsed": 11500
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "N Line",
           "priceNew": 24000,
-          "priceUsed": 13500
+          "priceUsed": 12950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 900,
+        "annualProjectedLoss": 863,
         "curve": [
           {
             "percentage": 0,
-            "value": 11995,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 10795,
+            "value": 10350,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 9823,
+            "value": 9400,
             "year": "2028"
           },
           {
             "percentage": 25,
-            "value": 9037,
+            "value": 8650,
             "year": "2029"
           },
           {
             "percentage": 30,
-            "value": 8404,
+            "value": 8050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "You're buying this i30 at a great point in its depreciation curve. The steepest drops in value have already happened in its first few years. From 2026 onwards, you can expect a more gradual decline in value, meaning you'll lose less money each year compared to buying new. It should hold its value reasonably well for a mainstream hatchback.",
-        "totalValueLostPercent": 29.9
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 11850,
+          "price": 11350,
           "source": "AutoTrader",
           "title": "2021 Hyundai i30 1.0 T-GDi Premium 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 12100,
+          "price": 11600,
           "source": "Motors.co.uk Dealer",
           "title": "Hyundai i30 1.0 T-GDi Premium (Nav) 2021, Petrol, Manual",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 49000,
-          "price": 11500,
+          "price": 11050,
           "source": "Independent Dealer",
           "title": "2021 Hyundai i30 1.0 T-GDi Premium 5dr Hatchback",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

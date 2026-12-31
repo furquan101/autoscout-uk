@@ -1,6 +1,6 @@
 # Mini Hatch — Used Car Buying Guide
 
-AutoScout's analysis of the Mini Hatch on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mini Hatch on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mini-hatch
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mini-hatch
 - **Ideal trim**: Cooper S Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,554
+- **Target price**: £13,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mini Hatch is a fantastic choice if you're looking for a car that's genuinel
 
 ## What you should pay
 
-The target price of £14,554 is spot on for a 2021 Mini Hatch Cooper S Sport with average mileage (around 30-50k miles) in the current UK market (Feb 2026). Prices can vary a bit depending on the car's exact condition, specific optional extras, and how keen the seller is. Always be prepared to haggle a little, but this figure gives you a strong starting point.
+The target price of £13,750 is spot on for a 2021 Mini Hatch Cooper S Sport with average mileage (around 30-50k miles) in the current UK market (Feb 2026). Prices can vary a bit depending on the car's exact condition, specific optional extras, and how keen the seller is. Always be prepared to haggle a little, but this figure gives you a strong starting point.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a petrol Cooper S Sport, you're looking at fuel costs of roughly 18-20p per 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Cooper | £20,000 | £11,000 | 1.5L 3-cylinder turbo engine; LED headlights; 6.5-inch infotainment screen |
-| Cooper S | £24,000 | £13,500 | 2.0L 4-cylinder turbo engine; Sport seats; Dual exhaust pipes |
-| Cooper S Sport | £26,000 | £14,000 | JCW aerodynamic body kit; JCW rear spoiler; 17-inch JCW alloy wheels |
+| Cooper | £20,000 | £10,400 | 1.5L 3-cylinder turbo engine; LED headlights; 6.5-inch infotainment screen |
+| Cooper S | £24,000 | £12,750 | 2.0L 4-cylinder turbo engine; Sport seats; Dual exhaust pipes |
+| Cooper S Sport | £26,000 | £13,250 | JCW aerodynamic body kit; JCW rear spoiler; 17-inch JCW alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,554 | 100% |
-| 2027 | £12,800 | 88% |
-| 2028 | £11,500 | 79% |
-| 2029 | £10,500 | 72% |
-| 2030 | £9,600 | 66% |
+| 2026 | £13,750 | 100% |
+| 2027 | £12,100 | 88% |
+| 2028 | £10,850 | 79% |
+| 2029 | £9,900 | 72% |
+| 2030 | £9,050 | 66% |
 
 Buying a 3-4 year old Mini Hatch like the 2021 model means you're getting it after the steepest part of its depreciation curve. The first owner has taken the biggest hit, so you'll lose less money over your ownership period compared to buying new.
 
-Total value lost since new: 34%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

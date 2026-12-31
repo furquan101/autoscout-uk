@@ -33,9 +33,9 @@
         "idealTrim": "Momentum Pro",
         "maxOwners": 2,
         "modelReasoning": "The Volvo S90 is a fantastic choice if you're looking for a comfortable, safe, and stylish executive saloon without the German premium price tag. It offers a serene driving experience, a beautifully minimalist interior, and a strong focus on safety, making it a brilliant long-distance cruiser and family car. Buying a 3-4 year old model like a 2021 means you've let someone else take the biggest depreciation hit, getting a nearly new car for significantly less.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Volvo S90 Momentum Pro B4 with 30,000-50,000 miles typically sells for around \u00a319,469. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras. Expect to pay slightly more for higher trims like Inscription Pro or for the more powerful B5 engines, and less for earlier models or those with higher mileage.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Volvo S90 Momentum Pro B4 with 30,000-50,000 miles typically sells for around \u00a321,500. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras. Expect to pay slightly more for higher trims like Inscription Pro or for the more powerful B5 engines, and less for earlier models or those with higher mileage.",
         "runningCosts": "For a B4 Mild Hybrid petrol, expect around 40-48 mpg. At current UK petrol prices (approx. \u00a31.50/litre or \u00a36.80/gallon), this works out to roughly 14-17 pence per mile for fuel. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs will vary widely based on your age, location, and driving history, but expect it to be in line with other premium executive saloons, likely \u00a3600-\u00a31200 annually.",
-        "targetPrice": 19469,
+        "targetPrice": 21500,
         "trimReasoning": "The Momentum Pro trim offers an excellent balance of luxury features and value. It typically includes heated front seats, a heated steering wheel, a powered tailgate, a larger driver display, and enhanced safety features over the standard Momentum. You get a lot of premium feel and technology without jumping to the top-tier Inscription Pro, which, while lovely, often commands a higher price that doesn't always justify the extra cost on the used market."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Momentum",
           "priceNew": 38000,
-          "priceUsed": 17500
+          "priceUsed": 19350
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Momentum Pro",
           "priceNew": 41000,
-          "priceUsed": 19469
+          "priceUsed": 21500
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Inscription Pro",
           "priceNew": 45000,
-          "priceUsed": 22000
+          "priceUsed": 24300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1867,
+        "annualProjectedLoss": 2063,
         "curve": [
           {
             "percentage": 100,
-            "value": 19469,
+            "value": 21500,
             "year": "2026"
           },
           {
             "percentage": 87.5,
-            "value": 17035,
+            "value": 18800,
             "year": "2027"
           },
           {
             "percentage": 76.8,
-            "value": 14950,
+            "value": 16500,
             "year": "2028"
           },
           {
             "percentage": 69.1,
-            "value": 13450,
+            "value": 14850,
             "year": "2029"
           },
           {
             "percentage": 61.6,
-            "value": 12000,
+            "value": 13250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 S90 means you're getting it after the steepest part of its depreciation curve. The initial owner absorbed the biggest drop in value, so you're buying at a sweet spot where the car is still modern, reliable, and has plenty of life left, but at a significantly reduced price. While it will continue to depreciate, the rate will be slower than if you bought it new.",
-        "totalValueLostPercent": 38.4
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 19200,
+          "price": 21200,
           "source": "AutoTrader",
           "title": "2021 Volvo S90 2.0 B4P Momentum Pro Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021-volvo-s90-momentum-pro"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 40000,
-          "price": 21500,
+          "price": 23750,
           "source": "Motors.co.uk",
           "title": "2021 Volvo S90 2.0 B5P Inscription Pro Auto",
           "url": "https://www.motors.co.uk/car-details/2021-volvo-s90-inscription-pro"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 50000,
-          "price": 17000,
+          "price": 18750,
           "source": "Independent Dealer",
           "title": "2020 Volvo S90 2.0 B4P Momentum Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/2020-volvo-s90-momentum"

@@ -1,6 +1,6 @@
 # BMW 6 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 6 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 6 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-6-series
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-6-series
 - **Ideal trim**: M Sport 630d Gran Turismo
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £34,000
+- **Target price**: £24,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW 6 Series, specifically the Gran Turismo (G32) for the 2020 model year, i
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2020 BMW 630d Gran Turismo M Sport with around 30,000-50,000 miles typically sells for around £34,000. Prices can vary a bit depending on specific options and condition, but this is a good target to aim for. You're getting a lot of luxury and performance for your money, as the initial depreciation hit has already been absorbed by the first owner.
+As a rough estimate, a 2020 BMW 630d Gran Turismo M Sport with around 30,000-50,000 miles typically sells for around £24,500. Prices can vary a bit depending on specific options and condition, but this is a good target to aim for. You're getting a lot of luxury and performance for your money, as the initial depreciation hit has already been absorbed by the first owner.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ For a 2020 BMW 630d Gran Turismo, here's what to expect: Fuel will be around £0
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 630d Gran Turismo SE | £48,000 | £30,000 | Leather upholstery; BMW Navigation System; LED headlights |
-| 630d Gran Turismo Sport | £52,000 | £32,000 | Sport seats; Larger alloy wheels; Sport steering wheel |
-| 630d Gran Turismo M Sport | £56,000 | £34,000 | M Sport body kit; M Sport suspension; M Sport brakes |
+| 630d Gran Turismo SE | £48,000 | £21,600 | Leather upholstery; BMW Navigation System; LED headlights |
+| 630d Gran Turismo Sport | £52,000 | £23,050 | Sport seats; Larger alloy wheels; Sport steering wheel |
+| 630d Gran Turismo M Sport | £56,000 | £24,500 | M Sport body kit; M Sport suspension; M Sport brakes |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £34,000 | 100% |
-| 2027 | £29,920 | 88% |
-| 2028 | £26,928 | 79% |
-| 2029 | £24,500 | 72% |
-| 2030 | £22,540 | 66% |
+| 2026 | £24,500 | 100% |
+| 2027 | £21,550 | 88% |
+| 2028 | £19,400 | 79% |
+| 2029 | £17,650 | 72% |
+| 2030 | £16,250 | 66% |
 
 Buying a 3-5 year old luxury car like the 6 Series Gran Turismo means you're letting the first owner take the biggest hit on depreciation. These cars lose a significant chunk of their value in the first few years. By buying used, you get a premium vehicle at a much more accessible price, and while it will continue to depreciate, the curve flattens out, meaning your future losses will be less severe percentage-wise.
 

@@ -1547,7 +1547,6 @@ const CarPage: React.FC = () => {
                         { label: 'UK MOT — DVSA', domain: 'mot.api.gov.uk', url: 'https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency', logo: '/logos/govuk.png', title: 'DVSA MOT Trade API — Bulk Failure Data', desc: '3.77 million real UK MOT tests. We classify every failure reason — mechanical faults vs owner-behaviour items (disc corrosion, blown bulbs, flat battery) — and half-weight the ambiguous ones so a neglected car doesn\'t drag down the model\'s score.' },
                         { label: 'UK Recalls — DVSA', domain: 'www.gov.uk', url: 'https://www.gov.uk/check-vehicle-recalls', logo: '/logos/govuk.png', title: 'DVSA UK Vehicle Safety Recalls', desc: 'Official UK vehicle safety recall database. Recalls shown are matched to the specific build year you searched, covering fire risk, structural, and mechanical safety defects.' },
                         { label: 'GOV.UK Fuel Prices', domain: 'www.gov.uk', url: 'https://www.gov.uk/government/statistics/weekly-road-fuel-prices', logo: '/logos/govuk.png', title: 'GOV.UK DESNZ Weekly Road Fuel Prices', desc: 'Dept. for Energy Security & Net Zero publishes weekly pump prices every Monday. AutoScout fetches this live — petrol and diesel costs shown on this page are always current, never hardcoded.' },
-                        { label: 'AutoTrader', domain: 'autotrader.co.uk', url: 'https://www.autotrader.co.uk', logo: null, title: 'AutoTrader UK — Live Market Pricing', desc: 'UK\'s largest car marketplace. Used car prices scraped bi-weekly for accurate market valuation and depreciation curves.' },
                         { label: 'Auto Express', domain: 'autoexpress.co.uk', url: 'https://www.autoexpress.co.uk', logo: '/logos/autoexpress.svg', title: 'Auto Express — Expert Car Reviews', desc: 'UK\'s best-selling car magazine. Expert review scores feed into the sentiment component of the reliability score alongside Parkers ratings.' },
                         { label: 'Which?', domain: 'which.co.uk', url: 'https://www.which.co.uk/reviews/cars', logo: null, title: 'Which? — Reliability Surveys', desc: 'Independent UK consumer organisation. Annual reliability survey data contributes to the sentiment index used in the reliability score.' },
                         { label: 'NHTSA (US)', domain: 'api.nhtsa.gov', url: 'https://www.nhtsa.gov', logo: '/logos/nhtsa.png', title: 'NHTSA Complaints & Recall Database', desc: 'US safety agency recall and complaint data. Applied conservatively — recall count and severe drivetrain complaints only, capped at −2 pts on the reliability score.' },
@@ -1561,7 +1560,7 @@ const CarPage: React.FC = () => {
                             className="flex items-center gap-2 w-full group"
                           >
                             <div className="flex -space-x-1.5">
-                              {SOURCES.filter(s => ['AutoTrader', 'UK MOT — DVSA', 'Honest John'].includes(s.label)).map(s => (
+                              {SOURCES.filter(s => ['Parkers', 'UK MOT — DVSA', 'Honest John'].includes(s.label)).map(s => (
                                 <span key={s.label} className="w-5 h-5 rounded-full overflow-hidden ring-2 ring-white bg-gray-100 shrink-0 flex items-center justify-center">
                                   <img src={s.logo ?? `https://www.google.com/s2/favicons?domain=${s.domain}&sz=64`} alt="" className="w-full h-full object-cover" />
                                 </span>
@@ -2331,7 +2330,7 @@ const CarPage: React.FC = () => {
                         )}
                         {cardPriceRange && (
                           <span className="block mt-1 text-sm text-gray-500">
-                            Market asking prices: {cardPriceRange}
+                            Price range: {cardPriceRange}
                           </span>
                         )}
                       </p>
@@ -2401,7 +2400,7 @@ const CarPage: React.FC = () => {
                       <div className="mt-2 flex items-center gap-1.5 justify-center">
                         <Info size={12} className="text-gray-400" />
                         <p className="text-xs text-gray-500 font-medium">
-                          {mileageNote ?? 'Based on current UK market prices & typical retention curves'}
+                          {mileageNote ?? 'Rough estimate based on typical depreciation'}
                         </p>
                       </div>
 

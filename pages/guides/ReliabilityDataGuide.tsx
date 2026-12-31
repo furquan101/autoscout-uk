@@ -225,7 +225,7 @@ const ReliabilityDataGuide: React.FC = () => {
         name: 'Which used cars hold their value best in the UK?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'On our audited AutoTrader dealer asking-price snapshot for popular 2022-2024 UK non-EV cars under £50k new, the Honda Jazz leads at 73.3% estimated retained value, followed by the Volkswagen Tiguan (72.1%), Toyota Yaris (70.9%), Audi A1 (68.5%) and Hyundai i10 (66.5%). Public recommendations require an external value-retention citation from another car website, so unaudited or uncited models are excluded from the buyer ranking.',
+          text: 'Among popular petrol and hybrid cars under £50k new, the Honda Jazz and Toyota Yaris come out highest on our rough estimate, keeping about 70% of their new price after three years. The Volkswagen Tiguan, Audi A1 and Hyundai i10 keep about 65%. These are estimates from a simple formula, not market prices.',
         },
       },
       {
@@ -260,7 +260,7 @@ const ReliabilityDataGuide: React.FC = () => {
     spatialCoverage: 'United Kingdom',
     temporalCoverage: '2018/2024',
     variableMeasured: 'MOT pass rate, audited asking-price retained-value estimate, safety severity score',
-    measurementTechnique: 'DVSA MOT History Trade API analysis, AutoTrader listing medians, NHTSA complaint/recall weighting',
+    measurementTechnique: 'DVSA MOT History Trade API analysis, estimated used prices, NHTSA complaint/recall weighting',
   };
 
   const breadcrumbSchema = {
@@ -594,18 +594,18 @@ const ReliabilityDataGuide: React.FC = () => {
           Residual value: the cars that lose less
         </h2>
         <p className="text-gray-600 leading-relaxed mb-4">
-          Reliability is half the story. The other half is what happens to the car's price once you drive it off the forecourt. We cross-referenced popular 2022–2024 UK non-EV models on AutoTrader against audited public new-price baselines and took the dealer asking-price median in a 20k–50k mile window. The public chart only includes cars also cited by other car websites as strong residual-value or well-supported used-price models.
+          Reliability is half the story. The other half is what happens to the car's price once you drive it off the forecourt. The chart shows our rough estimate of how much of its new price each car keeps after three years. We assume 20% goes in the first year and 10% a year after that, with a little less for brands known for holding their value. We picked cars that other car websites also say hold their value.
         </p>
         <p className="text-gray-600 leading-relaxed mb-8">
-          The important change is the guardrail. If a model has a stale or unaudited MSRP baseline, or no external value-retention citation, it stays out of this buyer-facing chart. That keeps prestige and low-supply outliers from looking artificially strong just because their original new-price anchor was too low.
+          Because it's one formula, many cars get the same percentage. Use it as a starting point, then check real adverts for the exact car you want.
         </p>
 
         <div className="border border-gray-200 rounded-2xl overflow-hidden mb-3">
           <div className="bg-gray-50 border-b border-gray-200 px-5 py-3 flex items-center justify-between">
             <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">
-              Estimated retained value — AutoTrader asking-price medians
+              Estimated share of new price left after three years
             </span>
-            <span className="text-xs text-gray-400">Scraped March 2026</span>
+            <span className="text-xs text-gray-400">Our estimate</span>
           </div>
 
           <div className="px-2 pt-4 pb-2" style={{ height: 380 }}>
@@ -661,17 +661,11 @@ const ReliabilityDataGuide: React.FC = () => {
 
           <div className="border-t border-gray-100 px-5 py-3">
             <p className="text-xs text-gray-400">
-              Source: AutoTrader dealer asking-price medians, 2022–2024 registrations, 20k–50k mile window · audited public new-price baselines · scraped 2026-03-29
+              Source: AutoScout estimates from new prices and a simple depreciation formula. Not market prices.
             </p>
           </div>
         </div>
 
-        <p className="text-gray-600 leading-relaxed mb-4">
-          You may still see Porsche and Land Cruiser models with very high raw retained-value estimates in private analysis. We do not promote those rows here unless they pass the same buyer-useful filters: audited MSRP baseline, external citation, under-£50k new-price scope, at least 100 listings, at least 40 sampled prices and a controlled price spread.
-        </p>
-        <p className="text-gray-600 leading-relaxed mb-4">
-          Asking prices also run higher than transaction prices. Treat the percentages as a ranking signal for comparison shopping, not a guaranteed residual value or an exact trim valuation.
-        </p>
 
         <div className="border-l-4 border-[#1c3c95] pl-5 py-1 mb-12">
           <p className="text-sm text-gray-700 leading-relaxed">
@@ -1176,7 +1170,7 @@ const ReliabilityDataGuide: React.FC = () => {
             <li><a href="https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/auto/pannenstatistik/" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">ADAC Pannenstatistik 2024</a>: 156 models, breakdown rates per 1,000 vehicles across Germany and Europe.</li>
             <li><a href="https://www.eea.europa.eu/en/datahub/datahubitem-view/2494b4a8-7fe9-4fe6-9efb-cb38a4dff4e0" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">EEA CO2 Monitoring of Passenger Cars</a>: EU-wide data covering 27 member states including Germany and the Netherlands.</li>
             <li>AutoScout fault catalogue v5.0: 134 cross-validated entries drawn from Honest John, Which?, DVSA recalls, AutoExpress, Reddit r/CarTalkUK and owner forums.</li>
-            <li>AutoTrader dealer asking-price medians, scraped 2026-03-29, 20k–50k mile window, 2022–2024 registrations; retained-value estimates use audited public new-price baselines and exclude unaudited MSRP or externally uncited rows from the public ranking.</li>
+            <li>AutoScout's own estimates of used prices, worked out from new prices and a simple depreciation formula.</li>
             <li><a href="https://www.check-mot.service.gov.uk" target="_blank" rel="noopener noreferrer" className="text-[#1c3c95] hover:underline">DVSA MOT History Checker (GOV.UK)</a>: free check for any UK-registered vehicle.</li>
             <li>Spritmonitor.de real-world fuel economy data and ICCT 2022 analysis: real-world versus WLTP gaps by powertrain type.</li>
           </ul>

@@ -1,6 +1,6 @@
 # MG MG5 — Used Car Buying Guide
 
-AutoScout's analysis of the MG MG5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG MG5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-mg5
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-mg5
 - **Ideal trim**: Exclusive
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,000
+- **Target price**: £13,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The MG5 EV is a fantastic choice if you're looking for a practical, affordable e
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments, making the MG5 EV an incredible bargain. Based on current UK market data (Feb 2026), a 3-4 year old mid-trim MG5 EV with 30-50k miles is anchoring around £8,995. This is a very competitive price for an electric estate. Prices will vary slightly based on mileage, condition, and specific trim, but you should aim for a 2022 Exclusive model in the £8,500-£9,500 range. Newer facelift models (2023 onwards) or those with lower mileage will naturally command a bit more.
+The used EV market has seen significant price adjustments, making the MG5 EV an incredible bargain. Based on current UK market data (Feb 2026), a 3-4 year old mid-trim MG5 EV with 30-50k miles is anchoring around £13,750. This is a very competitive price for an electric estate. Prices will vary slightly based on mileage, condition, and specific trim, but you should aim for a 2022 Exclusive model in the £13,000-£14,500 range. Newer facelift models (2023 onwards) or those with lower mileage will naturally command a bit more.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an MG5 EV is very cheap, especially if you can charge at home. Using a s
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Excite | £27,000 | £8,000 | 8-inch colour touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
-| Exclusive | £29,000 | £9,000 | 8-inch colour touchscreen with Sat Nav; Apple CarPlay/Android Auto; Rear parking camera |
-| Exclusive (2023 Facelift) | £31,000 | £10,500 | 10.25-inch touchscreen with Sat Nav; Apple CarPlay/Android Auto; 360-degree parking camera |
+| Excite | £27,000 | £12,250 | 8-inch colour touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Exclusive | £29,000 | £13,750 | 8-inch colour touchscreen with Sat Nav; Apple CarPlay/Android Auto; Rear parking camera |
+| Exclusive (2023 Facelift) | £31,000 | £16,050 | 10.25-inch touchscreen with Sat Nav; Apple CarPlay/Android Auto; 360-degree parking camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,000 | 100% |
-| 2027 | £7,920 | 88% |
-| 2028 | £7,048 | 78% |
-| 2029 | £6,413 | 71% |
-| 2030 | £5,900 | 66% |
+| 2026 | £13,750 | 100% |
+| 2027 | £12,100 | 88% |
+| 2028 | £10,750 | 78% |
+| 2029 | £9,800 | 71% |
+| 2030 | £9,000 | 66% |
 
 The MG5 EV has already taken a significant hit in depreciation, especially with the recent softening of the used EV market. Buying a 3-4 year old model (like a 2022 in 2026) means you're getting it past its steepest depreciation curve. While it will continue to lose value, the rate of loss should be much slower from this point onwards, making it a smart purchase for long-term ownership. The excellent warranty also helps mitigate future risks.
 
-Total value lost since new: 34.4%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

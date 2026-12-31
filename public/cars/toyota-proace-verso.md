@@ -1,6 +1,6 @@
 # Toyota Proace Verso — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Proace Verso on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Proace Verso on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-proace-verso
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-proace-verso
 - **Ideal trim**: Excel
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,000
+- **Target price**: £15,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota Proace Verso is a fantastic choice if you need serious space and Toyo
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Proace Verso Excel with around 30,000-50,000 miles typically sells for around £19,000. This is a strong price point, offering good value for a relatively young, high-spec, and reliable large MPV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but aiming for this range should get you a solid example.
+As a rough estimate, a 2021 Proace Verso Excel with around 30,000-50,000 miles typically sells for around £15,500. This is a strong price point, offering good value for a relatively young, high-spec, and reliable large MPV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but aiming for this range should get you a solid example.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running a diesel Proace Verso is pretty reasonable for its size. Fuel costs will
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active | £30,500 | £16,500 | Manual air conditioning; DAB radio with Bluetooth; Cruise control |
-| Family | £35,000 | £18,000 | Dual-zone climate control; 7-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors |
-| Excel | £40,000 | £20,000 | Leather upholstery; Satellite navigation; Heated front seats |
+| Active | £30,500 | £13,450 | Manual air conditioning; DAB radio with Bluetooth; Cruise control |
+| Family | £35,000 | £14,700 | Dual-zone climate control; 7-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors |
+| Excel | £40,000 | £16,300 | Leather upholstery; Satellite navigation; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,000 | 100% |
-| 2027 | £16,500 | 87% |
-| 2028 | £14,500 | 76% |
-| 2029 | £12,800 | 67% |
-| 2030 | £11,500 | 60% |
+| 2026 | £15,500 | 100% |
+| 2027 | £13,450 | 87% |
+| 2028 | £11,850 | 76% |
+| 2029 | £10,450 | 67% |
+| 2030 | £9,400 | 60% |
 
 Buying a 3-4 year old Toyota Proace Verso like a 2021 model is a smart move for depreciation. The steepest drop in value has already occurred in its first few years. From this point, while it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money year-on-year compared to buying new or a much younger used model. Toyota's strong reputation for reliability also helps it hold its value better than many rivals.
 
-Total value lost since new: 39.5%.
+Total value lost since new: 61%.
 
 ## Alternatives to consider
 

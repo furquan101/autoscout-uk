@@ -270,7 +270,7 @@ interface FAQItem {
 const FAQ_DATA: FAQItem[] = [
   {
     question: "How does AutoScout work?",
-    answer: "Pick a make and model. We score it using 33 million DVSA MOT records, real UK asking prices, and depreciation data. We also flag known faults by model and year so you know what to check. The result: best trim to buy, what to pay, what to watch out for.",
+    answer: "Pick a make and model. We score it using 33 million DVSA MOT records, rough price estimates, and depreciation. We also flag known faults by model and year so you know what to check. The result: best trim to buy, what to pay, what to watch out for.",
     link: { label: "See how the scoring works — open the VSS Explorer", href: "/vss-explorer.html" }
   },
   {
@@ -279,7 +279,7 @@ const FAQ_DATA: FAQItem[] = [
   },
   {
     question: "How do I know if the price is fair?",
-    answer: "AutoScout shows you what similar cars actually sell for. Compare three to five real listings on AutoTrader too. If a price is more than 15% below market average, there's usually a reason. Private sellers are typically cheaper than dealers, but dealers usually offer more protection."
+    answer: "AutoScout gives you a rough estimate of what to pay. Compare it with three to five real listings on AutoTrader. If a price is more than 15% below market average, there's usually a reason. Private sellers are typically cheaper than dealers, but dealers usually offer more protection."
   },
   {
     question: "What should I check before buying?",
@@ -372,7 +372,7 @@ const getBuyYearRange = (carName: string): string | null => {
   return start === end ? `${start}` : `${start}-${end}`;
 };
 
-// Look up real AutoTrader-sourced market price from evData / priceAnchors.
+// Look up AutoScout's estimated used price from evData / priceAnchors.
 // Returns a formatted price string like "£16,900" or null if not found.
 const getMarketPrice = (carName: string): string | null => {
   const explicitlyElectric = /\belectric\b|\bev\d*\b|e-niro|e-tron|id\.\d|\bmodel [3ysx]\b|\bioniq\b|\bzoe\b|\bleaf\b|\bpolestar\b|mach-e/i.test(carName);
@@ -414,7 +414,7 @@ const convertTopCarToFeatured = (topCar: TopCar, index: number) => {
     ? 'bg-blue-50 text-blue-700 font-bold'
     : 'bg-gray-100 text-gray-600';
 
-  // Real market price from evData / priceAnchors (AutoTrader-sourced Feb 2026)
+  // Estimated price from evData / priceAnchors
   // The card template already adds "From" as a label, so just return the £ amount.
   const verifiedFinancialPrice = (topCar as any).financialBreakdown?.priceSource === 'scraped-price-history' &&
     (topCar as any).financialBreakdown?.currentPrice > 0
@@ -747,7 +747,7 @@ const FeaturedCarCard: React.FC<{ car: FeaturedCarType; priority?: boolean; inde
             <p className="text-[10px] text-gray-400">Inc VAT</p>
             <div className="w-1 h-1 rounded-full bg-gray-300"></div>
             <p className="text-[10px] text-gray-400 font-medium flex items-center gap-0.5">
-              <ShieldCheck size={10} className="text-gray-400" /> Market-checked price
+              <ShieldCheck size={10} className="text-gray-400" /> Estimated price
             </p>
           </div>
         </div>
@@ -936,7 +936,7 @@ const WorstCarCard: React.FC<{ car: FeaturedCarType }> = ({ car }) => {
             <p className="text-[10px] text-gray-400">Inc VAT</p>
             <div className="w-1 h-1 rounded-full bg-gray-300"></div>
             <p className="text-[10px] text-gray-400 font-medium flex items-center gap-0.5">
-              <ShieldCheck size={10} className="text-gray-400" /> Market-checked price
+              <ShieldCheck size={10} className="text-gray-400" /> Estimated price
             </p>
           </div>
         </div>
@@ -1255,14 +1255,6 @@ const HomePage: React.FC = () => {
   const depreciationMaxMsrpLabel = depreciationEligibility?.maxMsrp
     ? `£${Math.round(depreciationEligibility.maxMsrp / 1000)}k`
     : '£50k';
-  const depreciationMileageLabel =
-    depreciationEligibility?.mileageFrom && depreciationEligibility?.mileageTo
-      ? `${depreciationEligibility.mileageFrom.toLocaleString()}-${depreciationEligibility.mileageTo.toLocaleString()} miles`
-      : 'typical mileage';
-  const depreciationYearLabel =
-    depreciationEligibility?.yearFrom && depreciationEligibility?.yearTo
-      ? `${depreciationEligibility.yearFrom}-${depreciationEligibility.yearTo}`
-      : 'recent';
   const depreciationCarCount = depreciationData.cars.length;
 
   const displayedTopCars = topCars;
@@ -2068,7 +2060,7 @@ const HomePage: React.FC = () => {
           <div className="text-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-2">Used cars that keep their value</h2>
             <p className="text-gray-500 text-sm max-w-lg mx-auto">
-              Prices for popular {depreciationYearLabel} UK petrol and diesel cars under {depreciationMaxMsrpLabel} new, now with {depreciationMileageLabel}.
+              Popular petrol and hybrid cars under {depreciationMaxMsrpLabel} new, with our rough estimate of their value after three years.
             </p>
           </div>
 
@@ -2113,7 +2105,7 @@ const HomePage: React.FC = () => {
                       </p>
                       <p className="text-xl font-semibold text-[#1c3c95] leading-tight">{car.retainedPct}%</p>
                       <p className="text-[10px] leading-snug text-gray-400 line-clamp-2 min-h-[1.75rem]">
-                        £{car.msrp.toLocaleString()} new → £{car.atMedian.toLocaleString()} asking median
+                        £{car.msrp.toLocaleString()} new → £{car.estimatedUsedPrice.toLocaleString()} after three years
                       </p>
                       {citations ? (
                         <p className="text-[10px] leading-snug text-gray-400">
@@ -2169,7 +2161,7 @@ const HomePage: React.FC = () => {
               Stop guessing. Start knowing.
             </h2>
             <p className="text-blue-100 text-lg leading-relaxed max-w-xl">
-              We pull together MOT records, reliability data, and real UK market prices to give you a clear picture of any used car. No guesswork. No jargon.
+              We pull together MOT records, reliability data and rough price estimates to give you a clear picture of any used car. No guesswork. No jargon.
             </p>
             <button
               onClick={() => {

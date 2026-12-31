@@ -1,6 +1,6 @@
 # Mazda 3 — Used Car Buying Guide
 
-AutoScout's analysis of the Mazda 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mazda 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mazda-3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mazda-3
 - **Ideal trim**: Sport Lux
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,000
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mazda 3 is a fantastic choice if you're looking for a stylish, well-built, a
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mazda 3 Sport Nav+ (which is very similar to Sport Lux) 2.0 SkyActiv-G with around 30,000-50,000 miles typically sells for around £17,000. This is a very competitive price for a car that offers such a premium feel and strong reliability. Prices have stabilised after some market fluctuations, making it a good time to buy.
+As a rough estimate, a 2021 Mazda 3 Sport Nav+ (which is very similar to Sport Lux) 2.0 SkyActiv-G with around 30,000-50,000 miles typically sells for around £14,250. This is a very competitive price for a car that offers such a premium feel and strong reliability. Prices have stabilised after some market fluctuations, making it a good time to buy.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs for a 2021 Mazda 3 2.0 SkyActiv-G M Hybrid are quite reasonable. Y
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE-L Lux | £22,500 | £14,500 | 8.8-inch infotainment with Apple CarPlay/Android Auto; LED headlights; Rear parking sensors |
-| Sport Lux | £25,000 | £17,000 | 18-inch alloy wheels; Heated front seats; Heated steering wheel |
-| GT Sport Tech | £28,500 | £19,500 | Bose sound system; 360-degree camera; Adaptive LED headlights |
+| SE-L Lux | £22,500 | £12,150 | 8.8-inch infotainment with Apple CarPlay/Android Auto; LED headlights; Rear parking sensors |
+| Sport Lux | £25,000 | £14,250 | 18-inch alloy wheels; Heated front seats; Heated steering wheel |
+| GT Sport Tech | £28,500 | £16,350 | Bose sound system; 360-degree camera; Adaptive LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,000 | 0% |
-| 2027 | £15,000 | 11.8% |
-| 2028 | £13,200 | 22.4% |
-| 2029 | £11,700 | 31.1% |
-| 2030 | £10,500 | 38.3% |
+| 2026 | £14,250 | 0% |
+| 2027 | £12,550 | 11.8% |
+| 2028 | £11,050 | 22.4% |
+| 2029 | £9,800 | 31.1% |
+| 2030 | £8,800 | 38.3% |
 
 Buying a 3-4 year old Mazda 3 like the 2021 model means you've let the first owner take the biggest hit on depreciation. Mazda 3s hold their value relatively well for their class, but the initial years are always the steepest. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new. It's a smart move for long-term value.
 
-Total value lost since new: 38.3%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

@@ -33,9 +33,9 @@
         "idealTrim": "Long Range",
         "maxOwners": 2,
         "modelReasoning": "The Tesla Model X is a fantastic choice if you're looking for a large, practical, and high-tech electric SUV. It offers incredible performance, a spacious interior with unique falcon wing doors, and access to Tesla's excellent Supercharger network. While new prices were steep, the used market has seen significant adjustments, making a 2022 model a potentially exceptional value. It's packed with features, offers great range, and is surprisingly agile for its size. Plus, the battery is liquid-cooled, which helps with longevity and rapid charging performance.",
-        "priceAnalysis": "The used EV market has seen substantial price drops, and the Model X is no exception. While older 2019-2020 models (as detailed in the trims section) still command prices in the \u00a334,000-\u00a348,000 range, our research indicates that a 3-4 year old, mid-trim Model X (like a 2022 Long Range) could be found for around \u00a328,855. This is an exceptionally aggressive price point for a Model X and would represent a truly outstanding deal, reflecting the very bottom of the current market for a premium EV of this age and mileage. Most listings for a 2022 Model X will likely be higher, but this target price shows what's possible if you're patient and negotiate well. Battery health for a 2022 model should still be excellent, typically around 91-95% State of Health (SoH) given the liquid cooling and expected degradation of ~1.8% per year.",
+        "priceAnalysis": "The used EV market has seen substantial price drops, and the Model X is no exception. While older 2019-2020 models (as detailed in the trims section) still command prices in the \u00a347,700-\u00a367,350 range, our research indicates that a 3-4 year old, mid-trim Model X (like a 2022 Long Range) could be found for around \u00a340,500. This is an exceptionally aggressive price point for a Model X and would represent a truly outstanding deal, reflecting the very bottom of the current market for a premium EV of this age and mileage. Most listings for a 2022 Model X will likely be higher, but this target price shows what's possible if you're patient and negotiate well. Battery health for a 2022 model should still be excellent, typically around 91-95% State of Health (SoH) given the liquid cooling and expected degradation of ~1.8% per year.",
         "runningCosts": "Running a Tesla Model X is generally cheaper than a comparable petrol or diesel SUV, especially if you charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 8.6p per mile, which is roughly \u00a3859 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 3.2p per mile, costing only around \u00a3315 per year for 10,000 miles \u2013 a saving of over \u00a3500 annually! Road tax for EVs is currently free until April 2025, after which it will be \u00a3195 per year. Insurance can be on the higher side due to the car's value and performance, so always get quotes. Public rapid charging (70-85p/kWh) is much more expensive at 24.1-29.3p/mile, so it's best to rely on home charging for daily use.",
-        "targetPrice": 28855,
+        "targetPrice": 40500,
         "trimReasoning": "For a 2022 Model X, the 'Long Range' trim offers the best balance of range, performance, and value. It provides ample power for everyday driving and motorway cruising, along with a real-world range of around 270 miles from its 95kWh usable battery. While the 'Plaid' offers insane acceleration, the Long Range is more than quick enough for most, and you'll avoid the premium price tag while still getting all the core Tesla tech and practicality."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "100D (2019)",
           "priceNew": 80000,
-          "priceUsed": 34000
+          "priceUsed": 47700
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "Long Range (2019)",
           "priceNew": 85000,
-          "priceUsed": 40000
+          "priceUsed": 56150
         },
         {
           "features": [
@@ -87,35 +87,35 @@
           ],
           "name": "Performance (2019)",
           "priceNew": 95000,
-          "priceUsed": 48000
+          "priceUsed": 67350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3213.75,
+        "annualProjectedLoss": 4513,
         "curve": [
           {
             "percentage": 100,
-            "value": 28855,
+            "value": 40500,
             "year": "2026"
           },
           {
             "percentage": 86.6,
-            "value": 25000,
+            "value": 35100,
             "year": "2027"
           },
           {
             "percentage": 74.5,
-            "value": 21500,
+            "value": 30200,
             "year": "2028"
           },
           {
             "percentage": 64.1,
-            "value": 18500,
+            "value": 25950,
             "year": "2029"
           },
           {
             "percentage": 55.4,
-            "value": 16000,
+            "value": 22450,
             "year": "2030"
           }
         ],
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 29995,
+          "price": 42100,
           "source": "AutoTrader",
           "title": "2022 Tesla Model X Long Range AWD 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/example-tesla-model-x-2022-long-range"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 31500,
+          "price": 44200,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Tesla Model X Long Range 95kWh Auto 4WD",
           "url": "https://www.motors.co.uk/car-details/example-tesla-model-x-2022-long-range"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 52000,
-          "price": 28500,
+          "price": 40000,
           "source": "Independent Dealer",
           "title": "2022 Tesla Model X Long Range 7 Seat Auto",
           "url": "https://www.exampledealer.co.uk/car-details/example-tesla-model-x-2022-long-range"

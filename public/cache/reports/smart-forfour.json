@@ -31,9 +31,9 @@
         "idealTrim": "Passion",
         "maxOwners": 2,
         "modelReasoning": "The Smart Forfour is a fantastic little city car, especially if you spend most of your time in urban areas. It's super compact, incredibly easy to park thanks to its tight turning circle, and surprisingly practical for its size with four doors. It shares its platform with the Renault Twingo, which means it benefits from proven mechanicals. It's a solid choice for someone needing a nimble, economical runabout.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2019 Smart Forfour 1.0 Passion with 30,000-50,000 miles typically sells for around \u00a38,200. This represents good value for a modern city car that's still relatively young and has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong benchmark.",
+        "priceAnalysis": "As a rough estimate, a 2019 Smart Forfour 1.0 Passion with 30,000-50,000 miles typically sells for around \u00a35,750. This represents good value for a modern city car that's still relatively young and has plenty of life left. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong benchmark.",
         "runningCosts": "Running costs for the petrol Forfour are generally low. Fuel will be around 12 pence per mile based on 55 mpg and current petrol prices. Road tax (VED) for a 2019 1.0L model is typically around \u00a3160 per year. Insurance is usually quite affordable, falling into lower groups, so expect to pay \u00a3400-\u00a3700 annually depending on your driver profile and postcode.",
-        "targetPrice": 8200,
+        "targetPrice": 5750,
         "trimReasoning": "The 'Passion' trim hits the sweet spot for the Forfour. It adds some really nice-to-have features over the basic 'Pure' model, like alloy wheels, automatic climate control, and a leather multifunction steering wheel, without pushing the price up too much. You get a much more comfortable and pleasant driving experience for a relatively small increase in cost, making it the best value for money."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "Pure",
           "priceNew": 12000,
-          "priceUsed": 7000
+          "priceUsed": 4900
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "Passion",
           "priceNew": 13500,
-          "priceUsed": 8200
+          "priceUsed": 5750
         },
         {
           "features": [
@@ -80,47 +80,47 @@
           ],
           "name": "Prime",
           "priceNew": 15000,
-          "priceUsed": 9500
+          "priceUsed": 6650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 800,
+        "annualProjectedLoss": 563,
         "curve": [
           {
             "percentage": 0,
-            "value": 8200,
+            "value": 5750,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 7200,
+            "value": 5050,
             "year": "2027"
           },
           {
             "percentage": 11,
-            "value": 6400,
+            "value": 4500,
             "year": "2028"
           },
           {
             "percentage": 11,
-            "value": 5700,
+            "value": 4000,
             "year": "2029"
           },
           {
             "percentage": 12,
-            "value": 5000,
+            "value": 3500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Smart Forfour, like many city cars, experiences its steepest depreciation in the first few years. By buying a 2019 model now, you're past that initial drop. The depreciation curve shows a more gradual decline from 2026 onwards, meaning you'll lose less money each year compared to buying new. It's a good time to buy if you plan to keep it for a few years.",
-        "totalValueLostPercent": 39
+        "totalValueLostPercent": 57
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 8100,
+          "price": 5700,
           "source": "AutoTrader",
           "title": "2019 Smart Forfour 1.0 Passion 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/201901011234567"
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 7950,
+          "price": 5550,
           "source": "Motors.co.uk Dealer",
           "title": "Smart Forfour 1.0 Passion (71bhp) Hatchback 2019",
           "url": "https://www.motors.co.uk/car-details/201901011234568"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 9300,
+          "price": 6500,
           "source": "Independent Dealer",
           "title": "2019 Smart Forfour 1.0 Prime Premium 5dr",
           "url": "https://www.cargurus.co.uk/car-details/201901011234569"

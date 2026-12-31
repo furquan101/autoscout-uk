@@ -31,9 +31,9 @@
         "idealTrim": "FR",
         "maxOwners": 2,
         "modelReasoning": "The Seat Tarraco is a fantastic choice if you're looking for a practical, stylish, and well-equipped 7-seater SUV. It shares its platform with the Skoda Kodiaq and VW Tiguan Allspace, meaning you get proven VW Group engineering and reliability. It's comfortable for long journeys, handles surprisingly well for its size, and the diesel engines offer a good balance of power and economy, especially if you do a lot of motorway miles. It's a solid family car that offers great value on the used market.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Seat Tarraco FR 2.0 TDI with 30,000-50,000 miles should be around \u00a318,490. Prices can vary slightly depending on the exact mileage, condition, and any optional extras fitted, but this figure gives you a strong benchmark to negotiate from. Don't be afraid to haggle a bit, especially if a car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Seat Tarraco FR 2.0 TDI with 30,000-50,000 miles should be around \u00a317,250. Prices can vary slightly depending on the exact mileage, condition, and any optional extras fitted, but this figure gives you a strong benchmark to negotiate from. Don't be afraid to haggle a bit, especially if a car has been on the forecourt for a while.",
         "runningCosts": "For a 2.0 TDI diesel Tarraco, you're looking at fuel costs of around 15.6p per mile, based on current UK diesel prices (~\u00a31.55/litre) and an average of 45 mpg. Road tax (VED) for a 2021 diesel model will likely be around \u00a3180-\u00a3200 per year, depending on its original CO2 emissions. Insurance costs will vary greatly depending on your personal circumstances, but expect to pay roughly \u00a3500-\u00a3800 annually for a comprehensive policy.",
-        "targetPrice": 18490,
+        "targetPrice": 17250,
         "trimReasoning": "The FR trim is definitely the sweet spot for the Tarraco. It strikes a great balance between sporty looks and a generous equipment list without pushing the price too high. You get larger 19-inch alloy wheels, sportier bumpers, privacy glass, and the excellent digital cockpit display, which really modernises the interior. It feels a bit more special than the SE Technology, and often includes front parking sensors and dynamic chassis control (DCC) as standard or a common option, enhancing both convenience and driving dynamics."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE Technology",
           "priceNew": 29500,
-          "priceUsed": 16500
+          "priceUsed": 15400
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "FR",
           "priceNew": 33000,
-          "priceUsed": 18490
+          "priceUsed": 17250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Xcellence Lux",
           "priceNew": 36000,
-          "priceUsed": 21000
+          "priceUsed": 19600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1383.5,
+        "annualProjectedLoss": 1288,
         "curve": [
           {
             "percentage": 100,
-            "value": 18490,
+            "value": 17250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 16641,
+            "value": 15550,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 15143,
+            "value": 14150,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 13931,
+            "value": 13000,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 12956,
+            "value": 12100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Tarraco means you're letting the first owner absorb the steepest part of the depreciation curve. These cars have already lost a significant chunk of their new value, but are still modern enough to feel fresh and have plenty of life left. From this point, the value loss slows down considerably, making it a smart financial move. You'll get a great car at a much more accessible price, and it won't plummet in value as quickly as a brand-new one.",
-        "totalValueLostPercent": 29.93
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 18250,
+          "price": 17050,
           "source": "AutoTrader",
           "title": "2021 SEAT Tarraco 2.0 TDI FR DSG 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021-seat-tarraco-fr-dsg"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 16995,
+          "price": 15850,
           "source": "Motors.co.uk Dealer",
           "title": "2019 SEAT Tarraco 2.0 TDI SE Technology 5dr",
           "url": "https://www.motors.co.uk/car-details/2019-seat-tarraco-se-tech"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 20800,
+          "price": 19400,
           "source": "Independent Dealer",
           "title": "2020 SEAT Tarraco 2.0 TDI Xcellence Lux DSG 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2020-seat-tarraco-xcellence-lux"

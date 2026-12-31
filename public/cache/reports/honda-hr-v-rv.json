@@ -30,9 +30,9 @@
         "idealTrim": "Elegance",
         "maxOwners": 2,
         "modelReasoning": "The Honda HR-V (3rd Generation, 2022 onwards) is a fantastic choice if you're looking for a reliable, fuel-efficient, and practical compact SUV. Honda's e:HEV hybrid system is incredibly smooth and efficient, making it great for both city driving and longer journeys. It's known for its clever 'Magic Seats' which offer impressive interior flexibility, and the build quality is typically Honda \u2013 solid and dependable. Choosing a 2022 model means you're getting a car that's taken its initial depreciation hit but is still very modern, packed with tech, and covered by the remainder of its manufacturer warranty.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Honda HR-V e:HEV Elegance with around 30,000-50,000 miles typically sells for around \u00a318,993. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras. This price reflects the general softening of the used car market since 2022-2023 peaks, offering good value for a nearly new hybrid SUV.",
+        "priceAnalysis": "As a rough estimate, a 2022 Honda HR-V e:HEV Elegance with around 30,000-50,000 miles typically sells for around \u00a317,750. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras. This price reflects the general softening of the used car market since 2022-2023 peaks, offering good value for a nearly new hybrid SUV.",
         "runningCosts": "Running costs for the HR-V e:HEV are very reasonable. Fuel economy is a strong point, averaging around 52 mpg. With petrol at roughly \u00a31.50 per litre (\u00a36.82 per gallon), you're looking at about 13.6p per mile. Road tax (VED) for a hybrid registered after April 2017 is currently \u00a3170 per year. Insurance costs will vary based on your personal circumstances, but expect to pay between \u00a3400-\u00a3700 annually for a typical policy.",
-        "targetPrice": 18993,
+        "targetPrice": 17750,
         "trimReasoning": "The Elegance trim hits the sweet spot for value. It comes well-equipped with essentials like a 9-inch infotainment system with Apple CarPlay/Android Auto, heated front seats, a rearview camera, and all the key safety features. While the Advance and Advance Style trims add a few more luxuries like a heated steering wheel or a premium sound system, the Elegance offers the best balance of features, comfort, and price without feeling basic. You get all the core benefits of the HR-V's hybrid system and practicality without paying extra for features you might not need."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Elegance",
           "priceNew": 28210,
-          "priceUsed": 18993
+          "priceUsed": 17750
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Advance",
           "priceNew": 30460,
-          "priceUsed": 20850
+          "priceUsed": 19500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Advance Style",
           "priceNew": 32710,
-          "priceUsed": 22700
+          "priceUsed": 21200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1459,
+        "annualProjectedLoss": 1363,
         "curve": [
           {
             "percentage": 100,
-            "value": 18993,
+            "value": 17750,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 16900,
+            "value": 15800,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 15379,
+            "value": 14350,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 14148,
+            "value": 13200,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 13157,
+            "value": 12300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 HR-V in 2026 is a smart move because the steepest part of its depreciation curve has already passed. As a reliable Honda hybrid, it tends to hold its value better than many rivals, but the initial drop from new has occurred. You're getting a modern car with plenty of life left, at a significantly reduced price compared to new, and it should continue to depreciate at a more gradual rate.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 37
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 32500,
-          "price": 19250,
+          "price": 18000,
           "source": "AutoTrader",
           "title": "2022 Honda HR-V 1.5 e:HEV Elegance 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2022/honda-hr-v/elegance/example"
@@ -133,7 +133,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 18495,
+          "price": 17300,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Honda HR-V 1.5 e:HEV Elegance CVT",
           "url": "https://www.motors.co.uk/car-details/2022/honda-hr-v/elegance/example"
@@ -142,7 +142,7 @@
           "condition": "Excellent",
           "location": "Bristol",
           "mileage": 38000,
-          "price": 18990,
+          "price": 17750,
           "source": "Independent Dealer",
           "title": "Honda HR-V 1.5 e:HEV Elegance Automatic 2022",
           "url": "https://www.exampledealer.co.uk/honda-hrv-2022-elegance"

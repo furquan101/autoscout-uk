@@ -1,6 +1,6 @@
 # SEAT Alhambra — Used Car Buying Guide
 
-AutoScout's analysis of the SEAT Alhambra on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the SEAT Alhambra on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-alhambra
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-alhambra
 - **Ideal trim**: SE
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,500
+- **Target price**: £16,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Seat Alhambra is a fantastic choice if you need serious space and practicali
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Seat Alhambra SE 2.0 TDI with 30-50k miles typically sells for around £18,500. This is a strong price point for a car that offers so much utility, especially considering the depreciation it's already absorbed. Prices have softened slightly since the pandemic peaks, making it a good time to buy a well-maintained example.
+As a rough estimate, a 2021 Seat Alhambra SE 2.0 TDI with 30-50k miles typically sells for around £16,750. This is a strong price point for a car that offers so much utility, especially considering the depreciation it's already absorbed. Prices have softened slightly since the pandemic peaks, making it a good time to buy a well-maintained example.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running costs for a 2.0 TDI Alhambra are reasonable for a large MPV. Fuel will b
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £32,000 | £15,500 | 17-inch alloy wheels; Three-zone climate control; Front and rear parking sensors |
-| SE L | £35,000 | £17,500 | 18-inch alloy wheels; Alcantara upholstery; Integrated satellite navigation |
-| Xcellence | £38,000 | £19,500 | Full leather upholstery; Panoramic sunroof; Electric driver's seat with memory |
+| SE | £32,000 | £14,050 | 17-inch alloy wheels; Three-zone climate control; Front and rear parking sensors |
+| SE L | £35,000 | £15,850 | 18-inch alloy wheels; Alcantara upholstery; Integrated satellite navigation |
+| Xcellence | £38,000 | £17,650 | Full leather upholstery; Panoramic sunroof; Electric driver's seat with memory |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,500 | 100% |
-| 2027 | £16,650 | 90% |
-| 2028 | £15,150 | 82% |
-| 2029 | £13,950 | 75% |
-| 2030 | £12,950 | 70% |
+| 2026 | £16,750 | 100% |
+| 2027 | £15,100 | 90% |
+| 2028 | £13,700 | 82% |
+| 2029 | £12,650 | 75% |
+| 2030 | £11,750 | 70% |
 
 Buying a 2021 Alhambra in 2026 means you're getting a car that's already absorbed a significant chunk of its initial depreciation. The steepest drops have already happened, so while it will continue to lose value, the percentage loss each year will be much smaller than if you bought it new. This makes it a smart purchase for long-term ownership, as you'll lose less money when you eventually sell it.
 
-Total value lost since new: 30%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

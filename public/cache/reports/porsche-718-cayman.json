@@ -33,9 +33,9 @@
         "idealTrim": "718 Cayman S",
         "maxOwners": 3,
         "modelReasoning": "The Porsche 718 Cayman is a fantastic choice if you're looking for a pure driving experience. It offers incredible handling, a balanced chassis, and a surprisingly practical boot for a sports car. The build quality is top-notch, and it holds its value better than many rivals. It's a true driver's car that feels special every time you get behind the wheel.",
-        "priceAnalysis": "Based on the current UK market (February 2026), a well-maintained 2021 718 Cayman S with around 30,000 miles should be achievable for our target price. Prices have stabilised after some fluctuations, making it a good time to buy a used example. Expect to pay a premium for cars with desirable options like PDK, sports exhaust, or specific interior packages.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 718 Cayman S with around 30,000 miles should be achievable for our target price. Prices have stabilised after some fluctuations, making it a good time to buy a used example. Expect to pay a premium for cars with desirable options like PDK, sports exhaust, or specific interior packages.",
         "runningCosts": "Running a 718 Cayman S isn't cheap, but it's manageable for a performance car. Fuel costs will be around \u00a30.215 per mile based on 31.7 mpg and current petrol prices. Road tax (VED) for a 2021 model with a new list price over \u00a340,000 will be \u00a3600 per year for the first 5 years, then \u00a3190 annually. Insurance will be significant, likely in the \u00a3800-\u00a31,500+ range depending on your age, location, and no-claims bonus. Servicing at a Porsche specialist or main dealer will also be more expensive than a regular car, so budget \u00a3500-\u00a31,000 annually for routine maintenance.",
-        "targetPrice": 49000,
+        "targetPrice": 37000,
         "trimReasoning": "The 718 Cayman S hits the sweet spot in the range. It offers a significant power bump over the base 2.0L model, making it much more engaging to drive, without the much higher price tag of the GTS 4.0. The 2.5L turbocharged engine in the S provides a great blend of performance and everyday usability, and it's generally seen as the best value for money in the lineup."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "718 Cayman",
           "priceNew": 45000,
-          "priceUsed": 42000
+          "priceUsed": 31700
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "718 Cayman S",
           "priceNew": 55000,
-          "priceUsed": 49000
+          "priceUsed": 37000
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "718 Cayman GTS",
           "priceNew": 65000,
-          "priceUsed": 58000
+          "priceUsed": 43800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2300,
+        "annualProjectedLoss": 1738,
         "curve": [
           {
             "percentage": 0,
-            "value": 49000,
+            "value": 37000,
             "year": "2026"
           },
           {
             "percentage": 6.1,
-            "value": 46000,
+            "value": 34750,
             "year": "2027"
           },
           {
             "percentage": 11.1,
-            "value": 43500,
+            "value": 32850,
             "year": "2028"
           },
           {
             "percentage": 15.3,
-            "value": 41500,
+            "value": 31350,
             "year": "2029"
           },
           {
             "percentage": 18.7,
-            "value": 39800,
+            "value": 30050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 718 Cayman, especially the S model, holds its value remarkably well for a sports car. Buying a 3-4 year old model means you're past the steepest part of the depreciation curve. While it will continue to lose value, the percentage loss year-on-year becomes more gradual, making it a relatively stable investment in the used performance car market.",
-        "totalValueLostPercent": 18.7
+        "totalValueLostPercent": 33
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 32000,
-          "price": 48500,
+          "price": 36600,
           "source": "AutoTrader",
           "title": "2021 Porsche 718 Cayman S 2.5 PDK",
           "url": "https://www.autotrader.co.uk/car-details/2021-porsche-718-cayman-s-pdk-manchester"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 46995,
+          "price": 35500,
           "source": "Motors.co.uk",
           "title": "2020 Porsche 718 Cayman S 2.5 Manual",
           "url": "https://www.motors.co.uk/car-details/2020-porsche-718-cayman-s-manual-birmingham"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 28000,
-          "price": 50500,
+          "price": 38150,
           "source": "Independent Dealer",
           "title": "2021 Porsche 718 Cayman S 2.5 PDK with Sports Exhaust",
           "url": "https://www.independentdealer.co.uk/car-details/2021-porsche-718-cayman-s-pdk-london"

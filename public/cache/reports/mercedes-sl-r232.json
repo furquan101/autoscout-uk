@@ -32,9 +32,9 @@
         "idealTrim": "SL55 AMG",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes SL (R232 generation) is a fantastic choice if you're looking for a luxurious, high-performance convertible with modern tech and a proper AMG V8 roar. It's a significant step up from previous generations in terms of sportiness and interior quality, making it a true grand tourer that can also thrill on a twisty road. Buying a 2022 model means you're getting the first year of this new generation, which has already taken the biggest hit in depreciation from its new price, offering excellent value for a nearly new, high-end car.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 SL55 AMG with around 30,000-50,000 miles typically sits around \u00a369,880. This represents a substantial saving compared to its original new price of around \u00a3147,000, making it a smart buy if you want to enjoy a modern luxury convertible without taking the initial depreciation hit. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2022 SL55 AMG with around 30,000-50,000 miles typically sits around \u00a385,500. This represents a substantial saving compared to its original new price of around \u00a3147,000, making it a smart buy if you want to enjoy a modern luxury convertible without taking the initial depreciation hit. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this ballpark.",
         "runningCosts": "Running an SL55 AMG isn't cheap, but you're getting a lot of car for your money. Fuel costs will be significant; at around 22 mpg and current petrol prices (approx. \u00a31.50/litre or \u00a36.82/gallon), you're looking at roughly \u00a30.31 per mile. Road tax (VED) for a 2022 model with a list price over \u00a340,000 will be \u00a3580 per year for the first five years, then \u00a3190 annually. Insurance will be high, likely in the range of \u00a31,500-\u00a33,000+ per year depending on your personal circumstances. Servicing at a Mercedes specialist or main dealer will also be premium-priced.",
-        "targetPrice": 69880,
+        "targetPrice": 85500,
         "trimReasoning": "The SL55 AMG hits a real sweet spot. It gives you the full-fat AMG V8 experience with 469 horsepower, which is more than enough for exhilarating performance, but it's significantly less expensive than the top-tier SL63 AMG. You get all the luxury, technology, and that incredible engine note without the extra premium of the '63' badge, making it the best value performance trim in the range."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SL43",
           "priceNew": 108000,
-          "priceUsed": 62500
+          "priceUsed": 76450
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "SL55 AMG",
           "priceNew": 147000,
-          "priceUsed": 69880
+          "priceUsed": 85500
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "SL63 AMG",
           "priceNew": 179000,
-          "priceUsed": 89000
+          "priceUsed": 108900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 6000,
+        "annualProjectedLoss": 6400,
         "curve": [
           {
             "percentage": 100,
-            "value": 69880,
+            "value": 85500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 62892,
+            "value": 76950,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 57231,
+            "value": 70000,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 52652,
+            "value": 64400,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 48966,
+            "value": 59900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 Mercedes SL means you're letting the first owner absorb the steepest part of the depreciation curve. Luxury cars, especially new generations, lose a significant chunk of their value in the first few years. By picking up a 3-4 year old model, you're getting a nearly new car with modern technology and performance at a much more palatable price, and its future depreciation will be slower in percentage terms.",
-        "totalValueLostPercent": 32
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 32500,
-          "price": 71500,
+          "price": 87500,
           "source": "AutoTrader",
           "title": "2022 Mercedes-AMG SL 55 V8 BiTurbo 4MATIC+ (Premium Plus)",
           "url": "https://www.autotrader.co.uk/car-details/mercedes-sl-amg-55"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 68995,
+          "price": 84400,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Mercedes-AMG SL 55 AMG Premium Plus 2dr Auto",
           "url": "https://www.motors.co.uk/car-details/mercedes-sl-amg-55"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 29000,
-          "price": 72990,
+          "price": 89300,
           "source": "Independent Dealer",
           "title": "2022 Mercedes-Benz SL Class SL 55 AMG Premium Plus",
           "url": "https://www.independentdealer.co.uk/car-details/mercedes-sl-amg-55"

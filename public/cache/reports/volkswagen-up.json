@@ -32,9 +32,9 @@
         "idealTrim": "Move Up",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Up is a fantastic little city car, perfect for navigating tight UK streets and parking spaces. It's known for its surprisingly spacious interior for its size, decent build quality that feels more premium than some rivals, and excellent fuel economy. It's a solid choice if you're looking for something reliable, cheap to run, and easy to drive.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Volkswagen Up! Move 1.0 with around 30,000-50,000 miles typically sells for around \u00a311,595. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate a little, especially if you spot any minor imperfections.",
+        "priceAnalysis": "As a rough estimate, a 2020 Volkswagen Up! Move 1.0 with around 30,000-50,000 miles typically sells for around \u00a36,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate a little, especially if you spot any minor imperfections.",
         "runningCosts": "Running costs for the Up are very low, which is one of its biggest appeals. For a 1.0-litre petrol engine, you can expect fuel costs of around 11-12 pence per mile, assuming petrol at \u00a31.45/litre and achieving around 55 mpg. Road tax (VED) for a 2020 model will be \u00a3180 per year. Insurance is typically very cheap, falling into low groups (2-5), making it ideal for new drivers or those looking to save money. Servicing costs are also generally affordable.",
-        "targetPrice": 11595,
+        "targetPrice": 6500,
         "trimReasoning": "The 'Move Up' trim hits the sweet spot for value. It adds essential features over the basic 'Take Up' like air conditioning, electric front windows, and a split-folding rear seat, which make a big difference for daily usability and comfort. You get a lot more car for a relatively small price increase compared to the 'Take Up', without paying the premium for the 'High Up's' less essential luxuries."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Take Up",
           "priceNew": 9500,
-          "priceUsed": 10250
+          "priceUsed": 5750
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Move Up",
           "priceNew": 10500,
-          "priceUsed": 11595
+          "priceUsed": 6500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "High Up",
           "priceNew": 11800,
-          "priceUsed": 12850
+          "priceUsed": 7200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 686.5,
+        "annualProjectedLoss": 388,
         "curve": [
           {
             "percentage": 0,
-            "value": 11595,
+            "value": 6500,
             "year": "2026"
           },
           {
             "percentage": 8,
-            "value": 10667,
+            "value": 6000,
             "year": "2027"
           },
           {
             "percentage": 7,
-            "value": 9910,
+            "value": 5550,
             "year": "2028"
           },
           {
             "percentage": 6,
-            "value": 9315,
+            "value": 5200,
             "year": "2029"
           },
           {
             "percentage": 5,
-            "value": 8849,
+            "value": 4950,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Volkswagen Up like the 2020 model means you're past the steepest part of its depreciation curve. New cars lose a significant chunk of their value in the first few years, so by buying used, you're letting someone else take that initial hit. The Up holds its value relatively well for a city car, so while it will continue to depreciate, the rate will be much slower, making it a smart long-term purchase.",
-        "totalValueLostPercent": 23.68
+        "totalValueLostPercent": 38
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 11495,
+          "price": 6450,
           "source": "AutoTrader",
           "title": "2020 Volkswagen Up 1.0 Move Up 5dr",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example1"
@@ -133,7 +133,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 10995,
+          "price": 6150,
           "source": "Motors.co.uk",
           "title": "2020 VW Up 1.0 Move Up 3dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/search-url-example2"
@@ -142,7 +142,7 @@
           "condition": "Excellent",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 11895,
+          "price": 6650,
           "source": "Independent Dealer",
           "title": "2020 Volkswagen Up 1.0 60 Move Up 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/search-url-example3"

@@ -1,6 +1,6 @@
 # Cupra Leon — Used Car Buying Guide
 
-AutoScout's analysis of the Cupra Leon on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Cupra Leon on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/cupra-leon
 
@@ -18,7 +18,7 @@ The Cupra Leon is a fantastic choice if you're looking for a practical family ca
 
 ## What you should pay
 
-The provided price anchor of £19,995 refers to a 1.5 TSI engine, which is not available in the Cupra Leon. For a 2021 Cupra Leon with the 2.0 TSI 245hp engine, you should expect to pay significantly more. Based on current UK market data for 3-4 year old performance hatchbacks, a well-maintained 2021 Cupra Leon VZ2 2.0 TSI with 30,000-45,000 miles will typically be in the £25,000-£28,000 range. Prices can vary based on specific options and condition, but aim for the lower end of this range for a good deal.
+Our estimated price of £17,500 refers to a 1.5 TSI engine, which is not available in the Cupra Leon. For a 2021 Cupra Leon with the 2.0 TSI 245hp engine, you should expect to pay significantly more. Based on current UK market data for 3-4 year old performance hatchbacks, a well-maintained 2021 Cupra Leon VZ2 2.0 TSI with 30,000-45,000 miles will typically be in the £25,000-£28,000 range. Prices can vary based on specific options and condition, but aim for the lower end of this range for a good deal.
 
 ## Which trim to buy
 

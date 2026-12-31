@@ -1,6 +1,6 @@
 # Fiat 500 — Used Car Buying Guide
 
-AutoScout's analysis of the Fiat 500 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Fiat 500 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/fiat-500
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/fiat-500
 - **Ideal trim**: Dolcevita
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,443
+- **Target price**: £9,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Fiat 500 is a fantastic choice if you're after a stylish, compact city car w
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 Fiat 500 1.0 Mild-Hybrid Dolcevita with around 30,000-50,000 miles should be priced around £8,443. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this figure represents a strong market average for a good example.
+As a rough estimate, a well-maintained 2021 Fiat 500 1.0 Mild-Hybrid Dolcevita with around 30,000-50,000 miles should be priced around £9,250. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this figure represents a strong market average for a good example.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Expect around 40-45 mpg in real-world mixed driving. At current petrol prices (a
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pop | £14,000 | £7,200 | DAB radio; LED daytime running lights; Electric front windows |
-| Connect | £16,000 | £8,000 | 7-inch Uconnect touchscreen with Apple CarPlay/Android Auto; Cruise control; Air conditioning |
-| Dolcevita | £17,500 | £8,443 | Panoramic glass roof; Chrome exterior details; Body-coloured dashboard |
+| Pop | £14,000 | £7,900 | DAB radio; LED daytime running lights; Electric front windows |
+| Connect | £16,000 | £8,750 | 7-inch Uconnect touchscreen with Apple CarPlay/Android Auto; Cruise control; Air conditioning |
+| Dolcevita | £17,500 | £9,250 | Panoramic glass roof; Chrome exterior details; Body-coloured dashboard |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,443 | 100% |
-| 2027 | £7,500 | 88.8% |
-| 2028 | £6,700 | 79.4% |
-| 2029 | £6,000 | 71.1% |
-| 2030 | £5,400 | 64% |
+| 2026 | £9,250 | 100% |
+| 2027 | £8,200 | 88.8% |
+| 2028 | £7,350 | 79.4% |
+| 2029 | £6,550 | 71.1% |
+| 2030 | £5,900 | 64% |
 
 The Fiat 500 holds its value reasonably well for a city car, especially the more desirable trims like the Dolcevita. You'll see the steepest depreciation in the first few years from new. Buying a 3-4 year old model like the 2021 we're discussing means someone else has taken the biggest hit. Selling it after 2-3 years of ownership (around 2028-2029) should still yield a decent return, as its appeal as a stylish second car or first car remains strong.
 
-Total value lost since new: 36%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

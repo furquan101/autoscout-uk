@@ -1,6 +1,6 @@
 # Volkswagen Taigo — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Taigo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Taigo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-taigo
 
@@ -18,7 +18,7 @@ The Volkswagen Taigo is a fantastic choice if you're looking for a stylish, prac
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Volkswagen Taigo 1.0 TSI Style with around 30,000-50,000 miles should be priced around £15,500-£17,500. The anchor price of £14,685 for an SE model is a good starting point, and the Style trim adds a bit more value, pushing it slightly higher. Prices can vary based on specific options and condition.
+As a rough estimate, a 2022 Volkswagen Taigo 1.0 TSI Style with around 30,000-50,000 miles should be priced around £15,500-£17,500. Our estimated price of £14,250 for an SE model is a good starting point, and the Style trim adds a bit more value, pushing it slightly higher. Prices can vary based on specific options and condition.
 
 ## Which trim to buy
 
@@ -52,7 +52,7 @@ Running costs for a 2022 Taigo 1.0 TSI are quite reasonable. For fuel, expect ar
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,685 | 100% |
+| 2026 | £14,250 | 100% |
 | 2027 | £13,060 | 89% |
 | 2028 | £11,623 | 79% |
 | 2029 | £10,460 | 71% |

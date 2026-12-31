@@ -32,9 +32,9 @@
         "idealTrim": "S Line 40 TFSI",
         "maxOwners": 2,
         "modelReasoning": "The Audi A5 is a fantastic choice if you're looking for a stylish, premium coupe or Sportback that offers a great balance of comfort, performance, and quality. It looks sharp, feels luxurious inside, and the 40 TFSI engine provides a good blend of power and efficiency for everyday driving and longer trips. It's a solid all-rounder that holds its value reasonably well for a premium car.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Audi A5 S Line 40 TFSI with 30-50k miles typically sells for around \u00a320,923. You might find slight variations depending on exact mileage, condition, and optional extras, but this is a strong target price. Prices have softened a bit since the 2022-2023 peaks, making it a good time to buy.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi A5 S Line 40 TFSI with 30-50k miles typically sells for around \u00a323,000. You might find slight variations depending on exact mileage, condition, and optional extras, but this is a strong target price. Prices have softened a bit since the 2022-2023 peaks, making it a good time to buy.",
         "runningCosts": "Running an Audi A5 40 TFSI will involve: Fuel: Expect around 15-16 pence per mile for petrol, based on current prices and 40-44 mpg. Road Tax (VED): For a 2021 model, you'll pay around \u00a3180-\u00a3190 per year. Insurance: As a premium car, insurance can be a bit higher than average, so always get a quote. Servicing costs are typical for a premium brand.",
-        "targetPrice": 20923,
+        "targetPrice": 23000,
         "trimReasoning": "The S Line trim is definitely the sweet spot for the A5. It gives you all the sporty looks with the more aggressive bumpers, larger alloy wheels, and S Line badging, plus a nicer interior with sports seats and upgraded trim. Crucially, it doesn't come with the significant price premium of the top-tier Black Edition or Vorsprung trims, offering the best blend of style, features, and value for money."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Sport 40 TFSI",
           "priceNew": 40000,
-          "priceUsed": 19000
+          "priceUsed": 20900
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "S Line 40 TFSI",
           "priceNew": 43500,
-          "priceUsed": 20923
+          "priceUsed": 23000
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Black Edition 40 TFSI",
           "priceNew": 47000,
-          "priceUsed": 23500
+          "priceUsed": 25850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2238.25,
+        "annualProjectedLoss": 2463,
         "curve": [
           {
             "percentage": 100,
-            "value": 20923,
+            "value": 23000,
             "year": "2026"
           },
           {
             "percentage": 84,
-            "value": 17575,
+            "value": 19300,
             "year": "2027"
           },
           {
             "percentage": 72,
-            "value": 15114,
+            "value": 16600,
             "year": "2028"
           },
           {
             "percentage": 64,
-            "value": 13300,
+            "value": 14600,
             "year": "2029"
           },
           {
             "percentage": 57,
-            "value": 11970,
+            "value": 13150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Audi A5 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, offering a much better return on your investment. The depreciation curve shows that while it will continue to lose value, the percentage loss each year is much less severe than when it was new.",
-        "totalValueLostPercent": 42.7
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 20750,
+          "price": 22800,
           "source": "AutoTrader",
           "title": "2021 Audi A5 2.0 TFSI S Line S Tronic (204ps)",
           "url": "https://www.autotrader.co.uk/car-details/2021/audi-a5-s-line"
@@ -132,7 +132,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 19995,
+          "price": 22000,
           "source": "Motors.co.uk",
           "title": "2021 Audi A5 40 TFSI Sportback S Line Auto",
           "url": "https://www.motors.co.uk/car-details/2021/audi-a5-sportback-s-line"
@@ -141,7 +141,7 @@
           "condition": "Excellent",
           "location": "London",
           "mileage": 32000,
-          "price": 21500,
+          "price": 23650,
           "source": "Independent Dealer",
           "title": "2021 Audi A5 40 TFSI S Line Coupe S Tronic",
           "url": "https://www.independentdealer.co.uk/audi-a5-2021"

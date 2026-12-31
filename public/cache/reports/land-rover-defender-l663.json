@@ -35,9 +35,9 @@
         "idealTrim": "S",
         "maxOwners": 2,
         "modelReasoning": "The Land Rover Defender (L663 generation) is an iconic and highly capable SUV that blends serious off-road prowess with modern comfort and technology. It's a fantastic choice if you need a vehicle that can handle anything from school runs to challenging terrain, all while looking incredibly stylish. Its strong residuals mean it holds its value exceptionally well, making it a relatively safe bet financially, despite higher running costs. However, Land Rover's reliability can be a bit hit-and-miss, so a good service history is crucial.",
-        "priceAnalysis": "The Defender holds its value remarkably well in the UK market, especially the popular 110 models. Our target price of \u00a345,000 for a 2021 D250 S with 30-50k miles reflects its strong demand and limited depreciation. While this might seem high, it means you're less likely to lose a huge chunk of change when you eventually sell it. Expect firm prices and limited room for negotiation, as these cars are highly sought after.",
+        "priceAnalysis": "The Defender holds its value remarkably well in the UK market, especially the popular 110 models. Our target price of \u00a343,500 for a 2021 D250 S with 30-50k miles reflects its strong demand and limited depreciation. While this might seem high, it means you're less likely to lose a huge chunk of change when you eventually sell it. Expect firm prices and limited room for negotiation, as these cars are highly sought after.",
         "runningCosts": "Running a Defender isn't cheap, but it's part of the ownership experience. For a D250 diesel, you're looking at around 20p per mile for fuel (based on current UK diesel prices and 33 mpg). Road tax (VED) will be \u00a3570 per year due to its original list price being over \u00a340k. Insurance is in a higher group, so expect to pay anywhere from \u00a3800 to \u00a31500+ annually, depending on your personal circumstances. Servicing at a main dealer can also be quite expensive, so factor that into your budget.",
-        "targetPrice": 45000,
+        "targetPrice": 43500,
         "trimReasoning": "The 'S' trim offers a fantastic balance of essential features without pushing the price too high. You get things like LED headlights, a 10-inch Pivi Pro infotainment system, heated front seats, and a decent sound system. It feels premium enough without the added cost and complexity of some of the higher trims, which often include features you might not truly need. It's the sweet spot for value and usability."
       },
       "dataConfidence": {
@@ -63,7 +63,7 @@
           ],
           "name": "S D250 110",
           "priceNew": 55000,
-          "priceUsed": 45000
+          "priceUsed": 43500
         },
         {
           "features": [
@@ -76,7 +76,7 @@
           ],
           "name": "SE D250 110",
           "priceNew": 60000,
-          "priceUsed": 48500
+          "priceUsed": 46900
         },
         {
           "features": [
@@ -89,35 +89,35 @@
           ],
           "name": "HSE D250 110",
           "priceNew": 65000,
-          "priceUsed": 52000
+          "priceUsed": 50250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3125,
+        "annualProjectedLoss": 3025,
         "curve": [
           {
             "percentage": 0,
-            "value": 45000,
+            "value": 43500,
             "year": "2026"
           },
           {
             "percentage": 7.8,
-            "value": 41500,
+            "value": 40100,
             "year": "2027"
           },
           {
             "percentage": 14.5,
-            "value": 38500,
+            "value": 37200,
             "year": "2028"
           },
           {
             "percentage": 21.1,
-            "value": 35500,
+            "value": 34300,
             "year": "2029"
           },
           {
             "percentage": 27.8,
-            "value": 32500,
+            "value": 31400,
             "year": "2030"
           }
         ],
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 44500,
+          "price": 43000,
           "source": "AutoTrader",
           "title": "2021 Land Rover Defender 110 S D250 Auto 4WD",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 47995,
+          "price": 46400,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Land Rover Defender 110 SE D250 Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -147,7 +147,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 52000,
-          "price": 42000,
+          "price": 40600,
           "source": "Independent Dealer",
           "title": "2020 Land Rover Defender 110 S D200 Auto",
           "url": "https://www.autotrader.co.uk/car-search?make=land&model=rover+defender&year-from=2021"

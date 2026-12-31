@@ -1,6 +1,6 @@
 # Smart Fortwo — Used Car Buying Guide
 
-AutoScout's analysis of the Smart Fortwo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Smart Fortwo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/smart-fortwo
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/smart-fortwo
 - **Ideal trim**: Passion
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,645
+- **Target price**: £5,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Smart Fortwo is a fantastic choice if you spend most of your time in the cit
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2019 Smart Fortwo Passion 1.0T with around 30-50k miles typically sells for about £8,645. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.
+As a rough estimate, a 2019 Smart Fortwo Passion 1.0T with around 30-50k miles typically sells for about £5,250. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a petrol 2019 Smart Fortwo, you're looking at roughly £0.12 per mile for fu
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Passion | £12,500 | £8,645 | 15-inch alloy wheels; Automatic climate control; Electric windows |
-| Prime | £14,000 | £9,500 | Leather upholstery; Heated seats; Rear parking sensors |
-| Proxy | £15,000 | £10,000 | 16-inch alloy wheels; Sports suspension; Leather and fabric interior |
+| Passion | £12,500 | £5,250 | 15-inch alloy wheels; Automatic climate control; Electric windows |
+| Prime | £14,000 | £5,750 | Leather upholstery; Heated seats; Rear parking sensors |
+| Proxy | £15,000 | £6,050 | 16-inch alloy wheels; Sports suspension; Leather and fabric interior |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,645 | 100% |
-| 2027 | £7,607 | 88% |
-| 2028 | £6,846 | 79% |
-| 2029 | £6,161 | 71% |
-| 2030 | £5,545 | 64% |
+| 2026 | £5,250 | 100% |
+| 2027 | £4,600 | 88% |
+| 2028 | £4,150 | 79% |
+| 2029 | £3,750 | 71% |
+| 2030 | £3,350 | 64% |
 
 The Smart Fortwo has already taken its biggest depreciation hit by 2026. Buying a 2019 model now means you're getting it at a point where its value loss will be much slower year-on-year. You'll likely retain a good chunk of its value if you sell it in 2-3 years, making it a smart buy for short to medium-term ownership.
 
-Total value lost since new: 36%.
+Total value lost since new: 58%.
 
 ## Alternatives to consider
 

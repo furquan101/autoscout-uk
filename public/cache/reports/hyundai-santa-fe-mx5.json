@@ -32,9 +32,9 @@
         "idealTrim": "Premium",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai Santa Fe is a fantastic choice if you're looking for a spacious, comfortable, and reliable family SUV. The 2021 model, especially the hybrid, offers a great blend of practicality, modern tech, and decent fuel economy for its size. It's well-built, comes with a good standard warranty (which might still have some years left on a 2021 model), and has a reputation for being a dependable workhorse. It's perfect for longer journeys or if you regularly need to carry seven people.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Hyundai Santa Fe Premium 1.6 T-GDi HEV with around 30,000-50,000 miles typically sits around the \u00a326,300 mark. The used car market has seen some softening since its peak, so you might find a good deal. Aim for a price close to this anchor, but be prepared to pay a little more for lower mileage or a top-spec Ultimate trim, or slightly less for an SE Connect or higher mileage.",
+        "priceAnalysis": "As a rough estimate, a 2021 Hyundai Santa Fe Premium 1.6 T-GDi HEV with around 30,000-50,000 miles typically sits around the \u00a319,750 mark. The used car market has seen some softening since its peak, so you might find a good deal. Aim for a price close to this our estimated price, but be prepared to pay a little more for lower mileage or a top-spec Ultimate trim, or slightly less for an SE Connect or higher mileage.",
         "runningCosts": "For the 1.6 T-GDi Hybrid, running costs are pretty reasonable for a large SUV. Fuel economy is around 40-44 mpg, which at current petrol prices (say, \u00a31.50/litre) works out to roughly 16-17 pence per mile. Road tax (VED) for a hybrid registered in 2021 will be \u00a3170 per year after the first year. Insurance will vary, but expect it to be in the Group 25-30 range, so get a few quotes. Servicing costs are generally competitive for a Hyundai.",
-        "targetPrice": 26300,
+        "targetPrice": 19750,
         "trimReasoning": "The 'Premium' trim is definitely the sweet spot for value. It comes packed with features like leather upholstery, a larger infotainment screen, heated front seats and steering wheel, and a power tailgate, without pushing the price up too much like the 'Ultimate' trim does. You get a lot of comfort and convenience for your money, making it feel quite luxurious without the top-tier price tag."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE Connect",
           "priceNew": 37000,
-          "priceUsed": 23500
+          "priceUsed": 17650
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Premium",
           "priceNew": 40000,
-          "priceUsed": 26300
+          "priceUsed": 19750
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 43500,
-          "priceUsed": 29500
+          "priceUsed": 22150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2200,
+        "annualProjectedLoss": 1650,
         "curve": [
           {
             "percentage": 0,
-            "value": 26300,
+            "value": 19750,
             "year": "2026"
           },
           {
             "percentage": 10.7,
-            "value": 23500,
+            "value": 17650,
             "year": "2027"
           },
           {
             "percentage": 10.6,
-            "value": 21000,
+            "value": 15750,
             "year": "2028"
           },
           {
             "percentage": 9.5,
-            "value": 19000,
+            "value": 14250,
             "year": "2029"
           },
           {
             "percentage": 7.9,
-            "value": 17500,
+            "value": 13150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Santa Fe, particularly the hybrid, tends to hold its value reasonably well for a large SUV. Buying a 2021 model in 2026 means it's already absorbed the steepest part of its depreciation curve. While it will continue to lose value, the rate should slow down, making it a relatively stable investment for the next few years compared to buying new.",
-        "totalValueLostPercent": 33.5
+        "totalValueLostPercent": 51
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 25995,
+          "price": 19500,
           "source": "AutoTrader",
           "title": "2021 Hyundai Santa Fe 1.6 T-GDi Hybrid Premium 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 24950,
+          "price": 18750,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Hyundai Santa Fe 1.6 T-GDi Hybrid SE Connect 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 28990,
+          "price": 21750,
           "source": "Independent Dealer",
           "title": "2021 Hyundai Santa Fe 1.6 T-GDi Hybrid Ultimate 5dr Auto",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXX"

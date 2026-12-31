@@ -33,9 +33,9 @@
         "idealTrim": "F-Sport",
         "maxOwners": 2,
         "modelReasoning": "The Lexus ES 2021, part of the 7th generation (2018-present), is a fantastic choice if you're looking for a comfortable, incredibly reliable, and refined executive saloon. It's built on a solid platform shared with the Toyota Camry, but with a much more premium feel and a focus on luxury. The hybrid powertrain is super smooth and economical, making it a great daily driver. Lexus's reputation for bulletproof reliability means you're unlikely to face unexpected repair bills, and it holds its value really well for a luxury car. Buying a 2021 model means you're getting a car that's already taken the biggest hit on depreciation but still feels modern and has plenty of life left.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Lexus ES 2.5 Hybrid F-Sport with around 30,000-50,000 miles typically sells for around \u00a324,900. This is a strong price for a car of this calibre, reflecting its excellent reliability and desirability. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific optional extras, but this figure gives you a solid benchmark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Lexus ES 2.5 Hybrid F-Sport with around 30,000-50,000 miles typically sells for around \u00a324,000. This is a strong price for a car of this calibre, reflecting its excellent reliability and desirability. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific optional extras, but this figure gives you a solid benchmark.",
         "runningCosts": "Running a Lexus ES 2.5 Hybrid is surprisingly affordable for an executive car. You can expect around 48-50 mpg in mixed driving, which at current petrol prices (around \u00a31.50/litre) works out to roughly 13.6 pence per mile. Road tax (VED) for hybrids registered after April 2017 is the standard rate, which is \u00a3190 for 2024/25, increasing to \u00a3195 from April 2025. Insurance costs will vary based on your personal circumstances, but expect to pay in the region of \u00a3500-\u00a3800 per year. Servicing costs are generally reasonable for a premium brand, especially compared to German rivals.",
-        "targetPrice": 24900,
+        "targetPrice": 24000,
         "trimReasoning": "The F-Sport trim is our top pick for the Lexus ES. It strikes a perfect balance between sporty aesthetics and luxurious features without going overboard on price like the top-tier Takumi. You get a more aggressive exterior styling with unique grille and wheels, sport seats, and adaptive variable suspension (AVS) for a more engaging drive, while still retaining that signature Lexus comfort. It feels a bit more special than the entry-level Premium trim, offering a lot of bang for your buck in terms of features and visual appeal."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Premium",
           "priceNew": 35000,
-          "priceUsed": 22000
+          "priceUsed": 21200
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "F-Sport",
           "priceNew": 40000,
-          "priceUsed": 24900
+          "priceUsed": 24000
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Takumi",
           "priceNew": 47000,
-          "priceUsed": 27500
+          "priceUsed": 26500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2725,
+        "annualProjectedLoss": 2625,
         "curve": [
           {
             "percentage": 100,
-            "value": 24900,
+            "value": 24000,
             "year": "2026"
           },
           {
             "percentage": 86,
-            "value": 21500,
+            "value": 20700,
             "year": "2027"
           },
           {
             "percentage": 74,
-            "value": 18500,
+            "value": 17850,
             "year": "2028"
           },
           {
             "percentage": 64,
-            "value": 16000,
+            "value": 15400,
             "year": "2029"
           },
           {
             "percentage": 56,
-            "value": 14000,
+            "value": 13500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Lexus ES in 2026 means you're picking it up at a sweet spot in its depreciation curve. The initial steep drop in value from new has already occurred, and while it will continue to depreciate, the rate slows down considerably. Lexus models are known for holding their value better than many rivals, especially due to their reliability, so you're getting a premium car at a significantly reduced price with less future value loss compared to buying new.",
-        "totalValueLostPercent": 44
+        "totalValueLostPercent": 40
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 23995,
+          "price": 23150,
           "source": "AutoTrader",
           "title": "2021 Lexus ES 300h F-Sport E-CVT Euro 6 (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 25490,
+          "price": 24550,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Lexus ES 2.5 300h F SPORT E-CVT Euro 6 (s/s) 4dr",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 22999,
+          "price": 22150,
           "source": "Independent Dealer",
           "title": "2021 Lexus ES 300h Premium E-CVT Euro 6 (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"

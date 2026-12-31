@@ -33,9 +33,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The Seat Alhambra is a fantastic choice if you need serious space and practicality for a family. It's essentially the same car as the Volkswagen Sharan, meaning you get solid VW Group engineering, a comfortable ride, and a very versatile interior with seven proper seats. The sliding rear doors are a lifesaaver in tight car parks, and the diesel engines offer a good balance of power and economy for a car of its size. It might not be the most exciting car to drive, but it excels at its primary job: moving people and stuff comfortably and reliably.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Seat Alhambra SE 2.0 TDI with 30-50k miles typically sells for around \u00a318,500. This is a strong price point for a car that offers so much utility, especially considering the depreciation it's already absorbed. Prices have softened slightly since the pandemic peaks, making it a good time to buy a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 2021 Seat Alhambra SE 2.0 TDI with 30-50k miles typically sells for around \u00a316,750. This is a strong price point for a car that offers so much utility, especially considering the depreciation it's already absorbed. Prices have softened slightly since the pandemic peaks, making it a good time to buy a well-maintained example.",
         "runningCosts": "Running costs for a 2.0 TDI Alhambra are reasonable for a large MPV. Fuel will be your biggest expense; at current diesel prices (around 160p/litre) and achieving 45 mpg, you're looking at roughly 16p per mile. Road tax (VED) for a 2021 model is the flat rate of \u00a3190 per year (increasing to \u00a3195 from April 2025). Insurance will vary greatly depending on your personal circumstances, but expect it to be moderate for a family-oriented vehicle.",
-        "targetPrice": 18500,
+        "targetPrice": 16750,
         "trimReasoning": "The SE trim is our top pick for value. It comes with all the essentials you'll want, like front and rear parking sensors, cruise control, three-zone climate control, and a decent infotainment system with Bluetooth and DAB radio. While the SE L and Xcellence add more luxuries like leather seats, sat-nav, and a panoramic sunroof, the SE offers the best balance of features for the price without feeling basic. You get the core practicality and comfort without paying a premium for extras that might not be essential."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE",
           "priceNew": 32000,
-          "priceUsed": 15500
+          "priceUsed": 14050
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "SE L",
           "priceNew": 35000,
-          "priceUsed": 17500
+          "priceUsed": 15850
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Xcellence",
           "priceNew": 38000,
-          "priceUsed": 19500
+          "priceUsed": 17650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1400,
+        "annualProjectedLoss": 1250,
         "curve": [
           {
             "percentage": 100,
-            "value": 18500,
+            "value": 16750,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 16650,
+            "value": 15100,
             "year": "2027"
           },
           {
             "percentage": 82,
-            "value": 15150,
+            "value": 13700,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 13950,
+            "value": 12650,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 12950,
+            "value": 11750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Alhambra in 2026 means you're getting a car that's already absorbed a significant chunk of its initial depreciation. The steepest drops have already happened, so while it will continue to lose value, the percentage loss each year will be much smaller than if you bought it new. This makes it a smart purchase for long-term ownership, as you'll lose less money when you eventually sell it.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 18250,
+          "price": 16500,
           "source": "AutoTrader",
           "title": "2021 SEAT Alhambra 2.0 TDI SE 5dr DSG",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 18700,
+          "price": 16950,
           "source": "Motors.co.uk",
           "title": "2021 SEAT Alhambra 2.0 TDI SE 7 Seat MPV",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 17995,
+          "price": 16300,
           "source": "Independent Dealer",
           "title": "2021 SEAT Alhambra 2.0 TDI SE Manual 7 Seater",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

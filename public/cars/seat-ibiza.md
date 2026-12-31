@@ -1,6 +1,6 @@
 # SEAT Ibiza — Used Car Buying Guide
 
-AutoScout's analysis of the SEAT Ibiza on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the SEAT Ibiza on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-ibiza
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-ibiza
 
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,994
+- **Target price**: £9,500
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The Seat Ibiza is a fantastic choice if you're looking for a stylish, fun-to-dri
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Seat Ibiza FR 1.0 TSI with around 30,000-50,000 miles should realistically be priced around £10,994. This reflects the recent softening in used car prices, offering good value for a well-equipped and relatively modern car. You might find slight variations based on specific condition, exact mileage, and optional extras, but aim for this ballpark.
+As a rough estimate, a 2021 Seat Ibiza FR 1.0 TSI with around 30,000-50,000 miles should realistically be priced around £9,500. This reflects the recent softening in used car prices, offering good value for a well-equipped and relatively modern car. You might find slight variations based on specific condition, exact mileage, and optional extras, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an Ibiza 1.0 TSI is pretty economical. You can expect to get around 37-4
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Technology | £16,000 | £8,750 | 8-inch touchscreen infotainment; Apple CarPlay/Android Auto; 15-inch alloy wheels |
-| FR | £18,000 | £10,250 | FR styling kit; Sports suspension; LED headlights |
-| Xcellence | £19,000 | £10,750 | Keyless entry and start; Rear parking camera; Ambient interior lighting |
+| SE Technology | £16,000 | £7,550 | 8-inch touchscreen infotainment; Apple CarPlay/Android Auto; 15-inch alloy wheels |
+| FR | £18,000 | £8,850 | FR styling kit; Sports suspension; LED headlights |
+| Xcellence | £19,000 | £9,300 | Keyless entry and start; Rear parking camera; Ambient interior lighting |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,994 | 0% |
-| 2027 | £9,895 | 9.99% |
-| 2028 | £8,906 | 9.99% |
-| 2029 | £8,015 | 9.99% |
-| 2030 | £7,214 | 9.99% |
+| 2026 | £9,500 | 0% |
+| 2027 | £8,550 | 9.99% |
+| 2028 | £7,700 | 9.99% |
+| 2029 | £6,950 | 9.99% |
+| 2030 | £6,250 | 9.99% |
 
 You're buying this Ibiza at a great point in its depreciation curve. The steepest drop in value has already happened in its first few years. From 2026 onwards, the value loss will be more gradual, meaning you'll lose less money each year compared to buying new or a much younger used model.
 
-Total value lost since new: 34.38%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

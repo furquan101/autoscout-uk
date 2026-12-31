@@ -1,6 +1,6 @@
 # Volkswagen T-Cross — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen T-Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen T-Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-t-cross
 
@@ -18,7 +18,7 @@ The Volkswagen T-Cross is a fantastic choice if you're looking for a compact SUV
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Volkswagen T-Cross 1.0 TSI SEL with around 30,000-50,000 miles should be priced around £15,500-£16,500. The market has softened a bit from its peak, so there are good deals to be had, but the T-Cross holds its value reasonably well for a petrol SUV.
+As a rough estimate, a 2022 Volkswagen T-Cross 1.0 TSI SEL with around 30,000-50,000 miles should be priced around £15,500-£16,500. The market has softened a bit from its peak, so there are good deals to be had, but the T-Cross holds its value reasonably well for a petrol SUV.
 
 ## Which trim to buy
 
@@ -47,7 +47,7 @@ Running costs for the 1.0 TSI T-Cross are pretty good. You're looking at around 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
 | S | £20,000 | £13,500 | 8-inch touchscreen infotainment; DAB radio; Bluetooth |
-| SE | £22,000 | £14,819 | 17-inch alloy wheels; Adaptive Cruise Control; Rear parking sensors |
+| SE | £22,000 | £14,250 | 17-inch alloy wheels; Adaptive Cruise Control; Rear parking sensors |
 | SEL | £24,500 | £16,000 | Digital Cockpit Pro (10.25-inch display); Discover Media navigation system; Automatic climate control |
 
 ## Depreciation forecast

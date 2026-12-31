@@ -32,9 +32,9 @@
         "idealTrim": "Shine Plus",
         "maxOwners": 2,
         "modelReasoning": "The Citroen C5 Aircross is a great choice if you're looking for a comfortable, practical, and stylish family SUV that stands out from the crowd. It's known for its 'Advanced Comfort' suspension, which makes for a really smooth ride, perfect for soaking up those UK potholes. It's also got a spacious and versatile interior, making it ideal for families. While not the sportiest drive, it offers good value for money on the used market, especially compared to some German rivals, and the diesel engines are pretty economical.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Citroen C5 Aircross 1.5 BlueHDi 130 Shine Plus with around 30,000-50,000 miles typically sells for around \u00a312,325. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. You might find slightly older models (2019-2020) for a bit less, or newer/lower mileage ones for up to \u00a314,000.",
+        "priceAnalysis": "As a rough estimate, a 2021 Citroen C5 Aircross 1.5 BlueHDi 130 Shine Plus with around 30,000-50,000 miles typically sells for around \u00a314,750. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. You might find slightly older models (2019-2020) for a bit less, or newer/lower mileage ones for up to \u00a316,750.",
         "runningCosts": "For the 1.5 BlueHDi diesel model, you can expect decent fuel economy, typically around 41-46 mpg in real-world driving. At current diesel prices (around \u00a31.55/litre), that works out to roughly 16-17 pence per mile. Road tax (VED) for this model, registered after April 2017, will be \u00a3190 per year. Insurance costs will vary significantly based on your age, location, and driving history, but generally, the C5 Aircross sits in a moderate insurance group.",
-        "targetPrice": 12325,
+        "targetPrice": 14750,
         "trimReasoning": "The 'Shine Plus' trim is definitely the sweet spot for the C5 Aircross. It builds on the already well-equipped 'Flair' trim by adding some really desirable features like a panoramic sunroof, wireless phone charging, and more advanced safety tech (like Active Safety Brake and Lane Keeping Assist). You also get larger 19-inch alloy wheels, which enhance its distinctive look. It offers a fantastic balance of comfort, technology, and safety without pushing the price too high, giving you the best bang for your buck on the used market."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Feel",
           "priceNew": 23000,
-          "priceUsed": 9500
+          "priceUsed": 11350
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Flair",
           "priceNew": 25000,
-          "priceUsed": 10800
+          "priceUsed": 12900
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Shine Plus",
           "priceNew": 28000,
-          "priceUsed": 12000
+          "priceUsed": 14350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1038.5,
+        "annualProjectedLoss": 1238,
         "curve": [
           {
             "percentage": 0,
-            "value": 12325,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 10846,
+            "value": 13000,
             "year": "2027"
           },
           {
             "percentage": 21,
-            "value": 9761,
+            "value": 11700,
             "year": "2028"
           },
           {
             "percentage": 28,
-            "value": 8882,
+            "value": 10650,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 8171,
+            "value": 9800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The C5 Aircross, like many French cars, tends to depreciate a bit quicker than some German or Japanese rivals in its early years. This means buying a 3-5 year old model (like a 2021 model in 2026) is a fantastic sweet spot. The initial steep depreciation has already been absorbed by the first owner, and you're getting a modern, well-equipped car for a significantly reduced price. While it will continue to lose value, the rate of loss slows down considerably after this point, making it a more stable investment for a few years.",
-        "totalValueLostPercent": 33.7
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Good",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 12300,
+          "price": 14700,
           "source": "AutoTrader",
           "title": "2021 Citroen C5 Aircross 1.5 BlueHDi 130 Shine Plus",
           "url": "https://www.autotrader.co.uk/car-details/2021/citroen/c5-aircross/shine-plus/diesel/32000"
@@ -131,7 +131,7 @@
           "condition": "Average",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 11000,
+          "price": 13150,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Citroen C5 Aircross 1.5 BlueHDi 130 Flair",
           "url": "https://www.motors.co.uk/car-details/2020/citroen/c5-aircross/flair/diesel/48000"
@@ -140,7 +140,7 @@
           "condition": "Excellent",
           "location": "Bristol",
           "mileage": 25000,
-          "price": 13500,
+          "price": 16150,
           "source": "Independent Dealer",
           "title": "2022 Citroen C5 Aircross 1.2 PureTech 130 Shine",
           "url": "https://www.cargurus.co.uk/car-details/2022/citroen/c5-aircross/shine/petrol/25000"

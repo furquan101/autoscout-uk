@@ -32,9 +32,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes GLA is a fantastic choice if you're looking for a premium compact SUV that blends style, comfort, and a touch of luxury. It's got that desirable Mercedes badge, a really well-built interior, and it's surprisingly practical for its size. The diesel engines, like the 220d, offer a great balance of performance and fuel economy, making it a solid all-rounder for daily commutes and longer trips.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mercedes GLA 220d AMG Line with around 30,000-50,000 miles typically sells for around \u00a319,500. This is a sweet spot where the initial steep depreciation has already occurred, but you're still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on specific options and condition, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mercedes GLA 220d AMG Line with around 30,000-50,000 miles typically sells for around \u00a318,250. This is a sweet spot where the initial steep depreciation has already occurred, but you're still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on specific options and condition, but aim for this ballpark.",
         "runningCosts": "For a GLA 220d, fuel costs will be around 15-17p per mile, assuming diesel at \u00a31.50/litre and 45-50 mpg. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance will vary, but expect it to be moderate for a premium brand SUV, likely in the \u00a3600-\u00a31000 range annually depending on your age, location, and no-claims bonus.",
-        "targetPrice": 19489,
+        "targetPrice": 18250,
         "trimReasoning": "The AMG Line trim is definitely the one to go for. It really enhances the GLA's sporty looks with its aggressive body kit, larger alloy wheels, and a more dynamic interior. Crucially, it doesn't just look good; it also comes with a host of desirable features as standard, like upgraded infotainment, sports seats, and a more engaging driving experience, without a massive jump in price compared to the entry-level Sport trim. It holds its value better too, making it a smart used buy."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Sport",
           "priceNew": 32000,
-          "priceUsed": 15000
+          "priceUsed": 14050
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "AMG Line",
           "priceNew": 35000,
-          "priceUsed": 17000
+          "priceUsed": 15900
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "AMG Line Premium Plus",
           "priceNew": 39000,
-          "priceUsed": 19000
+          "priceUsed": 17800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2100,
+        "annualProjectedLoss": 1963,
         "curve": [
           {
             "percentage": 100,
-            "value": 19489,
+            "value": 18250,
             "year": "2026"
           },
           {
             "percentage": 87,
-            "value": 17000,
+            "value": 15900,
             "year": "2027"
           },
           {
             "percentage": 76,
-            "value": 14800,
+            "value": 13850,
             "year": "2028"
           },
           {
             "percentage": 66,
-            "value": 12800,
+            "value": 12000,
             "year": "2029"
           },
           {
             "percentage": 57,
-            "value": 11100,
+            "value": 10400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "You're buying the GLA at a great point in its depreciation curve. The initial steep drop in value from new has already happened, so you're getting a premium car for a much more sensible price. While it will continue to depreciate, the rate slows down significantly after the first few years, meaning you'll lose less money each year compared to buying a brand new one.",
-        "totalValueLostPercent": 43
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 19250,
+          "price": 18050,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz GLA 220d AMG Line 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 18995,
+          "price": 17800,
           "source": "Motors.co.uk Dealer",
           "title": "Mercedes-Benz GLA 200d AMG Line Premium 2021",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 20100,
+          "price": 18800,
           "source": "Independent Dealer",
           "title": "2021 Mercedes GLA 220d AMG Line Executive",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXX"

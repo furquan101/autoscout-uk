@@ -34,9 +34,9 @@
         "idealTrim": "AMG Line Executive",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes A-Class is a fantastic choice if you're looking for a premium hatchback that feels a cut above the rest. It's got a really stylish interior with that impressive MBUX infotainment system, making it feel modern and high-tech. The ride is comfortable, especially on longer journeys, and the diesel engines (like the A200d) offer a great balance of power and excellent fuel economy. It's a solid choice for someone wanting a bit of luxury and badge appeal without going for a much larger car.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mercedes A-Class A200d AMG Line Executive with around 30,000-50,000 miles is typically selling for around \u00a320,000. This is a really competitive price for a premium hatchback of this age and spec, offering significant savings over new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mercedes A-Class A200d AMG Line Executive with around 30,000-50,000 miles is typically selling for around \u00a316,750. This is a really competitive price for a premium hatchback of this age and spec, offering significant savings over new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.",
         "runningCosts": "For a 2021 A200d Diesel, your running costs will look something like this: Fuel will be around \u00a30.11-\u00a30.12 per mile, assuming diesel at \u00a31.50/litre and 55-60 mpg. Road tax (VED) for a car registered in 2021 is \u00a3180 per year. Insurance can vary quite a lot, but expect to pay roughly \u00a3600-\u00a3900 annually for an average driver, depending on your age, location, and no-claims bonus. Servicing costs for a Mercedes can be a bit higher than mainstream brands, so factor that in too.",
-        "targetPrice": 20000,
+        "targetPrice": 16750,
         "trimReasoning": "The AMG Line Executive trim is definitely the sweet spot for the A-Class. It gives you all the sporty looks with the AMG body styling and larger alloys, which really make the car stand out. Inside, you get the upgraded 10.25-inch MBUX screens, ambient lighting, and sports seats, making it feel much more premium than the entry-level models. It's the most popular trim, so it holds its value well and is easier to sell on when the time comes. You get a lot of car for your money without jumping to the much pricier AMG performance models."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "A 180 Sport Executive",
           "priceNew": 27000,
-          "priceUsed": 17500
+          "priceUsed": 14650
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "A 200d AMG Line Executive",
           "priceNew": 32000,
-          "priceUsed": 20000
+          "priceUsed": 16750
         },
         {
           "features": [
@@ -86,35 +86,35 @@
           ],
           "name": "A 200d AMG Line Premium Plus",
           "priceNew": 36000,
-          "priceUsed": 23000
+          "priceUsed": 19250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1875,
+        "annualProjectedLoss": 1575,
         "curve": [
           {
             "percentage": 100,
-            "value": 20000,
+            "value": 16750,
             "year": "2026"
           },
           {
             "percentage": 87.5,
-            "value": 17500,
+            "value": 14650,
             "year": "2027"
           },
           {
             "percentage": 77.5,
-            "value": 15500,
+            "value": 13000,
             "year": "2028"
           },
           {
             "percentage": 69,
-            "value": 13800,
+            "value": 11550,
             "year": "2029"
           },
           {
             "percentage": 62.5,
-            "value": 12500,
+            "value": 10450,
             "year": "2030"
           }
         ],
@@ -126,7 +126,7 @@
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 20500,
+          "price": 17150,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line Executive 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021/mercedes-a-class-a200d-amg-line-executive"
@@ -135,7 +135,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 19250,
+          "price": 16100,
           "source": "Motors.co.uk",
           "title": "2021 Mercedes A200d AMG Line Executive Automatic Diesel",
           "url": "https://www.motors.co.uk/car-details/2021/mercedes-a-class-a200d-amg-line-executive"
@@ -144,7 +144,7 @@
           "condition": "Good",
           "location": "London",
           "mileage": 38000,
-          "price": 19995,
+          "price": 16750,
           "source": "Independent Dealer",
           "title": "Mercedes-Benz A Class 2.0 A200d AMG Line Executive Hatchback 5dr Diesel Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021/mercedes-a-class-a200d-amg-line-executive-london"

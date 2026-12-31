@@ -31,9 +31,9 @@
         "idealTrim": "Exceed",
         "maxOwners": 2,
         "modelReasoning": "The Mitsubishi ASX is a solid choice if you're looking for a reliable, no-nonsense compact SUV that offers good value for money. It might not be the flashiest car on the road, but it's known for its robust build quality and generally trouble-free ownership. The 2.0-litre petrol engine is dependable, and it's a practical car for families or anyone needing a bit more space and a higher driving position.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Mitsubishi ASX Exceed 2.0 with around 30-50k miles typically sells for about \u00a312,490. This represents excellent value, as the initial steep depreciation has already occurred, making it a smart used buy compared to its original new price.",
+        "priceAnalysis": "As a rough estimate, a 2020 Mitsubishi ASX Exceed 2.0 with around 30-50k miles typically sells for about \u00a310,500. This represents excellent value, as the initial steep depreciation has already occurred, making it a smart used buy compared to its original new price.",
         "runningCosts": "Running costs for a 2020 Mitsubishi ASX 2.0 petrol are quite reasonable. Fuel will be your biggest expense, averaging around 16.5p per mile based on 40 mpg and current petrol prices of \u00a31.45/litre. Road tax (VED) for this model is \u00a3190 per year. Insurance costs are generally in the mid-range, making it an affordable car to keep on the road.",
-        "targetPrice": 12490,
+        "targetPrice": 10500,
         "trimReasoning": "The 'Exceed' trim is definitely the one to go for if you can find it. It gives you all the creature comforts like leather seats, a panoramic roof, built-in sat-nav, heated front seats, and keyless entry, without a huge jump in price compared to lower trims. You get a lot of car for your money, making it the best value option."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Design 2.0 Manual",
           "priceNew": 20000,
-          "priceUsed": 10500
+          "priceUsed": 8850
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Dynamic 2.0 CVT",
           "priceNew": 22000,
-          "priceUsed": 11500
+          "priceUsed": 9650
         },
         {
           "features": [
@@ -84,35 +84,35 @@
           ],
           "name": "Exceed 2.0 CVT",
           "priceNew": 24000,
-          "priceUsed": 12490
+          "priceUsed": 10500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1028.5,
+        "annualProjectedLoss": 863,
         "curve": [
           {
             "percentage": 100,
-            "value": 12490,
+            "value": 10500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 11116,
+            "value": 9350,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 10004,
+            "value": 8400,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 9104,
+            "value": 7650,
             "year": "2029"
           },
           {
             "percentage": 67,
-            "value": 8376,
+            "value": 7050,
             "year": "2030"
           }
         ],
@@ -124,7 +124,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 12250,
+          "price": 10300,
           "source": "AutoTrader",
           "title": "2020 Mitsubishi ASX 2.0 Exceed CVT 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/2020/mitsubishi/asx/exceed-cvt"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 11800,
+          "price": 9900,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Mitsubishi ASX 2.0 Dynamic CVT 5dr Petrol",
           "url": "https://www.motors.co.uk/car-details/2020/mitsubishi/asx/dynamic-cvt"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 10995,
+          "price": 9250,
           "source": "Independent Dealer",
           "title": "2020 Mitsubishi ASX 2.0 Design Manual 5dr Petrol",
           "url": "https://www.independentdealer.co.uk/car-details/2020/mitsubishi/asx/design-manual"

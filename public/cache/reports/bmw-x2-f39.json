@@ -33,9 +33,9 @@
         "idealTrim": "M Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW X2 (F39 generation, 2018\u20132023) is a fantastic choice if you're looking for a compact SUV that's a bit more stylish and sporty than its X1 sibling. It drives really well, feeling more like a raised hatchback than a bulky SUV, which makes it fun on twisty roads. The interior is premium, as you'd expect from BMW, with good tech and comfortable seats. It's practical enough for small families or couples, offering a good balance of everyday usability and a premium driving experience. A 2021 model hits a sweet spot, having absorbed most of the initial depreciation while still feeling modern and benefiting from any minor mid-cycle refinements.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 BMW X2 xDrive20d M Sport with around 30-50k miles typically fetches around \u00a317,898. Used car prices have softened a bit since the pandemic peaks, so you're getting good value now. You should aim to pay between \u00a317,000 and \u00a319,000 for a well-maintained example, depending on exact mileage, condition, and optional extras.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW X2 xDrive20d M Sport with around 30-50k miles typically fetches around \u00a317,000. Used car prices have softened a bit since the pandemic peaks, so you're getting good value now. You should aim to pay between \u00a316,150 and \u00a318,050 for a well-maintained example, depending on exact mileage, condition, and optional extras.",
         "runningCosts": "For a diesel X2 like the xDrive20d, fuel costs will be around 14-16 pence per mile, assuming current diesel prices of about \u00a31.50/litre and 47-50 mpg. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance will vary greatly depending on your age, location, and driving history, but expect it to be in the region of \u00a3600-\u00a31000+ annually for a premium brand like BMW. Servicing costs are moderate for a BMW, with main dealer services being pricier than independent specialists.",
-        "targetPrice": 17898,
+        "targetPrice": 17000,
         "trimReasoning": "The M Sport trim is definitely the one to go for. It really enhances the X2's sporty appeal with more aggressive styling, larger alloy wheels, and a slightly firmer, more engaging suspension setup. Inside, you usually get sports seats, a thicker steering wheel, and M Sport specific trim, which all add to the premium feel. It's also the most popular trim on the used market, meaning it holds its value better and is easier to sell on when the time comes. It offers the best blend of looks, features, and desirability."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE",
           "priceNew": 30500,
-          "priceUsed": 12500
+          "priceUsed": 11850
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Sport",
           "priceNew": 32500,
-          "priceUsed": 14000
+          "priceUsed": 13300
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "M Sport",
           "priceNew": 35000,
-          "priceUsed": 16000
+          "priceUsed": 15200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1610,
+        "annualProjectedLoss": 1913,
         "curve": [
           {
             "percentage": 100,
-            "value": 17898,
+            "value": 17000,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 15213,
+            "value": 14450,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 13423,
+            "value": 12750,
             "year": "2028"
           },
           {
             "percentage": 65,
-            "value": 11634,
+            "value": 11050,
             "year": "2029"
           },
           {
             "percentage": 55,
-            "value": 9844,
+            "value": 9350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-5 year old BMW X2 means you're letting the first owner take the biggest hit of depreciation. The X2 tends to hold its value reasonably well for a premium compact SUV, but the initial years are always the steepest drop. By buying a 2021 model now, you're getting a car that's still modern and desirable, but at a significantly reduced price compared to new, and its future depreciation curve will be much flatter.",
-        "totalValueLostPercent": 45
+        "totalValueLostPercent": 51
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 17495,
+          "price": 16600,
           "source": "AutoTrader",
           "title": "2021 BMW X2 xDrive20d M Sport 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 18250,
+          "price": 17350,
           "source": "Motors.co.uk",
           "title": "2021 BMW X2 2.0 20d M Sport Auto xDrive Euro 6 (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 16999,
+          "price": 16150,
           "source": "Independent Dealer",
           "title": "BMW X2 2.0 xDrive20d M Sport Auto (s/s) 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

@@ -1,6 +1,6 @@
 # Volvo XC90 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo XC90 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo XC90 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-xc90
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volvo-xc90
 - **Ideal trim**: Momentum Pro
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £33,400
+- **Target price**: £29,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volvo XC90 is a fantastic choice if you're looking for a safe, comfortable, 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 Volvo XC90 Momentum Pro B5 with around 30,000-50,000 miles should be available for around £33,400. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras, but this is a solid benchmark. Be wary of anything significantly cheaper without a clear reason.
+As a rough estimate, a well-maintained 2021 Volvo XC90 Momentum Pro B5 with around 30,000-50,000 miles should be available for around £29,500. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras, but this is a solid benchmark. Be wary of anything significantly cheaper without a clear reason.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a B5 Mild Hybrid Diesel, you can expect around 35-45 mpg, which at current U
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Momentum | £53,000 | £30,500 | LED headlights; 9-inch Sensus touchscreen; Leather upholstery |
-| Momentum Pro | £56,000 | £33,400 | All Momentum features plus:; Heated front seats; Heated steering wheel |
-| R-Design Pro | £60,000 | £36,000 | All Momentum Pro features plus:; Sportier exterior styling (R-Design body kit); Sports seats with Nappa leather/Nubuck textile |
+| Momentum | £53,000 | £26,950 | LED headlights; 9-inch Sensus touchscreen; Leather upholstery |
+| Momentum Pro | £56,000 | £29,500 | All Momentum features plus:; Heated front seats; Heated steering wheel |
+| R-Design Pro | £60,000 | £31,800 | All Momentum Pro features plus:; Sportier exterior styling (R-Design body kit); Sports seats with Nappa leather/Nubuck textile |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £33,400 | 100% |
-| 2027 | £29,500 | 88% |
-| 2028 | £26,000 | 78% |
-| 2029 | £23,000 | 69% |
-| 2030 | £20,500 | 61% |
+| 2026 | £29,500 | 100% |
+| 2027 | £26,050 | 88% |
+| 2028 | £22,950 | 78% |
+| 2029 | £20,300 | 69% |
+| 2030 | £18,100 | 61% |
 
 Buying a 3-4 year old XC90 like a 2021 model is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, offering better value retention for your ownership period compared to buying new or nearly new.
 
-Total value lost since new: 38.6%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

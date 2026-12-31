@@ -1,6 +1,6 @@
 # MG MG3 — Used Car Buying Guide
 
-AutoScout's analysis of the MG MG3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG MG3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-mg3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-mg3
 - **Ideal trim**: Excite
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,499
+- **Target price**: £7,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The MG3 is a fantastic choice if you're looking for a new-ish car on a tight bud
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old MG3 1.5 Excite with around 30,000-50,000 miles typically sells for around £8,499. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, but this is a solid target. It represents excellent value compared to rivals, especially considering the remaining warranty.
+As a rough estimate, a 3-4 year old MG3 1.5 Excite with around 30,000-50,000 miles typically sells for around £7,000. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, but this is a solid target. It represents excellent value compared to rivals, especially considering the remaining warranty.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs for the MG3 are generally low. You can expect around 42.3 mpg, whi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Explore | £12,495 | £7,500 | 8-inch colour touchscreen; DAB radio; Bluetooth |
-| Excite | £13,495 | £8,499 | 8-inch colour touchscreen with Apple CarPlay; Rear parking sensors; 16-inch alloy wheels |
-| Exclusive Nav | £14,495 | £9,500 | 8-inch colour touchscreen with Apple CarPlay and Satellite Navigation; Rear parking camera; LED daytime running lights |
+| Explore | £12,495 | £6,200 | 8-inch colour touchscreen; DAB radio; Bluetooth |
+| Excite | £13,495 | £7,000 | 8-inch colour touchscreen with Apple CarPlay; Rear parking sensors; 16-inch alloy wheels |
+| Exclusive Nav | £14,495 | £7,800 | 8-inch colour touchscreen with Apple CarPlay and Satellite Navigation; Rear parking camera; LED daytime running lights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,499 | 100% |
-| 2027 | £7,650 | 90% |
-| 2028 | £6,885 | 81% |
-| 2029 | £6,195 | 73% |
-| 2030 | £5,575 | 66% |
+| 2026 | £7,000 | 100% |
+| 2027 | £6,300 | 90% |
+| 2028 | £5,650 | 81% |
+| 2029 | £5,100 | 73% |
+| 2030 | £4,600 | 66% |
 
 The MG3 has already taken its biggest depreciation hit in its first few years. Buying a 3-5 year old model like the 2021 'Excite' means you're getting it at a great price point where its value loss will slow down considerably. It's a good car to hold onto for a few years, as its low purchase price means the percentage loss on resale will be less impactful than on more expensive vehicles.
 
-Total value lost since new: 34%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

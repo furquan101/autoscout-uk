@@ -1,6 +1,6 @@
 # Toyota C-HR — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota C-HR on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota C-HR on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-c-hr
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-c-hr
 - **Ideal trim**: Dynamic Hybrid
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,495
+- **Target price**: £18,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota C-HR is a fantastic choice if you're looking for a stylish, reliable,
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 Toyota C-HR 1.8 Hybrid Dynamic with around 30,000-50,000 miles should realistically sell for around £17,495. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong benchmark.
+As a rough estimate, a well-maintained 2021 Toyota C-HR 1.8 Hybrid Dynamic with around 30,000-50,000 miles should realistically sell for around £18,500. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong benchmark.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the C-HR Hybrid are very reasonable. You can expect fuel costs
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Icon Hybrid | £28,000 | £14,500 | 17-inch alloy wheels; 8-inch touchscreen infotainment; Reversing camera |
-| Design Hybrid | £30,000 | £16,000 | 18-inch alloy wheels; Privacy glass; Front and rear parking sensors |
-| Dynamic Hybrid | £32,000 | £17,500 | LED headlights; JBL premium sound system; Blind-spot monitor |
+| Icon Hybrid | £28,000 | £15,350 | 17-inch alloy wheels; 8-inch touchscreen infotainment; Reversing camera |
+| Design Hybrid | £30,000 | £16,900 | 18-inch alloy wheels; Privacy glass; Front and rear parking sensors |
+| Dynamic Hybrid | £32,000 | £18,500 | LED headlights; JBL premium sound system; Blind-spot monitor |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,495 | 0% |
-| 2027 | £15,920 | 9% |
-| 2028 | £14,646 | 16.3% |
-| 2029 | £13,474 | 23% |
-| 2030 | £12,396 | 29.2% |
+| 2026 | £18,500 | 0% |
+| 2027 | £16,850 | 9% |
+| 2028 | £15,500 | 16.3% |
+| 2029 | £14,250 | 23% |
+| 2030 | £13,100 | 29.2% |
 
 The 2021 model year represents a great sweet spot. It's new enough to have modern features and low mileage, but old enough to have taken the steepest hit of its initial depreciation. Toyota's generally hold their value very well, so you won't see a dramatic drop in the coming years compared to some other brands.
 
-Total value lost since new: 29.2%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

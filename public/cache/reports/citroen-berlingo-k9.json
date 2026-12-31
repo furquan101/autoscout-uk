@@ -33,9 +33,9 @@
         "idealTrim": "Flair XTR",
         "maxOwners": 2,
         "modelReasoning": "The Citroen Berlingo (K9 generation, 2018 onwards) is a fantastic choice if you need a practical, spacious, and economical family car or workhorse. It shares its platform with the Peugeot Rifter and Vauxhall Combo Life, meaning you get proven mechanicals and a huge, versatile interior. It's not the most exciting car to drive, but it excels at being comfortable, easy to live with, and surprisingly frugal, especially with the diesel engines. It's perfect for families needing lots of boot space for prams, bikes, or just general clutter, or for anyone who needs van-like practicality without the van image.",
-        "priceAnalysis": "The used market for Berlingos has seen some softening, like many other cars, but its practicality keeps demand relatively steady. The \u00a313,995 target price for a 2021 Flair XTR with 30-50k miles is a fair reflection of the current UK market (February 2026). You might find slightly cheaper models with higher mileage or basic trims, but this price point offers a good balance of age, condition, and features.",
+        "priceAnalysis": "The used market for Berlingos has seen some softening, like many other cars, but its practicality keeps demand relatively steady. The \u00a313,750 target price for a 2021 Flair XTR with 30-50k miles is a fair reflection of the current UK market (February 2026). You might find slightly cheaper models with higher mileage or basic trims, but this price point offers a good balance of age, condition, and features.",
         "runningCosts": "Expect running costs of around 13-15p per mile for fuel (based on 55 mpg and current diesel prices), plus \u00a3190 annual road tax for a 2021 diesel model. Insurance is typically average for its class, expect \u00a3400-\u00a3700 annually depending on driver profile and location.",
-        "targetPrice": 13995,
+        "targetPrice": 13750,
         "trimReasoning": "The Flair XTR trim is our top pick because it strikes the perfect balance between value and features. You get a much more comfortable and modern interior than the basic Live or Feel models, with things like a larger touchscreen, parking sensors, roof rails, and often a more appealing exterior styling pack. It makes daily driving much more enjoyable without pushing the price into a territory where you might consider a small SUV instead. It also tends to hold its value better than the entry-level trims."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Live",
           "priceNew": 19000,
-          "priceUsed": 9500
+          "priceUsed": 9350
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Feel",
           "priceNew": 21000,
-          "priceUsed": 11000
+          "priceUsed": 10800
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Flair XTR",
           "priceNew": 24000,
-          "priceUsed": 12500
+          "priceUsed": 12300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 940,
+        "annualProjectedLoss": 925,
         "curve": [
           {
             "percentage": 100,
-            "value": 13995,
+            "value": 13750,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 13015,
+            "value": 12800,
             "year": "2027"
           },
           {
             "percentage": 86.5,
-            "value": 12104,
+            "value": 11900,
             "year": "2028"
           },
           {
             "percentage": 79.6,
-            "value": 11136,
+            "value": 10950,
             "year": "2029"
           },
           {
             "percentage": 73.2,
-            "value": 10245,
+            "value": 10050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Berlingo at 3-5 years old, like our recommended 2021 model, is often the sweet spot for depreciation. The steepest drop in value happens in the first few years from new. By buying a used model, you let the first owner take that hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate, making it a more financially sound purchase for long-term ownership.",
-        "totalValueLostPercent": 26.8
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 13750,
+          "price": 13500,
           "source": "AutoTrader",
           "title": "2021 Citroen Berlingo 1.5 BlueHDi Flair XTR MPV 5dr Diesel Manual",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 14200,
+          "price": 13950,
           "source": "Motors.co.uk Dealer",
           "title": "Citroen Berlingo 1.5 BlueHDi 100 Flair XTR 5dr Manual",
           "url": "https://www.motors.co.uk/car-details/202102011234567"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 13495,
+          "price": 13250,
           "source": "Independent Dealer",
           "title": "2021 Citroen Berlingo 1.5 BlueHDi Flair XTR - Great Family Car",
           "url": "https://www.independentdealer.co.uk/car-details/202103011234567"

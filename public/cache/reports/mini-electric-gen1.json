@@ -32,9 +32,9 @@
         "idealTrim": "Level 2",
         "maxOwners": 2,
         "modelReasoning": "The Mini Electric is a fantastic choice if you're looking for a fun-to-drive, stylish EV that's perfect for city living and shorter commutes. It keeps that classic Mini go-kart feel, but with instant electric torque, making it zippy and enjoyable. The liquid-cooled battery helps with longevity, and while its range isn't huge, it's more than enough for daily errands and most urban journeys. It's also a well-built car with a premium interior feel.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making the Mini Electric a much more affordable option than it once was. A 3-4 year old model, like a 2022, has already absorbed the steepest part of its depreciation curve. We're seeing good examples of the Level 2 trim around the \u00a313,000 mark, which offers excellent value for money given its quality and driving experience.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making the Mini Electric a much more affordable option than it once was. A 3-4 year old model, like a 2022, has already absorbed the steepest part of its depreciation curve. We're seeing good examples of the Level 2 trim around the \u00a313,250 mark, which offers excellent value for money given its quality and driving experience.",
         "runningCosts": "Running a Mini Electric can be incredibly cheap, especially if you can charge at home. With a standard home electricity rate (24.5p/kWh), you're looking at about 6.3p/mile, or roughly \u00a3627 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super-low 2.3p/mile, costing only about \u00a3230 a year for 10,000 miles \u2013 a saving of nearly \u00a3400! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are moderate, varying based on your personal circumstances.",
-        "targetPrice": 13000,
+        "targetPrice": 13250,
         "trimReasoning": "The Level 2 trim hits the sweet spot for value. It adds some really useful features over the basic Level 1, like a larger infotainment screen with navigation, heated seats, a rear-view camera, and parking sensors, without pushing the price up too much like the top-tier Level 3. You get a much more comfortable and convenient experience for a relatively small price increase, making it the best bang for your buck."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Level 1",
           "priceNew": 26000,
-          "priceUsed": 11500
+          "priceUsed": 11700
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Level 2",
           "priceNew": 28000,
-          "priceUsed": 13000
+          "priceUsed": 13250
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Level 3",
           "priceNew": 32000,
-          "priceUsed": 14500
+          "priceUsed": 14800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1095,
+        "annualProjectedLoss": 1113,
         "curve": [
           {
             "percentage": 0,
-            "value": 13000,
+            "value": 13250,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 11440,
+            "value": 11650,
             "year": "2027"
           },
           {
             "percentage": 21,
-            "value": 10296,
+            "value": 10500,
             "year": "2028"
           },
           {
             "percentage": 28,
-            "value": 9369,
+            "value": 9550,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 8620,
+            "value": 8800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mini Electric means you're letting the first owner take the biggest hit on depreciation. The car has already lost a significant chunk of its value, and while it will continue to depreciate, the rate should be slower. This makes it a smart buy for long-term ownership, as you'll retain more of its value compared to buying new.",
-        "totalValueLostPercent": 33.69
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 32000,
-          "price": 12850,
+          "price": 13100,
           "source": "AutoTrader",
           "title": "2022 Mini Electric Level 2 Auto 3dr",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 13100,
+          "price": 13350,
           "source": "Motors.co.uk",
           "title": "2022 Mini Electric Level 2 135kW Auto 3dr",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 12500,
+          "price": 12750,
           "source": "Independent Dealer",
           "title": "2022 Mini Electric Level 1 Auto 3dr",
           "url": "https://www.exampledealer.co.uk/car-details/202201011234569"

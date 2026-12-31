@@ -32,9 +32,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes GLB is a fantastic choice if you're looking for a premium compact SUV with a bit more practicality, especially if you need the occasional seven-seat option. It blends Mercedes' signature luxury and technology with a surprisingly versatile interior. It drives well, feels solid on the road, and the diesel engines offer a good balance of power and fuel economy for UK driving.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old Mercedes GLB 220d AMG Line with around 30-50k miles typically sells for around \u00a322,262. This is a strong price point for a premium SUV, offering significant savings over new while still having plenty of life left. Prices have softened slightly since the peak, making it a good time to buy.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Mercedes GLB 220d AMG Line with around 30-50k miles typically sells for around \u00a320,000. This is a strong price point for a premium SUV, offering significant savings over new while still having plenty of life left. Prices have softened slightly since the peak, making it a good time to buy.",
         "runningCosts": "For a 2021 GLB 220d, you're looking at diesel costs of around 19-20 pence per mile, assuming current fuel prices and 45-50 mpg. Road tax (VED) for a 2021 diesel will be around \u00a3190 per year. Insurance costs will vary widely based on your personal circumstances, but expect to pay roughly \u00a3600-\u00a3900 annually for a comprehensive policy.",
-        "targetPrice": 22262,
+        "targetPrice": 20000,
         "trimReasoning": "The AMG Line trim is definitely the sweet spot for the GLB. It gives you all the sporty looks and premium feel of the higher-end models \u2013 think stylish body kit, larger alloy wheels, and a more dynamic interior \u2013 without pushing the price too high. You get a great balance of features, aesthetics, and value for money, making it the most desirable trim on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Sport",
           "priceNew": 36000,
-          "priceUsed": 19500
+          "priceUsed": 17500
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "AMG Line",
           "priceNew": 38500,
-          "priceUsed": 22262
+          "priceUsed": 20000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "AMG Line Premium",
           "priceNew": 41000,
-          "priceUsed": 24500
+          "priceUsed": 22000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1875.5,
+        "annualProjectedLoss": 2075,
         "curve": [
           {
             "percentage": 100,
-            "value": 22262,
+            "value": 20000,
             "year": "2026"
           },
           {
             "percentage": 87.6,
-            "value": 19500,
+            "value": 17500,
             "year": "2027"
           },
           {
             "percentage": 76.4,
-            "value": 17000,
+            "value": 15250,
             "year": "2028"
           },
           {
             "percentage": 67.4,
-            "value": 15000,
+            "value": 13500,
             "year": "2029"
           },
           {
             "percentage": 58.4,
-            "value": 13000,
+            "value": 11700,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Mercedes GLB at 3-4 years old, like a 2021 model, is a smart move. You've let the first owner take the biggest hit of depreciation, which is usually the steepest in the first few years. From this point, the value loss becomes more gradual, meaning you'll retain a larger percentage of your investment over the next few years compared to buying new.",
-        "totalValueLostPercent": 41.5
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 21995,
+          "price": 19750,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz GLB 220d AMG Line 5dr Auto",
           "url": "https://www.autotrader.co.uk/mercedes-glb-listings"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 22499,
+          "price": 20200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes-Benz GLB 220d AMG Line Premium 7G-DCT",
           "url": "https://www.motors.co.uk/mercedes-glb-listings"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 23250,
+          "price": 20900,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz GLB 220d AMG Line Auto (7 Seat)",
           "url": "https://www.cargurus.co.uk/mercedes-glb-listings"

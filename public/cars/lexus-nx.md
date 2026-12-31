@@ -1,6 +1,6 @@
 # Lexus NX — Used Car Buying Guide
 
-AutoScout's analysis of the Lexus NX on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Lexus NX on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/lexus-nx
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/lexus-nx
 - **Ideal trim**: F-Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,745
+- **Target price**: £26,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Lexus NX is a fantastic choice if you're looking for a reliable, comfortable
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Lexus NX 2.5 Hybrid F-Sport with around 30,000-50,000 miles should be around £22,745. Prices can vary slightly based on exact mileage, condition, and optional extras, but this gives you a solid benchmark. The used market for premium hybrids like the NX remains strong due to their efficiency and reliability.
+As a rough estimate, a 2022 Lexus NX 2.5 Hybrid F-Sport with around 30,000-50,000 miles should be around £26,500. Prices can vary slightly based on exact mileage, condition, and optional extras, but this gives you a solid benchmark. The used market for premium hybrids like the NX remains strong due to their efficiency and reliability.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Expect running costs to be reasonable for a premium SUV, thanks to the hybrid's 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Premium Pack | £38,000 | £20,000 | 8-inch infotainment; Apple CarPlay/Android Auto; Heated front seats |
-| F-Sport | £42,000 | £22,745 | F-Sport styling (grille, bumpers); 18-inch alloy wheels; F-Sport seats |
-| Takumi | £48,000 | £26,000 | Mark Levinson audio system; Panoramic roof; 360-degree camera |
+| Premium Pack | £38,000 | £23,300 | 8-inch infotainment; Apple CarPlay/Android Auto; Heated front seats |
+| F-Sport | £42,000 | £26,500 | F-Sport styling (grille, bumpers); 18-inch alloy wheels; F-Sport seats |
+| Takumi | £48,000 | £30,300 | Mark Levinson audio system; Panoramic roof; 360-degree camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,745 | 100% |
-| 2027 | £21,000 | 92.5% |
-| 2028 | £19,500 | 85.7% |
-| 2029 | £18,000 | 79.1% |
-| 2030 | £16,500 | 72.5% |
+| 2026 | £26,500 | 100% |
+| 2027 | £24,450 | 92.5% |
+| 2028 | £22,700 | 85.7% |
+| 2029 | £20,950 | 79.1% |
+| 2030 | £19,200 | 72.5% |
 
 Buying a 3-4 year old Lexus NX like the 2022 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will hold its value much better over the next few years compared to buying new.
 
-Total value lost since new: 27.4%.
+Total value lost since new: 37%.
 
 ## Alternatives to consider
 

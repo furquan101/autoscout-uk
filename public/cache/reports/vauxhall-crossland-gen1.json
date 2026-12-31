@@ -32,9 +32,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The Vauxhall Crossland, especially the 2021 model, is a really sensible choice if you're after a compact SUV that's easy to drive and won't break the bank. It's practical, offers a decent amount of space for its size, and the 1.2-litre petrol engine is quite economical for everyday use. It's not the most exciting car, but it's a solid, dependable workhorse that's perfect for city driving and family errands.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Vauxhall Crossland 1.2T SE with around 30,000-50,000 miles typically sells for around \u00a310,930. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target. You might find slightly cheaper ones with higher mileage or more owners, and slightly pricier ones if they're a top-spec Elite Nav or have very low miles.",
+        "priceAnalysis": "As a rough estimate, a 2021 Vauxhall Crossland 1.2T SE with around 30,000-50,000 miles typically sells for around \u00a311,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target. You might find slightly cheaper ones with higher mileage or more owners, and slightly pricier ones if they're a top-spec Elite Nav or have very low miles.",
         "runningCosts": "Running a 2021 1.2T petrol Crossland is pretty affordable. Fuel costs will be around 13-14 pence per mile, assuming 48 mpg and current petrol prices. Road tax (VED) is \u00a3180 per year. Insurance will likely fall into groups 10-15, so expect to pay roughly \u00a3400-\u00a3700 annually, depending on your personal circumstances. Servicing costs are generally reasonable for a Vauxhall.",
-        "targetPrice": 10930,
+        "targetPrice": 11750,
         "trimReasoning": "The SE trim hits the sweet spot for value. It comes with all the essentials like air conditioning, cruise control, Apple CarPlay/Android Auto, and alloy wheels, without pushing the price up too much. You get a comfortable and well-equipped car for a very reasonable price, making it the best bang for your buck compared to the higher trims which add more luxuries but often aren't worth the extra cost on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE",
           "priceNew": 19500,
-          "priceUsed": 10930
+          "priceUsed": 11750
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "SRi Nav",
           "priceNew": 21000,
-          "priceUsed": 12500
+          "priceUsed": 13450
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Elite Nav",
           "priceNew": 23000,
-          "priceUsed": 14000
+          "priceUsed": 15050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1000,
+        "annualProjectedLoss": 1325,
         "curve": [
           {
             "percentage": 100,
-            "value": 10930,
+            "value": 11750,
             "year": "2026"
           },
           {
             "percentage": 86.9,
-            "value": 9500,
+            "value": 10200,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 8200,
+            "value": 8800,
             "year": "2028"
           },
           {
             "percentage": 64,
-            "value": 7000,
+            "value": 7550,
             "year": "2029"
           },
           {
             "percentage": 54.9,
-            "value": 6000,
+            "value": 6450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Crossland now means you're getting it after the steepest part of its depreciation curve. It's old enough to be significantly cheaper than new, but still modern enough to have current tech and safety features, and typically has plenty of life left in it. This year offers a great balance of value and remaining lifespan.",
-        "totalValueLostPercent": 45.19
+        "totalValueLostPercent": 40
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 10800,
+          "price": 11600,
           "source": "AutoTrader",
           "title": "2021 Vauxhall Crossland 1.2T SE 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021-vauxhall-crossland-se-petrol-london"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 10250,
+          "price": 11000,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Vauxhall Crossland 1.2T SE 5dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/2021-vauxhall-crossland-se-petrol-birmingham"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 40000,
-          "price": 12300,
+          "price": 13200,
           "source": "Independent Dealer",
           "title": "2021 Vauxhall Crossland 1.2T SRi Nav 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021-vauxhall-crossland-sri-nav-petrol-manchester"

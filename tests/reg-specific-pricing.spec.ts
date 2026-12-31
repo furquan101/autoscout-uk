@@ -12,6 +12,7 @@ type RegPricingFixture = {
   engineCapacity: number;
   mileage: number;
   fairPrice: number;
+  cachedFairPrice?: number;
   fairLow: number;
   fairHigh: number;
   advisory?: string;
@@ -30,6 +31,7 @@ const fixtures: RegPricingFixture[] = [
     engineCapacity: 999,
     mileage: 60432,
     fairPrice: 5550,
+    cachedFairPrice: 4950, // from the saved report, which uses our own estimate
     fairLow: 5200,
     fairHigh: 5900,
     advisory: 'Front Brake disc worn, pitted or scored, but not seriously weakened',
@@ -279,8 +281,8 @@ test.describe('Reg-specific pricing', () => {
 
       await expect(page.locator('text="Could not load this car"')).toHaveCount(0);
       await expect(page.locator('text="Fair value for this car"')).toBeVisible({ timeout: 20000 });
-      await expect(page.locator('[data-testid="fair-value-price"]').first()).toContainText(`£${fixture.fairPrice.toLocaleString()}`);
-      await expect(page.locator('[data-testid="listing-price-verdict"]').first()).toContainText(/Fair listing/);
+      await expect(page.locator('[data-testid="fair-value-price"]').first()).toContainText(`£${(fixture.cachedFairPrice ?? fixture.fairPrice).toLocaleString()}`);
+      await expect(page.locator('[data-testid="listing-price-verdict"]').first()).toContainText(fixture.cachedFairPrice ? /High listing/ : /Fair listing/);
       await expect(page.locator('[data-testid="current-mot-advisories"]').first()).toContainText(fixture.advisory || '');
 
       expect(staticCacheRequests).toBeGreaterThan(0);

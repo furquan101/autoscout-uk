@@ -1,6 +1,6 @@
 # Mercedes GLE Coupe — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes GLE Coupe on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes GLE Coupe on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-gle-coupe
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-gle-coupe
 - **Ideal trim**: AMG Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £34,995
+- **Target price**: £35,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes GLE Coupe is a fantastic choice if you're looking for a luxury SUV 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mercedes GLE 350d AMG Line with typical mileage (30-50k) should realistically cost around £34,995. Prices can vary by a few thousand depending on exact mileage, condition, and specific optional extras, but this is a solid target.
+As a rough estimate, a 2021 Mercedes GLE 350d AMG Line with typical mileage (30-50k) should realistically cost around £35,000. Prices can vary by a few thousand depending on exact mileage, condition, and specific optional extras, but this is a solid target.
 
 ## Which trim to buy
 
@@ -55,11 +55,11 @@ Fuel: For the 350d diesel, expect around 18-20p per mile for fuel, based on curr
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £34,995 | 100% |
-| 2027 | £31,495 | 90% |
-| 2028 | £28,660 | 81.9% |
-| 2029 | £26,367 | 75.3% |
-| 2030 | £24,521 | 70.1% |
+| 2026 | £35,000 | 100% |
+| 2027 | £31,500 | 90% |
+| 2028 | £28,650 | 81.9% |
+| 2029 | £26,350 | 75.3% |
+| 2030 | £24,500 | 70.1% |
 
 Buying a 2021 GLE Coupe in 2026 means you're past the steepest part of its depreciation curve. The biggest drops in value happen in the first few years, so you'll lose less money over your ownership period compared to buying new. It's a good sweet spot for value retention.
 

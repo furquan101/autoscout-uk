@@ -1,6 +1,6 @@
 # BMW i3 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW i3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW i3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-i3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-i3
 - **Ideal trim**: i3 120Ah
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,664
+- **Target price**: £10,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW i3 is a fantastic choice if you're looking for a distinctive, agile, and
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making the i3 a real bargain. The average used EV in the UK in Q4 2025 was around £16,826, and the i3, with its 27.2 kWh usable battery and unique design, sits comfortably within the sweet spot. We're seeing 2019-2020 models, typically 3-4 years old with 30-50k miles, priced around £13,664. This reflects the general softening of the EV market and the i3's age, but it means you're getting a lot of car for your money. While the battery is passively cooled, its smaller size means degradation isn't as severe as some larger, older passively cooled packs, with an expected ~2.5% degradation per year.
+The used EV market has seen significant price adjustments recently, making the i3 a real bargain. The average used EV in the UK in Q4 2025 was around £12,950, and the i3, with its 27.2 kWh usable battery and unique design, sits comfortably within the sweet spot. We're seeing 2019-2020 models, typically 3-4 years old with 30-50k miles, priced around £10,500. This reflects the general softening of the EV market and the i3's age, but it means you're getting a lot of car for your money. While the battery is passively cooled, its smaller size means degradation isn't as severe as some larger, older passively cooled packs, with an expected ~2.5% degradation per year.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an i3 is generally very cheap, especially if you can charge at home. Usi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| i3 120Ah | £35,000 | £13,600 | 27.2 kWh usable battery; 170 hp electric motor; 19-inch alloy wheels |
-| i3 120Ah with Range Extender (REx) | £38,000 | £15,500 | All features of 120Ah model; 647cc two-cylinder petrol engine (range extender); Increased total range |
-| i3s 120Ah | £37,000 | £14,800 | Sport suspension; Wider tyres; Increased power (181 hp) |
+| i3 120Ah | £35,000 | £10,450 | 27.2 kWh usable battery; 170 hp electric motor; 19-inch alloy wheels |
+| i3 120Ah with Range Extender (REx) | £38,000 | £11,900 | All features of 120Ah model; 647cc two-cylinder petrol engine (range extender); Increased total range |
+| i3s 120Ah | £37,000 | £11,350 | Sport suspension; Wider tyres; Increased power (181 hp) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,664 | 0% |
-| 2027 | £12,200 | 10.7% |
-| 2028 | £10,900 | 20.2% |
-| 2029 | £9,800 | 28.3% |
-| 2030 | £8,900 | 34.9% |
+| 2026 | £10,500 | 0% |
+| 2027 | £9,400 | 10.7% |
+| 2028 | £8,400 | 20.2% |
+| 2029 | £7,550 | 28.3% |
+| 2030 | £6,850 | 34.9% |
 
 The i3 has already taken a significant hit in depreciation, especially with the broader EV market adjustments. Buying a 2019 model now means you're getting it well past its steepest depreciation curve. While EVs will continue to depreciate, the rate should slow down, making your ownership period more financially stable. You're buying into a mature used EV market for this model, meaning less risk of sudden value drops.
 
-Total value lost since new: 35%.
+Total value lost since new: 70%.
 
 ## Alternatives to consider
 

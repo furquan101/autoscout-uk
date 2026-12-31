@@ -32,9 +32,9 @@
         "idealTrim": "GS Line",
         "maxOwners": 2,
         "modelReasoning": "The 2nd generation Vauxhall Mokka, launched in 2020, is a really stylish and practical compact SUV. It stands out with its bold 'Vizor' front end and modern interior. Buying a 2022 model is a smart move because it's past the initial launch year, so any early production kinks would likely have been ironed out, but it's still new enough to feel fresh and benefit from modern tech. It's a solid choice for someone wanting a fashionable crossover that's easy to drive around town and comfortable enough for longer trips, offering good value on the used market.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2022 Vauxhall Mokka 1.2T SE with around 30,000-50,000 miles typically sells for about \u00a311,750. Prices will vary slightly based on exact mileage, condition, and specific trim level. Our target price of \u00a311,750 is for a well-maintained SE model. A sportier GS Line will likely be \u00a31,000-\u00a32,000 more, while the top-spec Ultimate could be \u00a32,000-\u00a33,000 more.",
+        "priceAnalysis": "As a rough estimate, a 2022 Vauxhall Mokka 1.2T SE with around 30,000-50,000 miles typically sells for about \u00a314,250. Prices will vary slightly based on exact mileage, condition, and specific trim level. Our target price of \u00a314,250 is for a well-maintained SE model. A sportier GS Line will likely be \u00a31,000-\u00a32,000 more, while the top-spec Ultimate could be \u00a32,000-\u00a33,000 more.",
         "runningCosts": "For the 1.2T petrol Mokka, expect real-world fuel economy of around 33 mpg. At current petrol prices (~\u00a31.45/litre), that's roughly 20p per mile, so about \u00a32,000 for 10,000 miles a year. Road tax (VED) for a 2022 model is \u00a3190 per year. Insurance costs can vary widely but budget around \u00a3500-\u00a3800 annually. Servicing will typically be \u00a3250-\u00a3350 per year. Overall, budget around \u00a33,000-\u00a33,300 per year for running costs (excluding depreciation).",
-        "targetPrice": 11750,
+        "targetPrice": 14250,
         "trimReasoning": "The GS Line trim is our top pick for value. It really enhances the Mokka's already striking looks with sportier styling, larger alloy wheels, and a contrasting black roof. Inside, you often get a larger 10-inch infotainment screen and heated seats/steering wheel (though check specific car specs as some features can be optional). It gives you a much more premium feel and better features than the entry-level SE, without pushing the price up to the top-tier Ultimate trim, which often adds features you might not strictly need."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE",
           "priceNew": 22000,
-          "priceUsed": 11750
+          "priceUsed": 14250
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "GS Line",
           "priceNew": 24000,
-          "priceUsed": 13250
+          "priceUsed": 16050
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 27000,
-          "priceUsed": 14750
+          "priceUsed": 17900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1010.25,
+        "annualProjectedLoss": 1225,
         "curve": [
           {
             "percentage": 100,
-            "value": 11750,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 10575,
+            "value": 12850,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 9518,
+            "value": 11550,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 8566,
+            "value": 10400,
             "year": "2029"
           },
           {
             "percentage": 65,
-            "value": 7709,
+            "value": 9350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Vauxhall Mokka like a 2022 model means you're past the steepest part of its depreciation curve. The biggest drops in value happen in the first few years, so you'll lose less money over your ownership period compared to buying new or a much younger car.",
-        "totalValueLostPercent": 34.39
+        "totalValueLostPercent": 41
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 11495,
+          "price": 13950,
           "source": "AutoTrader",
           "title": "2022 Vauxhall Mokka 1.2T SE Nav 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXX"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 41000,
-          "price": 12995,
+          "price": 15750,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Vauxhall Mokka 1.2T GS Line 5dr Petrol",
           "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXX"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 36000,
-          "price": 11990,
+          "price": 14550,
           "source": "Independent Dealer",
           "title": "2022 Vauxhall Mokka 1.2T SE 5dr Petrol",
           "url": "https://www.cargurus.co.uk/car-details/2022XXXXXXXXX"

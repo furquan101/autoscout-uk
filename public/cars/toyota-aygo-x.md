@@ -1,6 +1,6 @@
 # Toyota Aygo X — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Aygo X on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Aygo X on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-aygo-x
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-aygo-x
 - **Ideal trim**: Edge
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,345
+- **Target price**: £11,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota Aygo X is a fantastic choice if you're looking for a small, stylish, 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2022 Toyota Aygo X Pure with around 30,000-50,000 miles typically sells for about £12,345. You might find slightly cheaper options if you go for higher mileage or a basic trim, but expect to pay a bit more for the higher-spec Edge or Exclusive trims, or for cars with very low mileage. Always be prepared to negotiate a little, but don't expect huge discounts on a popular, reliable model like this.
+As a rough estimate, a 2022 Toyota Aygo X Pure with around 30,000-50,000 miles typically sells for about £11,000. You might find slightly cheaper options if you go for higher mileage or a basic trim, but expect to pay a bit more for the higher-spec Edge or Exclusive trims, or for cars with very low mileage. Always be prepared to negotiate a little, but don't expect huge discounts on a popular, reliable model like this.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the Aygo X are genuinely low. Fuel will be your biggest expens
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pure | £16,000 | £12,345 | 7-inch infotainment screen; DAB radio; Air conditioning |
-| Edge | £17,500 | £13,800 | 9-inch infotainment screen; 18-inch alloy wheels; Reversing camera |
-| Exclusive | £19,000 | £15,500 | Keyless entry and start; Heated front seats; Wireless phone charger |
+| Pure | £16,000 | £11,000 | 7-inch infotainment screen; DAB radio; Air conditioning |
+| Edge | £17,500 | £12,300 | 9-inch infotainment screen; 18-inch alloy wheels; Reversing camera |
+| Exclusive | £19,000 | £13,800 | Keyless entry and start; Heated front seats; Wireless phone charger |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,345 | 100% |
-| 2027 | £11,000 | 89.1% |
-| 2028 | £9,900 | 80.2% |
-| 2029 | £9,000 | 72.9% |
-| 2030 | £8,200 | 66.4% |
+| 2026 | £11,000 | 100% |
+| 2027 | £9,800 | 89.1% |
+| 2028 | £8,800 | 80.2% |
+| 2029 | £8,000 | 72.9% |
+| 2030 | £7,300 | 66.4% |
 
 Buying a 2022 Toyota Aygo X now means you're picking it up after the steepest part of its depreciation curve. As a Toyota, it holds its value remarkably well compared to many rivals, so while it will continue to depreciate, the rate will be much slower. This means you'll lose less money when you eventually decide to sell it on, making it a smart financial move.
 
-Total value lost since new: 33.58%.
+Total value lost since new: 37%.
 
 ## Alternatives to consider
 

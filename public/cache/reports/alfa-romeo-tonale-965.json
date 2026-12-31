@@ -32,9 +32,9 @@
         "idealTrim": "Sprint 1.5 Hybrid",
         "maxOwners": 2,
         "modelReasoning": "If you're looking for an SUV that stands out from the crowd with genuine Italian flair, the Alfa Romeo Tonale is a solid choice. It offers a stylish design, a comfortable interior, and a decent driving experience for a compact SUV. The mild-hybrid powertrain provides a good balance of performance and efficiency, making it a practical option for daily driving. It's also well-equipped with modern tech and safety features, scoring a full 5 stars in Euro NCAP.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Alfa Romeo Tonale Sprint 1.5 Hybrid with 30,000-50,000 miles typically sells for around \u00a322,495. This represents a significant saving over new, as the initial depreciation hit has already occurred. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this figure gives you a strong benchmark for negotiation.",
+        "priceAnalysis": "As a rough estimate, a 2022 Alfa Romeo Tonale Sprint 1.5 Hybrid with 30,000-50,000 miles typically sells for around \u00a318,750. This represents a significant saving over new, as the initial depreciation hit has already occurred. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this figure gives you a strong benchmark for negotiation.",
         "runningCosts": "For the 1.5 Mild Hybrid, fuel costs will be around 14-15 pence per mile, assuming petrol at \u00a31.50/litre and achieving 45-49 mpg. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs will be moderate to high, as it's a newer, more premium-badged SUV, so always get a quote before buying.",
-        "targetPrice": 22495,
+        "targetPrice": 18750,
         "trimReasoning": "The Sprint trim offers the best value for money. While it's the entry-level model, it comes very well-equipped as standard, including a large infotainment screen, digital driver's display, LED lighting, and a good suite of safety features. You get the distinctive Alfa Romeo styling and a comfortable interior without paying the premium for the sportier Veloce trim, which often only adds cosmetic upgrades and slightly stiffer suspension that might not be ideal for everyday UK roads."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Sprint 1.5 Hybrid",
           "priceNew": 36000,
-          "priceUsed": 22495
+          "priceUsed": 18750
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Veloce 1.5 Hybrid",
           "priceNew": 39000,
-          "priceUsed": 25000
+          "priceUsed": 20850
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Veloce 1.3 Plug-in Hybrid Q4",
           "priceNew": 45000,
-          "priceUsed": 29000
+          "priceUsed": 24150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2800,
+        "annualProjectedLoss": 2288,
         "curve": [
           {
             "percentage": 100,
-            "value": 22495,
+            "value": 18750,
             "year": "2026"
           },
           {
             "percentage": 84,
-            "value": 19000,
+            "value": 15850,
             "year": "2027"
           },
           {
             "percentage": 71,
-            "value": 16000,
+            "value": 13350,
             "year": "2028"
           },
           {
             "percentage": 60,
-            "value": 13500,
+            "value": 11250,
             "year": "2029"
           },
           {
             "percentage": 51,
-            "value": 11500,
+            "value": 9600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 Tonale in 2026 means you're letting the first owner take the biggest hit of depreciation. Alfa Romeos can depreciate a bit faster than some mainstream rivals, but the Tonale's hybrid tech and SUV appeal should help it retain value better than older Alfa models. By purchasing it at 3-4 years old, you're entering the ownership cycle when the depreciation curve flattens out significantly, offering better long-term value.",
-        "totalValueLostPercent": 49
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 21995,
+          "price": 18350,
           "source": "AutoTrader",
           "title": "2022 Alfa Romeo Tonale 1.5 MHEV Sprint 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 22750,
+          "price": 18950,
           "source": "Motors.co.uk",
           "title": "Alfa Romeo Tonale 1.5 MHEV Sprint Auto (2022)",
           "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 24995,
+          "price": 20850,
           "source": "Independent Dealer",
           "title": "2022 Alfa Romeo Tonale 1.5 MHEV Veloce 5dr Auto",
           "url": "https://www.independentdealer.co.uk/car-details/2022XXXXXXXXXXX"

@@ -33,9 +33,9 @@
         "idealTrim": "Lodge",
         "maxOwners": 2,
         "modelReasoning": "The BMW i3 is a truly unique electric car, perfect for city driving and shorter commutes. Its distinctive design, agile handling, and premium interior make it stand out. It features a lightweight carbon fibre passenger cell, which is great for efficiency but can be costly to repair. While our battery data is based on the earlier 27.2kWh models, a 2019 car would typically have a larger 42kWh battery, offering a more practical real-world range. It's a solid choice for those wanting a stylish and efficient urban EV.",
-        "priceAnalysis": "Based on current UK market trends for a 2019 BMW i3, a good target price for a mid-trim model with around 40,000-60,000 miles is around \u00a313,664. This price reflects the significant depreciation EVs have seen, making the i3 a compelling used buy. It's important to note that while the battery data provided refers to the original 27.2kWh battery, a 2019 model would typically feature the larger 42kWh battery, offering a better range. However, the passive cooling system, as seen in earlier models, means battery health should still be a key check.",
+        "priceAnalysis": "As a rough estimate, a good target price for a mid-trim model with around 40,000-60,000 miles is around \u00a310,500. This price reflects the significant depreciation EVs have seen, making the i3 a compelling used buy. It's important to note that while the battery data provided refers to the original 27.2kWh battery, a 2019 model would typically feature the larger 42kWh battery, offering a better range. However, the passive cooling system, as seen in earlier models, means battery health should still be a key check.",
         "runningCosts": "Based on the provided data for a 27.2kWh battery and 4.2 mi/kWh efficiency: Home charging on a standard rate (Ofgem cap 24.5p/kWh) would cost around 5.9p/mile, equating to about \u00a3590 per year for 10,000 miles. Switching to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight) slashes this to about 2.2p/mile, or roughly \u00a3217 per year for 10,000 miles \u2013 a saving of \u00a3373 annually! Public rapid charging is much more expensive (16.7\u201320.2p/mile), so it's best to rely on home charging. Road tax is free until April 2025, then \u00a3195 per year. Insurance costs will vary but are generally moderate for the i3.",
-        "targetPrice": 13664,
+        "targetPrice": 10500,
         "trimReasoning": "The Lodge trim offers an excellent balance of features, comfort, and value. It typically includes upgraded interior materials, navigation, and parking sensors, providing a premium feel without the higher price tag of the top-spec Suite trim. It's the sweet spot for a well-equipped i3."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Atelier",
           "priceNew": 33000,
-          "priceUsed": 12000
+          "priceUsed": 9200
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Lodge",
           "priceNew": 35000,
-          "priceUsed": 13664
+          "priceUsed": 10500
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "Suite",
           "priceNew": 38000,
-          "priceUsed": 15500
+          "priceUsed": 11900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1174.75,
+        "annualProjectedLoss": 900,
         "curve": [
           {
             "percentage": 0,
-            "value": 13664,
+            "value": 10500,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 12298,
+            "value": 9450,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 11068,
+            "value": 8500,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 9961,
+            "value": 7650,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 8965,
+            "value": 6900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The BMW i3 has already experienced its steepest depreciation curve, especially with recent shifts in the used EV market. Buying a 2019 model means you're acquiring it after the initial significant value drop, positioning you well for more stable value retention over the next few years compared to buying new or a much younger model.",
-        "totalValueLostPercent": 34.38
+        "totalValueLostPercent": 70
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 13495,
+          "price": 10350,
           "source": "AutoTrader",
           "title": "2019 BMW i3 120Ah Lodge Auto 5dr Electric Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/20260201123456"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 55000,
-          "price": 11999,
+          "price": 9200,
           "source": "Motors.co.uk Dealer",
           "title": "2019 BMW i3 120Ah Atelier Auto 5dr Electric Hatchback",
           "url": "https://www.motors.co.uk/car-details/20260201123457"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 15250,
+          "price": 11700,
           "source": "Independent Dealer",
           "title": "2019 BMW i3 120Ah Suite Auto 5dr Electric Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/20260201123458"

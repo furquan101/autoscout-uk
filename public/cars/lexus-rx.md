@@ -1,6 +1,6 @@
 # Lexus RX — Used Car Buying Guide
 
-AutoScout's analysis of the Lexus RX on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Lexus RX on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/lexus-rx
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/lexus-rx
 - **Ideal trim**: F-Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £34,498
+- **Target price**: £45,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Lexus RX is a fantastic choice if you're looking for a premium SUV that blen
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2023 Lexus RX 450h+ F-Sport with 30,000-50,000 miles is typically selling for around £34,498. This represents excellent value, as you're getting a nearly new, highly specified premium SUV that has already taken the brunt of its initial depreciation. Prices can vary slightly based on exact mileage, condition, and specific optional extras, but this is a solid target price to aim for.
+As a rough estimate, a 2023 Lexus RX 450h+ F-Sport with 30,000-50,000 miles is typically selling for around £45,500. This represents excellent value, as you're getting a nearly new, highly specified premium SUV that has already taken the brunt of its initial depreciation. Prices can vary slightly based on exact mileage, condition, and specific optional extras, but this is a solid target price to aim for.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running costs for the RX 450h+ are surprisingly good for a car of this size, esp
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Premium | £60,000 | £33,000 | 19-inch alloy wheels; 14-inch Lexus Link Connect touchscreen; Heated front seats |
-| F-Sport | £65,000 | £34,498 | 21-inch F Sport alloy wheels; F Sport exterior styling; Adaptive Variable Suspension (AVS) |
-| Takumi | £70,000 | £38,000 | 21-inch alloy wheels; Panoramic roof; Mark Levinson premium sound system |
+| Premium | £60,000 | £43,500 | 19-inch alloy wheels; 14-inch Lexus Link Connect touchscreen; Heated front seats |
+| F-Sport | £65,000 | £45,500 | 21-inch F Sport alloy wheels; F Sport exterior styling; Adaptive Variable Suspension (AVS) |
+| Takumi | £70,000 | £50,100 | 21-inch alloy wheels; Panoramic roof; Mark Levinson premium sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £34,498 | 100% |
-| 2027 | £31,738 | 92% |
-| 2028 | £29,199 | 84.6% |
-| 2029 | £26,863 | 77.8% |
-| 2030 | £24,714 | 71.6% |
+| 2026 | £45,500 | 100% |
+| 2027 | £41,850 | 92% |
+| 2028 | £38,500 | 84.6% |
+| 2029 | £35,450 | 77.8% |
+| 2030 | £32,600 | 71.6% |
 
 Buying a 2023 Lexus RX 450h+ in 2026 means you're picking it up after the steepest part of its depreciation curve. Lexus models, especially hybrids, tend to hold their value better than many rivals, but the initial drop from new is always the largest. By buying a 3-year-old car, you're getting a modern vehicle with most of its life ahead of it, but at a significantly reduced price, making it a smart financial move for long-term ownership.
 
-Total value lost since new: 28.5%.
+Total value lost since new: 30%.
 
 ## Alternatives to consider
 

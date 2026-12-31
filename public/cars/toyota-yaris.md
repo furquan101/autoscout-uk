@@ -1,6 +1,6 @@
 # Toyota Yaris — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Yaris on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Yaris on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-yaris
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-yaris
 - **Ideal trim**: Design
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,648
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota Yaris Hybrid is a fantastic choice for a used car, especially if you 
 
 ## What you should pay
 
-The Yaris, particularly the hybrid model, holds its value exceptionally well in the UK market. The verified price anchor for a 2021 Hybrid Design with typical mileage is around £13,648. You might find slightly cheaper examples, but be wary of very low prices as they could indicate higher mileage or poorer condition. Expect to pay towards the upper end of the market for a good example, as demand is consistently strong.
+The Yaris, particularly the hybrid model, holds its value exceptionally well in the UK market. Our estimated price for a 2021 Hybrid Design with typical mileage is around £12,000. You might find slightly cheaper examples, but be wary of very low prices as they could indicate higher mileage or poorer condition. Expect to pay towards the upper end of the market for a good example, as demand is consistently strong.
 
 ## Which trim to buy
 
@@ -45,23 +45,23 @@ Running costs are a major strong point for the Yaris Hybrid. Fuel economy is exc
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Icon | £19,910 | £11,500 | 15-inch steel wheels; 7-inch infotainment touchscreen; DAB radio |
-| Design | £21,010 | £12,750 | 16-inch alloy wheels; 8-inch infotainment touchscreen; Apple CarPlay/Android Auto |
-| Excel | £23,010 | £14,200 | 17-inch alloy wheels; LED headlights; Keyless entry and start |
+| Icon | £19,910 | £10,100 | 15-inch steel wheels; 7-inch infotainment touchscreen; DAB radio |
+| Design | £21,010 | £11,200 | 16-inch alloy wheels; 8-inch infotainment touchscreen; Apple CarPlay/Android Auto |
+| Excel | £23,010 | £12,500 | 17-inch alloy wheels; LED headlights; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,648 | 100% |
-| 2027 | £12,140 | 89% |
-| 2028 | £10,926 | 80% |
-| 2029 | £9,833 | 72% |
-| 2030 | £8,850 | 65% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,650 | 89% |
+| 2028 | £9,600 | 80% |
+| 2029 | £8,650 | 72% |
+| 2030 | £7,800 | 65% |
 
 Buying a 3-4 year old Toyota Yaris like the 2021 model means you've let the first owner take the biggest hit of depreciation. While the Yaris holds its value well, the initial drop from new is always the steepest. From this point onwards, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. It's a great balance of modern features, remaining warranty (if applicable), and reduced value loss.
 
-Total value lost since new: 35%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

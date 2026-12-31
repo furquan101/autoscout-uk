@@ -1,6 +1,6 @@
 # Mini Clubman — Used Car Buying Guide
 
-AutoScout's analysis of the Mini Clubman on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mini Clubman on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mini-clubman
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/mini-clubman
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,870
+- **Target price**: £14,750
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Mini Clubman is a fantastic choice if you want something a bit different fro
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Mini Clubman Cooper S Sport with around 30,000-50,000 miles should be around £15,870. This is a fair price for a well-equipped, sporty model that still has plenty of life left in it. Prices have softened a bit across the used market, so you're getting good value for a car that was quite pricey new.
+As a rough estimate, a 2021 Mini Clubman Cooper S Sport with around 30,000-50,000 miles should be around £14,750. This is a fair price for a well-equipped, sporty model that still has plenty of life left in it. Prices have softened a bit across the used market, so you're getting good value for a car that was quite pricey new.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a Cooper S Petrol, you're looking at fuel costs of about £0.14 per mile, as
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Cooper Classic | £22,000 | £12,500 | 6.5-inch infotainment system; Sat Nav; DAB radio |
-| Cooper S Sport | £28,000 | £15,500 | JCW aerodynamic kit; Sport suspension; 18-inch alloy wheels |
-| John Cooper Works (JCW) | £35,000 | £21,000 | 306hp engine; Brembo performance brakes; JCW specific styling and badging |
+| Cooper Classic | £22,000 | £11,600 | 6.5-inch infotainment system; Sat Nav; DAB radio |
+| Cooper S Sport | £28,000 | £14,400 | JCW aerodynamic kit; Sport suspension; 18-inch alloy wheels |
+| John Cooper Works (JCW) | £35,000 | £19,500 | 306hp engine; Brembo performance brakes; JCW specific styling and badging |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,870 | 100% |
-| 2027 | £14,124 | 89% |
-| 2028 | £12,853 | 81% |
-| 2029 | £11,825 | 75% |
-| 2030 | £11,000 | 69% |
+| 2026 | £14,750 | 100% |
+| 2027 | £13,150 | 89% |
+| 2028 | £11,950 | 81% |
+| 2029 | £11,000 | 75% |
+| 2030 | £10,200 | 69% |
 
 Buying a 2021 model in 2026 means you're past the steepest part of its depreciation curve. The initial big drops in value have already happened, so while it will continue to lose value, it will do so at a slower rate. This makes it a good time to buy, as you get a relatively modern car without paying the new car premium.
 
-Total value lost since new: 31%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

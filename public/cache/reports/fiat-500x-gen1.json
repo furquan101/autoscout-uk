@@ -34,9 +34,9 @@
         "idealTrim": "Dolcevita",
         "maxOwners": 2,
         "modelReasoning": "The Fiat 500X, part of its first generation (2014-present), is a really stylish and practical compact SUV that stands out from the crowd. It offers a higher driving position and more space than the regular 500, making it great for families or anyone wanting a bit more presence on the road. The 2021 model is a sweet spot because it benefits from the mid-cycle facelift, which brought in improved engines like the efficient 1.0 FireFly, updated tech, and a few design tweaks, all while offering excellent value on the used market now that it's a few years old.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Fiat 500X 1.0 FireFly Dolcevita with around 30,000-50,000 miles typically sells for around \u00a311,249. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aiming for this figure will get you a well-maintained example. You might find slightly cheaper 'Pop' models or pay a bit more for a 'Cross Plus' with more features.",
+        "priceAnalysis": "As a rough estimate, a 2021 Fiat 500X 1.0 FireFly Dolcevita with around 30,000-50,000 miles typically sells for around \u00a311,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aiming for this figure will get you a well-maintained example. You might find slightly cheaper 'Pop' models or pay a bit more for a 'Cross Plus' with more features.",
         "runningCosts": "Running a 2021 Fiat 500X 1.0 FireFly is pretty reasonable for a petrol SUV. Fuel costs will be around 15-17 pence per mile, assuming current petrol prices and real-world MPG. Road tax (VED) for models registered after April 2017 is \u00a3180 per year. Insurance costs can vary widely based on your personal circumstances, but expect to pay roughly \u00a3400-\u00a3800 annually.",
-        "targetPrice": 11249,
+        "targetPrice": 11500,
         "trimReasoning": "The Dolcevita trim is definitely the one to go for. It hits that perfect balance between features and value. You get a much nicer interior with the 7-inch Uconnect touchscreen, Apple CarPlay/Android Auto, rear parking sensors, and cruise control, which are all really handy. It also typically comes with more attractive alloy wheels than the basic 'Pop' model, making it feel a lot more premium without a huge jump in price compared to the top-spec 'Cross Plus'."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Pop",
           "priceNew": 19000,
-          "priceUsed": 9500
+          "priceUsed": 9700
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Dolcevita",
           "priceNew": 22000,
-          "priceUsed": 11249
+          "priceUsed": 11500
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Cross Plus",
           "priceNew": 25000,
-          "priceUsed": 13500
+          "priceUsed": 13800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 863.25,
+        "annualProjectedLoss": 888,
         "curve": [
           {
             "percentage": 0,
-            "value": 11249,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 11,
-            "value": 10012,
+            "value": 10250,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 9111,
+            "value": 9300,
             "year": "2028"
           },
           {
             "percentage": 25,
-            "value": 8382,
+            "value": 8550,
             "year": "2029"
           },
           {
             "percentage": 31,
-            "value": 7796,
+            "value": 7950,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Fiat 500X like the 2021 model means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart purchase if you plan to keep it for a few years. You'll get a modern car at a much more affordable price.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 10995,
+          "price": 11250,
           "source": "AutoTrader",
           "title": "2021 Fiat 500X 1.0 FireFly Dolcevita 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 11499,
+          "price": 11750,
           "source": "Motors.co.uk",
           "title": "2021 Fiat 500X 1.0 FireFly Dolcevita Plus",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 12100,
+          "price": 12350,
           "source": "Independent Dealer",
           "title": "2021 Fiat 500X 1.0 FireFly Cross Plus",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

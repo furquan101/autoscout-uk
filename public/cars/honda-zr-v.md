@@ -1,6 +1,6 @@
 # Honda ZR-V — Used Car Buying Guide
 
-AutoScout's analysis of the Honda ZR-V on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Honda ZR-V on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/honda-zr-v
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/honda-zr-v
 - **Ideal trim**: Sport e:HEV
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,983
+- **Target price**: £29,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Honda ZR-V is a fantastic choice if you're looking for a stylish, practical,
 
 ## What you should pay
 
-The verified market price for a 2023 Honda ZR-V e:HEV Sport with around 30-45k miles is approximately £23,983. As a newer model, the initial steep depreciation has already been absorbed by the first owner, making it a much better value proposition now. Prices will vary slightly based on exact mileage, condition, and optional extras, but aiming for this figure should get you a good example.
+Our estimated price for a 2023 Honda ZR-V e:HEV Sport with around 30-45k miles is approximately £29,000. As a newer model, the initial steep depreciation has already been absorbed by the first owner, making it a much better value proposition now. Prices will vary slightly based on exact mileage, condition, and optional extras, but aiming for this figure should get you a good example.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running costs for the ZR-V e:HEV are quite reasonable. You can expect around 48-
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Elegance e:HEV | £39,000 | £22,000 | 18-inch alloy wheels; LED headlights; 9-inch touchscreen infotainment |
-| Sport e:HEV | £41,500 | £23,983 | All Elegance features plus:; Sportier exterior styling; Heated front seats |
-| Advance e:HEV | £44,500 | £26,500 | All Sport features plus:; Panoramic sunroof; Heated steering wheel |
+| Elegance e:HEV | £39,000 | £26,600 | 18-inch alloy wheels; LED headlights; 9-inch touchscreen infotainment |
+| Sport e:HEV | £41,500 | £29,000 | All Elegance features plus:; Sportier exterior styling; Heated front seats |
+| Advance e:HEV | £44,500 | £32,050 | All Sport features plus:; Panoramic sunroof; Heated steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,983 | 100% |
-| 2027 | £20,500 | 85.48% |
-| 2028 | £17,500 | 72.97% |
-| 2029 | £15,000 | 62.54% |
-| 2030 | £13,000 | 54.21% |
+| 2026 | £29,000 | 100% |
+| 2027 | £24,800 | 85.48% |
+| 2028 | £21,150 | 72.97% |
+| 2029 | £18,150 | 62.54% |
+| 2030 | £15,700 | 54.21% |
 
 Buying a 2023 ZR-V in 2026 means you're picking it up after the steepest part of its depreciation curve. New cars lose a significant chunk of their value in the first 2-3 years. By buying a 3-year-old model, you're letting the first owner take that hit, and the car will depreciate at a slower, more predictable rate from here on.
 
-Total value lost since new: 45.79%.
+Total value lost since new: 30%.
 
 ## Alternatives to consider
 

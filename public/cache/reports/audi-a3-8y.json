@@ -34,9 +34,9 @@
         "idealTrim": "S Line",
         "maxOwners": 2,
         "modelReasoning": "The 4th generation Audi A3 (8Y), especially the 2021 model, is a fantastic choice if you're looking for a premium hatchback that balances comfort, technology, and a sporty drive. It feels really well-built inside and out, and the infotainment system is slick. Buying a 2021 model means you're getting a car that's past its initial depreciation hit but is still modern and has plenty of life left. It's a solid step up from a mainstream hatchback without the full executive car price tag.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi A3 35 TFSI S Line with 30,000-50,000 miles typically sells for around \u00a315,641. Prices can vary by \u00a31,500 to \u00a33,000 depending on exact mileage, condition, and any optional extras. This price reflects the general softening of the used car market since the peaks of 2022-2023, offering good value for a premium compact.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi A3 35 TFSI S Line with 30,000-50,000 miles typically sells for around \u00a314,750. Prices can vary by \u00a31,500 to \u00a33,000 depending on exact mileage, condition, and any optional extras. This price reflects the general softening of the used car market since the peaks of 2022-2023, offering good value for a premium compact.",
         "runningCosts": "For a 2021 Audi A3 35 TFSI (petrol): Fuel costs will be around 18-20 pence per mile, assuming real-world MPG of 32-36 and petrol at roughly \u00a31.45/litre. Road tax (VED) is \u00a3190 per year. Insurance costs vary wildly by driver, but expect to pay \u00a3500-\u00a31000+ annually as it's a premium brand. Servicing at an Audi main dealer can be pricey, but independent VAG specialists offer more affordable options.",
-        "targetPrice": 15641,
+        "targetPrice": 14750,
         "trimReasoning": "The S Line trim is definitely the sweet spot for the A3. It gives you all the sporty looks with a more aggressive body kit, bigger 18-inch alloy wheels, and a slightly firmer sport suspension that makes it feel more engaging to drive. Inside, you get sport seats and improved finishes, making it feel much more premium than the entry-level Sport trim, without the significant price jump of the top-tier Black Edition or Vorsprung models. It also holds its value well."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport",
           "priceNew": 27000,
-          "priceUsed": 14000
+          "priceUsed": 13200
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "S Line",
           "priceNew": 30000,
-          "priceUsed": 15600
+          "priceUsed": 14700
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Black Edition",
           "priceNew": 33000,
-          "priceUsed": 17500
+          "priceUsed": 16500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 985,
+        "annualProjectedLoss": 925,
         "curve": [
           {
             "percentage": 0,
-            "value": 15641,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 7,
-            "value": 14546,
+            "value": 13700,
             "year": "2027"
           },
           {
             "percentage": 14,
-            "value": 13528,
+            "value": 12750,
             "year": "2028"
           },
           {
             "percentage": 20,
-            "value": 12581,
+            "value": 11850,
             "year": "2029"
           },
           {
             "percentage": 25,
-            "value": 11700,
+            "value": 11050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Audi A3 in 2026 means you're past the steepest part of its depreciation curve. Cars lose the most value in their first 3-4 years. From this point on, the value loss will be more gradual, making it a smart purchase for retaining value over the next few years.",
-        "totalValueLostPercent": 25.2
+        "totalValueLostPercent": 51
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 15995,
+          "price": 15100,
           "source": "AutoTrader",
           "title": "2021 Audi A3 35 TFSI S Line 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 15250,
+          "price": 14400,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi A3 1.5 TFSI 35 S Line Sportback",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 16490,
+          "price": 15550,
           "source": "Independent Dealer",
           "title": "2021 Audi A3 35 TFSI S Line Hatchback",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"

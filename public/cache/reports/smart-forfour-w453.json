@@ -33,9 +33,9 @@
         "idealTrim": "Passion 0.9 TCe",
         "maxOwners": 2,
         "modelReasoning": "The Smart Forfour (2nd Gen, W453) is a fantastic little city car, especially if you need something compact that can still carry four people. It shares its platform with the Renault Twingo, which means it's surprisingly practical and handles well in urban environments. It's super easy to park thanks to its tight turning circle and small footprint. For a used car, it's a solid choice for someone looking for a quirky, efficient, and relatively affordable runabout.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2019 Smart Forfour Passion 0.9 TCe with 30,000-50,000 miles typically sells for around \u00a38,200. Prices can vary by \u00b115% depending on exact mileage, condition, and optional extras. The market for these has softened a bit, making them good value now.",
+        "priceAnalysis": "As a rough estimate, a 2019 Smart Forfour Passion 0.9 TCe with 30,000-50,000 miles typically sells for around \u00a35,750. Prices can vary by \u00b115% depending on exact mileage, condition, and optional extras. The market for these has softened a bit, making them good value now.",
         "runningCosts": "Running costs for the 0.9 TCe petrol engine are pretty good. Fuel will be around 12p per mile based on current petrol prices and 55 mpg. Road tax (VED) for a 2019 model is \u00a3180 per year. Insurance is generally affordable, typically ranging from \u00a3400-\u00a3700 annually depending on your age, location, and driving history.",
-        "targetPrice": 8200,
+        "targetPrice": 5750,
         "trimReasoning": "The Passion trim, especially with the 0.9 TCe (turbo) engine, hits the sweet spot for value. It comes with a decent level of equipment like alloy wheels, air conditioning, and a better infotainment system than the basic Pure trim, without pushing the price up too much like the Prime or Brabus models. The 90hp 0.9 TCe engine is also much more sprightly than the 71hp 1.0-litre non-turbo, making it more enjoyable for both city driving and occasional longer trips."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Pure 1.0",
           "priceNew": 11500,
-          "priceUsed": 7200
+          "priceUsed": 5050
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Passion 0.9 TCe",
           "priceNew": 13500,
-          "priceUsed": 8200
+          "priceUsed": 5750
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "Prime 0.9 TCe",
           "priceNew": 15000,
-          "priceUsed": 9300
+          "priceUsed": 6500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 600,
+        "annualProjectedLoss": 563,
         "curve": [
           {
             "percentage": 0,
-            "value": 8200,
+            "value": 5750,
             "year": "2026"
           },
           {
             "percentage": 12.2,
-            "value": 7200,
+            "value": 5050,
             "year": "2027"
           },
           {
             "percentage": 22,
-            "value": 6400,
+            "value": 4500,
             "year": "2028"
           },
           {
             "percentage": 30.5,
-            "value": 5700,
+            "value": 4000,
             "year": "2029"
           },
           {
             "percentage": 39,
-            "value": 5000,
+            "value": 3500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2019 Smart Forfour now means you're getting it after the steepest part of its depreciation curve has passed. It's already 7 years old, so while it will continue to lose value, the annual percentage loss will be much lower than if you bought it new or a couple of years old. This makes it a smart buy for long-term ownership, as you'll lose less money on depreciation each year.",
-        "totalValueLostPercent": 39
+        "totalValueLostPercent": 57
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 7995,
+          "price": 5600,
           "source": "AutoTrader",
           "title": "2019 Smart Forfour 0.9 TCe Passion 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 8450,
+          "price": 5950,
           "source": "Motors.co.uk",
           "title": "Smart Forfour 0.9 TCe Passion (s/s) 5dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 7699,
+          "price": 5400,
           "source": "Independent Dealer",
           "title": "2019 Smart Forfour 0.9 TCe Passion 5 Door Petrol Manual",
           "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"

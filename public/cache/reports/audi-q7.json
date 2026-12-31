@@ -34,9 +34,9 @@
         "idealTrim": "S Line 50 TDI",
         "maxOwners": 2,
         "modelReasoning": "The Audi Q7 is a fantastic choice if you're looking for a large, luxurious, and practical SUV. It offers a premium interior, comfortable ride, and Audi's renowned Quattro all-wheel-drive system, making it great for all weather conditions and family duties. The 50 TDI diesel engine provides a good balance of power and reasonable fuel economy for its size, making it a strong contender for longer journeys.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old Audi Q7 S Line 50 TDI with around 30,000-50,000 miles typically sells for around \u00a335,493. Prices can vary by \u00b115% depending on specific mileage, condition, optional extras, and dealer. Expect to pay a bit less for a 'Sport' trim and more for a 'Black Edition' or a model with highly desirable optional extras like a panoramic roof or advanced driver assistance packs.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Audi Q7 S Line 50 TDI with around 30,000-50,000 miles typically sells for around \u00a331,500. Prices can vary by \u00b115% depending on specific mileage, condition, optional extras, and dealer. Expect to pay a bit less for a 'Sport' trim and more for a 'Black Edition' or a model with highly desirable optional extras like a panoramic roof or advanced driver assistance packs.",
         "runningCosts": "For a 2021 Audi Q7 50 TDI, running costs include: Fuel: At current diesel prices (~\u00a31.55/litre) and around 35 mpg, expect to pay roughly \u00a30.19 per mile. VED (Road Tax): As a premium car likely over \u00a340,000 new, it will incur the standard rate (\u00a3190) plus a premium car supplement (\u00a3390) for five years from its second year, totalling \u00a3580 per year. After six years, it drops to \u00a3190. Insurance: This is a premium SUV, so insurance can be high, typically ranging from \u00a3800 to \u00a31500+ annually depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 35493,
+        "targetPrice": 31500,
         "trimReasoning": "The S Line trim is generally the sweet spot for the Q7. It adds a sportier look with more aggressive bumpers and larger alloy wheels, along with upgraded interior features like sport seats and often more advanced lighting. It strikes a great balance between the entry-level 'Sport' trim's practicality and the 'Black Edition's' aesthetic upgrades, offering excellent value without the higher price tag of the top-tier models."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport",
           "priceNew": 55000,
-          "priceUsed": 32000
+          "priceUsed": 28400
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "S Line",
           "priceNew": 60000,
-          "priceUsed": 35493
+          "priceUsed": 31500
         },
         {
           "features": [
@@ -84,35 +84,35 @@
           ],
           "name": "Black Edition",
           "priceNew": 65000,
-          "priceUsed": 39000
+          "priceUsed": 34600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3051,
+        "annualProjectedLoss": 2713,
         "curve": [
           {
             "percentage": 0,
-            "value": 35493,
+            "value": 31500,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 31944,
+            "value": 28350,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 28750,
+            "value": 25500,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 25875,
+            "value": 22950,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 23288,
+            "value": 20650,
             "year": "2030"
           }
         ],
@@ -124,7 +124,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 35995,
+          "price": 31950,
           "source": "AutoTrader",
           "title": "2021 Audi Q7 3.0 TDI V6 50 S Line Tiptronic quattro (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/audi-q7-s-line-50-tdi"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 51000,
-          "price": 33950,
+          "price": 30150,
           "source": "Motors.co.uk",
           "title": "2021 Audi Q7 3.0 TDI V6 50 Sport Tiptronic quattro (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/2021/audi-q7-sport-50-tdi"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 38500,
+          "price": 34150,
           "source": "Independent Dealer",
           "title": "2021 Audi Q7 3.0 TDI V6 50 Black Edition Tiptronic quattro (s/s) 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/2021/audi-q7-black-edition-50-tdi"

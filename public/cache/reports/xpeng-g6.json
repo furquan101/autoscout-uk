@@ -31,9 +31,9 @@
         "idealTrim": "Long Range RWD",
         "maxOwners": 1,
         "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Xpeng only arrived in the UK in late 2024/early 2025, so we have fewer MOT tests and less resale history than established brands. The Xpeng G6 is a sleek, modern electric SUV coupe that offers impressive technology and fast charging thanks to its 800V architecture. It's a strong contender for those looking for a high-tech EV with good range, but be aware of its newness to the market. Xpeng's global scale as part of a rapidly growing Chinese EV market leader supports future parts supply and service network growth.",
-        "priceAnalysis": "The Xpeng G6 is very new to the UK market, with initial deliveries starting late 2024/early 2025. This means any 2026 models on the used market will be nearly-new. Based on the broader used EV market trends and the rapid depreciation seen in new brands, we estimate a 2026 mid-trim G6 with low mileage to be around \u00a325,000. However, due to limited data, expect a wider price range of \u00a320,000-\u00a330,000. This price reflects a significant initial drop from new, making it an interesting proposition for early adopters. The 66kWh liquid-cooled battery with active thermal management is a good sign for longevity, with expected degradation around 1.8% per year.",
+        "priceAnalysis": "The Xpeng G6 is very new to the UK market, with initial deliveries starting late 2024/early 2025. This means any 2026 models on the used market will be nearly-new. Based on the broader used EV market trends and the rapid depreciation seen in new brands, we estimate a 2026 mid-trim G6 with low mileage to be around \u00a334,000. However, due to limited data, expect a wider price range of \u00a327,200-\u00a340,800. This price reflects a significant initial drop from new, making it an interesting proposition for early adopters. The 66kWh liquid-cooled battery with active thermal management is a good sign for longevity, with expected degradation around 1.8% per year.",
         "runningCosts": "Electric cars are cheap to run, especially if you charge at home. Using a standard rate (Ofgem cap 24.5p/kWh), you're looking at about 6.8p/mile, or around \u00a3682 a year for 10,000 miles. If you get a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to about 2.5p/mile, costing only \u00a3251 a year for 10,000 miles \u2013 a saving of over \u00a3400! Road tax is free until April 2025, then it's \u00a3195/year. Insurance costs will vary, but expect it to be moderate to high for a new, high-tech EV.",
-        "targetPrice": 25000,
+        "targetPrice": 34000,
         "trimReasoning": "The Long Range RWD trim offers a great balance, giving you the excellent 304-mile WLTP range (around 230-250 real-world miles) without the extra cost and complexity of the AWD system. It's still plenty powerful for UK roads and benefits from the same fast-charging capabilities, making it the sweet spot for most buyers."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Standard Range RWD",
           "priceNew": 40000,
-          "priceUsed": 22000
+          "priceUsed": 29900
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Long Range RWD",
           "priceNew": 45000,
-          "priceUsed": 25000
+          "priceUsed": 34000
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "Long Range AWD",
           "priceNew": 50000,
-          "priceUsed": 28000
+          "priceUsed": 38100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2875,
+        "annualProjectedLoss": 3913,
         "curve": [
           {
             "percentage": 100,
-            "value": 25000,
+            "value": 34000,
             "year": "2026"
           },
           {
             "percentage": 84,
-            "value": 21000,
+            "value": 28550,
             "year": "2027"
           },
           {
             "percentage": 72,
-            "value": 18000,
+            "value": 24500,
             "year": "2028"
           },
           {
             "percentage": 62,
-            "value": 15500,
+            "value": 21100,
             "year": "2029"
           },
           {
             "percentage": 54,
-            "value": 13500,
+            "value": 18350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2026 model means you're getting a nearly-new car that has already taken a significant initial depreciation hit from its original new price. While it will continue to depreciate, the steepest drop has likely occurred, offering good value for an early adopter of this new technology and brand.",
-        "totalValueLostPercent": 46
+        "totalValueLostPercent": 24
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 8500,
-          "price": 24500,
+          "price": 33300,
           "source": "AutoTrader",
           "title": "2026 Xpeng G6 Long Range RWD - Low Mileage",
           "url": "https://www.autotrader.co.uk/car-details/202601011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 12000,
-          "price": 23995,
+          "price": 32650,
           "source": "Motors.co.uk",
           "title": "Xpeng G6 Long Range RWD 66kWh - Excellent Condition",
           "url": "https://www.motors.co.uk/car-details/202601011234568"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 6000,
-          "price": 26000,
+          "price": 35350,
           "source": "Independent Dealer",
           "title": "Nearly New 2026 Xpeng G6 Long Range RWD - Tech Pack",
           "url": "https://www.independentdealer.co.uk/car-details/202601011234569"

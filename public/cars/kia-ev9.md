@@ -1,6 +1,6 @@
 # Kia EV9 — Used Car Buying Guide
 
-AutoScout's analysis of the Kia EV9 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia EV9 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-ev9
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-ev9
 - **Ideal trim**: GT-Line
 - **Target mileage**: 10,000–20,000 miles
 - **Max previous owners**: 2
-- **Target price**: £51,998
+- **Target price**: £47,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-ev9
 
 ## What you should pay
 
-The Kia EV9 is a very new model, so used examples are just starting to appear. Based on current market trends for large premium EVs and the provided anchor, a well-maintained 2024 GT-Line with around 10,000-20,000 miles should be around £51,998. Due to its newness and the evolving EV market, expect a wider price range of ±20%, meaning prices could realistically be between £41,598 and £62,398 depending on condition, mileage, and specific options. This reflects the initial depreciation from new, but also its strong appeal and advanced tech. The 99.8kWh liquid-cooled battery is robust, with expected degradation of only ~1.8% per year, meaning a 2-year-old model should still have over 96% of its original capacity.
+The Kia EV9 is a very new model, so used examples are just starting to appear. Based on current market trends for large premium EVs and our estimated price, a well-maintained 2024 GT-Line with around 10,000-20,000 miles should be around £47,000. Due to its newness and the evolving EV market, expect a wider price range of ±20%, meaning prices could realistically be between £37,600 and £56,400 depending on condition, mileage, and specific options. This reflects the initial depreciation from new, but also its strong appeal and advanced tech. The 99.8kWh liquid-cooled battery is robust, with expected degradation of only ~1.8% per year, meaning a 2-year-old model should still have over 96% of its original capacity.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running an EV9 can be very cost-effective, especially if you can charge at home 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Air | £65,000 | £45,000 | 19-inch alloy wheels; LED lighting; Three-zone climate control |
-| GT-Line | £73,000 | £51,998 | 21-inch alloy wheels; GT-Line exterior styling; Upgraded sound system |
-| GT-Line S | £76,000 | £55,000 | Digital side mirrors; Head-up display; Relaxation seats |
+| Air | £65,000 | £40,650 | 19-inch alloy wheels; LED lighting; Three-zone climate control |
+| GT-Line | £73,000 | £47,000 | 21-inch alloy wheels; GT-Line exterior styling; Upgraded sound system |
+| GT-Line S | £76,000 | £49,700 | Digital side mirrors; Head-up display; Relaxation seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £51,998 | 100% |
-| 2027 | £44,198 | 85% |
-| 2028 | £39,778 | 76.5% |
-| 2029 | £36,596 | 70.4% |
-| 2030 | £34,034 | 65.4% |
+| 2026 | £47,000 | 100% |
+| 2027 | £39,950 | 85% |
+| 2028 | £35,950 | 76.5% |
+| 2029 | £33,100 | 70.4% |
+| 2030 | £30,750 | 65.4% |
 
 The EV9 is so new that the 'sweet spot' for buying used is just starting to emerge. Buying a 1-2 year old model (like a 2024 in 2026) means you let the first owner take the biggest hit of depreciation. While it will continue to depreciate, the initial steep drop has already occurred, offering better value for money compared to buying new.
 
-Total value lost since new: 34.55%.
+Total value lost since new: 36%.
 
 ## Alternatives to consider
 

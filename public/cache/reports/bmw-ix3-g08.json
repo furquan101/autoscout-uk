@@ -32,9 +32,9 @@
         "idealTrim": "M Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW iX3 is a fantastic choice if you're looking for a premium electric SUV that blends BMW's renowned driving dynamics with zero-emission practicality. It's essentially an electric X3, so you get that familiar, high-quality interior and comfortable ride. The 74kWh usable battery is liquid-cooled, which is great for battery longevity and performance, especially with UK weather variations. Expected degradation is low at around 1.8% per year, meaning a 4-year-old model should still have excellent battery health. It offers a decent real-world range for most journeys, and with 155kW DC fast charging, it's capable on longer trips too.",
-        "priceAnalysis": "The used EV market has seen some significant adjustments recently, making cars like the iX3 much more accessible. Our target price of around \u00a323,990 for a 2022 model reflects this softening market. This price point puts it in a sweet spot where the initial steep depreciation has already occurred, offering excellent value for a premium electric SUV. Compared to its new price, you're getting a lot of car for your money, especially considering its build quality and technology.",
+        "priceAnalysis": "The used EV market has seen some significant adjustments recently, making cars like the iX3 much more accessible. Our target price of around \u00a325,500 for a 2022 model reflects this softening market. This price point puts it in a sweet spot where the initial steep depreciation has already occurred, offering excellent value for a premium electric SUV. Compared to its new price, you're getting a lot of car for your money, especially considering its build quality and technology.",
         "runningCosts": "Running an iX3 can be incredibly cheap, especially if you can charge at home on a smart EV tariff like Octopus Go or Intelligent Octopus. At around 9p/kWh overnight, you're looking at roughly 3p/mile, which works out to about \u00a3299 a year for 10,000 miles. On a standard home rate (24.5p/kWh), it's still reasonable at about 8.1p/mile or \u00a3813 a year. Just try to avoid relying on expensive public rapid chargers (23.3\u201328.3p/mile) for daily use. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs can be a bit higher for premium EVs, so always get a few quotes.",
-        "targetPrice": 23990,
+        "targetPrice": 25500,
         "trimReasoning": "The 'M Sport' trim hits the sweet spot for value. It comes with a great level of standard equipment, including sporty styling cues, upgraded seats, and often larger alloy wheels, giving you that premium BMW feel without jumping to the 'M Sport Pro' which can add a few thousand pounds for features you might not necessarily need. For a used car, the M Sport offers the best balance of desirable features and a sensible price point."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Premier Edition",
           "priceNew": 58820,
-          "priceUsed": 22000
+          "priceUsed": 23400
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "M Sport",
           "priceNew": 60970,
-          "priceUsed": 23990
+          "priceUsed": 25500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "M Sport Pro",
           "priceNew": 64070,
-          "priceUsed": 25500
+          "priceUsed": 27100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1933.75,
+        "annualProjectedLoss": 2050,
         "curve": [
           {
             "percentage": 100,
-            "value": 23990,
+            "value": 25500,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 21111,
+            "value": 22450,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 18999,
+            "value": 20200,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 17479,
+            "value": 18600,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 16255,
+            "value": 17300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 BMW iX3 in 2026 means you're picking it up after the steepest part of its depreciation curve. EVs, especially premium ones, tend to lose a significant chunk of their value in the first 3-4 years. By opting for a 2022 model, you benefit from a much lower purchase price while still getting a relatively modern car with plenty of warranty left on the battery and components, offering excellent long-term value.",
-        "totalValueLostPercent": 32.24
+        "totalValueLostPercent": 58
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 23750,
+          "price": 25250,
           "source": "AutoTrader",
           "title": "2022 BMW iX3 M Sport 74kWh Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 24200,
+          "price": 25700,
           "source": "Motors.co.uk Dealer",
           "title": "2022 BMW iX3 M Sport Pro 74kWh Auto 5dr",
           "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 22990,
+          "price": 24450,
           "source": "Independent Dealer",
           "title": "2021 BMW iX3 Premier Edition 74kWh Auto 5dr",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"

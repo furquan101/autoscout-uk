@@ -1,6 +1,6 @@
 # Porsche Cayenne — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche Cayenne on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche Cayenne on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-cayenne
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-cayenne
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £47,685
+- **Target price**: £41,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Porsche Cayenne is a fantastic choice if you're looking for a luxury SUV tha
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Porsche Cayenne E-Hybrid with around 30,000-50,000 miles should be targeted around £47,000-£50,000. This is a fair price for a well-maintained example, reflecting the depreciation from new but still acknowledging its premium status. Be prepared to negotiate, but don't expect huge discounts on well-spec'd cars.
+As a rough estimate, a 2021 Porsche Cayenne E-Hybrid with around 30,000-50,000 miles should be targeted around £40,900-£43,500. This is a fair price for a well-maintained example, reflecting the depreciation from new but still acknowledging its premium status. Be prepared to negotiate, but don't expect huge discounts on well-spec'd cars.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ For the E-Hybrid, running costs can vary. If you charge at home on a standard ta
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| E-Hybrid | £72,000 | £48,500 | 19-inch alloy wheels; LED headlights; Porsche Communication Management (PCM) with navigation |
-| S | £80,000 | £53,000 | 20-inch alloy wheels; Full leather interior; Sport Chrono Package (optional but popular) |
-| GTS | £98,000 | £68,000 | 21-inch RS Spyder Design wheels; Sport Design Package; Alcantara interior accents |
+| E-Hybrid | £72,000 | £42,200 | 19-inch alloy wheels; LED headlights; Porsche Communication Management (PCM) with navigation |
+| S | £80,000 | £46,150 | 20-inch alloy wheels; Full leather interior; Sport Chrono Package (optional but popular) |
+| GTS | £98,000 | £59,200 | 21-inch RS Spyder Design wheels; Sport Design Package; Alcantara interior accents |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £47,685 | 100% |
-| 2027 | £42,440 | 89% |
-| 2028 | £38,620 | 81% |
-| 2029 | £35,530 | 75% |
-| 2030 | £33,040 | 69% |
+| 2026 | £41,500 | 100% |
+| 2027 | £36,950 | 89% |
+| 2028 | £33,600 | 81% |
+| 2029 | £30,900 | 75% |
+| 2030 | £28,750 | 69% |
 
 Buying a 2021 Cayenne in 2026 means you're getting a car that's already taken the steepest hit of its initial depreciation. The value loss will slow down significantly from here, making it a more stable investment for the next few years compared to buying a brand new one. You get a nearly new car feel without the new car price tag.
 
-Total value lost since new: 30.7%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

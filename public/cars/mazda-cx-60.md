@@ -1,6 +1,6 @@
 # Mazda CX-60 — Used Car Buying Guide
 
-AutoScout's analysis of the Mazda CX-60 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mazda CX-60 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mazda-cx-60
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mazda-cx-60
 - **Ideal trim**: Homura
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £24,992
+- **Target price**: £31,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mazda CX-60 is a relatively new entry to the premium SUV market, offering a 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2022 Mazda CX-60 Homura with around 30,000-45,000 miles should be around £24,992. Prices have softened across the used car market, so you might find some wiggle room, but the CX-60 holds its value reasonably well for a premium-leaning SUV. Entry-level Exclusive-Line models will be a bit cheaper, closer to £22,000-£23,000, while top-spec Takumi models could fetch £27,000-£28,000.
+As a rough estimate, a 2022 Mazda CX-60 Homura with around 30,000-45,000 miles should be around £31,000. Prices have softened across the used car market, so you might find some wiggle room, but the CX-60 holds its value reasonably well for a premium-leaning SUV. Entry-level Exclusive-Line models will be a bit cheaper, closer to £27,300-£28,550, while top-spec Takumi models could fetch £33,500-£34,750.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ As a Plug-in Hybrid, running costs can be very low if you charge at home regular
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Exclusive-Line | £45,500 | £22,500 | 18-inch alloy wheels; LED headlights; 12.3-inch infotainment screen |
-| Homura | £49,000 | £24,992 | 20-inch black alloy wheels; Black exterior styling elements; Heated steering wheel |
-| Takumi | £52,000 | £27,500 | 20-inch diamond-cut alloy wheels; Nappa leather upholstery; Unique interior trim accents |
+| Exclusive-Line | £45,500 | £27,900 | 18-inch alloy wheels; LED headlights; 12.3-inch infotainment screen |
+| Homura | £49,000 | £31,000 | 20-inch black alloy wheels; Black exterior styling elements; Heated steering wheel |
+| Takumi | £52,000 | £34,100 | 20-inch diamond-cut alloy wheels; Nappa leather upholstery; Unique interior trim accents |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £24,992 | 100% |
-| 2027 | £21,243 | 85% |
-| 2028 | £18,744 | 75% |
-| 2029 | £16,995 | 68% |
-| 2030 | £14,995 | 60% |
+| 2026 | £31,000 | 100% |
+| 2027 | £26,350 | 85% |
+| 2028 | £23,250 | 75% |
+| 2029 | £21,100 | 68% |
+| 2030 | £18,600 | 60% |
 
 The CX-60 is still quite new, so buying a 2022 model in 2026 means you're getting it after its initial steep depreciation hit. This is a good sweet spot as you benefit from a relatively modern car with advanced tech, but at a significantly reduced price compared to new. While it will continue to depreciate, the steepest part of the curve is behind it.
 
-Total value lost since new: 40%.
+Total value lost since new: 37%.
 
 ## Alternatives to consider
 

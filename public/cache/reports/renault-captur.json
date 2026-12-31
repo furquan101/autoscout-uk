@@ -31,9 +31,9 @@
         "idealTrim": "Iconic TCe 130",
         "maxOwners": 2,
         "modelReasoning": "The Renault Captur is a really solid choice if you're looking for a stylish, practical, and comfortable small SUV. It's got a good elevated driving position, making it easy to get in and out of, and the interior feels quite modern and well-put-together. It's also pretty economical for a petrol SUV, and its compact size makes it great for city driving while still offering enough space for a small family.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Renault Captur Iconic TCe 130 with around 30,000-50,000 miles should typically be priced around \u00a311,389. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good benchmark to aim for. Don't be afraid to negotiate a little, especially if the car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Renault Captur Iconic TCe 130 with around 30,000-50,000 miles should typically be priced around \u00a311,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good benchmark to aim for. Don't be afraid to negotiate a little, especially if the car has been on the forecourt for a while.",
         "runningCosts": "Running a 2021 Captur TCe 130 is pretty reasonable. Fuel costs will be around 17 pence per mile, based on current petrol prices and real-world MPG. Road tax (VED) for this model is \u00a3180 per year. Insurance costs will vary a lot based on your age, location, and driving history, but it generally falls into a mid-range bracket for a small SUV, so expect to pay anywhere from \u00a3400-\u00a3800+ annually.",
-        "targetPrice": 11389,
+        "targetPrice": 11500,
         "trimReasoning": "The Iconic TCe 130 trim is definitely the sweet spot for value. It comes with a punchy 130hp petrol engine that feels much more capable than the smaller 100hp engine, especially on motorways. You also get a decent level of kit as standard, including a larger touchscreen with navigation, climate control, rear parking sensors, and stylish alloy wheels, without jumping up to the more expensive S Edition or R.S. Line trims which don't offer a huge amount more for the extra cash."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "Play TCe 100",
           "priceNew": 19000,
-          "priceUsed": 9000
+          "priceUsed": 9100
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "Iconic TCe 130",
           "priceNew": 22000,
-          "priceUsed": 10500
+          "priceUsed": 10600
         },
         {
           "features": [
@@ -80,47 +80,47 @@
           ],
           "name": "S Edition TCe 155",
           "priceNew": 25000,
-          "priceUsed": 12000
+          "priceUsed": 12100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 959,
+        "annualProjectedLoss": 963,
         "curve": [
           {
             "percentage": 100,
-            "value": 11389,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 10136,
+            "value": 10250,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 9122,
+            "value": 9200,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 8301,
+            "value": 8400,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 7554,
+            "value": 7650,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Captur now means you're getting a car that's already taken its biggest depreciation hit. From here, the value loss slows down, making it a more stable investment for the next few years compared to buying brand new. You'll likely lose around \u00a3959 per year on average over the next four years, which is pretty standard for this type of car.",
-        "totalValueLostPercent": 33.67
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 11495,
+          "price": 11600,
           "source": "AutoTrader",
           "title": "2021 Renault Captur 1.3 TCe Iconic EDC Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -129,7 +129,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 10990,
+          "price": 11100,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Renault Captur 1.3 TCe Iconic SUV 5dr Petrol EDC Euro 6 (s/s)",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -138,7 +138,7 @@
           "condition": "Very Good",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 11850,
+          "price": 11950,
           "source": "Independent Dealer",
           "title": "2021 Renault Captur 1.3 TCe Iconic SUV 5dr Petrol Automatic",
           "url": "https://www.cargurus.co.uk/car-details/example3"

@@ -1,6 +1,6 @@
 # Kia Ceed — Used Car Buying Guide
 
-AutoScout's analysis of the Kia Ceed on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia Ceed on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-ceed
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-ceed
 
 50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,250
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The Kia Ceed is a fantastic choice if you're looking for a reliable, practical, 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Kia Ceed GT-Line 1.0 T-GDi with around 30-50k miles should realistically be bought for around £10,250. Prices have softened slightly from their pandemic peaks, so you're getting good value. Always aim to negotiate a little, especially if you find a car that's been on the forecourt for a while.
+As a rough estimate, a 2021 Kia Ceed GT-Line 1.0 T-GDi with around 30-50k miles should realistically be bought for around £12,000. Prices have softened slightly from their pandemic peaks, so you're getting good value. Always aim to negotiate a little, especially if you find a car that's been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -52,23 +52,23 @@ Running costs for a 2021 1.0 T-GDi petrol Ceed are pretty reasonable. Fuel will 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| '2' | £19,000 | £9,000 | 8" Touchscreen with Apple CarPlay/Android Auto; DAB Radio; Cruise Control |
-| GT-Line | £23,000 | £10,250 | Sporty Exterior Styling; 17" Alloy Wheels; Privacy Glass |
-| GT-Line S | £26,000 | £12,000 | 18" Alloy Wheels; Panoramic Sunroof; JBL Premium Sound System |
+| '2' | £19,000 | £10,550 | 8" Touchscreen with Apple CarPlay/Android Auto; DAB Radio; Cruise Control |
+| GT-Line | £23,000 | £12,000 | Sporty Exterior Styling; 17" Alloy Wheels; Privacy Glass |
+| GT-Line S | £26,000 | £14,050 | 18" Alloy Wheels; Panoramic Sunroof; JBL Premium Sound System |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,250 | 100% |
-| 2027 | £9,020 | 88% |
-| 2028 | £8,028 | 78% |
-| 2029 | £7,225 | 70% |
-| 2030 | £6,502 | 63% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,550 | 88% |
+| 2028 | £9,400 | 78% |
+| 2029 | £8,450 | 70% |
+| 2030 | £7,600 | 63% |
 
 Buying a 3-4 year old Kia Ceed like this 2021 model means you've let the first owner take the biggest hit on depreciation. Cars lose a significant chunk of their value in the first few years, so by buying used, you're getting a much better deal. While it will continue to depreciate, the rate slows down considerably, making it a smart financial move.
 
-Total value lost since new: 36.56%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

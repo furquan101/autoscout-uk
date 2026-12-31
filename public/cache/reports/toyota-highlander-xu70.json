@@ -32,9 +32,9 @@
         "idealTrim": "Excel",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Highlander is a fantastic choice if you need a big, practical, and incredibly reliable seven-seater SUV. It's exclusively a hybrid in the UK, meaning you get decent fuel economy for its size, especially around town, and Toyota's legendary reliability. It's comfortable, well-built, and comes packed with safety tech, making it a solid family hauler that won't let you down.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Toyota Highlander Excel Hybrid with 30,000-50,000 miles typically sells for around \u00a334,491. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras. We've set the target price slightly below this to give you some room for negotiation.",
+        "priceAnalysis": "As a rough estimate, a 2021 Toyota Highlander Excel Hybrid with 30,000-50,000 miles typically sells for around \u00a331,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras. We've set the target price slightly below this to give you some room for negotiation.",
         "runningCosts": "Running costs for the Highlander are quite reasonable for a large SUV. Fuel economy is around 39.8 mpg, which at current petrol prices (approx. \u00a31.50/litre or \u00a36.82/gallon) works out to about 17p per mile. Road tax (VED) for a 2021 hybrid registered after April 2017 is \u00a3190 per year, plus a \u00a3390 'premium car' supplement for 5 years from the second year of registration (as its new price was over \u00a340k), so expect to pay \u00a3580 annually. Insurance will likely be in groups 30-35, so budget around \u00a3600-\u00a3900 per year depending on your personal circumstances.",
-        "targetPrice": 33500,
+        "targetPrice": 30000,
         "trimReasoning": "The Excel trim offers the best balance of features and value. It comes with plenty of kit as standard, including a large infotainment screen, heated seats, a panoramic roof, and a comprehensive suite of safety features. While the Excel Premium adds a few luxuries like ventilated seats and a better sound system, the Excel already feels very well-equipped and saves you a significant chunk of cash on the used market without compromising on the core Highlander experience."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Excel",
           "priceNew": 50500,
-          "priceUsed": 34491
+          "priceUsed": 31000
         },
         {
           "features": [
@@ -72,47 +72,47 @@
           ],
           "name": "Excel Premium",
           "priceNew": 53500,
-          "priceUsed": 37000
+          "priceUsed": 33250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2712,
+        "annualProjectedLoss": 2438,
         "curve": [
           {
             "percentage": 100,
-            "value": 34491,
+            "value": 31000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 31042,
+            "value": 27900,
             "year": "2027"
           },
           {
             "percentage": 82,
-            "value": 28248,
+            "value": 25400,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 25700,
+            "value": 23100,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 23644,
+            "value": 21250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 model year represents a sweet spot for the Highlander. It's part of the current generation, so it benefits from modern tech and design, but it's now 3-4 years old, meaning the steepest part of its depreciation curve has already passed. Toyota's tend to hold their value well, so buying a 2021 model now means you're getting a well-established vehicle at a significantly reduced price compared to new, with less future depreciation than a newer model.",
-        "totalValueLostPercent": 31.45
+        "totalValueLostPercent": 41
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 34250,
+          "price": 30800,
           "source": "AutoTrader",
           "title": "2021 Toyota Highlander 2.5 VVT-h Excel CVT 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/toyota/highlander/excel-hybrid-4wd"
@@ -121,7 +121,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 33995,
+          "price": 30550,
           "source": "Motors.co.uk Dealer",
           "title": "Toyota Highlander 2.5 VVT-h Excel Hybrid SUV 5dr Petrol CVT 4WD Euro 6 (s/s)",
           "url": "https://www.motors.co.uk/car-details/2021/toyota/highlander/excel-hybrid"
@@ -130,7 +130,7 @@
           "condition": "Good",
           "location": "London",
           "mileage": 51000,
-          "price": 32999,
+          "price": 29650,
           "source": "Independent Dealer",
           "title": "2021 Toyota Highlander 2.5 VVT-h Excel Premium CVT 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/toyota/highlander/excel-premium-hybrid"

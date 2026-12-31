@@ -1,6 +1,6 @@
 # Peugeot 208 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 208 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 208 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-208
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-208
 - **Ideal trim**: Allure Premium
 - **Target mileage**: 20,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,895
+- **Target price**: £12,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Peugeot e-208 is a fantastic choice if you're looking for a stylish, compact
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Peugeot e-208 Allure Premium with around 30,000-50,000 miles typically sells for around £11,895. The used EV market has seen significant price adjustments recently, meaning you're buying after much of the initial depreciation has occurred, offering excellent value.
+As a rough estimate, a 2021 Peugeot e-208 Allure Premium with around 30,000-50,000 miles typically sells for around £12,500. The used EV market has seen significant price adjustments recently, meaning you're buying after much of the initial depreciation has occurred, offering excellent value.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an e-208 can be incredibly cheap, especially if you charge at home. Usin
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £29,000 | £10,500 | 7-inch touchscreen with DAB radio; Apple CarPlay/Android Auto; Rear parking sensors |
-| Allure Premium | £30,500 | £11,895 | Allure Premium features plus:; 17-inch 'Salamanca' alloy wheels; Peugeot i-Cockpit with 3D digital instrument display |
-| GT | £33,000 | £13,500 | Allure Premium features plus:; Full LED headlights with Smartbeam Assist; Adaptive Cruise Control (automatic models) |
+| Active Premium | £29,000 | £11,050 | 7-inch touchscreen with DAB radio; Apple CarPlay/Android Auto; Rear parking sensors |
+| Allure Premium | £30,500 | £12,500 | Allure Premium features plus:; 17-inch 'Salamanca' alloy wheels; Peugeot i-Cockpit with 3D digital instrument display |
+| GT | £33,000 | £14,200 | Allure Premium features plus:; Full LED headlights with Smartbeam Assist; Adaptive Cruise Control (automatic models) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,895 | 100% |
-| 2027 | £10,500 | 88.2% |
-| 2028 | £9,200 | 77.3% |
-| 2029 | £8,000 | 67.3% |
-| 2030 | £7,000 | 58.9% |
+| 2026 | £12,500 | 100% |
+| 2027 | £11,050 | 88.2% |
+| 2028 | £9,650 | 77.3% |
+| 2029 | £8,400 | 67.3% |
+| 2030 | £7,350 | 58.9% |
 
 The Peugeot e-208 has already experienced significant depreciation from its new price, especially with the recent softening of the used EV market. Buying a 2021 model now means you're past the steepest part of its depreciation curve. While EVs will continue to lose value, the rate should be more gradual from this point, making it a relatively stable purchase in terms of future resale compared to buying new.
 
-Total value lost since new: 41.15%.
+Total value lost since new: 59%.
 
 ## Alternatives to consider
 

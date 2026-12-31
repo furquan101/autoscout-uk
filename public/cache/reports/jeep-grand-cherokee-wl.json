@@ -33,9 +33,9 @@
         "idealTrim": "Overland 2.0 T 4xe",
         "maxOwners": 2,
         "modelReasoning": "The Jeep Grand Cherokee 4xe, particularly the 2022 model, is a solid choice if you're looking for a large, luxurious SUV with genuine off-road capability and the benefit of plug-in hybrid efficiency. It offers a comfortable ride, a premium interior, and that distinctive Jeep styling. The 4xe system gives you a decent electric-only range for daily commutes, which can significantly cut down on fuel costs if you charge regularly. It's a great blend of ruggedness and modern technology, perfect for both family duties and adventurous weekends.",
-        "priceAnalysis": "Based on current UK market trends for February 2026, a 2022 Grand Cherokee 4xe Overland with around 30-50k miles typically fetches around \u00a342,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a good target. The market for large PHEV SUVs has seen some adjustments, making these models more accessible than they were at peak prices.",
+        "priceAnalysis": "As a rough estimate, a 2022 Grand Cherokee 4xe Overland with around 30-50k miles typically fetches around \u00a340,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a good target. The market for large PHEV SUVs has seen some adjustments, making these models more accessible than they were at peak prices.",
         "runningCosts": "Running a Grand Cherokee 4xe can be quite economical if you maximise its electric range. Home charging on a standard tariff (around 34p/kWh) would cost about 9.7p per mile. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), that drops to a fantastic 2.1p per mile. For 10,000 miles a year, with half on electric and half on petrol (at 25 mpg and \u00a31.50/litre), you're looking at roughly \u00a31,470-\u00a31,850 annually for fuel/electricity. Road tax (VED) for this model is free until April 2025. From April 2025, it will be \u00a3195 for the first year, then \u00a3195 annually plus a \u00a3390 luxury car supplement for 5 years (as it was over \u00a340k new), totalling \u00a3585 per year for years 2-6. Insurance will be on the higher side for a premium SUV, likely in the range of \u00a3800-\u00a31500+ depending on your personal circumstances.",
-        "targetPrice": 42000,
+        "targetPrice": 40000,
         "trimReasoning": "The Overland trim hits a sweet spot for value. It comes packed with features like premium leather, a panoramic sunroof, advanced safety tech, and the Quadra-Lift air suspension, giving you a truly luxurious experience without jumping to the top-tier Summit Reserve's price tag. You get all the comfort and capability you'd want from a Grand Cherokee, making it feel special without overspending on features you might not use daily. It's the best balance of luxury, tech, and price on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Limited 2.0 T 4xe",
           "priceNew": 69000,
-          "priceUsed": 38000
+          "priceUsed": 36200
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Overland 2.0 T 4xe",
           "priceNew": 75000,
-          "priceUsed": 42000
+          "priceUsed": 40000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Summit Reserve 2.0 T 4xe",
           "priceNew": 80500,
-          "priceUsed": 46500
+          "priceUsed": 44300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3500,
+        "annualProjectedLoss": 3338,
         "curve": [
           {
             "percentage": 0,
-            "value": 42000,
+            "value": 40000,
             "year": "2026"
           },
           {
             "percentage": 11.9,
-            "value": 37000,
+            "value": 35250,
             "year": "2027"
           },
           {
             "percentage": 20.2,
-            "value": 33500,
+            "value": 31900,
             "year": "2028"
           },
           {
             "percentage": 27.4,
-            "value": 30500,
+            "value": 29050,
             "year": "2029"
           },
           {
             "percentage": 33.3,
-            "value": 28000,
+            "value": 26650,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 model in 2026 means you're letting the first owner take the biggest hit on depreciation. Large, premium SUVs, especially PHEVs, tend to depreciate quite a bit in their first few years. By picking up a 3-4 year old model, you're getting a nearly new car at a significantly reduced price, and the depreciation curve flattens out considerably from here. You'll still lose some value, but it won't be as steep as buying new.",
-        "totalValueLostPercent": 33.3
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 41500,
+          "price": 39500,
           "source": "AutoTrader",
           "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Overland Auto 4WD 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2022/jeep/grand-cherokee/overland/4xe"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 43000,
+          "price": 40950,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Jeep Grand Cherokee 4xe Overland PHEV 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/2022/jeep/grand-cherokee/overland/4xe"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 52000,
-          "price": 39995,
+          "price": 38100,
           "source": "Independent Dealer",
           "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Limited Auto 4WD 5dr",
           "url": "https://www.cardealer.co.uk/car-details/2022/jeep/grand-cherokee/limited/4xe"

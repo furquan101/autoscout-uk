@@ -1,6 +1,6 @@
 # Hyundai i30 — Used Car Buying Guide
 
-AutoScout's analysis of the Hyundai i30 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Hyundai i30 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/hyundai-i30
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-i30
 - **Ideal trim**: Premium
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,995
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Hyundai i30 is a really solid choice if you're looking for a reliable, pract
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Hyundai i30 Premium with around 30,000-50,000 miles should realistically be bought for around £11,995. This price reflects the car's age, mileage, and the general softening of the used car market since its peak. You might see asking prices slightly higher, but don't be afraid to negotiate, especially if you find a few similar models on the market.
+As a rough estimate, a 2021 Hyundai i30 Premium with around 30,000-50,000 miles should realistically be bought for around £11,500. This price reflects the car's age, mileage, and the general softening of the used car market since its peak. You might see asking prices slightly higher, but don't be afraid to negotiate, especially if you find a few similar models on the market.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an i30 1.0 T-GDi is pretty affordable. Fuel costs will be around 14p per
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Connect | £19,000 | £10,500 | Air Conditioning; DAB Radio; Apple CarPlay/Android Auto |
-| Premium | £22,000 | £11,995 | Satellite Navigation; Reversing Camera; Heated Front Seats |
-| N Line | £24,000 | £13,500 | Sporty Exterior Styling; Larger Alloy Wheels; N Line Specific Interior Accents |
+| SE Connect | £19,000 | £10,050 | Air Conditioning; DAB Radio; Apple CarPlay/Android Auto |
+| Premium | £22,000 | £11,500 | Satellite Navigation; Reversing Camera; Heated Front Seats |
+| N Line | £24,000 | £12,950 | Sporty Exterior Styling; Larger Alloy Wheels; N Line Specific Interior Accents |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,995 | 0% |
-| 2027 | £10,795 | 10% |
-| 2028 | £9,823 | 19% |
-| 2029 | £9,037 | 25% |
-| 2030 | £8,404 | 30% |
+| 2026 | £11,500 | 0% |
+| 2027 | £10,350 | 10% |
+| 2028 | £9,400 | 19% |
+| 2029 | £8,650 | 25% |
+| 2030 | £8,050 | 30% |
 
 You're buying this i30 at a great point in its depreciation curve. The steepest drops in value have already happened in its first few years. From 2026 onwards, you can expect a more gradual decline in value, meaning you'll lose less money each year compared to buying new. It should hold its value reasonably well for a mainstream hatchback.
 
-Total value lost since new: 29.9%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

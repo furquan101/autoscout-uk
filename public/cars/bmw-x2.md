@@ -1,6 +1,6 @@
 # BMW X2 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW X2 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW X2 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-x2
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-x2
 - **Ideal trim**: xDrive20d M Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,898
+- **Target price**: £17,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW X2 is a stylish and sporty compact SUV that offers a more engaging drivi
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 3-4 year old BMW X2 xDrive20d M Sport with around 30-50k miles typically sells for around £17,898. This price reflects a significant drop from new, making it a good time to buy. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark.
+As a rough estimate, a 3-4 year old BMW X2 xDrive20d M Sport with around 30-50k miles typically sells for around £17,000. This price reflects a significant drop from new, making it a good time to buy. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ For a diesel X2, you can expect fuel costs of around 14p per mile, assuming curr
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £30,000 | £15,000 | 17-inch alloy wheels; LED headlights; Rear parking sensors |
-| Sport | £32,500 | £16,500 | 18-inch alloy wheels; Sport seats; Black exterior trim |
-| M Sport | £36,000 | £17,898 | 19-inch M light alloy wheels; M Sport suspension; M aerodynamic body styling |
+| SE | £30,000 | £14,250 | 17-inch alloy wheels; LED headlights; Rear parking sensors |
+| Sport | £32,500 | £15,650 | 18-inch alloy wheels; Sport seats; Black exterior trim |
+| M Sport | £36,000 | £17,000 | 19-inch M light alloy wheels; M Sport suspension; M aerodynamic body styling |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,898 | 0% |
-| 2027 | £16,108 | 10% |
-| 2028 | £14,497 | 19% |
-| 2029 | £13,192 | 26% |
-| 2030 | £12,137 | 32.2% |
+| 2026 | £17,000 | 0% |
+| 2027 | £15,300 | 10% |
+| 2028 | £13,750 | 19% |
+| 2029 | £12,550 | 26% |
+| 2030 | £11,550 | 32.2% |
 
 Buying a 3-4 year old BMW X2 like the 2020 model means you're past the steepest part of its depreciation curve. The initial big drop in value has already happened, so while it will continue to depreciate, the rate will be much slower. This means you'll lose less money on it over the next few years compared to buying a newer model.
 

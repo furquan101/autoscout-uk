@@ -33,9 +33,9 @@
         "idealTrim": "R-Dynamic SE",
         "maxOwners": 2,
         "modelReasoning": "The Jaguar XE is a fantastic choice if you're looking for something a bit different from the usual German executive saloons. It's got a really stylish look, both inside and out, and it's genuinely fun to drive with sharp handling. You get a lot of car for your money on the used market, making it a great value proposition compared to its rivals.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 3-4 year old Jaguar XE R-Dynamic SE D180 with around 30-50k miles typically sells for around \u00a318,993. My target price of \u00a318,500 reflects a good deal for a well-maintained 2020 model with average mileage, allowing a little room for negotiation.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Jaguar XE R-Dynamic SE D180 with around 30-50k miles typically sells for around \u00a314,750. My target price of \u00a314,350 reflects a good deal for a well-maintained 2020 model with average mileage, allowing a little room for negotiation.",
         "runningCosts": "For a 2.0D diesel model, fuel costs will be around 14p per mile, assuming diesel at \u00a31.55/litre and 50 mpg. Road tax (VED) for a 2020 model will likely be \u00a3600 per year for the first five years due to the premium car supplement (if new price was over \u00a340k), then \u00a3190 per year. Insurance can vary quite a bit, but expect to pay between \u00a3500-\u00a31000+ annually depending on your personal circumstances.",
-        "targetPrice": 18500,
+        "targetPrice": 14250,
         "trimReasoning": "The R-Dynamic SE trim hits a real sweet spot. It gives you that sporty R-Dynamic styling, which really makes the XE stand out, plus a good level of standard equipment like larger alloy wheels, LED headlights, heated leather seats, and an upgraded infotainment system. You get a premium feel without jumping to the more expensive HSE trim, offering the best balance of features and value."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "S",
           "priceNew": 30000,
-          "priceUsed": 16500
+          "priceUsed": 12800
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "R-Dynamic SE",
           "priceNew": 35000,
-          "priceUsed": 18500
+          "priceUsed": 14250
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "R-Dynamic HSE",
           "priceNew": 40000,
-          "priceUsed": 21000
+          "priceUsed": 16300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2375,
+        "annualProjectedLoss": 1813,
         "curve": [
           {
             "percentage": 0,
-            "value": 18500,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 18.9,
-            "value": 15000,
+            "value": 11650,
             "year": "2027"
           },
           {
             "percentage": 32.4,
-            "value": 12500,
+            "value": 9700,
             "year": "2028"
           },
           {
             "percentage": 43.2,
-            "value": 10500,
+            "value": 8150,
             "year": "2029"
           },
           {
             "percentage": 51.4,
-            "value": 9000,
+            "value": 7000,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Jaguar XE tends to depreciate quite a bit in its first few years, which is great news for used buyers! By picking up a 3-4 year old model, you're letting the first owner take the biggest hit. While it will continue to lose value, the rate slows down significantly, meaning you'll get more stable ownership costs in terms of depreciation.",
-        "totalValueLostPercent": 51.4
+        "totalValueLostPercent": 59
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 18750,
+          "price": 14550,
           "source": "AutoTrader",
           "title": "2020 Jaguar XE 2.0d R-Dynamic SE Auto",
           "url": "https://www.autotrader.co.uk/car-search?make=jaguar&model=xe&year-from=2020"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 18995,
+          "price": 14750,
           "source": "Motors.co.uk Dealer",
           "title": "Jaguar XE 2.0 D R-Dynamic SE Saloon 4dr Diesel Auto Euro 6 (s/s) (180 ps)",
           "url": "https://www.motors.co.uk/search/?make=jaguar&model=xe"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 17999,
+          "price": 14000,
           "source": "Independent Dealer",
           "title": "2019 Jaguar XE 2.0 D R-Dynamic SE 180PS Auto",
           "url": "https://www.cargurus.co.uk/car-details/201901011234569"

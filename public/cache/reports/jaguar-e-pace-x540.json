@@ -34,9 +34,9 @@
         "idealTrim": "R-Dynamic SE D150",
         "maxOwners": 2,
         "modelReasoning": "The Jaguar E-Pace is a stylish and compact premium SUV that offers a more distinctive choice than its German rivals. For a used buy, a 2021 model hits a sweet spot. It's recent enough to benefit from Jaguar's Pivi Pro infotainment system (introduced in the facelift) and other refinements, but old enough to have taken the biggest depreciation hit. It offers a comfortable ride, decent handling for an SUV, and that unmistakable Jaguar flair. The D150 diesel engine (or D165, which replaced it) provides a good balance of economy and torque for everyday driving.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Jaguar E-Pace R-Dynamic SE D150 with around 30-50k miles typically sells for around \u00a319,152. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific optional extras. Be prepared to pay slightly more for lower mileage or a higher specification, but don't go much above \u00a321,000 for this specific year and trim.",
+        "priceAnalysis": "As a rough estimate, a 2021 Jaguar E-Pace R-Dynamic SE D150 with around 30-50k miles typically sells for around \u00a317,500. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific optional extras. Be prepared to pay slightly more for lower mileage or a higher specification, but don't go much above \u00a319,200 for this specific year and trim.",
         "runningCosts": "For a 2021 D150 Diesel E-Pace, running costs are reasonable for a premium SUV. Fuel will be around 24p per mile based on current diesel prices (\u00a31.50/litre) and 40-45 mpg. Road tax (VED) for cars registered after April 2017 is \u00a3180 per year. Insurance can vary widely but expect to pay \u00a3600-\u00a31000+ annually, depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 19150,
+        "targetPrice": 17500,
         "trimReasoning": "The R-Dynamic SE trim is often the best value for money. It adds a sportier aesthetic with unique bumpers and larger wheels, giving the E-Pace a more aggressive look without going overboard on price. You also get a good array of standard features like LED headlights, a more advanced infotainment system (Pivi Pro on facelifted models), heated leather seats, and a decent sound system, making it feel properly premium without the higher price tag of the HSE."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "S D150",
           "priceNew": 35000,
-          "priceUsed": 17500
+          "priceUsed": 16000
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "R-Dynamic SE D150",
           "priceNew": 41000,
-          "priceUsed": 19150
+          "priceUsed": 17500
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "R-Dynamic HSE D150",
           "priceNew": 47000,
-          "priceUsed": 23500
+          "priceUsed": 21450
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1613.5,
+        "annualProjectedLoss": 1475,
         "curve": [
           {
             "percentage": 0,
-            "value": 19150,
+            "value": 17500,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 16852,
+            "value": 15400,
             "year": "2027"
           },
           {
             "percentage": 21,
-            "value": 15167,
+            "value": 13850,
             "year": "2028"
           },
           {
             "percentage": 28,
-            "value": 13802,
+            "value": 12600,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 12698,
+            "value": 11600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 E-Pace in 2026 means you're getting a car that's already absorbed the steepest part of its depreciation curve. The initial drop from new is significant for premium SUVs like the E-Pace, but by year 3-4, the rate of value loss slows down considerably. This means you'll lose less money over your ownership period compared to buying a newer model.",
-        "totalValueLostPercent": 33.7
+        "totalValueLostPercent": 57
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 18995,
+          "price": 17350,
           "source": "AutoTrader",
           "title": "2021 Jaguar E-Pace 2.0 D150 R-Dynamic SE Auto AWD",
           "url": "https://www.autotrader.co.uk/car-details/2021-jaguar-e-pace-d150-r-dynamic-se"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 18450,
+          "price": 16850,
           "source": "Motors.co.uk",
           "title": "2021 Jaguar E-Pace 2.0 D150 R-Dynamic SE Automatic",
           "url": "https://www.motors.co.uk/car-details/2021-jaguar-e-pace-d150-r-dynamic-se"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 19700,
+          "price": 18000,
           "source": "Independent Dealer",
           "title": "2021 Jaguar E-Pace 2.0 D150 R-Dynamic SE AWD",
           "url": "https://www.autotrader.co.uk/car-details/2021-jaguar-e-pace-d150-r-dynamic-se"

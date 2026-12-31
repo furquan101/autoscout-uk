@@ -34,9 +34,9 @@
         "idealTrim": "75D",
         "maxOwners": 2,
         "modelReasoning": "The Tesla Model S is a fantastic choice if you're looking for a premium, high-performance electric car with a massive range and cutting-edge tech. It's incredibly quick, comfortable for long journeys, and benefits from Tesla's extensive Supercharger network, making long-distance travel a breeze. While new prices were steep, the used market has seen significant depreciation, making older models a real bargain for the tech and performance you get. It's a proper luxury EV that still feels modern.",
-        "priceAnalysis": "The used Tesla Model S market has seen substantial price adjustments, making it a compelling option for buyers. Our target price of \u00a323,999 is for a good value 2017 Model S 75D with around 50,000-70,000 miles. This model comes with a liquid-cooled 75kWh battery, which helps manage degradation effectively, typically around 1.8% per year. At 5 years old, you'd expect around 91% State of Health (SoH), meaning plenty of usable range left. This price point represents a sweet spot where the initial heavy depreciation has already occurred, offering a lot of car for your money.",
+        "priceAnalysis": "The used Tesla Model S market has seen substantial price adjustments, making it a compelling option for buyers. Our target price of \u00a326,000 is for a good value 2017 Model S 75D with around 50,000-70,000 miles. This model comes with a liquid-cooled 75kWh battery, which helps manage degradation effectively, typically around 1.8% per year. At 5 years old, you'd expect around 91% State of Health (SoH), meaning plenty of usable range left. This price point represents a sweet spot where the initial heavy depreciation has already occurred, offering a lot of car for your money.",
         "runningCosts": "Running a Tesla Model S can be surprisingly affordable, especially with home charging. Based on real-world efficiency of around 3.2 mi/kWh: if you charge at a standard home rate (Ofgem cap 24.5p/kWh), it'll cost you about 7.6p/mile, or roughly \u00a3758 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a super-cheap 2.8p/mile, costing only about \u00a3279 a year for 10,000 miles \u2013 a huge saving of \u00a3479 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance can be on the higher side due to the car's performance and repair costs, so expect to pay \u00a3800-\u00a31500+ annually depending on your driver profile.",
-        "targetPrice": 23999,
+        "targetPrice": 26000,
         "trimReasoning": "For the target price, we're recommending the 2017 Tesla Model S 75D. While not the absolute newest or most powerful, it offers an excellent balance of range (around 200-220 real-world miles), performance, and the full Tesla experience at a significantly lower price point. It still benefits from the Supercharger network and over-the-air updates, making it a very capable and technologically advanced car for the money. It's where the value really starts to shine after the initial depreciation."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "75D (2019)",
           "priceNew": 70000,
-          "priceUsed": 20000
+          "priceUsed": 21650
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Long Range (2019)",
           "priceNew": 85000,
-          "priceUsed": 28000
+          "priceUsed": 30350
         },
         {
           "features": [
@@ -85,35 +85,35 @@
           ],
           "name": "Performance (2019)",
           "priceNew": 100000,
-          "priceUsed": 35000
+          "priceUsed": 37900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2401.75,
+        "annualProjectedLoss": 2600,
         "curve": [
           {
             "percentage": 100,
-            "value": 23999,
+            "value": 26000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 21119,
+            "value": 22900,
             "year": "2027"
           },
           {
             "percentage": 77,
-            "value": 18585,
+            "value": 20150,
             "year": "2028"
           },
           {
             "percentage": 68,
-            "value": 16355,
+            "value": 17700,
             "year": "2029"
           },
           {
             "percentage": 60,
-            "value": 14392,
+            "value": 15600,
             "year": "2030"
           }
         ],
@@ -125,7 +125,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 62000,
-          "price": 22500,
+          "price": 24400,
           "source": "AutoTrader",
           "title": "2017 Tesla Model S 75D Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/search?make=Tesla&model=Model%20S&year=2017&trim=75D"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 55000,
-          "price": 24995,
+          "price": 27100,
           "source": "Motors.co.uk",
           "title": "2017 Tesla Model S 75D Long Range Auto",
           "url": "https://www.motors.co.uk/car-details/search?make=Tesla&model=Model%20S&year=2017&trim=75D"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 70000,
-          "price": 21500,
+          "price": 23300,
           "source": "Independent Dealer",
           "title": "2017 Tesla Model S 75D Electric Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/search?make=Tesla&model=Model%20S&year=2017&trim=75D"

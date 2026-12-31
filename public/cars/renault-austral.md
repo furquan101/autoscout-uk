@@ -1,6 +1,6 @@
 # Renault Austral — Used Car Buying Guide
 
-AutoScout's analysis of the Renault Austral on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Renault Austral on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/renault-austral
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/renault-austral
 - **Target mileage**: 20,000
 –35,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,800
+- **Target price**: £24,000
 
 ## Why this model
 
@@ -20,7 +20,7 @@ Live interactive report: https://autoscout.fyi/cars/renault-austral
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2023 Renault Austral Techno E-Tech with around 30,000 miles should be around £20,800. Prices can vary by about 
+As a rough estimate, a 2023 Renault Austral Techno E-Tech with around 30,000 miles should be around £24,000. Prices can vary by about 
 ±15% depending on exact mileage, condition, and optional extras. The Austral is still relatively new to the used market, so prices are settling, but the initial depreciation hit has already been absorbed by the first owner, making it a better value buy now.
 
 ## Which trim to buy
@@ -49,23 +49,23 @@ Running costs for the E-Tech Full Hybrid are pretty good. You can expect around 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Equilibre E-Tech | £34,695 | £19,000 | 12" OpenR Link infotainment with Google services; 12.3" digital driver display; Rear parking sensors |
-| Techno E-Tech | £36,695 | £20,800 | All Equilibre features plus:; 19" Komah alloy wheels; Adaptive cruise control |
-| Iconic Esprit Alpine E-Tech | £40,195 | £23,500 | All Techno features plus:; 20" Daytona alloy wheels; 360-degree camera |
+| Equilibre E-Tech | £34,695 | £21,900 | 12" OpenR Link infotainment with Google services; 12.3" digital driver display; Rear parking sensors |
+| Techno E-Tech | £36,695 | £24,000 | All Equilibre features plus:; 19" Komah alloy wheels; Adaptive cruise control |
+| Iconic Esprit Alpine E-Tech | £40,195 | £27,100 | All Techno features plus:; 20" Daytona alloy wheels; 360-degree camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,800 | 100% |
-| 2027 | £18,512 | 89% |
-| 2028 | £16,661 | 80% |
-| 2029 | £15,150 | 73% |
-| 2030 | £13,938 | 67% |
+| 2026 | £24,000 | 100% |
+| 2027 | £21,350 | 89% |
+| 2028 | £19,200 | 80% |
+| 2029 | £17,500 | 73% |
+| 2030 | £16,100 | 67% |
 
 Buying a 2023 Austral in 2026 means you're letting the first owner take the biggest hit of depreciation. The car is still very new, likely under manufacturer warranty, but has already lost a significant chunk of its new value. From here, depreciation will slow down, making it a more stable investment for the next few years compared to buying brand new.
 
-Total value lost since new: 33%.
+Total value lost since new: 35%.
 
 ## Alternatives to consider
 

@@ -33,9 +33,9 @@
         "idealTrim": "Dolcevita",
         "maxOwners": 2,
         "modelReasoning": "The Fiat 500 is a fantastic choice if you're looking for a stylish, compact city car that's easy to park and generally cheap to run. The 1.0 Mild Hybrid engine introduced in 2020 offers improved fuel economy over older petrol models, making it a smart buy for urban driving. It's got that iconic retro charm that few other cars can match, and it's surprisingly practical for its size.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Fiat 500 1.0 Mild Hybrid Dolcevita with around 30-50k miles should be around \u00a38,400. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Fiat 500 1.0 Mild Hybrid Dolcevita with around 30-50k miles should be around \u00a39,200. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target.",
         "runningCosts": "Running costs for the 1.0 Mild Hybrid are pretty good. Fuel will be around 15-16p per mile, so expect to pay roughly \u00a31,500-\u00a31,600 for 10,000 miles a year. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance costs can vary a lot based on your age and location, but typically range from \u00a3300-\u00a3600 annually for a car like this.",
-        "targetPrice": 8400,
+        "targetPrice": 9250,
         "trimReasoning": "The Dolcevita trim is our top pick for value. It builds on the already well-equipped Lounge trim by adding some lovely aesthetic touches like specific alloy wheels, a body-coloured dashboard, and a leather steering wheel. Crucially, it often includes the panoramic glass roof and the 7-inch touchscreen with Apple CarPlay/Android Auto, giving you a great balance of style, comfort, and modern tech without a significant jump in price over the Lounge."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Pop 1.0 Mild Hybrid",
           "priceNew": 13500,
-          "priceUsed": 7500
+          "priceUsed": 8200
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Lounge 1.0 Mild Hybrid",
           "priceNew": 15000,
-          "priceUsed": 8000
+          "priceUsed": 8750
         },
         {
           "features": [
@@ -83,35 +83,35 @@
           ],
           "name": "Dolcevita 1.0 Mild Hybrid",
           "priceNew": 16500,
-          "priceUsed": 8400
+          "priceUsed": 9250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 725.75,
+        "annualProjectedLoss": 800,
         "curve": [
           {
             "percentage": 100,
-            "value": 8443,
+            "value": 9250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 7600,
+            "value": 8350,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 6840,
+            "value": 7500,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 6150,
+            "value": 6750,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 5540,
+            "value": 6050,
             "year": "2030"
           }
         ],
@@ -123,7 +123,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35400,
-          "price": 8350,
+          "price": 9150,
           "source": "AutoTrader",
           "title": "2021 Fiat 500 1.0 Mild Hybrid Dolcevita 3dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/fiat/500/dolcevita"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 41200,
-          "price": 7995,
+          "price": 8750,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Fiat 500 1.0 Mild Hybrid Lounge 3dr",
           "url": "https://www.motors.co.uk/car-details/2021/fiat/500/lounge"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48900,
-          "price": 7450,
+          "price": 8150,
           "source": "Independent Dealer",
           "title": "2021 Fiat 500 1.0 Mild Hybrid Pop 3dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/fiat/500/pop"

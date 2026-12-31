@@ -32,9 +32,9 @@
         "idealTrim": "Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW 1 Series is a popular premium hatchback, and for a 2021 model, you'll be looking at the current F40 generation. While previous generations (F20/F21, 2011-2019) were known for their rear-wheel drive dynamics, the F40 switched to front-wheel drive (or xDrive all-wheel drive for some models) to improve interior space and efficiency. It still retains that premium feel, sharp handling, and quality interior that BMW is known for, making it a solid choice for someone wanting a compact car with a bit more flair than a standard hatchback. The 118i petrol engine offers a good balance of performance and economy for everyday driving.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW 1 Series 118i Sport with around 30,000-50,000 miles typically sells for around \u00a316,478. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW 1 Series 118i Sport with around 30,000-50,000 miles typically sells for around \u00a314,250. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example.",
         "runningCosts": "For a 118i petrol, you're looking at roughly \u00a30.20 per mile for fuel (based on 34 mpg and current UK petrol prices). Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance costs vary widely but expect to budget \u00a3500-\u00a3900 annually. Servicing at a main dealer can be pricey, so many owners opt for reputable independent BMW specialists, budgeting around \u00a3300-\u00a3600 per year for routine maintenance.",
-        "targetPrice": 16478,
+        "targetPrice": 14250,
         "trimReasoning": "The Sport trim hits a sweet spot, offering a good balance of enhanced styling and desirable features over the entry-level SE, without the higher price tag of the M Sport. You get sportier seats, larger alloy wheels, and a more dynamic look, making it feel more premium without breaking the bank. It's often the best value for money on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE",
           "priceNew": 25000,
-          "priceUsed": 15000
+          "priceUsed": 12950
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Sport",
           "priceNew": 27000,
-          "priceUsed": 16500
+          "priceUsed": 14250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "M Sport",
           "priceNew": 30000,
-          "priceUsed": 18500
+          "priceUsed": 16000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1265,
+        "annualProjectedLoss": 1100,
         "curve": [
           {
             "percentage": 100,
-            "value": 16478,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 14665,
+            "value": 12700,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 13345,
+            "value": 11550,
             "year": "2028"
           },
           {
             "percentage": 74.5,
-            "value": 12277,
+            "value": 10600,
             "year": "2029"
           },
           {
             "percentage": 69.3,
-            "value": 11418,
+            "value": 9850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-5 year old BMW 1 Series like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down significantly, making it a smart purchase if you plan to keep the car for a few years. You'll still experience some depreciation, but it's much more manageable than buying new.",
-        "totalValueLostPercent": 30.7
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 15995,
+          "price": 13850,
           "source": "AutoTrader",
           "title": "2021 BMW 1 Series 118i Sport 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 16850,
+          "price": 14550,
           "source": "Motors.co.uk",
           "title": "2021 BMW 1 Series 118i Sport Hatchback",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 15499,
+          "price": 13400,
           "source": "Independent Dealer",
           "title": "2021 BMW 1 Series 118i Sport Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

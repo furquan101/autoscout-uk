@@ -1,6 +1,6 @@
 # Volvo EX30 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo EX30 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo EX30 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-ex30
 
@@ -18,7 +18,7 @@ The Volvo EX30 is a fantastic choice if you're looking for a compact, stylish, a
 
 ## What you should pay
 
-The EX30 is a very new model, only launched in late 2023/early 2024. This means that by February 2026, a 2024 model will be around 1.5 to 2 years old. While the average used EV price for a 3-4 year old car is around £24,900, the EX30 is a premium, highly desirable, and much newer vehicle. Therefore, a 2024 EX30 Plus will command a higher price, likely in the £28,000-£32,000 range, reflecting its age and market position. We've set a target price of £29,000 for a well-specified 'Plus' trim.
+The EX30 is a very new model, only launched in late 2023/early 2024. This means that by February 2026, a 2024 model will be around 1.5 to 2 years old. While the average used EV price for a 3-4 year old car is around £24,500, the EX30 is a premium, highly desirable, and much newer vehicle. Therefore, a 2024 EX30 Plus will command a higher price, likely in the £28,000-£32,000 range, reflecting its age and market position. We've set a target price of £29,000 for a well-specified 'Plus' trim.
 
 ## Which trim to buy
 

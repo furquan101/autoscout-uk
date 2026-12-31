@@ -32,9 +32,9 @@
         "idealTrim": "Performance Line",
         "maxOwners": 2,
         "modelReasoning": "The DS 4 is a really stylish and comfortable choice if you're looking for something a bit different from the usual German premium hatchbacks. It stands out with its unique design, high-quality interior materials, and a focus on comfort, especially with its advanced suspension system. It's a solid option for those who appreciate French flair and a refined driving experience, offering a good blend of luxury and practicality.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 DS 4 1.2 PureTech Performance Line with around 30,000-50,000 miles typically sells for around \u00a320,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a good benchmark for a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 2022 DS 4 1.2 PureTech Performance Line with around 30,000-50,000 miles typically sells for around \u00a316,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a good benchmark for a well-maintained example.",
         "runningCosts": "For a 1.2 PureTech petrol DS 4, you're looking at fuel costs of about 14-15p per mile, assuming petrol at \u00a31.50/litre and around 48 MPG. Road tax (VED) will be \u00a3190 per year. Insurance costs vary widely but expect to pay between \u00a3500-\u00a3800 annually for a typical driver. Servicing costs are generally in line with other Stellantis brands, budgeting \u00a3250-\u00a3400 per year for routine maintenance.",
-        "targetPrice": 20000,
+        "targetPrice": 16000,
         "trimReasoning": "The 'Performance Line' trim hits a sweet spot for the DS 4. It gives you that sportier, more distinctive look with black exterior accents and unique alloy wheels, plus a more engaging interior with Alcantara trim and special stitching. You get a great balance of premium features and style without jumping to the top-tier 'Rivoli' which can be a fair bit more expensive. It feels special without breaking the bank."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Bastille+",
           "priceNew": 27500,
-          "priceUsed": 18500
+          "priceUsed": 14800
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Performance Line",
           "priceNew": 30000,
-          "priceUsed": 20000
+          "priceUsed": 16000
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Rivoli",
           "priceNew": 34000,
-          "priceUsed": 22500
+          "priceUsed": 18000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1625,
+        "annualProjectedLoss": 1300,
         "curve": [
           {
             "percentage": 100,
-            "value": 20000,
+            "value": 16000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 18000,
+            "value": 14400,
             "year": "2027"
           },
           {
             "percentage": 82.5,
-            "value": 16500,
+            "value": 13200,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 15000,
+            "value": 12000,
             "year": "2029"
           },
           {
             "percentage": 67.5,
-            "value": 13500,
+            "value": 10800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a DS 4 that's already 3-4 years old (like a 2022 model in 2026) is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From here on, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new or a much younger used car.",
-        "totalValueLostPercent": 32.5
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 19750,
+          "price": 15800,
           "source": "AutoTrader",
           "title": "2022 DS 4 1.2 PureTech Performance Line Auto",
           "url": "https://www.autotrader.co.uk/car-details/DS4-2022-petrol-performance-line"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 20500,
+          "price": 16400,
           "source": "Motors.co.uk Dealer",
           "title": "2022 DS 4 1.2 PureTech 130 Performance Line EAT8",
           "url": "https://www.motors.co.uk/car-details/DS4-2022-petrol-performance-line"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 18995,
+          "price": 15200,
           "source": "Independent Dealer",
           "title": "2022 DS 4 1.2 PureTech Bastille+ Automatic",
           "url": "https://www.autotrader.co.uk/car-details/DS4-2022-petrol-bastille-plus"

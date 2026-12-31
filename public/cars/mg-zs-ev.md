@@ -1,6 +1,6 @@
 # MG ZS EV — Used Car Buying Guide
 
-AutoScout's analysis of the MG ZS EV on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG ZS EV on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-zs-ev
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-zs-ev
 - **Ideal trim**: Trophy Long Range
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,000
+- **Target price**: £15,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The MG ZS EV is a fantastic choice if you're looking for an affordable, practica
 
 ## What you should pay
 
-Used EV prices have softened significantly, making the MG ZS EV an even more attractive proposition. A 2022 model with the 50.3kWh battery and around 30-50k miles is currently sitting around the £13,000 mark. This represents excellent value for a relatively new electric SUV, especially considering its original new price.
+Used EV prices have softened significantly, making the MG ZS EV an even more attractive proposition. A 2022 model with the 50.3kWh battery and around 30-50k miles is currently sitting around the £15,750 mark. This represents excellent value for a relatively new electric SUV, especially considering its original new price.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an MG ZS EV is very cheap, especially if you can charge at home overnigh
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Long Range | £30,495 | £11,500 | 10.1" touchscreen infotainment; Apple CarPlay/Android Auto; iSMART Lite connectivity |
-| Trophy Long Range | £32,995 | £13,000 | All SE features plus:; Panoramic sunroof; Wireless phone charging |
-| Trophy Connect Long Range | £34,495 | £14,500 | All Trophy features plus:; Enhanced iSMART connectivity; Blind Spot Detection |
+| SE Long Range | £30,495 | £13,950 | 10.1" touchscreen infotainment; Apple CarPlay/Android Auto; iSMART Lite connectivity |
+| Trophy Long Range | £32,995 | £15,750 | All SE features plus:; Panoramic sunroof; Wireless phone charging |
+| Trophy Connect Long Range | £34,495 | £17,550 | All Trophy features plus:; Enhanced iSMART connectivity; Blind Spot Detection |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,000 | 0% |
-| 2027 | £11,000 | 15.4% |
-| 2028 | £9,500 | 13.6% |
-| 2029 | £8,200 | 13.6% |
-| 2030 | £7,000 | 14.6% |
+| 2026 | £15,750 | 0% |
+| 2027 | £13,350 | 15.4% |
+| 2028 | £11,500 | 13.6% |
+| 2029 | £9,950 | 13.6% |
+| 2030 | £8,500 | 14.6% |
 
 Buying a 3-4 year old MG ZS EV means you're past the steepest part of its depreciation curve. EVs have seen significant value drops recently, so you're getting a lot of car for your money. While it will continue to depreciate, the rate should slow down, offering a more stable ownership experience in terms of retained value compared to buying new.
 
-Total value lost since new: 46.15%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # Jaguar E-Pace — Used Car Buying Guide
 
-AutoScout's analysis of the Jaguar E-Pace on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jaguar E-Pace on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jaguar-e-pace
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jaguar-e-pace
 - **Ideal trim**: R-Dynamic SE D150
 - **Target mileage**: 35,000–55,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,000
+- **Target price**: £17,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jaguar E-Pace is a stylish and compact SUV that offers a more distinctive ch
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Jaguar E-Pace R-Dynamic SE D150 with around 30-50k miles typically sells for around £19,152. This is a fantastic price point as these cars have taken their biggest depreciation hit. You're getting a lot of premium SUV for your money, especially compared to buying new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aiming for this figure will put you in a strong negotiating position.
+As a rough estimate, a 2021 Jaguar E-Pace R-Dynamic SE D150 with around 30-50k miles typically sells for around £17,500. This is a fantastic price point as these cars have taken their biggest depreciation hit. You're getting a lot of premium SUV for your money, especially compared to buying new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aiming for this figure will put you in a strong negotiating position.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 2021 D150 diesel E-Pace, you're looking at fuel costs of around 17p per mi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S D150 | £30,000 | £15,500 | 17-inch alloy wheels; LED headlights; 8-inch Touch Pro infotainment system |
-| R-Dynamic SE D150 | £37,000 | £17,500 | 18-inch alloy wheels; R-Dynamic body styling; Leather seats |
-| HSE D180 | £42,000 | £20,000 | 20-inch alloy wheels; Matrix LED headlights; Windsor leather seats |
+| S D150 | £30,000 | £14,150 | 17-inch alloy wheels; LED headlights; 8-inch Touch Pro infotainment system |
+| R-Dynamic SE D150 | £37,000 | £16,000 | 18-inch alloy wheels; R-Dynamic body styling; Leather seats |
+| HSE D180 | £42,000 | £18,250 | 20-inch alloy wheels; Matrix LED headlights; Windsor leather seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,000 | 100% |
-| 2027 | £16,720 | 88% |
-| 2028 | £15,048 | 80% |
-| 2029 | £13,693 | 72% |
-| 2030 | £12,597 | 66% |
+| 2026 | £17,250 | 100% |
+| 2027 | £15,300 | 88% |
+| 2028 | £13,750 | 80% |
+| 2029 | £12,500 | 72% |
+| 2030 | £11,500 | 66% |
 
 Buying a 3-5 year old Jaguar E-Pace like the 2021 model is a smart move because the steepest part of its depreciation curve has already passed. New Jaguars lose a significant chunk of their value in the first few years. By buying used, you're letting the first owner take that hit, meaning you get a premium car at a much more affordable price and your future depreciation will be much slower in percentage terms.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

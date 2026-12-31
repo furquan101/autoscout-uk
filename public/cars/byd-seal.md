@@ -1,6 +1,6 @@
 # BYD Seal — Used Car Buying Guide
 
-AutoScout's analysis of the BYD Seal on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BYD Seal on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/byd-seal
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-seal
 - **Ideal trim**: Design
 - **Target mileage**: 5,000–15,000 miles
 - **Max previous owners**: 1
-- **Target price**: £29,993
+- **Target price**: £25,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-seal
 
 ## What you should pay
 
-The BYD Seal, being a relatively new entrant, will see its first used models appearing on the market around February 2026. Based on the average used EV price for a 3-year-old mid-trim model, a 2023 BYD Seal Design (RWD) with around 10,000-15,000 miles could be found for approximately £29,993. However, due to limited UK data for this specific model, expect a wider price range of £23,994 to £35,992 (an uncertainty band of ±20%). The market is still softening for used EVs, so there may be opportunities for good deals.
+The BYD Seal, being a relatively new entrant, will see its first used models appearing on the market around February 2026. Based on the average used EV price for a 3-year-old mid-trim model, a 2023 BYD Seal Design (RWD) with around 10,000-15,000 miles could be found for approximately £25,500. However, due to limited UK data for this specific model, expect a wider price range of £20,400 to £30,600 (an uncertainty band of ±20%). The market is still softening for used EVs, so there may be opportunities for good deals.
 
 ## Which trim to buy
 
@@ -47,22 +47,22 @@ Running an electric car like the BYD Seal is generally cheaper than petrol or di
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Design | £45,695 | £29,993 | 308 hp RWD; 354 miles WLTP range; 15.6" rotating touchscreen |
-| Excellence-AWD | £48,695 | £33,000 | 523 hp AWD; 323 miles WLTP range; 15.6" rotating touchscreen |
+| Design | £45,695 | £25,500 | 308 hp RWD; 354 miles WLTP range; 15.6" rotating touchscreen |
+| Excellence-AWD | £48,695 | £28,050 | 523 hp AWD; 323 miles WLTP range; 15.6" rotating touchscreen |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £29,993 | 100% |
-| 2027 | £26,094 | 87% |
-| 2028 | £22,582 | 75% |
-| 2029 | £19,578 | 65% |
-| 2030 | £17,070 | 57% |
+| 2026 | £25,500 | 100% |
+| 2027 | £22,200 | 87% |
+| 2028 | £19,200 | 75% |
+| 2029 | £16,650 | 65% |
+| 2030 | £14,500 | 57% |
 
 The BYD Seal is a relatively new model, so buying a 2023 model in 2026 means you're already past the steepest initial depreciation curve. The depreciation from 2026 to 2030 shows a steady decline, typical for EVs as technology advances and battery health naturally degrades. The sweet spot for buying is now (2026) as it represents a significant saving from new, while still offering a substantial portion of its warranty and battery life. For selling, holding onto it for 2-3 years (until 2028-2029) would see a further loss of around 25-35% of your purchase price, which is a reasonable retention for an EV in this segment.
 
-Total value lost since new: 43.1%.
+Total value lost since new: 44%.
 
 ## Alternatives to consider
 

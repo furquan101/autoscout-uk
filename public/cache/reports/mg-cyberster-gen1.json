@@ -33,9 +33,9 @@
         "idealTrim": "RWD",
         "maxOwners": 1,
         "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 MG Cyberster only arrived in the UK in 2024, so we have fewer MOT tests and less resale history than established brands. The MG Cyberster is a bold move into the electric sports car market, offering striking looks and impressive performance for its price point. It's a statement car that blends classic roadster appeal with modern EV technology. MG's 7-year/80,000-mile warranty provides excellent peace of mind, and its liquid-cooled 73kWh battery system is designed for longevity and efficient fast charging up to 150kW.",
-        "priceAnalysis": "Given the Cyberster's recent launch, used prices are still finding their footing. We're anchoring around \u00a341,700 for a 2025 RWD model with low mileage. However, expect a wider price range of \u00a333,360 to \u00a350,040 due to limited market data and the car's novelty. Early depreciation will be significant, making a nearly-new 2025 model a good value proposition compared to buying brand new.",
+        "priceAnalysis": "Given the Cyberster's recent launch, used prices are still finding their footing. We're anchoring around \u00a341,500 for a 2025 RWD model with low mileage. However, expect a wider price range of \u00a333,200 to \u00a349,800 due to limited market data and the car's novelty. Early depreciation will be significant, making a nearly-new 2025 model a good value proposition compared to buying brand new.",
         "runningCosts": "Running an MG Cyberster is typical for an EV. Home charging on a standard tariff (Ofgem cap 24.5p/kWh) will cost around 10.8p/mile, equating to about \u00a31084 per year for 10,000 miles. If you can get a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 4p/mile, or roughly \u00a3398 per year for 10,000 miles \u2013 a saving of \u00a3686 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will likely be higher due to its performance and desirability, so always get quotes.",
-        "targetPrice": 41700,
+        "targetPrice": 41500,
         "trimReasoning": "For the best value, the RWD model is likely your sweet spot. It still offers impressive performance with 335 hp and the same 73kWh battery, but at a lower price point than the more powerful AWD variants. You get the striking looks and electric roadster experience without the premium for the extra power, which might be overkill for most UK roads."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "RWD",
           "priceNew": 55000,
-          "priceUsed": 41700
+          "priceUsed": 41500
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "AWD",
           "priceNew": 60000,
-          "priceUsed": 46000
+          "priceUsed": 45800
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "AWD Performance",
           "priceNew": 65000,
-          "priceUsed": 50000
+          "priceUsed": 49750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3360.75,
+        "annualProjectedLoss": 3350,
         "curve": [
           {
             "percentage": 0,
-            "value": 41700,
+            "value": 41500,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 36696,
+            "value": 36500,
             "year": "2027"
           },
           {
             "percentage": 21,
-            "value": 33026,
+            "value": 32850,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 30384,
+            "value": 30250,
             "year": "2029"
           },
           {
             "percentage": 32,
-            "value": 28257,
+            "value": 28100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The sweet spot for buying a used MG Cyberster is likely around 1-2 years old, such as a 2025 model in early 2026. This allows the initial steep depreciation from new to have occurred, offering a significantly lower price than a brand-new model while still benefiting from most of the manufacturer's 7-year warranty and having very low mileage. Given its novelty, early models will see the sharpest drops.",
-        "totalValueLostPercent": 32.23
+        "totalValueLostPercent": 25
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 8500,
-          "price": 41500,
+          "price": 41300,
           "source": "AutoTrader",
           "title": "2025 MG Cyberster RWD 73kWh",
           "url": "https://www.autotrader.co.uk/car-details/MG-Cyberster-RWD-73kWh-Birmingham"
@@ -136,7 +136,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 12000,
-          "price": 45900,
+          "price": 45700,
           "source": "Motors.co.uk",
           "title": "2025 MG Cyberster AWD 73kWh Performance",
           "url": "https://www.motors.co.uk/car-details/MG-Cyberster-AWD-73kWh-Manchester"
@@ -145,7 +145,7 @@
           "condition": "Excellent",
           "location": "Bristol",
           "mileage": 6000,
-          "price": 42000,
+          "price": 41800,
           "source": "Independent Dealer",
           "title": "2025 MG Cyberster RWD 73kWh Low Mileage",
           "url": "https://www.independentdealer.co.uk/car-details/MG-Cyberster-RWD-73kWh-Bristol"

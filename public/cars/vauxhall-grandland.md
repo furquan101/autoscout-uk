@@ -1,6 +1,6 @@
 # Vauxhall Grandland — Used Car Buying Guide
 
-AutoScout's analysis of the Vauxhall Grandland on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Vauxhall Grandland on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/vauxhall-grandland
 
@@ -18,7 +18,7 @@ The Vauxhall Grandland (previously Grandland X) is a solid choice if you're look
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Vauxhall Grandland 1.2T SE with around 30,000-50,000 miles typically sells for around £13,550. Our target price of £14,500 for an SRI Nav trim reflects the added features and desirability, which usually commands a slight premium over the SE. Prices can vary by condition, exact mileage, and optional extras, so be prepared to negotiate within a £13,000-£15,500 range for a good example.
+As a rough estimate, a 2021 Vauxhall Grandland 1.2T SE with around 30,000-50,000 miles typically sells for around £14,500. Our target price of £14,500 for an SRI Nav trim reflects the added features and desirability, which usually commands a slight premium over the SE. Prices can vary by condition, exact mileage, and optional extras, so be prepared to negotiate within a £13,000-£15,500 range for a good example.
 
 ## Which trim to buy
 

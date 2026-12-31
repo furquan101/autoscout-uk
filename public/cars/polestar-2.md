@@ -1,6 +1,6 @@
 # Polestar 2 — Used Car Buying Guide
 
-AutoScout's analysis of the Polestar 2 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Polestar 2 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/polestar-2
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/polestar-2
 - **Ideal trim**: Long Range Single Motor
 - **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,000
+- **Target price**: £22,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Polestar 2 is a fantastic choice if you're looking for a stylish, performanc
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making cars like the Polestar 2 excellent value. A 2022 Long Range Single Motor, which would have been around £45,000-£47,000 new, can now be found for around £20,000. This price reflects the general softening of the used EV market, particularly after Tesla's price cuts. This means you're getting a lot of car for your money, with much of the initial depreciation already absorbed by the first owner. Always check the battery's State of Health (SoH) if possible, though Polestar's liquid-cooled system generally performs well, with expected degradation around 1.8% per year.
+The used EV market has seen significant price adjustments recently, making cars like the Polestar 2 excellent value. A 2022 Long Range Single Motor, which would have been around £45,000-£47,000 new, can now be found for around £22,000. This price reflects the general softening of the used EV market, particularly after Tesla's price cuts. This means you're getting a lot of car for your money, with much of the initial depreciation already absorbed by the first owner. Always check the battery's State of Health (SoH) if possible, though Polestar's liquid-cooled system generally performs well, with expected degradation around 1.8% per year.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Polestar 2 is very cost-effective, especially with home charging. Base
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Standard Range Single Motor | £40,900 | £18,000 | 67kWh usable battery; 231 hp; 273 miles WLTP range |
-| Long Range Single Motor | £45,900 | £20,000 | 67kWh usable battery (as per prompt data); 231 hp; 273 miles WLTP range |
-| Long Range Dual Motor | £49,900 | £23,000 | 78kWh usable battery (actual for LRDM); 408 hp; 292 miles WLTP range |
+| Standard Range Single Motor | £40,900 | £19,800 | 67kWh usable battery; 231 hp; 273 miles WLTP range |
+| Long Range Single Motor | £45,900 | £22,000 | 67kWh usable battery (as per prompt data); 231 hp; 273 miles WLTP range |
+| Long Range Dual Motor | £49,900 | £25,300 | 78kWh usable battery (actual for LRDM); 408 hp; 292 miles WLTP range |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,000 | 100% |
-| 2027 | £17,000 | 85% |
-| 2028 | £14,960 | 74.8% |
-| 2029 | £13,464 | 67.32% |
-| 2030 | £12,387 | 61.93% |
+| 2026 | £22,000 | 100% |
+| 2027 | £18,700 | 85% |
+| 2028 | £16,450 | 74.8% |
+| 2029 | £14,800 | 67.32% |
+| 2030 | £13,650 | 61.93% |
 
 Buying a 3-4 year old Polestar 2 like a 2022 model means you're entering the market at a sweet spot. The steepest part of the depreciation curve has already been absorbed by the first owner, and the car still benefits from modern tech, good battery health (thanks to liquid cooling), and potentially remaining manufacturer warranty. While EVs are still seeing some market adjustments, the rate of depreciation should slow down compared to its initial years.
 
-Total value lost since new: 38.07%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

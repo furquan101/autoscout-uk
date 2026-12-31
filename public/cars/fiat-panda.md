@@ -1,6 +1,6 @@
 # Fiat Panda — Used Car Buying Guide
 
-AutoScout's analysis of the Fiat Panda on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Fiat Panda on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/fiat-panda
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/fiat-panda
 - **Ideal trim**: Lounge 1.0 Mild-Hybrid
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,489
+- **Target price**: £6,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Fiat Panda is a fantastic little city car, perfect for navigating tight UK s
 
 ## What you should pay
 
-Based on current UK market data (Feb 2026), a 2021 Fiat Panda 1.0 Mild-Hybrid Lounge with around 30-50k miles typically sells for around £9,500. This represents excellent value, as it's already taken the steepest depreciation hit. Prices can vary slightly based on condition, exact mileage, and optional extras, but aim for this ballpark.
+As a rough estimate, a 2021 Fiat Panda 1.0 Mild-Hybrid Lounge with around 30-50k miles typically sells for around £6,000. This represents excellent value, as it's already taken the steepest depreciation hit. Prices can vary slightly based on condition, exact mileage, and optional extras, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ Fuel costs around 12p per mile (based on £1.45/litre petrol and 55 mpg). Road t
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pop 1.2 (2019-2020) | £10,000 | £6,500 | DAB radio; Electric front windows; Remote central locking |
-| Easy 1.2 (2019-2020) | £11,500 | £7,500 | Air conditioning; Bluetooth connectivity; Steering wheel controls |
-| Lounge 1.2 (2019-2020) | £12,500 | £8,200 | 15-inch alloy wheels; Front fog lights; Rear parking sensors (optional but common) |
+| Pop 1.2 (2019-2020) | £10,000 | £4,100 | DAB radio; Electric front windows; Remote central locking |
+| Easy 1.2 (2019-2020) | £11,500 | £4,750 | Air conditioning; Bluetooth connectivity; Steering wheel controls |
+| Lounge 1.2 (2019-2020) | £12,500 | £5,200 | 15-inch alloy wheels; Front fog lights; Rear parking sensors (optional but common) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,489 | 100% |
-| 2027 | £8,500 | 89.6% |
-| 2028 | £7,600 | 80.1% |
-| 2029 | £6,800 | 71.7% |
-| 2030 | £6,000 | 63.2% |
+| 2026 | £6,000 | 100% |
+| 2027 | £5,350 | 89.6% |
+| 2028 | £4,800 | 80.1% |
+| 2029 | £4,300 | 71.7% |
+| 2030 | £3,800 | 63.2% |
 
 Buying a 3-5 year old Panda like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a smart buy if you plan to keep it for a few years. It will still lose value, but at a much gentler rate.
 

@@ -1,6 +1,6 @@
 # BMW Z4 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW Z4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW Z4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-z4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-z4
 - **Ideal trim**: sDrive20i M Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,249
+- **Target price**: £21,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW Z4 (G29 generation) is a fantastic choice if you're looking for a stylis
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old BMW Z4 sDrive20i M Sport from 2021 with around 30,000-50,000 miles typically sells for around £26,249. This price reflects a good sweet spot where the initial depreciation hit has been absorbed, but the car is still relatively new and has plenty of life left. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras.
+As a rough estimate, a 3-4 year old BMW Z4 sDrive20i M Sport from 2021 with around 30,000-50,000 miles typically sells for around £21,000. This price reflects a good sweet spot where the initial depreciation hit has been absorbed, but the car is still relatively new and has plenty of life left. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras.
 
 ## Which trim to buy
 
@@ -50,23 +50,23 @@ For a 2021 BMW Z4 sDrive20i M Sport:
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| sDrive20i Sport | £38,000 | £24,500 | 18-inch light alloy wheels; LED headlights; BMW Live Cockpit Professional |
-| sDrive20i M Sport | £40,000 | £26,249 | 19-inch M light alloy wheels; M Sport suspension; M aerodynamic body styling |
-| sDrive30i M Sport | £44,000 | £29,500 | More powerful 258hp engine; M Sport brakes; All M Sport features from sDrive20i M Sport |
+| sDrive20i Sport | £38,000 | £19,600 | 18-inch light alloy wheels; LED headlights; BMW Live Cockpit Professional |
+| sDrive20i M Sport | £40,000 | £21,000 | 19-inch M light alloy wheels; M Sport suspension; M aerodynamic body styling |
+| sDrive30i M Sport | £44,000 | £23,600 | More powerful 258hp engine; M Sport brakes; All M Sport features from sDrive20i M Sport |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,249 | 0% |
-| 2027 | £23,624 | 10% |
-| 2028 | £21,507 | 19% |
-| 2029 | £19,786 | 25% |
-| 2030 | £18,391 | 30% |
+| 2026 | £21,000 | 0% |
+| 2027 | £18,900 | 10% |
+| 2028 | £17,200 | 19% |
+| 2029 | £15,850 | 25% |
+| 2030 | £14,700 | 30% |
 
 Buying a 3-4 year old Z4 like the 2021 model means you've bypassed the steepest part of its depreciation curve. The initial significant drop in value has already occurred, so while it will continue to depreciate, the rate will be much slower. This makes it a smart purchase for retaining more of its value over the next few years compared to buying new.
 
-Total value lost since new: 30%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

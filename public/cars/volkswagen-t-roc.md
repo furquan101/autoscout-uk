@@ -1,6 +1,6 @@
 # Volkswagen T-Roc — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen T-Roc on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen T-Roc on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-t-roc
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-t-roc
 
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,180
+- **Target price**: £12,500
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The T-Roc is a really solid choice if you're looking for a compact SUV. It blend
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 T-Roc 1.5 TSI SE with 30,000-50,000 miles should be around £16,180. Our target price reflects a good deal for a mid-range trim like the SEL, accounting for slight variations in mileage and condition. Don't be afraid to negotiate a little!
+As a rough estimate, a well-maintained 2021 T-Roc 1.5 TSI SE with 30,000-50,000 miles should be around £12,500. Our target price reflects a good deal for a mid-range trim like the SEL, accounting for slight variations in mileage and condition. Don't be afraid to negotiate a little!
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Fuel: Expect around 14p per mile based on current UK petrol prices and 47 MPG. V
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £21,000 | £13,500 | 17" alloy wheels; 8" touchscreen infotainment system; Apple CarPlay/Android Auto |
-| SEL | £24,000 | £15,000 | Digital Cockpit Pro; Discover Media Navigation system; LED headlights |
-| R-Line | £27,000 | £17,000 | R-Line styling pack (sportier bumpers, side skirts); Sports suspension; 19" 'Suzuka' alloy wheels |
+| SE | £21,000 | £10,450 | 17" alloy wheels; 8" touchscreen infotainment system; Apple CarPlay/Android Auto |
+| SEL | £24,000 | £11,600 | Digital Cockpit Pro; Discover Media Navigation system; LED headlights |
+| R-Line | £27,000 | £13,150 | R-Line styling pack (sportier bumpers, side skirts); Sports suspension; 19" 'Suzuka' alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,180 | 100% |
-| 2027 | £14,723 | 91% |
-| 2028 | £13,545 | 83.7% |
-| 2029 | £12,597 | 77.8% |
-| 2030 | £11,841 | 73.2% |
+| 2026 | £12,500 | 100% |
+| 2027 | £11,350 | 91% |
+| 2028 | £10,450 | 83.7% |
+| 2029 | £9,750 | 77.8% |
+| 2030 | £9,150 | 73.2% |
 
 Buying a 3-5 year old T-Roc means you're letting the first owner take the biggest hit on depreciation. This car has already lost a significant chunk of its value, so you'll benefit from a much slower depreciation curve going forward. It's a great time to buy and enjoy it without worrying about huge losses when you eventually sell.
 
-Total value lost since new: 26.8%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

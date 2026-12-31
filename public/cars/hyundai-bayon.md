@@ -1,6 +1,6 @@
 # Hyundai Bayon — Used Car Buying Guide
 
-AutoScout's analysis of the Hyundai Bayon on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Hyundai Bayon on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/hyundai-bayon
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-bayon
 - **Ideal trim**: SE Connect
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,500
+- **Target price**: £11,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Hyundai Bayon is a fantastic choice if you're looking for a stylish, practic
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2022 Hyundai Bayon 1.0 T-GDi SE Connect with around 30,000-50,000 miles typically sells for around £12,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. You might find slightly cheaper ones with higher mileage or more expensive ones from main dealers with lower mileage or a higher trim level.
+As a rough estimate, a 2022 Hyundai Bayon 1.0 T-GDi SE Connect with around 30,000-50,000 miles typically sells for around £11,250. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. You might find slightly cheaper ones with higher mileage or more expensive ones from main dealers with lower mileage or a higher trim level.
 
 ## Which trim to buy
 
@@ -45,23 +45,23 @@ Running costs for the Bayon are pretty low. Fuel economy for the 1.0 T-GDi engin
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Connect | £19,500 | £12,500 | 8-inch touchscreen with Apple CarPlay/Android Auto; Reversing camera; Rear parking sensors |
-| Premium | £21,500 | £13,800 | 10.25-inch digital instrument cluster; Heated front seats and steering wheel; Automatic climate control |
-| Ultimate | £23,500 | £14,900 | Bose premium sound system; Blind Spot Collision Warning; Lane Following Assist |
+| SE Connect | £19,500 | £11,250 | 8-inch touchscreen with Apple CarPlay/Android Auto; Reversing camera; Rear parking sensors |
+| Premium | £21,500 | £12,400 | 10.25-inch digital instrument cluster; Heated front seats and steering wheel; Automatic climate control |
+| Ultimate | £23,500 | £13,400 | Bose premium sound system; Blind Spot Collision Warning; Lane Following Assist |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,500 | 100% |
-| 2027 | £11,250 | 90% |
-| 2028 | £10,125 | 81% |
-| 2029 | £9,100 | 73% |
-| 2030 | £8,200 | 66% |
+| 2026 | £11,250 | 100% |
+| 2027 | £10,150 | 90% |
+| 2028 | £9,100 | 81% |
+| 2029 | £8,200 | 73% |
+| 2030 | £7,400 | 66% |
 
 Buying a 3-4 year old Bayon like a 2022 model means you've already let the first owner take the biggest hit on depreciation. The steepest drop in value happens in the first few years. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate each year, making it a smart financial move for long-term ownership.
 
-Total value lost since new: 34%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

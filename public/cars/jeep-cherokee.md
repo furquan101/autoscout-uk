@@ -1,6 +1,6 @@
 # Jeep Cherokee — Used Car Buying Guide
 
-AutoScout's analysis of the Jeep Cherokee on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jeep Cherokee on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jeep-cherokee
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jeep-cherokee
 - **Ideal trim**: Overland
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £42,000
+- **Target price**: £40,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ While you asked about the 'Jeep Cherokee', the 2.0 T 4xe powertrain and the pric
 
 ## What you should pay
 
-Based on current UK market data (February 2026) for a 2022 Jeep Grand Cherokee 4xe with around 30,000-45,000 miles, a fair price is around £42,000. Prices can vary by specific trim, condition, and optional extras, but this is a solid ballpark figure to aim for. The market for premium large PHEV SUVs is competitive, so there's room to negotiate if you find a good example.
+As a rough estimate, 000-45,000 miles, a fair price is around £40,000. Prices can vary by specific trim, condition, and optional extras, but this is a solid ballpark figure to aim for. The market for premium large PHEV SUVs is competitive, so there's room to negotiate if you find a good example.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs for the Grand Cherokee 4xe are a mix. For home charging, expect ar
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Limited | £69,000 | £37,000 | Uconnect 5 with 10.1-inch touchscreen; Heated front and rear seats; Heated steering wheel |
-| Trailhawk | £75,000 | £40,000 | Quadra-Trac II 4x4 system; Off-road suspension with skid plates; All-terrain tyres |
-| Overland | £79,000 | £42,000 | Quadra-Lift Air Suspension; Nappa leather seats with massage function; Panoramic sunroof |
+| Limited | £69,000 | £35,250 | Uconnect 5 with 10.1-inch touchscreen; Heated front and rear seats; Heated steering wheel |
+| Trailhawk | £75,000 | £38,100 | Quadra-Trac II 4x4 system; Off-road suspension with skid plates; All-terrain tyres |
+| Overland | £79,000 | £40,000 | Quadra-Lift Air Suspension; Nappa leather seats with massage function; Panoramic sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £42,000 | 0% |
-| 2027 | £36,500 | 13% |
-| 2028 | £31,500 | 25% |
-| 2029 | £27,500 | 34.5% |
-| 2030 | £24,000 | 42.8% |
+| 2026 | £40,000 | 0% |
+| 2027 | £34,750 | 13% |
+| 2028 | £30,000 | 25% |
+| 2029 | £26,200 | 34.5% |
+| 2030 | £22,850 | 42.8% |
 
 The sweet spot for buying a used Grand Cherokee 4xe is typically around 3-4 years old, like the 2022 model we're discussing. At this point, the steepest part of the depreciation curve has passed, and you're getting a significant discount from new while still benefiting from modern features and potentially some remaining manufacturer warranty. Selling after 2-3 years of ownership (around 5-6 years old) will still yield a reasonable return before values drop further.
 
-Total value lost since new: 42.8%.
+Total value lost since new: 49%.
 
 ## Alternatives to consider
 

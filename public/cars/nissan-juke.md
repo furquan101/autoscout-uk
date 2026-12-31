@@ -1,6 +1,6 @@
 # Nissan Juke — Used Car Buying Guide
 
-AutoScout's analysis of the Nissan Juke on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Nissan Juke on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/nissan-juke
 
@@ -18,7 +18,7 @@ The Nissan Juke is a solid choice if you're looking for a compact SUV that stand
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Nissan Juke 1.0 DIG-T Tekna with around 30,000-50,000 miles should realistically be bought for around £12,000. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong target price. The used market has softened a bit recently, so there's good value to be found.
+As a rough estimate, a 2021 Nissan Juke 1.0 DIG-T Tekna with around 30,000-50,000 miles should realistically be bought for around £12,000. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong target price. The used market has softened a bit recently, so there's good value to be found.
 
 ## Which trim to buy
 
@@ -56,14 +56,14 @@ Running costs for the 1.0 DIG-T petrol Juke are quite reasonable. You can expect
 | Year | Estimated value | Retention |
 | --- | --- | --- |
 | 2026 | £12,000 | 100% |
-| 2027 | £10,560 | 88% |
-| 2028 | £9,840 | 82% |
-| 2029 | £9,240 | 77% |
-| 2030 | £8,640 | 72% |
+| 2027 | £10,550 | 88% |
+| 2028 | £9,850 | 82% |
+| 2029 | £9,250 | 77% |
+| 2030 | £8,650 | 72% |
 
 Buying a 3-4 year old Nissan Juke like the 2021 model is a smart move for depreciation. The steepest drop in value has already occurred in its first few years. From here, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. This makes it a great sweet spot for value retention.
 
-Total value lost since new: 28%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

@@ -31,9 +31,9 @@
         "idealTrim": "SE L",
         "maxOwners": 2,
         "modelReasoning": "The Skoda Karoq is a fantastic choice if you're looking for a practical, comfortable, and reliable family SUV without breaking the bank. It shares a lot of its underpinnings with the VW Tiguan but often comes at a more attractive price point. It's known for its spacious interior, especially the VarioFlex rear seats in higher trims which offer great versatility, and a decent boot. Running costs are reasonable, and Skoda's reputation for build quality means it generally holds up well over time.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Skoda Karoq SE L 1.5 TSI with around 30-50k miles should be around the \u00a316,070 mark. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Skoda Karoq SE L 1.5 TSI with around 30-50k miles should be around the \u00a313,750 mark. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.",
         "runningCosts": "For a 1.5 TSI petrol engine, you're looking at real-world fuel economy of about 34-39 mpg. At current petrol prices (around \u00a31.50/litre), that works out to roughly 18-20 pence per mile. Road tax (VED) for a 2021 model will be the standard rate, which is currently \u00a3190-\u00a3195 per year. Insurance costs are generally reasonable for the Karoq, sitting in a mid-range group, but always get a personalised quote. Overall, it's a pretty economical car to run for its size.",
-        "targetPrice": 16070,
+        "targetPrice": 13750,
         "trimReasoning": "The SE L trim is definitely the sweet spot for the Karoq. It adds a lot of desirable features over the entry-level SE without pushing the price too high. You'll typically get things like larger alloy wheels, sat-nav, front and rear parking sensors, privacy glass, and those incredibly useful VarioFlex rear seats which allow you to slide, recline, or even remove the individual rear seats. It feels much more premium and practical for daily family life than the basic SE, offering excellent value for money on the used market."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE",
           "priceNew": 23500,
-          "priceUsed": 13500
+          "priceUsed": 11550
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "SE L",
           "priceNew": 26000,
-          "priceUsed": 15000
+          "priceUsed": 12850
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "SportLine",
           "priceNew": 29500,
-          "priceUsed": 17000
+          "priceUsed": 14550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1355.95,
+        "annualProjectedLoss": 1163,
         "curve": [
           {
             "percentage": 100,
-            "value": 16070,
+            "value": 13750,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 14140,
+            "value": 12100,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 12730,
+            "value": 10900,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 11570,
+            "value": 9900,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 10650,
+            "value": 9100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Karoq like a 2021 model is a smart move for depreciation. The steepest drop in value has already happened in its first few years. From here, while it will continue to depreciate, the rate slows down considerably. This means you're getting a well-equipped, relatively modern car at a much lower price, and you'll lose less money on it over the next few years compared to buying new.",
-        "totalValueLostPercent": 33.75
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 15890,
+          "price": 13600,
           "source": "AutoTrader",
           "title": "2021 Skoda Karoq 1.5 TSI SE L DSG",
           "url": "https://www.autotrader.co.uk/car-details/2021-skoda-karoq-1-5-tsi-se-l-dsg-example"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 16450,
+          "price": 14100,
           "source": "Motors.co.uk",
           "title": "2021 Skoda Karoq 1.5 TSI SE L Manual",
           "url": "https://www.motors.co.uk/car-details/2021-skoda-karoq-1-5-tsi-se-l-manual-example"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 15495,
+          "price": 13250,
           "source": "Independent Dealer",
           "title": "2021 Skoda Karoq 1.5 TSI SE L",
           "url": "https://www.independentdealer.co.uk/car-details/2021-skoda-karoq-1-5-tsi-se-l-example"

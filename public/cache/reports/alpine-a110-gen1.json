@@ -33,9 +33,9 @@
         "idealTrim": "Pure",
         "maxOwners": 2,
         "modelReasoning": "The Alpine A110 is a fantastic choice if you're looking for a pure, engaging driving experience. It's incredibly lightweight and agile, making it feel alive on UK B-roads. Unlike many modern sports cars, it prioritises handling and driver involvement over brute force, making it incredibly rewarding to drive at sensible speeds. It also stands out from the crowd with its unique, retro-inspired styling.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Alpine A110 Pure with around 30,000-50,000 miles typically sells for around \u00a342,548. Prices for the A110 have held up remarkably well due to its niche appeal, limited production, and strong demand from enthusiasts. While the initial depreciation hit has been absorbed, it's not a car that plummets in value like some mainstream models.",
+        "priceAnalysis": "As a rough estimate, a 2021 Alpine A110 Pure with around 30,000-50,000 miles typically sells for around \u00a334,000. Prices for the A110 have held up remarkably well due to its niche appeal, limited production, and strong demand from enthusiasts. While the initial depreciation hit has been absorbed, it's not a car that plummets in value like some mainstream models.",
         "runningCosts": "Running costs for an A110 are reasonable for a sports car. Fuel economy is decent at around 40 MPG, which at current petrol prices (approx. \u00a31.50/litre) works out to about 17p per mile. Road tax (VED) for a 2021 model will be the standard rate of \u00a3190 per year from its sixth year onwards (2027), as the premium rate for cars over \u00a340k new would have expired. Insurance will be higher than a family car, likely in the range of \u00a3800-\u00a31500+ per year depending on your age, location, and no-claims bonus. Servicing costs are comparable to other premium sports cars.",
-        "targetPrice": 42548,
+        "targetPrice": 34000,
         "trimReasoning": "The 'Pure' trim is often considered the sweet spot for the A110. It's the lightest and most driver-focused version, embodying the original spirit of the car. While it might lack some of the luxurious touches of the 'Legende' or the extra power of the 'S', its purity and agility make it incredibly rewarding. You get all the essential performance and handling without paying a premium for features you might not need, offering the best value for money for a true enthusiast."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Pure",
           "priceNew": 46995,
-          "priceUsed": 41500
+          "priceUsed": 33150
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Legende",
           "priceNew": 50805,
-          "priceUsed": 43500
+          "priceUsed": 34750
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "S",
           "priceNew": 56810,
-          "priceUsed": 46500
+          "priceUsed": 37150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2762,
+        "annualProjectedLoss": 2213,
         "curve": [
           {
             "percentage": 100,
-            "value": 42548,
+            "value": 34000,
             "year": "2026"
           },
           {
             "percentage": 91.7,
-            "value": 39000,
+            "value": 31150,
             "year": "2027"
           },
           {
             "percentage": 84.6,
-            "value": 36000,
+            "value": 28750,
             "year": "2028"
           },
           {
             "percentage": 78.7,
-            "value": 33500,
+            "value": 26750,
             "year": "2029"
           },
           {
             "percentage": 74,
-            "value": 31500,
+            "value": 25150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Alpine A110 in 2026 means you're picking it up after the steepest part of its depreciation curve has already passed. The initial hit from new has been absorbed by the first owner, but the car is still modern enough to feel fresh and benefit from any mid-cycle updates. Given its niche status and desirability, it tends to hold its value better than many other sports cars, making it a relatively safe bet for future resale.",
-        "totalValueLostPercent": 26
+        "totalValueLostPercent": 28
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 38500,
-          "price": 41995,
+          "price": 33550,
           "source": "AutoTrader",
           "title": "2021 Alpine A110 1.8 Pure Turbo 2dr Coupe",
           "url": "https://www.autotrader.co.uk/car-details/alpine-a110-pure-2021"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 43500,
+          "price": 34750,
           "source": "Motors.co.uk",
           "title": "2020 Alpine A110 1.8 Legende Turbo 2dr Coupe",
           "url": "https://www.motors.co.uk/car-details/alpine-a110-legende-2020"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 46990,
+          "price": 37550,
           "source": "AutoTrader",
           "title": "2021 Alpine A110 1.8 S Turbo 2dr Coupe",
           "url": "https://www.autotrader.co.uk/car-details/alpine-a110-s-2021"

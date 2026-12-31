@@ -1,6 +1,6 @@
 # Peugeot Rifter — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot Rifter on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot Rifter on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-rifter
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-rifter
 - **Ideal trim**: Allure
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,870
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Peugeot Rifter is a fantastic choice if you need serious space and practical
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old Peugeot Rifter 1.5 BlueHDi in Allure trim with around 30-50k miles typically sells for around £13,870. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, but this gives you a solid benchmark. It represents excellent value for money given its practicality.
+As a rough estimate, a 3-4 year old Peugeot Rifter 1.5 BlueHDi in Allure trim with around 30-50k miles typically sells for around £12,000. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, but this gives you a solid benchmark. It represents excellent value for money given its practicality.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 1.5 BlueHDi diesel Rifter, you're looking at decent running costs. Fuel wi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active | £21,000 | £12,995 | DAB radio; Bluetooth connectivity; Manual air conditioning |
-| Allure | £23,000 | £13,870 | 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; 16-inch alloy wheels |
-| GT Line | £25,000 | £15,500 | Connected 3D Navigation; Visio Park 1 (180-degree reversing camera); Keyless entry and start |
+| Active | £21,000 | £11,250 | DAB radio; Bluetooth connectivity; Manual air conditioning |
+| Allure | £23,000 | £12,000 | 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; 16-inch alloy wheels |
+| GT Line | £25,000 | £13,400 | Connected 3D Navigation; Visio Park 1 (180-degree reversing camera); Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,870 | 0% |
-| 2027 | £12,760 | 8% |
-| 2028 | £11,870 | 7% |
-| 2029 | £11,040 | 7% |
-| 2030 | £10,270 | 7% |
+| 2026 | £12,000 | 0% |
+| 2027 | £11,050 | 8% |
+| 2028 | £10,250 | 7% |
+| 2029 | £9,550 | 7% |
+| 2030 | £8,900 | 7% |
 
 Buying a 3-4 year old Rifter means the steepest part of its depreciation curve has already passed. These practical vehicles tend to hold their value reasonably well compared to more luxury-focused cars, especially as they offer so much utility. You're getting a lot of car for your money, and it should continue to be a solid asset for several years.
 
-Total value lost since new: 26%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

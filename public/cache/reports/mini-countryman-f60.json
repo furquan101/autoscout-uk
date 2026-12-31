@@ -33,9 +33,9 @@
         "idealTrim": "Cooper S Sport",
         "maxOwners": 2,
         "modelReasoning": "The Mini Countryman is a fantastic choice if you're after something with a bit more space than a regular Mini, but still want that iconic go-kart feel. It's practical enough for small families, stylish, and generally well-built. The 2021 model (F60 generation) is a sweet spot because it benefits from the minor facelift in 2020, which brought some nice tech upgrades like the digital dash option, but it's old enough to have shed a good chunk of its initial depreciation. It's a fun car to drive, feels premium inside, and holds its value reasonably well for its class.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mini Countryman Cooper S Sport with around 30,000-50,000 miles should be around \u00a316,545. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. The used car market has softened a bit since the pandemic peaks, so you're getting more car for your money now.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mini Countryman Cooper S Sport with around 30,000-50,000 miles should be around \u00a316,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. The used car market has softened a bit since the pandemic peaks, so you're getting more car for your money now.",
         "runningCosts": "For a 2021 Cooper S Petrol, you're looking at fuel costs of around 16p per mile, assuming current petrol prices and its typical 42 MPG. Road tax (VED) will be around \u00a3190 per year. Insurance costs can be moderate to high, as it's a 'sporty' SUV, so definitely get a few quotes based on your postcode and driving history.",
-        "targetPrice": 16545,
+        "targetPrice": 16000,
         "trimReasoning": "The Cooper S Sport trim is definitely the one to go for if you can stretch to it. It gives you the more powerful 2.0-litre turbo petrol engine, which makes it much more enjoyable to drive than the standard Cooper. Plus, the 'Sport' adds the John Cooper Works (JCW) styling pack, meaning you get a much more aggressive and sporty look, bigger wheels, and often a slightly firmer, more engaging suspension setup. It feels like a proper Mini, just a bit bigger, and it's highly desirable on the used market, helping with resale down the line."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Cooper",
           "priceNew": 24000,
-          "priceUsed": 13500
+          "priceUsed": 13050
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Cooper S",
           "priceNew": 28000,
-          "priceUsed": 15500
+          "priceUsed": 15000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Cooper S Sport",
           "priceNew": 30000,
-          "priceUsed": 16500
+          "priceUsed": 15950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1386.25,
+        "annualProjectedLoss": 1338,
         "curve": [
           {
             "percentage": 100,
-            "value": 16545,
+            "value": 16000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 14890,
+            "value": 14400,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 13400,
+            "value": 12950,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 12100,
+            "value": 11700,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 11000,
+            "value": 10650,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The value loss slows down significantly after the first few years. While it will continue to depreciate, the annual percentage loss will be much smaller than if you bought it new. This makes it a smart buy for retaining value over the next 3-5 years.",
-        "totalValueLostPercent": 33.5
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 16295,
+          "price": 15750,
           "source": "AutoTrader",
           "title": "2021 MINI Countryman 2.0 Cooper S Sport Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 15999,
+          "price": 15450,
           "source": "Motors.co.uk",
           "title": "2021 MINI Countryman 2.0 Cooper S Sport 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 16990,
+          "price": 16450,
           "source": "Independent Dealer",
           "title": "2021 MINI Countryman 2.0 Cooper S Sport Auto with Nav",
           "url": "https://www.exampledealer.co.uk/car-details/202101011234569"

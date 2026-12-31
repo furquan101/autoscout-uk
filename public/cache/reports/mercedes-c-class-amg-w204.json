@@ -37,7 +37,7 @@
         "modelReasoning": "If you're after a proper old-school muscle car feel with a German badge, the W204 C63 AMG is an absolute legend. It's got that glorious, naturally aspirated 6.2-litre V8 engine that sounds incredible and delivers brutal power. It's a proper driver's car, engaging and exciting, and it's becoming a modern classic, so values are starting to stabilise. It's a raw, unfiltered AMG experience that you just don't get with newer, turbocharged models.",
         "priceAnalysis": "The W204 C63 AMG market has matured. Prices for good examples have largely stabilised, and for well-maintained facelift models, they might even start to creep up slightly as they become more sought after by enthusiasts. Expect to pay a premium for cars with full service history, recent common fault fixes (like head bolts), and lower mileage. The price range can vary significantly based on condition, mileage, and whether it's a pre-facelift, facelift, or the rarer Edition 507.",
         "runningCosts": "Running a C63 AMG isn't cheap, but you know that going in! Fuel will be your biggest expense, easily costing 35-45p per mile with current petrol prices. VED (road tax) for these older, high-emission cars is around \u00a3695 per year. Insurance will be high, likely \u00a31,000-\u00a32,500+ annually depending on your age, location, and no-claims bonus. Servicing and maintenance are also significant; expect specialist garage costs, and parts can be expensive. Budget \u00a31,000-\u00a32,000+ per year for general maintenance, tyres, and unexpected repairs.",
-        "targetPrice": 25000,
+        "targetPrice": 19000,
         "trimReasoning": "The facelifted C63 AMG (from late 2011 onwards) is the sweet spot. It brought a much-improved 7-speed MCT (Multi-Clutch Technology) gearbox, which is faster and smoother than the older 7G-Tronic, and a refreshed interior and exterior look. While the pre-facelift cars are cheaper, the facelift offers a more refined and engaging driving experience, and often has the head bolt issue addressed. The rare Edition 507 is fantastic but commands a significant premium, making the standard facelift C63 AMG the best value for money."
       },
       "dataConfidence": {
@@ -62,7 +62,7 @@
           ],
           "name": "C63 AMG (Pre-Facelift)",
           "priceNew": 52000,
-          "priceUsed": 18000
+          "priceUsed": 13700
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "C63 AMG (Facelift)",
           "priceNew": 55000,
-          "priceUsed": 25000
+          "priceUsed": 19000
         },
         {
           "features": [
@@ -88,47 +88,47 @@
           ],
           "name": "C63 AMG Edition 507",
           "priceNew": 69000,
-          "priceUsed": 35000
+          "priceUsed": 26600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": -500,
+        "annualProjectedLoss": 0,
         "curve": [
           {
             "percentage": 100,
-            "value": 25000,
+            "value": 19000,
             "year": "2026"
           },
           {
             "percentage": 98,
-            "value": 24500,
+            "value": 18600,
             "year": "2027"
           },
           {
             "percentage": 98,
-            "value": 24500,
+            "value": 18600,
             "year": "2028"
           },
           {
             "percentage": 100,
-            "value": 25000,
+            "value": 19000,
             "year": "2029"
           },
           {
             "percentage": 102,
-            "value": 25500,
+            "value": 19400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The W204 C63 AMG has largely completed its major depreciation curve. For well-maintained facelift models, values are now stabilising and for exceptional examples, we might even see slight appreciation in the coming years as enthusiasts seek out these last-of-a-kind naturally aspirated V8s. Buying now means you're getting into a car that's unlikely to lose a significant amount of value, provided you keep it in good shape.",
-        "totalValueLostPercent": 55
+        "totalValueLostPercent": 65
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 72000,
-          "price": 23995,
+          "price": 18250,
           "source": "AutoTrader",
           "title": "2012 Mercedes-Benz C63 AMG 6.2 V8 Saloon 7G-Tronic",
           "url": "https://www.autotrader.co.uk/car-details/2023XXXXXXXXXXX"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 65000,
-          "price": 26500,
+          "price": 20150,
           "source": "Motors.co.uk Dealer",
           "title": "2013 Mercedes-Benz C63 AMG 6.2 V8 Facelift Performance Pack",
           "url": "https://www.motors.co.uk/car-details/2024XXXXXXXXXXX"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 88000,
-          "price": 21990,
+          "price": 16700,
           "source": "Independent Dealer",
           "title": "2011 Mercedes-Benz C63 AMG 6.2 V8 Saloon",
           "url": "https://www.cargurus.co.uk/car-details/2024XXXXXXXXXXX"

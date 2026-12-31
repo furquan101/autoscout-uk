@@ -1,6 +1,6 @@
 # Peugeot 3008 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 3008 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 3008 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-3008
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-3008
 - **Ideal trim**: GT
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,450
+- **Target price**: £16,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Peugeot 3008 is a fantastic choice if you're looking for an SUV that stands 
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Peugeot 3008 GT 1.2 PureTech with around 30-50k miles is typically selling for around £13,450. This is a really competitive price for a car that feels this upmarket and offers so much style and practicality. Prices have softened a bit recently, so it's a good time to buy.
+As a rough estimate, a 2021 Peugeot 3008 GT 1.2 PureTech with around 30-50k miles is typically selling for around £16,000. This is a really competitive price for a car that feels this upmarket and offers so much style and practicality. Prices have softened a bit recently, so it's a good time to buy.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For the 1.2 PureTech petrol model, you're looking at around 20-21 pence per mile
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £26,500 | £11,200 | 8-inch touchscreen; DAB radio; Apple CarPlay/Android Auto |
-| Allure Premium | £28,500 | £12,800 | 10-inch touchscreen; Satellite navigation; Front parking sensors |
-| GT | £30,500 | £14,200 | Full LED headlights; Adaptive cruise control; Sporty exterior styling |
+| Active Premium | £26,500 | £13,300 | 8-inch touchscreen; DAB radio; Apple CarPlay/Android Auto |
+| Allure Premium | £28,500 | £15,250 | 10-inch touchscreen; Satellite navigation; Front parking sensors |
+| GT | £30,500 | £16,900 | Full LED headlights; Adaptive cruise control; Sporty exterior styling |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,450 | 0% |
-| 2027 | £12,000 | 10.8% |
-| 2028 | £10,700 | 20.4% |
-| 2029 | £9,500 | 29.4% |
-| 2030 | £8,500 | 36.8% |
+| 2026 | £16,000 | 0% |
+| 2027 | £14,300 | 10.8% |
+| 2028 | £12,750 | 20.4% |
+| 2029 | £11,300 | 29.4% |
+| 2030 | £10,100 | 36.8% |
 
 Buying a 3-4 year old Peugeot 3008 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart purchase. You'll still get a relatively modern car with good features, but at a much more affordable price point, and it won't lose value as rapidly as a brand new one.
 
-Total value lost since new: 36.8%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

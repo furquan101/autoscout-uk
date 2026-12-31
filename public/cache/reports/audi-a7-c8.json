@@ -34,9 +34,9 @@
         "idealTrim": "S Line 40 TDI",
         "maxOwners": 2,
         "modelReasoning": "The Audi A7 (specifically the C8 generation from 2018 onwards) is a fantastic choice if you're looking for a stylish, comfortable, and tech-filled executive car. It really stands out with its sleek 'Sportback' design, which gives you the practicality of a hatchback without sacrificing that coup\u00e9-like elegance. The 2021 model is a sweet spot because it's had a few years to depreciate from new, but it's still modern enough to feel current with all the latest tech and safety features. The 40 TDI diesel engine, especially with the mild-hybrid tech, offers a great balance of power, refinement, and decent fuel economy for its size, making it a solid choice for longer journeys.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi A7 S Line 40 TDI with around 30,000-50,000 miles typically sells for around \u00a326,449. Prices can vary a bit, usually by \u00b115% depending on the exact mileage, condition, optional extras, and service history. You might find slightly cheaper Sport models or pay a bit more for a Black Edition or one with very low mileage and a comprehensive warranty.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi A7 S Line 40 TDI with around 30,000-50,000 miles typically sells for around \u00a328,500. Prices can vary a bit, usually by \u00b115% depending on the exact mileage, condition, optional extras, and service history. You might find slightly cheaper Sport models or pay a bit more for a Black Edition or one with very low mileage and a comprehensive warranty.",
         "runningCosts": "For a 2021 Audi A7 40 TDI, here's what you can expect: Fuel will be around \u00a30.14-\u00a30.15 per mile, assuming diesel at \u00a31.50/litre and 48 mpg. Road tax (VED) for a car registered in 2021 would be \u00a3520 per year until it's 6 years old (so for another 2 years), then it drops to \u00a3190 per year. Insurance will likely be in the \u00a3800-\u00a31500+ range annually, depending on your age, location, and driving history, as it's a premium car in a higher insurance group.",
-        "targetPrice": 26449,
+        "targetPrice": 28500,
         "trimReasoning": "The S Line trim is definitely the one to go for. It gives you that sporty look with more aggressive bumpers and larger alloy wheels (usually 20-inch), which really suits the A7's sleek lines. Inside, you get sportier seats, often with a mix of leather and Alcantara, and a generally more premium feel. Crucially, it comes with a lot of desirable features as standard that you'd pay extra for on the entry-level Sport trim, making it excellent value on the used market. It strikes the perfect balance between luxury, sportiness, and equipment without jumping to the much pricier top-tier trims."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "Sport",
           "priceNew": 50000,
-          "priceUsed": 21000
+          "priceUsed": 22650
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "S Line",
           "priceNew": 54000,
-          "priceUsed": 24000
+          "priceUsed": 25850
         },
         {
           "features": [
@@ -86,35 +86,35 @@
           ],
           "name": "Black Edition",
           "priceNew": 57000,
-          "priceUsed": 27000
+          "priceUsed": 29100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3237,
+        "annualProjectedLoss": 3488,
         "curve": [
           {
             "percentage": 100,
-            "value": 26449,
+            "value": 28500,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 22500,
+            "value": 24250,
             "year": "2027"
           },
           {
             "percentage": 72,
-            "value": 19000,
+            "value": 20450,
             "year": "2028"
           },
           {
             "percentage": 60,
-            "value": 16000,
+            "value": 17250,
             "year": "2029"
           },
           {
             "percentage": 51,
-            "value": 13500,
+            "value": 14550,
             "year": "2030"
           }
         ],
@@ -126,7 +126,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 25995,
+          "price": 28000,
           "source": "AutoTrader",
           "title": "2021 Audi A7 40 TDI S Line MHEV Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 27450,
+          "price": 29600,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi A7 40 TDI S Line Quattro Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 24999,
+          "price": 26950,
           "source": "Independent Dealer",
           "title": "2021 Audi A7 40 TDI S Line Sportback Auto",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

@@ -1,6 +1,6 @@
 # Ford Puma — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Puma on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Puma on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-puma
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-puma
 - **Ideal trim**: ST-Line X
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,500
+- **Target price**: £13,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Ford Puma is a fantastic choice if you're looking for a compact SUV that's g
 
 ## What you should pay
 
-Based on the current UK used market (February 2026), a 2021 Ford Puma 1.0T EcoBoost MHEV in ST-Line X trim with around 30-50k miles typically sells for about £12,400-£12,800. Prices have softened a bit from their peak, so it's a good time to buy. Always try to negotiate a little, especially if you spot any minor imperfections.
+As a rough estimate, a 2021 Ford Puma 1.0T EcoBoost MHEV in ST-Line X trim with around 30-50k miles typically sells for about £12,950-£13,400. Prices have softened a bit from their peak, so it's a good time to buy. Always try to negotiate a little, especially if you spot any minor imperfections.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs are pretty reasonable. You can expect around 41-46 mpg in real-wor
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Titanium | £22,000 | £11,000 | 17-inch alloy wheels; Manual air conditioning; Ford SYNC 3 with 8-inch touchscreen |
-| ST-Line | £23,500 | £12,000 | 17-inch ST-Line alloy wheels; Sport suspension; Flat-bottomed steering wheel |
-| ST-Line X | £25,000 | £12,500 | 18-inch ST-Line X alloy wheels; B&O premium sound system; Digital instrument cluster |
+| Titanium | £22,000 | £11,500 | 17-inch alloy wheels; Manual air conditioning; Ford SYNC 3 with 8-inch touchscreen |
+| ST-Line | £23,500 | £12,550 | 17-inch ST-Line alloy wheels; Sport suspension; Flat-bottomed steering wheel |
+| ST-Line X | £25,000 | £13,000 | 18-inch ST-Line X alloy wheels; B&O premium sound system; Digital instrument cluster |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,500 | 100% |
-| 2027 | £10,750 | 86% |
-| 2028 | £9,675 | 77% |
-| 2029 | £8,900 | 71% |
-| 2030 | £8,277 | 66% |
+| 2026 | £13,000 | 100% |
+| 2027 | £11,250 | 86% |
+| 2028 | £10,100 | 77% |
+| 2029 | £9,300 | 71% |
+| 2030 | £8,650 | 66% |
 
 Buying a 3-4 year old Ford Puma like the 2021 model is a smart move. The steepest depreciation has already happened, so you're getting a car that's still modern and reliable but at a much more affordable price. From here, the value loss slows down considerably, meaning you won't take as big a hit when you eventually sell it.
 
-Total value lost since new: 34%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

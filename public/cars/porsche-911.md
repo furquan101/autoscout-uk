@@ -1,6 +1,6 @@
 # Porsche 911 — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche 911 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche 911 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-911
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-911
 - **Ideal trim**: Carrera 3.0 PDK
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £90,100
+- **Target price**: £61,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche 911 is an absolute icon for a reason. It offers an incredible blend 
 
 ## What you should pay
 
-The Porsche 911, especially the 992 generation (2019 onwards), defies typical depreciation curves. Used prices for well-maintained examples often hover near or even above their original RRP, particularly for desirable specs. The £90,100 anchor for a 2021 Carrera 3.0 PDK with 30-50k miles is a realistic starting point. Expect to pay a premium for lower mileage, higher specification, or 'S' and 'GTS' models. Prices are relatively stable for these cars, so don't expect huge bargains, but a well-negotiated deal might save you a few thousand.
+The Porsche 911, especially the 992 generation (2019 onwards), defies typical depreciation curves. Used prices for well-maintained examples often hover near or even above their original RRP, particularly for desirable specs. The £61,500 our estimated price for a 2021 Carrera 3.0 PDK with 30-50k miles is a realistic starting point. Expect to pay a premium for lower mileage, higher specification, or 'S' and 'GTS' models. Prices are relatively stable for these cars, so don't expect huge bargains, but a well-negotiated deal might save you a few thousand.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a 911 isn't cheap! Fuel costs for a 28-30 mpg petrol car at current UK p
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Carrera 3.0 PDK | £85,000 | £85,000 | 3.0L Twin-Turbo Flat-Six (380 bhp); PDK Automatic Gearbox; Porsche Active Suspension Management (PASM) |
-| Carrera S 3.0 PDK | £95,000 | £98,000 | 3.0L Twin-Turbo Flat-Six (444 bhp); PDK Automatic Gearbox; Porsche Active Suspension Management (PASM) |
-| Carrera 4S 3.0 PDK | £100,000 | £102,000 | 3.0L Twin-Turbo Flat-Six (444 bhp); PDK Automatic Gearbox; All-Wheel Drive |
+| Carrera 3.0 PDK | £85,000 | £58,000 | 3.0L Twin-Turbo Flat-Six (380 bhp); PDK Automatic Gearbox; Porsche Active Suspension Management (PASM) |
+| Carrera S 3.0 PDK | £95,000 | £66,900 | 3.0L Twin-Turbo Flat-Six (444 bhp); PDK Automatic Gearbox; Porsche Active Suspension Management (PASM) |
+| Carrera 4S 3.0 PDK | £100,000 | £69,600 | 3.0L Twin-Turbo Flat-Six (444 bhp); PDK Automatic Gearbox; All-Wheel Drive |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £90,100 | 0% |
-| 2027 | £88,000 | 2.33% |
-| 2028 | £85,500 | 4.99% |
-| 2029 | £82,000 | 8.99% |
-| 2030 | £78,000 | 13.43% |
+| 2026 | £61,500 | 0% |
+| 2027 | £60,050 | 2.33% |
+| 2028 | £58,350 | 4.99% |
+| 2029 | £55,950 | 8.99% |
+| 2030 | £53,250 | 13.43% |
 
 The 911's depreciation curve is remarkably flat, especially for well-maintained examples of the current 992 generation. Buying a 3-5 year old model like a 2021 Carrera means the initial steep drop from new has already occurred, but the car is still modern and highly desirable. You'll likely experience minimal further depreciation over the next few years, making it a very strong investment compared to most other cars.
 
-Total value lost since new: 13.43%.
+Total value lost since new: 28%.
 
 ## Alternatives to consider
 

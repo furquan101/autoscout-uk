@@ -1,6 +1,6 @@
 # Deepal S07 — Used Car Buying Guide
 
-AutoScout's analysis of the Deepal S07 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Deepal S07 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/deepal-s07
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/deepal-s07
 - **Ideal trim**: S07 Pro
 - **Target mileage**: 5,000–15,000 miles
 - **Max previous owners**: 1
-- **Target price**: £22,000
+- **Target price**: £26,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/deepal-s07
 
 ## What you should pay
 
-Based on the very limited UK market data for new Chinese EVs, a 2025 Deepal S07 'Pro' trim with low mileage is likely to be around £22,000. Given the newness of the brand, expect a wider price range, so a fair price could be anywhere from £17,600 to £26,400. This price reflects its 66.8kWh usable battery, which is liquid-cooled for optimal performance and longevity, with an expected degradation of around 1.8% per year. The market for new brands like Deepal is still finding its footing, so there's potential for good value if you're an early adopter.
+As a rough estimate, a 2025 Deepal S07 'Pro' trim with low mileage is likely to be around £26,500. Given the newness of the brand, expect a wider price range, so a fair price could be anywhere from £21,200 to £31,800. This price reflects its 66.8kWh usable battery, which is liquid-cooled for optimal performance and longevity, with an expected degradation of around 1.8% per year. The market for new brands like Deepal is still finding its footing, so there's potential for good value if you're an early adopter.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an electric car like the Deepal S07 is generally much cheaper than a pet
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S07 Air | £30,000 | £19,000 | 66.8kWh battery; Rear-wheel drive; LED headlights |
-| S07 Pro | £35,000 | £22,000 | All 'Air' features plus:; Heated front seats; Power-adjustable driver's seat |
-| S07 Max | £40,000 | £25,000 | All 'Pro' features plus:; Larger 20-inch alloy wheels; Ventilated front seats |
+| S07 Air | £30,000 | £22,900 | 66.8kWh battery; Rear-wheel drive; LED headlights |
+| S07 Pro | £35,000 | £26,500 | All 'Air' features plus:; Heated front seats; Power-adjustable driver's seat |
+| S07 Max | £40,000 | £30,100 | All 'Pro' features plus:; Larger 20-inch alloy wheels; Ventilated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,000 | 100% |
-| 2027 | £17,600 | 80% |
-| 2028 | £14,500 | 66% |
-| 2029 | £12,000 | 55% |
-| 2030 | £10,000 | 45% |
+| 2026 | £26,500 | 100% |
+| 2027 | £21,200 | 80% |
+| 2028 | £17,450 | 66% |
+| 2029 | £14,450 | 55% |
+| 2030 | £12,050 | 45% |
 
 For a brand as new as Deepal in the UK, buying a nearly-new 2025 model in 2026 is the sweet spot. You'll benefit from the initial steep depreciation that new brands often experience, letting someone else take the biggest hit. This way, you get a car that's practically new, still under a long manufacturer warranty, but at a significantly reduced price compared to buying brand new. While depreciation will continue, the most aggressive drop will have already occurred.
 
-Total value lost since new: 54.5%.
+Total value lost since new: 24%.
 
 ## Alternatives to consider
 

@@ -33,9 +33,9 @@
         "idealTrim": "S Line",
         "maxOwners": 2,
         "modelReasoning": "The Audi A4 is a fantastic choice if you're looking for a premium saloon that offers a great blend of comfort, style, and driving dynamics. It feels really well-built inside, with high-quality materials and a sophisticated design. The engines are generally efficient and punchy, and it's a very comfortable car for both short trips and long motorway journeys. It's a solid step up from mainstream brands without being overly flashy.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Audi A4 S Line 35 TFSI with around 40,000-50,000 miles should be priced around \u00a318,375. Prices can vary slightly based on specific options, condition, and exact mileage, but this is a strong benchmark. You might find some slightly cheaper if they have higher mileage or fewer desirable options, or a bit more for lower mileage or a more powerful engine.",
+        "priceAnalysis": "As a rough estimate, a 2020 Audi A4 S Line 35 TFSI with around 40,000-50,000 miles should be priced around \u00a316,500. Prices can vary slightly based on specific options, condition, and exact mileage, but this is a strong benchmark. You might find some slightly cheaper if they have higher mileage or fewer desirable options, or a bit more for lower mileage or a more powerful engine.",
         "runningCosts": "For a 35 TFSI petrol model, expect real-world fuel economy of 30-34 mpg. At current petrol prices (around \u00a31.45/litre or \u00a36.59/gallon), this works out to roughly 19-22 pence per mile. Road tax (VED) for a 2020 model will be \u00a3180 per year. Insurance costs will vary widely based on your age, location, and driving history, but expect it to be moderate for a premium brand car, likely in the \u00a3600-\u00a31000 range annually for a typical driver.",
-        "targetPrice": 18375,
+        "targetPrice": 16500,
         "trimReasoning": "The S Line trim is definitely the sweet spot for the A4. It gives you all the sporty looks with a more aggressive bumper, side skirts, and larger alloy wheels, making it look much more desirable than the entry-level models. Inside, you get sport seats, a perforated leather steering wheel, and often a more advanced infotainment system. Crucially, it doesn't come with a massive price premium over the Sport trim on the used market, making it excellent value for money. You get that premium feel and look without breaking the bank."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE",
           "priceNew": 30000,
-          "priceUsed": 16000
+          "priceUsed": 14350
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Sport",
           "priceNew": 32500,
-          "priceUsed": 17500
+          "priceUsed": 15700
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "S Line",
           "priceNew": 35000,
-          "priceUsed": 18375
+          "priceUsed": 16500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1930,
+        "annualProjectedLoss": 1738,
         "curve": [
           {
             "percentage": 0,
-            "value": 18375,
+            "value": 16500,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 16170,
+            "value": 14500,
             "year": "2027"
           },
           {
             "percentage": 22,
-            "value": 14332,
+            "value": 12850,
             "year": "2028"
           },
           {
             "percentage": 32,
-            "value": 12495,
+            "value": 11200,
             "year": "2029"
           },
           {
             "percentage": 42,
-            "value": 10657,
+            "value": 9550,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying an Audi A4 at 3-4 years old, like a 2020 model, is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to lose value, the rate of loss slows down significantly. This means you get a premium car at a much more accessible price point, and when you come to sell it in a few years, you won't see as dramatic a percentage drop as if you'd bought it new.",
-        "totalValueLostPercent": 42
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 18200,
+          "price": 16350,
           "source": "AutoTrader",
           "title": "2020 Audi A4 35 TFSI S Line 4dr S Tronic",
           "url": "https://www.autotrader.co.uk/car-details/2020/audi-a4-s-line-35-tfsi"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 17995,
+          "price": 16150,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Audi A4 2.0 TFSI S Line S Tronic (Nav)",
           "url": "https://www.motors.co.uk/car-details/2020/audi-a4-s-line-tfsi"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 39000,
-          "price": 18500,
+          "price": 16600,
           "source": "Independent Dealer",
           "title": "2020 Audi A4 35 TFSI S Line Black Edition",
           "url": "https://www.cargurus.co.uk/car-details/2020/audi-a4-s-line-black-edition"

@@ -1,6 +1,6 @@
 # Fiat Grande Panda — Used Car Buying Guide
 
-AutoScout's analysis of the Fiat Grande Panda on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Fiat Grande Panda on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/fiat-grande-panda
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/fiat-grande-panda
 - **Ideal trim**: City Life
 - **Target mileage**: 5,000–15,000 miles
 - **Max previous owners**: 1
-- **Target price**: £16,000
+- **Target price**: £13,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Fiat Grande Panda is a fresh face in the city car segment, offering a stylis
 
 ## What you should pay
 
-Given the Fiat Grande Panda is a very new model, with sales starting in 2025, finding a 'used' one in February 2026 means you're looking at a nearly-new car, likely a 2025 plate. The price anchor of £16,000 for a 1.2 HEV Launch Edition (which we're interpreting as a mid-range 'City Life' trim) is realistic for a car that's only about a year old with low mileage. Prices will be close to new, reflecting minimal depreciation, but you'll still save a bit compared to buying brand new. Expect some variation based on specific options and exact mileage.
+Given the Fiat Grande Panda is a very new model, with sales starting in 2025, finding a 'used' one in February 2026 means you're looking at a nearly-new car, likely a 2025 plate. Our estimated price of £13,000 for a 1.2 HEV Launch Edition (which we're interpreting as a mid-range 'City Life' trim) is realistic for a car that's only about a year old with low mileage. Prices will be close to new, reflecting minimal depreciation, but you'll still save a bit compared to buying brand new. Expect some variation based on specific options and exact mileage.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running costs for the Grande Panda 1.2 HEV should be quite reasonable. Fuel econ
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pop | £16,000 | £14,500 | Basic infotainment system; Steel wheels; Manual air conditioning |
-| City Life | £18,000 | £16,000 | Larger touchscreen infotainment with Apple CarPlay/Android Auto; Alloy wheels; Rear parking sensors |
-| Cross | £20,000 | £18,000 | Unique 'Cross' styling elements; Roof rails; Advanced driver-assistance systems (ADAS) |
+| Pop | £16,000 | £11,800 | Basic infotainment system; Steel wheels; Manual air conditioning |
+| City Life | £18,000 | £13,000 | Larger touchscreen infotainment with Apple CarPlay/Android Auto; Alloy wheels; Rear parking sensors |
+| Cross | £20,000 | £14,650 | Unique 'Cross' styling elements; Roof rails; Advanced driver-assistance systems (ADAS) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,000 | 0% |
-| 2027 | £14,400 | 10% |
-| 2028 | £13,248 | 18% |
-| 2029 | £12,320 | 23% |
-| 2030 | £11,581 | 28% |
+| 2026 | £13,000 | 0% |
+| 2027 | £11,700 | 10% |
+| 2028 | £10,750 | 18% |
+| 2029 | £10,000 | 23% |
+| 2030 | £9,400 | 28% |
 
 For a brand-new model like the Grande Panda, the steepest depreciation happens in the first year or two. Buying a nearly-new 2025 model in 2026 means you've already let the first owner take the biggest hit. If you plan to sell, the sweet spot for retaining value will be around 3-4 years old, before it drops into the higher mileage, older car bracket.
 
-Total value lost since new: 10%.
+Total value lost since new: 28%.
 
 ## Alternatives to consider
 

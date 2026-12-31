@@ -1,6 +1,6 @@
 # Ford Kuga — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Kuga on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Kuga on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-kuga
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-kuga
 - **Ideal trim**: ST-Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,898
+- **Target price**: £16,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Ford Kuga is a solid choice if you're looking for a family-friendly SUV that
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Ford Kuga ST-Line with around 30,000-50,000 miles should realistically be priced around £13,898. Prices have softened a bit from their peak, so you're getting good value for a relatively modern SUV. Always compare prices from multiple sellers and don't be afraid to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.
+As a rough estimate, a 2021 Ford Kuga ST-Line with around 30,000-50,000 miles should realistically be priced around £16,250. Prices have softened a bit from their peak, so you're getting good value for a relatively modern SUV. Always compare prices from multiple sellers and don't be afraid to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 1.5 EcoBoost petrol Kuga, you're looking at fuel costs of around 21p per m
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Zetec | £26,000 | £12,250 | 17-inch alloy wheels; LED daytime running lights; Ford SYNC 3 with 8-inch touchscreen |
-| Titanium | £29,000 | £13,400 | 18-inch alloy wheels; Keyless entry and start; Dual-zone climate control |
-| ST-Line | £31,000 | £13,898 | 18-inch ST-Line alloy wheels; ST-Line body styling kit; Sports suspension |
+| Zetec | £26,000 | £14,300 | 17-inch alloy wheels; LED daytime running lights; Ford SYNC 3 with 8-inch touchscreen |
+| Titanium | £29,000 | £15,650 | 18-inch alloy wheels; Keyless entry and start; Dual-zone climate control |
+| ST-Line | £31,000 | £16,250 | 18-inch ST-Line alloy wheels; ST-Line body styling kit; Sports suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,898 | 100% |
-| 2027 | £12,786 | 92% |
-| 2028 | £11,507 | 83% |
-| 2029 | £10,126 | 73% |
-| 2030 | £8,708 | 63% |
+| 2026 | £16,250 | 100% |
+| 2027 | £14,950 | 92% |
+| 2028 | £13,450 | 83% |
+| 2029 | £11,850 | 73% |
+| 2030 | £10,200 | 63% |
 
 Buying a 2021 Kuga now means you're picking it up after its steepest depreciation curve. The initial drop from new has already happened, so you'll experience a much slower rate of value loss over the next few years compared to buying a brand-new car. This makes it a smart financial move if you plan to keep the car for a few years.
 
-Total value lost since new: 37.3%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

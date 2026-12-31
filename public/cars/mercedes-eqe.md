@@ -1,6 +1,6 @@
 # Mercedes EQE — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes EQE on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes EQE on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-eqe
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-eqe
 - **Target mileage**: 30,000
 –40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £38,500
+- **Target price**: £36,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Mercedes EQE is a fantastic choice if you're looking for a luxurious, comfor
 
 ## What you should pay
 
-The used EV market has seen some significant price adjustments recently, and the EQE is no exception. A 3-4 year old mid-trim EQE, like a 2022 model, is currently sitting around £38,500. This represents a substantial drop from its new price, making it a much more accessible luxury EV. You're getting a lot of car for your money, especially considering the tech and comfort on offer. While still a premium price, the depreciation hit has largely been absorbed by the first owner.
+The used EV market has seen some significant price adjustments recently, and the EQE is no exception. A 3-4 year old mid-trim EQE, like a 2022 model, is currently sitting around £36,000. This represents a substantial drop from its new price, making it a much more accessible luxury EV. You're getting a lot of car for your money, especially considering the tech and comfort on offer. While still a premium price, the depreciation hit has largely been absorbed by the first owner.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an EQE can be surprisingly affordable, especially if you charge at home.
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| EQE 300 Sport | £70,000 | £35,000 | MBUX infotainment system; Heated front seats; LED High Performance headlights |
-| EQE 350 AMG Line | £75,000 | £38,500 | AMG Line exterior styling; 20-inch AMG alloy wheels; Sports seats |
-| EQE 500 4MATIC AMG Line Premium Plus | £90,000 | £45,000 | 4MATIC all-wheel drive; Burmester 3D surround sound system; Panoramic sliding sunroof |
+| EQE 300 Sport | £70,000 | £32,750 | MBUX infotainment system; Heated front seats; LED High Performance headlights |
+| EQE 350 AMG Line | £75,000 | £36,000 | AMG Line exterior styling; 20-inch AMG alloy wheels; Sports seats |
+| EQE 500 4MATIC AMG Line Premium Plus | £90,000 | £42,100 | 4MATIC all-wheel drive; Burmester 3D surround sound system; Panoramic sliding sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £38,500 | 100% |
-| 2027 | £33,880 | 88% |
-| 2028 | £30,492 | 79% |
-| 2029 | £27,748 | 72% |
-| 2030 | £25,528 | 66% |
+| 2026 | £36,000 | 100% |
+| 2027 | £31,700 | 88% |
+| 2028 | £28,500 | 79% |
+| 2029 | £25,950 | 72% |
+| 2030 | £23,850 | 66% |
 
 Buying a 3-4 year old Mercedes EQE means you're letting the first owner take the biggest hit on depreciation. Luxury EVs, especially new models, tend to lose a significant chunk of their value in the first few years. By buying now, you're entering the market at a point where the depreciation curve starts to flatten out, meaning your future losses should be less severe year-on-year.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

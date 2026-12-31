@@ -31,9 +31,9 @@
         "idealTrim": "F Sport",
         "maxOwners": 2,
         "modelReasoning": "The Lexus ES is a fantastic choice if you're looking for a comfortable, incredibly reliable, and efficient executive saloon. It might not be as sporty as some German rivals, but it makes up for it with a serene driving experience, a plush interior, and that legendary Lexus build quality. Plus, the hybrid powertrain means excellent fuel economy for its class, especially around town.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Lexus ES 300h F Sport with around 30,000-50,000 miles typically sits around the \u00a324,900 mark. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. You might find Premium models slightly cheaper, and Takumi models a bit more expensive.",
+        "priceAnalysis": "As a rough estimate, a 2021 Lexus ES 300h F Sport with around 30,000-50,000 miles typically sits around the \u00a324,000 mark. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. You might find Premium models slightly cheaper, and Takumi models a bit more expensive.",
         "runningCosts": "Running costs for the ES 300h are pretty good for a car of this size. You can expect around 48-50 mpg in real-world driving, which at current petrol prices (estimated \u00a31.50/litre), works out to roughly 14-15 pence per mile. Road tax (VED) for a hybrid registered after April 2017 is \u00a3190 per year. Insurance will vary, but budget for \u00a3600-\u00a31200 annually depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 24900,
+        "targetPrice": 24000,
         "trimReasoning": "The F Sport trim is our top pick for value. It strikes a great balance, adding a sportier look and feel with more aggressive styling, larger wheels, and a slightly firmer (but still comfortable) adaptive suspension. You also get a more advanced infotainment screen and sportier seats, making the cabin feel a bit more special without pushing the price into the top-tier Takumi bracket. It's the sweet spot for features and aesthetics."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "ES 300h Premium Pack",
           "priceNew": 38000,
-          "priceUsed": 23000
+          "priceUsed": 22150
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "ES 300h F Sport",
           "priceNew": 42000,
-          "priceUsed": 24900
+          "priceUsed": 24000
         },
         {
           "features": [
@@ -82,35 +82,35 @@
           ],
           "name": "ES 300h Takumi",
           "priceNew": 47000,
-          "priceUsed": 27500
+          "priceUsed": 26500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2600,
+        "annualProjectedLoss": 2500,
         "curve": [
           {
             "percentage": 100,
-            "value": 24900,
+            "value": 24000,
             "year": "2026"
           },
           {
             "percentage": 86.3,
-            "value": 21500,
+            "value": 20700,
             "year": "2027"
           },
           {
             "percentage": 75.5,
-            "value": 18800,
+            "value": 18100,
             "year": "2028"
           },
           {
             "percentage": 66.3,
-            "value": 16500,
+            "value": 15900,
             "year": "2029"
           },
           {
             "percentage": 58.2,
-            "value": 14500,
+            "value": 14000,
             "year": "2030"
           }
         ],
@@ -122,7 +122,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 24750,
+          "price": 23850,
           "source": "AutoTrader",
           "title": "2021 Lexus ES 300h F Sport E-CVT Euro 6 (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 22995,
+          "price": 22150,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Lexus ES 300h Premium Pack E-CVT Euro 6 (s/s) 4dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 27200,
+          "price": 26200,
           "source": "Independent Dealer",
           "title": "2021 Lexus ES 300h Takumi E-CVT Euro 6 (s/s) 4dr",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

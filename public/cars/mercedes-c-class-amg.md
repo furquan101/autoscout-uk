@@ -1,6 +1,6 @@
 # Mercedes C-Class AMG — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes C-Class AMG on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes C-Class AMG on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-c-class-amg
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-c-class-amg
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £25,000
+- **Target price**: £19,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Mercedes C-Class AMG Line is a fantastic choice if you're looking for a car 
 
 ## What you should pay
 
-Based on current UK market data for a 3-4 year old C220d AMG Line from 2021 with around 30-50k miles, you should be aiming to pay around £25,000. Prices can vary a bit depending on the exact trim (Premium or Premium Plus will be a bit more) and condition, but this is a strong benchmark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
+As a rough estimate, you should be aiming to pay around £19,000. Prices can vary a bit depending on the exact trim (Premium or Premium Plus will be a bit more) and condition, but this is a strong benchmark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a C220d AMG Line is pretty reasonable for a premium car. Fuel costs for 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| AMG Line | £38,000 | £23,500 | AMG body styling; 18-inch AMG alloy wheels; Artico leather upholstery |
-| AMG Line Premium | £40,000 | £25,000 | All AMG Line features plus:; 12.3-inch digital instrument display; 10.25-inch media display |
-| AMG Line Premium Plus | £43,000 | £27,000 | All AMG Line Premium features plus:; Burmester surround sound system; Panoramic sliding sunroof |
+| AMG Line | £38,000 | £17,850 | AMG body styling; 18-inch AMG alloy wheels; Artico leather upholstery |
+| AMG Line Premium | £40,000 | £19,000 | All AMG Line features plus:; 12.3-inch digital instrument display; 10.25-inch media display |
+| AMG Line Premium Plus | £43,000 | £20,500 | All AMG Line Premium features plus:; Burmester surround sound system; Panoramic sliding sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £25,000 | 100% |
-| 2027 | £22,000 | 88% |
-| 2028 | £19,800 | 80% |
-| 2029 | £18,018 | 72% |
-| 2030 | £16,576 | 66% |
+| 2026 | £19,000 | 100% |
+| 2027 | £16,700 | 88% |
+| 2028 | £15,050 | 80% |
+| 2029 | £13,700 | 72% |
+| 2030 | £12,600 | 66% |
 
 Buying a Mercedes C-Class at 3-4 years old (like a 2021 model today) is often the sweet spot for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new or nearly new.
 
-Total value lost since new: 34%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

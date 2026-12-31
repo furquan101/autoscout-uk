@@ -1,6 +1,6 @@
 # Suzuki SX4 S-Cross — Used Car Buying Guide
 
-AutoScout's analysis of the Suzuki SX4 S-Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Suzuki SX4 S-Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/suzuki-sx4-s-cross
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/suzuki-sx4-s-cross
 - **Ideal trim**: SZ5
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,292
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Suzuki SX4 S-Cross is a really sensible choice if you're looking for a pract
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Suzuki SX4 S-Cross SZ5 BoosterJet with around 30-50k miles typically sells for about £14,292. This is a strong price for a well-equipped, reliable crossover. Lower trims like the SZ-T or SZ4 will be a bit cheaper, but the SZ5 offers excellent value for the extra features you get.
+As a rough estimate, a 2021 Suzuki SX4 S-Cross SZ5 BoosterJet with around 30-50k miles typically sells for about £12,000. This is a strong price for a well-equipped, reliable crossover. Lower trims like the SZ-T or SZ4 will be a bit cheaper, but the SZ5 offers excellent value for the extra features you get.
 
 ## Which trim to buy
 
@@ -45,23 +45,23 @@ Fuel: With the 1.4 BoosterJet Mild Hybrid engine, you can expect around 50 mpg, 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SZ4 | £19,000 | £10,000 | 16-inch alloy wheels; DAB radio with Bluetooth; Cruise control |
-| SZ-T | £21,000 | £11,500 | 17-inch alloy wheels; Satellite navigation; Rear parking camera |
-| SZ5 | £23,000 | £13,000 | Leather upholstery; Panoramic sunroof; LED headlights |
+| SZ4 | £19,000 | £8,400 | 16-inch alloy wheels; DAB radio with Bluetooth; Cruise control |
+| SZ-T | £21,000 | £9,650 | 17-inch alloy wheels; Satellite navigation; Rear parking camera |
+| SZ5 | £23,000 | £10,900 | Leather upholstery; Panoramic sunroof; LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,292 | 100% |
-| 2027 | £12,863 | 90% |
-| 2028 | £11,705 | 81% |
-| 2029 | £10,768 | 75% |
-| 2030 | £10,014 | 70% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,800 | 90% |
+| 2028 | £9,850 | 81% |
+| 2029 | £9,050 | 75% |
+| 2030 | £8,400 | 70% |
 
 Buying a 2021 S-Cross in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and Suzuki's reputation for reliability helps it hold its value better than some rivals in the long run. You're buying into a stable part of its ownership cycle.
 
-Total value lost since new: 30%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

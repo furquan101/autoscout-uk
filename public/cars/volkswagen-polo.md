@@ -1,6 +1,6 @@
 # Volkswagen Polo — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Polo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Polo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-polo
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-polo
 - **Ideal trim**: SE
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,900
+- **Target price**: £9,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Polo is a fantastic choice if you're looking for a reliable, econ
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 3-4 year old Polo 1.0 TSI SE with around 30-50k miles typically sells for around £11,900. Used car prices have softened a bit since the pandemic peaks, so you're getting good value for a car that's still relatively new. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, so don't be afraid to negotiate.
+As a rough estimate, a 3-4 year old Polo 1.0 TSI SE with around 30-50k miles typically sells for around £9,500. Used car prices have softened a bit since the pandemic peaks, so you're getting good value for a car that's still relatively new. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, so don't be afraid to negotiate.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 1.0 TSI petrol Polo, you can expect fuel costs of around £0.16-£0.18 per
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £18,000 | £11,900 | 8-inch touchscreen infotainment system; Apple CarPlay/Android Auto; Air conditioning |
-| R-Line | £21,000 | £13,500 | R-Line exterior styling pack; Sportier seats; Digital Cockpit (digital instrument cluster) |
-| Match | £19,500 | £12,700 | Front and rear parking sensors; Automatic wipers; Power-folding door mirrors |
+| SE | £18,000 | £9,500 | 8-inch touchscreen infotainment system; Apple CarPlay/Android Auto; Air conditioning |
+| R-Line | £21,000 | £10,800 | R-Line exterior styling pack; Sportier seats; Digital Cockpit (digital instrument cluster) |
+| Match | £19,500 | £10,150 | Front and rear parking sensors; Automatic wipers; Power-folding door mirrors |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,900 | 0% |
-| 2027 | £10,800 | 9.2% |
-| 2028 | £9,900 | 16.9% |
-| 2029 | £9,200 | 22.7% |
-| 2030 | £8,600 | 27.7% |
+| 2026 | £9,500 | 0% |
+| 2027 | £8,600 | 9.2% |
+| 2028 | £7,900 | 16.9% |
+| 2029 | £7,350 | 22.7% |
+| 2030 | £6,850 | 27.7% |
 
 Buying a Polo that's 3-4 years old means you've let the first owner take the biggest hit on depreciation. The steepest part of the value curve has already passed, so your car will lose value at a slower rate compared to buying new. This makes a 2021 model a smart financial move for long-term ownership.
 
-Total value lost since new: 27.7%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

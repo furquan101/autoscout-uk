@@ -1,6 +1,6 @@
 # BMW 7 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 7 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 7 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-7-series
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-7-series
 - **Target mileage**: 40,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £29,489
+- **Target price**: £38,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The BMW 7 Series is a fantastic choice if you're looking for a lot of luxury, co
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 BMW 730d M Sport with around 30-50k miles typically sells for around £29,489. Luxury saloons like the 7 Series take a big hit in their first few years, which is great news for used buyers. You're getting a car that cost over £70,000 new for less than half its original price. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target.
+As a rough estimate, a 2021 BMW 730d M Sport with around 30-50k miles typically sells for around £38,000. Luxury saloons like the 7 Series take a big hit in their first few years, which is great news for used buyers. You're getting a car that cost over £70,000 new for less than half its original price. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ For a 730d, running costs are reasonable for a car of this calibre. Fuel will be
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 730d SE | £68,500 | £27,500 | Leather upholstery; Heated front seats; iDrive infotainment system with navigation |
-| 730d M Sport | £72,000 | £29,489 | M Sport aerodynamic body styling; 19-inch M light alloy wheels; Sport seats |
-| 740d xDrive M Sport | £78,500 | £34,500 | More powerful 3.0L twin-turbo diesel engine; xDrive all-wheel drive system; All M Sport features |
+| 730d SE | £68,500 | £35,450 | Leather upholstery; Heated front seats; iDrive infotainment system with navigation |
+| 730d M Sport | £72,000 | £38,000 | M Sport aerodynamic body styling; 19-inch M light alloy wheels; Sport seats |
+| 740d xDrive M Sport | £78,500 | £44,450 | More powerful 3.0L twin-turbo diesel engine; xDrive all-wheel drive system; All M Sport features |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £29,489 | 0% |
-| 2027 | £25,950 | 12% |
-| 2028 | £23,355 | 10% |
-| 2029 | £21,250 | 9% |
-| 2030 | £19,550 | 8% |
+| 2026 | £38,000 | 0% |
+| 2027 | £33,450 | 12% |
+| 2028 | £30,100 | 10% |
+| 2029 | £27,400 | 9% |
+| 2030 | £25,200 | 8% |
 
 Buying a 2021 7 Series in 2026 means you're letting someone else take the biggest hit on depreciation. Luxury cars lose a huge chunk of their value in the first 3-5 years. By buying at this age, you're getting a car that's still relatively modern and well-equipped, but at a significantly reduced price. While it will continue to depreciate, the rate slows down considerably, making it a much smarter financial move than buying new or nearly new.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

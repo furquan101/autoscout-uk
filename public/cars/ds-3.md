@@ -1,6 +1,6 @@
 # DS 3 — Used Car Buying Guide
 
-AutoScout's analysis of the DS 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the DS 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ds-3
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/ds-3
 
 50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,000
+- **Target price**: £13,250
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The DS 3 Crossback is a stylish and distinctive compact SUV that stands out from
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2022 DS 3 Crossback 1.2 PureTech Performance Line with around 30,000-50,000 miles should be around 
+As a rough estimate, a 2022 DS 3 Crossback 1.2 PureTech Performance Line with around 30,000-50,000 miles should be around 
 
 16,000. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. Be wary of anything significantly cheaper without a good reason.
 
@@ -55,19 +55,19 @@ For a 1.2 PureTech petrol model, you can expect around 45-55 mpg, which works ou
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Elegance PureTech 100 | £22,000 | £9,000 | 17-inch alloy wheels; Rear parking sensors; 7-inch touchscreen infotainment |
-| Performance Line PureTech 130 | £25,000 | £11,000 | 17-inch 'Dublin' alloy wheels; DS Matrix LED Vision headlights; Alcantara interior trim |
-| Ultra Prestige PureTech 130 | £28,000 | £13,000 | 18-inch 'Monza' alloy wheels; Full leather interior; Heated front seats |
+| Elegance PureTech 100 | £22,000 | £7,450 | 17-inch alloy wheels; Rear parking sensors; 7-inch touchscreen infotainment |
+| Performance Line PureTech 130 | £25,000 | £9,100 | 17-inch 'Dublin' alloy wheels; DS Matrix LED Vision headlights; Alcantara interior trim |
+| Ultra Prestige PureTech 130 | £28,000 | £10,750 | 18-inch 'Monza' alloy wheels; Full leather interior; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,000 | 100% |
-| 2027 | £14,400 | 90% |
-| 2028 | £13,100 | 81.9% |
-| 2029 | £12,050 | 75.3% |
-| 2030 | £11,200 | 70% |
+| 2026 | £13,250 | 100% |
+| 2027 | £11,950 | 90% |
+| 2028 | £10,850 | 81.9% |
+| 2029 | £10,000 | 75.3% |
+| 2030 | £9,300 | 70% |
 
 You're buying the DS 3 Crossback at a good point in its depreciation curve. The steepest drops in value happen in the first 2-3 years. By picking up a 3-4 year old model, you've let the first owner take the biggest hit. While it will continue to depreciate, the rate will be much slower, meaning you'll lose less money each year compared to buying new.
 

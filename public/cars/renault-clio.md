@@ -1,6 +1,6 @@
 # Renault Clio — Used Car Buying Guide
 
-AutoScout's analysis of the Renault Clio on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Renault Clio on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/renault-clio
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/renault-clio
 - **Ideal trim**: Iconic TCe 100
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,499
+- **Target price**: £9,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Look, I'm going to be straight with you: I really can't recommend the Renault Cl
 
 ## What you should pay
 
-The target price of £9,499 for a 2021 Iconic TCe 130 with 30-50k miles reflects the current market value, which is already significantly depreciated from new. However, this price doesn't account for the high likelihood of future repair costs. While it might seem like a good deal upfront, the total cost of ownership, including potential breakdowns and rapid depreciation, makes it a financially risky choice. Be prepared to haggle hard, as these cars can sit on forecourts due to their reputation.
+The target price of £9,500 for a 2021 Iconic TCe 130 with 30-50k miles reflects the current market value, which is already significantly depreciated from new. However, this price doesn't account for the high likelihood of future repair costs. While it might seem like a good deal upfront, the total cost of ownership, including potential breakdowns and rapid depreciation, makes it a financially risky choice. Be prepared to haggle hard, as these cars can sit on forecourts due to their reputation.
 
 ## Which trim to buy
 
@@ -57,15 +57,15 @@ Beyond standard servicing (which can be pricier at Renault main dealers), expect
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,499 | 0% |
-| 2027 | £8,074 | 15% |
-| 2028 | £7,105 | 25% |
-| 2029 | £6,253 | 34% |
-| 2030 | £5,502 | 42% |
+| 2026 | £9,500 | 0% |
+| 2027 | £8,050 | 15% |
+| 2028 | £7,100 | 25% |
+| 2029 | £6,250 | 34% |
+| 2030 | £5,500 | 42% |
 
 The Clio's depreciation curve is quite steep, especially in its early years. By 2026, a 2021 model has already lost a significant chunk of its value. While buying it at this point means you're past the initial steepest drop, its poor reliability reputation means it continues to depreciate faster than more dependable rivals. There isn't really a 'sweet spot' for value retention with the Clio; it's more about trying to minimise your losses.
 
-Total value lost since new: 42.07%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

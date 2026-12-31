@@ -1,6 +1,6 @@
 # DS 9 — Used Car Buying Guide
 
-AutoScout's analysis of the DS 9 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the DS 9 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ds-9
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ds-9
 - **Ideal trim**: Performance Line+
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £28,000
+- **Target price**: £26,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The DS 9 is a really interesting choice if you're looking for something a bit di
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 DS 9 E-TENSE 225 Performance Line+ with around 30-50k miles is typically trading for around £28,000. This price reflects its niche appeal and the general softening of the used car market. While it was significantly more expensive new, it now represents excellent value for a car with such a premium feel and advanced powertrain.
+As a rough estimate, a 2022 DS 9 E-TENSE 225 Performance Line+ with around 30-50k miles is typically trading for around £26,000. This price reflects its niche appeal and the general softening of the used car market. While it was significantly more expensive new, it now represents excellent value for a car with such a premium feel and advanced powertrain.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for the DS 9 E-TENSE 225 can be very reasonable if you make the mo
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Performance Line+ E-TENSE 225 | £45,000 | £28,000 | 19-inch alloy wheels; Alcantara interior trim; DS Active Scan Suspension |
-| Rivoli+ E-TENSE 225 | £48,500 | £30,500 | 20-inch alloy wheels; Leather upholstery; Ventilated and massaging front seats |
-| Opera+ E-TENSE 225 | £52,000 | £33,500 | Nappa leather upholstery; Rear reclining seats with massage function; Advanced safety pack |
+| Performance Line+ E-TENSE 225 | £45,000 | £26,000 | 19-inch alloy wheels; Alcantara interior trim; DS Active Scan Suspension |
+| Rivoli+ E-TENSE 225 | £48,500 | £28,300 | 20-inch alloy wheels; Leather upholstery; Ventilated and massaging front seats |
+| Opera+ E-TENSE 225 | £52,000 | £31,100 | Nappa leather upholstery; Rear reclining seats with massage function; Advanced safety pack |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,000 | 100% |
-| 2027 | £24,640 | 88% |
-| 2028 | £22,176 | 79.2% |
-| 2029 | £20,180 | 72.1% |
-| 2030 | £18,566 | 66.3% |
+| 2026 | £26,000 | 100% |
+| 2027 | £22,900 | 88% |
+| 2028 | £20,600 | 79.2% |
+| 2029 | £18,750 | 72.1% |
+| 2030 | £17,250 | 66.3% |
 
 Buying a DS 9 now, around 3-4 years old, is a fantastic sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down considerably, allowing you to enjoy a premium, distinctive car for a fraction of its new price and retain more of its value over your ownership period.
 

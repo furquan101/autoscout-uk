@@ -1,6 +1,6 @@
 # BMW i5 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW i5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW i5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-i5
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-i5
 - **Ideal trim**: eDrive40 M Sport
 - **Target mileage**: 15,000–30,000 miles
 - **Max previous owners**: 2
-- **Target price**: £38,995
+- **Target price**: £45,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW i5 is a fantastic choice if you're looking for a premium, executive elec
 
 ## What you should pay
 
-The used EV market has seen some significant price adjustments recently, and premium models like the i5, despite being relatively new, are not immune. A 2024 BMW i5 eDrive40 M Sport, which would have cost around £70,000 new, is projected to be available for around £38,995 by early 2026. This represents a substantial depreciation of over 40% in just two years, making it an attractive proposition for buyers looking to get into a high-end EV at a much more accessible price point. This steep initial drop means you're letting the first owner take the biggest hit.
+The used EV market has seen some significant price adjustments recently, and premium models like the i5, despite being relatively new, are not immune. A 2024 BMW i5 eDrive40 M Sport, which would have cost around £70,000 new, is projected to be available for around £45,000 by early 2026. This represents a substantial depreciation of over 40% in just two years, making it an attractive proposition for buyers looking to get into a high-end EV at a much more accessible price point. This steep initial drop means you're letting the first owner take the biggest hit.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an i5 can be very cost-effective, especially if you can charge at home. 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| eDrive40 Sport Edition | £67,000 | £36,000 | BMW Curved Display; Sport seats; 19-inch alloy wheels |
-| eDrive40 M Sport | £70,000 | £38,995 | M Sport styling package; M Sport suspension; 20-inch M light alloy wheels |
-| M60 xDrive | £98,000 | £58,800 | Dual-motor all-wheel drive; 601 hp; Adaptive M Suspension Professional |
+| eDrive40 Sport Edition | £67,000 | £41,550 | BMW Curved Display; Sport seats; 19-inch alloy wheels |
+| eDrive40 M Sport | £70,000 | £45,000 | M Sport styling package; M Sport suspension; 20-inch M light alloy wheels |
+| M60 xDrive | £98,000 | £67,850 | Dual-motor all-wheel drive; 601 hp; Adaptive M Suspension Professional |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £38,995 | 0% |
-| 2027 | £34,700 | 11% |
-| 2028 | £30,900 | 21% |
-| 2029 | £27,500 | 29% |
-| 2030 | £24,500 | 37% |
+| 2026 | £45,000 | 0% |
+| 2027 | £40,050 | 11% |
+| 2028 | £35,650 | 21% |
+| 2029 | £31,750 | 29% |
+| 2030 | £28,250 | 37% |
 
 Buying a 2024 BMW i5 in early 2026 puts you in a sweet spot where the initial, steepest depreciation has already occurred. The car will have lost a significant chunk of its new value, meaning you're getting a nearly new, high-tech luxury EV for a much more palatable price. While it will continue to depreciate, the rate should slow down considerably compared to its first two years on the road.
 
-Total value lost since new: 65%.
+Total value lost since new: 36%.
 
 ## Alternatives to consider
 

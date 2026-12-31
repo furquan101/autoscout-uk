@@ -1,6 +1,6 @@
 # Leapmotor C10 — Used Car Buying Guide
 
-AutoScout's analysis of the Leapmotor C10 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Leapmotor C10 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/leapmotor-c10
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/leapmotor-c10
 - **Ideal trim**: Premium
 - **Target mileage**: Under 10,000 miles
 - **Max previous owners**: 1
-- **Target price**: £22,000
+- **Target price**: £25,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/leapmotor-c10
 
 ## What you should pay
 
-The Leapmotor C10 is very new to the UK market, so used prices are still establishing themselves. Based on the current market for new Chinese EVs and applying a typical initial depreciation, you should aim to pay between £17,600 and £26,400 for a nearly-new 2025 model. This wider range accounts for the limited data and the general volatility in the used EV market following recent price adjustments across the industry.
+The Leapmotor C10 is very new to the UK market, so used prices are still establishing themselves. Based on the current market for new Chinese EVs and applying a typical initial depreciation, you should aim to pay between £20,000 and £30,000 for a nearly-new 2025 model. This wider range accounts for the limited data and the general volatility in the used EV market following recent price adjustments across the industry.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an electric car like the C10 can be very cost-effective, especially if y
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Standard | £29,000 | £19,000 | 18-inch alloy wheels; LED headlights; 10.25-inch infotainment screen |
-| Premium | £33,000 | £22,000 | 19-inch alloy wheels; Panoramic sunroof; Heated front seats |
-| Luxury | £37,000 | £25,000 | 20-inch alloy wheels; Ventilated front seats; Premium sound system |
+| Standard | £29,000 | £21,600 | 18-inch alloy wheels; LED headlights; 10.25-inch infotainment screen |
+| Premium | £33,000 | £25,000 | 19-inch alloy wheels; Panoramic sunroof; Heated front seats |
+| Luxury | £37,000 | £28,400 | 20-inch alloy wheels; Ventilated front seats; Premium sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,000 | 0% |
-| 2027 | £18,040 | 18% |
-| 2028 | £15,334 | 30% |
-| 2029 | £13,494 | 38.6% |
-| 2030 | £12,145 | 44.8% |
+| 2026 | £25,000 | 0% |
+| 2027 | £20,500 | 18% |
+| 2028 | £17,450 | 30% |
+| 2029 | £15,350 | 38.6% |
+| 2030 | £13,800 | 44.8% |
 
 For a new brand like Leapmotor, the initial depreciation can be quite steep as the market gets used to it. The sweet spot for buying used is likely in its first year or two (i.e., 2025-2026 models) where you benefit from the initial drop in value. For selling, holding onto it for 3-5 years might see the steepest part of the curve flatten out, but expect significant value loss in the first few years. Given the rapid evolution of EV tech, newer models might impact resale value down the line.
 
-Total value lost since new: 44.8%.
+Total value lost since new: 24%.
 
 ## Alternatives to consider
 

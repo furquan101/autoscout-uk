@@ -33,9 +33,9 @@
         "idealTrim": "S Line",
         "maxOwners": 2,
         "modelReasoning": "The Audi Q5 is a fantastic choice if you're looking for a premium SUV that blends comfort, practicality, and a touch of luxury. It feels solid and well-built, offers a smooth ride, and the interior quality is top-notch. The 2.0 TDI engine (like the 40 TDI) is a popular and efficient choice, offering a good balance of power and economy for UK roads, especially if you do a mix of motorway and urban driving. It's a reliable workhorse and holds its value reasonably well for a premium brand.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Audi Q5 40 TDI S Line with around 30-50k miles typically sells for around \u00a323,360. Prices have softened a bit since the pandemic peaks, so you're getting good value for a premium SUV. Expect to pay slightly less for a Sport trim and a bit more for a Black Edition or if it has desirable optional extras.",
+        "priceAnalysis": "As a rough estimate, a 2020 Audi Q5 40 TDI S Line with around 30-50k miles typically sells for around \u00a320,500. Prices have softened a bit since the pandemic peaks, so you're getting good value for a premium SUV. Expect to pay slightly less for a Sport trim and a bit more for a Black Edition or if it has desirable optional extras.",
         "runningCosts": "Running a 2020 Audi Q5 40 TDI will involve a few key costs. Fuel will be around 20-22p per mile, based on current diesel prices and real-world MPG. Road tax (VED) for a 2020 model will be \u00a3190 per year from 2026 onwards, as it will have passed its 5-year premium tax period. Insurance can vary widely but budget roughly \u00a3600-\u00a31200 annually depending on your personal circumstances. Servicing costs can be higher than mainstream brands, so budget \u00a3300-\u00a3600 per year for routine maintenance, potentially more for larger services or unexpected repairs. Overall, it's a premium car, so expect premium running costs, though the diesel engine helps with fuel efficiency.",
-        "targetPrice": 23360,
+        "targetPrice": 20500,
         "trimReasoning": "The S Line trim is definitely the sweet spot for the Q5. It gives you that sporty, aggressive look with the S Line exterior styling and larger alloy wheels, without going overboard on price like the Black Edition. You also get a great set of features like sport seats, LED headlights, and the excellent MMI Navigation Plus system, making it feel properly premium. It's also the most popular trim, which helps with resale value down the line."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport",
           "priceNew": 40500,
-          "priceUsed": 21500
+          "priceUsed": 18850
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "S Line",
           "priceNew": 43500,
-          "priceUsed": 23360
+          "priceUsed": 20500
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Black Edition",
           "priceNew": 46500,
-          "priceUsed": 25800
+          "priceUsed": 22650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1471.25,
+        "annualProjectedLoss": 1288,
         "curve": [
           {
             "percentage": 100,
-            "value": 23360,
+            "value": 20500,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 21725,
+            "value": 19050,
             "year": "2027"
           },
           {
             "percentage": 86.5,
-            "value": 20204,
+            "value": 17750,
             "year": "2028"
           },
           {
             "percentage": 80.4,
-            "value": 18790,
+            "value": 16500,
             "year": "2029"
           },
           {
             "percentage": 74.8,
-            "value": 17475,
+            "value": 15350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2020 Q5 in 2026 means you're picking it up after its steepest depreciation curve has already passed. New cars lose a huge chunk of their value in the first 3-4 years. By buying a 6-year-old model, you're getting a premium SUV at a significantly reduced price, and its future depreciation will be much slower, making it a smarter financial move.",
-        "totalValueLostPercent": 25.19
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 22995,
+          "price": 20200,
           "source": "AutoTrader",
           "title": "2020 Audi Q5 2.0 TDI S Line S Tronic quattro",
           "url": "https://www.autotrader.co.uk/car-details/2020/audi-q5-s-line-tdi-quattro"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 23450,
+          "price": 20600,
           "source": "Motors.co.uk",
           "title": "Audi Q5 40 TDI quattro S Line 5dr S Tronic",
           "url": "https://www.motors.co.uk/car-details/2020/audi-q5-s-line-tdi-quattro"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 23999,
+          "price": 21050,
           "source": "Independent Dealer",
           "title": "2020 Audi Q5 40 TDI S Line Auto quattro",
           "url": "https://www.independentdealer.co.uk/car-details/2020/audi-q5-s-line-tdi-quattro"

@@ -32,9 +32,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 3,
         "modelReasoning": "The Mercedes GLE Coupe is a fantastic choice if you're looking for a luxury SUV with a sporty, distinctive look. It blends the practicality of an SUV with the sleek lines of a coupe, offering a high-quality interior, comfortable ride, and powerful engine options. It's a premium badge that holds its value reasonably well for its class, especially after the initial depreciation hit.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mercedes GLE 350d AMG Line with typical mileage (30-50k) should realistically cost around \u00a334,995. Prices can vary by a few thousand depending on exact mileage, condition, and specific optional extras, but this is a solid target.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mercedes GLE 350d AMG Line with typical mileage (30-50k) should realistically cost around \u00a335,000. Prices can vary by a few thousand depending on exact mileage, condition, and specific optional extras, but this is a solid target.",
         "runningCosts": "Fuel: For the 350d diesel, expect around 18-20p per mile for fuel, based on current diesel prices and 35-40 mpg. VED (Road Tax): For a 2021 model, you'll pay \u00a3580 for 2026 (due to the premium car tax for vehicles over \u00a340k new), then it drops to the standard \u00a3190 annually from 2027. Insurance: Expect \u00a3800-\u00a31500+ per year, depending on your age, location, and driving history. Servicing: Mercedes main dealer servicing can be quite expensive, so many owners opt for reputable independent specialists to save money.",
-        "targetPrice": 34995,
+        "targetPrice": 35000,
         "trimReasoning": "The AMG Line trim is definitely the one to go for. It gives you all the sporty looks and upgraded interior touches that make the GLE Coupe so desirable, like the aggressive body kit and larger alloy wheels, without pushing the price up too much for the more powerful (and thirstier) AMG engines. It's a great balance of style, features, and running costs."
       },
       "dataConfidence": {
@@ -90,31 +90,31 @@
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2600,
+        "annualProjectedLoss": 2625,
         "curve": [
           {
             "percentage": 100,
-            "value": 34995,
+            "value": 35000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 31495,
+            "value": 31500,
             "year": "2027"
           },
           {
             "percentage": 81.9,
-            "value": 28660,
+            "value": 28650,
             "year": "2028"
           },
           {
             "percentage": 75.3,
-            "value": 26367,
+            "value": 26350,
             "year": "2029"
           },
           {
             "percentage": 70.1,
-            "value": 24521,
+            "value": 24500,
             "year": "2030"
           }
         ],
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 32995,
+          "price": 33000,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Mercedes-Benz GLE 350d 4MATIC AMG Line 5dr Diesel Auto",
           "url": "https://www.motors.co.uk/car-details/2020XXXXXXXXXXX"

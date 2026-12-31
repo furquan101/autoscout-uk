@@ -1,6 +1,6 @@
 # Range Rover Sport — Used Car Buying Guide
 
-AutoScout's analysis of the Range Rover Sport on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Range Rover Sport on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/range-rover-sport
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/range-rover-sport
 - **Ideal trim**: HSE
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £32,995
+- **Target price**: £32,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Range Rover Sport is a fantastic choice if you're looking for a blend of lux
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Range Rover Sport HSE D250 with around 30-50k miles typically sells for around £32,995. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras. This model year represents a sweet spot, having taken the initial depreciation hit but still feeling modern and having plenty of life left.
+As a rough estimate, a 2021 Range Rover Sport HSE D250 with around 30-50k miles typically sells for around £32,500. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras. This model year represents a sweet spot, having taken the initial depreciation hit but still feeling modern and having plenty of life left.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running a Range Rover Sport isn't cheap, but it's manageable for a luxury SUV. F
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE D250 | £62,000 | £29,000 | Leather seats; Satellite navigation; Front and rear parking sensors |
-| HSE D250 | £68,000 | £34,000 | Heated front and rear leather seats; Meridian sound system; Larger alloy wheels (typically 20-21 inch) |
-| Autobiography D300 | £80,000 | £42,000 | Perforated Windsor leather seats (often heated, cooled, massage function); Advanced driver assistance systems; Configurable ambient interior lighting |
+| SE D250 | £62,000 | £28,550 | Leather seats; Satellite navigation; Front and rear parking sensors |
+| HSE D250 | £68,000 | £33,500 | Heated front and rear leather seats; Meridian sound system; Larger alloy wheels (typically 20-21 inch) |
+| Autobiography D300 | £80,000 | £41,350 | Perforated Windsor leather seats (often heated, cooled, massage function); Advanced driver assistance systems; Configurable ambient interior lighting |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £32,995 | 100% |
-| 2027 | £29,000 | 87.9% |
-| 2028 | £25,500 | 77.3% |
-| 2029 | £22,500 | 68.2% |
-| 2030 | £19,500 | 59.1% |
+| 2026 | £32,500 | 100% |
+| 2027 | £28,550 | 87.9% |
+| 2028 | £25,100 | 77.3% |
+| 2029 | £22,150 | 68.2% |
+| 2030 | £19,200 | 59.1% |
 
 The sweet spot for buying a used Range Rover Sport is typically when it's 3-5 years old. At this point, the steepest part of the depreciation curve has passed, and you can get a well-equipped model for significantly less than new. Selling it after 2-3 years of ownership will still incur a notable loss, but it won't be as dramatic as the initial years. The 2021 model falls perfectly into this sweet spot.
 

@@ -1,6 +1,6 @@
 # Audi S5 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi S5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi S5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-s5
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-s5
 - **Target mileage**: 35,000
 –45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £32,595
+- **Target price**: £23,000
 
 ## Why this model
 
@@ -19,8 +19,8 @@ The Audi S5 Sportback is a fantastic blend of performance, luxury, and everyday 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2020 Audi S5 Sportback 3.0 TDI with around 30,000-50,000 miles typically sells for around 
-£32,595. Prices can vary by a few thousand pounds depending on specific mileage, condition, optional extras, and dealer type. Always aim to negotiate slightly below the asking price, especially for private sales.
+As a rough estimate, a well-maintained 2020 Audi S5 Sportback 3.0 TDI with around 30,000-50,000 miles typically sells for around 
+£23,000. Prices can vary by a few thousand pounds depending on specific mileage, condition, optional extras, and dealer type. Always aim to negotiate slightly below the asking price, especially for private sales.
 
 ## Which trim to buy
 
@@ -58,19 +58,19 @@ For a 3.0 TDI diesel, you're looking at fuel costs of around 18-20p per mile, as
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S5 Coupe | £48,000 | £31,500 | Quattro all-wheel drive; S Sport suspension; LED headlights |
-| S5 Sportback | £49,000 | £32,595 | Quattro all-wheel drive; S Sport suspension; LED headlights |
-| S5 Cabriolet | £52,000 | £34,000 | Quattro all-wheel drive; S Sport suspension; LED headlights |
+| S5 Coupe | £48,000 | £22,250 | Quattro all-wheel drive; S Sport suspension; LED headlights |
+| S5 Sportback | £49,000 | £23,000 | Quattro all-wheel drive; S Sport suspension; LED headlights |
+| S5 Cabriolet | £52,000 | £24,000 | Quattro all-wheel drive; S Sport suspension; LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £32,595 | 100% |
-| 2027 | £29,000 | 89% |
-| 2028 | £26,400 | 81% |
-| 2029 | £24,300 | 74% |
-| 2030 | £22,600 | 69% |
+| 2026 | £23,000 | 100% |
+| 2027 | £20,450 | 89% |
+| 2028 | £18,650 | 81% |
+| 2029 | £17,150 | 74% |
+| 2030 | £15,950 | 69% |
 
 Buying a 2020 S5 means you're letting the first owner take the biggest hit of depreciation. The steepest part of the depreciation curve has already passed, so while it will continue to lose value, the rate of loss will be much slower than if you bought it new. This makes a 3-4 year old S5 a 'sweet spot' for value retention.
 

@@ -1,6 +1,6 @@
 # Renault Megane E-Tech — Used Car Buying Guide
 
-AutoScout's analysis of the Renault Megane E-Tech on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Renault Megane E-Tech on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/renault-megane-e-tech
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/renault-megane-e-tech
 - **Ideal trim**: Techno 40kWh
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,000
+- **Target price**: £17,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Renault Megane E-Tech is a fantastic choice if you're looking for a stylish,
 
 ## What you should pay
 
-Based on the current UK used market (February 2026), a 2022 Renault Megane E-Tech Techno 40kWh with 30,000-50,000 miles should be around £15,000. This price reflects the general softening of the used EV market. The 38kWh usable battery, with its liquid cooling, is a key factor in its long-term value, as it helps maintain battery health (SoH). Expect a 2022 model to have around 91-93% State of Health (SoH) by 2026, which is excellent for its age. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras.
+As a rough estimate, a 2022 Renault Megane E-Tech Techno 40kWh with 30,000-50,000 miles should be around £17,250. This price reflects the general softening of the used EV market. The 38kWh usable battery, with its liquid cooling, is a key factor in its long-term value, as it helps maintain battery health (SoH). Expect a 2022 model to have around 91-93% State of Health (SoH) by 2026, which is excellent for its age. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an electric car like the Megane E-Tech is generally very cheap, especial
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Equilibre 40kWh | £34,000 | £13,500 | 9-inch infotainment screen; 18-inch alloy wheels; LED headlights |
-| Techno 40kWh | £36,000 | £15,000 | 12-inch infotainment screen; Adaptive cruise control; Reversing camera |
-| Iconic 60kWh | £40,000 | £18,000 | Harman Kardon sound system; 360-degree camera; Advanced driver assistance systems |
+| Equilibre 40kWh | £34,000 | £15,500 | 9-inch infotainment screen; 18-inch alloy wheels; LED headlights |
+| Techno 40kWh | £36,000 | £17,250 | 12-inch infotainment screen; Adaptive cruise control; Reversing camera |
+| Iconic 60kWh | £40,000 | £20,700 | Harman Kardon sound system; 360-degree camera; Advanced driver assistance systems |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,000 | 0% |
-| 2027 | £12,500 | 16.7% |
-| 2028 | £10,500 | 16% |
-| 2029 | £9,000 | 14.3% |
-| 2030 | £7,800 | 13.3% |
+| 2026 | £17,250 | 0% |
+| 2027 | £14,350 | 16.7% |
+| 2028 | £12,050 | 16% |
+| 2029 | £10,350 | 14.3% |
+| 2030 | £8,950 | 13.3% |
 
 The sweet spot for buying a used Megane E-Tech is right now, for a 2022 model. EVs have seen significant depreciation in the last year, making them much more affordable. By buying a 3-4 year old model, you let the first owner take the biggest hit on depreciation. While it will continue to lose value, the rate should slow down, offering a good balance between initial cost and future resale value.
 
-Total value lost since new: 48%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

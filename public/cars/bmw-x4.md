@@ -1,6 +1,6 @@
 # BMW X4 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW X4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW X4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-x4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-x4
 - **Ideal trim**: xDrive30d M Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £28,740
+- **Target price**: £27,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW X4 is a fantastic choice if you're looking for something that stands out
 
 ## What you should pay
 
-Based on current UK market data for a 3-4 year old BMW X4 xDrive30d M Sport with 30-50k miles, a fair price is around £28,740. You might see prices vary by a few thousand pounds depending on the exact mileage, condition, and optional extras fitted. Always haggle a bit, but this figure gives you a solid benchmark.
+As a rough estimate, a fair price is around £27,500. You might see prices vary by a few thousand pounds depending on the exact mileage, condition, and optional extras fitted. Always haggle a bit, but this figure gives you a solid benchmark.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ For the xDrive30d diesel, you're looking at fuel costs of about £0.16 per mile,
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| xLine | £48,000 | £26,000 | Leather upholstery; BMW Navigation System; Front and rear parking sensors |
-| M Sport | £52,000 | £29,500 | M Sport exterior styling package; M Sport suspension; Larger M Sport alloy wheels |
-| M40d | £62,000 | £37,000 | More powerful engine (326 hp); M Sport differential; Adaptive M suspension |
+| xLine | £48,000 | £24,900 | Leather upholstery; BMW Navigation System; Front and rear parking sensors |
+| M Sport | £52,000 | £28,250 | M Sport exterior styling package; M Sport suspension; Larger M Sport alloy wheels |
+| M40d | £62,000 | £35,400 | More powerful engine (326 hp); M Sport differential; Adaptive M suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,740 | 0% |
-| 2027 | £25,866 | 10% |
-| 2028 | £23,279 | 20% |
-| 2029 | £20,951 | 30% |
-| 2030 | £18,856 | 34% |
+| 2026 | £27,500 | 0% |
+| 2027 | £24,750 | 10% |
+| 2028 | £22,250 | 20% |
+| 2029 | £20,050 | 30% |
+| 2030 | £18,050 | 34% |
 
 Buying a 3-4 year old X4 like a 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much more financially sensible purchase. You get a relatively modern car with most of its life ahead of it, without paying the hefty new car premium.
 

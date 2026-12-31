@@ -1,6 +1,6 @@
 # Volkswagen ID.7 — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen ID.7 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen ID.7 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-id7
 
@@ -18,7 +18,7 @@ The Volkswagen ID.7 is a fantastic choice if you're looking for a comfortable, s
 
 ## What you should pay
 
-The used EV market has seen significant adjustments, with a typical 3-4 year old mid-trim EV now around £30,744. The ID.7, being a newer (2024 model in 2026) and more premium offering, commands a higher price. However, it still reflects the overall market softening, offering good value compared to its new price of over £50,000. Our target price of £35,500 for a 2024 Pro Match reflects this market reality, offering a substantial saving over new.
+The used EV market has seen significant adjustments, with a typical 3-4 year old mid-trim EV now around £38,000. The ID.7, being a newer (2024 model in 2026) and more premium offering, commands a higher price. However, it still reflects the overall market softening, offering good value compared to its new price of over £50,000. Our target price of £35,500 for a 2024 Pro Match reflects this market reality, offering a substantial saving over new.
 
 ## Which trim to buy
 

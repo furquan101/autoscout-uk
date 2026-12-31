@@ -1,6 +1,6 @@
 # Audi S4 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi S4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi S4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-s4
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-s4
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £27,600
+- **Target price**: £24,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Audi S4 is a fantastic choice if you're after a performance car that's also 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2020 Audi S4 Avant 3.0 TDI with around 30-50k miles typically sells for around £27,600. Prices can vary by a few thousand pounds depending on the exact trim, optional extras, and overall condition. Our target price reflects a well-maintained example of the popular S4 trim.
+As a rough estimate, a 2020 Audi S4 Avant 3.0 TDI with around 30-50k miles typically sells for around £24,500. Prices can vary by a few thousand pounds depending on the exact trim, optional extras, and overall condition. Our target price reflects a well-maintained example of the popular S4 trim.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an S4 isn't cheap, but it's manageable for a performance car. Fuel will 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S4 | £48,000 | £27,600 | 19-inch alloy wheels; LED headlights; Sports suspension |
-| Black Edition | £52,000 | £30,100 | All S4 features plus:; 20-inch '5-V-spoke' design alloy wheels in matt titanium look; Black styling pack (grille, window surrounds, door mirrors) |
-| Vorsprung | £58,000 | £32,600 | All Black Edition features plus:; Matrix LED headlights with dynamic indicators; Head-up display |
+| S4 | £48,000 | £24,500 | 19-inch alloy wheels; LED headlights; Sports suspension |
+| Black Edition | £52,000 | £26,700 | All S4 features plus:; 20-inch '5-V-spoke' design alloy wheels in matt titanium look; Black styling pack (grille, window surrounds, door mirrors) |
+| Vorsprung | £58,000 | £28,950 | All Black Edition features plus:; Matrix LED headlights with dynamic indicators; Head-up display |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £27,600 | 100% |
-| 2027 | £24,840 | 90% |
-| 2028 | £22,356 | 81% |
-| 2029 | £20,090 | 73% |
-| 2030 | £18,081 | 65.7% |
+| 2026 | £24,500 | 100% |
+| 2027 | £22,050 | 90% |
+| 2028 | £19,850 | 81% |
+| 2029 | £17,850 | 73% |
+| 2030 | £16,050 | 65.7% |
 
 Buying a 2020 S4 means you're getting a car that's already taken the biggest hit in depreciation. It's typically 3-4 years old, so the initial steep drop in value from new has already occurred. From this point, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying a newer model, making it a smart financial move.
 
-Total value lost since new: 34.3%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

@@ -32,9 +32,9 @@
         "idealTrim": "M3 Competition",
         "maxOwners": 3,
         "modelReasoning": "The BMW M3 is an iconic performance saloon, offering an exhilarating driving experience with a powerful engine, precise handling, and a surprisingly practical interior. The G80 generation (2021 onwards) brought a significant leap in technology and performance, making it a fantastic choice for someone who wants a car that can thrill on a B-road and still be comfortable for daily driving. It's a proper driver's car with a strong enthusiast following, which helps with resale value.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW M3 Competition with around 30,000-50,000 miles typically sells for around \u00a356,800. Prices can vary by a few thousand pounds depending on specific options, condition, and seller. This price reflects a significant drop from new, making it a sweet spot for value without being too old.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW M3 Competition with around 30,000-50,000 miles typically sells for around \u00a341,000. Prices can vary by a few thousand pounds depending on specific options, condition, and seller. This price reflects a significant drop from new, making it a sweet spot for value without being too old.",
         "runningCosts": "Running an M3 isn't cheap, but it's part of the performance car ownership experience. Fuel costs will be around \u00a30.24 per mile, assuming 28 MPG and petrol at \u00a31.50/litre. Road tax (VED) for a 2021 model will be \u00a3580 per year (\u00a3190 standard plus \u00a3390 premium car supplement) for the first five years from registration. Insurance will be substantial, likely ranging from \u00a31,000 to \u00a32,500+ annually, depending on your age, postcode, and driving history. Servicing and consumables like tyres and brakes will also be more expensive than a standard car.",
-        "targetPrice": 56800,
+        "targetPrice": 41000,
         "trimReasoning": "The M3 Competition is the sweet spot in the range. It offers a noticeable bump in horsepower over the standard M3, along with a more aggressive suspension setup and usually better standard equipment. While the xDrive (all-wheel drive) version offers incredible traction, the rear-wheel-drive Competition still delivers that classic M3 feel and is often slightly more affordable on the used market, offering the best blend of performance and value for money."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "M3 (Standard)",
           "priceNew": 75000,
-          "priceUsed": 52000
+          "priceUsed": 37550
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "M3 Competition",
           "priceNew": 78000,
-          "priceUsed": 56800
+          "priceUsed": 41000
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "M3 Competition xDrive",
           "priceNew": 80500,
-          "priceUsed": 60000
+          "priceUsed": 43300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4362.5,
+        "annualProjectedLoss": 3150,
         "curve": [
           {
             "percentage": 100,
-            "value": 56800,
+            "value": 41000,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 50552,
+            "value": 36500,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 45992,
+            "value": 33200,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 42312,
+            "value": 30550,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 39350,
+            "value": 28400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 M3 in 2026 means you're getting a car that's already taken its biggest depreciation hit. The initial steep drop from new has passed, and while it will continue to depreciate, the rate will be slower. This allows you to enjoy a relatively modern M car without paying the premium for a brand new or nearly new model, offering a good balance of value and remaining lifespan.",
-        "totalValueLostPercent": 30.7
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 55995,
+          "price": 40400,
           "source": "AutoTrader",
           "title": "2021 BMW M3 Competition 3.0 BiTurbo Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 57850,
+          "price": 41750,
           "source": "Motors.co.uk Dealer",
           "title": "2021 BMW M3 3.0 Competition Auto (510ps)",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 54999,
+          "price": 39700,
           "source": "Independent Dealer",
           "title": "2021 BMW M3 Competition Saloon 4dr Petrol Auto",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

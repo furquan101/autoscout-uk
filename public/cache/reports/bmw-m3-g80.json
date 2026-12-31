@@ -34,9 +34,9 @@
         "idealTrim": "Competition",
         "maxOwners": 2,
         "modelReasoning": "The G80 generation BMW M3, especially the 2021 model, is a fantastic choice if you're looking for a serious performance car that can also be used daily. It offers incredible power, sharp handling, and a surprisingly comfortable ride for a car of its calibre. BMW has really refined the M3 into a true all-rounder, blending supercar performance with executive saloon practicality. Buying a 2021 model means you're past the steepest part of its depreciation curve, getting a lot of car for your money.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 BMW M3 Competition with 30,000-50,000 miles typically sells for around \u00a356,800. Prices can vary by a few thousand pounds depending on specific options, condition, and exact mileage. Be prepared for some negotiation, but don't expect huge discounts on such a desirable model.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW M3 Competition with 30,000-50,000 miles typically sells for around \u00a341,000. Prices can vary by a few thousand pounds depending on specific options, condition, and exact mileage. Be prepared for some negotiation, but don't expect huge discounts on such a desirable model.",
         "runningCosts": "Running an M3 isn't cheap, but you know that going in! Fuel costs will be significant; at around 27.7 mpg and current petrol prices, expect to pay roughly 24.8p per mile, or about \u00a32,480 for 10,000 miles a year. Road tax (VED) for a 2021 model over \u00a340k new will be \u00a3585 per year for the first five years from registration, then \u00a3195 annually. Insurance will be high, likely in the \u00a31,500-\u00a33,000+ range depending on your age, location, and driving history. Servicing is specialist and can cost \u00a3500-\u00a31,000+ annually, and performance tyres are very expensive and wear quickly. Budget \u00a34,000-\u00a36,000+ annually for all running costs.",
-        "targetPrice": 56800,
+        "targetPrice": 41000,
         "trimReasoning": "The Competition trim is definitely the one to go for. It offers a significant power bump over the standard M3 (510 PS vs 480 PS), along with an M Sport exhaust, specific 19/20-inch alloy wheels, and a few other performance enhancements as standard. It's the most popular and sought-after variant, meaning better resale value down the line and a wider selection on the used market. You get the full M3 experience without needing to tick too many extra option boxes."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "M3 (Base)",
           "priceNew": 75000,
-          "priceUsed": 51000
+          "priceUsed": 36800
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "M3 Competition",
           "priceNew": 78000,
-          "priceUsed": 56800
+          "priceUsed": 41000
         },
         {
           "features": [
@@ -85,35 +85,35 @@
           ],
           "name": "M3 Competition with M Pro Pack",
           "priceNew": 85000,
-          "priceUsed": 62000
+          "priceUsed": 44750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4571,
+        "annualProjectedLoss": 3300,
         "curve": [
           {
             "percentage": 100,
-            "value": 56800,
+            "value": 41000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 51120,
+            "value": 36900,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 46008,
+            "value": 33200,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 41867,
+            "value": 30200,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 38517,
+            "value": 27800,
             "year": "2030"
           }
         ],
@@ -125,7 +125,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 55995,
+          "price": 40400,
           "source": "AutoTrader",
           "title": "2021 BMW M3 Competition 3.0 510 Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101231234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 57450,
+          "price": 41450,
           "source": "Motors.co.uk Dealer",
           "title": "2021 BMW M3 Competition 3.0 M Steptronic",
           "url": "https://www.motors.co.uk/car-details/202102011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 54999,
+          "price": 39700,
           "source": "Independent Dealer",
           "title": "2021 BMW M3 Competition 510hp Automatic",
           "url": "https://www.cargurus.co.uk/car-details/202103011234567"

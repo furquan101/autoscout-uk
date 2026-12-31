@@ -32,9 +32,9 @@
         "idealTrim": "SE D250",
         "maxOwners": 2,
         "modelReasoning": "The Land Rover Discovery is a fantastic choice if you need serious space, off-road capability, and a touch of luxury. It's a proper seven-seater that can handle family life, towing, and rough terrain with ease. While Land Rovers sometimes get a bad rap for reliability, the later L462 generation (which the 2021 model is part of) has seen improvements. It's comfortable, refined, and still looks great, making it a strong contender for a versatile family SUV.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Land Rover Discovery SE D250 with around 30-50k miles is typically selling for around \u00a331,743. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You might find slightly cheaper S models or pay a bit more for an HSE.",
+        "priceAnalysis": "As a rough estimate, a 2021 Land Rover Discovery SE D250 with around 30-50k miles is typically selling for around \u00a328,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You might find slightly cheaper S models or pay a bit more for an HSE.",
         "runningCosts": "For a 2021 Discovery D250 Mild Hybrid diesel, here's what to expect: Fuel will be around 22p per mile, assuming roughly 32 mpg and diesel at \u00a31.55/litre. Road tax (VED) will be \u00a3570 per year (\u00a3180 standard + \u00a3390 premium car tax for 5 years, as it was over \u00a340k new). Insurance will likely be in the range of \u00a3800-\u00a31500+ annually, depending on your personal circumstances and no-claims bonus. Servicing can be on the pricier side for Land Rovers, so factor in a few hundred pounds a year for routine maintenance.",
-        "targetPrice": 31743,
+        "targetPrice": 28500,
         "trimReasoning": "The SE D250 trim hits the sweet spot for value. It comes with a great balance of features without the significant price jump of the HSE. You'll get essentials like leather seats, a good infotainment system with navigation, LED headlights, and usually a powered tailgate. The D250 engine is a smooth and powerful 3.0-litre mild-hybrid diesel, offering a good blend of performance and reasonable (for its size) fuel economy. It's more than enough for most people and avoids the higher running costs or complexity of the more powerful D300 or P360 petrol engines."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "S D250",
           "priceNew": 55000,
-          "priceUsed": 29500
+          "priceUsed": 26500
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "SE D250",
           "priceNew": 60000,
-          "priceUsed": 31743
+          "priceUsed": 28500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "HSE D250",
           "priceNew": 66000,
-          "priceUsed": 36500
+          "priceUsed": 32750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2729,
+        "annualProjectedLoss": 2450,
         "curve": [
           {
             "percentage": 100,
-            "value": 31743,
+            "value": 28500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 28570,
+            "value": 25650,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 25710,
+            "value": 23100,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 23140,
+            "value": 20800,
             "year": "2029"
           },
           {
             "percentage": 65,
-            "value": 20830,
+            "value": 18700,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Discovery in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and while it will continue to lose value, the rate slows down significantly. This makes it a 'sweet spot' for buyers who want a premium SUV without paying the new car premium, offering good value for money over the next few years of ownership.",
-        "totalValueLostPercent": 34.4
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 30995,
+          "price": 27850,
           "source": "AutoTrader",
           "title": "2021 Land Rover Discovery 3.0 D250 MHEV SE Auto 4WD (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 29850,
+          "price": 26800,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Land Rover Discovery 3.0 D250 SE MHEV Diesel Auto 7 Seat",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 32500,
+          "price": 29200,
           "source": "Independent Dealer",
           "title": "2021 Land Rover Discovery 3.0 D250 MHEV SE 5dr Auto",
           "url": "https://www.cargurus.co.uk/car-details/example3"

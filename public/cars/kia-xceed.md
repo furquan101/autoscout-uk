@@ -1,6 +1,6 @@
 # Kia XCeed — Used Car Buying Guide
 
-AutoScout's analysis of the Kia XCeed on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia XCeed on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-xceed
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-xceed
 - **Ideal trim**: GT-Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,600
+- **Target price**: £13,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Kia XCeed is a fantastic choice if you're looking for a stylish, practical, 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Kia XCeed 1.0 T-GDi GT-Line with around 30-50k miles typically fetches around £12,600. This price reflects its strong features, good looks, and Kia's reputation for reliability. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a good benchmark.
+As a rough estimate, a 2021 Kia XCeed 1.0 T-GDi GT-Line with around 30-50k miles typically fetches around £13,500. This price reflects its strong features, good looks, and Kia's reputation for reliability. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a good benchmark.
 
 ## Which trim to buy
 
@@ -45,23 +45,23 @@ For the 1.0 T-GDi petrol engine, fuel costs will be around 14p per mile based on
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 2 | £20,795 | £9,500 | 8-inch touchscreen infotainment; Apple CarPlay & Android Auto; Rear parking sensors |
-| 3 | £23,295 | £11,000 | 10.25-inch touchscreen with navigation; Heated front seats & steering wheel; Dual-zone climate control |
-| GT-Line | £25,595 | £12,000 | Sporty GT-Line exterior styling; Unique 18-inch alloy wheels; Black headlining |
+| 2 | £20,795 | £10,200 | 8-inch touchscreen infotainment; Apple CarPlay & Android Auto; Rear parking sensors |
+| 3 | £23,295 | £11,800 | 10.25-inch touchscreen with navigation; Heated front seats & steering wheel; Dual-zone climate control |
+| GT-Line | £25,595 | £12,850 | Sporty GT-Line exterior styling; Unique 18-inch alloy wheels; Black headlining |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,600 | 100% |
-| 2027 | £11,500 | 91.3% |
-| 2028 | £10,500 | 83.3% |
-| 2029 | £9,600 | 76.2% |
-| 2030 | £8,700 | 69% |
+| 2026 | £13,500 | 100% |
+| 2027 | £12,300 | 91.3% |
+| 2028 | £11,250 | 83.3% |
+| 2029 | £10,300 | 76.2% |
+| 2030 | £9,300 | 69% |
 
 Buying a 2021 Kia XCeed now means you're getting a car that has already taken its biggest depreciation hit. From this point, the value loss slows down considerably, making it a smart purchase if you plan to keep it for a few years. You're essentially buying into the 'sweet spot' of the depreciation curve.
 
-Total value lost since new: 30.95%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

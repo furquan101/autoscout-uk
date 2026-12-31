@@ -32,9 +32,9 @@
         "idealTrim": "Performance Line",
         "maxOwners": 2,
         "modelReasoning": "The DS 7 Crossback is a stylish and comfortable SUV that offers a touch of French luxury without the hefty price tag of its German rivals. It's a solid choice for someone looking for something a bit different, with a focus on interior comfort, unique design, and a smooth ride. Used models offer excellent value, as they've taken the biggest depreciation hit.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 DS 7 Crossback 1.5 BlueHDi Performance Line with 30-50k miles typically sells for around \u00a322,000. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a strong target.",
+        "priceAnalysis": "As a rough estimate, a 2021 DS 7 Crossback 1.5 BlueHDi Performance Line with 30-50k miles typically sells for around \u00a316,250. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a strong target.",
         "runningCosts": "For a 1.5 BlueHDi diesel, you're looking at decent fuel economy, around 55-58 mpg. At current diesel prices (approx. \u00a31.55/litre), that's about 13p per mile. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance costs will vary but expect to pay \u00a3500-\u00a3800 annually depending on your personal circumstances. Servicing costs are generally in line with other premium European SUVs.",
-        "targetPrice": 22000,
+        "targetPrice": 16250,
         "trimReasoning": "The Performance Line trim hits a sweet spot. It looks fantastic with its sporty styling cues, Alcantara interior accents, and larger alloy wheels, giving it a more premium feel than the entry-level Elegance. Crucially, it also comes with a good array of tech and comfort features without pushing the price up to the more expensive Prestige trim, making it the best value for money on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Elegance",
           "priceNew": 31500,
-          "priceUsed": 19500
+          "priceUsed": 14400
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Performance Line",
           "priceNew": 34500,
-          "priceUsed": 22000
+          "priceUsed": 16250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Prestige",
           "priceNew": 37500,
-          "priceUsed": 24500
+          "priceUsed": 18100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1853,
+        "annualProjectedLoss": 1363,
         "curve": [
           {
             "percentage": 100,
-            "value": 22000,
+            "value": 16250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 19360,
+            "value": 14300,
             "year": "2027"
           },
           {
             "percentage": 79.2,
-            "value": 17424,
+            "value": 12850,
             "year": "2028"
           },
           {
             "percentage": 71.3,
-            "value": 15856,
+            "value": 11700,
             "year": "2029"
           },
           {
             "percentage": 64.1,
-            "value": 14588,
+            "value": 10800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model means you're getting a car that's already taken the steepest hit in depreciation. The initial years are when cars lose the most value, so by picking a 5-year-old model, you're letting the first owner absorb that cost. From here, the depreciation curve flattens out, meaning your car will hold its value more steadily over the next few years.",
-        "totalValueLostPercent": 33.7
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 21800,
+          "price": 16100,
           "source": "AutoTrader",
           "title": "2021 DS 7 Crossback 1.5 BlueHDi Performance Line",
           "url": "https://www.autotrader.co.uk/car-details/DS7-Crossback-2021-Birmingham-example"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 22300,
+          "price": 16450,
           "source": "Motors.co.uk Dealer",
           "title": "DS 7 Crossback 1.5 BlueHDi Performance Line EAT8",
           "url": "https://www.motors.co.uk/car-details/DS7-Crossback-2021-Manchester-example"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 51000,
-          "price": 21500,
+          "price": 15900,
           "source": "Independent Dealer",
           "title": "2021 DS 7 Crossback 1.5 BlueHDi Performance Line",
           "url": "https://www.independentdealer.co.uk/car-details/DS7-Crossback-2021-London-example"

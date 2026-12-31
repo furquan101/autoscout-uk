@@ -32,9 +32,9 @@
         "idealTrim": "FR",
         "maxOwners": 2,
         "modelReasoning": "The Seat Ateca is a fantastic choice if you're looking for a practical, stylish, and fun-to-drive family SUV. It shares a lot of its underpinnings with the highly-regarded Skoda Karoq and VW Tiguan, meaning you get solid German engineering with a sportier Spanish flair. It's reliable, comfortable for longer journeys, and the 1.5 TSI petrol engine offers a great balance of performance and economy for most drivers. Plus, it looks sharp and stands out a bit more than some of its rivals.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Seat Ateca FR 1.5 TSI with around 30,000-50,000 miles should realistically cost you around \u00a315,750. Prices have softened a bit since the pandemic peaks, so you're getting good value now. Be prepared to pay a little more for lower mileage or premium colours, and slightly less for higher mileage or less popular specifications. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk.",
+        "priceAnalysis": "As a rough estimate, a 2021 Seat Ateca FR 1.5 TSI with around 30,000-50,000 miles should realistically cost you around \u00a314,500. Prices have softened a bit since the pandemic peaks, so you're getting good value now. Be prepared to pay a little more for lower mileage or premium colours, and slightly less for higher mileage or less popular specifications. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk.",
         "runningCosts": "For a 1.5 TSI petrol Ateca, you're looking at decent running costs. Fuel economy is typically 40-45 mpg, which at current petrol prices (around \u00a31.45/litre) works out to roughly 16-18 pence per mile. Road tax (VED) for a 2021 model will be \u00a3180 per year. Insurance costs are generally competitive for a family SUV, falling into groups 15-20, but this will vary significantly based on your age, location, and driving history. Servicing costs are reasonable for a VW Group car.",
-        "targetPrice": 15750,
+        "targetPrice": 14500,
         "trimReasoning": "The FR trim is definitely the sweet spot for the Ateca. It adds a sportier look with bigger alloy wheels, more aggressive bumpers, and a slightly firmer suspension setup that makes it feel more engaging to drive without sacrificing too much comfort. Inside, you get upgraded sports seats, a nicer infotainment system, and often more tech like LED headlights and parking sensors as standard. It feels a lot more premium than the entry-level trims but doesn't carry the hefty price tag of the top-spec Xcellence Lux, making it excellent value for money."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE Technology",
           "priceNew": 24500,
-          "priceUsed": 13000
+          "priceUsed": 11950
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "FR",
           "priceNew": 27500,
-          "priceUsed": 15000
+          "priceUsed": 13800
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Xcellence Lux",
           "priceNew": 30000,
-          "priceUsed": 16500
+          "priceUsed": 15200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1500,
+        "annualProjectedLoss": 1325,
         "curve": [
           {
             "percentage": 100,
-            "value": 15750,
+            "value": 14500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 14000,
+            "value": 12900,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 12500,
+            "value": 11500,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 11250,
+            "value": 10350,
             "year": "2029"
           },
           {
             "percentage": 64,
-            "value": 10000,
+            "value": 9200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Ateca like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying now, you're letting the first owner take that hit. From here on, the depreciation curve flattens out, meaning you'll lose less money each year compared to buying new. It's a great sweet spot for getting a modern car without the new car price tag.",
-        "totalValueLostPercent": 36
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 15995,
+          "price": 14750,
           "source": "AutoTrader",
           "title": "2021 SEAT Ateca 1.5 TSI EVO FR 5dr",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
@@ -134,7 +134,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 15250,
+          "price": 14050,
           "source": "Motors.co.uk Dealer",
           "title": "2021 SEAT Ateca 1.5 TSI EVO FR (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/search-url-example-2"
@@ -143,7 +143,7 @@
           "condition": "Very Good",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 16490,
+          "price": 15200,
           "source": "Independent Dealer",
           "title": "2021 SEAT Ateca 1.5 TSI FR Sport 5dr DSG",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example-3"

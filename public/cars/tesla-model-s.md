@@ -1,6 +1,6 @@
 # Tesla Model S — Used Car Buying Guide
 
-AutoScout's analysis of the Tesla Model S on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Tesla Model S on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/tesla-model-s
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/tesla-model-s
 - **Ideal trim**: 75D
 - **Target mileage**: 50,000–70,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,999
+- **Target price**: £26,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Tesla Model S is a fantastic choice if you're looking for a premium, high-pe
 
 ## What you should pay
 
-The used Tesla Model S market has seen substantial price adjustments, making it a compelling option for buyers. Our target price of £23,999 is for a good value 2017 Model S 75D with around 50,000-70,000 miles. This model comes with a liquid-cooled 75kWh battery, which helps manage degradation effectively, typically around 1.8% per year. At 5 years old, you'd expect around 91% State of Health (SoH), meaning plenty of usable range left. This price point represents a sweet spot where the initial heavy depreciation has already occurred, offering a lot of car for your money.
+The used Tesla Model S market has seen substantial price adjustments, making it a compelling option for buyers. Our target price of £26,000 is for a good value 2017 Model S 75D with around 50,000-70,000 miles. This model comes with a liquid-cooled 75kWh battery, which helps manage degradation effectively, typically around 1.8% per year. At 5 years old, you'd expect around 91% State of Health (SoH), meaning plenty of usable range left. This price point represents a sweet spot where the initial heavy depreciation has already occurred, offering a lot of car for your money.
 
 ## Which trim to buy
 
@@ -49,19 +49,19 @@ Running a Tesla Model S can be surprisingly affordable, especially with home cha
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 75D (2019) | £70,000 | £20,000 | 75 kWh battery; Rear-wheel drive; Autopilot hardware |
-| Long Range (2019) | £85,000 | £28,000 | 100 kWh battery; All-wheel drive; Longer range (up to 300+ real-world miles) |
-| Performance (2019) | £100,000 | £35,000 | 100 kWh battery; Dual motor all-wheel drive; Ludicrous Mode acceleration |
+| 75D (2019) | £70,000 | £21,650 | 75 kWh battery; Rear-wheel drive; Autopilot hardware |
+| Long Range (2019) | £85,000 | £30,350 | 100 kWh battery; All-wheel drive; Longer range (up to 300+ real-world miles) |
+| Performance (2019) | £100,000 | £37,900 | 100 kWh battery; Dual motor all-wheel drive; Ludicrous Mode acceleration |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,999 | 100% |
-| 2027 | £21,119 | 88% |
-| 2028 | £18,585 | 77% |
-| 2029 | £16,355 | 68% |
-| 2030 | £14,392 | 60% |
+| 2026 | £26,000 | 100% |
+| 2027 | £22,900 | 88% |
+| 2028 | £20,150 | 77% |
+| 2029 | £17,700 | 68% |
+| 2030 | £15,600 | 60% |
 
 The Model S has already taken a significant depreciation hit, especially older models. Buying a 2017 75D now means you're getting it after the steepest part of its value curve, making future losses more manageable. While all cars depreciate, the rate for this specific model and age should be slower than a newer EV, offering better long-term value retention for the buyer.
 

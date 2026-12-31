@@ -1,6 +1,6 @@
 # Mercedes A-Class — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes A-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes A-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-a-class
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-a-class
 - **Ideal trim**: AMG Line Executive
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,000
+- **Target price**: £16,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes A-Class is a fantastic choice if you're looking for a premium hatch
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mercedes A-Class A200d AMG Line Executive with around 30,000-50,000 miles is typically selling for around £20,000. This is a really competitive price for a premium hatchback of this age and spec, offering significant savings over new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.
+As a rough estimate, a 2021 Mercedes A-Class A200d AMG Line Executive with around 30,000-50,000 miles is typically selling for around £16,750. This is a really competitive price for a premium hatchback of this age and spec, offering significant savings over new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -49,19 +49,19 @@ For a 2021 A200d Diesel, your running costs will look something like this: Fuel 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| A 180 Sport Executive | £27,000 | £17,500 | 17-inch alloy wheels; MBUX infotainment with twin 7-inch screens; Reversing camera |
-| A 200d AMG Line Executive | £32,000 | £20,000 | 18-inch AMG alloy wheels; AMG body styling; Sports seats |
-| A 200d AMG Line Premium Plus | £36,000 | £23,000 | All AMG Line Executive features; Panoramic sunroof; Burmester surround sound system |
+| A 180 Sport Executive | £27,000 | £14,650 | 17-inch alloy wheels; MBUX infotainment with twin 7-inch screens; Reversing camera |
+| A 200d AMG Line Executive | £32,000 | £16,750 | 18-inch AMG alloy wheels; AMG body styling; Sports seats |
+| A 200d AMG Line Premium Plus | £36,000 | £19,250 | All AMG Line Executive features; Panoramic sunroof; Burmester surround sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,000 | 100% |
-| 2027 | £17,500 | 87.5% |
-| 2028 | £15,500 | 77.5% |
-| 2029 | £13,800 | 69% |
-| 2030 | £12,500 | 62.5% |
+| 2026 | £16,750 | 100% |
+| 2027 | £14,650 | 87.5% |
+| 2028 | £13,000 | 77.5% |
+| 2029 | £11,550 | 69% |
+| 2030 | £10,450 | 62.5% |
 
 Buying a 3-4 year old Mercedes A-Class like this 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years from new. By buying it now, you're letting the first owner take that big hit, and you'll experience a much slower rate of depreciation over your ownership period. It's a great way to get a premium car without losing a fortune.
 

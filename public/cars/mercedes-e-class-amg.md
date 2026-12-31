@@ -1,6 +1,6 @@
 # Mercedes E-Class AMG — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes E-Class AMG on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes E-Class AMG on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-e-class-amg
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-e-class-amg
 - **Ideal trim**: E300de AMG Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £28,000
+- **Target price**: £21,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes E-Class AMG Line, specifically the E300de plug-in hybrid, is a fant
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2020 Mercedes E300de AMG Line with around 30,000-50,000 miles typically sells for around £28,000. This is a great price point as the car has already taken its biggest depreciation hit. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage, but aim for this figure.
+As a rough estimate, a 2020 Mercedes E300de AMG Line with around 30,000-50,000 miles typically sells for around £21,000. This is a great price point as the car has already taken its biggest depreciation hit. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage, but aim for this figure.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running costs for the E300de can be quite good if you charge regularly. On a sta
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| E220d AMG Line | £45,000 | £25,000 | 19-inch AMG alloy wheels; AMG body styling; Artico leather/Dinamica microfibre upholstery |
-| E300de AMG Line | £50,000 | £28,000 | All E220d AMG Line features; Plug-in Hybrid powertrain (diesel + electric); Larger battery for electric range |
-| E400d AMG Line | £55,000 | £33,000 | All E220d AMG Line features (excluding hybrid specific); More powerful 3.0L inline-six diesel engine; 4MATIC all-wheel drive |
+| E220d AMG Line | £45,000 | £18,750 | 19-inch AMG alloy wheels; AMG body styling; Artico leather/Dinamica microfibre upholstery |
+| E300de AMG Line | £50,000 | £21,000 | All E220d AMG Line features; Plug-in Hybrid powertrain (diesel + electric); Larger battery for electric range |
+| E400d AMG Line | £55,000 | £24,750 | All E220d AMG Line features (excluding hybrid specific); More powerful 3.0L inline-six diesel engine; 4MATIC all-wheel drive |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,000 | 0% |
-| 2027 | £25,000 | 10.7% |
-| 2028 | £22,000 | 12% |
-| 2029 | £19,500 | 11.4% |
-| 2030 | £17,500 | 10.2% |
+| 2026 | £21,000 | 0% |
+| 2027 | £18,750 | 10.7% |
+| 2028 | £16,500 | 12% |
+| 2029 | £14,650 | 11.4% |
+| 2030 | £13,150 | 10.2% |
 
 Buying a 3-4 year old E-Class AMG Line like the 2020 E300de is often considered the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to lose value, the rate of loss will be slower than a brand new car, offering better value retention for your ownership period.
 
-Total value lost since new: 37.5%.
+Total value lost since new: 58%.
 
 ## Alternatives to consider
 

@@ -34,9 +34,9 @@
         "idealTrim": "S Line",
         "maxOwners": 2,
         "modelReasoning": "The Audi A6 (C8 generation, 2018-present) is a fantastic choice if you're looking for a comfortable, refined, and technologically advanced executive saloon. It offers a premium feel, a quiet cabin, and a smooth ride, making long journeys a breeze. The build quality is excellent, and it holds its own against rivals like BMW and Mercedes for interior luxury and driver assistance features. Choosing a 2020 model means you're getting a car that's absorbed the steepest part of its depreciation curve but still feels very modern and has plenty of life left in it.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2020 Audi A6 S Line 40 TDI with around 40,000-60,000 miles typically sells for around \u00a328,000. Prices can vary by a few thousand pounds depending on specific options, exact mileage, and condition, but this is a solid target to aim for.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2020 Audi A6 S Line 40 TDI with around 40,000-60,000 miles typically sells for around \u00a320,500. Prices can vary by a few thousand pounds depending on specific options, exact mileage, and condition, but this is a solid target to aim for.",
         "runningCosts": "For a 2020 Audi A6 40 TDI, running costs include: Fuel: At current diesel prices (around \u00a31.55/litre) and achieving 45-50 mpg, you're looking at roughly 15-17 pence per mile. Road Tax (VED): As a car registered after April 2017 and likely costing over \u00a340,000 new, it will be \u00a3520 per year for years 2-6 of its life, then \u00a3180 per year thereafter. Insurance: Expect insurance to be in groups 30-35, so moderate to high, depending on your personal circumstances.",
-        "targetPrice": 28000,
+        "targetPrice": 20500,
         "trimReasoning": "The S Line trim is generally the sweet spot for the A6. It adds a sportier exterior styling pack, larger alloy wheels, LED headlights, and an upgraded interior with sport seats and S Line badging. It gives the car a much more desirable look and feel compared to the entry-level Sport trim, without pushing the price up as much as the top-tier Black Edition. You get a great balance of aesthetics, features, and value for money."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport",
           "priceNew": 40000,
-          "priceUsed": 25000
+          "priceUsed": 18300
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "S Line",
           "priceNew": 45000,
-          "priceUsed": 28000
+          "priceUsed": 20500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Black Edition",
           "priceNew": 48000,
-          "priceUsed": 31000
+          "priceUsed": 22700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2750,
+        "annualProjectedLoss": 2013,
         "curve": [
           {
             "percentage": 100,
-            "value": 28000,
+            "value": 20500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 25000,
+            "value": 18300,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 22000,
+            "value": 16100,
             "year": "2028"
           },
           {
             "percentage": 70,
-            "value": 19500,
+            "value": 14300,
             "year": "2029"
           },
           {
             "percentage": 61,
-            "value": 17000,
+            "value": 12450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2020 model year for the Audi A6 C8 is a great sweet spot because it's already absorbed the initial, steepest depreciation hit that new cars experience. By 2026, a 2020 model is 6 years old, meaning its value has stabilised considerably. You get a modern car with advanced tech and safety features, but at a significantly reduced price compared to new, and its future depreciation will be much slower.",
-        "totalValueLostPercent": 39
+        "totalValueLostPercent": 54
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 27895,
+          "price": 20400,
           "source": "AutoTrader",
           "title": "2020 Audi A6 2.0 40 TDI S Line S Tronic (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-search?make=audi&model=a6&year-from=2020"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 26999,
+          "price": 19750,
           "source": "Motors.co.uk Dealer",
           "title": "Audi A6 2.0 40 TDI S Line Saloon S Tronic Diesel 2020",
           "url": "https://www.motors.co.uk/search/?make=audi&model=a6"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 29250,
+          "price": 21400,
           "source": "Independent Dealer",
           "title": "2020 Audi A6 40 TDI S Line Auto 4dr Diesel Saloon",
           "url": "https://www.autotrader.co.uk/car-search?make=audi&model=a6&year-from=2020"

@@ -1,6 +1,6 @@
 # Hyundai IONIQ 5 — Used Car Buying Guide
 
-AutoScout's analysis of the Hyundai IONIQ 5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Hyundai IONIQ 5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq-5
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq-5
 - **Ideal trim**: Premium
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,900
+- **Target price**: £22,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Hyundai IONIQ 5 is a fantastic choice if you're looking for a stylish, pract
 
 ## What you should pay
 
-The used EV market has seen significant adjustments recently, making cars like the IONIQ 5 much more accessible. A 2022 model with around 30-50k miles is currently a sweet spot, typically trading around £16,900. This reflects the broader market softening, particularly after Tesla's price cuts, which has driven down values across the board. The IONIQ 5 offers excellent value at this price point, considering its advanced technology and premium feel. Its liquid-cooled battery system helps maintain battery health, which is a key factor in long-term value retention.
+The used EV market has seen significant adjustments recently, making cars like the IONIQ 5 much more accessible. A 2022 model with around 30-50k miles is currently a sweet spot, typically trading around £22,000. This reflects the broader market softening, particularly after Tesla's price cuts, which has driven down values across the board. The IONIQ 5 offers excellent value at this price point, considering its advanced technology and premium feel. Its liquid-cooled battery system helps maintain battery health, which is a key factor in long-term value retention.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an IONIQ 5 can be very cost-effective, especially if you can charge at h
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Connect | £43,000 | £15,000 | 12.3" touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking sensors |
-| Premium | £46,000 | £16,900 | All SE Connect features plus:; Heated front seats; Heated steering wheel |
-| Ultimate | £50,000 | £19,500 | All Premium features plus:; Leather upholstery; Ventilated front seats |
+| SE Connect | £43,000 | £19,550 | 12.3" touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking sensors |
+| Premium | £46,000 | £22,000 | All SE Connect features plus:; Heated front seats; Heated steering wheel |
+| Ultimate | £50,000 | £25,400 | All Premium features plus:; Leather upholstery; Ventilated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,900 | 0% |
-| 2027 | £15,041 | 11% |
-| 2028 | £13,537 | 20% |
-| 2029 | £12,058 | 29% |
-| 2030 | £10,852 | 36% |
+| 2026 | £22,000 | 0% |
+| 2027 | £19,600 | 11% |
+| 2028 | £17,600 | 20% |
+| 2029 | £15,700 | 29% |
+| 2030 | £14,150 | 36% |
 
 Buying a used IONIQ 5 now means you're past the steepest part of its depreciation curve. EVs, especially newer models, have seen significant value adjustments, so you're getting a lot of car for your money. The initial owner took the biggest hit, and now the depreciation rate is much more stable, making it a smart purchase for long-term ownership.
 
-Total value lost since new: 36%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

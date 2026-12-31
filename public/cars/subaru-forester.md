@@ -1,6 +1,6 @@
 # Subaru Forester — Used Car Buying Guide
 
-AutoScout's analysis of the Subaru Forester on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Subaru Forester on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/subaru-forester
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/subaru-forester
 - **Ideal trim**: XE Premium
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £21,965
+- **Target price**: £17,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Subaru Forester is a fantastic choice if you're after a practical, safe, and
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Subaru Forester 2.0i-L EyeSight CVT with around 30-50k miles is typically selling for around £21,965. This represents good value for a car of its capability and reliability, especially considering its strong safety features and standard AWD. Prices have softened slightly from their peak, making now a good time to buy.
+As a rough estimate, a 2021 Subaru Forester 2.0i-L EyeSight CVT with around 30-50k miles is typically selling for around £17,750. This represents good value for a car of its capability and reliability, especially considering its strong safety features and standard AWD. Prices have softened slightly from their peak, making now a good time to buy.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a mild-hybrid Forester, you're looking at fuel costs of roughly £0.19-£0.2
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| XE | £31,000 | £21,000 | Symmetrical All-Wheel Drive; EyeSight Driver Assist Technology; 8-inch Infotainment System |
-| XE Premium | £34,000 | £23,500 | All XE features plus:; Leather Upholstery; Panoramic Sunroof |
-| Sport | £35,500 | £24,500 | All XE Premium features plus:; Sporty Exterior Styling; Unique 18-inch Alloy Wheels |
+| XE | £31,000 | £16,950 | Symmetrical All-Wheel Drive; EyeSight Driver Assist Technology; 8-inch Infotainment System |
+| XE Premium | £34,000 | £19,000 | All XE features plus:; Leather Upholstery; Panoramic Sunroof |
+| Sport | £35,500 | £19,800 | All XE Premium features plus:; Sporty Exterior Styling; Unique 18-inch Alloy Wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £21,965 | 100% |
-| 2027 | £19,768.5 | 90% |
-| 2028 | £17,988.34 | 82% |
-| 2029 | £16,549.27 | 75% |
-| 2030 | £15,380.82 | 70% |
+| 2026 | £17,750 | 100% |
+| 2027 | £16,000 | 90% |
+| 2028 | £14,550 | 82% |
+| 2029 | £13,350 | 75% |
+| 2030 | £12,450 | 70% |
 
 Buying a Forester at 3-5 years old, like a 2021 model today, is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to lose value, the rate slows down significantly, offering a more stable investment for the next few years compared to buying new.
 
-Total value lost since new: 30%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

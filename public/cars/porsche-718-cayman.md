@@ -1,6 +1,6 @@
 # Porsche 718 Cayman — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche 718 Cayman on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche 718 Cayman on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-718-cayman
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-718-cayman
 - **Ideal trim**: 718 Cayman S
 - **Target mileage**: 20,000–40,000 miles
 - **Max previous owners**: 3
-- **Target price**: £49,000
+- **Target price**: £37,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche 718 Cayman is a fantastic choice if you're looking for a pure drivin
 
 ## What you should pay
 
-Based on the current UK market (February 2026), a well-maintained 2021 718 Cayman S with around 30,000 miles should be achievable for our target price. Prices have stabilised after some fluctuations, making it a good time to buy a used example. Expect to pay a premium for cars with desirable options like PDK, sports exhaust, or specific interior packages.
+As a rough estimate, a well-maintained 2021 718 Cayman S with around 30,000 miles should be achievable for our target price. Prices have stabilised after some fluctuations, making it a good time to buy a used example. Expect to pay a premium for cars with desirable options like PDK, sports exhaust, or specific interior packages.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a 718 Cayman S isn't cheap, but it's manageable for a performance car. F
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 718 Cayman | £45,000 | £42,000 | 2.0L Turbocharged Flat-Four Engine (300 hp); 18-inch Alloy Wheels; Bi-Xenon Headlights |
-| 718 Cayman S | £55,000 | £49,000 | 2.5L Turbocharged Flat-Four Engine (350 hp); 19-inch Alloy Wheels; Larger Brake Discs |
-| 718 Cayman GTS | £65,000 | £58,000 | 2.5L Turbocharged Flat-Four Engine (365 hp); 20-inch Satin Black Alloy Wheels; Sport Design Package |
+| 718 Cayman | £45,000 | £31,700 | 2.0L Turbocharged Flat-Four Engine (300 hp); 18-inch Alloy Wheels; Bi-Xenon Headlights |
+| 718 Cayman S | £55,000 | £37,000 | 2.5L Turbocharged Flat-Four Engine (350 hp); 19-inch Alloy Wheels; Larger Brake Discs |
+| 718 Cayman GTS | £65,000 | £43,800 | 2.5L Turbocharged Flat-Four Engine (365 hp); 20-inch Satin Black Alloy Wheels; Sport Design Package |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £49,000 | 0% |
-| 2027 | £46,000 | 6.1% |
-| 2028 | £43,500 | 11.1% |
-| 2029 | £41,500 | 15.3% |
-| 2030 | £39,800 | 18.7% |
+| 2026 | £37,000 | 0% |
+| 2027 | £34,750 | 6.1% |
+| 2028 | £32,850 | 11.1% |
+| 2029 | £31,350 | 15.3% |
+| 2030 | £30,050 | 18.7% |
 
 The 718 Cayman, especially the S model, holds its value remarkably well for a sports car. Buying a 3-4 year old model means you're past the steepest part of the depreciation curve. While it will continue to lose value, the percentage loss year-on-year becomes more gradual, making it a relatively stable investment in the used performance car market.
 
-Total value lost since new: 18.7%.
+Total value lost since new: 33%.
 
 ## Alternatives to consider
 

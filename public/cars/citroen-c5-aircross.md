@@ -1,6 +1,6 @@
 # Citroen C5 Aircross — Used Car Buying Guide
 
-AutoScout's analysis of the Citroen C5 Aircross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Citroen C5 Aircross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/citroen-c5-aircross
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/citroen-c5-aircross
 - **Ideal trim**: Shine Plus
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,325
+- **Target price**: £14,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Citroen C5 Aircross is a great choice if you're looking for a comfortable, p
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Citroen C5 Aircross 1.5 BlueHDi 130 Shine Plus with around 30,000-50,000 miles typically sells for around £12,325. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. You might find slightly older models (2019-2020) for a bit less, or newer/lower mileage ones for up to £14,000.
+As a rough estimate, a 2021 Citroen C5 Aircross 1.5 BlueHDi 130 Shine Plus with around 30,000-50,000 miles typically sells for around £14,750. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid target. You might find slightly older models (2019-2020) for a bit less, or newer/lower mileage ones for up to £16,750.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For the 1.5 BlueHDi diesel model, you can expect decent fuel economy, typically 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Feel | £23,000 | £9,500 | 8" touchscreen with DAB radio and Bluetooth; Rear parking sensors; Cruise control |
-| Flair | £25,000 | £10,800 | Adds Sat Nav; Front parking sensors; Reversing camera |
-| Shine Plus | £28,000 | £12,000 | Adds Panoramic sunroof; Wireless phone charging; Active Safety Brake |
+| Feel | £23,000 | £11,350 | 8" touchscreen with DAB radio and Bluetooth; Rear parking sensors; Cruise control |
+| Flair | £25,000 | £12,900 | Adds Sat Nav; Front parking sensors; Reversing camera |
+| Shine Plus | £28,000 | £14,350 | Adds Panoramic sunroof; Wireless phone charging; Active Safety Brake |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,325 | 0% |
-| 2027 | £10,846 | 12% |
-| 2028 | £9,761 | 21% |
-| 2029 | £8,882 | 28% |
-| 2030 | £8,171 | 34% |
+| 2026 | £14,750 | 0% |
+| 2027 | £13,000 | 12% |
+| 2028 | £11,700 | 21% |
+| 2029 | £10,650 | 28% |
+| 2030 | £9,800 | 34% |
 
 The C5 Aircross, like many French cars, tends to depreciate a bit quicker than some German or Japanese rivals in its early years. This means buying a 3-5 year old model (like a 2021 model in 2026) is a fantastic sweet spot. The initial steep depreciation has already been absorbed by the first owner, and you're getting a modern, well-equipped car for a significantly reduced price. While it will continue to lose value, the rate of loss slows down considerably after this point, making it a more stable investment for a few years.
 
-Total value lost since new: 33.7%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

@@ -31,9 +31,9 @@
         "idealTrim": "F-Sport",
         "maxOwners": 2,
         "modelReasoning": "The Lexus CT is a fantastic choice if you're after a reliable, fuel-efficient, and comfortable premium hatchback. It shares its proven hybrid powertrain with the Toyota Prius, meaning bulletproof reliability and low running costs are pretty much guaranteed. It might not be the most exciting car to drive, but it offers a refined and quiet experience, especially around town where the electric motor does most of the work. Plus, it comes with that premium Lexus build quality and a generally high standard of interior finish.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2020 Lexus CT 200h F-Sport with around 30-50k miles typically sells for around \u00a315,973. This price reflects its strong reliability and hybrid efficiency, which helps it hold value better than many petrol-only rivals. Expect to pay a bit less for lower trims like the SE or Advance, and slightly more for very low mileage or top-spec models.",
+        "priceAnalysis": "As a rough estimate, a 2020 Lexus CT 200h F-Sport with around 30-50k miles typically sells for around \u00a315,750. This price reflects its strong reliability and hybrid efficiency, which helps it hold value better than many petrol-only rivals. Expect to pay a bit less for lower trims like the SE or Advance, and slightly more for very low mileage or top-spec models.",
         "runningCosts": "Running costs are a real strong point for the CT. Fuel economy is excellent, averaging 60-65 mpg in real-world driving, which works out to about 11-12 pence per mile with current petrol prices. Road tax (VED) for a 2020 model is \u00a3180 per year. Insurance is generally moderate, especially for a hybrid, but will depend on your personal circumstances and no-claims bonus. Servicing costs are reasonable for a premium brand, especially at independent Toyota/Lexus specialists.",
-        "targetPrice": 15973,
+        "targetPrice": 15750,
         "trimReasoning": "The F-Sport trim is our top pick for the Lexus CT. It strikes a great balance between sporty looks and premium features without a huge price jump. You get a more aggressive exterior styling, sportier suspension (which is still comfortable enough for UK roads), and usually nicer interior touches like leather upholstery and heated seats. It feels a bit more special than the lower trims, and the added features make it a more desirable car both to own and to sell on later."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE",
           "priceNew": 25000,
-          "priceUsed": 13500
+          "priceUsed": 13300
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Advance",
           "priceNew": 27000,
-          "priceUsed": 14500
+          "priceUsed": 14300
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "F-Sport",
           "priceNew": 30000,
-          "priceUsed": 15973
+          "priceUsed": 15750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1132.5,
+        "annualProjectedLoss": 1113,
         "curve": [
           {
             "percentage": 0,
-            "value": 15973,
+            "value": 15750,
             "year": "2026"
           },
           {
             "percentage": 8,
-            "value": 14695,
+            "value": 14500,
             "year": "2027"
           },
           {
             "percentage": 16,
-            "value": 13520,
+            "value": 13350,
             "year": "2028"
           },
           {
             "percentage": 22,
-            "value": 12438,
+            "value": 12250,
             "year": "2029"
           },
           {
             "percentage": 28,
-            "value": 11443,
+            "value": 11300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Lexus CT around 5-6 years old, like a 2020 model in 2026, is a real sweet spot. The initial steep depreciation from new has already happened, but you're still getting a relatively modern car with plenty of life left. Lexus models are known for their longevity, so you can expect many more years of reliable service without significant value drops, as shown in the curve.",
-        "totalValueLostPercent": 28.35
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Very Good",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 15795,
+          "price": 15550,
           "source": "AutoTrader",
           "title": "2020 Lexus CT 200h 1.8 F-Sport CVT Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
@@ -131,7 +131,7 @@
           "condition": "Excellent",
           "location": "Manchester",
           "mileage": 39000,
-          "price": 16490,
+          "price": 16250,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Lexus CT 200h 1.8 F-Sport Hatchback 5dr Petrol Hybrid CVT Euro 6 (s/s)",
           "url": "https://www.motors.co.uk/car-details/search-url-example-2"
@@ -140,7 +140,7 @@
           "condition": "Good",
           "location": "Bristol",
           "mileage": 55000,
-          "price": 14995,
+          "price": 14800,
           "source": "Independent Dealer",
           "title": "2020 Lexus CT 200h 1.8 Advance CVT Euro 6 (s/s) 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/search-url-example-3"

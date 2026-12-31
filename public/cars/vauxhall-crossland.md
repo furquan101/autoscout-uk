@@ -1,6 +1,6 @@
 # Vauxhall Crossland — Used Car Buying Guide
 
-AutoScout's analysis of the Vauxhall Crossland on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Vauxhall Crossland on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/vauxhall-crossland
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/vauxhall-crossland
 - **Ideal trim**: Elite Nav
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,930
+- **Target price**: £11,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Vauxhall Crossland is a solid choice if you're looking for a practical, comp
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Vauxhall Crossland 1.2T SE with around 30,000-50,000 miles typically sells for around £10,930. Prices can vary by a few hundred pounds depending on exact mileage, condition, and specific optional extras. Higher trims like Elite Nav or Ultimate will naturally command a higher price.
+As a rough estimate, a 2021 Vauxhall Crossland 1.2T SE with around 30,000-50,000 miles typically sells for around £11,750. Prices can vary by a few hundred pounds depending on exact mileage, condition, and specific optional extras. Higher trims like Elite Nav or Ultimate will naturally command a higher price.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For the 1.2-litre petrol engine, you can expect around 45-50 mpg in real-world d
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £20,000 | £10,930 | 7-inch touchscreen infotainment with Apple CarPlay/Android Auto; Cruise control; Lane departure warning |
-| Elite Nav | £22,500 | £12,850 | 8-inch touchscreen infotainment with Sat Nav; Dual-zone climate control; Rear parking sensors |
-| Ultimate | £25,000 | £14,500 | Heated front seats and steering wheel; Keyless entry and start; Panoramic glass roof (optional on some models) |
+| SE | £20,000 | £11,750 | 7-inch touchscreen infotainment with Apple CarPlay/Android Auto; Cruise control; Lane departure warning |
+| Elite Nav | £22,500 | £13,800 | 8-inch touchscreen infotainment with Sat Nav; Dual-zone climate control; Rear parking sensors |
+| Ultimate | £25,000 | £15,600 | Heated front seats and steering wheel; Keyless entry and start; Panoramic glass roof (optional on some models) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,930 | 100% |
-| 2027 | £9,700 | 88.8% |
-| 2028 | £8,600 | 78.7% |
-| 2029 | £7,700 | 70.4% |
-| 2030 | £7,000 | 64% |
+| 2026 | £11,750 | 100% |
+| 2027 | £10,450 | 88.8% |
+| 2028 | £9,250 | 78.7% |
+| 2029 | £8,300 | 70.4% |
+| 2030 | £7,550 | 64% |
 
 Buying a 3-4 year old Crossland like the 2021 model means you're past the steepest part of its depreciation curve. While it will continue to lose value, the rate slows down significantly. This allows you to enjoy a relatively modern car at a much lower price than new, with a more predictable future value loss.
 
-Total value lost since new: 36%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

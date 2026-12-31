@@ -1,6 +1,6 @@
 # Audi A6 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A6 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A6 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a6
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a6
 - **Ideal trim**: S Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £28,000
+- **Target price**: £20,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A6 is a fantastic choice if you're looking for a premium executive salo
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2020 Audi A6 40 TDI S Line with around 30,000-50,000 miles typically sells for around £28,000. Prices can vary slightly based on specific options, condition, and dealer, but this is a solid benchmark for a good example.
+As a rough estimate, a well-maintained 2020 Audi A6 40 TDI S Line with around 30,000-50,000 miles typically sells for around £20,500. Prices can vary slightly based on specific options, condition, and dealer, but this is a solid benchmark for a good example.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 40 TDI diesel, you can expect around 48-52 mpg. At current UK diesel price
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £40,000 | £25,500 | LED headlights; MMI Navigation Plus with MMI Touch; Audi Virtual Cockpit |
-| S Line | £43,000 | £28,000 | S Line exterior styling (sportier bumpers, side skirts); 19-inch alloy wheels; Sport suspension |
-| Black Edition | £46,000 | £31,500 | Black styling pack (grille, window surrounds, badges); 20-inch alloy wheels (often black); Privacy glass |
+| Sport | £40,000 | £18,650 | LED headlights; MMI Navigation Plus with MMI Touch; Audi Virtual Cockpit |
+| S Line | £43,000 | £20,500 | S Line exterior styling (sportier bumpers, side skirts); 19-inch alloy wheels; Sport suspension |
+| Black Edition | £46,000 | £23,050 | Black styling pack (grille, window surrounds, badges); 20-inch alloy wheels (often black); Privacy glass |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,000 | 0% |
-| 2027 | £24,920 | 11% |
-| 2028 | £22,428 | 20% |
-| 2029 | £20,410 | 27% |
-| 2030 | £18,777 | 33% |
+| 2026 | £20,500 | 0% |
+| 2027 | £18,250 | 11% |
+| 2028 | £16,400 | 20% |
+| 2029 | £14,950 | 27% |
+| 2030 | £13,750 | 33% |
 
 Buying a 3-4 year old Audi A6 like this 2020 model means you've let the first owner take the biggest hit of depreciation. Premium cars lose a lot of value in their first few years. From this point, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new or nearly new. It's a great way to get a lot of car for your money.
 
-Total value lost since new: 32.94%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

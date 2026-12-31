@@ -32,9 +32,9 @@
         "idealTrim": "2",
         "maxOwners": 2,
         "modelReasoning": "The Kia Picanto is a fantastic choice for a used city car in the UK. It's known for being incredibly reliable, cheap to run, and surprisingly spacious for its size. It's easy to drive and park, making it perfect for urban environments or as a first car. Kia's 7-year warranty (transferable) is a huge bonus, meaning many used models still have manufacturer warranty remaining, offering great peace of mind. The 2021 model benefits from the updated 1.0 DPi engine for improved efficiency and a refreshed infotainment system.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Kia Picanto 1.0 '2' with 30-50k miles typically sells for around \u00a310,169. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark. Top-spec GT-Line S models might fetch \u00a31,000-\u00a31,500 more, while basic '1' models could be \u00a3500-\u00a31,000 less.",
+        "priceAnalysis": "As a rough estimate, a 2021 Kia Picanto 1.0 '2' with 30-50k miles typically sells for around \u00a37,500. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark. Top-spec GT-Line S models might fetch \u00a31,000-\u00a31,500 more, while basic '1' models could be \u00a3500-\u00a31,000 less.",
         "runningCosts": "Running costs are a major strong point for the Picanto. Fuel will be around 6p per mile (based on current petrol prices and 60 mpg). Road tax for a 2021 model is \u00a3180 a year. Insurance is very low, typically in groups 1-5, making it one of the cheapest cars to insure. Servicing is also generally affordable.",
-        "targetPrice": 10169,
+        "targetPrice": 7500,
         "trimReasoning": "The '2' trim offers the best balance of value and features. It adds essentials like air conditioning, Bluetooth, electric rear windows, and alloy wheels over the basic '1' trim, without the higher price tag of the 'GT-Line' or 'GT-Line S' which primarily add cosmetic upgrades and a slightly more powerful engine option (1.0 T-GDi) that isn't essential for city driving."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "1",
           "priceNew": 10000,
-          "priceUsed": 8000
+          "priceUsed": 5900
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "2",
           "priceNew": 11500,
-          "priceUsed": 9500
+          "priceUsed": 7000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 15000,
-          "priceUsed": 12000
+          "priceUsed": 8850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 781,
+        "annualProjectedLoss": 575,
         "curve": [
           {
             "percentage": 100,
-            "value": 10169,
+            "value": 7500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 9050,
+            "value": 6650,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 8235,
+            "value": 6050,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 7576,
+            "value": 5600,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 7045,
+            "value": 5200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Picanto like a 2021 model is the sweet spot because the steepest part of its depreciation curve has already passed. You get a car that's still relatively modern, likely has some of Kia's excellent 7-year warranty remaining, and you avoid the significant value drop that happens in the first few years of ownership. From here, the depreciation slows down considerably.",
-        "totalValueLostPercent": 30.7
+        "totalValueLostPercent": 35
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 9995,
+          "price": 7350,
           "source": "AutoTrader",
           "title": "2021 Kia Picanto 1.0 DPi 2 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 9750,
+          "price": 7200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Kia Picanto 1.0 DPi 2 5dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 10499,
+          "price": 7750,
           "source": "Independent Dealer",
           "title": "2021 Kia Picanto 1.0 DPi 2 5dr Low Mileage",
           "url": "https://www.autotrader.co.uk/car-details/202101011234569"

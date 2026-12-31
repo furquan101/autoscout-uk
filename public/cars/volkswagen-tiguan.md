@@ -1,6 +1,6 @@
 # Volkswagen Tiguan — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Tiguan on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Tiguan on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-tiguan
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-tiguan
 - **Ideal trim**: Life
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,740
+- **Target price**: £15,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Tiguan is a fantastic family SUV, offering a comfortable ride, a 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Tiguan 1.5 TSI Life with around 30-50k miles should be around £18,740. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate a little, especially if you find a car that's been on the forecourt for a while.
+As a rough estimate, a 2021 Tiguan 1.5 TSI Life with around 30-50k miles should be around £15,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate a little, especially if you find a car that's been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a 2021 petrol Tiguan will cost you roughly 20-22 pence per mile in fuel,
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Nav | £28,000 | £17,000 | 8-inch touchscreen infotainment; Satellite navigation; Adaptive Cruise Control |
-| Life | £30,000 | £18,740 | All SE Nav features plus:; Digital Cockpit Pro (digital instrument cluster); 3-zone climate control |
-| R-Line | £34,000 | £22,000 | All Life features plus:; Sportier R-Line styling kit; Larger 19-inch or 20-inch alloy wheels |
+| SE Nav | £28,000 | £14,300 | 8-inch touchscreen infotainment; Satellite navigation; Adaptive Cruise Control |
+| Life | £30,000 | £15,750 | All SE Nav features plus:; Digital Cockpit Pro (digital instrument cluster); 3-zone climate control |
+| R-Line | £34,000 | £18,500 | All Life features plus:; Sportier R-Line styling kit; Larger 19-inch or 20-inch alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,740 | 100% |
-| 2027 | £17,615.6 | 94% |
-| 2028 | £16,558.66 | 88.36% |
-| 2029 | £15,564.14 | 83.05% |
-| 2030 | £14,629.29 | 78.07% |
+| 2026 | £15,750 | 100% |
+| 2027 | £14,800 | 94% |
+| 2028 | £13,900 | 88.36% |
+| 2029 | £13,100 | 83.05% |
+| 2030 | £12,300 | 78.07% |
 
 Buying a 2021 Tiguan in 2026 means you're past the steepest part of its depreciation curve. The car has already lost a significant chunk of its new value, so you'll experience a much slower rate of depreciation compared to buying a newer model. This makes it a smart buy for retaining value over the next few years.
 
-Total value lost since new: 21.8%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

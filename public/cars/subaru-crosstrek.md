@@ -1,6 +1,6 @@
 # Subaru Crosstrek — Used Car Buying Guide
 
-AutoScout's analysis of the Subaru Crosstrek on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Subaru Crosstrek on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/subaru-crosstrek
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/subaru-crosstrek
 - **Ideal trim**: SE Premium 2.0i Hybrid
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,000
+- **Target price**: £18,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Subaru Crosstrek (known as XV in the UK for this generation) is a fantastic 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Subaru Crosstrek (XV) 2.0i e-Boxer SE Premium with around 30-50k miles typically sells for around £20,000. Entry-level SE models might be £1,500-£2,000 less, while top-spec Limited/Sport models (if available) could fetch £1,000-£2,000 more. Prices have stabilised after some market fluctuations, making now a good time to buy a well-depreciated model.
+As a rough estimate, a 2022 Subaru Crosstrek (XV) 2.0i e-Boxer SE Premium with around 30-50k miles typically sells for around £18,750. Entry-level SE models might be £1,500-£2,000 less, while top-spec Limited/Sport models (if available) could fetch £1,000-£2,000 more. Prices have stabilised after some market fluctuations, making now a good time to buy a well-depreciated model.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ For the 2.0i e-Boxer Hybrid, you can expect around 35-40 mpg in real-world drivi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 2.0i e-Boxer SE | £30,000 | £18,000 | 17-inch alloy wheels; 8-inch infotainment system; Apple CarPlay/Android Auto |
-| 2.0i e-Boxer SE Premium | £32,000 | £20,000 | 18-inch alloy wheels; Leather upholstery; Satellite navigation |
-| 2.0i e-Boxer Limited | £34,000 | £21,500 | Unique 18-inch alloy wheels; Premium audio system; Heated steering wheel |
+| 2.0i e-Boxer SE | £30,000 | £16,900 | 17-inch alloy wheels; 8-inch infotainment system; Apple CarPlay/Android Auto |
+| 2.0i e-Boxer SE Premium | £32,000 | £18,750 | 18-inch alloy wheels; Leather upholstery; Satellite navigation |
+| 2.0i e-Boxer Limited | £34,000 | £20,150 | Unique 18-inch alloy wheels; Premium audio system; Heated steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,000 | 100% |
-| 2027 | £17,500 | 87.5% |
-| 2028 | £15,500 | 77.5% |
-| 2029 | £13,800 | 69% |
-| 2030 | £12,300 | 61.5% |
+| 2026 | £18,750 | 100% |
+| 2027 | £16,400 | 87.5% |
+| 2028 | £14,550 | 77.5% |
+| 2029 | £12,950 | 69% |
+| 2030 | £11,550 | 61.5% |
 
 Buying a 3-4 year old Crosstrek (XV) like a 2022 model means you're letting the first owner take the biggest depreciation hit. The car has already lost a significant chunk of its new value, but it's still modern enough to have good features and plenty of life left. From this point, the depreciation curve flattens out, so you'll lose less money each year compared to buying new or a much younger used car.
 

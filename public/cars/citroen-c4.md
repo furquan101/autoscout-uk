@@ -1,6 +1,6 @@
 # Citroen C4 — Used Car Buying Guide
 
-AutoScout's analysis of the Citroen C4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Citroen C4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/citroen-c4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/citroen-c4
 - **Ideal trim**: Shine Plus
 - **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,900
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Look, I need to be straight with you: the Citroen C4, especially models equipped
 
 ## What you should pay
 
-The target price of £10,900 for a 2021 Shine Plus reflects the market's awareness of this car's reliability issues and high depreciation. While it might seem like a bargain for a relatively new car, this low entry cost is often a false economy. The money you save on the purchase price will very likely be eaten up, and then some, by expensive and frequent repairs. Don't be tempted by a low asking price; it's a strong indicator of the underlying problems and poor demand for this model.
+The target price of £14,250 for a 2021 Shine Plus reflects the market's awareness of this car's reliability issues and high depreciation. While it might seem like a bargain for a relatively new car, this low entry cost is often a false economy. The money you save on the purchase price will very likely be eaten up, and then some, by expensive and frequent repairs. Don't be tempted by a low asking price; it's a strong indicator of the underlying problems and poor demand for this model.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running costs for a Citroen C4 are likely to be higher than average due to the f
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sense Plus | £23,000 | £9,000 | 10-inch touchscreen with Apple CarPlay/Android Auto; LED headlights; Rear parking sensors |
-| Shine | £25,000 | £10,000 | Sense Plus features plus:; Head-up display; Reversing camera |
-| Shine Plus | £27,000 | £10,900 | Shine features plus:; Adaptive cruise control; Blind Spot Detection |
+| Sense Plus | £23,000 | £11,750 | 10-inch touchscreen with Apple CarPlay/Android Auto; LED headlights; Rear parking sensors |
+| Shine | £25,000 | £13,050 | Sense Plus features plus:; Head-up display; Reversing camera |
+| Shine Plus | £27,000 | £14,250 | Shine features plus:; Adaptive cruise control; Blind Spot Detection |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,900 | 100% |
-| 2027 | £8,500 | 78% |
-| 2028 | £6,500 | 59.6% |
-| 2029 | £4,800 | 44% |
-| 2030 | £3,500 | 32.1% |
+| 2026 | £14,250 | 100% |
+| 2027 | £11,100 | 78% |
+| 2028 | £8,500 | 59.6% |
+| 2029 | £6,300 | 44% |
+| 2030 | £4,600 | 32.1% |
 
 There isn't really a 'sweet spot' for buying a used Citroen C4. Its depreciation curve is steep and continuous due to its poor reliability reputation. While the initial purchase price might seem low, the ongoing risk of expensive repairs means that any perceived saving is quickly eroded. You'll lose a significant chunk of its value every year, making it a poor long-term investment.
 
-Total value lost since new: 67.89%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

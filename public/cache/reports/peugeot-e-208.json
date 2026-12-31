@@ -32,9 +32,9 @@
         "idealTrim": "Allure Premium",
         "maxOwners": 2,
         "modelReasoning": "The Peugeot e-208 is a fantastic choice if you're looking for a stylish, compact electric car that's great for city driving and shorter commutes. It stands out with its distinctive looks, comfortable interior, and a decent range for its class. It's also pretty nippy, making it fun to drive around town. Plus, being electric, it's super cheap to run day-to-day, especially if you can charge at home.",
-        "priceAnalysis": "Used EV prices have seen some significant drops recently, making cars like the 2021 e-208 much more affordable. Based on current market trends (February 2026), a 2021 Allure Premium model with average mileage is sitting around the \u00a312,000 mark. Prices can vary a bit depending on condition, exact mileage, and optional extras, but this gives you a solid benchmark.",
+        "priceAnalysis": "Used EV prices have seen some significant drops recently, making cars like the 2021 e-208 much more affordable. Based on current market trends (February 2026), a 2021 Allure Premium model with average mileage is sitting around the \u00a312,600 mark. Prices can vary a bit depending on condition, exact mileage, and optional extras, but this gives you a solid benchmark.",
         "runningCosts": "Running an e-208 is where you'll really save money! If you charge at home on a standard electricity tariff (around 34p/kWh), a full charge (50kWh battery) would cost about \u00a317, giving you roughly 150-180 miles of real-world range. That works out to about 10p per mile. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus, you could pay as little as 7.5p/kWh overnight. This brings a full charge down to about \u00a33.75, or just over 2p per mile! For 10,000 miles a year, that's a saving from \u00a31000 down to \u00a3220. Road tax (VED) is currently free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance costs are comparable to similar petrol cars, but it's always worth getting quotes as they can vary widely.",
-        "targetPrice": 12000,
+        "targetPrice": 12500,
         "trimReasoning": "The Allure Premium trim hits the sweet spot for value. It comes with a good balance of features without pushing the price too high. You get things like a 7-inch touchscreen with Apple CarPlay/Android Auto, automatic climate control, rear parking sensors, and a decent set of alloy wheels. Moving up to the GT trim adds a bit more flair and some extra tech, but the price jump isn't always justified for the average buyer. The Allure Premium gives you all the essentials and a comfortable experience for a great price."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Active Premium",
           "priceNew": 29000,
-          "priceUsed": 10500
+          "priceUsed": 11050
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Allure Premium",
           "priceNew": 30500,
-          "priceUsed": 12000
+          "priceUsed": 12500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "GT",
           "priceNew": 32000,
-          "priceUsed": 13500
+          "priceUsed": 14200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 828.75,
+        "annualProjectedLoss": 838,
         "curve": [
           {
             "percentage": 100,
-            "value": 12000,
+            "value": 12500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 10800,
+            "value": 11350,
             "year": "2027"
           },
           {
             "percentage": 82.8,
-            "value": 9936,
+            "value": 10450,
             "year": "2028"
           },
           {
             "percentage": 77,
-            "value": 9240,
+            "value": 9700,
             "year": "2029"
           },
           {
             "percentage": 72.4,
-            "value": 8685,
+            "value": 9150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old e-208 like a 2021 model is a smart move. The steepest part of its depreciation curve has already passed, especially with the recent drops in used EV prices. This means you're getting a car that's still relatively new, with plenty of manufacturer warranty left on the battery (usually 8 years/100,000 miles), but at a significantly reduced price compared to new. Future depreciation will be slower, making it a more stable investment.",
-        "totalValueLostPercent": 27.63
+        "totalValueLostPercent": 59
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28500,
-          "price": 11895,
+          "price": 12500,
           "source": "AutoTrader",
           "title": "2021 Peugeot e-208 50kWh Allure Premium 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 32100,
-          "price": 12250,
+          "price": 12850,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Peugeot e-208 50kWh Allure Premium Hatchback 5dr Electric Auto",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 25000,
-          "price": 12499,
+          "price": 13150,
           "source": "Independent Dealer",
           "title": "2021 Peugeot e-208 50kWh Allure Premium Auto 5dr",
           "url": "https://www.cargurus.co.uk/car-details/example3"

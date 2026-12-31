@@ -1,6 +1,6 @@
 # Toyota Aygo — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Aygo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Aygo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-aygo
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-aygo
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,350
+- **Target price**: £6,750
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Toyota Aygo is a fantastic choice if you're looking for a super reliable, ch
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2020 Aygo X-Play with 30,000-50,000 miles typically sells for around £8,350. This represents excellent value, as you're getting a relatively modern, reliable car that has already taken the biggest hit on depreciation. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a solid benchmark.
+As a rough estimate, a 2020 Aygo X-Play with 30,000-50,000 miles typically sells for around £6,750. This represents excellent value, as you're getting a relatively modern, reliable car that has already taken the biggest hit on depreciation. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a solid benchmark.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an Aygo is incredibly cheap. Fuel costs will be around 15p per mile, bas
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| X | £11,500 | £7,200 | DAB radio; Bluetooth; LED daytime running lights |
-| X-Play | £12,800 | £8,350 | 7-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; Reversing camera |
-| X-Clusiv | £14,500 | £9,800 | Satellite navigation; Automatic climate control; Keyless entry and start |
+| X | £11,500 | £5,800 | DAB radio; Bluetooth; LED daytime running lights |
+| X-Play | £12,800 | £6,750 | 7-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; Reversing camera |
+| X-Clusiv | £14,500 | £7,900 | Satellite navigation; Automatic climate control; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,350 | 0% |
-| 2027 | £7,600 | 9% |
-| 2028 | £7,000 | 16% |
-| 2029 | £6,450 | 23% |
-| 2030 | £5,950 | 29% |
+| 2026 | £6,750 | 0% |
+| 2027 | £6,150 | 9% |
+| 2028 | £5,650 | 16% |
+| 2029 | £5,200 | 23% |
+| 2030 | £4,800 | 29% |
 
 Buying a 3-4 year old Aygo like a 2020 model is the sweet spot. The initial steep depreciation from new has already occurred, meaning you're getting a car at a much lower price point. Toyota's strong resale values mean it will continue to hold its value better than many rivals, so you won't lose a huge amount when you eventually sell it on.
 
-Total value lost since new: 29%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

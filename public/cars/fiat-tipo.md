@@ -1,6 +1,6 @@
 # Fiat Tipo — Used Car Buying Guide
 
-AutoScout's analysis of the Fiat Tipo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Fiat Tipo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/fiat-tipo
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/fiat-tipo
 - **Ideal trim**: Life
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,198
+- **Target price**: £9,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Fiat Tipo is a fantastic choice if you're after a no-nonsense, practical, an
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Fiat Tipo 1.0 Life Hatchback with around 30,000-50,000 miles typically sells for around £9,198. This price reflects excellent value for a car of its age and practicality, especially considering its generous interior space. It's a competitive price point for a family hatchback, often undercutting rivals with similar features.
+As a rough estimate, a 2021 Fiat Tipo 1.0 Life Hatchback with around 30,000-50,000 miles typically sells for around £9,000. This price reflects excellent value for a car of its age and practicality, especially considering its generous interior space. It's a competitive price point for a family hatchback, often undercutting rivals with similar features.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for a 2021 Fiat Tipo 1.0 Petrol are quite reasonable. Fuel will be
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Street | £15,000 | £7,500 | Air conditioning; DAB radio with Bluetooth; Electric front windows |
-| Life | £17,000 | £9,000 | 7-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; Cruise control |
-| Lounge / Cross | £19,000 | £10,000 | Automatic climate control; Satellite navigation; Reversing camera |
+| Street | £15,000 | £7,350 | Air conditioning; DAB radio with Bluetooth; Electric front windows |
+| Life | £17,000 | £8,800 | 7-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; Cruise control |
+| Lounge / Cross | £19,000 | £9,800 | Automatic climate control; Satellite navigation; Reversing camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,198 | 0% |
-| 2027 | £8,278 | 10% |
-| 2028 | £7,450 | 19% |
-| 2029 | £6,705 | 27% |
-| 2030 | £6,035 | 34% |
+| 2026 | £9,000 | 0% |
+| 2027 | £8,100 | 10% |
+| 2028 | £7,300 | 19% |
+| 2029 | £6,550 | 27% |
+| 2030 | £5,900 | 34% |
 
 Buying a 2021 Fiat Tipo now means you're getting it after the steepest part of its depreciation curve. The initial drop in value from new has already happened, so you'll lose less money each year compared to buying a brand new car. It's a smart move for getting good value.
 
-Total value lost since new: 34%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

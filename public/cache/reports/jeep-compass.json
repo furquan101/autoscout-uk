@@ -31,9 +31,9 @@
         "idealTrim": "Limited",
         "maxOwners": 2,
         "modelReasoning": "The Jeep Compass offers a distinctive American SUV style in a compact package, making it stand out from typical European rivals. It's comfortable for longer journeys and the 1.3 T4 petrol engine provides decent performance for daily driving. While not the most fuel-efficient or the cheapest to run, it offers a good level of equipment, especially in mid-range trims, and a commanding driving position. It's a solid choice if you like its rugged looks and don't mind slightly higher running costs than some competitors.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Jeep Compass 1.3 T4 in a mid-range trim with around 30,000-50,000 miles typically sells for around \u00a314,342. Prices can vary by \u00a31,500-\u00a32,500 depending on exact trim, condition, and mileage. This represents a significant saving over new, making it a good value proposition now that the initial depreciation has settled.",
+        "priceAnalysis": "As a rough estimate, a 2021 Jeep Compass 1.3 T4 in a mid-range trim with around 30,000-50,000 miles typically sells for around \u00a313,250. Prices can vary by \u00a31,500-\u00a32,500 depending on exact trim, condition, and mileage. This represents a significant saving over new, making it a good value proposition now that the initial depreciation has settled.",
         "runningCosts": "Expect around 29-33 mpg in real-world driving. At current petrol prices (approx. \u00a31.50/litre), this works out to about 21-24 pence per mile. Road tax (VED) for a 2021 model with 169 g/km CO2 is \u00a3190 per year. Insurance costs typically range from \u00a3550 to \u00a3950 annually, depending on your postcode, age, and driving history.",
-        "targetPrice": 14342,
+        "targetPrice": 13250,
         "trimReasoning": "The 'Limited' trim hits a sweet spot for value. It comes with a good array of features like larger alloy wheels, an upgraded infotainment system with navigation, leather upholstery, and advanced safety tech, without jumping to the premium price tag of the 'S' trim. You get a lot of comfort and convenience for your money."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Longitude 1.3 T4",
           "priceNew": 25000,
-          "priceUsed": 12800
+          "priceUsed": 11850
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Limited 1.3 T4",
           "priceNew": 28000,
-          "priceUsed": 14300
+          "priceUsed": 13200
         },
         {
           "features": [
@@ -86,35 +86,35 @@
           ],
           "name": "S 1.3 T4",
           "priceNew": 32000,
-          "priceUsed": 16800
+          "priceUsed": 15500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1311.5,
+        "annualProjectedLoss": 1213,
         "curve": [
           {
             "percentage": 100,
-            "value": 14342,
+            "value": 13250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 12620,
+            "value": 11650,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 11230,
+            "value": 10350,
             "year": "2028"
           },
           {
             "percentage": 70,
-            "value": 10107,
+            "value": 9350,
             "year": "2029"
           },
           {
             "percentage": 63,
-            "value": 9096,
+            "value": 8400,
             "year": "2030"
           }
         ],
@@ -126,7 +126,7 @@
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 14750,
+          "price": 13650,
           "source": "AutoTrader",
           "title": "2021 Jeep Compass 1.3 T4 Limited 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -135,7 +135,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 13995,
+          "price": 12950,
           "source": "Motors.co.uk",
           "title": "2021 Jeep Compass 1.3 T4 Longitude 5dr Petrol",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -144,7 +144,7 @@
           "condition": "Very Good",
           "location": "London",
           "mileage": 32000,
-          "price": 15200,
+          "price": 14050,
           "source": "Independent Dealer",
           "title": "2021 Jeep Compass 1.3 T4 S 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/202101011234569"

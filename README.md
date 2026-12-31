@@ -39,7 +39,7 @@ It's all plain JSON, TypeScript or Markdown, so you can use it without running t
 | UK recalls by model and year | `backend/data/ukRecallData.json` |
 | US complaints and recalls | `backend/data/nhtsaComplaintData.json` |
 | Known faults | `backend/data/knownFaults.json` |
-| Typical prices by model | `data/priceAnchors.ts`, and `data/evData.ts` for electric cars |
+| Estimated used prices by model | `data/priceAnchors.ts`, and `data/evData.ts` for electric cars |
 | AI estimates of used price, new price and owner ratings by generation | `data/priceAnchorsPerGeneration.json`, `data/msrpPerGeneration.json`, `data/parkersPerGeneration.json` |
 | Nine cars that hold their value | `data/depreciationData.json` |
 | Servicing schedules | `data/serviceSchedules.ts` |
@@ -56,9 +56,10 @@ curl "http://localhost:3001/api/cars-by-budget?budget=under-10000"
 
 ## Before you rely on it
 
-- **The data is a snapshot.** Prices, reports, recalls and faults are from February to April 2026. MOT pass rates and fuel prices are from December 2026. Prices are out of date, even where a guide calls them current.
+- **The data is a snapshot.** Reports, recalls and faults are from February to April 2026. MOT pass rates and fuel prices are from December 2026. Used prices are estimates, even where a guide calls them current.
 - **The figures by generation are AI estimates.** That includes `parkersPerGeneration.json`, which holds AI-written ratings, not ratings from Parkers.
-- **Some prices are Auto Trader medians.** Most typical prices in `data/priceAnchors.ts` and `data/evData.ts`, and the nine in `data/depreciationData.json`, are median asking prices worked out from Auto Trader adverts in early 2026. The adverts and full price lists behind them aren't included.
+- **Used prices are rough estimates.** Prices in `data/priceAnchors.ts`, `data/evData.ts` and `data/depreciationData.json` come from a simple formula: new price × how much value is usually left at that age. Reports that quoted those prices were updated to match. Some estimates will be thousands of pounds out, so check real adverts before you buy or sell. The formula is in [`scripts/estimatePrices.ts`](scripts/estimatePrices.ts); change it and run `npx tsx scripts/estimatePrices.ts` to work the first two files out again.
+- **Scores weren't recalculated.** Scores on the homepage list were worked out before the prices changed.
 - **The homepage list needs your own data to refresh.** A car is only recommended if it has a collected price in `data/priceHistory.json` and a Parkers rating in Redis. Neither is in this repo, so run the `priceAnchorRefresh` and `parkersStats` jobs first. Until then, the old list stays.
 - **The reports were written with AI.** The example adverts inside them (`details.listings`) are often made up, and many of their links don't work. Don't treat them as real cars for sale.
 - **Some MOT test counts look too high**, probably because tests were counted more than once. Pass rates are safer to use than counts.

@@ -1,6 +1,6 @@
 # BMW 4 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 4 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 4 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-4-series
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-4-series
 - **Ideal trim**: M Sport
 - **Target mileage**: 35,000–55,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,500
+- **Target price**: £22,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW 4 Series is a fantastic choice if you're looking for a stylish, sporty c
 
 ## What you should pay
 
-Based on current UK market data for a 2021 BMW 420i M Sport with around 40,000 miles, you should aim to pay in the region of £22,000-£24,500. Prices can vary a bit depending on specific options, condition, and exact mileage, but this range gives you a solid benchmark. Be prepared to negotiate, especially if the car has been on the forecourt for a while.
+As a rough estimate, 000 miles, you should aim to pay in the region of £21,050-£23,450. Prices can vary a bit depending on specific options, condition, and exact mileage, but this range gives you a solid benchmark. Be prepared to negotiate, especially if the car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ Fuel will be around 15-16p per mile for the 420i, so for 10,000 miles a year, bu
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 420i Sport | £39,000 | £21,500 | 18-inch alloy wheels; LED headlights; Sport seats |
-| 420i M Sport | £42,000 | £23,500 | 19-inch M light alloy wheels; M Sport suspension; M Aerodynamic bodystyling |
-| 430i M Sport | £46,000 | £26,500 | More powerful 2.0L 258hp engine; Adaptive M Suspension; M Sport differential |
+| 420i Sport | £39,000 | £20,550 | 18-inch alloy wheels; LED headlights; Sport seats |
+| 420i M Sport | £42,000 | £22,500 | 19-inch M light alloy wheels; M Sport suspension; M Aerodynamic bodystyling |
+| 430i M Sport | £46,000 | £25,350 | More powerful 2.0L 258hp engine; Adaptive M Suspension; M Sport differential |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,990 | 100% |
-| 2027 | £20,691 | 90% |
-| 2028 | £19,035 | 82.8% |
-| 2029 | £17,703 | 77% |
-| 2030 | £16,641 | 72.4% |
+| 2026 | £22,000 | 100% |
+| 2027 | £19,800 | 90% |
+| 2028 | £18,200 | 82.8% |
+| 2029 | £16,950 | 77% |
+| 2030 | £15,900 | 72.4% |
 
 Buying a 2021 model means you're getting the car after its steepest depreciation period. The initial drop in value from new has already happened, so your annual depreciation loss will be much slower compared to buying a newer model. This makes it a smart financial move for a premium car.
 

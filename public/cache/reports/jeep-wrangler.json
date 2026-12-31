@@ -32,9 +32,9 @@
         "idealTrim": "Sahara",
         "maxOwners": 2,
         "modelReasoning": "The Jeep Wrangler is an absolute icon, and if you're after serious off-road capability combined with a unique, head-turning look, nothing else quite compares. It's built tough for adventure, and while it might not be the most refined on the motorway, it truly shines when the tarmac ends. Plus, the removable roof and doors offer an open-air driving experience that's hard to beat.",
-        "priceAnalysis": "Based on current UK market data for a 3-4 year old 2.0 Turbo Sahara with typical mileage, a fair price is around \u00a335,000. Prices can vary quite a bit depending on condition, specific options, and whether it's a 2-door or 4-door model, but this figure gives you a solid benchmark. Be prepared to haggle, but don't expect massive discounts as Wranglers tend to hold their value reasonably well due to their niche appeal.",
+        "priceAnalysis": "Based on current UK market data for a 3-4 year old 2.0 Turbo Sahara with typical mileage, a fair price is around \u00a321,500. Prices can vary quite a bit depending on condition, specific options, and whether it's a 2-door or 4-door model, but this figure gives you a solid benchmark. Be prepared to haggle, but don't expect massive discounts as Wranglers tend to hold their value reasonably well due to their niche appeal.",
         "runningCosts": "Running a Wrangler isn't the cheapest. Fuel economy for the 2.0 Turbo petrol is around 22-24 mpg, meaning you'll be spending roughly 30p per mile on petrol at current prices. Road tax (VED) for a 2021 model will be around \u00a3600 per year for the first five years (due to its new list price likely exceeding \u00a340k), then \u00a3190 annually. Insurance can also be on the higher side, typically \u00a3800-\u00a31200+ per year depending on your circumstances. Factor in potentially higher servicing costs, especially if you use it for serious off-roading.",
-        "targetPrice": 34989,
+        "targetPrice": 21500,
         "trimReasoning": "The Sahara trim hits a sweet spot for the Wrangler. It gives you a good balance of comfort and tech features for daily driving, like a better infotainment system, body-coloured fender flares, and nicer interior touches, without sacrificing too much of the Rubicon's off-road prowess for most users. It's also generally more available and slightly less expensive than the top-tier Rubicon, offering better value for money while still looking fantastic and being incredibly capable."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Sport",
           "priceNew": 40000,
-          "priceUsed": 31000
+          "priceUsed": 19050
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Sahara",
           "priceNew": 45000,
-          "priceUsed": 34989
+          "priceUsed": 21500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Rubicon",
           "priceNew": 48000,
-          "priceUsed": 38000
+          "priceUsed": 23350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2618,
+        "annualProjectedLoss": 1613,
         "curve": [
           {
             "percentage": 100,
-            "value": 34989,
+            "value": 21500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 31490,
+            "value": 19350,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 28656,
+            "value": 17600,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 26364,
+            "value": 16200,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 24518,
+            "value": 15050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 model year is a great sweet spot because it's already taken the biggest hit in depreciation from new, but it's still modern enough to benefit from the latest JL generation updates. You're getting a relatively young car with plenty of life left, without paying the premium for a brand-new or nearly-new model. Wranglers tend to hold their value better than many other cars, especially the more desirable trims.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 34500,
+          "price": 21200,
           "source": "AutoTrader",
           "title": "2021 Jeep Wrangler 2.0 GME Sahara Auto 4WD Euro 6 (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 33995,
+          "price": 20900,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Jeep Wrangler 2.0 GME Sahara Auto 4WD 4dr Petrol",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 35999,
+          "price": 22100,
           "source": "Independent Dealer",
           "title": "2021 Jeep Wrangler 2.0 GME Sahara Auto 4WD 4dr Hard Top",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXX"

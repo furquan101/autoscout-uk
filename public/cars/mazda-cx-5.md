@@ -1,6 +1,6 @@
 # Mazda CX-5 — Used Car Buying Guide
 
-AutoScout's analysis of the Mazda CX-5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mazda CX-5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mazda-cx-5
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mazda-cx-5
 - **Ideal trim**: Sport Lux
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,570
+- **Target price**: £17,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mazda CX-5 is a really solid choice if you're looking for a reliable, good-l
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 3-4 year old Mazda CX-5 Sport Lux with around 30-50k miles typically sells for around £16,570. This price reflects a good balance of depreciation already absorbed by the first owner, while still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this figure.
+As a rough estimate, a 3-4 year old Mazda CX-5 Sport Lux with around 30-50k miles typically sells for around £17,250. This price reflects a good balance of depreciation already absorbed by the first owner, while still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this figure.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2.0-litre petrol CX-5, you're looking at decent running costs. Fuel will b
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE-L | £27,000 | £15,000 | LED headlights; 8-inch infotainment with Apple CarPlay/Android Auto; Dual-zone climate control |
-| Sport Lux | £30,000 | £16,570 | 19-inch alloy wheels; Heated front seats; Heated steering wheel |
-| GT Sport | £33,000 | £18,500 | Nappa leather upholstery; Ventilated front seats; Heated rear seats |
+| SE-L | £27,000 | £15,600 | LED headlights; 8-inch infotainment with Apple CarPlay/Android Auto; Dual-zone climate control |
+| Sport Lux | £30,000 | £17,250 | 19-inch alloy wheels; Heated front seats; Heated steering wheel |
+| GT Sport | £33,000 | £19,250 | Nappa leather upholstery; Ventilated front seats; Heated rear seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,570 | 100% |
-| 2027 | £14,913 | 90% |
-| 2028 | £13,720 | 82.8% |
-| 2029 | £12,790 | 77.2% |
-| 2030 | £12,022 | 72.5% |
+| 2026 | £17,250 | 100% |
+| 2027 | £15,500 | 90% |
+| 2028 | £14,300 | 82.8% |
+| 2029 | £13,300 | 77.2% |
+| 2030 | £12,500 | 72.5% |
 
 Buying a 3-4 year old Mazda CX-5 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying used, you're letting the first owner take that hit. From here, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. This makes it a great value proposition for long-term ownership.
 
-Total value lost since new: 27.45%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

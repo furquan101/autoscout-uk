@@ -34,9 +34,9 @@
         "idealTrim": "Long Range",
         "maxOwners": 2,
         "modelReasoning": "The Tesla Model S, especially a 2019 model, is a fantastic choice if you're looking for a premium, long-range electric car that offers incredible performance and cutting-edge technology. This generation of Model S benefits from continuous updates, including improved infotainment (MCU2) and charging capabilities. It's a comfortable cruiser for long journeys, and the Supercharger network makes long-distance travel a breeze. The liquid-cooled battery system is a big plus, helping to manage battery health and slow down degradation, which is typically around 1.8% per year. You're getting a lot of car for your money now that the initial steep depreciation has settled.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments, especially for Teslas, due to new car price cuts. This means you can get a lot more car for your money than a couple of years ago. For a 2019 Model S Long Range, we're seeing prices around the \u00a323,999 mark. This is a sweet spot where the car has taken its biggest depreciation hit, but still offers excellent range and features. Always compare prices across AutoTrader and Motors.co.uk to ensure you're getting a fair deal.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, especially for Teslas, due to new car price cuts. This means you can get a lot more car for your money than a couple of years ago. For a 2019 Model S Long Range, we're seeing prices around the \u00a326,000 mark. This is a sweet spot where the car has taken its biggest depreciation hit, but still offers excellent range and features. Always compare prices across AutoTrader and Motors.co.uk to ensure you're getting a fair deal.",
         "runningCosts": "Running an electric car like the Model S can be very cost-effective, especially if you charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 7.6p/mile, which works out to roughly \u00a3758 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 2.8p/mile, or just \u00a3279 per year for 10,000 miles \u2013 a saving of around \u00a3479 annually! Public rapid chargers are much more expensive (21.9\u201326.6p/mile), so try to rely on home charging. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance for a premium EV like the Model S can be high, typically ranging from \u00a3800-\u00a31500+ annually depending on your driver profile and postcode.",
-        "targetPrice": 23999,
+        "targetPrice": 26000,
         "trimReasoning": "The 'Long Range' trim (often denoted as 100D or similar in 2019 models) offers the best balance of range, performance, and value. It provides ample real-world range (around 300 miles on a full charge) for most journeys without the significant price premium of the 'Performance' models. You still get excellent acceleration and all the core Tesla technology, making it a very practical and enjoyable daily driver or long-distance cruiser."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Standard Range (75D equivalent)",
           "priceNew": 70000,
-          "priceUsed": 20000
+          "priceUsed": 21650
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Long Range (100D equivalent)",
           "priceNew": 80000,
-          "priceUsed": 23999
+          "priceUsed": 26000
         },
         {
           "features": [
@@ -85,35 +85,35 @@
           ],
           "name": "Performance (P100D equivalent)",
           "priceNew": 95000,
-          "priceUsed": 28000
+          "priceUsed": 30350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2284,
+        "annualProjectedLoss": 2475,
         "curve": [
           {
             "percentage": 100,
-            "value": 23999,
+            "value": 26000,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 20399,
+            "value": 22100,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 17951,
+            "value": 19450,
             "year": "2028"
           },
           {
             "percentage": 67,
-            "value": 16156,
+            "value": 17500,
             "year": "2029"
           },
           {
             "percentage": 62,
-            "value": 14864,
+            "value": 16100,
             "year": "2030"
           }
         ],
@@ -125,7 +125,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 55000,
-          "price": 23495,
+          "price": 25450,
           "source": "AutoTrader",
           "title": "2019 Tesla Model S 100D Long Range AWD",
           "url": "https://www.autotrader.co.uk/car-details/2019/tesla-model-s-100d-long-range-awd"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 24250,
+          "price": 26250,
           "source": "Motors.co.uk Dealer",
           "title": "2019 Tesla Model S Long Range (Facelift) Electric Auto",
           "url": "https://www.motors.co.uk/car-details/2019/tesla-model-s-long-range-electric-auto"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 62000,
-          "price": 22999,
+          "price": 24900,
           "source": "Independent Dealer",
           "title": "2019 Tesla Model S 100D Long Range, Full Self-Driving Capable",
           "url": "https://www.cargurus.co.uk/car-details/2019/tesla-model-s-100d-long-range"

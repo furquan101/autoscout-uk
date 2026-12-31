@@ -33,9 +33,9 @@
         "idealTrim": "Life",
         "maxOwners": 1,
         "modelReasoning": "The ID.Buzz is a fantastic choice if you're looking for a stylish, practical, and spacious electric vehicle. It stands out from the crowd with its retro-futuristic design, offering a unique blend of nostalgia and modern EV tech. As a 1st Generation model (2022-present), buying a 2023 model in 2026 means you're getting a car that's taken its initial depreciation hit but is still very new, with plenty of manufacturer warranty remaining. It's incredibly versatile for families or those needing ample cargo space, and its electric powertrain means smooth, quiet, and emissions-free driving.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making models like the ID.Buzz more accessible. For a 2023 model, you're looking at around \u00a338,000-\u00a340,000. This reflects the initial depreciation from new, which is a big saving. The ID.Buzz's 77kWh usable battery, combined with liquid cooling, means good battery longevity with an expected degradation of only about 1.8% per year. This helps it hold value better than some air-cooled rivals. While the market is still softening slightly, the ID.Buzz's unique appeal and strong demand should help stabilise its value compared to more generic EVs.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making models like the ID.Buzz more accessible. For a 2023 model, you're looking at around \u00a331,700-\u00a333,400. This reflects the initial depreciation from new, which is a big saving. The ID.Buzz's 77kWh usable battery, combined with liquid cooling, means good battery longevity with an expected degradation of only about 1.8% per year. This helps it hold value better than some air-cooled rivals. While the market is still softening slightly, the ID.Buzz's unique appeal and strong demand should help stabilise its value compared to more generic EVs.",
         "runningCosts": "Running an ID.Buzz can be very cost-effective, especially if you charge at home. With a real-world efficiency of about 2.7 mi/kWh: On a standard home electricity rate (around 24.5p/kWh), it'll cost about 9.2p/mile, or roughly \u00a3920 a year for 10,000 miles. Switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), and your costs drop to about 3.4p/mile, or just \u00a3338 a year for 10,000 miles \u2013 that's a saving of \u00a3582 annually! Avoid relying on public rapid chargers for daily use, as they can cost 25.9\u201331.5p/mile. Road tax (VED) is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary but expect it to be moderate for a premium EV of this size.",
-        "targetPrice": 39500,
+        "targetPrice": 33000,
         "trimReasoning": "The 'Life' trim is often the sweet spot for value. It comes really well-equipped as standard, including features like a large infotainment screen, LED headlights, adaptive cruise control, and plenty of safety tech. You get all the essential modern conveniences without paying the premium for some of the more aesthetic or niche features found in the 'Style' or '1st Edition' trims. It's practical, comfortable, and offers the full ID.Buzz experience without stretching your budget unnecessarily."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "Life",
           "priceNew": 59035,
-          "priceUsed": 38500
+          "priceUsed": 32150
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Style",
           "priceNew": 63735,
-          "priceUsed": 41500
+          "priceUsed": 34650
         },
         {
           "features": [
@@ -89,47 +89,47 @@
           ],
           "name": "1st Edition",
           "priceNew": 66235,
-          "priceUsed": 44500
+          "priceUsed": 37150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4500,
+        "annualProjectedLoss": 3763,
         "curve": [
           {
             "percentage": 0,
-            "value": 39500,
+            "value": 33000,
             "year": "2026"
           },
           {
             "percentage": 13.92,
-            "value": 34000,
+            "value": 28350,
             "year": "2027"
           },
           {
             "percentage": 14.71,
-            "value": 29000,
+            "value": 24200,
             "year": "2028"
           },
           {
             "percentage": 13.79,
-            "value": 25000,
+            "value": 20850,
             "year": "2029"
           },
           {
             "percentage": 14,
-            "value": 21500,
+            "value": 17950,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2023 ID.Buzz in 2026 puts you in a great position. The steepest part of the depreciation curve, which happens in the first couple of years, has already been absorbed by the first owner. You're getting a nearly new car with modern tech and good battery health, but at a significantly reduced price compared to new. While EVs continue to depreciate, the ID.Buzz's unique appeal and strong demand should help it retain value better than some mass-market EVs in the coming years.",
-        "totalValueLostPercent": 45.57
+        "totalValueLostPercent": 44
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 12500,
-          "price": 38995,
+          "price": 32550,
           "source": "AutoTrader",
           "title": "2023 Volkswagen ID.Buzz Life 77kWh Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2023XXXXXXXXXXX"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 18000,
-          "price": 37990,
+          "price": 31700,
           "source": "Motors.co.uk Dealer",
           "title": "2023 VW ID.Buzz Life Pro 77kWh Electric Auto",
           "url": "https://www.motors.co.uk/car-details/2023XXXXXXXXXXX"
@@ -147,7 +147,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 15000,
-          "price": 40999,
+          "price": 34200,
           "source": "Independent Dealer",
           "title": "2023 Volkswagen ID.Buzz Style 77kWh 5dr Auto",
           "url": "https://www.independentdealer.co.uk/car-details/2023XXXXXXXXXXX"

@@ -1,6 +1,6 @@
 # Jeep Avenger — Used Car Buying Guide
 
-AutoScout's analysis of the Jeep Avenger on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jeep Avenger on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jeep-avenger
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jeep-avenger
 - **Ideal trim**: Altitude
 - **Target mileage**: 10,000–25,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,892
+- **Target price**: £15,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jeep Avenger is a fantastic choice if you're looking for a stylish, compact 
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2023 Jeep Avenger 1.2 T3 Altitude with typical mileage (around 20,000 miles) is settling around the £16,892 mark. You might find some slightly cheaper if they have higher mileage or are a lower trim, and slightly more expensive for top-spec or very low mileage examples. Always aim to negotiate a little, as there's usually some wiggle room.
+As a rough estimate, a 2023 Jeep Avenger 1.2 T3 Altitude with typical mileage (around 20,000 miles) is settling around the £15,500 mark. You might find some slightly cheaper if they have higher mileage or are a lower trim, and slightly more expensive for top-spec or very low mileage examples. Always aim to negotiate a little, as there's usually some wiggle room.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ For the 1.2 T3 petrol engine, you can expect around 48-50 MPG, which at current 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Longitude | £23,800 | £16,000 | 16-inch alloy wheels; LED headlights; 10.25-inch infotainment touchscreen |
-| Altitude | £25,800 | £16,892 | 17-inch alloy wheels; 7-inch digital instrument cluster; Automatic climate control |
-| Summit | £27,800 | £18,500 | 18-inch alloy wheels; Full LED lighting; Heated front seats |
+| Longitude | £23,800 | £14,700 | 16-inch alloy wheels; LED headlights; 10.25-inch infotainment touchscreen |
+| Altitude | £25,800 | £15,500 | 17-inch alloy wheels; 7-inch digital instrument cluster; Automatic climate control |
+| Summit | £27,800 | £17,000 | 18-inch alloy wheels; Full LED lighting; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,892 | 34.5% |
-| 2027 | £15,500 | 39.9% |
-| 2028 | £14,100 | 45.3% |
-| 2029 | £12,700 | 50.7% |
-| 2030 | £11,300 | 56.1% |
+| 2026 | £15,500 | 34.5% |
+| 2027 | £14,200 | 39.9% |
+| 2028 | £12,950 | 45.3% |
+| 2029 | £11,650 | 50.7% |
+| 2030 | £10,350 | 56.1% |
 
 The Jeep Avenger is still quite new, so buying a 2023 model now means you're taking the biggest hit of its initial depreciation. The 'sweet spot' for buying used is often around 3-4 years old, which a 2023 model will be by late 2026/early 2027. This is when the steepest part of the depreciation curve has passed, but the car is still relatively modern and has plenty of life left. Selling after 5-7 years (around 2028-2030 for a 2023 model) will see depreciation slow down, but you'll still lose a fair chunk of its value.
 
-Total value lost since new: 56.1%.
+Total value lost since new: 40%.
 
 ## Alternatives to consider
 

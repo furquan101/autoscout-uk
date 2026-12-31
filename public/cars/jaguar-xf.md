@@ -1,6 +1,6 @@
 # Jaguar XF — Used Car Buying Guide
 
-AutoScout's analysis of the Jaguar XF on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jaguar XF on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jaguar-xf
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jaguar-xf
 - **Ideal trim**: R-Dynamic SE D200
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,393
+- **Target price**: £17,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jaguar XF is a fantastic choice if you're looking for a stylish, comfortable
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 3-4 year old Jaguar XF R-Dynamic SE D200 with around 30-50k miles is typically selling for around £18,393. This represents excellent value, as these cars were significantly more expensive new. You're getting a lot of premium car for your money, especially considering the luxury features and performance on offer. Prices have softened slightly in the used market, making it a great time to buy.
+As a rough estimate, a 3-4 year old Jaguar XF R-Dynamic SE D200 with around 30-50k miles is typically selling for around £17,000. This represents excellent value, as these cars were significantly more expensive new. You're getting a lot of premium car for your money, especially considering the luxury features and performance on offer. Prices have softened slightly in the used market, making it a great time to buy.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a D200 diesel model, you're looking at fuel costs of around £0.15 per mile,
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Prestige D180/D200 | £35,000 | £16,000 | Leather seats; 17-inch alloy wheels; Satellite navigation |
-| R-Dynamic SE D200 | £40,000 | £18,393 | R-Dynamic body styling; 19-inch alloy wheels; Meridian sound system |
-| Portfolio D200 | £45,000 | £21,000 | Premium Windsor leather upholstery; 20-inch alloy wheels; Panoramic roof |
+| Prestige D180/D200 | £35,000 | £14,800 | Leather seats; 17-inch alloy wheels; Satellite navigation |
+| R-Dynamic SE D200 | £40,000 | £17,000 | R-Dynamic body styling; 19-inch alloy wheels; Meridian sound system |
+| Portfolio D200 | £45,000 | £19,400 | Premium Windsor leather upholstery; 20-inch alloy wheels; Panoramic roof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,393 | 0% |
-| 2027 | £16,186 | 12% |
-| 2028 | £14,244 | 22% |
-| 2029 | £12,820 | 30% |
-| 2030 | £11,538 | 37% |
+| 2026 | £17,000 | 0% |
+| 2027 | £14,950 | 12% |
+| 2028 | £13,150 | 22% |
+| 2029 | £11,850 | 30% |
+| 2030 | £10,650 | 37% |
 
 Buying a 3-4 year old Jaguar XF like the 2020 model is the sweet spot for depreciation. The steepest drop in value happens in the first few years, so by buying used, you're letting the first owner take that hit. From here, the depreciation curve flattens out significantly, meaning you'll lose less money over the next few years compared to buying a newer car. It's a smart way to get into a luxury car without the massive depreciation penalty.
 
-Total value lost since new: 37.3%.
+Total value lost since new: 57%.
 
 ## Alternatives to consider
 

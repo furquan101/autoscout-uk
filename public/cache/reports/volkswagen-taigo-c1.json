@@ -31,9 +31,9 @@
         "idealTrim": "Life",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Taigo, launched in 2022, is a stylish and practical compact SUV that's a great choice for urban driving and small families. It offers a comfortable ride, a well-built interior with modern tech, and the solid, dependable feel you expect from a VW. It's essentially a Polo on stilts with a coup\u00e9-like roofline, giving it a bit more flair than a standard hatchback while retaining excellent maneuverability. The 1.0 TSI engine is punchy enough for most situations and very economical.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Volkswagen Taigo 1.0 TSI Life with around 30,000-50,000 miles typically sells for around \u00a314,685. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Higher trims like Style or R-Line will naturally command more.",
+        "priceAnalysis": "As a rough estimate, a 2022 Volkswagen Taigo 1.0 TSI Life with around 30,000-50,000 miles typically sells for around \u00a314,250. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Higher trims like Style or R-Line will naturally command more.",
         "runningCosts": "Running costs for a 1.0 TSI Taigo are quite reasonable. Fuel will be your biggest expense, averaging around 13.7 pence per mile based on current petrol prices and its 47-50 MPG. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs are generally mid-range for this type of vehicle, typically falling between \u00a3400-\u00a3700 annually depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 14685,
+        "targetPrice": 14250,
         "trimReasoning": "The 'Life' trim offers the best balance of features and value. It comes with essentials like an 8-inch infotainment system, digital cockpit, LED headlights, and adaptive cruise control as standard. You get all the core Taigo experience without paying a premium for the cosmetic upgrades or slightly larger wheels found on the Style or R-Line trims, which don't significantly enhance the driving experience or practicality for most buyers."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Life",
           "priceNew": 22000,
-          "priceUsed": 14685
+          "priceUsed": 14250
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Style",
           "priceNew": 24500,
-          "priceUsed": 16185
+          "priceUsed": 15700
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "R-Line",
           "priceNew": 26000,
-          "priceUsed": 17685
+          "priceUsed": 17150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1014,
+        "annualProjectedLoss": 988,
         "curve": [
           {
             "percentage": 100,
-            "value": 14685,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 13217,
+            "value": 12850,
             "year": "2027"
           },
           {
             "percentage": 83,
-            "value": 12159,
+            "value": 11800,
             "year": "2028"
           },
           {
             "percentage": 77,
-            "value": 11308,
+            "value": 10950,
             "year": "2029"
           },
           {
             "percentage": 72,
-            "value": 10630,
+            "value": 10300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 Taigo in 2026 means you're getting it after the steepest initial depreciation from new has occurred. While it will continue to lose value, the rate of depreciation will be slower than if you bought it new. This makes it a good sweet spot for retaining a reasonable percentage of its value over the next few years.",
-        "totalValueLostPercent": 27.6
+        "totalValueLostPercent": 35
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35500,
-          "price": 14595,
+          "price": 14150,
           "source": "AutoTrader",
           "title": "2022 Volkswagen Taigo 1.0 TSI Life 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXX"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 41200,
-          "price": 16000,
+          "price": 15550,
           "source": "Motors.co.uk Dealer",
           "title": "2022 VW Taigo 1.0 TSI Style DSG",
           "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXX"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 46800,
-          "price": 17490,
+          "price": 16950,
           "source": "Independent Dealer",
           "title": "2022 Volkswagen Taigo 1.5 TSI R-Line 5dr",
           "url": "https://www.cargurus.co.uk/car-details/2022XXXXXXXXXXX"

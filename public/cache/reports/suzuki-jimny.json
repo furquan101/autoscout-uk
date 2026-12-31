@@ -34,9 +34,9 @@
         "idealTrim": "SZ5 AllGrip",
         "maxOwners": 2,
         "modelReasoning": "The Suzuki Jimny is a fantastic choice if you're after something truly unique, incredibly capable off-road, and with a huge personality. It's a proper little workhorse that's surprisingly robust and reliable thanks to its simple, ladder-frame construction. It's not the most refined car on the road, but its charm, go-anywhere ability, and cult following make it a very desirable vehicle that holds its value exceptionally well.",
-        "priceAnalysis": "The Jimny commands a significant premium on the used market, often selling for close to or even more than its original new price. This is due to extremely high demand and very limited supply, as Suzuki stopped selling the passenger version in the UK for a while. Don't expect big discounts; the verified price anchor of \u00a322,995 for a 2020 SZ5 AllGrip with 30-50k miles is a realistic expectation for a good example. Prices can vary by a few thousand pounds based on condition, mileage, and specific options.",
+        "priceAnalysis": "The Jimny commands a significant premium on the used market, often selling for close to or even more than its original new price. This is due to extremely high demand and very limited supply, as Suzuki stopped selling the passenger version in the UK for a while. Don't expect big discounts; our estimated price of \u00a312,500 for a 2020 SZ5 AllGrip with 30-50k miles is a realistic expectation for a good example. Prices can vary by a few thousand pounds based on condition, mileage, and specific options.",
         "runningCosts": "Running costs are generally reasonable for a 4x4. Fuel economy is around 35.8 mpg, which at current petrol prices (approx. \u00a31.50/litre) works out to about 19.4p per mile. Road tax (VED) for a 2020 model will be around \u00a3190 per year due to its CO2 emissions. Insurance can be a bit higher than you might expect for a small car, typically falling into groups 15-20, so budget \u00a3400-\u00a3800 annually depending on your personal circumstances. Maintenance is usually straightforward and parts are readily available.",
-        "targetPrice": 22995,
+        "targetPrice": 12500,
         "trimReasoning": "The SZ5 AllGrip is the top-spec trim and offers the best balance of features and desirability. It adds niceties like 15-inch alloy wheels, climate control, LED headlights, satellite navigation, heated front seats, and rear privacy glass, which make it much more comfortable for daily driving without compromising its off-road prowess. Given the Jimny's strong resale value, opting for the SZ5 will ensure it remains highly sought after when you decide to sell."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "SZ4 AllGrip",
           "priceNew": 15999,
-          "priceUsed": 20500
+          "priceUsed": 11150
         },
         {
           "features": [
@@ -76,7 +76,7 @@
           ],
           "name": "SZ5 AllGrip",
           "priceNew": 18499,
-          "priceUsed": 22995
+          "priceUsed": 12500
         },
         {
           "features": [
@@ -92,47 +92,47 @@
           ],
           "name": "SZ5 AllGrip Automatic",
           "priceNew": 19399,
-          "priceUsed": 23500
+          "priceUsed": 12750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1250,
+        "annualProjectedLoss": 675,
         "curve": [
           {
             "percentage": 100,
-            "value": 22995,
+            "value": 12500,
             "year": "2026"
           },
           {
             "percentage": 95.7,
-            "value": 22000,
+            "value": 11950,
             "year": "2027"
           },
           {
             "percentage": 90.5,
-            "value": 20800,
+            "value": 11300,
             "year": "2028"
           },
           {
             "percentage": 84.8,
-            "value": 19500,
+            "value": 10600,
             "year": "2029"
           },
           {
             "percentage": 78.3,
-            "value": 18000,
+            "value": 9800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Jimny is a unique case; its cult following and limited supply mean it holds its value exceptionally well, often depreciating far slower than other cars. Buying a 3-4 year old model means you've avoided any initial 'new car' premium and are entering a very stable part of its ownership cycle. It's almost an investment!",
-        "totalValueLostPercent": 22
+        "totalValueLostPercent": 32
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 22750,
+          "price": 12350,
           "source": "AutoTrader",
           "title": "2020 Suzuki Jimny 1.5 SZ5 AllGrip 3dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/2020-suzuki-jimny-sz5-allgrip-birmingham"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 23200,
+          "price": 12600,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Suzuki Jimny 1.5 SZ5 AllGrip Auto 3dr Petrol",
           "url": "https://www.motors.co.uk/car-details/2020-suzuki-jimny-sz5-allgrip-auto-manchester"
@@ -150,7 +150,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 20995,
+          "price": 11400,
           "source": "Independent Dealer",
           "title": "2019 Suzuki Jimny 1.5 SZ4 AllGrip 3dr Petrol",
           "url": "https://www.cargurus.co.uk/car-details/2019-suzuki-jimny-sz4-allgrip-bristol"

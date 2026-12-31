@@ -20,7 +20,7 @@ const parsePriceAnchors = (filePath) => {
   const prices = new Map();
   try {
     const content = readFileSync(filePath, 'utf-8');
-    // Match entries like: 'ford fiesta': { typicalUsedPrice2026: 10625, ...
+    // Match entries like: 'ford fiesta': { typicalUsedPrice2026: 10000, ...
     const entryPattern = /['"]([^'"]+)['"]\s*:\s*\{[^}]*typicalUsedPrice2026\s*:\s*(\d+)/g;
     let match;
     while ((match = entryPattern.exec(content)) !== null) {

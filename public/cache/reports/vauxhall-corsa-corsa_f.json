@@ -33,9 +33,9 @@
         "idealTrim": "SE Premium",
         "maxOwners": 2,
         "modelReasoning": "The Vauxhall Corsa is a fantastic choice if you're looking for a reliable, practical, and affordable supermini. It's one of the UK's best-selling cars for a reason! The 2021 model, part of the Corsa F generation, is modern, easy to drive, and has a comfortable ride. It's also pretty cheap to run, making it a solid all-rounder for daily commutes or smaller families.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Vauxhall Corsa 1.2T 100ps SE Premium with around 30,000-50,000 miles should cost you roughly \u00a39,048. This price reflects the recent softening in the used car market, meaning you're getting good value for a relatively new car that has already taken its biggest depreciation hit. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras.",
+        "priceAnalysis": "As a rough estimate, a 2021 Vauxhall Corsa 1.2T 100ps SE Premium with around 30,000-50,000 miles should cost you roughly \u00a39,750. This price reflects the recent softening in the used car market, meaning you're getting good value for a relatively new car that has already taken its biggest depreciation hit. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras.",
         "runningCosts": "Running a 2021 Corsa 1.2T petrol is quite economical. Fuel costs will be around 16.5p per mile, assuming 40 mpg and petrol at \u00a31.45/litre. For 10,000 miles a year, that's about \u00a31,650. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance for a Corsa typically falls into groups 10-15, so expect to pay roughly \u00a3500-\u00a3800 annually, depending on your age, location, and driving history. All in, you're looking at an estimated annual running cost of around \u00a32,340-\u00a32,640, excluding servicing.",
-        "targetPrice": 9048,
+        "targetPrice": 9750,
         "trimReasoning": "The SE Premium trim hits a real sweet spot for value. It builds on the basic SE with some really useful additions like rear parking sensors, electric rear windows, and front fog lights, making day-to-day driving much more convenient. You get a modern infotainment system with Apple CarPlay/Android Auto, LED headlights, and cruise control as standard, without paying the premium for the sportier or top-spec trims that often don't add much essential functionality for the extra cash."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE",
           "priceNew": 16500,
-          "priceUsed": 8500
+          "priceUsed": 9150
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "SE Premium",
           "priceNew": 17500,
-          "priceUsed": 9000
+          "priceUsed": 9700
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "SRi Nav",
           "priceNew": 19000,
-          "priceUsed": 10500
+          "priceUsed": 11300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 987,
+        "annualProjectedLoss": 1063,
         "curve": [
           {
             "percentage": 100,
-            "value": 9048,
+            "value": 9750,
             "year": "2026"
           },
           {
             "percentage": 86.21,
-            "value": 7800,
+            "value": 8400,
             "year": "2027"
           },
           {
             "percentage": 75.16,
-            "value": 6800,
+            "value": 7350,
             "year": "2028"
           },
           {
             "percentage": 65.21,
-            "value": 5900,
+            "value": 6350,
             "year": "2029"
           },
           {
             "percentage": 56.37,
-            "value": 5100,
+            "value": 5500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Corsa in 2026 means you're getting a car that's already absorbed the steepest part of its depreciation curve. The initial drop in value from new has largely happened, so your future losses will be more gradual. This makes it a smart purchase for retaining value over the next few years compared to buying a brand new car.",
-        "totalValueLostPercent": 43.64
+        "totalValueLostPercent": 44
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35400,
-          "price": 9100,
+          "price": 9800,
           "source": "AutoTrader",
           "title": "2021 Vauxhall Corsa 1.2 SE Premium 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42100,
-          "price": 10200,
+          "price": 11000,
           "source": "Motors.co.uk",
           "title": "2021 Vauxhall Corsa 1.2 SRi Nav 5dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48750,
-          "price": 8600,
+          "price": 9250,
           "source": "Independent Dealer",
           "title": "2021 Vauxhall Corsa 1.2 SE 75ps 5dr Hatchback",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

@@ -1,6 +1,6 @@
 # Mini Countryman — Used Car Buying Guide
 
-AutoScout's analysis of the Mini Countryman on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mini Countryman on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mini-countryman
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mini-countryman
 - **Ideal trim**: Cooper S Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,545
+- **Target price**: £16,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mini Countryman is a fantastic choice if you're looking for something with a
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Mini Countryman Cooper S Sport with around 30,000-50,000 miles typically sells for around £16,545. Prices can vary slightly depending on exact mileage, condition, and specific optional extras, but this is a solid target price.
+As a rough estimate, a 2021 Mini Countryman Cooper S Sport with around 30,000-50,000 miles typically sells for around £16,000. Prices can vary slightly depending on exact mileage, condition, and specific optional extras, but this is a solid target price.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a Cooper S Petrol model, you're looking at fuel costs of around 17-19 pence 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Cooper | £24,000 | £13,500 | 16-inch alloy wheels; Cloth upholstery; 8.8-inch infotainment screen |
-| Cooper S | £28,000 | £16,000 | 17-inch alloy wheels; Sport seats; LED headlights |
-| Cooper S Sport | £30,500 | £17,500 | 18-inch John Cooper Works alloy wheels; JCW aerodynamic body kit; Sport suspension |
+| Cooper | £24,000 | £13,050 | 16-inch alloy wheels; Cloth upholstery; 8.8-inch infotainment screen |
+| Cooper S | £28,000 | £15,450 | 17-inch alloy wheels; Sport seats; LED headlights |
+| Cooper S Sport | £30,500 | £16,900 | 18-inch John Cooper Works alloy wheels; JCW aerodynamic body kit; Sport suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,545 | 100% |
-| 2027 | £14,890 | 90% |
-| 2028 | £13,550 | 82% |
-| 2029 | £12,460 | 75% |
-| 2030 | £11,590 | 69% |
+| 2026 | £16,000 | 100% |
+| 2027 | £14,400 | 90% |
+| 2028 | £13,100 | 82% |
+| 2029 | £12,050 | 75% |
+| 2030 | £11,200 | 69% |
 
 The 2021 model year (3-4 years old) represents a great sweet spot for the Mini Countryman. The steepest part of its depreciation curve has already passed, meaning you're buying it at a significantly reduced price compared to new, but it's still modern enough to have up-to-date tech and plenty of life left. Mini's tend to hold their value better than some rivals, so while it will continue to depreciate, the rate should slow down.
 
-Total value lost since new: 31%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

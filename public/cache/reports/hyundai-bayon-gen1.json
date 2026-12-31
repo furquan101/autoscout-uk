@@ -31,9 +31,9 @@
         "idealTrim": "SE Connect",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai Bayon is a fantastic choice if you're looking for a stylish, practical, and economical small SUV. It's based on the i20 hatchback, so it's nimble around town but offers a slightly higher driving position and more distinctive looks. Hyundai's reputation for reliability is strong, and the 1.0 T-GDi mild-hybrid engine offers a great balance of performance and fuel efficiency, making it cheap to run. Plus, you'll likely benefit from the remainder of Hyundai's excellent 5-year unlimited mileage warranty, which is a big peace of mind.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Hyundai Bayon SE Connect with around 30,000-50,000 miles typically sells for around \u00a312,500. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid target. Higher trims like Premium or Ultimate will add \u00a31,000-\u00a32,500 to the price, while a lower mileage example might fetch a bit more.",
+        "priceAnalysis": "As a rough estimate, a 2022 Hyundai Bayon SE Connect with around 30,000-50,000 miles typically sells for around \u00a311,250. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid target. Higher trims like Premium or Ultimate will add \u00a31,000-\u00a32,500 to the price, while a lower mileage example might fetch a bit more.",
         "runningCosts": "Running costs for the 1.0 T-GDi mild-hybrid Bayon are very reasonable. Fuel will be your biggest expense, costing around \u00a30.13 per mile based on current petrol prices and its 50-53 MPG. Road tax (VED) is \u00a3180 per year. Insurance costs will vary depending on your age, location, and driving history, but you can expect to pay roughly \u00a3550-\u00a3750 per year for a typical driver. Overall, it's an economical car to keep on the road.",
-        "targetPrice": 12500,
+        "targetPrice": 11250,
         "trimReasoning": "The SE Connect trim is definitely the sweet spot for value. While it's the entry-level model, it comes incredibly well-equipped with an 8-inch touchscreen, Apple CarPlay and Android Auto, cruise control, rear parking sensors, and LED daytime running lights. You get all the essential modern features without paying extra for the fancier bits found in the Premium or Ultimate trims, which often don't add significant resale value. It's the perfect balance of features and affordability."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE Connect 1.0 T-GDi MHEV",
           "priceNew": 20000,
-          "priceUsed": 12500
+          "priceUsed": 11250
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Premium 1.0 T-GDi MHEV",
           "priceNew": 22000,
-          "priceUsed": 13900
+          "priceUsed": 12500
         },
         {
           "features": [
@@ -81,35 +81,35 @@
           ],
           "name": "Ultimate 1.0 T-GDi MHEV",
           "priceNew": 24000,
-          "priceUsed": 15200
+          "priceUsed": 13700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1000,
+        "annualProjectedLoss": 900,
         "curve": [
           {
             "percentage": 100,
-            "value": 12500,
+            "value": 11250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 11250,
+            "value": 10150,
             "year": "2027"
           },
           {
             "percentage": 81.6,
-            "value": 10200,
+            "value": 9200,
             "year": "2028"
           },
           {
             "percentage": 74.4,
-            "value": 9300,
+            "value": 8350,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 8500,
+            "value": 7650,
             "year": "2030"
           }
         ],
@@ -121,7 +121,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 12495,
+          "price": 11250,
           "source": "AutoTrader",
           "title": "2022 Hyundai Bayon 1.0 T-GDi MHEV SE Connect 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 11999,
+          "price": 10800,
           "source": "Motors.co.uk",
           "title": "2022 Hyundai Bayon 1.0 T-GDi MHEV SE Connect 5dr",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 13200,
+          "price": 11900,
           "source": "Independent Dealer",
           "title": "2022 Hyundai Bayon 1.0 T-GDi MHEV Premium 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/202201011234569"

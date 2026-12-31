@@ -17,52 +17,52 @@ const BENCHMARK_CARS = [
     label: 'Ford Fiesta',
     make: 'Ford', model: 'Fiesta', cinchMake: 'ford', cinchModel: 'fiesta',
     yearFrom: 2020, yearTo: 2022, mileFrom: 15000, mileTo: 45000,
-    staticAnchor: 10625,
+    staticAnchor: 10000,
   },
   {
     label: 'Toyota Yaris',
     make: 'Toyota', model: 'Yaris', cinchMake: 'toyota', cinchModel: 'yaris',
     yearFrom: 2020, yearTo: 2022, mileFrom: 15000, mileTo: 45000,
-    staticAnchor: 13500, // from priceAnchors.ts toyota yaris
+    staticAnchor: 12000, // from priceAnchors.ts toyota yaris
   },
   // Popular family cars
   {
     label: 'Volkswagen Golf',
     make: 'Volkswagen', model: 'Golf', cinchMake: 'volkswagen', cinchModel: 'golf',
     yearFrom: 2020, yearTo: 2022, mileFrom: 20000, mileTo: 50000,
-    staticAnchor: 15489,
+    staticAnchor: 12750,
   },
   {
     label: 'Ford Focus',
     make: 'Ford', model: 'Focus', cinchMake: 'ford', cinchModel: 'focus',
     yearFrom: 2020, yearTo: 2022, mileFrom: 20000, mileTo: 50000,
-    staticAnchor: 10725,
+    staticAnchor: 11750,
   },
   // SUVs
   {
     label: 'Nissan Qashqai',
     make: 'Nissan', model: 'Qashqai', cinchMake: 'nissan', cinchModel: 'qashqai',
     yearFrom: 2020, yearTo: 2022, mileFrom: 20000, mileTo: 50000,
-    staticAnchor: 17399,
+    staticAnchor: 16250,
   },
   {
     label: 'Kia Sportage',
     make: 'Kia', model: 'Sportage', cinchMake: 'kia', cinchModel: 'sportage',
     yearFrom: 2020, yearTo: 2022, mileFrom: 20000, mileTo: 50000,
-    staticAnchor: 19150,
+    staticAnchor: 13750,
   },
   // Premium
   {
     label: 'BMW 3 Series',
     make: 'BMW', model: '3 Series', cinchMake: 'bmw', cinchModel: '3-series',
     yearFrom: 2020, yearTo: 2022, mileFrom: 20000, mileTo: 50000,
-    staticAnchor: 22990,
+    staticAnchor: 18250,
   },
   {
     label: 'Mercedes A-Class',
     make: 'Mercedes-Benz', model: 'A Class', cinchMake: 'mercedes-benz', cinchModel: 'a-class',
     yearFrom: 2020, yearTo: 2022, mileFrom: 20000, mileTo: 50000,
-    staticAnchor: 19791,
+    staticAnchor: 16750,
   },
 ];
 

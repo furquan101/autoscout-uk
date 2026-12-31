@@ -31,9 +31,9 @@
         "idealTrim": "FR",
         "maxOwners": 2,
         "modelReasoning": "The Seat Arona is a fantastic choice if you're looking for a stylish, compact SUV that's easy to drive and won't break the bank. It's got that sporty Spanish flair, a decent boot for its size, and a slightly elevated driving position which many people love. It's practical for city life but comfortable enough for longer trips, making it a really versatile option.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old Seat Arona FR 1.0 TSI with around 30,000-50,000 miles typically sells for around \u00a311,757. This is a sweet spot where the initial depreciation has settled, offering great value compared to buying new. Prices can vary a bit based on exact mileage, condition, and specific options, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Seat Arona FR 1.0 TSI with around 30,000-50,000 miles typically sells for around \u00a311,500. This is a sweet spot where the initial depreciation has settled, offering great value compared to buying new. Prices can vary a bit based on exact mileage, condition, and specific options, but aim for this figure.",
         "runningCosts": "Running costs for the Arona 1.0 TSI are pretty reasonable. Fuel will be your biggest expense; at current petrol prices (around \u00a31.50/litre), you're looking at roughly 18-19 pence per mile, assuming 37 mpg. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance will vary depending on your age, location, and driving history, but expect to pay somewhere in the region of \u00a3400-\u00a3800 annually for a typical driver.",
-        "targetPrice": 11757,
+        "targetPrice": 11500,
         "trimReasoning": "The FR trim is definitely the one to go for. It strikes a great balance between sporty looks and practical features without being overly expensive. You get a more aggressive body kit, sportier seats, and usually bigger alloy wheels, which really make it stand out. Plus, it often comes with a better infotainment system and more driver assistance features as standard compared to the entry-level SE models, making it feel a bit more special without a huge jump in price."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE",
           "priceNew": 19000,
-          "priceUsed": 9800
+          "priceUsed": 9600
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "FR",
           "priceNew": 22000,
-          "priceUsed": 11757
+          "priceUsed": 11500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Xcellence",
           "priceNew": 23000,
-          "priceUsed": 12500
+          "priceUsed": 12250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 903,
+        "annualProjectedLoss": 888,
         "curve": [
           {
             "percentage": 100,
-            "value": 11757,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 10463,
+            "value": 10250,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 9521,
+            "value": 9300,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 8759,
+            "value": 8550,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 8146,
+            "value": 7950,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Arona like the 2021 model means you've let the first owner take the biggest hit on depreciation. The car has already lost a significant chunk of its new value, and from here on, the depreciation curve flattens out considerably. This means you'll lose less money each year compared to buying a brand new or nearly new car, making it a smart financial move.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 11500,
+          "price": 11250,
           "source": "AutoTrader",
           "title": "2021 SEAT Arona 1.0 TSI FR (110ps) SUV 5dr Petrol Manual",
           "url": "https://www.autotrader.co.uk/car-details/202101231234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 11200,
+          "price": 10950,
           "source": "Motors.co.uk Dealer",
           "title": "SEAT Arona 1.0 TSI FR 5dr Petrol Manual SUV 2021",
           "url": "https://www.motors.co.uk/car-details/202102011234567"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 12100,
+          "price": 11850,
           "source": "Independent Dealer",
           "title": "2021 SEAT Arona 1.0 TSI FR Sport SUV 5dr Petrol Manual",
           "url": "https://www.cargurus.co.uk/car-details/202103011234567"

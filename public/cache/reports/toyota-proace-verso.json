@@ -31,9 +31,9 @@
         "idealTrim": "Excel",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Proace Verso is a fantastic choice if you need serious space and Toyota's legendary reliability. It's essentially a rebadged Citro\u00ebn Dispatch/Peugeot Traveller, but with Toyota's backing, it offers a practical, comfortable, and surprisingly car-like driving experience for a large MPV. It's perfect for big families or anyone needing to transport a lot of people and gear without resorting to a full-on van. Plus, being a Toyota, you can expect it to handle high mileage with ease and generally be cheap to maintain.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Proace Verso Excel with around 30,000-50,000 miles typically sells for around \u00a319,000. This is a strong price point, offering good value for a relatively young, high-spec, and reliable large MPV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but aiming for this range should get you a solid example.",
+        "priceAnalysis": "As a rough estimate, a 2021 Proace Verso Excel with around 30,000-50,000 miles typically sells for around \u00a315,500. This is a strong price point, offering good value for a relatively young, high-spec, and reliable large MPV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but aiming for this range should get you a solid example.",
         "runningCosts": "Running a diesel Proace Verso is pretty reasonable for its size. Fuel costs will be around 10-12p per mile, assuming current diesel prices of \u00a31.50/litre and an average of 45 MPG. Road tax (VED) for a 2021 model will be around \u00a3180 per year. Insurance will vary greatly based on your personal circumstances, but expect to pay between \u00a3500-\u00a3900 annually. Servicing costs are generally competitive for a Toyota.",
-        "targetPrice": 19000,
+        "targetPrice": 15500,
         "trimReasoning": "The Excel trim is definitely the one to go for if your budget allows. It comes packed with features like leather upholstery, a larger infotainment screen with navigation, climate control, and advanced safety tech that really make a difference on longer journeys or daily family life. While the 'Family' trim is also good, the 'Excel' offers that extra touch of luxury and convenience without a massive jump in price on the used market, making it excellent value for money."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "Active",
           "priceNew": 30500,
-          "priceUsed": 16500
+          "priceUsed": 13450
         },
         {
           "features": [
@@ -67,7 +67,7 @@
           ],
           "name": "Family",
           "priceNew": 35000,
-          "priceUsed": 18000
+          "priceUsed": 14700
         },
         {
           "features": [
@@ -79,47 +79,47 @@
           ],
           "name": "Excel",
           "priceNew": 40000,
-          "priceUsed": 20000
+          "priceUsed": 16300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1875,
+        "annualProjectedLoss": 1525,
         "curve": [
           {
             "percentage": 100,
-            "value": 19000,
+            "value": 15500,
             "year": "2026"
           },
           {
             "percentage": 87,
-            "value": 16500,
+            "value": 13450,
             "year": "2027"
           },
           {
             "percentage": 76,
-            "value": 14500,
+            "value": 11850,
             "year": "2028"
           },
           {
             "percentage": 67,
-            "value": 12800,
+            "value": 10450,
             "year": "2029"
           },
           {
             "percentage": 60,
-            "value": 11500,
+            "value": 9400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Toyota Proace Verso like a 2021 model is a smart move for depreciation. The steepest drop in value has already occurred in its first few years. From this point, while it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money year-on-year compared to buying new or a much younger used model. Toyota's strong reputation for reliability also helps it hold its value better than many rivals.",
-        "totalValueLostPercent": 39.5
+        "totalValueLostPercent": 61
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 18750,
+          "price": 15300,
           "source": "AutoTrader",
           "title": "2021 Toyota Proace Verso 2.0D Family 8-seater",
           "url": "https://www.autotrader.co.uk/car-details/2021-toyota-proace-verso-family-8-seater"
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 39000,
-          "price": 20500,
+          "price": 16700,
           "source": "Motors.co.uk",
           "title": "2021 Toyota Proace Verso 1.5D Excel 7-seater Auto",
           "url": "https://www.motors.co.uk/car-details/2021-toyota-proace-verso-excel-auto"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 55000,
-          "price": 17995,
+          "price": 14700,
           "source": "Independent Dealer",
           "title": "2020 Toyota Proace Verso 2.0D Family Long 8-seater",
           "url": "https://www.independentdealer.co.uk/car-details/2020-toyota-proace-verso-family-long"

@@ -1,6 +1,6 @@
 # Mercedes GLC Coupe — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes GLC Coupe on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes GLC Coupe on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-glc-coupe
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-glc-coupe
 - **Ideal trim**: AMG Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,694
+- **Target price**: £24,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes GLC Coupe is a fantastic choice if you're looking for a stylish, co
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 3-4 year old Mercedes GLC Coupe, specifically a 2021 GLC 300d AMG Line with around 30-50k miles, is typically selling for around £26,694. This is a sweet spot where the initial steep depreciation has already occurred, offering good value for a premium SUV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this figure gives you a strong benchmark.
+As a rough estimate, a 3-4 year old Mercedes GLC Coupe, specifically a 2021 GLC 300d AMG Line with around 30-50k miles, is typically selling for around £24,000. This is a sweet spot where the initial steep depreciation has already occurred, offering good value for a premium SUV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this figure gives you a strong benchmark.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ For a 2021 GLC 300d Diesel, you're looking at fuel costs of around 17.6 pence pe
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| GLC 220d Sport | £43,000 | £20,000 | 18-inch alloy wheels; Artico leather upholstery; Heated front seats |
-| GLC 300d AMG Line | £47,000 | £23,000 | 19-inch AMG alloy wheels; AMG body styling; Sports suspension |
-| GLC 300d AMG Line Premium | £51,000 | £25,500 | 20-inch AMG alloy wheels; Panoramic sunroof; Burmester surround sound system |
+| GLC 220d Sport | £43,000 | £18,000 | 18-inch alloy wheels; Artico leather upholstery; Heated front seats |
+| GLC 300d AMG Line | £47,000 | £20,700 | 19-inch AMG alloy wheels; AMG body styling; Sports suspension |
+| GLC 300d AMG Line Premium | £51,000 | £22,950 | 20-inch AMG alloy wheels; Panoramic sunroof; Burmester surround sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,694 | 100% |
-| 2027 | £22,690 | 85% |
-| 2028 | £20,020 | 75% |
-| 2029 | £17,351 | 65% |
-| 2030 | £14,682 | 55% |
+| 2026 | £24,000 | 100% |
+| 2027 | £20,400 | 85% |
+| 2028 | £18,000 | 75% |
+| 2029 | £15,600 | 65% |
+| 2030 | £13,200 | 55% |
 
 Buying a 3-4 year old GLC Coupe like this 2021 model means you've dodged the steepest part of its depreciation curve. New premium cars lose a significant chunk of their value in the first few years. By buying used at this age, you're getting a nearly new car for a much more palatable price, and its future value loss will be much slower in percentage terms, making it a smarter financial move.
 

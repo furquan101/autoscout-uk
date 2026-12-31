@@ -33,9 +33,9 @@
         "idealTrim": "SE L Executive",
         "maxOwners": 2,
         "modelReasoning": "The Skoda Superb, especially the 2021 model from the previous generation (B8), is an absolute gem if you're looking for a huge amount of space and comfort without breaking the bank. It's often called the 'businessman's Bentley' for a reason! You get executive-level legroom in the back, a massive boot (especially in the hatchback/liftback, which opens like an estate), and a really smooth, quiet ride. It's built on the same platform as the VW Passat, so it shares a lot of reliable components but often comes with a more attractive price tag. It's a solid choice for families or anyone who regularly carries passengers or lots of gear, offering great value and sensible running costs.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Skoda Superb 2.0 TDI SE Business with around 30-50k miles typically sells for around \u00a313,795. This is a fantastic price point for a car that was significantly more expensive new and still feels very modern. Prices can vary a bit depending on the exact trim, mileage, and condition, but aiming for this ballpark will get you a well-equipped and reliable car. Higher trims like SportLine or Laurin & Klement will naturally command a bit more, while entry-level SE models might be slightly less.",
+        "priceAnalysis": "As a rough estimate, a 2021 Skoda Superb 2.0 TDI SE Business with around 30-50k miles typically sells for around \u00a314,250. This is a fantastic price point for a car that was significantly more expensive new and still feels very modern. Prices can vary a bit depending on the exact trim, mileage, and condition, but aiming for this ballpark will get you a well-equipped and reliable car. Higher trims like SportLine or Laurin & Klement will naturally command a bit more, while entry-level SE models might be slightly less.",
         "runningCosts": "For a 2021 2.0 TDI diesel Superb, you're looking at pretty good running costs. Fuel will be around 16 pence per mile, assuming an average of 43 mpg and diesel at \u00a31.55/litre. Road tax (VED) for a car registered after April 2017 with 143 g/km CO2 is a flat \u00a3190 per year. Insurance costs are highly variable based on your personal circumstances, but the Superb generally sits in a reasonable insurance group for its size, often cheaper than premium German rivals. Servicing costs are also competitive, especially with independent Skoda specialists.",
-        "targetPrice": 13795,
+        "targetPrice": 14250,
         "trimReasoning": "The SE L Executive trim is our top pick for the Superb because it hits the sweet spot between value and luxury. It adds a lot of desirable features over the SE Technology or SE Business models without jumping to the much pricier Laurin & Klement. You'll typically find leather upholstery, heated front seats, a larger touchscreen infotainment system with sat-nav, adaptive cruise control, LED headlights, and keyless entry. These features significantly enhance comfort and convenience, making it feel like a much more premium car, but you're not paying a huge premium on the used market compared to lower trims. It's the best way to get that 'executive' feel without the 'executive' price tag."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE Technology",
           "priceNew": 27500,
-          "priceUsed": 13000
+          "priceUsed": 13450
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "SE L Executive",
           "priceNew": 32000,
-          "priceUsed": 15000
+          "priceUsed": 15500
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "SportLine",
           "priceNew": 35500,
-          "priceUsed": 16500
+          "priceUsed": 17050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 800,
+        "annualProjectedLoss": 1275,
         "curve": [
           {
             "percentage": 100,
-            "value": 13795,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 12140,
+            "value": 12550,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 10926,
+            "value": 11300,
             "year": "2028"
           },
           {
             "percentage": 71,
-            "value": 9833,
+            "value": 10150,
             "year": "2029"
           },
           {
             "percentage": 64,
-            "value": 8850,
+            "value": 9150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Superb in 2026 means you're picking it up after the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first 2-3 years, so by buying a 3-4 year old model, you're letting someone else take that initial hit. From here, the depreciation slows down considerably, meaning you'll lose less money each year compared to buying new or a much younger used car. It's a smart financial move for a car that still has plenty of life left.",
-        "totalValueLostPercent": 35.8
+        "totalValueLostPercent": 55
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 13495,
+          "price": 13950,
           "source": "AutoTrader",
           "title": "2021 Skoda Superb 2.0 TDI SE Business DSG",
           "url": "https://www.autotrader.co.uk/car-details/2021/skoda-superb-tdi-se-business-dsg"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 14995,
+          "price": 15500,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Skoda Superb 2.0 TDI SE L Executive",
           "url": "https://www.motors.co.uk/car-details/2021/skoda-superb-tdi-se-l-executive"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 12995,
+          "price": 13400,
           "source": "Independent Dealer",
           "title": "2021 Skoda Superb 1.5 TSI SE Technology",
           "url": "https://www.independentdealer.co.uk/car-details/2021/skoda-superb-tsi-se-technology"

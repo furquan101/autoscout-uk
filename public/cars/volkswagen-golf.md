@@ -1,6 +1,6 @@
 # Volkswagen Golf — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Golf on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Golf on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-golf
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-golf
 - **Ideal trim**: Life
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,489
+- **Target price**: £12,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Golf is a fantastic all-rounder, and a 2021 model hits a real swe
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Golf Life 1.5 TSI with around 30-50k miles typically sells for around £15,489. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections.
+As a rough estimate, a 2021 Golf Life 1.5 TSI with around 30-50k miles typically sells for around £12,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 2021 1.5 TSI petrol Golf, here's what you can expect: Fuel costs will be a
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Life | £24,500 | £15,489 | 16-inch alloy wheels; Adaptive Cruise Control (ACC); Front and rear parking sensors |
-| Style | £26,800 | £17,500 | 17-inch 'Belmont' alloy wheels; LED Plus headlights; Dynamic Light Assist |
-| R-Line | £28,900 | £19,000 | 17-inch 'Valencia' alloy wheels; R-Line styling pack (sportier bumpers, side skirts); Sports suspension |
+| Life | £24,500 | £12,750 | 16-inch alloy wheels; Adaptive Cruise Control (ACC); Front and rear parking sensors |
+| Style | £26,800 | £14,400 | 17-inch 'Belmont' alloy wheels; LED Plus headlights; Dynamic Light Assist |
+| R-Line | £28,900 | £15,650 | 17-inch 'Valencia' alloy wheels; R-Line styling pack (sportier bumpers, side skirts); Sports suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,489 | 100% |
-| 2027 | £14,405 | 93% |
-| 2028 | £13,397 | 86.5% |
-| 2029 | £12,325 | 79.5% |
-| 2030 | £11,339 | 73.2% |
+| 2026 | £12,750 | 100% |
+| 2027 | £11,850 | 93% |
+| 2028 | £11,050 | 86.5% |
+| 2029 | £10,150 | 79.5% |
+| 2030 | £9,350 | 73.2% |
 
 Buying a 3-4 year old Golf like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much more financially sensible purchase. You'll still see some depreciation, but it won't be as steep as buying new.
 
-Total value lost since new: 26.8%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

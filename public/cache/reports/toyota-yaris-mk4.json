@@ -32,9 +32,9 @@
         "idealTrim": "Design",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Yaris (4th Gen, 2020-present) is a fantastic choice if you're looking for a super reliable, incredibly fuel-efficient, and easy-to-drive small car. It's particularly brilliant in its hybrid form, which is what most people go for. It sips fuel, especially around town, making it very cheap to run. Toyota's reputation for bulletproof reliability means you can expect years of trouble-free motoring, and it holds its value really well too. The 2021 model is a sweet spot, having ironed out any tiny early production kinks but still being young enough to feel modern.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Toyota Yaris Hybrid Design with around 30-50k miles typically sells for about \u00a313,648. Toyota models, especially hybrids, hold their value exceptionally well, so while it might seem a bit more expensive than some rivals, you'll get more back when you eventually sell it. Prices can vary by about \u00b115% depending on condition, exact mileage, and specific options.",
+        "priceAnalysis": "As a rough estimate, a 2021 Toyota Yaris Hybrid Design with around 30-50k miles typically sells for about \u00a312,000. Toyota models, especially hybrids, hold their value exceptionally well, so while it might seem a bit more expensive than some rivals, you'll get more back when you eventually sell it. Prices can vary by about \u00b115% depending on condition, exact mileage, and specific options.",
         "runningCosts": "Running costs are a major strong point for the Yaris Hybrid. Fuel economy is excellent, expect to get a real-world 55-65 mpg. At current petrol prices (approx \u00a31.45/litre), that's roughly \u00a30.11 per mile. Road tax (VED) for a 2021 hybrid would have been \u00a3145/year initially, but from April 2025, it will be \u00a3195/year for all hybrids. Insurance is generally on the lower side for a car of this size and power, typically ranging from \u00a3400-\u00a3700 per year depending on your circumstances.",
-        "targetPrice": 13648,
+        "targetPrice": 12000,
         "trimReasoning": "The 'Design' trim is our top pick for value. It strikes a perfect balance between affordability and essential features. You get 16-inch alloy wheels, a reversing camera, automatic climate control, and an 8-inch touchscreen infotainment system with Apple CarPlay and Android Auto. It feels modern and comfortable without pushing the price up too much, offering everything you really need for daily driving without paying extra for features you might not use."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Icon",
           "priceNew": 20000,
-          "priceUsed": 12500
+          "priceUsed": 11000
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Design",
           "priceNew": 21500,
-          "priceUsed": 13648
+          "priceUsed": 12000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Excel",
           "priceNew": 23500,
-          "priceUsed": 15000
+          "priceUsed": 13200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1008,
+        "annualProjectedLoss": 888,
         "curve": [
           {
             "percentage": 100,
-            "value": 13648,
+            "value": 12000,
             "year": "2026"
           },
           {
             "percentage": 92,
-            "value": 12556,
+            "value": 11050,
             "year": "2027"
           },
           {
             "percentage": 84.6,
-            "value": 11552,
+            "value": 10150,
             "year": "2028"
           },
           {
             "percentage": 77.5,
-            "value": 10573,
+            "value": 9300,
             "year": "2029"
           },
           {
             "percentage": 70.5,
-            "value": 9618,
+            "value": 8450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Toyota Yaris like the 2021 model means you've let the first owner take the biggest hit of depreciation. Toyota's excellent reliability and strong demand for hybrids mean they hold their value better than many rivals, so your future depreciation will be slower. You're getting a relatively new car that's past its steepest depreciation curve, making it a smart financial move.",
-        "totalValueLostPercent": 29.5
+        "totalValueLostPercent": 44
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13795,
+          "price": 12150,
           "source": "AutoTrader",
           "title": "2021 Toyota Yaris 1.5 Hybrid Design 5dr CVT",
           "url": "https://www.autotrader.co.uk/car-details/2021/toyota-yaris-hybrid-design"
@@ -134,7 +134,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 13200,
+          "price": 11600,
           "source": "Motors.co.uk",
           "title": "2021 Toyota Yaris 1.5 Hybrid Design Automatic",
           "url": "https://www.motors.co.uk/car-details/2021/toyota-yaris-hybrid-design"
@@ -143,7 +143,7 @@
           "condition": "Excellent",
           "location": "London",
           "mileage": 32000,
-          "price": 14250,
+          "price": 12550,
           "source": "Independent Dealer",
           "title": "2021 Toyota Yaris 1.5 VVT-h Design Hatchback 5dr Petrol Hybrid CVT",
           "url": "https://www.autotrader.co.uk/car-details/2021/toyota-yaris-hybrid-design-low-mileage"

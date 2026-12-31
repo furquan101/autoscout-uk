@@ -32,9 +32,9 @@
         "idealTrim": "M Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW X3 is a fantastic choice if you're looking for a premium SUV that's genuinely enjoyable to drive. It offers a great blend of comfort, practicality, and that signature BMW driving dynamics. The xDrive all-wheel-drive system provides excellent grip, and the diesel engines, especially the 30d, are powerful yet surprisingly efficient for their size. It's a solid family car with a touch of luxury.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 BMW X3 xDrive30d M Sport with around 30-50k miles typically sells for around \u00a327,604. The used car market has softened a bit since its peak, so you're getting good value for a premium SUV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, so don't be afraid to haggle a bit.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW X3 xDrive30d M Sport with around 30-50k miles typically sells for around \u00a323,500. The used car market has softened a bit since its peak, so you're getting good value for a premium SUV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, so don't be afraid to haggle a bit.",
         "runningCosts": "For a 2021 BMW X3 xDrive30d, you're looking at fuel costs of around 21p per mile, assuming current diesel prices and real-world MPG. Road tax (VED) will be \u00a3580 per year due to the premium car supplement (which applies for 5 years from the second year of registration, then drops to \u00a3190 annually). Insurance can range from \u00a3600-\u00a31200 per year, depending on your personal circumstances and postcode.",
-        "targetPrice": 27604,
+        "targetPrice": 23500,
         "trimReasoning": "The M Sport trim is definitely the one to go for if you can stretch to it. It really enhances the X3's sporty appeal with its aggressive body kit, larger alloy wheels, and M Sport suspension. Inside, you get comfortable sports seats, an M Sport steering wheel, and usually a higher level of standard equipment. It not only looks great but also holds its value well, making it a smart long-term choice."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE",
           "priceNew": 40000,
-          "priceUsed": 24000
+          "priceUsed": 20450
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "xLine",
           "priceNew": 42000,
-          "priceUsed": 26000
+          "priceUsed": 22150
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "M Sport",
           "priceNew": 45000,
-          "priceUsed": 27604
+          "priceUsed": 23500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2373,
+        "annualProjectedLoss": 2025,
         "curve": [
           {
             "percentage": 0,
-            "value": 27604,
+            "value": 23500,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 24844,
+            "value": 21150,
             "year": "2027"
           },
           {
             "percentage": 20,
-            "value": 22360,
+            "value": 19050,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 20124,
+            "value": 17150,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 18112,
+            "value": 15400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old BMW X3 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, offering a much better return on your investment. You'll still enjoy a relatively modern car with plenty of life left, without the steep initial drop.",
-        "totalValueLostPercent": 34.4
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 27995,
+          "price": 23850,
           "source": "AutoTrader",
           "title": "2021 BMW X3 xDrive30d M Sport Automatic",
           "url": "https://www.autotrader.co.uk/car-details/2021/bmw/x3/xdrive30d-m-sport"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 25990,
+          "price": 22150,
           "source": "Motors.co.uk Dealer",
           "title": "2021 BMW X3 xDrive20d xLine Auto",
           "url": "https://www.motors.co.uk/car-details/2021/bmw/x3/xdrive20d-xline"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 50000,
-          "price": 26500,
+          "price": 22550,
           "source": "Independent Dealer",
           "title": "2020 BMW X3 xDrive30d M Sport Pro Auto",
           "url": "https://www.cargurus.co.uk/car-details/2020/bmw/x3/xdrive30d-m-sport-pro"

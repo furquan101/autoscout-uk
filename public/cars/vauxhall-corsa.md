@@ -1,6 +1,6 @@
 # Vauxhall Corsa — Used Car Buying Guide
 
-AutoScout's analysis of the Vauxhall Corsa on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Vauxhall Corsa on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/vauxhall-corsa
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/vauxhall-corsa
 - **Ideal trim**: SRi Nav
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,048
+- **Target price**: £9,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Honestly, mate, I'd strongly advise you to steer clear of the Vauxhall Corsa, es
 
 ## What you should pay
 
-The target price of around £9,048 for a 3-4 year old Corsa might seem appealing, but it's crucial to factor in the high likelihood of expensive repairs. This isn't a car that holds its value well, and its poor reliability means you're buying into potential financial risk. Any savings on the initial purchase price can easily be wiped out by unexpected garage visits. It's a false economy, as the total cost of ownership, including depreciation and repairs, will likely be higher than a slightly more expensive but more reliable alternative.
+The target price of around £9,750 for a 3-4 year old Corsa might seem appealing, but it's crucial to factor in the high likelihood of expensive repairs. This isn't a car that holds its value well, and its poor reliability means you're buying into potential financial risk. Any savings on the initial purchase price can easily be wiped out by unexpected garage visits. It's a false economy, as the total cost of ownership, including depreciation and repairs, will likely be higher than a slightly more expensive but more reliable alternative.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Beyond fuel (expect 37-42 mpg in real-world driving) and insurance, you absolute
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £16,440 | £8,500 | 7-inch touchscreen infotainment; DAB radio; Apple CarPlay/Android Auto |
-| SRi Nav | £18,580 | £9,500 | 17-inch alloy wheels; Sports seats; Black roof and mirrors |
-| Elite Nav | £20,110 | £10,500 | 17-inch bi-colour alloy wheels; Heated front seats and steering wheel; Keyless entry and start |
+| SE | £16,440 | £9,150 | 7-inch touchscreen infotainment; DAB radio; Apple CarPlay/Android Auto |
+| SRi Nav | £18,580 | £10,250 | 17-inch alloy wheels; Sports seats; Black roof and mirrors |
+| Elite Nav | £20,110 | £11,300 | 17-inch bi-colour alloy wheels; Heated front seats and steering wheel; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,048 | 0% |
-| 2027 | £7,510 | 17% |
-| 2028 | £6,233 | 31.1% |
-| 2029 | £5,049 | 44.2% |
-| 2030 | £4,039 | 55.4% |
+| 2026 | £9,750 | 0% |
+| 2027 | £8,100 | 17% |
+| 2028 | £6,700 | 31.1% |
+| 2029 | £5,450 | 44.2% |
+| 2030 | £4,350 | 55.4% |
 
 There isn't really a 'sweet spot' for buying a used Vauxhall Corsa in terms of depreciation. While the initial steep drop happens in the first few years, its poor reliability and high running costs mean that even a cheaper, older model carries significant financial risk. The ongoing repair costs will likely outweigh any savings from buying at a lower price point. It's a car that continues to lose value faster than many rivals, making it a poor long-term investment.
 
-Total value lost since new: 55.4%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

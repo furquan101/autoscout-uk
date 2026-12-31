@@ -1,6 +1,6 @@
 # Nissan Navara — Used Car Buying Guide
 
-AutoScout's analysis of the Nissan Navara on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Nissan Navara on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/nissan-navara
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/nissan-navara
 - **Ideal trim**: Tekna
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,525
+- **Target price**: £17,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Nissan Navara is a solid choice if you need a versatile pickup that can hand
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Nissan Navara Tekna with around 30,000-50,000 miles should be around £19,525. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.
+As a rough estimate, a 2021 Nissan Navara Tekna with around 30,000-50,000 miles should be around £17,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2.3 dCi diesel Navara, you're looking at fuel costs of about 18.5p per mil
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Visia | £27,500 | £15,500 | 16-inch steel wheels; Manual air conditioning; Bluetooth connectivity |
-| N-Connecta | £31,500 | £18,000 | 18-inch alloy wheels; NissanConnect infotainment with satellite navigation; DAB radio |
-| Tekna | £34,000 | £19,525 | 18-inch alloy wheels; Leather upholstery; Heated front seats |
+| Visia | £27,500 | £14,100 | 16-inch steel wheels; Manual air conditioning; Bluetooth connectivity |
+| N-Connecta | £31,500 | £16,350 | 18-inch alloy wheels; NissanConnect infotainment with satellite navigation; DAB radio |
+| Tekna | £34,000 | £17,750 | 18-inch alloy wheels; Leather upholstery; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,525 | 100% |
-| 2027 | £17,572 | 90% |
-| 2028 | £16,086 | 82.4% |
-| 2029 | £14,799 | 75.8% |
-| 2030 | £13,763 | 70.5% |
+| 2026 | £17,750 | 100% |
+| 2027 | £15,950 | 90% |
+| 2028 | £14,600 | 82.4% |
+| 2029 | £13,450 | 75.8% |
+| 2030 | £12,500 | 70.5% |
 
 Pickups like the Navara tend to hold their value better than many passenger cars, especially once they've passed their initial steep depreciation. Buying a 3-4 year old model means someone else has taken the biggest hit, and you're getting a well-equipped vehicle at a much more stable price point. The depreciation curve shows a more gradual decline from this age onwards.
 
-Total value lost since new: 29.5%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

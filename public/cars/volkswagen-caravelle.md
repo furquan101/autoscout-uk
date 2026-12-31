@@ -1,6 +1,6 @@
 # Volkswagen Caravelle — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Caravelle on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Caravelle on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-caravelle
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-caravelle
 - **Ideal trim**: Executive SWB 2.0 TDI
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £36,000
+- **Target price**: £27,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Caravelle is a fantastic choice if you need serious space and ver
 
 ## What you should pay
 
-Based on current UK market trends for February 2026, a 2021 Caravelle Executive SWB 2.0 TDI with around 30-50k miles is typically selling for around £36,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. It's a premium vehicle, so while it's not cheap, it offers a lot of capability for the money.
+As a rough estimate, a 2021 Caravelle Executive SWB 2.0 TDI with around 30-50k miles is typically selling for around £27,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. It's a premium vehicle, so while it's not cheap, it offers a lot of capability for the money.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a 2.0 TDI Caravelle will involve a few costs. Fuel-wise, at around 35-40
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE 2.0 TDI | £45,000 | £28,500 | Cloth upholstery; Manual air conditioning; Composition Colour radio with 6.5-inch touchscreen |
-| Executive SWB 2.0 TDI | £52,000 | £31,500 | Leatherette upholstery; Three-zone climate control; Discover Media navigation system |
-| Highline LWB 2.0 TDI | £60,000 | £34,500 | Full leather upholstery; LED headlights; Electric sliding doors |
+| SE 2.0 TDI | £45,000 | £21,750 | Cloth upholstery; Manual air conditioning; Composition Colour radio with 6.5-inch touchscreen |
+| Executive SWB 2.0 TDI | £52,000 | £24,050 | Leatherette upholstery; Three-zone climate control; Discover Media navigation system |
+| Highline LWB 2.0 TDI | £60,000 | £26,350 | Full leather upholstery; LED headlights; Electric sliding doors |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £36,000 | 100% |
-| 2027 | £32,500 | 90.3% |
-| 2028 | £29,500 | 81.9% |
-| 2029 | £27,000 | 75% |
-| 2030 | £25,000 | 69.4% |
+| 2026 | £27,500 | 100% |
+| 2027 | £24,850 | 90.3% |
+| 2028 | £22,550 | 81.9% |
+| 2029 | £20,650 | 75% |
+| 2030 | £19,100 | 69.4% |
 
 The 2021 Caravelle is a great 'sweet spot' because it's past its steepest depreciation curve, but it's still modern enough to feel current, benefit from newer tech, and have plenty of life left. You're letting the first owner take the biggest hit, and the Caravelle's strong demand helps it hold value better than many other large MPVs.
 
-Total value lost since new: 30.6%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

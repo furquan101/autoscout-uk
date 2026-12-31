@@ -33,9 +33,9 @@
         "idealTrim": "Premium",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai Kona Electric is a fantastic choice if you're looking for a practical, reliable, and efficient electric car. It offers a decent real-world range for daily commutes and longer trips, especially with its liquid-cooled battery which helps maintain battery health over time. It's easy to drive, has a good amount of tech, and running costs are super low, making it a smart buy for anyone wanting to switch to electric.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 3-4 year old Hyundai Kona Electric (like a 2022 model) in a mid-range trim with 30,000-50,000 miles typically sells for around \u00a314,000. This is a really competitive price for an EV with a usable 36kWh battery and a real-world range of about 147 miles. The liquid-cooled battery means you can expect good long-term health, with degradation around 1.8% per year, so a 4-year-old model should still have around 93% of its original capacity.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Hyundai Kona Electric (like a 2022 model) in a mid-range trim with 30,000-50,000 miles typically sells for around \u00a313,500. This is a really competitive price for an EV with a usable 36kWh battery and a real-world range of about 147 miles. The liquid-cooled battery means you can expect good long-term health, with degradation around 1.8% per year, so a 4-year-old model should still have around 93% of its original capacity.",
         "runningCosts": "Running a Kona Electric is incredibly cheap, especially if you can charge at home. On a standard home electricity tariff (around 24.5p/kWh), it costs about 6p per mile, which works out to roughly \u00a3600 a year for 10,000 miles. If you have a smart meter and an EV-friendly tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to an amazing 2.2p per mile, costing only about \u00a3220 a year for 10,000 miles! That's a saving of \u00a3380 a year. Just try to avoid relying on expensive public rapid chargers (17.1\u201320.7p/mile) for daily use. Road tax is currently free for EVs until April 2025, after which it will be \u00a3195 per year. Insurance typically falls into group 25-33, so it's fairly reasonable.",
-        "targetPrice": 14000,
+        "targetPrice": 13500,
         "trimReasoning": "The 'Premium' trim is definitely the sweet spot for value. It adds some really nice-to-have features over the base 'SE Connect', like the larger 10.25-inch touchscreen with built-in sat-nav, a Krell premium sound system, heated front seats, and a heated steering wheel. These features significantly improve the driving experience without pushing the price up too much, giving you a great balance of comfort, tech, and affordability."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE Connect",
           "priceNew": 30000,
-          "priceUsed": 12500
+          "priceUsed": 12050
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Premium",
           "priceNew": 32000,
-          "priceUsed": 14000
+          "priceUsed": 13500
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 35000,
-          "priceUsed": 15500
+          "priceUsed": 14950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1300,
+        "annualProjectedLoss": 1250,
         "curve": [
           {
             "percentage": 0,
-            "value": 14000,
+            "value": 13500,
             "year": "2026"
           },
           {
             "percentage": 10.7,
-            "value": 12500,
+            "value": 12050,
             "year": "2027"
           },
           {
             "percentage": 12,
-            "value": 11000,
+            "value": 10600,
             "year": "2028"
           },
           {
             "percentage": 10.9,
-            "value": 9800,
+            "value": 9450,
             "year": "2029"
           },
           {
             "percentage": 10.2,
-            "value": 8800,
+            "value": 8500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The initial steep depreciation hit for the Kona Electric has largely passed, making a 3-4 year old model a smart purchase. You're buying it after the biggest value drop, so your future depreciation will be much slower in absolute terms, meaning you'll lose less money each year compared to buying new.",
-        "totalValueLostPercent": 37.14
+        "totalValueLostPercent": 58
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13800,
+          "price": 13300,
           "source": "AutoTrader",
           "title": "2022 Hyundai Kona Electric Premium 39kWh",
           "url": "https://www.autotrader.co.uk/car-search?make=hyundai&model=kona%20electric&year-from=2022&trim=premium",
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 13500,
+          "price": 13000,
           "source": "Motors.co.uk",
           "title": "2022 Hyundai Kona Electric Premium 39kWh Auto",
           "url": "https://www.motors.co.uk/car-search?make=hyundai&model=kona%20electric&year-from=2022&trim=premium",
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 14250,
+          "price": 13750,
           "source": "Independent Dealer",
           "title": "2022 Hyundai Kona Electric Premium 39kWh",
           "url": "https://www.autotrader.co.uk/car-search?make=hyundai&model=kona%20electric&year-from=2022&trim=premium",

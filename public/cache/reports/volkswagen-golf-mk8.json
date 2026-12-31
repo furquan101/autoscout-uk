@@ -32,9 +32,9 @@
         "idealTrim": "Life 1.5 TSI",
         "maxOwners": 2,
         "modelReasoning": "The Mk8 Volkswagen Golf is a fantastic all-rounder, offering a comfortable ride, good handling, and a practical interior. It's a solid choice for everyday driving and longer trips. While early Mk8s (2020 models) did have some teething issues with their new digital infotainment system, these were largely ironed out by the 2021 model year, making it a sweet spot for used buyers. It feels premium without the premium price tag of its Audi sibling.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Golf Life 1.5 TSI with 30-50k miles typically sells for around \u00a315,500. Prices have softened a bit since the peak of 2022-2023, so you're getting good value for money now. Expect to pay a bit more for lower mileage or higher trims like Style or R-Line.",
+        "priceAnalysis": "As a rough estimate, a 2021 Golf Life 1.5 TSI with 30-50k miles typically sells for around \u00a312,750. Prices have softened a bit since the peak of 2022-2023, so you're getting good value for money now. Expect to pay a bit more for lower mileage or higher trims like Style or R-Line.",
         "runningCosts": "For a 1.5 TSI petrol engine, you're looking at around 17p per mile for fuel, based on current petrol prices and realistic MPG. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs are moderate, but will depend on your individual driver profile and postcode.",
-        "targetPrice": 15489,
+        "targetPrice": 12750,
         "trimReasoning": "The 'Life' trim is our top pick because it hits a fantastic sweet spot between features and value. You get a great infotainment system, adaptive cruise control, and parking sensors as standard, without paying the premium for the sportier R-Line or the slightly more luxurious Style trim. The 1.5 TSI engine is also a great balance of power and fuel efficiency for most drivers."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Life 1.5 TSI 130PS",
           "priceNew": 24000,
-          "priceUsed": 15500
+          "priceUsed": 12750
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Style 1.5 TSI 150PS",
           "priceNew": 27000,
-          "priceUsed": 18000
+          "priceUsed": 14800
         },
         {
           "features": [
@@ -82,35 +82,35 @@
           ],
           "name": "R-Line 1.5 TSI 150PS",
           "priceNew": 28500,
-          "priceUsed": 19500
+          "priceUsed": 16050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1037.37,
+        "annualProjectedLoss": 850,
         "curve": [
           {
             "percentage": 0,
-            "value": 15489,
+            "value": 12750,
             "year": "2026"
           },
           {
             "percentage": 7,
-            "value": 14405.77,
+            "value": 11850,
             "year": "2027"
           },
           {
             "percentage": 13.49,
-            "value": 13397.37,
+            "value": 11050,
             "year": "2028"
           },
           {
             "percentage": 20.42,
-            "value": 12325.58,
+            "value": 10150,
             "year": "2029"
           },
           {
             "percentage": 26.79,
-            "value": 11339.53,
+            "value": 9350,
             "year": "2030"
           }
         ],
@@ -122,7 +122,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35400,
-          "price": 15200,
+          "price": 12500,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Golf 1.5 TSI Life 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42100,
-          "price": 14995,
+          "price": 12350,
           "source": "Motors.co.uk Dealer",
           "title": "VW Golf 1.5 TSI Life Hatchback 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 30500,
-          "price": 17800,
+          "price": 14650,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Golf 1.5 TSI Style 5dr",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

@@ -32,9 +32,9 @@
         "idealTrim": "Overland",
         "maxOwners": 2,
         "modelReasoning": "The Jeep Grand Cherokee 4xe offers a unique blend of rugged American styling, genuine off-road capability, and surprising efficiency thanks to its plug-in hybrid powertrain. It's a large, comfortable SUV perfect for families needing space and versatility, with the added benefit of lower running costs for shorter journeys when using electric power. It stands out from the crowd of European SUVs, offering a distinct character.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Grand Cherokee Overland 4xe with around 30-50k miles is typically selling for around \u00a342,000. This represents a significant saving from new, making it a strong value proposition for a relatively new, well-equipped premium SUV with hybrid technology.",
+        "priceAnalysis": "As a rough estimate, a 2022 Grand Cherokee Overland 4xe with around 30-50k miles is typically selling for around \u00a340,000. This represents a significant saving from new, making it a strong value proposition for a relatively new, well-equipped premium SUV with hybrid technology.",
         "runningCosts": "Running costs can vary significantly. For short daily commutes, home charging on a smart tariff like Octopus Go/Intelligent Octopus can be very cheap (3-5p per mile). For longer trips, expect petrol costs of 27-34p per mile. Road tax for a 2022 model is \u00a3560 annually (due to the premium car tax). Insurance will be on the higher side, likely \u00a3800-\u00a31500+ per year, and maintenance costs for a complex PHEV can be higher than a standard petrol SUV.",
-        "targetPrice": 42000,
+        "targetPrice": 40000,
         "trimReasoning": "The Overland trim strikes an excellent balance between luxury, features, and value. It typically includes premium leather upholstery, advanced infotainment, a panoramic sunroof, and often the Quadra-Lift air suspension, enhancing both comfort and off-road capability without going to the top-tier Summit Reserve's higher price tag. It feels genuinely premium inside and offers a great driving experience."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Limited 4xe",
           "priceNew": 69000,
-          "priceUsed": 38000
+          "priceUsed": 36200
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Overland 4xe",
           "priceNew": 75000,
-          "priceUsed": 42000
+          "priceUsed": 40000
         },
         {
           "features": [
@@ -85,35 +85,35 @@
           ],
           "name": "Summit Reserve 4xe",
           "priceNew": 85000,
-          "priceUsed": 48000
+          "priceUsed": 45700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4075,
+        "annualProjectedLoss": 3875,
         "curve": [
           {
             "percentage": 0,
-            "value": 42000,
+            "value": 40000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 37800,
+            "value": 36000,
             "year": "2027"
           },
           {
             "percentage": 21,
-            "value": 33300,
+            "value": 31700,
             "year": "2028"
           },
           {
             "percentage": 30,
-            "value": 29300,
+            "value": 27900,
             "year": "2029"
           },
           {
             "percentage": 39,
-            "value": 25700,
+            "value": 24500,
             "year": "2030"
           }
         ],
@@ -125,7 +125,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 42500,
+          "price": 40500,
           "source": "AutoTrader",
           "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Overland Auto 4WD",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 40000,
-          "price": 38995,
+          "price": 37150,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Limited Auto 4WD",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 28000,
-          "price": 47995,
+          "price": 45700,
           "source": "Independent Dealer",
           "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Summit Reserve Auto 4WD",
           "url": "https://www.cargurus.co.uk/car-details/202201011234569"

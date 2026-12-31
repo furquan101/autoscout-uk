@@ -1,6 +1,6 @@
 # Subaru Outback — Used Car Buying Guide
 
-AutoScout's analysis of the Subaru Outback on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Subaru Outback on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/subaru-outback
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/subaru-outback
 - **Ideal trim**: Touring 2.5i Lineartronic
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,397
+- **Target price**: £20,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Subaru Outback is a fantastic choice if you're looking for a super reliable,
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Subaru Outback Touring 2.5i Lineartronic with around 30,000-50,000 miles typically sells for around £22,397. This price reflects its strong reliability and desirable AWD capabilities, which help it retain value better than some rivals. You might find slight variations based on specific condition, mileage, and optional extras, but this is a solid benchmark.
+As a rough estimate, a 2021 Subaru Outback Touring 2.5i Lineartronic with around 30,000-50,000 miles typically sells for around £20,000. This price reflects its strong reliability and desirable AWD capabilities, which help it retain value better than some rivals. You might find slight variations based on specific condition, mileage, and optional extras, but this is a solid benchmark.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for a 2021 Subaru Outback 2.5i petrol will be around £0.20 per mi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE 2.5i Lineartronic | £32,000 | £19,000 | Symmetrical All-Wheel Drive; 8-inch Infotainment System; Apple CarPlay/Android Auto |
-| SE Premium 2.5i Lineartronic | £35,000 | £21,000 | Leather Upholstery; Integrated Satellite Navigation; Sunroof |
-| Touring 2.5i Lineartronic | £38,000 | £22,397 | Nappa Leather Interior; Harman Kardon Premium Sound System; Heated Rear Seats |
+| SE 2.5i Lineartronic | £32,000 | £16,950 | Symmetrical All-Wheel Drive; 8-inch Infotainment System; Apple CarPlay/Android Auto |
+| SE Premium 2.5i Lineartronic | £35,000 | £18,750 | Leather Upholstery; Integrated Satellite Navigation; Sunroof |
+| Touring 2.5i Lineartronic | £38,000 | £20,000 | Nappa Leather Interior; Harman Kardon Premium Sound System; Heated Rear Seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,397 | 0% |
-| 2027 | £20,157 | 10% |
-| 2028 | £18,141 | 19% |
-| 2029 | £16,327 | 27% |
-| 2030 | £14,694 | 34% |
+| 2026 | £20,000 | 0% |
+| 2027 | £18,000 | 10% |
+| 2028 | £16,200 | 19% |
+| 2029 | £14,600 | 27% |
+| 2030 | £13,100 | 34% |
 
 Buying a Subaru Outback at 3-4 years old (like a 2021 model in 2026) is a fantastic sweet spot for depreciation. The steepest drop in value happens in the first few years from new, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will lose value at a much slower rate over the next few years. This makes it a smart financial move if you plan to keep the car for a while.
 
-Total value lost since new: 34.39%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

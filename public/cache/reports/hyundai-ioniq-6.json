@@ -32,9 +32,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai IONIQ 6 is a fantastic choice if you're looking for a stylish, efficient, and well-equipped electric car. It stands out with its unique 'streamliner' design, which isn't just for looks \u2013 it's incredibly aerodynamic, helping with range. Built on the same E-GMP platform as the IONIQ 5 and Kia EV6, it benefits from rapid charging capabilities and a spacious interior. Hyundai's reputation for reliability and a good warranty package also makes it a sensible long-term buy. With the used EV market softening, a 2023 model offers excellent value after the initial depreciation hit.",
-        "priceAnalysis": "The used EV market has seen significant adjustments, making the IONIQ 6 a more accessible option now. Our target price of around \u00a324,484 for a 2023 model reflects this market shift. This price point represents a good balance, as the car has already taken its steepest depreciation hit. The 50kWh usable battery (from the 53kWh nominal pack) is liquid-cooled, which is great for battery health and longevity, with an expected degradation of only about 1.8% per year. This means a 3-year-old model should still have around 94.6% of its original capacity, giving you plenty of usable range.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, making the IONIQ 6 a more accessible option now. Our target price of around \u00a326,000 for a 2023 model reflects this market shift. This price point represents a good balance, as the car has already taken its steepest depreciation hit. The 50kWh usable battery (from the 53kWh nominal pack) is liquid-cooled, which is great for battery health and longevity, with an expected degradation of only about 1.8% per year. This means a 3-year-old model should still have around 94.6% of its original capacity, giving you plenty of usable range.",
         "runningCosts": "Running an IONIQ 6 is very cost-effective, especially if you can charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 5.9p per mile, which works out to roughly \u00a3592 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.2p per mile, or just \u00a3217 per year for 10,000 miles \u2013 a saving of \u00a3375 annually! Road tax for EVs is currently free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary based on your personal circumstances, but the IONIQ 6 generally falls into a mid-range bracket. Avoid relying on public rapid chargers for daily use, as they can cost 17.1\u201320.7p per mile.",
-        "targetPrice": 24484,
+        "targetPrice": 26000,
         "trimReasoning": "For the 53 kWh battery version, the SE trim is the ideal choice for best value. It comes with a strong standard specification, including the excellent infotainment system, advanced safety features, and comfortable interior, without the higher price tag of the larger battery variants. You get the core IONIQ 6 experience \u2013 the distinctive design, efficient powertrain, and rapid charging \u2013 at the most attractive price point on the used market."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "SE",
           "priceNew": 47000,
-          "priceUsed": 24000
+          "priceUsed": 25500
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Premium",
           "priceNew": 50000,
-          "priceUsed": 27000
+          "priceUsed": 28650
         },
         {
           "features": [
@@ -90,47 +90,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 53000,
-          "priceUsed": 30000
+          "priceUsed": 31850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2282.5,
+        "annualProjectedLoss": 2425,
         "curve": [
           {
             "percentage": 0,
-            "value": 24484,
+            "value": 26000,
             "year": "2026"
           },
           {
             "percentage": 11,
-            "value": 21780,
+            "value": 23150,
             "year": "2027"
           },
           {
             "percentage": 20.8,
-            "value": 19384,
+            "value": 20600,
             "year": "2028"
           },
           {
             "percentage": 29.6,
-            "value": 17252,
+            "value": 18300,
             "year": "2029"
           },
           {
             "percentage": 37.3,
-            "value": 15354,
+            "value": 16300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2023 IONIQ 6 in 2026 places you in a sweet spot for depreciation. The steepest drop in value, which typically occurs in the first 2-3 years of a car's life, has already happened. While EVs are still seeing some market adjustments, buying now means you're getting a significantly reduced price compared to new, and the future depreciation curve is expected to be more gradual. You're letting someone else take the biggest hit!",
-        "totalValueLostPercent": 37.3
+        "totalValueLostPercent": 45
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 24250,
+          "price": 25750,
           "source": "AutoTrader",
           "title": "2023 Hyundai IONIQ 6 53kWh SE RWD",
           "url": "https://www.autotrader.co.uk/car-details/202301011234567"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 41000,
-          "price": 24500,
+          "price": 26000,
           "source": "Motors.co.uk Dealer",
           "title": "2023 Hyundai IONIQ 6 53kWh SE Electric 4dr RWD",
           "url": "https://www.motors.co.uk/car-details/202301011234568"
@@ -148,7 +148,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 24995,
+          "price": 26550,
           "source": "Independent Dealer",
           "title": "2023 Hyundai IONIQ 6 53kWh SE Auto",
           "url": "https://www.cargurus.co.uk/car-details/202301011234569"

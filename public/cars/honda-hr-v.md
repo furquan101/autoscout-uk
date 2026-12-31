@@ -1,6 +1,6 @@
 # Honda HR-V — Used Car Buying Guide
 
-AutoScout's analysis of the Honda HR-V on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Honda HR-V on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/honda-hr-v
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/honda-hr-v
 - **Ideal trim**: Elegance
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,993
+- **Target price**: £17,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Honda HR-V is a fantastic choice if you're looking for a reliable, practical
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Honda HR-V e:HEV Elegance with 30-50k miles is typically selling for around £18,993. This represents a good value for a nearly new hybrid SUV that's known for its longevity and low running costs. Prices have stabilised after the post-pandemic peaks, making now a sensible time to buy.
+As a rough estimate, a 2022 Honda HR-V e:HEV Elegance with 30-50k miles is typically selling for around £17,750. This represents a good value for a nearly new hybrid SUV that's known for its longevity and low running costs. Prices have stabilised after the post-pandemic peaks, making now a sensible time to buy.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the HR-V e:HEV are very reasonable. You can expect around 50-5
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Elegance | £28,210 | £18,993 | 9-inch Honda CONNECT infotainment; Apple CarPlay & Android Auto; Heated front seats |
-| Advance | £30,460 | £20,500 | All Elegance features plus:; Heated steering wheel; Power tailgate |
-| Advance Style | £32,710 | £21,500 | All Advance features plus:; Two-tone exterior paint; Unique interior accents |
+| Elegance | £28,210 | £17,750 | 9-inch Honda CONNECT infotainment; Apple CarPlay & Android Auto; Heated front seats |
+| Advance | £30,460 | £19,150 | All Elegance features plus:; Heated steering wheel; Power tailgate |
+| Advance Style | £32,710 | £20,100 | All Advance features plus:; Two-tone exterior paint; Unique interior accents |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,993 | 100% |
-| 2027 | £17,090 | 90% |
-| 2028 | £15,550 | 81% |
-| 2029 | £14,300 | 75% |
-| 2030 | £13,290 | 70% |
+| 2026 | £17,750 | 100% |
+| 2027 | £15,950 | 90% |
+| 2028 | £14,550 | 81% |
+| 2029 | £13,350 | 75% |
+| 2030 | £12,400 | 70% |
 
 Buying a 3-4 year old Honda HR-V like the 2022 model means you've let the first owner take the biggest hit of depreciation. Honda's tend to hold their value well, especially hybrids, so while it will continue to depreciate, the rate slows down significantly after the initial years. You're getting a reliable car at a much more accessible price point, and it should retain a decent percentage of its value over the next few years.
 
-Total value lost since new: 30.03%.
+Total value lost since new: 37%.
 
 ## Alternatives to consider
 

@@ -33,9 +33,9 @@
         "idealTrim": "Competizione",
         "maxOwners": 2,
         "modelReasoning": "The Abarth 500 (or 595 as it's often badged by 2021) is a fantastic choice if you're looking for a small car with a huge personality! It's super fun to drive, sounds amazing, and really stands out from the crowd. It's not the most practical car, but for sheer driving enjoyment and character, it's a solid pick.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Abarth 500 Competizione with around 30,000-50,000 miles should be around \u00a313,000. Prices can vary by \u00b115% depending on specific mileage, condition, and optional extras like the Sabelt seats or upgraded infotainment. Always be prepared to negotiate slightly.",
+        "priceAnalysis": "As a rough estimate, a 2021 Abarth 500 Competizione with around 30,000-50,000 miles should be around \u00a311,500. Prices can vary by \u00b115% depending on specific mileage, condition, and optional extras like the Sabelt seats or upgraded infotainment. Always be prepared to negotiate slightly.",
         "runningCosts": "Running an Abarth 500 can be a bit more than a standard city car due to its performance nature. Fuel costs for a 40 MPG car at \u00a31.50/litre work out to about \u00a30.17 per mile. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance can be on the higher side, especially for younger drivers, so always get a quote before committing.",
-        "targetPrice": 13000,
+        "targetPrice": 11500,
         "trimReasoning": "The Competizione trim is definitely the one to go for if you want the full Abarth experience. It comes with the punchier 180hp engine, often includes fantastic Sabelt bucket seats, Brembo brakes for serious stopping power, and the iconic Record Monza exhaust that sounds incredible. It offers the best blend of performance and features for the money, making it the ideal choice for an enthusiast."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Abarth 595",
           "priceNew": 19500,
-          "priceUsed": 10500
+          "priceUsed": 9300
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Abarth 595 Turismo",
           "priceNew": 22000,
-          "priceUsed": 12000
+          "priceUsed": 10600
         },
         {
           "features": [
@@ -83,35 +83,35 @@
           ],
           "name": "Abarth 595 Competizione",
           "priceNew": 25000,
-          "priceUsed": 13800
+          "priceUsed": 12200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1300,
+        "annualProjectedLoss": 1150,
         "curve": [
           {
             "percentage": 0,
-            "value": 13000,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 11.5,
-            "value": 11500,
+            "value": 10150,
             "year": "2027"
           },
           {
             "percentage": 23,
-            "value": 10000,
+            "value": 8850,
             "year": "2028"
           },
           {
             "percentage": 32.3,
-            "value": 8800,
+            "value": 7800,
             "year": "2029"
           },
           {
             "percentage": 40,
-            "value": 7800,
+            "value": 6900,
             "year": "2030"
           }
         ],
@@ -123,7 +123,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 12750,
+          "price": 11300,
           "source": "AutoTrader",
           "title": "2021 Abarth 595 Competizione 1.4 T-Jet 180hp",
           "url": "https://www.autotrader.co.uk/car-details/abarth-595-competizione-2021-birmingham"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 12995,
+          "price": 11500,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Abarth 595 Competizione 1.4 T-Jet (Record Monza)",
           "url": "https://www.motors.co.uk/car-details/abarth-595-competizione-2021-manchester"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 13500,
+          "price": 11950,
           "source": "Independent Dealer",
           "title": "2021 Abarth 595 Competizione 180hp Sabelt Seats",
           "url": "https://www.cargurus.co.uk/car-details/abarth-595-competizione-2021-bristol"

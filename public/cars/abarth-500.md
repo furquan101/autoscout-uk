@@ -1,6 +1,6 @@
 # Abarth 500 — Used Car Buying Guide
 
-AutoScout's analysis of the Abarth 500 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Abarth 500 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/abarth-500
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/abarth-500
 - **Ideal trim**: Competizione
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,000
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Abarth 500 (or 595 as it's often badged by 2021) is a fantastic choice if yo
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Abarth 500 Competizione with around 30,000-50,000 miles should be around £13,000. Prices can vary by ±15% depending on specific mileage, condition, and optional extras like the Sabelt seats or upgraded infotainment. Always be prepared to negotiate slightly.
+As a rough estimate, a 2021 Abarth 500 Competizione with around 30,000-50,000 miles should be around £11,500. Prices can vary by ±15% depending on specific mileage, condition, and optional extras like the Sabelt seats or upgraded infotainment. Always be prepared to negotiate slightly.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running an Abarth 500 can be a bit more than a standard city car due to its perf
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Abarth 595 | £19,500 | £10,500 | 145 hp 1.4 T-Jet engine; Sports suspension; 7-inch Uconnect infotainment |
-| Abarth 595 Turismo | £22,000 | £12,000 | 165 hp 1.4 T-Jet engine; Leather upholstery; Automatic climate control |
-| Abarth 595 Competizione | £25,000 | £13,800 | 180 hp 1.4 T-Jet engine; Brembo brakes; Record Monza exhaust |
+| Abarth 595 | £19,500 | £9,300 | 145 hp 1.4 T-Jet engine; Sports suspension; 7-inch Uconnect infotainment |
+| Abarth 595 Turismo | £22,000 | £10,600 | 165 hp 1.4 T-Jet engine; Leather upholstery; Automatic climate control |
+| Abarth 595 Competizione | £25,000 | £12,200 | 180 hp 1.4 T-Jet engine; Brembo brakes; Record Monza exhaust |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,000 | 0% |
-| 2027 | £11,500 | 11.5% |
-| 2028 | £10,000 | 23% |
-| 2029 | £8,800 | 32.3% |
-| 2030 | £7,800 | 40% |
+| 2026 | £11,500 | 0% |
+| 2027 | £10,150 | 11.5% |
+| 2028 | £8,850 | 23% |
+| 2029 | £7,800 | 32.3% |
+| 2030 | £6,900 | 40% |
 
 Buying a 2021 Abarth 500 (or 595) now means you're getting a car that has already taken its biggest depreciation hit. From this point, while it will continue to lose value, the percentage loss year-on-year will be less severe than if you bought it new. These cars tend to hold their value reasonably well for a hot hatch due to their niche appeal and character.
 

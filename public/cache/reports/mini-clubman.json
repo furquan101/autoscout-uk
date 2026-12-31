@@ -32,9 +32,9 @@
         "idealTrim": "Cooper S Sport",
         "maxOwners": 2,
         "modelReasoning": "The Mini Clubman is a fantastic choice if you want something a bit different from the usual family hatchback. It's got that iconic Mini charm and fun-to-drive feel, but with much more practicality thanks to its longer body and split rear doors. It's surprisingly spacious for a Mini, making it great for small families or those who need a bit more boot space without going full SUV. Plus, the interior quality is top-notch, feeling really premium.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mini Clubman Cooper S Sport with around 30,000-50,000 miles should be around \u00a315,870. This is a fair price for a well-equipped, sporty model that still has plenty of life left in it. Prices have softened a bit across the used market, so you're getting good value for a car that was quite pricey new.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mini Clubman Cooper S Sport with around 30,000-50,000 miles should be around \u00a314,750. This is a fair price for a well-equipped, sporty model that still has plenty of life left in it. Prices have softened a bit across the used market, so you're getting good value for a car that was quite pricey new.",
         "runningCosts": "For a Cooper S Petrol, you're looking at fuel costs of about \u00a30.14 per mile, assuming petrol at \u00a31.45/litre and 42 mpg. Road tax (VED) for a 2021 petrol model will be around \u00a3180 per year. Insurance will vary a lot based on your age, location, and driving history, but expect it to be in the mid-range for a performance-oriented hatchback.",
-        "targetPrice": 15870,
+        "targetPrice": 14750,
         "trimReasoning": "The Cooper S Sport trim is the sweet spot for the Clubman. It gives you a punchy 178hp engine that's genuinely fun to drive, along with sporty styling from the John Cooper Works (JCW) aerodynamic kit, upgraded suspension, and better seats. You get a great balance of performance, features, and everyday usability without the significantly higher running costs and purchase price of the full-fat JCW model. It feels premium and looks great without breaking the bank."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Cooper Classic",
           "priceNew": 22000,
-          "priceUsed": 12500
+          "priceUsed": 11600
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Cooper S Sport",
           "priceNew": 28000,
-          "priceUsed": 15500
+          "priceUsed": 14400
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "John Cooper Works (JCW)",
           "priceNew": 35000,
-          "priceUsed": 21000
+          "priceUsed": 19500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1218,
+        "annualProjectedLoss": 1138,
         "curve": [
           {
             "percentage": 100,
-            "value": 15870,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 14124,
+            "value": 13150,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 12853,
+            "value": 11950,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 11825,
+            "value": 11000,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 11000,
+            "value": 10200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're past the steepest part of its depreciation curve. The initial big drops in value have already happened, so while it will continue to lose value, it will do so at a slower rate. This makes it a good time to buy, as you get a relatively modern car without paying the new car premium.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 15870,
+          "price": 14750,
           "source": "AutoTrader",
           "title": "2021 Mini Clubman 2.0 Cooper S Sport Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021-mini-clubman-cooper-s-sport"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 14995,
+          "price": 13950,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Mini Clubman 2.0 Cooper S Classic",
           "url": "https://www.motors.co.uk/car-details/2020-mini-clubman-cooper-s"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 55000,
-          "price": 12450,
+          "price": 11550,
           "source": "Independent Dealer",
           "title": "2019 Mini Clubman 1.5 Cooper Classic",
           "url": "https://www.autotrader.co.uk/car-details/2019-mini-clubman-cooper-classic"

@@ -31,9 +31,9 @@
         "idealTrim": "R-Line",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Arteon is a fantastic choice if you're looking for something that stands out from the crowd but still offers Volkswagen's renowned build quality and practicality. It's essentially a more stylish, coup\u00e9-like version of the Passat, giving you executive car looks without the full premium price tag of an Audi or BMW. It's super comfortable for long journeys, has a surprisingly spacious boot (especially the Shooting Brake), and feels really refined on the road. It's a solid, dependable car that offers a lot of style and substance for your money.",
-        "priceAnalysis": "Based on the current UK used market (February 2026), you should aim to pay around \u00a319,150 for a well-maintained 2021 Arteon Shooting Brake with roughly 30,000-50,000 miles on the clock. Prices can vary by about 10-15% depending on the exact trim level, condition, and mileage. If you find one with lower mileage or a top-spec trim, expect to pay a bit more, but don't go too far above \u00a322,000. Conversely, higher mileage or a less popular trim might bring the price down closer to \u00a317,000.",
+        "priceAnalysis": "As a rough estimate, you should aim to pay around \u00a320,000 for a well-maintained 2021 Arteon Shooting Brake with roughly 30,000-50,000 miles on the clock. Prices can vary by about 10-15% depending on the exact trim level, condition, and mileage. If you find one with lower mileage or a top-spec trim, expect to pay a bit more, but don't go too far above \u00a323,000. Conversely, higher mileage or a less popular trim might bring the price down closer to \u00a317,750.",
         "runningCosts": "For a 2.0 TSI petrol Arteon, fuel will be your biggest running cost. At current petrol prices (around \u00a31.50/litre), you're looking at roughly \u00a30.17 per mile, assuming you get about 40 mpg. Road tax (VED) for a 2021 model will be around \u00a3180 per year. Insurance costs vary a lot, but expect to pay between \u00a3600 and \u00a3900 annually, depending on your age, location, and driving history.",
-        "targetPrice": 19150,
+        "targetPrice": 20000,
         "trimReasoning": "The R-Line trim is definitely the one to go for. It really enhances the Arteon's already sleek looks with sportier bumpers, larger alloy wheels, and usually more aggressive styling cues. Inside, you often get upgraded sports seats and a more premium feel. It holds its value better than the entry-level trims and gives you that 'wow' factor without a huge jump in price compared to the Elegance. It's the perfect balance of style, features, and desirability on the used market."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "SE Nav",
           "priceNew": 33000,
-          "priceUsed": 15000
+          "priceUsed": 15650
         },
         {
           "features": [
@@ -67,7 +67,7 @@
           ],
           "name": "Elegance",
           "priceNew": 36000,
-          "priceUsed": 16000
+          "priceUsed": 16700
         },
         {
           "features": [
@@ -78,47 +78,47 @@
           ],
           "name": "R-Line",
           "priceNew": 38000,
-          "priceUsed": 17500
+          "priceUsed": 18300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1646.5,
+        "annualProjectedLoss": 1725,
         "curve": [
           {
             "percentage": 0,
-            "value": 19150,
+            "value": 20000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 17235,
+            "value": 18000,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 15511,
+            "value": 16200,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 13960,
+            "value": 14600,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 12564,
+            "value": 13100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Arteon like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by picking one that's already a few years old, you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new.",
-        "totalValueLostPercent": 34.39
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 18995,
+          "price": 19850,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Arteon 2.0 TSI R-Line DSG",
           "url": "https://www.autotrader.co.uk/car-details/2021-vw-arteon-rline-birmingham"
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 17950,
+          "price": 18750,
           "source": "Motors.co.uk",
           "title": "2021 Volkswagen Arteon 2.0 TSI Elegance 5dr DSG",
           "url": "https://www.motors.co.uk/car-details/2021-vw-arteon-elegance-manchester"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 20500,
+          "price": 21400,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Arteon 2.0 TSI R-Line Shooting Brake",
           "url": "https://www.cardealer.co.uk/vw-arteon-rline-london-2021"

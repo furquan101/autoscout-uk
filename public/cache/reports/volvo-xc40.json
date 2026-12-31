@@ -31,9 +31,9 @@
         "idealTrim": "Momentum Pro",
         "maxOwners": 2,
         "modelReasoning": "The Volvo XC40 is a fantastic choice if you're looking for a stylish, safe, and comfortable compact SUV. It feels premium inside and out, offers a smooth ride, and the B4 mild-hybrid petrol engine provides a good balance of performance and efficiency. It's practical for families and has a strong reputation for safety, which is a big plus.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volvo XC40 B4 Momentum Pro with around 30,000-50,000 miles typically sells for around \u00a318,990. This price reflects the car having gone through its steepest depreciation, offering excellent value for money compared to buying new. Prices can vary by about \n\u00b115% depending on exact mileage, condition, and specific optional extras.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volvo XC40 B4 Momentum Pro with around 30,000-50,000 miles typically sells for around \u00a318,250. This price reflects the car having gone through its steepest depreciation, offering excellent value for money compared to buying new. Prices can vary by about \n\u00b115% depending on exact mileage, condition, and specific optional extras.",
         "runningCosts": "Running an XC40 B4 Mild Hybrid petrol will involve fuel, road tax, and insurance. Fuel costs, based on a realistic 32-36 mpg and current petrol prices (around \u00a31.50/litre), will be roughly \u00a30.20 per mile, equating to about \u00a32,000 per year if you drive 10,000 miles. Road tax (VED) for this model is \u00a3190 per year. Insurance costs are typically in the range of \u00a3600-\u00a31,000 annually, depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 18990,
+        "targetPrice": 18250,
         "trimReasoning": "The Momentum Pro trim is our top pick for value. It comes packed with great features like 18-inch alloy wheels, LED headlights, Volvo's Sensus Navigation system, rear parking sensors, heated front seats, and a power-operated tailgate. You get a really premium feel and all the essential tech without paying the extra premium for the sportier R-Design or the more luxurious Inscription trims, making it the sweet spot for your money."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Momentum Pro",
           "priceNew": 35000,
-          "priceUsed": 17500
+          "priceUsed": 16800
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "R-Design Pro",
           "priceNew": 38000,
-          "priceUsed": 19500
+          "priceUsed": 18750
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "Inscription Pro",
           "priceNew": 39500,
-          "priceUsed": 20500
+          "priceUsed": 19700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1647.5,
+        "annualProjectedLoss": 1588,
         "curve": [
           {
             "percentage": 100,
-            "value": 18990,
+            "value": 18250,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 16900,
+            "value": 16250,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 15100,
+            "value": 14500,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 13600,
+            "value": 13050,
             "year": "2029"
           },
           {
             "percentage": 65,
-            "value": 12400,
+            "value": 11900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The XC40, like many premium SUVs, experiences its steepest depreciation in the first three years. Buying a 3-4 year old model (like a 2021 car in 2026) means you've let the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly after this point, making it a good time to buy and hold for a few years without losing a huge percentage of its value.",
-        "totalValueLostPercent": 35
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 18500,
+          "price": 17800,
           "source": "AutoTrader",
           "title": "2021 Volvo XC40 2.0 B4P Momentum Pro Geartronic (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 19500,
+          "price": 18750,
           "source": "Motors.co.uk",
           "title": "2021 Volvo XC40 2.0 B4P R-Design Geartronic (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 55000,
-          "price": 17990,
+          "price": 17300,
           "source": "Independent Dealer",
           "title": "2020 Volvo XC40 2.0 B4P Inscription Geartronic (s/s) 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

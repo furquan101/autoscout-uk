@@ -33,9 +33,9 @@
         "idealTrim": "F-Sport",
         "maxOwners": 2,
         "modelReasoning": "The Lexus NX is a fantastic choice if you're looking for a premium SUV that's incredibly reliable and surprisingly efficient. It offers a smooth, comfortable ride, a high-quality interior, and that legendary Lexus build quality means it's built to last. The hybrid powertrain keeps running costs down, and it holds its value really well, so you won't lose a fortune when you eventually sell it on. It's a solid, sensible, and stylish option.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2022 Lexus NX 350h F-Sport with around 30,000-50,000 miles typically sells for around \u00a322,745. This is a strong price for a premium hybrid SUV of this age and specification, reflecting Lexus's excellent reputation for reliability and value retention. You might find some slight variations based on exact mileage, condition, and optional extras, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 2022 Lexus NX 350h F-Sport with around 30,000-50,000 miles typically sells for around \u00a326,500. This is a strong price for a premium hybrid SUV of this age and specification, reflecting Lexus's excellent reputation for reliability and value retention. You might find some slight variations based on exact mileage, condition, and optional extras, but aim for this figure.",
         "runningCosts": "Running a Lexus NX 350h is quite reasonable for a premium SUV. Fuel costs for the hybrid system are good; at current petrol prices (around \u00a31.50/litre), you're looking at roughly 15-17 pence per mile, thanks to its 44-47 mpg. Road tax (VED) for hybrids registered after April 2017 is currently \u00a3180 per year. Insurance will vary, but expect to pay around \u00a3600-\u00a3900 annually for a typical driver, placing it in a mid-to-high insurance group (around 30-35).",
-        "targetPrice": 22745,
+        "targetPrice": 26500,
         "trimReasoning": "The F-Sport trim is definitely the sweet spot for the Lexus NX. It gives you all the sporty looks with a more aggressive grille, unique bumpers, and larger 20-inch alloy wheels, making it stand out. Crucially, it also adds adaptive variable suspension for a more engaging drive without sacrificing too much comfort. You also get a larger 14-inch touchscreen and sportier interior touches, making it feel more special than the entry-level Premium, but without the significant price jump of the top-tier Takumi. It's the best balance of style, features, and value."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Premium",
           "priceNew": 38000,
-          "priceUsed": 20500
+          "priceUsed": 23900
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "F-Sport",
           "priceNew": 45000,
-          "priceUsed": 22745
+          "priceUsed": 26500
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Takumi",
           "priceNew": 52000,
-          "priceUsed": 25500
+          "priceUsed": 29700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1612.75,
+        "annualProjectedLoss": 1875,
         "curve": [
           {
             "percentage": 100,
-            "value": 22745,
+            "value": 26500,
             "year": "2026"
           },
           {
             "percentage": 92,
-            "value": 20925,
+            "value": 24400,
             "year": "2027"
           },
           {
             "percentage": 84,
-            "value": 19251,
+            "value": 22450,
             "year": "2028"
           },
           {
             "percentage": 77,
-            "value": 17711,
+            "value": 20650,
             "year": "2029"
           },
           {
             "percentage": 72,
-            "value": 16294,
+            "value": 19000,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Lexus NX like a 2022 model is a smart move for depreciation. The biggest drop in value happens in the first few years from new. By buying at this age, you're letting the first owner take that initial hit. Lexus models, especially hybrids, are known for holding their value exceptionally well compared to many rivals, so you can expect a slower rate of depreciation over your ownership period, making it a sound investment.",
-        "totalValueLostPercent": 28.36
+        "totalValueLostPercent": 41
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 22495,
+          "price": 26200,
           "source": "AutoTrader",
           "title": "2022 Lexus NX 350h F-Sport E-CVT 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 21990,
+          "price": 25600,
           "source": "Motors.co.uk Dealer",
           "title": "Lexus NX 350h 2.5 F-Sport E-CVT 4WD (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/202202011234567"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 23250,
+          "price": 27100,
           "source": "Independent Dealer",
           "title": "2022 Lexus NX 350h F-Sport 2.5 Hybrid Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/202203011234567"

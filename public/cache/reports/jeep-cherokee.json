@@ -32,9 +32,9 @@
         "idealTrim": "Overland",
         "maxOwners": 2,
         "modelReasoning": "While you asked about the 'Jeep Cherokee', the 2.0 T 4xe powertrain and the price point you're looking at actually refer to the larger, more luxurious Jeep Grand Cherokee 4xe. This model is a fantastic blend of traditional Jeep ruggedness and modern plug-in hybrid efficiency, offering serious off-road capability combined with a comfortable, premium interior. It's a great choice if you need a spacious family SUV with a distinctive look and the ability to tackle rough terrain, while also benefiting from lower running costs on shorter journeys thanks to its electric range.",
-        "priceAnalysis": "Based on current UK market data (February 2026) for a 2022 Jeep Grand Cherokee 4xe with around 30,000-45,000 miles, a fair price is around \u00a342,000. Prices can vary by specific trim, condition, and optional extras, but this is a solid ballpark figure to aim for. The market for premium large PHEV SUVs is competitive, so there's room to negotiate if you find a good example.",
+        "priceAnalysis": "As a rough estimate, 000-45,000 miles, a fair price is around \u00a340,000. Prices can vary by specific trim, condition, and optional extras, but this is a solid ballpark figure to aim for. The market for premium large PHEV SUVs is competitive, so there's room to negotiate if you find a good example.",
         "runningCosts": "Running costs for the Grand Cherokee 4xe are a mix. For home charging, expect around 7-10p per mile on a standard tariff, or as low as 2-5p per mile with a smart tariff like Octopus Go/Intelligent Octopus for overnight charging. When running on petrol, expect around 25-30 mpg, which at current UK prices (approx. \u00a31.45/litre) equates to roughly 22-26p per mile. Road tax for PHEVs registered before April 2025 is free until then. From April 2025, it's \u00a3195 per year. As a premium car (over \u00a340k new), it will also incur the \u00a3390 'premium car tax' supplement for years 2-6, making it \u00a3585 per year for those years. Insurance will be on the higher side due to its size, power, and premium status, likely \u00a3800-\u00a31500+ annually depending on driver profile.",
-        "targetPrice": 42000,
+        "targetPrice": 40000,
         "trimReasoning": "The Overland trim is the top-tier choice for the Grand Cherokee 4xe, offering a truly luxurious experience with advanced features like adaptive air suspension, premium Nappa leather upholstery, a panoramic sunroof, and a high-end McIntosh sound system. It perfectly balances the car's rugged capability with ultimate comfort and technology, making it the best value for a premium SUV that feels special without a new car price tag."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Limited",
           "priceNew": 69000,
-          "priceUsed": 37000
+          "priceUsed": 35250
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Trailhawk",
           "priceNew": 75000,
-          "priceUsed": 40000
+          "priceUsed": 38100
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Overland",
           "priceNew": 79000,
-          "priceUsed": 42000
+          "priceUsed": 40000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4500,
+        "annualProjectedLoss": 4288,
         "curve": [
           {
             "percentage": 0,
-            "value": 42000,
+            "value": 40000,
             "year": "2026"
           },
           {
             "percentage": 13,
-            "value": 36500,
+            "value": 34750,
             "year": "2027"
           },
           {
             "percentage": 25,
-            "value": 31500,
+            "value": 30000,
             "year": "2028"
           },
           {
             "percentage": 34.5,
-            "value": 27500,
+            "value": 26200,
             "year": "2029"
           },
           {
             "percentage": 42.8,
-            "value": 24000,
+            "value": 22850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The sweet spot for buying a used Grand Cherokee 4xe is typically around 3-4 years old, like the 2022 model we're discussing. At this point, the steepest part of the depreciation curve has passed, and you're getting a significant discount from new while still benefiting from modern features and potentially some remaining manufacturer warranty. Selling after 2-3 years of ownership (around 5-6 years old) will still yield a reasonable return before values drop further.",
-        "totalValueLostPercent": 42.8
+        "totalValueLostPercent": 49
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 42500,
+          "price": 40500,
           "source": "AutoTrader",
           "title": "2022 Jeep Grand Cherokee 2.0 T 4xe Overland Auto 4WD",
           "url": "https://www.autotrader.co.uk/car-details/search-url-example-1"
@@ -131,7 +131,7 @@
           "condition": "Good",
           "location": "Manchester",
           "mileage": 40000,
-          "price": 40995,
+          "price": 39050,
           "source": "Motors.co.uk",
           "title": "2022 Jeep Grand Cherokee 4xe Trailhawk PHEV",
           "url": "https://www.motors.co.uk/car-details/search-url-example-2"
@@ -140,7 +140,7 @@
           "condition": "Very Good",
           "location": "London",
           "mileage": 36000,
-          "price": 41800,
+          "price": 39800,
           "source": "Independent Dealer",
           "title": "2022 Jeep Grand Cherokee 4xe Overland 5dr Auto",
           "url": "https://www.independentdealer.co.uk/car-details/search-url-example-3"

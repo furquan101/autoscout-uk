@@ -1,6 +1,6 @@
 # Toyota Corolla — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Corolla on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Corolla on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-corolla
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-corolla
 
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,813
+- **Target price**: £16,000
 
 ## Why this model
 
@@ -20,9 +20,9 @@ The Toyota Corolla is a fantastic choice for a used car in the UK, especially th
 
 ## What you should pay
 
-The verified used price for a 2021 Excel Touring Sports Hybrid with 30-50k miles is around 
+Our estimated price for a 2021 Excel Touring Sports Hybrid with 30-50k miles is around 
 
-£14,813. Toyota Corollas are known for their strong residual values in the UK, often retaining more value than competitors. This means while the initial purchase might seem a touch higher than some rivals, you'll likely get more back when you sell it on. Prices can vary by a few hundred pounds based on exact mileage, condition, and optional extras, but aim for this ballpark.
+£16,000. Toyota Corollas are known for their strong residual values in the UK, often retaining more value than competitors. This means while the initial purchase might seem a touch higher than some rivals, you'll likely get more back when you sell it on. Prices can vary by a few hundred pounds based on exact mileage, condition, and optional extras, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -58,23 +58,23 @@ Fuel costs are excellent, averaging around 11 pence per mile thanks to its hybri
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Icon | £23,750 | £12,000 | 8-inch infotainment system; Reversing camera; Adaptive Cruise Control |
-| Design | £25,500 | £13,500 | 17-inch alloy wheels; Privacy glass; Heated front seats |
-| Excel | £27,950 | £14,500 | 18-inch alloy wheels; Leather upholstery; Keyless entry and start |
+| Icon | £23,750 | £12,950 | 8-inch infotainment system; Reversing camera; Adaptive Cruise Control |
+| Design | £25,500 | £14,600 | 17-inch alloy wheels; Privacy glass; Heated front seats |
+| Excel | £27,950 | £15,650 | 18-inch alloy wheels; Leather upholstery; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,813 | 100% |
-| 2027 | £13,924 | 94% |
-| 2028 | £12,940 | 87% |
-| 2029 | £11,905 | 80% |
-| 2030 | £10,834 | 73% |
+| 2026 | £16,000 | 100% |
+| 2027 | £15,050 | 94% |
+| 2028 | £14,000 | 87% |
+| 2029 | £12,850 | 80% |
+| 2030 | £11,700 | 73% |
 
 The 2021 model year represents a sweet spot because it's new enough to benefit from modern features and lower mileage, but old enough to have taken the initial depreciation hit. Toyota Corollas hold their value exceptionally well, so buying a 3-4 year old model means you're getting a reliable car that won't lose a huge chunk of its value over the next few years, making it a smart long-term investment.
 
-Total value lost since new: 26.9%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

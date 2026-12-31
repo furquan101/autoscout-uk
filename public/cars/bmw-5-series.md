@@ -1,6 +1,6 @@
 # BMW 5 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 5 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 5 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-5-series
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-5-series
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,233
+- **Target price**: £18,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The BMW 5 Series is a fantastic choice if you're looking for a comfortable, refi
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2020 BMW 520d SE with 30,000-50,000 miles should be around £23,233. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. M Sport models will typically fetch a few thousand more.
+As a rough estimate, a well-maintained 2020 BMW 520d SE with 30,000-50,000 miles should be around £18,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. M Sport models will typically fetch a few thousand more.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running a 520d involves a few costs. Fuel-wise, you're looking at around £0.17 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 520d SE | £38,000 | £23,233 | Leather upholstery; Heated front seats; Front and rear parking sensors |
-| 520d M Sport | £42,000 | £26,000 | Sport seats; M Sport suspension; M Sport styling kit |
-| 530e M Sport | £48,000 | £27,500 | Plug-in hybrid powertrain; Electric-only driving range (approx. 30 miles); Sport seats |
+| 520d SE | £38,000 | £18,000 | Leather upholstery; Heated front seats; Front and rear parking sensors |
+| 520d M Sport | £42,000 | £20,150 | Sport seats; M Sport suspension; M Sport styling kit |
+| 530e M Sport | £48,000 | £21,300 | Plug-in hybrid powertrain; Electric-only driving range (approx. 30 miles); Sport seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,233 | 100% |
-| 2027 | £20,445 | 88% |
-| 2028 | £17,992 | 77% |
-| 2029 | £15,833 | 68% |
-| 2030 | £13,933 | 60% |
+| 2026 | £18,000 | 100% |
+| 2027 | £15,850 | 88% |
+| 2028 | £13,950 | 77% |
+| 2029 | £12,250 | 68% |
+| 2030 | £10,800 | 60% |
 
 Buying a 3-4 year old BMW 5 Series like this 2020 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much smarter financial move. You get a premium car at a significantly reduced price, and it will hold its value reasonably well for the next few years.
 
-Total value lost since new: 40%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # BMW X3 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW X3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW X3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-x3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-x3
 - **Ideal trim**: M Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £27,604
+- **Target price**: £23,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW X3 is a fantastic choice if you're looking for a premium SUV that's genu
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 BMW X3 xDrive30d M Sport with around 30-50k miles typically sells for around £27,604. The used car market has softened a bit since its peak, so you're getting good value for a premium SUV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, so don't be afraid to haggle a bit.
+As a rough estimate, a 2021 BMW X3 xDrive30d M Sport with around 30-50k miles typically sells for around £23,500. The used car market has softened a bit since its peak, so you're getting good value for a premium SUV. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, so don't be afraid to haggle a bit.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2021 BMW X3 xDrive30d, you're looking at fuel costs of around 21p per mile
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £40,000 | £24,000 | LED headlights; 18-inch alloy wheels; iDrive infotainment system |
-| xLine | £42,000 | £26,000 | xLine specific exterior styling; Leather upholstery; 19-inch alloy wheels |
-| M Sport | £45,000 | £27,604 | M Sport body kit; M Sport suspension; 19-inch (or optional 20-inch) M light alloy wheels |
+| SE | £40,000 | £20,450 | LED headlights; 18-inch alloy wheels; iDrive infotainment system |
+| xLine | £42,000 | £22,150 | xLine specific exterior styling; Leather upholstery; 19-inch alloy wheels |
+| M Sport | £45,000 | £23,500 | M Sport body kit; M Sport suspension; 19-inch (or optional 20-inch) M light alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £27,604 | 0% |
-| 2027 | £24,844 | 10% |
-| 2028 | £22,360 | 20% |
-| 2029 | £20,124 | 27% |
-| 2030 | £18,112 | 34% |
+| 2026 | £23,500 | 0% |
+| 2027 | £21,150 | 10% |
+| 2028 | £19,050 | 20% |
+| 2029 | £17,150 | 27% |
+| 2030 | £15,400 | 34% |
 
 Buying a 3-4 year old BMW X3 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, offering a much better return on your investment. You'll still enjoy a relatively modern car with plenty of life left, without the steep initial drop.
 
-Total value lost since new: 34.4%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

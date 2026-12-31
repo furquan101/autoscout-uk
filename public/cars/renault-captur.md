@@ -1,6 +1,6 @@
 # Renault Captur — Used Car Buying Guide
 
-AutoScout's analysis of the Renault Captur on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Renault Captur on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/renault-captur
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/renault-captur
 - **Ideal trim**: Iconic TCe 130
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,389
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Renault Captur is a really solid choice if you're looking for a stylish, pra
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Renault Captur Iconic TCe 130 with around 30,000-50,000 miles should typically be priced around £11,389. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good benchmark to aim for. Don't be afraid to negotiate a little, especially if the car has been on the forecourt for a while.
+As a rough estimate, a 2021 Renault Captur Iconic TCe 130 with around 30,000-50,000 miles should typically be priced around £11,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good benchmark to aim for. Don't be afraid to negotiate a little, especially if the car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running a 2021 Captur TCe 130 is pretty reasonable. Fuel costs will be around 17
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Play TCe 100 | £19,000 | £9,000 | 7-inch touchscreen with Apple CarPlay/Android Auto; DAB radio; LED headlights |
-| Iconic TCe 130 | £22,000 | £10,500 | 9.3-inch touchscreen with sat-nav; Automatic climate control; Rear parking sensors |
-| S Edition TCe 155 | £25,000 | £12,000 | 18-inch alloy wheels; Front parking sensors; Reversing camera |
+| Play TCe 100 | £19,000 | £9,100 | 7-inch touchscreen with Apple CarPlay/Android Auto; DAB radio; LED headlights |
+| Iconic TCe 130 | £22,000 | £10,600 | 9.3-inch touchscreen with sat-nav; Automatic climate control; Rear parking sensors |
+| S Edition TCe 155 | £25,000 | £12,100 | 18-inch alloy wheels; Front parking sensors; Reversing camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,389 | 100% |
-| 2027 | £10,136 | 89% |
-| 2028 | £9,122 | 80% |
-| 2029 | £8,301 | 73% |
-| 2030 | £7,554 | 66% |
+| 2026 | £11,500 | 100% |
+| 2027 | £10,250 | 89% |
+| 2028 | £9,200 | 80% |
+| 2029 | £8,400 | 73% |
+| 2030 | £7,650 | 66% |
 
 Buying a 2021 Captur now means you're getting a car that's already taken its biggest depreciation hit. From here, the value loss slows down, making it a more stable investment for the next few years compared to buying brand new. You'll likely lose around £959 per year on average over the next four years, which is pretty standard for this type of car.
 
-Total value lost since new: 33.67%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

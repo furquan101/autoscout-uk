@@ -31,9 +31,9 @@
         "idealTrim": "SRi Nav",
         "maxOwners": 2,
         "modelReasoning": "The Vauxhall Mokka is a stylish and practical compact SUV that's a solid choice for UK buyers looking for something a bit different from the usual suspects. It's got a distinctive look, a comfortable interior, and for a 2022 model, you're getting a relatively modern car with good tech without the new car price tag. It's generally reliable for its class and offers a decent driving experience, especially with the 1.2T petrol engine which balances performance and economy well.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2022 Vauxhall Mokka 1.2T SE with around 30-50k miles typically sells for about \u00a311,750. You might pay a bit less for a basic SE trim or higher mileage, perhaps down to \u00a310,500. For a sportier SRi or a top-spec Ultimate, expect to pay more, potentially up to \u00a314,500. Always factor in condition, service history, and specific features when negotiating. Don't be afraid to haggle a few hundred quid, especially if there are minor imperfections.",
+        "priceAnalysis": "As a rough estimate, a 2022 Vauxhall Mokka 1.2T SE with around 30-50k miles typically sells for about \u00a314,250. You might pay a bit less for a basic SE trim or higher mileage, perhaps down to \u00a312,750. For a sportier SRi or a top-spec Ultimate, expect to pay more, potentially up to \u00a317,600. Always factor in condition, service history, and specific features when negotiating. Don't be afraid to haggle a few hundred quid, especially if there are minor imperfections.",
         "runningCosts": "For a 2022 1.2T Petrol Mokka, here's what to expect: Fuel will be your biggest cost. With real-world MPG of 31-36, let's say an average of 33.5 mpg. At current petrol prices (around \u00a31.50/litre or \u00a36.82/gallon), you're looking at roughly 20.3p per mile. So, for 10,000 miles a year, that's about \u00a32,030 in fuel. Road tax (VED) for a 2022 model is \u00a3190 per year. Insurance costs are moderate for the Mokka, but will vary based on your age, location, and driving history. Servicing costs are generally reasonable for a Vauxhall.",
-        "targetPrice": 11750,
+        "targetPrice": 14250,
         "trimReasoning": "While the SE is good value, the SRi Nav trim is often the sweet spot. It adds a sportier look with larger 18-inch alloy wheels, a contrasting black roof, and tinted rear windows. Inside, you get more comfortable sports seats, a larger 10-inch touchscreen infotainment system with built-in navigation, and a digital instrument cluster, which really modernises the cabin. These upgrades make it feel much more premium and enjoyable without a huge jump in price compared to the base model, offering excellent bang for your buck on the used market."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE",
           "priceNew": 22000,
-          "priceUsed": 11000
+          "priceUsed": 13350
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "SRi Nav",
           "priceNew": 24500,
-          "priceUsed": 12500
+          "priceUsed": 15150
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 27000,
-          "priceUsed": 14500
+          "priceUsed": 17600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 810,
+        "annualProjectedLoss": 988,
         "curve": [
           {
             "percentage": 0,
-            "value": 11750,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 7,
-            "value": 10900,
+            "value": 13200,
             "year": "2027"
           },
           {
             "percentage": 14,
-            "value": 10100,
+            "value": 12250,
             "year": "2028"
           },
           {
             "percentage": 21,
-            "value": 9300,
+            "value": 11300,
             "year": "2029"
           },
           {
             "percentage": 28,
-            "value": 8500,
+            "value": 10300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 Mokka means you're getting a car that's already taken its biggest depreciation hit. The steepest drop in value happens in the first 2-3 years. From 2026 onwards, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new or a much younger used car. This makes a 3-4 year old Mokka a smart financial move, offering a good balance of modern features and retained value.",
-        "totalValueLostPercent": 28
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 11995,
+          "price": 14550,
           "source": "AutoTrader",
           "title": "2022 Vauxhall Mokka 1.2 Turbo SRi Nav 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 10850,
+          "price": 13150,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Vauxhall Mokka 1.2 Turbo SE 5dr Petrol",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 13990,
+          "price": 16950,
           "source": "Independent Dealer",
           "title": "2022 Vauxhall Mokka 1.2 Turbo Ultimate 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/202201011234569"

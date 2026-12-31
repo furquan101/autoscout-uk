@@ -33,9 +33,9 @@
         "idealTrim": "Sportback",
         "maxOwners": 2,
         "modelReasoning": "The Audi S5 Sportback is a fantastic blend of performance, luxury, and everyday practicality. It offers serious pace thanks to its powerful 3.0-litre V6 engine (whether petrol or diesel), combined with Audi's legendary Quattro all-wheel drive for superb grip and confidence in all conditions. The Sportback body style adds a touch more practicality than the Coupe, with four doors and a useful hatchback boot, making it a great choice for someone who wants a sporty car without sacrificing usability. The interior quality is top-notch, as you'd expect from Audi, with premium materials and a comfortable, tech-filled cabin. It's a solid choice if you want a car that can thrill on a B-road but also cruise effortlessly on the motorway.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2020 Audi S5 Sportback 3.0 TDI with around 30,000-50,000 miles typically sells for around \n\u00a332,595. Prices can vary by a few thousand pounds depending on specific mileage, condition, optional extras, and dealer type. Always aim to negotiate slightly below the asking price, especially for private sales.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2020 Audi S5 Sportback 3.0 TDI with around 30,000-50,000 miles typically sells for around \n\u00a323,000. Prices can vary by a few thousand pounds depending on specific mileage, condition, optional extras, and dealer type. Always aim to negotiate slightly below the asking price, especially for private sales.",
         "runningCosts": "For a 3.0 TDI diesel, you're looking at fuel costs of around 18-20p per mile, assuming diesel at \n\u00a31.50/litre and 38-42 mpg. This translates to roughly \n\u00a31,800-\n\u00a32,000 for 10,000 miles annually. Road tax (VED) for cars registered after April 2017 is \n\u00a3190 per year, plus an additional \n\u00a3390 'premium car' supplement for five years from the second year of registration (as the S5 was over \n\u00a340k new), so \n\u00a3580 per year for the first few years. Insurance will be significant, likely in the \n\u00a3800-\n\u00a31,500+ range annually depending on your age, location, and no-claims bonus. Servicing costs are also higher than average for a performance Audi.",
-        "targetPrice": 32595,
+        "targetPrice": 23000,
         "trimReasoning": "The Sportback is the sweet spot in the S5 range. It gives you the sleek, sporty looks of the coupe but with the added practicality of two extra doors and a large hatchback boot, making it much more versatile for daily life, carrying passengers, or loading luggage. It doesn't compromise on performance or handling compared to the Coupe, making it the best all-rounder."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "S5 Coupe",
           "priceNew": 48000,
-          "priceUsed": 31500
+          "priceUsed": 22250
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "S5 Sportback",
           "priceNew": 49000,
-          "priceUsed": 32595
+          "priceUsed": 23000
         },
         {
           "features": [
@@ -89,35 +89,35 @@
           ],
           "name": "S5 Cabriolet",
           "priceNew": 52000,
-          "priceUsed": 34000
+          "priceUsed": 24000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2498.75,
+        "annualProjectedLoss": 1763,
         "curve": [
           {
             "percentage": 100,
-            "value": 32595,
+            "value": 23000,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 29000,
+            "value": 20450,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 26400,
+            "value": 18650,
             "year": "2028"
           },
           {
             "percentage": 74,
-            "value": 24300,
+            "value": 17150,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 22600,
+            "value": 15950,
             "year": "2030"
           }
         ],
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 32995,
+          "price": 23300,
           "source": "AutoTrader",
           "title": "2020 Audi S5 Sportback 3.0 TDI Quattro",
           "url": "https://www.autotrader.co.uk/car-details/2020-audi-s5-sportback-3.0-tdi"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 31500,
+          "price": 22250,
           "source": "Motors.co.uk",
           "title": "2019 Audi S5 Sportback 3.0 TDI Auto",
           "url": "https://www.motors.co.uk/car-details/2019-audi-s5-sportback-3.0-tdi"
@@ -147,7 +147,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 33500,
+          "price": 23650,
           "source": "Independent Dealer",
           "title": "2020 Audi S5 Coupe 3.0 TFSI Quattro",
           "url": "https://www.independentdealer.co.uk/car-details/2020-audi-s5-coupe-3.0-tfsi"

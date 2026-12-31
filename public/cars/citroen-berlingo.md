@@ -1,6 +1,6 @@
 # Citroen Berlingo — Used Car Buying Guide
 
-AutoScout's analysis of the Citroen Berlingo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Citroen Berlingo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/citroen-berlingo
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/citroen-berlingo
 - **Ideal trim**: Flair XTR
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,995
+- **Target price**: £13,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Citroen Berlingo is a fantastic choice if you need a truly practical and ver
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Citroen Berlingo Flair XTR 1.5 BlueHDi with around 30-50k miles typically sells for around £13,995. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. You might find slightly cheaper 'Feel' models or pay a bit more for a pristine, low-mileage example.
+As a rough estimate, a 2021 Citroen Berlingo Flair XTR 1.5 BlueHDi with around 30-50k miles typically sells for around £13,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. You might find slightly cheaper 'Feel' models or pay a bit more for a pristine, low-mileage example.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2021 1.5 BlueHDi diesel Berlingo, you're looking at: Fuel costs of around 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Feel | £22,500 | £11,000 | 8-inch touchscreen infotainment; DAB radio; Bluetooth |
-| Flair | £24,000 | £12,500 | Feel features plus:; Rear parking sensors; Automatic headlights and wipers |
-| Flair XTR | £26,000 | £13,995 | Flair features plus:; Advanced Grip Control with Hill Descent Assist; Specific XTR styling elements (orange fog light surrounds, skid plates) |
+| Feel | £22,500 | £10,800 | 8-inch touchscreen infotainment; DAB radio; Bluetooth |
+| Flair | £24,000 | £12,300 | Feel features plus:; Rear parking sensors; Automatic headlights and wipers |
+| Flair XTR | £26,000 | £13,750 | Flair features plus:; Advanced Grip Control with Hill Descent Assist; Specific XTR styling elements (orange fog light surrounds, skid plates) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,995 | 100% |
-| 2027 | £12,500 | 89% |
-| 2028 | £11,250 | 80% |
-| 2029 | £10,250 | 73% |
-| 2030 | £9,400 | 67% |
+| 2026 | £13,750 | 100% |
+| 2027 | £12,300 | 89% |
+| 2028 | £11,050 | 80% |
+| 2029 | £10,050 | 73% |
+| 2030 | £9,250 | 67% |
 
 Buying a 3-5 year old Berlingo like the 2021 model means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart purchase for long-term ownership. You'll still lose some value each year, but it won't be as steep as buying new.
 
-Total value lost since new: 33%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

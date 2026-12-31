@@ -1,6 +1,6 @@
 # MG MG4 — Used Car Buying Guide
 
-AutoScout's analysis of the MG MG4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG MG4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-mg4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-mg4
 - **Ideal trim**: SE Long Range
 - **Target mileage**: 20,000–30,000 miles
 - **Max previous owners**: 1
-- **Target price**: £12,000
+- **Target price**: £14,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-mg4
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments, making cars like the MG4 incredibly good value right now. A 2022 MG4 SE Long Range with around 20,000-30,000 miles should be available for around £12,000. This is a sharp drop from its new price, meaning you're getting a lot of car for your money. The market is still softening slightly, but the MG4's competitive pricing makes it an attractive option compared to rivals.
+The used EV market has seen significant price adjustments, making cars like the MG4 incredibly good value right now. A 2022 MG4 SE Long Range with around 20,000-30,000 miles should be available for around £14,000. This is a sharp drop from its new price, meaning you're getting a lot of car for your money. The market is still softening slightly, but the MG4's competitive pricing makes it an attractive option compared to rivals.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running an MG4 is very cheap, especially if you can charge at home on a smart EV
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £26,995 | £11,000 | 10.25-inch infotainment system; 7-inch digital driver display; Rear parking sensors |
-| SE Long Range | £29,495 | £12,500 | All SE features plus; Larger 64kWh battery; Increased 270-mile WLTP range |
-| Trophy Long Range | £32,495 | £14,000 | All SE Long Range features plus; 360-degree camera; Heated front seats |
+| SE | £26,995 | £12,850 | 10.25-inch infotainment system; 7-inch digital driver display; Rear parking sensors |
+| SE Long Range | £29,495 | £14,600 | All SE features plus; Larger 64kWh battery; Increased 270-mile WLTP range |
+| Trophy Long Range | £32,495 | £16,350 | All SE Long Range features plus; 360-degree camera; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,000 | 100% |
-| 2027 | £10,500 | 87.5% |
-| 2028 | £9,000 | 75% |
-| 2029 | £7,800 | 65% |
-| 2030 | £6,800 | 56.7% |
+| 2026 | £14,000 | 100% |
+| 2027 | £12,250 | 87.5% |
+| 2028 | £10,500 | 75% |
+| 2029 | £9,100 | 65% |
+| 2030 | £7,950 | 56.7% |
 
 The MG4 has already taken a significant hit in depreciation since new, largely due to the broader EV market correction. This means you're buying it at a 'sweet spot' where much of the initial value loss has already occurred. While EVs will continue to depreciate, the rate should slow down, offering better value retention for second owners.
 
-Total value lost since new: 43.33%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

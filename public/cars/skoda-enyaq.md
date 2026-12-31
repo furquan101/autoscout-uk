@@ -1,6 +1,6 @@
 # Skoda Enyaq — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Enyaq on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Enyaq on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-enyaq
 
@@ -57,13 +57,13 @@ Running an Enyaq can be very affordable, especially if you charge at home. Based
 | --- | --- | --- |
 | 2026 | £17,000 | 0% |
 | 2027 | £14,450 | 15% |
-| 2028 | £12,716 | 12% |
-| 2029 | £11,444 | 10% |
-| 2030 | £10,528 | 8% |
+| 2028 | £12,700 | 12% |
+| 2029 | £11,450 | 10% |
+| 2030 | £10,550 | 8% |
 
 Buying a 2022 Skoda Enyaq iV 60 in 2026 puts you right in the sweet spot of its depreciation curve. The initial steep drop in value from new has already occurred, meaning you're buying a relatively young car that has already shed a significant portion of its value. While EVs will continue to depreciate, the rate typically slows down after the first few years, offering more stable ownership costs in terms of value retention.
 
-Total value lost since new: 38.07%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

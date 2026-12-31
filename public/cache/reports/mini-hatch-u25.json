@@ -33,9 +33,9 @@
         "idealTrim": "Level 2",
         "maxOwners": 2,
         "modelReasoning": "The Mini Electric Hatch (often called Cooper SE) is a fantastic choice if you're after a fun-to-drive, stylish electric car for city commuting and shorter journeys. It keeps that classic 'go-kart' handling Mini is famous for, but with the instant torque and quietness of an EV. It feels premium inside and out, making every drive a bit special. While the newer U25 generation Mini Electric is out, the previous generation (like the 2022 model) offers incredible value on the used market now that prices have settled.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments, making the Mini Electric Hatch a much more affordable option than it once was. A 2022 model with around 30-50k miles is currently sitting around \u00a313,000. This is a great price for a premium-feeling EV, especially considering its original new price. Prices have fallen about 6-10% since the 2022-2023 market peaks, so you're getting more for your money now.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, making the Mini Electric Hatch a much more affordable option than it once was. A 2022 model with around 30-50k miles is currently sitting around \u00a313,250. This is a great price for a premium-feeling EV, especially considering its original new price. Prices have fallen about 6-10% since the 2022-2023 market peaks, so you're getting more for your money now.",
         "runningCosts": "Running a Mini Electric is generally very cheap, especially if you can charge at home overnight. On a standard home electricity rate (around 24.5p/kWh), you're looking at about 6.3p per mile, which works out to roughly \u00a3627 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an amazing 2.3p per mile, or about \u00a3230 a year for 10,000 miles \u2013 a saving of nearly \u00a3400! Road tax is free until April 2025, then it'll be \u00a3195 per year. Insurance costs are moderate for a Mini, varying based on your personal circumstances. Just try to avoid relying on expensive public rapid chargers for daily use, as they can cost 17.9\u201321.8p per mile.",
-        "targetPrice": 13000,
+        "targetPrice": 13250,
         "trimReasoning": "The 'Level 2' trim hits the sweet spot for value and features. It adds some really useful upgrades over the basic Level 1, like satellite navigation, heated front seats, a larger infotainment screen, and a rear-view camera, without jumping to the higher price tag of the Level 3. You get a much more comfortable and convenient driving experience for not much more money, making it the best all-rounder for most buyers."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Level 1",
           "priceNew": 29000,
-          "priceUsed": 11500
+          "priceUsed": 11700
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Level 2",
           "priceNew": 31000,
-          "priceUsed": 13000
+          "priceUsed": 13250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Level 3",
           "priceNew": 34000,
-          "priceUsed": 14500
+          "priceUsed": 14800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1500,
+        "annualProjectedLoss": 1525,
         "curve": [
           {
             "percentage": 100,
-            "value": 13000,
+            "value": 13250,
             "year": "2026"
           },
           {
             "percentage": 84.6,
-            "value": 11000,
+            "value": 11200,
             "year": "2027"
           },
           {
             "percentage": 73.1,
-            "value": 9500,
+            "value": 9700,
             "year": "2028"
           },
           {
             "percentage": 63.1,
-            "value": 8200,
+            "value": 8350,
             "year": "2029"
           },
           {
             "percentage": 53.8,
-            "value": 7000,
+            "value": 7150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 3-4 year old mark (like a 2022 model in 2026) is the sweet spot because the steepest part of the depreciation curve has already passed. You're buying it after the initial big drop in value, but it's still new enough to have good battery health (around 91% SoH at 5 years) and modern features, offering a good balance of affordability and remaining lifespan.",
-        "totalValueLostPercent": 46.2
+        "totalValueLostPercent": 57
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 12850,
+          "price": 13100,
           "source": "AutoTrader",
           "title": "2022 Mini Electric Hatch Level 2 135kW 3dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 13495,
+          "price": 13750,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Mini Electric Hatch Level 2 Auto",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 12400,
+          "price": 12650,
           "source": "Independent Dealer",
           "title": "2022 Mini Cooper SE Level 1 3dr Auto",
           "url": "https://www.cargurus.co.uk/car-details/example3"

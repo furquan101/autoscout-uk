@@ -33,9 +33,9 @@
         "idealTrim": "Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW 3 Series, especially the G20 generation (2019-present), is a fantastic all-rounder. While the F30 generation (2012-2019) is also a strong contender for value, our analysis focuses on the more recent 2021 G20 model year, which offers a great balance of modern tech, refined driving dynamics, and value. It's known for its engaging driving experience, premium interior, and efficient engines. The 320d diesel, in particular, offers a great blend of performance and impressive fuel economy, making it a solid choice for both daily commutes and longer journeys. It holds its value reasonably well for a premium saloon, and you get a lot of car for your money at this age.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old BMW 320d Sport from 2021 with around 30-50k miles typically sells for around \u00a319,791. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and whether it's a saloon or touring model. Always compare prices from multiple reputable dealers.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old BMW 320d Sport from 2021 with around 30-50k miles typically sells for around \u00a318,250. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and whether it's a saloon or touring model. Always compare prices from multiple reputable dealers.",
         "runningCosts": "For a 2021 BMW 320d: Fuel costs will be around 7p per mile (based on current diesel prices and 43 mpg real-world). Road tax (VED) will be \u00a3580 per year until 2027 (due to the premium car supplement for cars over \u00a340k new), then it drops to \u00a3190 per year. Insurance costs vary widely but expect to pay typically \u00a3600-\u00a31,200 per year depending on your age, location, and driving history.",
-        "targetPrice": 19791,
+        "targetPrice": 18250,
         "trimReasoning": "The Sport trim for the 2021 3 Series hits a sweet spot. It adds a more dynamic look with larger alloy wheels, sport seats, and a sportier steering wheel compared to the entry-level SE, without the significant price jump of the M Sport. You get a great balance of comfort, style, and features that feel genuinely premium, making it excellent value for money on the used market."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE",
           "priceNew": 36000,
-          "priceUsed": 18000
+          "priceUsed": 16600
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Sport",
           "priceNew": 38000,
-          "priceUsed": 19791
+          "priceUsed": 18250
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "M Sport",
           "priceNew": 41000,
-          "priceUsed": 22000
+          "priceUsed": 20300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1882,
+        "annualProjectedLoss": 1738,
         "curve": [
           {
             "percentage": 100,
-            "value": 19791,
+            "value": 18250,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 16822,
+            "value": 15500,
             "year": "2027"
           },
           {
             "percentage": 76,
-            "value": 15140,
+            "value": 13950,
             "year": "2028"
           },
           {
             "percentage": 69,
-            "value": 13626,
+            "value": 12550,
             "year": "2029"
           },
           {
             "percentage": 62,
-            "value": 12263,
+            "value": 11300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 BMW 3 Series in 2026 means you're getting it after its steepest depreciation curve has already passed. The car has lost a significant chunk of its initial value, but it's still modern, reliable, and has plenty of life left. While it will continue to depreciate, the rate slows down, offering a good balance between purchase price and future resale value.",
-        "totalValueLostPercent": 38.04
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 19995,
+          "price": 18450,
           "source": "AutoTrader",
           "title": "2021 BMW 320d Sport Saloon Automatic",
           "url": "https://www.autotrader.co.uk/car-details/2021-bmw-320d-sport-saloon"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 19450,
+          "price": 17950,
           "source": "Motors.co.uk Dealer",
           "title": "2021 BMW 3 Series 320d Sport Touring Auto",
           "url": "https://www.motors.co.uk/car-details/2021-bmw-320d-sport-touring"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 21500,
+          "price": 19850,
           "source": "Independent Dealer",
           "title": "2021 BMW 320d M Sport Saloon Automatic",
           "url": "https://www.cargurus.co.uk/car-details/2021-bmw-320d-msport-saloon"

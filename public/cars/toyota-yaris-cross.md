@@ -1,6 +1,6 @@
 # Toyota Yaris Cross — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Yaris Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Yaris Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-yaris-cross
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-yaris-cross
 - **Ideal trim**: Design
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,863
+- **Target price**: £14,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota Yaris Cross is a fantastic choice if you're looking for a reliable, e
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Toyota Yaris Cross Design Hybrid with around 30-50k miles typically sells for around £17,863. The used car market has softened a bit since the pandemic peaks, so you might find some good deals. Always compare prices across multiple platforms and be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections. Aim for a well-maintained example with a full service history.
+As a rough estimate, a 2021 Toyota Yaris Cross Design Hybrid with around 30-50k miles typically sells for around £14,000. The used car market has softened a bit since the pandemic peaks, so you might find some good deals. Always compare prices across multiple platforms and be prepared to negotiate slightly, especially if the car has higher mileage or minor cosmetic imperfections. Aim for a well-maintained example with a full service history.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the Yaris Cross Hybrid are impressively low. You can expect to
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Icon | £22,515 | £16,200 | 16-inch alloy wheels; 7-inch Toyota Touch 2 infotainment; DAB radio |
-| Design | £24,140 | £17,863 | 17-inch alloy wheels; 8-inch Toyota Touch 2 infotainment with Apple CarPlay/Android Auto; Automatic air conditioning |
-| Excel | £27,040 | £19,800 | 18-inch alloy wheels; 9-inch Toyota Smart Connect infotainment; Heated front seats |
+| Icon | £22,515 | £12,700 | 16-inch alloy wheels; 7-inch Toyota Touch 2 infotainment; DAB radio |
+| Design | £24,140 | £14,000 | 17-inch alloy wheels; 8-inch Toyota Touch 2 infotainment with Apple CarPlay/Android Auto; Automatic air conditioning |
+| Excel | £27,040 | £15,500 | 18-inch alloy wheels; 9-inch Toyota Smart Connect infotainment; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,863 | 100% |
-| 2027 | £16,250 | 91% |
-| 2028 | £14,950 | 83% |
-| 2029 | £13,900 | 78% |
-| 2030 | £13,000 | 73% |
+| 2026 | £14,000 | 100% |
+| 2027 | £12,750 | 91% |
+| 2028 | £11,700 | 83% |
+| 2029 | £10,900 | 78% |
+| 2030 | £10,200 | 73% |
 
 Buying a 3-4 year old Toyota Yaris Cross like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. Toyota hybrids are known for holding their value exceptionally well compared to many rivals, so while it will continue to depreciate, the rate will be much slower from this point onwards. This means you'll lose less money when you eventually come to sell it.
 
-Total value lost since new: 27%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # Skoda Kamiq — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Kamiq on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Kamiq on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-kamiq
 
@@ -18,7 +18,7 @@ The Skoda Kamiq is a fantastic choice if you're looking for a practical, comfort
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Skoda Kamiq SE 1.0 TSI with 30-50k miles typically sells for around £12,763. For the recommended SE L trim, which adds more features, you should expect to pay a bit more, around £13,500-£14,500. Prices can vary based on exact mileage, condition, and optional extras, but aiming for the middle of this range should get you a good example.
+As a rough estimate, a 2021 Skoda Kamiq SE 1.0 TSI with 30-50k miles typically sells for around £12,000. For the recommended SE L trim, which adds more features, you should expect to pay a bit more, around £13,500-£14,500. Prices can vary based on exact mileage, condition, and optional extras, but aiming for the middle of this range should get you a good example.
 
 ## Which trim to buy
 

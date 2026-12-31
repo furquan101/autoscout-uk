@@ -1,6 +1,6 @@
 # Audi S3 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi S3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi S3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-s3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-s3
 - **Ideal trim**: S3 Black Edition Saloon
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,495
+- **Target price**: £22,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi S3 is a fantastic choice if you're looking for a performance car that's
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi S3 Saloon with around 30-50k miles typically sits around the £26,500 mark. This price reflects a good balance of depreciation having already occurred, but still offering a relatively modern car with plenty of life left. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, so be prepared to haggle slightly.
+As a rough estimate, a 2021 Audi S3 Saloon with around 30-50k miles typically sits around the £22,500 mark. This price reflects a good balance of depreciation having already occurred, but still offering a relatively modern car with plenty of life left. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, so be prepared to haggle slightly.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an S3 isn't super cheap, but it's manageable for a performance car. Fuel
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S3 Sportback | £38,500 | £22,000 | 18-inch alloy wheels; LED headlights; MMI Navigation Plus with 10.1-inch touchscreen |
-| S3 Black Edition Saloon | £42,500 | £25,000 | 19-inch '5-arm wing' design alloy wheels; Black styling pack (grille, window surrounds, mirrors); Privacy glass |
-| S3 Vorsprung Sportback | £46,000 | £28,000 | Matrix LED headlights with dynamic indicators; Panoramic glass sunroof; Adaptive suspension with Audi Drive Select |
+| S3 Sportback | £38,500 | £18,700 | 18-inch alloy wheels; LED headlights; MMI Navigation Plus with 10.1-inch touchscreen |
+| S3 Black Edition Saloon | £42,500 | £21,250 | 19-inch '5-arm wing' design alloy wheels; Black styling pack (grille, window surrounds, mirrors); Privacy glass |
+| S3 Vorsprung Sportback | £46,000 | £23,800 | Matrix LED headlights with dynamic indicators; Panoramic glass sunroof; Adaptive suspension with Audi Drive Select |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,495 | 0% |
-| 2027 | £23,845 | 10% |
-| 2028 | £21,690 | 9% |
-| 2029 | £19,955 | 8% |
-| 2030 | £18,550 | 7% |
+| 2026 | £22,500 | 0% |
+| 2027 | £20,250 | 10% |
+| 2028 | £18,400 | 9% |
+| 2029 | £16,950 | 8% |
+| 2030 | £15,750 | 7% |
 
 The Audi S3, like many premium performance cars, experiences its steepest depreciation in the first 3-4 years. By buying a 2021 model in 2026, you're past that initial drop. From here, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying new or a much younger used model. It's a good balance of getting a modern car without taking the biggest hit.
 
-Total value lost since new: 30%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 
