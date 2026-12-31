@@ -494,6 +494,9 @@ export const filterCarsWithInsufficientData = (cars) => {
     console.log(`\n🛡️ Confident-data Gate Summary:`);
     console.log(`   ✅ ${kept.length} cars passed all six bars (MOT≥${MIN_MOT_TESTS_ICE} ICE / ≥${MIN_MOT_TESTS_EV} EV, real Parkers, catalogued evidence, recent gen, scraped pricing)`);
     console.log(`   ❌ ${removed.length} cars removed for data gaps\n`);
+    if (kept.length === 0) {
+      console.warn('⚠️  No car passed, so the last saved list will be used. Every car needs a price in data/priceHistory.json and a Parkers rating in Redis (backend/scripts/scrapeParkers.mjs).\n');
+    }
   }
   return kept;
 };

@@ -8,6 +8,15 @@ export default {
   ],
   theme: {
     extend: {
+      // The brand blues. DESIGN.md says when to use each.
+      colors: {
+        brand: {
+          DEFAULT: '#1c3c95',
+          hover: '#162f76',
+          mid: '#60a5fa',
+          soft: '#bfdbfe',
+        },
+      },
       animation: {
         'fadeIn': 'fadeIn 200ms ease-out',
         'slideIn': 'slideIn 300ms ease-out',

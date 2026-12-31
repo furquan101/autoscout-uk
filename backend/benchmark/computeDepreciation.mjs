@@ -483,6 +483,14 @@ export function buildDepreciationData(
   };
 }
 
+/**
+ * What gets written to data/depreciationData.json. The site only needs the
+ * top cars, so prices collected for every other car stay out of the repo.
+ */
+export function toPublishedData(output) {
+  return { ...output, fullRanking: [], excludedFromHomepage: [], lowConfidence: [] };
+}
+
 function parseCliArgs(argv) {
   return {
     allowPartial: argv.includes('--allow-partial'),
@@ -518,7 +526,7 @@ export function runCli(argv = process.argv.slice(2)) {
     console.warn(`${message} Continuing because --allow-partial was supplied.`);
   }
 
-  writeFileSync(OUTPUT_FILE, `${JSON.stringify(output, null, 2)}\n`);
+  writeFileSync(OUTPUT_FILE, `${JSON.stringify(toPublishedData(output), null, 2)}\n`);
 
   console.log('\nDone.');
   console.log(`   Output:             ${OUTPUT_FILE}`);

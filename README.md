@@ -39,11 +39,9 @@ It's all plain JSON, TypeScript or Markdown, so you can use it without running t
 | UK recalls by model and year | `backend/data/ukRecallData.json` |
 | US complaints and recalls | `backend/data/nhtsaComplaintData.json` |
 | Known faults | `backend/data/knownFaults.json` |
-| Typical prices by model | `data/priceAnchors.ts`, `data/priceAnchorsPerGeneration.json` |
-| Price history | `data/priceHistory.json` |
-| Prices collected from Auto Trader | `backend/benchmark/*prices*.json`, `backend/benchmark/listings-2026-04-25.json` |
-| Depreciation and new prices | `data/depreciationData.json`, `data/msrpPerGeneration.json` |
-| Parkers ratings and specs | `data/parkersPerGeneration.json`, `backend/data/parkersModels.json` |
+| Typical prices by model | `data/priceAnchors.ts`, and `data/evData.ts` for electric cars |
+| AI estimates of used price, new price and owner ratings by generation | `data/priceAnchorsPerGeneration.json`, `data/msrpPerGeneration.json`, `data/parkersPerGeneration.json` |
+| Nine cars that hold their value | `data/depreciationData.json` |
 | Servicing schedules | `data/serviceSchedules.ts` |
 | Fuel economy, road tax and insurance groups | `backend/data/wltpData.json`, `vedBands.json`, `insuranceGroups.json` |
 
@@ -58,7 +56,10 @@ curl "http://localhost:3001/api/cars-by-budget?budget=under-10000"
 
 ## Before you rely on it
 
-- **The data is a snapshot.** Most of it was collected between February and December 2026.
+- **The data is a snapshot.** Prices, reports, recalls and faults are from February to April 2026. MOT pass rates and fuel prices are from December 2026. Prices are out of date, even where a guide calls them current.
+- **The figures by generation are AI estimates.** That includes `parkersPerGeneration.json`, which holds AI-written ratings, not ratings from Parkers.
+- **Some prices are Auto Trader medians.** Most typical prices in `data/priceAnchors.ts` and `data/evData.ts`, and the nine in `data/depreciationData.json`, are median asking prices worked out from Auto Trader adverts in early 2026. The adverts and full price lists behind them aren't included.
+- **The homepage list needs your own data to refresh.** A car is only recommended if it has a collected price in `data/priceHistory.json` and a Parkers rating in Redis. Neither is in this repo, so run the `priceAnchorRefresh` and `parkersStats` jobs first. Until then, the old list stays.
 - **The reports were written with AI.** The example adverts inside them (`details.listings`) are often made up, and many of their links don't work. Don't treat them as real cars for sale.
 - **Some MOT test counts look too high**, probably because tests were counted more than once. Pass rates are safer to use than counts.
 - **Car photos aren't in this repo.** The app loads them from AutoScout's image store, which may change. Set `VITE_IMAGE_BASE_URL` to use your own.
@@ -84,5 +85,5 @@ Ten browser tests and one unit test currently fail. They cover number plate pric
 The code is [MIT](LICENSE). The data, logos and photos aren't covered by it:
 
 - **DVSA MOT and recall data:** [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
-- **Auto Trader, Parkers and other collected data:** belongs to its owners. Check their terms before you publish or sell anything built on it.
+- **Anything that came from Auto Trader, Parkers or another site:** belongs to its owners. Check their terms before you publish or sell anything built on it.
 - **Logos and photos:** belong to their owners.

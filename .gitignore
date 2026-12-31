@@ -60,5 +60,21 @@ LOADING_OPTIMIZATIONS.md
 scripts/price-update-summary-*.json
 .worktrees/
 
+# Pictures and measurements from npm run design:check
+.design-check/
+
 # DQ harness — validator-run.json regenerates; labels.json is committed
 backend/dq/data/validator-run.json
+
+# Prices and pages collected from other sites. They aren't ours to publish.
+backend/benchmark/autotrader-prices-*.json
+backend/benchmark/depreciation-prices-*.json
+backend/benchmark/listings-*.json
+backend/benchmark/reg-pricing-results-*.json
+backend/benchmark/comparison-*.json
+backend/benchmark/integration-test-*.json
+backend/benchmark/grok-raw-*.jsonl
+backend/benchmark/reports/
+data/priceHistory.json
+backend/data/parkers*Progress.json
+backend/scripts/output/parkers-fault-gaps.md

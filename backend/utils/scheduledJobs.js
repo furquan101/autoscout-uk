@@ -349,7 +349,6 @@ export function getScheduledJobDefinitions() {
       trackedPaths: [
         'data/priceAnchors.ts',
         'data/evData.ts',
-        'data/priceHistory.json',
       ],
       run: async ({ target } = {}) => {
         await runNodeScript('backend/benchmark/scrapeAllPrices.mjs', [], {
