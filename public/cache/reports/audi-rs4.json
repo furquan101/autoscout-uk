@@ -33,9 +33,9 @@
         "idealTrim": "RS4 Avant Carbon Black",
         "maxOwners": 3,
         "modelReasoning": "The Audi RS4 Avant is a fantastic choice if you're looking for a car that blends serious performance with everyday practicality. It's got that brilliant 2.9-litre twin-turbo V6 engine, quattro all-wheel drive for amazing grip, and enough space for the family and luggage. It's a proper wolf in sheep's clothing, offering thrilling acceleration and handling while still being comfortable enough for long journeys. Plus, Audi's build quality is generally excellent, so it feels robust and premium.",
-        "priceAnalysis": "Based on the current UK market (February 2026), a 2021 Audi RS4 Avant with around 30,000-50,000 miles typically sells for around \u00a348,000. This is a strong price point as the initial steep depreciation has already occurred. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras like the Carbon Black or Vorsprung packages. Be prepared to negotiate, but don't expect huge discounts on well-maintained examples.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi RS4 Avant with around 30,000-50,000 miles typically sells for around \u00a340,500. This is a strong price point as the initial steep depreciation has already occurred. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras like the Carbon Black or Vorsprung packages. Be prepared to negotiate, but don't expect huge discounts on well-maintained examples.",
         "runningCosts": "Running an RS4 isn't cheap, but you know that going in! Fuel costs will be significant; at around 25 mpg and petrol at \u00a31.50/litre, you're looking at roughly \u00a30.27 per mile. Road tax (VED) for a 2021 model is \u00a3570 per year until it's five years old (so until 2026), then it drops to \u00a3180 per year. Insurance will be high, likely in the range of \u00a31,000-\u00a32,000+ annually depending on your age, location, and driving history. Servicing and consumables like tyres and brakes are also expensive due to the car's performance nature.",
-        "targetPrice": 48000,
+        "targetPrice": 40500,
         "trimReasoning": "While the standard RS4 Avant is brilliant, the 'Carbon Black' trim offers a fantastic upgrade in aesthetics without pushing the price into the top-tier 'Vorsprung' territory. You get those darker styling elements, larger wheels, and often more aggressive interior touches that really make the car stand out. It feels more special and holds its value slightly better than the base model, making it the sweet spot for value and visual appeal."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "RS4 Avant",
           "priceNew": 65000,
-          "priceUsed": 42000
+          "priceUsed": 35450
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "RS4 Avant Carbon Black",
           "priceNew": 77000,
-          "priceUsed": 48000
+          "priceUsed": 40500
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "RS4 Avant Vorsprung",
           "priceNew": 88000,
-          "priceUsed": 54000
+          "priceUsed": 45550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4625,
+        "annualProjectedLoss": 3900,
         "curve": [
           {
             "percentage": 100,
-            "value": 48000,
+            "value": 40500,
             "year": "2026"
           },
           {
             "percentage": 87.5,
-            "value": 42000,
+            "value": 35450,
             "year": "2027"
           },
           {
             "percentage": 77.1,
-            "value": 37000,
+            "value": 31200,
             "year": "2028"
           },
           {
             "percentage": 68.8,
-            "value": 33000,
+            "value": 27850,
             "year": "2029"
           },
           {
             "percentage": 61.5,
-            "value": 29500,
+            "value": 24900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 RS4 in 2026 means you're past the steepest part of its depreciation curve. The initial big drops in value have already happened, so while it will continue to depreciate, the rate should be more gradual. This makes it a good time to buy if you plan to keep the car for a few years, as you'll lose less money proportionally than if you bought it new or nearly new.",
-        "totalValueLostPercent": 38.5
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 47500,
+          "price": 40100,
           "source": "AutoTrader",
           "title": "2021 Audi RS4 Avant 2.9 TFSI V6 Carbon Black Tiptronic quattro Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 46995,
+          "price": 39650,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi RS4 Avant 2.9 TFSI V6 quattro 5dr Tiptronic",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 49500,
+          "price": 41750,
           "source": "Independent Dealer",
           "title": "2021 Audi RS4 Avant 2.9 TFSI V6 Vorsprung Tiptronic quattro 5dr",
           "url": "https://www.carwow.co.uk/car-details/202101011234569"

@@ -33,9 +33,9 @@
         "idealTrim": "Cooper S Sport",
         "maxOwners": 2,
         "modelReasoning": "The Mini Countryman is a fantastic choice if you're looking for something with a bit more space than a regular Mini Hatch, but still want that distinctive Mini charm and fun-to-drive feel. It's practical enough for a small family, offers a comfortable ride, and the Cooper S engine provides a good balance of performance and efficiency. Plus, it holds its value reasonably well, making it a smart long-term buy.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mini Countryman Cooper S Sport with around 30,000-50,000 miles typically sells for around \u00a316,545. Prices can vary slightly depending on exact mileage, condition, and specific optional extras, but this is a solid target price.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mini Countryman Cooper S Sport with around 30,000-50,000 miles typically sells for around \u00a316,000. Prices can vary slightly depending on exact mileage, condition, and specific optional extras, but this is a solid target price.",
         "runningCosts": "For a Cooper S Petrol model, you're looking at fuel costs of around 17-19 pence per mile, assuming current petrol prices of \u00a31.45/litre and 35-40 mpg. Road tax (VED) for a 2021 model is typically \u00a3180 per year. Insurance costs will vary widely based on your age, location, and driving history, but expect it to be in a mid-range bracket for a premium compact SUV.",
-        "targetPrice": 16545,
+        "targetPrice": 16000,
         "trimReasoning": "The Cooper S Sport trim is the sweet spot for the Countryman. You get the punchy 178 bhp Cooper S engine, which is much more engaging than the standard Cooper, combined with the sporty styling and enhanced features of the Sport pack. This includes things like larger alloy wheels, John Cooper Works aerodynamic kit, sports seats, and a firmer suspension setup, making it feel more premium and fun without going all-out for the more expensive and less efficient JCW model. It's a great blend of performance, looks, and value."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Cooper",
           "priceNew": 24000,
-          "priceUsed": 13500
+          "priceUsed": 13050
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Cooper S",
           "priceNew": 28000,
-          "priceUsed": 16000
+          "priceUsed": 15450
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Cooper S Sport",
           "priceNew": 30500,
-          "priceUsed": 17500
+          "priceUsed": 16900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1400,
+        "annualProjectedLoss": 1200,
         "curve": [
           {
             "percentage": 100,
-            "value": 16545,
+            "value": 16000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 14890,
+            "value": 14400,
             "year": "2027"
           },
           {
             "percentage": 82,
-            "value": 13550,
+            "value": 13100,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 12460,
+            "value": 12050,
             "year": "2029"
           },
           {
             "percentage": 69,
-            "value": 11590,
+            "value": 11200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 model year (3-4 years old) represents a great sweet spot for the Mini Countryman. The steepest part of its depreciation curve has already passed, meaning you're buying it at a significantly reduced price compared to new, but it's still modern enough to have up-to-date tech and plenty of life left. Mini's tend to hold their value better than some rivals, so while it will continue to depreciate, the rate should slow down.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 16995,
+          "price": 16450,
           "source": "AutoTrader",
           "title": "2021 MINI Countryman 2.0 Cooper S Sport Auto (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -132,7 +132,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 15990,
+          "price": 15450,
           "source": "Motors.co.uk",
           "title": "2021 MINI Countryman 2.0 Cooper S Sport 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -141,7 +141,7 @@
           "condition": "Good",
           "location": "Bristol",
           "mileage": 49000,
-          "price": 16250,
+          "price": 15700,
           "source": "Independent Dealer",
           "title": "2021 MINI Countryman 2.0 Cooper S Sport Auto 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

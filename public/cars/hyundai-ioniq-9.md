@@ -1,6 +1,6 @@
 # Hyundai IONIQ 9 — Used Car Buying Guide
 
-AutoScout's analysis of the Hyundai IONIQ 9 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Hyundai IONIQ 9 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq-9
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq-9
 - **Ideal trim**: Ultimate
 - **Target mileage**: 5,000–15,000 miles
 - **Max previous owners**: 1
-- **Target price**: £55,000
+- **Target price**: £54,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq-9
 
 ## What you should pay
 
-The IONIQ 9 is a very new model, having only arrived in the UK in 2025. This means 'used' examples in early 2026 will essentially be nearly-new, 1-year-old cars. Based on market trends for similar large premium EVs and the provided anchor data, a 2025 mid-trim IONIQ 9 with low mileage would likely be around £55,000. However, due to limited data and supply, prices can vary significantly. Expect a range of £44,000 to £66,000 depending on trim, mileage, and condition. The 110kWh liquid-cooled battery with active thermal management is a key factor in its value retention, as it helps mitigate battery degradation (expected around 1.8% per year).
+The IONIQ 9 is a very new model, having only arrived in the UK in 2025. This means 'used' examples in early 2026 will essentially be nearly-new, 1-year-old cars. Based on market trends for similar large premium EVs and our estimated price data, a 2025 mid-trim IONIQ 9 with low mileage would likely be around £54,000. However, due to limited data and supply, prices can vary significantly. Expect a range of £43,200 to £64,800 depending on trim, mileage, and condition. The 110kWh liquid-cooled battery with active thermal management is a key factor in its value retention, as it helps mitigate battery degradation (expected around 1.8% per year).
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an IONIQ 9 can be very cost-effective, especially if you charge at home 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Premium | £68,000 | £52,000 | 110kWh battery; 800V architecture; Ultra-rapid charging (350kW) |
-| Ultimate | £72,000 | £55,000 | All Premium features; Larger infotainment screen; Heated and ventilated front seats |
-| N Line | £76,000 | £58,000 | All Ultimate features; Sportier exterior styling; Performance enhancements (e.g., higher horsepower) |
+| Premium | £68,000 | £51,050 | 110kWh battery; 800V architecture; Ultra-rapid charging (350kW) |
+| Ultimate | £72,000 | £54,000 | All Premium features; Larger infotainment screen; Heated and ventilated front seats |
+| N Line | £76,000 | £56,950 | All Ultimate features; Sportier exterior styling; Performance enhancements (e.g., higher horsepower) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £55,000 | 100% |
-| 2027 | £46,750 | 85% |
-| 2028 | £41,140 | 74.8% |
-| 2029 | £37,026 | 67.3% |
-| 2030 | £34,064 | 61.9% |
+| 2026 | £54,000 | 100% |
+| 2027 | £45,900 | 85% |
+| 2028 | £40,400 | 74.8% |
+| 2029 | £36,350 | 67.3% |
+| 2030 | £33,450 | 61.9% |
 
 Given the IONIQ 9 is brand new to the UK in 2025, the 'sweet spot' for value will likely be a few years down the line, around 2028-2029. This is when the initial steep depreciation of a new EV has settled, and the car will be 3-4 years old. At this point, you'll benefit from a significantly lower purchase price while still getting a modern EV with plenty of battery life and warranty remaining. Buying a 2025 model in 2026 means you're still paying a premium for a nearly-new car.
 
-Total value lost since new: 38.06%.
+Total value lost since new: 25%.
 
 ## Alternatives to consider
 

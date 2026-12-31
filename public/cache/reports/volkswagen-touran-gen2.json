@@ -33,9 +33,9 @@
         "idealTrim": "SE Family",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Touran is a fantastic choice if you need a practical, spacious, and well-built family car. It's a proper 7-seater with enough room for adults in the third row on shorter journeys, and the seats fold flat easily, making it super versatile for luggage or even moving furniture. The 2nd generation, launched in 2015, really refined the formula, and by 2021, most of the early kinks were ironed out. It drives like a Golf, which is a big compliment for an MPV, offering a comfortable and stable ride. It's a solid, dependable workhorse that holds its value reasonably well for its class.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volkswagen Touran 1.5 TSI SE Family with around 30,000-50,000 miles typically sells for around \u00a318,799. This is a great price for a 3-4 year old model, as it's already taken a significant hit on depreciation from new, but still has plenty of life left. You might find slightly cheaper models with higher mileage or basic trims, or pay a bit more for a top-spec SEL or R-Line.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volkswagen Touran 1.5 TSI SE Family with around 30,000-50,000 miles typically sells for around \u00a315,250. This is a great price for a 3-4 year old model, as it's already taken a significant hit on depreciation from new, but still has plenty of life left. You might find slightly cheaper models with higher mileage or basic trims, or pay a bit more for a top-spec SEL or R-Line.",
         "runningCosts": "For a 2021 1.5 TSI petrol Touran, running costs are pretty reasonable for a car of its size. Fuel will be around 16-18 pence per mile, assuming current petrol prices and 40-45 mpg. Road tax (VED) is \u00a3190 per year. Insurance will vary depending on your personal circumstances, but it's generally in a moderate group for a family MPV. Servicing costs are typical for a Volkswagen, with independent specialists often offering better value than main dealers.",
-        "targetPrice": 18799,
+        "targetPrice": 15250,
         "trimReasoning": "The 'SE Family' trim is definitely the sweet spot for the Touran. It builds on the already well-equipped 'SE' trim by adding some really useful features for families, like integrated child seats (often optional but sought after), rear sunblinds, and sometimes a panoramic sunroof. It strikes the perfect balance between comfort, practicality, and value without pushing into the higher price bracket of the 'SEL' or 'R-Line' trims, which often add features you might not strictly need. You get a great blend of tech, safety, and convenience for your money."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "S",
           "priceNew": 27500,
-          "priceUsed": 17200
+          "priceUsed": 13950
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "SE Family",
           "priceNew": 30500,
-          "priceUsed": 18799
+          "priceUsed": 15250
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "SEL",
           "priceNew": 33500,
-          "priceUsed": 20800
+          "priceUsed": 16850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1512.5,
+        "annualProjectedLoss": 1225,
         "curve": [
           {
             "percentage": 100,
-            "value": 18799,
+            "value": 15250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 16543,
+            "value": 13400,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 14889,
+            "value": 12100,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 13698,
+            "value": 11100,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 12749,
+            "value": 10350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Touran like a 2021 model is the sweet spot for depreciation. The biggest drop in value happens in the first few years, so by buying now, you're letting the first owner take that hit. From here, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. It's a smart financial move for a reliable family car.",
-        "totalValueLostPercent": 32
+        "totalValueLostPercent": 50
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 18495,
+          "price": 15000,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Touran 1.5 TSI SE Family 5dr Petrol MPV",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 51000,
-          "price": 17990,
+          "price": 14600,
           "source": "Motors.co.uk Dealer",
           "title": "VW Touran 1.5 TSI EVO SE Family 7 Seater MPV 2021",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 38000,
-          "price": 19250,
+          "price": 15600,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Touran 1.5 TSI 150 SE Family DSG 7 Seat",
           "url": "https://www.cargurus.co.uk/car-details/example3"

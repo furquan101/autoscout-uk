@@ -32,9 +32,9 @@
         "idealTrim": "Acenta",
         "maxOwners": 2,
         "modelReasoning": "The Nissan Micra, especially the K14 generation (2017-2023), is a really sensible choice if you're after a reliable, economical, and easy-to-drive supermini. It's not the flashiest car out there, but it's well-built, cheap to run, and surprisingly spacious for its class. The 2020 model year is a sweet spot because it benefits from mid-cycle refinements, including the improved 1.0 IG-T engine, without carrying the premium of the very latest models. It's perfect for city driving and handles motorways well enough for longer trips.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2020 Nissan Micra Acenta with 30-50k miles typically sells for around \u00a310,118. This is a great price point, as the car has already taken its biggest depreciation hit, offering good value for money. You'll find prices vary a bit depending on exact mileage, condition, and optional extras, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 2020 Nissan Micra Acenta with 30-50k miles typically sells for around \u00a37,000. This is a great price point, as the car has already taken its biggest depreciation hit, offering good value for money. You'll find prices vary a bit depending on exact mileage, condition, and optional extras, but aim for this figure.",
         "runningCosts": "Running a 2020 Nissan Micra 1.0 IG-T is pretty affordable. Fuel costs will be around 17p per mile, based on its real-world 37-42 mpg and current petrol prices. Road tax (VED) for this model is \u00a3190 per year. Insurance is generally low, typically falling into groups 1-10, making it a budget-friendly option overall.",
-        "targetPrice": 10118,
+        "targetPrice": 7000,
         "trimReasoning": "The Acenta trim is definitely the one to go for. It hits that perfect balance between affordability and essential features. You get a 7-inch touchscreen with Apple CarPlay and Android Auto, cruise control, and alloy wheels, which really make a difference to the driving experience and resale value. The entry-level Visia is a bit too basic, and while Tekna or N-Sport add more luxuries, the Acenta offers the best bang for your buck without pushing the price up too much."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Visia",
           "priceNew": 14000,
-          "priceUsed": 8500
+          "priceUsed": 5900
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Acenta",
           "priceNew": 16000,
-          "priceUsed": 10118
+          "priceUsed": 7000
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Tekna",
           "priceNew": 19000,
-          "priceUsed": 11750
+          "priceUsed": 8150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1064.5,
+        "annualProjectedLoss": 738,
         "curve": [
           {
             "percentage": 100,
-            "value": 10118,
+            "value": 7000,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 8600,
+            "value": 5950,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 7570,
+            "value": 5250,
             "year": "2028"
           },
           {
             "percentage": 66,
-            "value": 6660,
+            "value": 4600,
             "year": "2029"
           },
           {
             "percentage": 58,
-            "value": 5860,
+            "value": 4050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2020 Micra in 2026 means you're getting it after its steepest depreciation curve. The initial drop in value from new has already happened, so you'll lose less money over your ownership period compared to buying a newer car. It's a smart move for long-term value retention in the supermini segment.",
-        "totalValueLostPercent": 42
+        "totalValueLostPercent": 56
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 10250,
+          "price": 7100,
           "source": "AutoTrader",
           "title": "2020 Nissan Micra 1.0 IG-T Acenta 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2020/nissan/micra/example1"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 9995,
+          "price": 6900,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Nissan Micra 1.0 IG-T Acenta Hatchback Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/2020/nissan/micra/example2"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 10500,
+          "price": 7250,
           "source": "Independent Dealer",
           "title": "2020 Nissan Micra 1.0 Acenta 5 Door Low Mileage",
           "url": "https://www.exampledealer.co.uk/car-details/2020/nissan/micra/example3"

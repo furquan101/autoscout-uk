@@ -32,9 +32,9 @@
         "idealTrim": "Vignale Hybrid",
         "maxOwners": 2,
         "modelReasoning": "The Ford Mondeo, especially the hybrid version, is a fantastic choice if you're after a comfortable, spacious, and surprisingly economical family car. It's a bit of a workhorse, known for its smooth ride and decent handling, making long journeys a breeze. While it might not be the flashiest car on the road, it offers excellent value for money on the used market, giving you a lot of car for your cash. It's practical, reliable enough for most, and parts are readily available.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Ford Mondeo Vignale Hybrid with around 40,000-50,000 miles should be available for around \u00a311,745. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Ford Mondeo Vignale Hybrid with around 40,000-50,000 miles should be available for around \u00a317,500. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.",
         "runningCosts": "For a Mondeo Hybrid, running costs are pretty reasonable. You can expect around 50-55 mpg in mixed driving, which at current fuel prices (approx. \u00a31.45/litre for petrol) works out to about 12-13 pence per mile. Road tax (VED) for a hybrid registered after April 2017 is \u00a3170 per year. Insurance costs will vary based on your personal circumstances, but it's generally in a mid-range group, so it shouldn't break the bank. Servicing costs are also fairly standard for a Ford.",
-        "targetPrice": 11745,
+        "targetPrice": 17500,
         "trimReasoning": "The Vignale Hybrid trim is definitely the one to go for if you want the best value. It's the top-of-the-range model, so it comes absolutely loaded with features like leather upholstery, heated seats, a premium sound system, advanced safety tech, and a more refined interior finish. While it was significantly more expensive new, on the used market, the price difference between a Vignale and a Titanium isn't huge, making the Vignale a no-brainer for getting a lot more luxury and tech for your money. The hybrid powertrain also offers excellent fuel economy, making it a smart choice for daily driving."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Zetec Edition Hybrid",
           "priceNew": 26500,
-          "priceUsed": 7500
+          "priceUsed": 11150
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Titanium Hybrid",
           "priceNew": 29000,
-          "priceUsed": 9000
+          "priceUsed": 13400
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Vignale Hybrid",
           "priceNew": 33500,
-          "priceUsed": 10500
+          "priceUsed": 15650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1000,
+        "annualProjectedLoss": 1413,
         "curve": [
           {
             "percentage": 100,
-            "value": 11745,
+            "value": 17500,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 10335,
+            "value": 15400,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 9302,
+            "value": 13850,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 8558,
+            "value": 12750,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 7959,
+            "value": 11850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Mondeo at this age (around 5 years old) means you've let the first owner take the biggest hit on depreciation. The car has already lost a significant chunk of its value, and while it will continue to depreciate, the rate will slow down considerably. This makes it a 'sweet spot' for buyers who want a modern, well-equipped car without paying new car prices or suffering the steepest depreciation curve.",
-        "totalValueLostPercent": 32
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 11495,
+          "price": 17150,
           "source": "AutoTrader",
           "title": "2021 Ford Mondeo 2.0 Hybrid Vignale CVT Euro 6 (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-details/202101231234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 11995,
+          "price": 17850,
           "source": "Motors.co.uk",
           "title": "2021 Ford Mondeo 2.0 Hybrid Vignale Auto 4dr Saloon",
           "url": "https://www.motors.co.uk/car-details/202102011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 10995,
+          "price": 16400,
           "source": "Independent Dealer",
           "title": "2021 Ford Mondeo 2.0 Hybrid Vignale Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/202103011234567"

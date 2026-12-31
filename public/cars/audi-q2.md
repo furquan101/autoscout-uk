@@ -1,6 +1,6 @@
 # Audi Q2 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi Q2 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi Q2 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-q2
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-q2
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,750
+- **Target price**: £15,250
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Audi Q2 is a fantastic choice if you're looking for a compact SUV with a pre
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi Q2 35 TFSI S Line with typical mileage (around 30-50k) should be around £14,750. This price reflects the recent adjustments in the used car market, offering good value for a premium compact SUV. You might find slight variations based on exact mileage, condition, and optional extras, but aim for this figure.
+As a rough estimate, a 2021 Audi Q2 35 TFSI S Line with typical mileage (around 30-50k) should be around £15,250. This price reflects the recent adjustments in the used car market, offering good value for a premium compact SUV. You might find slight variations based on exact mileage, condition, and optional extras, but aim for this figure.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 1.5 TFSI petrol Q2, expect fuel costs to be around 9p per mile, assuming c
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £24,000 | £12,500 | 16" alloy wheels; MMI Radio Plus; Manual air conditioning |
-| Sport | £26,000 | £13,500 | 17" alloy wheels; MMI Navigation; Automatic air conditioning |
-| S Line | £29,000 | £14,750 | 18" alloy wheels; S Line body styling; LED headlights |
+| SE | £24,000 | £12,900 | 16" alloy wheels; MMI Radio Plus; Manual air conditioning |
+| Sport | £26,000 | £13,950 | 17" alloy wheels; MMI Navigation; Automatic air conditioning |
+| S Line | £29,000 | £15,250 | 18" alloy wheels; S Line body styling; LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,750 | 0% |
-| 2027 | £13,275 | 10% |
-| 2028 | £12,213 | 8% |
-| 2029 | £11,358 | 7% |
-| 2030 | £10,563 | 7% |
+| 2026 | £15,250 | 0% |
+| 2027 | £13,700 | 10% |
+| 2028 | £12,650 | 8% |
+| 2029 | £11,750 | 7% |
+| 2030 | £10,900 | 7% |
 
 Buying a 3-5 year old Audi Q2 means the initial steep depreciation hit has already been absorbed by the first owner. From 2026 onwards, the value loss becomes more gradual. The sweet spot for selling would likely be around 7-8 years old (2028-2029) before major maintenance items typically become due, allowing you to retain a decent portion of its value.
 
-Total value lost since new: 28.4%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

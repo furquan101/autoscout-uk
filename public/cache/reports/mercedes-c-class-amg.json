@@ -32,9 +32,9 @@
         "idealTrim": "AMG Line Premium",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes C-Class AMG Line is a fantastic choice if you're looking for a car that blends luxury, comfort, and a sporty feel without going for the full-fat AMG performance models. It looks sharp, feels premium inside, and even the C220d diesel engine offers a good balance of power and impressive fuel economy, making it a solid daily driver. It's a very desirable car on the used market, holding its value reasonably well for a premium saloon.",
-        "priceAnalysis": "Based on current UK market data for a 3-4 year old C220d AMG Line from 2021 with around 30-50k miles, you should be aiming to pay around \u00a325,000. Prices can vary a bit depending on the exact trim (Premium or Premium Plus will be a bit more) and condition, but this is a strong benchmark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, you should be aiming to pay around \u00a319,000. Prices can vary a bit depending on the exact trim (Premium or Premium Plus will be a bit more) and condition, but this is a strong benchmark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
         "runningCosts": "Running a C220d AMG Line is pretty reasonable for a premium car. Fuel costs for the diesel engine will be around \u00a30.13 per mile, assuming current diesel prices and 55 mpg. Road tax (VED) for a 2021 model is typically around \u00a3180 per year. Insurance can be a bit higher due to the 'AMG Line' branding and desirability, so expect to pay anywhere from \u00a3700-\u00a31200+ annually depending on your personal circumstances.",
-        "targetPrice": 25000,
+        "targetPrice": 19000,
         "trimReasoning": "The AMG Line Premium trim hits the sweet spot for value. It gives you all the sporty looks of the AMG Line, but crucially adds some really nice-to-have features like the larger digital instrument display, a bigger media screen, ambient lighting, and a reversing camera. These features significantly enhance the driving experience and cabin feel, making it feel much more modern and luxurious than the standard AMG Line, without the higher price tag of the Premium Plus."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "AMG Line",
           "priceNew": 38000,
-          "priceUsed": 23500
+          "priceUsed": 17850
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "AMG Line Premium",
           "priceNew": 40000,
-          "priceUsed": 25000
+          "priceUsed": 19000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "AMG Line Premium Plus",
           "priceNew": 43000,
-          "priceUsed": 27000
+          "priceUsed": 20500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2100,
+        "annualProjectedLoss": 1600,
         "curve": [
           {
             "percentage": 100,
-            "value": 25000,
+            "value": 19000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 22000,
+            "value": 16700,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 19800,
+            "value": 15050,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 18018,
+            "value": 13700,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 16576,
+            "value": 12600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Mercedes C-Class at 3-4 years old (like a 2021 model today) is often the sweet spot for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new or nearly new.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 24895,
+          "price": 18900,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz C-Class C220d AMG Line Premium 4dr 9G-Tronic",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 25490,
+          "price": 19350,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes-Benz C-Class C220d AMG Line Premium Plus 4dr Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 23999,
+          "price": 18250,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz C-Class C220d AMG Line 4dr Auto",
           "url": "https://www.cargurus.co.uk/car-details/202101011234567"

@@ -34,9 +34,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes A-Class (W177 generation) is a fantastic choice if you're looking for a premium hatchback with a real 'wow' factor. It looks super stylish, both inside and out, and the interior feels much more luxurious than many rivals. The MBUX infotainment system is a real highlight, offering slick dual screens and voice control that actually works pretty well. It's comfortable for daily driving and long trips, and that Mercedes badge definitely adds a touch of class. Buying a 2021 model means you're getting a car that's had its initial depreciation hit, but still feels very modern and has plenty of life left.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Mercedes A-Class A200d AMG Line with around 30,000-50,000 miles typically sells for about \u00a320,000. Prices have softened a bit since the peak, making it a good time to buy. You might find slightly cheaper Sport models or pay a bit more for Premium/Premium Plus trims or lower mileage examples, but \u00a320,000 is a solid target for a well-spec'd diesel.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mercedes A-Class A200d AMG Line with around 30,000-50,000 miles typically sells for about \u00a316,750. Prices have softened a bit since the peak, making it a good time to buy. You might find slightly cheaper Sport models or pay a bit more for Premium/Premium Plus trims or lower mileage examples, but \u00a316,750 is a solid target for a well-spec'd diesel.",
         "runningCosts": "For a diesel A200d, you can expect fuel costs of around 12-13p per mile, based on current UK diesel prices and its excellent 55-60 mpg. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance can vary a lot, but budget for \u00a3600-\u00a31200 annually, as premium badges can sometimes mean slightly higher premiums.",
-        "targetPrice": 20000,
+        "targetPrice": 16750,
         "trimReasoning": "The AMG Line trim is definitely the sweet spot for the A-Class. It gives you all the sporty looks with the aggressive body kit, larger alloy wheels, and a more dynamic interior with sports seats and a flat-bottom steering wheel. Crucially, it often comes with the larger 10.25-inch MBUX screens as standard or was a very popular option, which really elevates the cabin experience. It's the most popular trim, so you'll have plenty of choice and it holds its value well when you come to sell."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport",
           "priceNew": 28000,
-          "priceUsed": 17500
+          "priceUsed": 14650
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "AMG Line",
           "priceNew": 31000,
-          "priceUsed": 20000
+          "priceUsed": 16750
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "AMG Line Premium",
           "priceNew": 33500,
-          "priceUsed": 23000
+          "priceUsed": 19250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2000,
+        "annualProjectedLoss": 1675,
         "curve": [
           {
             "percentage": 100,
-            "value": 20000,
+            "value": 16750,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 17000,
+            "value": 14250,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 15000,
+            "value": 12550,
             "year": "2028"
           },
           {
             "percentage": 67.5,
-            "value": 13500,
+            "value": 11300,
             "year": "2029"
           },
           {
             "percentage": 60,
-            "value": 12000,
+            "value": 10050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mercedes A-Class means you're letting the first owner absorb the steepest part of the depreciation curve. These cars lose a lot of their value in the first few years, so by picking up a 2021 model now, you're getting a modern car at a significantly reduced price. Your future depreciation will be much slower in percentage terms, making it a smarter financial move.",
-        "totalValueLostPercent": 40
+        "totalValueLostPercent": 46
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 19495,
+          "price": 16350,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXX"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 17990,
+          "price": 15050,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes-Benz A-Class A180 Sport Executive 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXX"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 31000,
-          "price": 22750,
+          "price": 19050,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz A-Class A200 AMG Line Premium 5dr Auto",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXX"

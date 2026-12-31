@@ -34,9 +34,9 @@
         "idealTrim": "ST-Line",
         "maxOwners": 2,
         "modelReasoning": "The Ford S-Max is a fantastic choice if you need seven seats but don't want to drive a full-blown van-like MPV or a huge SUV. It drives really well for its size, feeling quite car-like and agile, which is a big plus for daily driving. It's super practical with flexible seating, making it easy to carry people or loads. Plus, Ford parts are readily available and generally affordable, keeping maintenance costs reasonable.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Ford S-Max ST-Line with around 40,000-60,000 miles should be targeted at around \u00a319,149. Prices can vary by a few thousand depending on exact mileage, condition, and specific options, but aim for this figure for a good example. Zetec models will be a bit cheaper, while a top-spec Vignale will be more.",
+        "priceAnalysis": "As a rough estimate, a 2020 Ford S-Max ST-Line with around 40,000-60,000 miles should be targeted at around \u00a316,500. Prices can vary by a few thousand depending on exact mileage, condition, and specific options, but aim for this figure for a good example. Zetec models will be a bit cheaper, while a top-spec Vignale will be more.",
         "runningCosts": "For a 2.0 EcoBlue Diesel, you're looking at decent fuel economy, typically around 45-50 pence per mile based on current diesel prices. Road tax (VED) for a 2020 model will be \u00a3180 per year. Insurance costs will vary widely based on your personal details, but expect it to be in line with other large family cars, likely in insurance groups 18-25. Overall, it's a relatively economical car to run for its size and capability.",
-        "targetPrice": 19149,
+        "targetPrice": 16500,
         "trimReasoning": "The ST-Line trim hits the sweet spot for the S-Max. It gives you a sportier look with body styling, larger alloys, and a slightly firmer (but still comfortable) suspension setup, making it feel even more engaging to drive. Crucially, it comes packed with desirable features like a good infotainment system (SYNC 3), sat-nav, parking sensors, and often a powered tailgate, without pushing the price up to the premium levels of the Vignale. It offers a great balance of style, features, and value."
       },
       "dataConfidence": {
@@ -63,7 +63,7 @@
           ],
           "name": "Zetec",
           "priceNew": 30000,
-          "priceUsed": 16500
+          "priceUsed": 14200
         },
         {
           "features": [
@@ -78,7 +78,7 @@
           ],
           "name": "Titanium",
           "priceNew": 32500,
-          "priceUsed": 18000
+          "priceUsed": 15500
         },
         {
           "features": [
@@ -93,47 +93,47 @@
           ],
           "name": "ST-Line",
           "priceNew": 35000,
-          "priceUsed": 19149
+          "priceUsed": 16500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2037.25,
+        "annualProjectedLoss": 1750,
         "curve": [
           {
             "percentage": 100,
-            "value": 19149,
+            "value": 16500,
             "year": "2026"
           },
           {
             "percentage": 88.8,
-            "value": 17000,
+            "value": 14650,
             "year": "2027"
           },
           {
             "percentage": 78.3,
-            "value": 15000,
+            "value": 12900,
             "year": "2028"
           },
           {
             "percentage": 67.9,
-            "value": 13000,
+            "value": 11200,
             "year": "2029"
           },
           {
             "percentage": 57.4,
-            "value": 11000,
+            "value": 9500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2020 model year is a great sweet spot because it has already taken the biggest hit of depreciation from new, but it's still modern enough to feature the updated SYNC 3 infotainment system and more refined engines. You're getting a car that's only 5-6 years old in 2026, meaning it should have plenty of life left before major components typically need replacing, offering a good balance of value and reliability.",
-        "totalValueLostPercent": 42.56
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 19500,
+          "price": 16800,
           "source": "AutoTrader",
           "title": "2020 Ford S-Max 2.0 EcoBlue ST-Line 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2020-ford-s-max-st-line-auto-diesel-birmingham"
@@ -142,7 +142,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 18750,
+          "price": 16150,
           "source": "Motors.co.uk",
           "title": "2020 Ford S-Max 2.0 EcoBlue ST-Line 5dr Manual",
           "url": "https://www.motors.co.uk/car-details/2020-ford-s-max-st-line-manual-diesel-manchester"
@@ -151,7 +151,7 @@
           "condition": "Good",
           "location": "Bristol",
           "mileage": 62000,
-          "price": 17995,
+          "price": 15500,
           "source": "Independent Dealer",
           "title": "2020 Ford S-Max 2.0 EcoBlue Titanium 5dr Auto",
           "url": "https://www.independentdealer.co.uk/car-details/2020-ford-s-max-titanium-auto-diesel-bristol"

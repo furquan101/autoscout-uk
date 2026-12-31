@@ -1,6 +1,6 @@
 # SEAT Arona — Used Car Buying Guide
 
-AutoScout's analysis of the SEAT Arona on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the SEAT Arona on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-arona
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-arona
 - **Ideal trim**: FR
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,757
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Seat Arona is a fantastic choice if you're looking for a stylish, compact SU
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old Seat Arona FR 1.0 TSI with around 30,000-50,000 miles typically sells for around £11,757. This is a sweet spot where the initial depreciation has settled, offering great value compared to buying new. Prices can vary a bit based on exact mileage, condition, and specific options, but aim for this figure.
+As a rough estimate, a 3-4 year old Seat Arona FR 1.0 TSI with around 30,000-50,000 miles typically sells for around £11,500. This is a sweet spot where the initial depreciation has settled, offering great value compared to buying new. Prices can vary a bit based on exact mileage, condition, and specific options, but aim for this figure.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the Arona 1.0 TSI are pretty reasonable. Fuel will be your big
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £19,000 | £9,800 | 8-inch touchscreen infotainment; Apple CarPlay/Android Auto; DAB radio |
-| FR | £22,000 | £11,757 | FR styling kit (sportier bumpers, grille); 17-inch alloy wheels; Sports suspension |
-| Xcellence | £23,000 | £12,500 | Keyless entry and start; Suede upholstery; Front parking sensors |
+| SE | £19,000 | £9,600 | 8-inch touchscreen infotainment; Apple CarPlay/Android Auto; DAB radio |
+| FR | £22,000 | £11,500 | FR styling kit (sportier bumpers, grille); 17-inch alloy wheels; Sports suspension |
+| Xcellence | £23,000 | £12,250 | Keyless entry and start; Suede upholstery; Front parking sensors |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,757 | 100% |
-| 2027 | £10,463 | 89% |
-| 2028 | £9,521 | 81% |
-| 2029 | £8,759 | 74% |
-| 2030 | £8,146 | 69% |
+| 2026 | £11,500 | 100% |
+| 2027 | £10,250 | 89% |
+| 2028 | £9,300 | 81% |
+| 2029 | £8,550 | 74% |
+| 2030 | £7,950 | 69% |
 
 Buying a 3-4 year old Arona like the 2021 model means you've let the first owner take the biggest hit on depreciation. The car has already lost a significant chunk of its new value, and from here on, the depreciation curve flattens out considerably. This means you'll lose less money each year compared to buying a brand new or nearly new car, making it a smart financial move.
 
-Total value lost since new: 31%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

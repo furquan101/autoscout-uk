@@ -1,169 +1,137 @@
 {
   "carName": "Tesla Model 3",
   "slug": "tesla-model-3-gen1",
-  "generationContext": "1st Generation (2019\u2013present)",
-  "generatedAt": "2026-03-25T07:37:22.931Z",
-  "expiresAt": "2026-08-30T21:18:17.128218Z",
+  "generationContext": "1st Generation (2019–present)",
+  "generatedAt": "2026-11-21T16:57:33.009Z",
+  "expiresAt": "2027-03-28T16:57:33.009Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Tesla Model 3",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Electric",
-        "horsepower": "283-346 hp (depending on trim)",
-        "mpg": "4.7 mi/kWh",
-        "reliabilityScore": "Good, especially for powertrain, but some minor build quality issues reported.",
-        "safetyRating": "5-star Euro NCAP (2019)"
+        "mpg": "N/A (Electric)",
+        "horsepower": "283 hp (Standard Range Plus)",
+        "safetyRating": "5-star Euro NCAP",
+        "reliabilityScore": "Good, with some known minor issues",
+        "fuelType": "Electric"
       },
       "recommendation": {
-        "alternatives": [
-          "Polestar 2",
-          "Hyundai IONIQ 5",
-          "BMW i4 eDrive40"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Panel gaps (minor, mostly cosmetic)",
-          "Minor interior rattles",
-          "Occasional software glitches (usually fixed with updates)",
-          "Potential for suspension wear on early models (check for knocking noises)",
-          "Checking battery health (SoH) is always wise, though active thermal management helps"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
         "idealTrim": "Standard Range Plus",
+        "idealMileage": "35,000–60,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Tesla Model 3 is a fantastic choice for a used EV in the UK. It offers impressive performance, a great range, and access to Tesla's excellent Supercharger network, which is a huge convenience for longer trips. The 2021 models benefit from several updates over earlier versions, including a heat pump for better efficiency in cold weather and a refreshed interior. Its liquid-cooled 57kWh battery (Standard Range) is designed for longevity, with an expected degradation of around 1.8% per year, meaning a 2021 model should still have excellent battery health. The significant price cuts on new Teslas in 2023-24 have made used models incredibly affordable, offering a lot of car for your money.",
-        "priceAnalysis": "The used EV market, especially for Teslas, saw significant price adjustments in 2023-24. This means a 2021 Model 3 Standard Range Plus, which might have cost over \u00a330,000 a couple of years ago, can now be found for around \u00a315,800. This makes it a great time to buy, as much of the initial depreciation has already occurred. Always check the battery's State of Health (SoH) if possible, though Tesla's active thermal management helps maintain battery longevity. Look for cars priced around our target of \u00a315,800 for a 2021 Standard Range Plus with average mileage.",
-        "runningCosts": "Running a Tesla Model 3 is generally very cheap, especially if you can charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 5.2p/mile, which is roughly \u00a3521 per year for 10,000 miles. If you have a smart meter and an EV-friendly tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to an incredible 1.9p/mile, costing only about \u00a3191 per year for 10,000 miles \u2013 a saving of \u00a3330 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance can be a bit higher for Teslas due to their performance and repair costs, so get quotes before buying. Avoid relying on public rapid chargers for daily use, as they can cost 14.9\u201318.1p/mile.",
-        "targetPrice": 15800,
-        "trimReasoning": "The Standard Range Plus (or just 'Standard Range' in later models) offers the best balance of price, range, and features for most buyers. It still provides excellent acceleration, a real-world range of around 260-280 miles, and comes with all the core Tesla tech like the large central screen, Autopilot, and over-the-air updates. While the Long Range offers more range and AWD, the Standard Range Plus is significantly cheaper on the used market and perfectly adequate for most daily driving and occasional longer trips, especially with the Supercharger network readily available."
+        "targetPrice": 16500,
+        "modelReasoning": "The Tesla Model 3 is a fantastic choice for an EV, offering great performance, cutting-edge tech, and access to the excellent Supercharger network. Buying a 2021 model now is smart because it's already taken the biggest hit from depreciation, especially after Tesla's price cuts in 2023-24. You get a modern EV that's still very capable, with liquid-cooled batteries (57kWh usable) that generally show good health, typically degrading around 1.8% per year. This means a 5-year-old car should still have over 90% of its original battery capacity.",
+        "trimReasoning": "The Standard Range Plus (or just 'Standard Range' in later models) offers the best balance of cost and usable range for most people. While the Long Range gives you more miles, the SR+ is significantly cheaper on the used market and still provides a real-world range of around 220-260 miles, which is plenty for daily driving and even longer trips with Supercharger access.",
+        "commonIssues": [
+          "Keep an eye out for common Tesla quirks like inconsistent panel gaps (especially on earlier models)",
+          "Minor software glitches that usually resolve with updates",
+          "Wear on suspension bushes, particularly on cars with higher mileage or those that have seen rough roads",
+          "Always check the battery health (State of Health or SoH) if possible, though Tesla's liquid-cooled system is generally robust",
+          "Check for uneven tyre wear, as Model 3s can be heavy on tyres if not aligned correctly"
+        ],
+        "runningCosts": "Running a Model 3 is generally cheap, especially if you charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 5.2p per mile, which works out to roughly £521 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an amazing 1.9p per mile, costing only about £191 a year for 10,000 miles – a saving of £330 annually! Road tax is free until April 2025, after which it's £195 per year. Insurance can be a bit higher than comparable petrol cars, so get quotes beforehand.",
+        "alternatives": [
+          "Polestar 2 (2022)",
+          "Hyundai IONIQ 5 (2022)",
+          "BMW i4 eDrive40 (2022)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £16,500 for a 2021 Tesla Model 3 Standard Range Plus with 35,000–60,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Medium",
         "score": 60,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing",
-          "\u2705 EV battery data: 57kWh, liquid-cooled, 1.8%/yr degradation"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing",
+          "✅ EV battery data: 57kWh, liquid-cooled, 1.8%/yr degradation"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "Rear-Wheel Drive",
-            "57 kWh usable battery",
-            "263 miles WLTP range (2021)",
-            "Basic Autopilot",
-            "Heated front seats",
-            "18-inch Aero wheels",
-            "Partial premium interior with standard audio"
-          ],
           "name": "Standard Range Plus",
           "priceNew": 40490,
-          "priceUsed": 15500
+          "priceUsed": 16500,
+          "features": [
+            "Rear-wheel drive",
+            "57 kWh usable battery",
+            "Approx 250 miles WLTP range",
+            "Basic Autopilot",
+            "Heated front seats",
+            "18-inch Aero wheels"
+          ]
         },
         {
-          "features": [
-            "All-Wheel Drive",
-            "75 kWh usable battery",
-            "360 miles WLTP range (2021)",
-            "Premium interior with premium audio",
-            "Heated front and rear seats",
-            "Longer range",
-            "Faster acceleration"
-          ],
-          "name": "Long Range AWD",
+          "name": "Long Range",
           "priceNew": 48490,
-          "priceUsed": 20000
+          "priceUsed": 20750,
+          "features": [
+            "All-wheel drive",
+            "75 kWh usable battery",
+            "Approx 360 miles WLTP range",
+            "Premium interior",
+            "Enhanced audio system",
+            "Heated front and rear seats"
+          ]
         },
         {
-          "features": [
-            "All-Wheel Drive",
-            "75 kWh usable battery",
-            "340 miles WLTP range (2021)",
-            "Track Mode",
-            "Performance brakes",
-            "20-inch \u00dcberturbine wheels",
-            "Lowered suspension",
-            "Carbon fibre spoiler",
-            "Fastest acceleration"
-          ],
           "name": "Performance",
           "priceNew": 59990,
-          "priceUsed": 25000
+          "priceUsed": 25300,
+          "features": [
+            "All-wheel drive",
+            "75 kWh usable battery",
+            "Approx 340 miles WLTP range",
+            "Track Mode",
+            "Performance brakes",
+            "20-inch Überturbine wheels",
+            "Carbon fibre spoiler"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1273.25,
         "curve": [
           {
-            "percentage": 100,
-            "value": 15800,
-            "year": "2026"
+            "year": "2026",
+            "value": 16500,
+            "percentage": 0
           },
           {
-            "percentage": 88,
-            "value": 13904,
-            "year": "2027"
+            "year": "2027",
+            "value": 15200,
+            "percentage": 8
           },
           {
-            "percentage": 79,
-            "value": 12514,
-            "year": "2028"
+            "year": "2028",
+            "value": 13950,
+            "percentage": 8
           },
           {
-            "percentage": 73,
-            "value": 11513,
-            "year": "2029"
+            "year": "2029",
+            "value": 12950,
+            "percentage": 7.2
           },
           {
-            "percentage": 68,
-            "value": 10707,
-            "year": "2030"
+            "year": "2030",
+            "value": 12050,
+            "percentage": 7
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Model 3 now means you're getting it after the steepest part of its depreciation curve, largely driven by Tesla's new car price cuts. While EVs will continue to depreciate, the rate should slow down considerably. You're essentially letting the first owner take the biggest hit, making it a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 32.2
+        "totalValueLostPercent": 59,
+        "annualProjectedLoss": 1113,
+        "sweetSpotReasoning": "The Model 3 has already gone through its steepest depreciation curve, especially with the market adjustments in 2023-24. Buying a 2021 model now means you're getting it after the initial big drop, so future depreciation should be more gradual and predictable, making it a relatively stable investment for an EV."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 35000,
-          "price": 15995,
-          "source": "AutoTrader",
-          "title": "2021 Tesla Model 3 Standard Range Plus RWD",
-          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 15450,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Tesla Model 3 Standard Range Electric",
-          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 19800,
-          "source": "Independent Dealer",
-          "title": "2021 Tesla Model 3 Long Range AWD",
-          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Medium",
         "score": 60,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing",
-          "\u2705 EV battery data: 57kWh, liquid-cooled, 1.8%/yr degradation"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing",
+          "✅ EV battery data: 57kWh, liquid-cooled, 1.8%/yr degradation"
         ]
       }
     }

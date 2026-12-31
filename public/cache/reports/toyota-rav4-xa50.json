@@ -33,9 +33,9 @@
         "idealTrim": "Excel",
         "maxOwners": 2,
         "modelReasoning": "The Toyota RAV4, especially the current generation (XA50 from 2019 onwards), is a fantastic choice for a used family SUV. It's renowned for its bulletproof reliability, which means fewer unexpected repair bills down the line. The hybrid powertrain is super efficient, helping you save on fuel, and it offers a comfortable, practical ride with plenty of space for passengers and luggage. Plus, Toyotas hold their value really well, so you won't lose a huge chunk of money when you eventually sell it on.",
-        "priceAnalysis": "Based on the current UK market (February 2026), a 2021 RAV4 Excel Hybrid with around 30-50k miles typically sells for around \u00a322,497. The RAV4 Hybrid is in high demand, so prices are quite firm, and you shouldn't expect much room for negotiation. Aim to pay close to the asking price if the car is in good condition and has a full service history.",
+        "priceAnalysis": "As a rough estimate, a 2021 RAV4 Excel Hybrid with around 30-50k miles typically sells for around \u00a320,000. The RAV4 Hybrid is in high demand, so prices are quite firm, and you shouldn't expect much room for negotiation. Aim to pay close to the asking price if the car is in good condition and has a full service history.",
         "runningCosts": "Running costs for a RAV4 Hybrid are generally very reasonable. Fuel will be your biggest expense, but with 45-50 mpg, you're looking at about 14-16 pence per mile at current petrol prices. Road tax (VED) for a hybrid registered after April 2017 is currently \u00a3170 per year. Insurance costs are average for a family SUV, so it's worth checking comparison sites for quotes specific to your circumstances.",
-        "targetPrice": 22497,
+        "targetPrice": 20000,
         "trimReasoning": "The Excel trim is our top pick for best value. While the Icon and Design trims are great, the Excel adds some really nice creature comforts that make a big difference, like full leather upholstery, heated front seats, a premium JBL sound system, and extra safety tech like blind-spot monitoring. You get a lot more car for a relatively small jump in price compared to the Design trim, making it feel much more premium without breaking the bank. It's the sweet spot for features and value."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Icon",
           "priceNew": 29000,
-          "priceUsed": 17000
+          "priceUsed": 15100
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Design",
           "priceNew": 31500,
-          "priceUsed": 19000
+          "priceUsed": 16900
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Excel",
           "priceNew": 34000,
-          "priceUsed": 21000
+          "priceUsed": 18650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1674.25,
+        "annualProjectedLoss": 1488,
         "curve": [
           {
             "percentage": 100,
-            "value": 22497,
+            "value": 20000,
             "year": "2026"
           },
           {
             "percentage": 91,
-            "value": 20500,
+            "value": 18200,
             "year": "2027"
           },
           {
             "percentage": 83,
-            "value": 18800,
+            "value": 16700,
             "year": "2028"
           },
           {
             "percentage": 76,
-            "value": 17200,
+            "value": 15300,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 15800,
+            "value": 14050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 RAV4 in 2026 means you're getting a car that's already taken its biggest depreciation hit. The steepest drop in value happens in the first few years from new. By buying at this point, you benefit from a significantly lower purchase price while still getting a relatively modern car with plenty of life left. Toyota's strong resale values mean it won't plummet in value as quickly as some rivals over the next few years.",
-        "totalValueLostPercent": 29.8
+        "totalValueLostPercent": 41
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 22995,
+          "price": 20450,
           "source": "AutoTrader",
           "title": "2021 Toyota RAV4 2.5 VVT-h Excel CVT 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 21850,
+          "price": 19400,
           "source": "Motors.co.uk",
           "title": "2021 Toyota RAV4 2.5 VVT-h Design CVT 2WD Euro 6 (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 23500,
+          "price": 20900,
           "source": "Independent Dealer",
           "title": "2021 Toyota RAV4 2.5 VVT-h Excel CVT 2WD Euro 6 (s/s) 5dr",
           "url": "https://www.localdealer.co.uk/car-details/202101011234569"

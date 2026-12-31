@@ -1,159 +1,133 @@
 {
   "carName": "Renault Clio",
   "slug": "renault-clio",
-  "generatedAt": "2026-03-24T15:44:07.721Z",
-  "expiresAt": "2026-08-28T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:37:49.322Z",
+  "expiresAt": "2027-03-28T16:37:49.322Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Renault Clio",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "99-128 hp",
-        "mpg": "39-44 mpg",
-        "reliabilityScore": "Poor",
-        "safetyRating": "5-star (Euro NCAP)"
+        "mpg": "40-50 mpg",
+        "horsepower": "90-130 hp",
+        "safetyRating": "5-star Euro NCAP (2019)",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Toyota Yaris Hybrid",
-          "Ford Fiesta",
-          "Skoda Fabia"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Electrical gremlins (infotainment freezing, sensor failures, warning lights): \u00a3300-\u00a3800+",
-          "Automatic gearbox (EDC) issues (jerking, hesitation, complete failure): \u00a31,500-\u00a33,000+",
-          "Suspension components (bushes, shock absorbers) wearing out prematurely: \u00a3200-\u00a3500 per axle",
-          "Window regulators failing: \u00a3150-\u00a3300 per window",
-          "Engine sensor failures (e.g., oxygen sensor, camshaft position sensor): \u00a3100-\u00a3400",
-          "Turbocharger issues on TCe engines (loss of power, smoke): \u00a3800-\u00a31,500+"
-        ],
-        "idealMileage": "30,000\u201345,000 miles",
-        "idealTrim": "Iconic TCe 100",
+        "idealTrim": "Iconic",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "Look, I'm going to be straight with you: I really can't recommend the Renault Clio, especially if you're looking for a reliable and cost-effective used car in the UK. While it might look stylish and offer a decent interior, the Clio has a long-standing reputation for significant reliability issues, particularly with its electronics and automatic gearboxes. Owners frequently report frustrating electrical gremlins, from infotainment systems freezing to various warning lights appearing for no clear reason. The EDC automatic gearbox, in particular, has been a source of expensive headaches, often leading to jerky shifts or complete failure. These aren't minor fixes; they can quickly turn your 'bargain' into a money pit. The depreciation is also steeper than many rivals, meaning you'll lose more money when you eventually sell it. You're essentially buying into a higher risk of unexpected, costly repairs and a quicker loss of value.",
-        "priceAnalysis": "The target price of \u00a39,499 for a 2021 Iconic TCe 130 with 30-50k miles reflects the current market value, which is already significantly depreciated from new. However, this price doesn't account for the high likelihood of future repair costs. While it might seem like a good deal upfront, the total cost of ownership, including potential breakdowns and rapid depreciation, makes it a financially risky choice. Be prepared to haggle hard, as these cars can sit on forecourts due to their reputation.",
-        "runningCosts": "Beyond standard servicing (which can be pricier at Renault main dealers), expect to budget a significant amount for unexpected repairs. Common electrical faults can range from \u00a3300 to \u00a3800+, while a major gearbox repair could easily hit \u00a31,500-\u00a33,000+. Even smaller items like window regulators or suspension bushes tend to fail more often than in more reliable rivals. Fuel economy is decent for a petrol supermini, but this is often overshadowed by the repair bills.",
-        "targetPrice": 9499,
-        "trimReasoning": "If you absolutely must buy a Clio, the 2021 model year of the current generation (Mk5) is generally a safer bet than older models, as some initial kinks might have been ironed out. The Iconic TCe 100 trim offers a good balance of features without being overly complex, and the TCe 100 engine is generally less stressed than the TCe 130, potentially reducing some engine-related risks. Avoid the EDC automatic gearbox if possible; a manual transmission will save you a lot of potential grief and expense."
+        "targetPrice": 9500,
+        "modelReasoning": "The Renault Clio is a fantastic supermini, especially the current generation (Mk5). It looks sharp, has a surprisingly upmarket interior for its class, and is comfortable for daily driving. It's also pretty economical to run, making it a smart choice for a used car.",
+        "trimReasoning": "The Iconic trim hits a sweet spot. It comes with a decent amount of kit like a touchscreen infotainment system with Apple CarPlay/Android Auto, cruise control, and rear parking sensors, without pushing the price too high. It feels modern and well-equipped without being overly complex.",
+        "commonIssues": [
+          "Watch out for any glitches with the infotainment system (sometimes needs a restart).",
+          "Check for proper functioning of all electricals, especially climate control and window switches.",
+          "Listen for any unusual noises from the suspension over bumps.",
+          "Ensure the clutch feels smooth if it's a manual."
+        ],
+        "runningCosts": "Running a petrol Renault Clio is pretty affordable. You can expect real-world fuel economy of around 40-50 mpg, depending on the engine and how you drive. Road tax (VED) for a 2021 petrol model will be £180 per year. Insurance groups are generally low, typically ranging from group 3 to 15, making it quite cheap to insure for most drivers.",
+        "alternatives": [
+          "Ford Fiesta",
+          "Vauxhall Corsa",
+          "Volkswagen Polo"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £9,500 for a 2021 Renault Clio Iconic with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Play TCe 90",
+          "priceNew": 16000,
+          "priceUsed": 8200,
           "features": [
-            "15-inch steel wheels",
+            "7-inch Easy Link touchscreen",
+            "DAB radio",
+            "Bluetooth",
             "Manual air conditioning",
-            "DAB radio with Bluetooth",
-            "Electric front windows"
-          ],
-          "name": "Play TCe 75",
-          "priceNew": 15000,
-          "priceUsed": 6800
+            "LED headlights",
+            "Cruise control"
+          ]
         },
         {
+          "name": "Iconic TCe 90",
+          "priceNew": 18000,
+          "priceUsed": 9500,
           "features": [
-            "16-inch alloy wheels",
-            "7-inch touchscreen infotainment with Apple CarPlay/Android Auto",
+            "7-inch Easy Link touchscreen with navigation",
+            "Apple CarPlay/Android Auto",
             "Rear parking sensors",
             "Automatic climate control",
-            "Electric rear windows"
-          ],
-          "name": "Iconic TCe 100",
-          "priceNew": 18000,
-          "priceUsed": 8500
+            "Keyless entry and start",
+            "16-inch alloy wheels"
+          ]
         },
         {
-          "features": [
-            "17-inch alloy wheels",
-            "9.3-inch portrait touchscreen",
-            "Digital instrument cluster",
-            "LED headlights",
-            "Keyless entry and start",
-            "Sportier styling"
-          ],
-          "name": "S Edition TCe 130",
+          "name": "RS Line TCe 130",
           "priceNew": 21000,
-          "priceUsed": 9200
+          "priceUsed": 10800,
+          "features": [
+            "9.3-inch Easy Link touchscreen with navigation",
+            "Sportier exterior styling",
+            "RS Line specific interior trim",
+            "Front and rear parking sensors",
+            "Reversing camera",
+            "17-inch alloy wheels"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 999.17,
         "curve": [
           {
-            "percentage": 0,
-            "value": 9499,
-            "year": "2026"
+            "year": "2026",
+            "value": 9500,
+            "percentage": 0
           },
           {
-            "percentage": 15,
-            "value": 8074,
-            "year": "2027"
+            "year": "2027",
+            "value": 8500,
+            "percentage": 10.52
           },
           {
-            "percentage": 25,
-            "value": 7105,
-            "year": "2028"
+            "year": "2028",
+            "value": 7700,
+            "percentage": 18.83
           },
           {
-            "percentage": 34,
-            "value": 6253,
-            "year": "2029"
+            "year": "2029",
+            "value": 7000,
+            "percentage": 26.31
           },
           {
-            "percentage": 42,
-            "value": 5502,
-            "year": "2030"
+            "year": "2030",
+            "value": 6400,
+            "percentage": 32.62
           }
         ],
-        "sweetSpotReasoning": "The Clio's depreciation curve is quite steep, especially in its early years. By 2026, a 2021 model has already lost a significant chunk of its value. While buying it at this point means you're past the initial steepest drop, its poor reliability reputation means it continues to depreciate faster than more dependable rivals. There isn't really a 'sweet spot' for value retention with the Clio; it's more about trying to minimise your losses.",
-        "totalValueLostPercent": 42.07
+        "totalValueLostPercent": 32.62,
+        "annualProjectedLoss": 775,
+        "sweetSpotReasoning": "The Renault Clio, like most superminis, holds its value reasonably well after the initial few years. Buying a 3-4 year old model means you've let the first owner take the biggest depreciation hit. You can expect a steady, but not dramatic, drop in value over the next few years, making it a sensible long-term buy. The sweet spot for selling would likely be around the 6-7 year mark, before major maintenance costs might start to appear."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 41200,
-          "price": 9400,
-          "source": "AutoTrader",
-          "title": "2021 Renault Clio 1.0 TCe Iconic 5dr Petrol Manual",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 50500,
-          "price": 9000,
-          "source": "Motors.co.uk Dealer",
-          "title": "2020 Renault Clio 1.3 TCe S Edition 5dr Petrol Manual",
-          "url": "https://www.motors.co.uk/search/?make=renault&model=clio"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 62800,
-          "price": 6500,
-          "source": "Independent Dealer",
-          "title": "2019 Renault Clio 1.0 TCe Play 5dr Petrol Manual",
-          "url": "https://www.autotrader.co.uk/car-details/201901011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

@@ -1,6 +1,6 @@
 # BMW X5 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW X5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW X5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-x5
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-x5
 
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £37,450
+- **Target price**: £31,500
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The BMW X5 is a fantastic choice if you're looking for a large, luxurious SUV th
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a well-maintained 2021 BMW X5 xDrive40d M Sport with around 30,000-50,000 miles should be available for around £37,450. Prices can vary a bit depending on specific options and condition, but this is a good target to aim for. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
+As a rough estimate, a well-maintained 2021 BMW X5 xDrive40d M Sport with around 30,000-50,000 miles should be available for around £31,500. Prices can vary a bit depending on specific options and condition, but this is a good target to aim for. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -50,23 +50,23 @@ Running a diesel X5 involves a few costs. Fuel will be around 22-25 pence per mi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| xLine | £57,000 | £31,000 | Leather upholstery; Heated front seats; 20-inch alloy wheels |
-| M Sport | £60,000 | £35,000 | M Sport exterior styling package; M Sport suspension; Sport seats |
-| M50d/M50i | £70,000 | £47,000 | More powerful engine (e.g., 530 hp for M50i); M Sport differential; Adaptive M suspension Professional |
+| xLine | £57,000 | £26,050 | Leather upholstery; Heated front seats; 20-inch alloy wheels |
+| M Sport | £60,000 | £29,450 | M Sport exterior styling package; M Sport suspension; Sport seats |
+| M50d/M50i | £70,000 | £39,550 | More powerful engine (e.g., 530 hp for M50i); M Sport differential; Adaptive M suspension Professional |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £37,450 | 100% |
-| 2027 | £32,956 | 88% |
-| 2028 | £29,660 | 80% |
-| 2029 | £27,287 | 73% |
-| 2030 | £25,380 | 68% |
+| 2026 | £31,500 | 100% |
+| 2027 | £27,700 | 88% |
+| 2028 | £24,950 | 80% |
+| 2029 | £22,950 | 73% |
+| 2030 | £21,350 | 68% |
 
 The X5, like most premium SUVs, experiences its steepest depreciation in the first few years. Buying a 3-5 year old model like the 2021 example means someone else has taken the biggest hit. While it will continue to depreciate, the rate slows down considerably, making it a more stable investment for the next few years. The sweet spot for selling would likely be before it hits the 8-10 year mark or around 100,000 miles, as maintenance costs can start to increase then.
 
-Total value lost since new: 32.23%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

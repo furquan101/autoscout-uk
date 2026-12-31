@@ -1,6 +1,6 @@
 # Lexus ES — Used Car Buying Guide
 
-AutoScout's analysis of the Lexus ES on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Lexus ES on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/lexus-es
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/lexus-es
 - **Ideal trim**: F Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £24,900
+- **Target price**: £24,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Lexus ES is a fantastic choice if you're looking for a comfortable, incredib
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Lexus ES 300h F Sport with around 30,000-50,000 miles typically sits around the £24,900 mark. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. You might find Premium models slightly cheaper, and Takumi models a bit more expensive.
+As a rough estimate, a 2021 Lexus ES 300h F Sport with around 30,000-50,000 miles typically sits around the £24,000 mark. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. You might find Premium models slightly cheaper, and Takumi models a bit more expensive.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for the ES 300h are pretty good for a car of this size. You can ex
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| ES 300h Premium Pack | £38,000 | £23,000 | 17-inch alloy wheels; 8-inch Lexus Media Display with Apple CarPlay/Android Auto; Heated front seats |
-| ES 300h F Sport | £42,000 | £24,900 | 19-inch F Sport alloy wheels; F Sport exterior styling; Adaptive Variable Suspension |
-| ES 300h Takumi | £47,000 | £27,500 | 18-inch alloy wheels; Mark Levinson 17-speaker audio system; Triple-LED headlights |
+| ES 300h Premium Pack | £38,000 | £22,150 | 17-inch alloy wheels; 8-inch Lexus Media Display with Apple CarPlay/Android Auto; Heated front seats |
+| ES 300h F Sport | £42,000 | £24,000 | 19-inch F Sport alloy wheels; F Sport exterior styling; Adaptive Variable Suspension |
+| ES 300h Takumi | £47,000 | £26,500 | 18-inch alloy wheels; Mark Levinson 17-speaker audio system; Triple-LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £24,900 | 100% |
-| 2027 | £21,500 | 86.3% |
-| 2028 | £18,800 | 75.5% |
-| 2029 | £16,500 | 66.3% |
-| 2030 | £14,500 | 58.2% |
+| 2026 | £24,000 | 100% |
+| 2027 | £20,700 | 86.3% |
+| 2028 | £18,100 | 75.5% |
+| 2029 | £15,900 | 66.3% |
+| 2030 | £14,000 | 58.2% |
 
 Buying a 3-4 year old Lexus ES like the 2021 model is a smart move. The biggest chunk of depreciation has already been absorbed by the first owner, meaning you get a premium, reliable car at a significantly reduced price. Lexus models tend to hold their value better than many rivals, so while it will continue to depreciate, the rate should be more gradual from this point onwards.
 

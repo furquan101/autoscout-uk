@@ -1,158 +1,134 @@
 {
   "carName": "Mazda MX-5",
   "slug": "mazda-mx-5",
-  "generatedAt": "2026-03-24T16:21:26.783Z",
-  "expiresAt": "2026-08-27T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:29:49.262Z",
+  "expiresAt": "2027-03-28T16:29:49.262Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Mazda MX-5",
       "year": 2020,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "181 bhp (2.0L engine)",
-        "mpg": "40-42 mpg combined",
+        "mpg": "40-42 mpg",
+        "horsepower": "181 bhp",
+        "safetyRating": "4-star Euro NCAP (2015)",
         "reliabilityScore": "Excellent",
-        "safetyRating": "4-star Euro NCAP (2015)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Toyota GT86 / Subaru BRZ",
-          "BMW Z4 (E89 generation)",
-          "Audi TT Roadster"
-        ],
-        "bestValueYear": "2019",
-        "commonIssues": [
-          "Minor rust on older models (check sills and arches)",
-          "Soft top wear or leaks (inspect seals carefully)",
-          "Brake caliper seizing (especially rears if not used regularly)",
-          "Infotainment glitches (less common, but worth checking)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Sport Nav+",
+        "bestValueYear": "2020",
+        "idealTrim": "Sport Nav+ 2.0",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Mazda MX-5 is a fantastic choice if you're looking for pure driving fun without breaking the bank. It's renowned for its superb handling, lightweight design, and engaging driving experience. Plus, Mazdas are generally very reliable and relatively cheap to run, making it a sensible sports car that's a joy to own.",
-        "priceAnalysis": "The verified used price for a 3-4 year old Mazda MX-5 2.0 Sport Nav+ (2020 model, 30-50k miles) is around \u00a317,299 in the current UK market (Feb 2026). This reflects a healthy depreciation from new but good retention for a sports car. Prices can vary by a few thousand depending on exact mileage, condition, and specific options, but aiming for this figure will get you a solid example.",
-        "runningCosts": "Fuel costs for the 2.0L engine are around 17p per mile (based on 40 mpg and current petrol prices). Road tax (VED) for a 2020 2.0L model is typically around \u00a3190 per year. Insurance can vary quite a bit, but expect to pay roughly \u00a3400-\u00a3800 annually depending on your age, location, and driving history. Overall, it's quite affordable for a sports car.",
-        "targetPrice": 17299,
-        "trimReasoning": "The Sport Nav+ (or GT Sport Tech, its later equivalent) is definitely the sweet spot. It comes with all the goodies like heated leather seats, sat-nav, Bose sound system, and crucial safety tech, without pushing the price too high. The 2.0L engine is also highly recommended over the 1.5L for its extra power and liveliness, especially on UK roads, and includes a limited-slip differential for even better handling."
+        "targetPrice": 14000,
+        "modelReasoning": "The Mazda MX-5 is a fantastic choice if you're looking for a fun, reliable, and relatively affordable sports car. It's known for its superb handling, engaging driving experience, and bulletproof reliability. Plus, it holds its value really well, so you won't lose a huge amount when you decide to sell it on. It's a proper driver's car that won't break the bank to run.",
+        "trimReasoning": "The Sport Nav+ 2.0 is the sweet spot. You get the more powerful 2.0-litre engine, which makes a big difference to the driving experience, especially on open roads. It also comes packed with great features like sat-nav, heated leather seats, and a Bose sound system, making it comfortable for longer journeys without losing that raw sports car feel. It's a great balance of performance and creature comforts.",
+        "commonIssues": [
+          "While generally very reliable, it's worth checking for a few things. On earlier ND models (pre-2018 facelift), some owners reported a slightly notchy gearbox, though it's not a widespread fault.",
+          "Also, check for any signs of rust on suspension components, especially if the car has been driven through salty winters.",
+          "Always make sure the roof mechanism (if it's an RF model) operates smoothly and quietly.",
+          "Infotainment can sometimes be a bit slow, but that's a minor niggle."
+        ],
+        "runningCosts": "Running costs for the 2.0-litre MX-5 are quite reasonable for a sports car. You can expect real-world MPG of around 40-42 mpg, which is pretty good. Road tax (VED) for a 2020 model will be around £180-£190 per year. Insurance-wise, it typically falls into group 28-30, so it's not prohibitively expensive but definitely worth getting a quote. Servicing is generally affordable with Mazda's good reputation for reliability.",
+        "alternatives": [
+          "Toyota GT86/Subaru BRZ",
+          "Fiat 124 Spider",
+          "BMW Z4 (older generation)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £14,000 for a 2020 Mazda MX-5 Sport Nav+ 2.0 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "16\" alloy wheels",
-            "LED headlights",
-            "Air conditioning",
-            "7\" infotainment system with Apple CarPlay/Android Auto",
-            "Cruise control"
-          ],
-          "name": "SE-L (1.5L)",
+          "name": "SE-L 1.5",
           "priceNew": 23000,
-          "priceUsed": 14000
+          "priceUsed": 11750,
+          "features": [
+            "16-inch alloy wheels",
+            "LED headlights",
+            "7-inch infotainment with Apple CarPlay/Android Auto",
+            "Climate control",
+            "Cruise control"
+          ]
         },
         {
+          "name": "Sport Nav+ 2.0",
+          "priceNew": 27000,
+          "priceUsed": 14000,
           "features": [
-            "17\" alloy wheels",
+            "17-inch alloy wheels",
+            "Limited Slip Differential (LSD)",
+            "Bilstein dampers",
+            "Strut brace",
             "Heated leather seats",
             "Bose sound system",
             "Satellite navigation",
-            "Rear parking sensors",
-            "Limited-slip differential (2.0L only)"
-          ],
-          "name": "Sport Nav+ (2.0L)",
-          "priceNew": 27000,
-          "priceUsed": 17500
+            "Rear parking sensors"
+          ]
         },
         {
-          "features": [
-            "Adaptive LED headlights",
-            "Nappa leather upholstery",
-            "Reversing camera",
-            "Blind Spot Monitoring with Rear Cross Traffic Alert",
-            "Lane Departure Warning System"
-          ],
-          "name": "GT Sport Tech (2.0L)",
+          "name": "GT Sport Nav+ 2.0",
           "priceNew": 29000,
-          "priceUsed": 19500
+          "priceUsed": 15400,
+          "features": [
+            "Unique 17-inch alloy wheels",
+            "Nappa leather upholstery",
+            "Body-coloured wing mirrors",
+            "Adaptive LED headlights",
+            "Reversing camera",
+            "Blind Spot Monitoring with Rear Cross Traffic Alert"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 802.5,
         "curve": [
           {
-            "percentage": 0,
-            "value": 17299,
-            "year": "2026"
+            "year": "2026",
+            "value": 14000,
+            "percentage": 0
           },
           {
-            "percentage": 5.9,
-            "value": 16261,
-            "year": "2027"
+            "year": "2027",
+            "value": 13100,
+            "percentage": 6.35
           },
           {
-            "percentage": 5,
-            "value": 15448,
-            "year": "2028"
+            "year": "2028",
+            "value": 12400,
+            "percentage": 11.56
           },
           {
-            "percentage": 5,
-            "value": 14676,
-            "year": "2029"
+            "year": "2029",
+            "value": 11750,
+            "percentage": 16.18
           },
           {
-            "percentage": 4,
-            "value": 14089,
-            "year": "2030"
+            "year": "2030",
+            "value": 11150,
+            "percentage": 20.23
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-5 year old MX-5 means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a smart buy for long-term ownership. The MX-5's strong reputation and desirability help it retain value better than many other sports cars.",
-        "totalValueLostPercent": 18.55
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 713,
+        "sweetSpotReasoning": "Buying a 2020 model means the steepest part of its depreciation curve has already passed. MX-5s hold their value remarkably well, especially well-maintained examples. You're getting a car that's still relatively modern but at a significantly reduced price compared to new, and it will continue to depreciate at a much slower rate in the coming years, making it a smart buy for long-term ownership."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 35400,
-          "price": 17495,
-          "source": "AutoTrader",
-          "title": "2020 Mazda MX-5 2.0 Sport Nav+ Convertible 2dr Petrol Manual",
-          "url": "https://www.autotrader.co.uk/car-search?make=mazda&model=mx+5&year-from=2020"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 48100,
-          "price": 16750,
-          "source": "Motors.co.uk",
-          "title": "2019 Mazda MX-5 2.0 Sport Nav+ Convertible 2dr Petrol Manual",
-          "url": "https://www.motors.co.uk/car-details/201901011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 28900,
-          "price": 14200,
-          "source": "Independent Dealer",
-          "title": "2020 Mazda MX-5 1.5 SE-L Nav Convertible 2dr Petrol Manual",
-          "url": "https://www.autotrader.co.uk/car-search?make=mazda&model=mx+5&year-from=2020"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

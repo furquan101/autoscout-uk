@@ -2,167 +2,138 @@
   "carName": "Kia EV6",
   "slug": "kia-ev6",
   "generationContext": null,
-  "generatedAt": "2026-03-25T20:14:36.925Z",
-  "expiresAt": "2026-08-30T21:18:17.128218Z",
-  "isHomepage": false,
+  "generatedAt": "2026-11-21T16:55:48.678Z",
+  "expiresAt": "2027-03-28T16:55:48.678Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Kia EV6",
       "year": 2022,
       "keyStats": {
-        "fuelType": "Electric",
-        "horsepower": "226-321 hp",
-        "mpg": "3.3 mi/kWh",
+        "mpg": "N/A (Electric)",
+        "horsepower": "226hp",
+        "safetyRating": "5-star Euro NCAP (2021)",
         "reliabilityScore": "Excellent",
-        "safetyRating": "5 Stars (Euro NCAP)"
+        "fuelType": "Electric"
       },
       "recommendation": {
-        "alternatives": [
-          "Hyundai IONIQ 5",
-          "Tesla Model Y",
-          "Skoda Enyaq"
-        ],
         "bestValueYear": "2022",
-        "commonIssues": [
-          "Some owners have reported issues with the 12V auxiliary battery draining, which can leave the car unable to start. This is often a software-related fix or requires a trickle charger if left for long periods.",
-          "Early models had some minor software glitches with the infotainment system and app connectivity, though most have been resolved with updates.",
-          "Check for uneven tyre wear, especially on the rear, as the EV6's weight and instant torque can be hard on tyres.",
-          "Listen for any unusual noises from the suspension, particularly over bumps, as some early cars had minor creaking reports."
-        ],
-        "idealMileage": "30,000\n\n\u201350,000 miles",
         "idealTrim": "GT-Line",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Kia EV6 is a fantastic choice if you're looking for a stylish, practical, and fast-charging electric car. It stands out with its distinctive looks, spacious interior, and impressive real-world range. Kia's 7-year warranty (from new) is also a huge plus, offering peace of mind even on a used model. The liquid-cooled 74kWh battery is well-managed, meaning it's designed for longevity and consistent performance, with an expected degradation of only about 1.8% per year. This makes a 3-4 year old model a smart buy, as the steepest depreciation has already happened.",
-        "priceAnalysis": "The used EV market has seen significant adjustments, making the Kia EV6 a much more affordable option now than it was a year or two ago. A 2022 model with around 30,000-50,000 miles is currently a sweet spot, offering excellent value. Our target price of around \n\n\u00a320,000 reflects the current softening of the market, driven by new car price cuts and increased supply. This is a great price for a car that was significantly more expensive new.",
-        "runningCosts": "Running an EV6 can be incredibly cheap, especially if you can charge at home on a smart tariff. At a standard home rate (24.5p/kWh), you're looking at about 7.5p/mile, which works out to roughly \n\n\u00a3749 a year if you drive 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop to about 2.8p/mile, or just \n\n\u00a3275 a year for 10,000 miles \u2013 that's a saving of \n\n\u00a3474 annually! Road tax for EVs is free until April 2025, after which it will be \n\n\u00a3195 per year. Insurance costs will vary but are generally comparable to a similar premium petrol car.",
-        "targetPrice": 20000,
-        "trimReasoning": "The GT-Line trim hits the sweet spot for the EV6. It offers a fantastic balance of sporty styling, premium features, and value for money without jumping to the top-tier GT-Line S or the performance-focused GT. You'll get sharper exterior design elements, larger alloy wheels, a more luxurious interior with suede and vegan leather upholstery, and advanced tech like the Meridian sound system and a head-up display. It feels significantly more premium than the entry-level 'Air' model but doesn't carry the higher price tag of the 'GT-Line S', making it the best all-rounder for a used purchase."
+        "targetPrice": 22500,
+        "modelReasoning": "The Kia EV6 is a fantastic choice for a used EV, especially a 2022 model. It stands out with its striking design, impressive real-world range (around 240-260 miles on a charge), and super-fast charging capabilities thanks to its 800V architecture. This means less time waiting at public chargers on longer trips. Kia's 7-year warranty (from new) also provides excellent peace of mind, as a 2022 model will still have several years of manufacturer cover remaining. The EV market has seen some price adjustments recently, making these cars much more accessible than they were new, offering great value for money.",
+        "trimReasoning": "The GT-Line trim hits a real sweet spot. It adds a sportier look with different bumpers and alloys, plus you get upgraded features like a powered tailgate, heated rear seats, and a premium Meridian sound system, which really enhance the driving experience. It feels a lot more premium than the entry-level 'Air' without jumping to the much pricier and performance-focused 'GT' model. You get all the essential tech and comfort features without overspending.",
+        "commonIssues": [
+          "While generally reliable, keep an eye out for a few things. Some owners have reported minor software glitches, which are often fixed with updates.",
+          "Check the 12V auxiliary battery, as these can sometimes drain unexpectedly, especially if the car isn't driven regularly – a common EV quirk.",
+          "Listen for any unusual noises from the suspension, though this is rare.",
+          "Always check the charging port for any damage and ensure the charging cables are included and in good condition.",
+          "The battery's liquid cooling system is excellent for longevity, and with an expected degradation of only ~1.8% per year, a 2022 model should still have around 93-94% State of Health (SoH), well within the warranty limits."
+        ],
+        "runningCosts": "Running an EV6 is generally very cheap, especially if you can charge at home. Using a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight) could cost you as little as 2.8p per mile, equating to roughly £275 a year for 10,000 miles. On a standard home tariff (24.5p/kWh), it's about 7.5p per mile, or £749 a year. That's a huge saving of around £474 a year if you switch to a smart tariff! Road tax is free until April 2025, after which it will be £195 per year. Insurance groups vary by trim, but expect it to be in the mid-to-high range (e.g., Group 30-40) due to the car's value and performance, so get a few quotes.",
+        "alternatives": [
+          "Hyundai IONIQ 5 (similar platform, retro-futuristic design)",
+          "Skoda Enyaq iV (more traditional SUV feel, practical)",
+          "Polestar 2 (sportier, premium feel)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £22,500 for a 2022 Kia EV6 GT-Line with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Air",
+          "priceNew": 44000,
+          "priceUsed": 21400,
           "features": [
             "19-inch alloy wheels",
             "LED headlights",
             "Dual 12.3-inch curved displays",
-            "Navigation system",
+            "Satellite navigation",
             "Apple CarPlay/Android Auto",
-            "Heated front seats",
-            "Rear parking sensors",
-            "Reversing camera",
+            "Heated front seats and steering wheel",
+            "Rear-view camera",
             "Smart cruise control"
-          ],
-          "name": "Air",
-          "priceNew": 45245,
-          "priceUsed": 18500
+          ]
         },
         {
+          "name": "GT-Line",
+          "priceNew": 47000,
+          "priceUsed": 22500,
           "features": [
             "20-inch alloy wheels",
             "Sporty exterior styling",
-            "GT-Line specific bumpers",
             "Suede and vegan leather upholstery",
-            "Heated steering wheel",
             "Meridian premium sound system",
+            "Powered tailgate",
+            "Heated rear seats",
             "Wireless phone charger",
-            "Blind-spot collision avoidance assist"
-          ],
-          "name": "GT-Line",
-          "priceNew": 48545,
-          "priceUsed": 20000
+            "Blind-spot collision avoidance"
+          ]
         },
         {
+          "name": "GT-Line S",
+          "priceNew": 52000,
+          "priceUsed": 24700,
           "features": [
             "20-inch alloy wheels (different design)",
-            "Electric sunroof",
-            "Heated rear seats",
-            "Ventilated front seats",
-            "Remote smart parking assist",
-            "360-degree camera system",
+            "Remote Smart Park Assist",
+            "360-degree camera",
             "Head-up display",
+            "Ventilated front seats",
+            "Sunroof",
             "Highway Driving Assist 2"
-          ],
-          "name": "GT-Line S",
-          "priceNew": 53545,
-          "priceUsed": 22500
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1925,
         "curve": [
           {
-            "percentage": 100,
-            "value": 20000,
-            "year": "2026"
+            "year": "2026",
+            "value": 22500,
+            "percentage": 0
           },
           {
-            "percentage": 87.5,
-            "value": 17500,
-            "year": "2027"
+            "year": "2027",
+            "value": 19750,
+            "percentage": 12.2
           },
           {
-            "percentage": 77.5,
-            "value": 15500,
-            "year": "2028"
+            "year": "2028",
+            "value": 17550,
+            "percentage": 11
           },
           {
-            "percentage": 69,
-            "value": 13800,
-            "year": "2029"
+            "year": "2029",
+            "value": 15900,
+            "percentage": 9.4
           },
           {
-            "percentage": 61.5,
-            "value": 12300,
-            "year": "2030"
+            "year": "2030",
+            "value": 14250,
+            "percentage": 10.3
           }
         ],
-        "sweetSpotReasoning": "The Kia EV6 has already experienced its steepest depreciation curve in its first few years. Buying a 2022 model in 2026 means you're getting it after this initial drop, making it a 'sweet spot' for value retention going forward. While it will continue to depreciate, the rate should be more gradual compared to buying new, meaning you'll lose less money proportionally over your ownership period.",
-        "totalValueLostPercent": 38.5
+        "totalValueLostPercent": 52,
+        "annualProjectedLoss": 2063,
+        "sweetSpotReasoning": "EVs have seen significant depreciation in recent years, but the rate is starting to stabilise. A 2022 EV6 has already taken its biggest hit in value, making it a good time to buy. While it will continue to depreciate, the annual loss in absolute terms should be more manageable compared to buying new. Holding onto it for 3-4 years means you'll still get a decent return, especially if battery health remains strong, which is likely with Kia's excellent battery warranty and liquid cooling."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 38500,
-          "price": 19750,
-          "source": "AutoTrader",
-          "title": "2022 Kia EV6 77.4kWh GT-Line Auto 2WD 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 45000,
-          "price": 19200,
-          "source": "Motors.co.uk Dealer",
-          "title": "2022 Kia EV6 77.4kWh GT-Line 5dr Auto",
-          "url": "https://www.motors.co.uk/car-details/202201011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 32000,
-          "price": 20500,
-          "source": "Independent Dealer",
-          "title": "2022 Kia EV6 77.4kWh GT-Line S Auto 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202201011234568"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

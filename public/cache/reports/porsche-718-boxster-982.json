@@ -34,9 +34,9 @@
         "idealTrim": "Boxster S",
         "maxOwners": 2,
         "modelReasoning": "The Porsche 718 Boxster (982 generation, 2016-present) is a fantastic choice if you're looking for a pure, engaging convertible sports car. It offers incredible handling, precise steering, and a surprisingly comfortable ride for a car of its type. While some purists miss the old flat-six engine, the turbocharged flat-four in the 718 is incredibly potent and efficient. A 2020 model hits a sweet spot, having ironed out any early production quirks while still feeling very modern and having taken its biggest depreciation hit.",
-        "priceAnalysis": "Based on current UK market data (Feb 2026), a well-maintained 2020 Boxster S with 30-40k miles typically sells for around \u00a349,493. Prices can vary by a few thousand depending on specific options, condition, and mileage, but this is a solid benchmark for a good example. The market for these has stabilised after initial depreciation, making it a good time to buy.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2020 Boxster S with 30-40k miles typically sells for around \u00a337,500. Prices can vary by a few thousand depending on specific options, condition, and mileage, but this is a solid benchmark for a good example. The market for these has stabilised after initial depreciation, making it a good time to buy.",
         "runningCosts": "Running costs for a 718 Boxster are higher than a regular car, as you'd expect from a Porsche. Fuel will be around 21p per mile based on 32 MPG and current petrol prices. Road tax (VED) for a 2020 model will be \u00a3190 per year from April 2026 onwards. Insurance will be a significant cost, likely in the range of \u00a3800-\u00a31500+ annually depending on your age, location, and no-claims bonus. Servicing at a Porsche main dealer is pricey, but good independent specialists can offer better value. Factor in higher costs for performance tyres and potential brake wear.",
-        "targetPrice": 49493,
+        "targetPrice": 37500,
         "trimReasoning": "The Boxster S, with its 2.5-litre turbocharged flat-four engine, offers a significant power bump over the standard 2.0-litre model (350hp vs 300hp) without the much higher price tag of the GTS. It strikes an excellent balance between everyday usability and thrilling performance, making it the sweet spot for value and driving enjoyment. You get more standard equipment than the base model, and the larger engine feels more 'Porsche' for many enthusiasts."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Boxster (2.0L)",
           "priceNew": 46000,
-          "priceUsed": 43500
+          "priceUsed": 32950
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Boxster S (2.5L)",
           "priceNew": 56000,
-          "priceUsed": 49493
+          "priceUsed": 37500
         },
         {
           "features": [
@@ -83,35 +83,35 @@
           ],
           "name": "Boxster GTS (2.5L)",
           "priceNew": 65000,
-          "priceUsed": 58000
+          "priceUsed": 43950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2611.25,
+        "annualProjectedLoss": 1975,
         "curve": [
           {
             "percentage": 100,
-            "value": 49493,
+            "value": 37500,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 46028,
+            "value": 34850,
             "year": "2027"
           },
           {
             "percentage": 87,
-            "value": 43266,
+            "value": 32800,
             "year": "2028"
           },
           {
             "percentage": 83,
-            "value": 41103,
+            "value": 31150,
             "year": "2029"
           },
           {
             "percentage": 79,
-            "value": 39048,
+            "value": 29600,
             "year": "2030"
           }
         ],
@@ -123,7 +123,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 48995,
+          "price": 37100,
           "source": "AutoTrader",
           "title": "2020 Porsche 718 Boxster S 2.5 PDK",
           "url": "https://www.autotrader.co.uk/car-details/2020XXXXXXXXXXX"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 47950,
+          "price": 36350,
           "source": "Motors.co.uk Dealer",
           "title": "2019 Porsche 718 Boxster S 2.5 Manual",
           "url": "https://www.motors.co.uk/car-details/2019XXXXXXXXXXX"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 50500,
+          "price": 38250,
           "source": "Independent Dealer",
           "title": "2020 Porsche 718 Boxster S 2.5 PDK with Sport Chrono",
           "url": "https://www.independentdealer.co.uk/car-details/2020XXXXXXXXXXX"

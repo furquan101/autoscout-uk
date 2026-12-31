@@ -1,6 +1,6 @@
 # Audi RS6 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi RS6 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi RS6 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-rs6
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-rs6
 - **Target mileage**: 35,000
 –45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £65,000
+- **Target price**: £55,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Audi RS6 is an absolute beast of a car, blending supercar performance with t
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Audi RS6 Avant Performance with around 30,000-50,000 miles typically sells for around £65,000. This is a significant saving from its new price of over £100,000, representing excellent value for money. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but £65,000 is a solid target for a well-maintained example.
+As a rough estimate, a 2021 Audi RS6 Avant Performance with around 30,000-50,000 miles typically sells for around £55,000. This is a significant saving from its new price of over £100,000, representing excellent value for money. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but £55,000 is a solid target for a well-maintained example.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an RS6 isn't cheap, but you probably know that! Fuel costs will be high;
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| RS 6 Avant | £95,000 | £60,000 | 600bhp V8 engine; Quattro all-wheel drive; MMI Navigation Plus with touch response |
-| RS 6 Avant Performance | £105,000 | £65,000 | 630bhp V8 engine; RS sport exhaust system; Dynamic Ride Control (DRC) suspension (optional/standard on some) |
-| RS 6 Avant Vorsprung | £115,000 | £72,000 | All Performance features; Panoramic glass sunroof; Bang & Olufsen 3D sound system |
+| RS 6 Avant | £95,000 | £50,750 | 600bhp V8 engine; Quattro all-wheel drive; MMI Navigation Plus with touch response |
+| RS 6 Avant Performance | £105,000 | £55,000 | 630bhp V8 engine; RS sport exhaust system; Dynamic Ride Control (DRC) suspension (optional/standard on some) |
+| RS 6 Avant Vorsprung | £115,000 | £60,900 | All Performance features; Panoramic glass sunroof; Bang & Olufsen 3D sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £65,000 | 100% |
-| 2027 | £58,000 | 89.2% |
-| 2028 | £51,500 | 79.2% |
-| 2029 | £46,000 | 70.8% |
-| 2030 | £41,000 | 63.1% |
+| 2026 | £55,000 | 100% |
+| 2027 | £49,100 | 89.2% |
+| 2028 | £43,600 | 79.2% |
+| 2029 | £38,900 | 70.8% |
+| 2030 | £34,700 | 63.1% |
 
 Buying a 2021 RS6 in 2026 means you're letting the first owner take the biggest hit of depreciation. The car has already lost a significant chunk of its value, and while it will continue to depreciate, the curve flattens out. This makes it a 'sweet spot' for buyers looking to get into a high-performance car without suffering the initial rapid value loss.
 
-Total value lost since new: 36.9%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

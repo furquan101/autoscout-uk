@@ -1,161 +1,134 @@
 {
   "carName": "Nissan Leaf",
   "slug": "nissan-leaf-ze1",
-  "generationContext": "Gen 2 (2017\u2013present)",
-  "generatedAt": "2026-03-25T13:16:48.757Z",
-  "expiresAt": "2026-08-28T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "Gen 2 (2017–present)",
+  "generatedAt": "2026-11-24T13:47:00.965Z",
+  "expiresAt": "2027-04-02T13:47:00.965Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Nissan Leaf",
-      "year": 2019,
+      "year": 2020,
       "keyStats": {
-        "fuelType": "Electric",
+        "mpg": "Electric",
         "horsepower": "147 hp",
-        "mpg": "N/A",
-        "reliabilityScore": "Good (for 2018+ models with liquid-cooled battery)",
-        "safetyRating": "5 Stars (Euro NCAP 2017)"
+        "safetyRating": "5 stars (Euro NCAP 2017)",
+        "reliabilityScore": "Good (with battery health check)",
+        "fuelType": "Electric"
       },
       "recommendation": {
-        "alternatives": [
-          "Renault Zoe",
-          "MG4",
-          "VW ID.3"
-        ],
-        "bestValueYear": "2019",
-        "commonIssues": [
-          "While 2018+ models are stated to have liquid-cooled batteries and improved reliability, it's always wise to request a battery health check (State of Health or SoH) for any used EV to confirm its capacity.",
-          "Slower DC rapid charging speeds (up to 50kW) compared to newer EVs, which can mean longer stops on journeys.",
-          "The 40kWh battery might offer limited range for longer trips, especially in colder weather or at higher speeds."
-        ],
-        "idealMileage": "30,000\n\u201350,000 miles",
+        "bestValueYear": "2020",
         "idealTrim": "N-Connecta",
+        "idealMileage": "35,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Nissan Leaf (second generation, 2018 onwards) is a fantastic choice for an affordable, practical, and easy-to-drive electric car, especially if you're mostly doing city driving or shorter commutes. It's comfortable, surprisingly spacious, and offers a smooth, quiet ride. Crucially, the 2018+ models are stated to have upgraded to liquid cooling for the battery, making them significantly more reliable in terms of battery degradation compared to the earlier air-cooled versions. This makes a 2019 40kWh model a real sweet spot for value.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2019 Nissan Leaf 40kWh N-Connecta with around 30,000-50,000 miles typically sells for around \u00a39,500. The used EV market has softened considerably, making cars like the Leaf excellent value. You're getting a lot of electric car for your money, especially considering its original price. This price point reflects the depreciation it's already taken, offering a good entry into EV ownership.",
-        "runningCosts": "Running a Nissan Leaf is very cheap, especially if you can charge at home overnight. Using a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), you're looking at about 2.5p per mile, which works out to roughly \u00a3251 per year for 10,000 miles. On a standard home tariff (around 24.5p/kWh), it's about 6.8p per mile, or \u00a3684 per year. Public rapid chargers are much more expensive (19.4\u201323.6p/mile), so try to avoid relying on them daily. Road tax for EVs is free until April 2025, then it will be \u00a3195 per year. Insurance costs are generally moderate for a Leaf.",
-        "targetPrice": 9500,
-        "trimReasoning": "The N-Connecta trim offers the best balance of features and value. It adds some really useful upgrades over the entry-level Acenta, such as a 360-degree camera system, front and rear parking sensors, heated seats and steering wheel, and privacy glass. These features significantly enhance comfort and convenience without pushing the price up to the premium Tekna level, which often includes advanced driver aids like ProPILOT that not everyone needs or wants to pay extra for."
+        "targetPrice": 10500,
+        "modelReasoning": "The Nissan Leaf is a fantastic entry point into EV ownership, especially the second generation (2017 onwards). It's practical, easy to drive, and offers a decent amount of space for a family car. Choosing a 2020 model with the 40kWh battery gives you a good balance of usable range (around 120-140 real-world miles) and a much more affordable price point compared to newer EVs. The used EV market has softened considerably, making these great value right now. It's a solid choice for daily commutes and local trips.",
+        "trimReasoning": "The N-Connecta trim hits a sweet spot for value. It adds some really useful features over the base Acenta, like Nissan's ProPILOT assist (adaptive cruise control and lane keeping), front and rear parking sensors, and a 360-degree camera system, which are brilliant for city driving and parking. You get a much more premium feel without jumping to the top-spec Tekna, which often commands a higher price for features you might not necessarily need.",
+        "commonIssues": [
+          "Battery degradation: The Nissan Leaf uses an air-cooled battery, which can degrade faster than liquid-cooled alternatives, especially if frequently rapid-charged in hot weather (known as 'Rapidgate'). Always request a battery State of Health (SoH) check before buying. Reject any car below 75% SoH.",
+          "12V battery: Like many EVs, the traditional 12V battery can fail, leading to starting issues. Check its age and condition.",
+          "Infotainment glitches: Some owners report occasional freezing or slow responses from the infotainment system.",
+          "Suspension noise: Listen for any knocking or creaking from the suspension, particularly over bumps."
+        ],
+        "runningCosts": "Running a Nissan Leaf can be incredibly cheap, especially if you can charge at home on a smart EV tariff. At a standard home rate (24.5p/kWh), it's about 6.8p/mile, costing around £684 per year for 10,000 miles. Switch to a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), and that drops to just 2.5p/mile, or about £251 per year for 10,000 miles – a huge saving of over £400! Road tax is free until April 2025, after which it will be £195 per year. Insurance groups vary by trim, but typically fall into the 20-25 range, making it reasonably affordable.",
+        "alternatives": [
+          "Renault Zoe 52kWh (2020)",
+          "MG4 (2022)",
+          "Vauxhall Corsa-e (2021)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £10,500 for a 2020 Nissan Leaf N-Connecta with 35,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 45,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing",
-          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
-          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing",
+          "✅ EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "⚠️ Air-cooled battery — high degradation risk, battery health check essential"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Acenta (40kWh)",
+          "priceNew": 28000,
+          "priceUsed": 9750,
           "features": [
-            "8-inch touchscreen with Apple CarPlay/Android Auto",
-            "e-Pedal",
+            "8-inch infotainment with Apple CarPlay/Android Auto",
+            "Rear view camera",
+            "Automatic climate control",
             "Intelligent Cruise Control",
-            "Automatic climate control"
-          ],
-          "name": "Acenta",
-          "priceNew": 27000,
-          "priceUsed": 8500
+            "e-Pedal"
+          ]
         },
         {
+          "name": "N-Connecta (40kWh)",
+          "priceNew": 30000,
+          "priceUsed": 10500,
           "features": [
-            "All Acenta features plus:",
-            "360-degree Around View Monitor",
+            "ProPILOT Assist (adaptive cruise control, lane keeping)",
             "Front and rear parking sensors",
-            "Heated front and rear seats",
-            "Heated steering wheel",
-            "Privacy glass"
-          ],
-          "name": "N-Connecta",
-          "priceNew": 29000,
-          "priceUsed": 9500
+            "Intelligent Around View Monitor (360-degree camera)",
+            "Part-leatherette upholstery",
+            "Heated front seats and steering wheel"
+          ]
         },
         {
+          "name": "Tekna (40kWh)",
+          "priceNew": 32000,
+          "priceUsed": 11500,
           "features": [
-            "All N-Connecta features plus:",
-            "ProPILOT Assist (adaptive cruise control with lane keeping)",
             "Bose premium audio system",
             "Leather upholstery",
-            "LED headlights"
-          ],
-          "name": "Tekna",
-          "priceNew": 31000,
-          "priceUsed": 10500
+            "LED headlights with auto-levelling",
+            "ProPILOT Park (automatic parking assist)",
+            "Blind Spot Warning"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1125,
         "curve": [
           {
-            "percentage": 100,
-            "value": 9500,
-            "year": "2026"
+            "year": "2026",
+            "value": 10500,
+            "percentage": 100
           },
           {
-            "percentage": 84.2,
-            "value": 8000,
-            "year": "2027"
+            "year": "2027",
+            "value": 9600,
+            "percentage": 91.26
           },
           {
-            "percentage": 71.6,
-            "value": 6800,
-            "year": "2028"
+            "year": "2028",
+            "value": 8800,
+            "percentage": 83.61
           },
           {
-            "percentage": 61.1,
-            "value": 5800,
-            "year": "2029"
+            "year": "2029",
+            "value": 8100,
+            "percentage": 77.05
           },
           {
-            "percentage": 52.6,
-            "value": 5000,
-            "year": "2030"
+            "year": "2030",
+            "value": 7500,
+            "percentage": 71.58
           }
         ],
-        "sweetSpotReasoning": "Buying a 2019 Leaf now means you're picking it up after the steepest part of its depreciation curve. EVs, especially early models, lose a lot of value in their first few years. By buying a 3-5 year old model, you're letting the first owner take that big hit. While it will continue to depreciate, the rate should be more gradual, making it a more financially sensible purchase.",
-        "totalValueLostPercent": 47.4
+        "totalValueLostPercent": 28.42,
+        "annualProjectedLoss": 750,
+        "sweetSpotReasoning": "Buying a 2020 Nissan Leaf now means you're picking it up after the steepest part of its depreciation curve. EVs have seen significant price adjustments recently, so much of the initial value loss has already occurred. This makes it a smart purchase for long-term ownership, as the annual depreciation in absolute pounds is now much slower, offering better value retention over the next few years compared to buying new."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 9250,
-          "source": "AutoTrader",
-          "title": "2019 Nissan Leaf 40kWh N-Connecta 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/example1"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 9700,
-          "source": "Motors.co.uk Dealer",
-          "title": "2020 Nissan Leaf 40kWh N-Connecta Hatchback 5dr Electric Auto",
-          "url": "https://www.motors.co.uk/car-details/example2"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 8995,
-          "source": "Independent Dealer",
-          "title": "2019 Nissan Leaf 40kWh Acenta 5dr Electric Auto",
-          "url": "https://www.cargurus.co.uk/car-details/example3"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 45,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing",
-          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
-          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing",
+          "✅ EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "⚠️ Air-cooled battery — high degradation risk, battery health check essential"
         ]
       }
     }

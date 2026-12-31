@@ -1,77 +1,75 @@
 # Renault Clio — Used Car Buying Guide
 
-AutoScout's analysis of the Renault Clio on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Renault Clio on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/renault-clio
 
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: Iconic TCe 100
-- **Target mileage**: 30,000–45,000 miles
+- **Ideal trim**: Iconic
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,499
+- **Target price**: £9,500
 
 ## Why this model
 
-Look, I'm going to be straight with you: I really can't recommend the Renault Clio, especially if you're looking for a reliable and cost-effective used car in the UK. While it might look stylish and offer a decent interior, the Clio has a long-standing reputation for significant reliability issues, particularly with its electronics and automatic gearboxes. Owners frequently report frustrating electrical gremlins, from infotainment systems freezing to various warning lights appearing for no clear reason. The EDC automatic gearbox, in particular, has been a source of expensive headaches, often leading to jerky shifts or complete failure. These aren't minor fixes; they can quickly turn your 'bargain' into a money pit. The depreciation is also steeper than many rivals, meaning you'll lose more money when you eventually sell it. You're essentially buying into a higher risk of unexpected, costly repairs and a quicker loss of value.
+The Renault Clio is a fantastic supermini, especially the current generation (Mk5). It looks sharp, has a surprisingly upmarket interior for its class, and is comfortable for daily driving. It's also pretty economical to run, making it a smart choice for a used car.
 
 ## What you should pay
 
-The target price of £9,499 for a 2021 Iconic TCe 130 with 30-50k miles reflects the current market value, which is already significantly depreciated from new. However, this price doesn't account for the high likelihood of future repair costs. While it might seem like a good deal upfront, the total cost of ownership, including potential breakdowns and rapid depreciation, makes it a financially risky choice. Be prepared to haggle hard, as these cars can sit on forecourts due to their reputation.
+As a rough estimate, expect to pay around £9,500 for a 2021 Renault Clio Iconic with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-If you absolutely must buy a Clio, the 2021 model year of the current generation (Mk5) is generally a safer bet than older models, as some initial kinks might have been ironed out. The Iconic TCe 100 trim offers a good balance of features without being overly complex, and the TCe 100 engine is generally less stressed than the TCe 130, potentially reducing some engine-related risks. Avoid the EDC automatic gearbox if possible; a manual transmission will save you a lot of potential grief and expense.
+The Iconic trim hits a sweet spot. It comes with a decent amount of kit like a touchscreen infotainment system with Apple CarPlay/Android Auto, cruise control, and rear parking sensors, without pushing the price too high. It feels modern and well-equipped without being overly complex.
 
 ## What to check before you buy
 
-- Electrical gremlins (infotainment freezing, sensor failures, warning lights): £300-£800+
-- Automatic gearbox (EDC) issues (jerking, hesitation, complete failure): £1,500-£3,000+
-- Suspension components (bushes, shock absorbers) wearing out prematurely: £200-£500 per axle
-- Window regulators failing: £150-£300 per window
-- Engine sensor failures (e.g., oxygen sensor, camshaft position sensor): £100-£400
-- Turbocharger issues on TCe engines (loss of power, smoke): £800-£1,500+
+- Watch out for any glitches with the infotainment system (sometimes needs a restart).
+- Check for proper functioning of all electricals, especially climate control and window switches.
+- Listen for any unusual noises from the suspension over bumps.
+- Ensure the clutch feels smooth if it's a manual.
 
 ## Running costs
 
-Beyond standard servicing (which can be pricier at Renault main dealers), expect to budget a significant amount for unexpected repairs. Common electrical faults can range from £300 to £800+, while a major gearbox repair could easily hit £1,500-£3,000+. Even smaller items like window regulators or suspension bushes tend to fail more often than in more reliable rivals. Fuel economy is decent for a petrol supermini, but this is often overshadowed by the repair bills.
+Running a petrol Renault Clio is pretty affordable. You can expect real-world fuel economy of around 40-50 mpg, depending on the engine and how you drive. Road tax (VED) for a 2021 petrol model will be £180 per year. Insurance groups are generally low, typically ranging from group 3 to 15, making it quite cheap to insure for most drivers.
 
 ## Key stats
 
+- **Mpg**: 40-50 mpg
+- **Horsepower**: 90-130 hp
+- **Safety Rating**: 5-star Euro NCAP (2019)
+- **Reliability Score**: Good
 - **Fuel Type**: Petrol
-- **Horsepower**: 99-128 hp
-- **Mpg**: 39-44 mpg
-- **Reliability Score**: Poor
-- **Safety Rating**: 5-star (Euro NCAP)
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Play TCe 75 | £15,000 | £6,800 | 15-inch steel wheels; Manual air conditioning; DAB radio with Bluetooth |
-| Iconic TCe 100 | £18,000 | £8,500 | 16-inch alloy wheels; 7-inch touchscreen infotainment with Apple CarPlay/Android Auto; Rear parking sensors |
-| S Edition TCe 130 | £21,000 | £9,200 | 17-inch alloy wheels; 9.3-inch portrait touchscreen; Digital instrument cluster |
+| Play TCe 90 | £16,000 | £8,200 | 7-inch Easy Link touchscreen; DAB radio; Bluetooth |
+| Iconic TCe 90 | £18,000 | £9,500 | 7-inch Easy Link touchscreen with navigation; Apple CarPlay/Android Auto; Rear parking sensors |
+| RS Line TCe 130 | £21,000 | £10,800 | 9.3-inch Easy Link touchscreen with navigation; Sportier exterior styling; RS Line specific interior trim |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,499 | 0% |
-| 2027 | £8,074 | 15% |
-| 2028 | £7,105 | 25% |
-| 2029 | £6,253 | 34% |
-| 2030 | £5,502 | 42% |
+| 2026 | £9,500 | 0% |
+| 2027 | £8,500 | 10.52% |
+| 2028 | £7,700 | 18.83% |
+| 2029 | £7,000 | 26.31% |
+| 2030 | £6,400 | 32.62% |
 
-The Clio's depreciation curve is quite steep, especially in its early years. By 2026, a 2021 model has already lost a significant chunk of its value. While buying it at this point means you're past the initial steepest drop, its poor reliability reputation means it continues to depreciate faster than more dependable rivals. There isn't really a 'sweet spot' for value retention with the Clio; it's more about trying to minimise your losses.
+The Renault Clio, like most superminis, holds its value reasonably well after the initial few years. Buying a 3-4 year old model means you've let the first owner take the biggest depreciation hit. You can expect a steady, but not dramatic, drop in value over the next few years, making it a sensible long-term buy. The sweet spot for selling would likely be around the 6-7 year mark, before major maintenance costs might start to appear.
 
-Total value lost since new: 42.07%.
+Total value lost since new: 32.62%.
 
 ## Alternatives to consider
 
-- Toyota Yaris Hybrid
 - [Ford Fiesta](https://autoscout.fyi/cars/ford-fiesta.md)
-- [Skoda Fabia](https://autoscout.fyi/cars/skoda-fabia.md)
+- [Vauxhall Corsa](https://autoscout.fyi/cars/vauxhall-corsa.md)
+- [Volkswagen Polo](https://autoscout.fyi/cars/volkswagen-polo.md)
 
 ---
 

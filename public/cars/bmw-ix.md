@@ -1,6 +1,6 @@
 # BMW iX — Used Car Buying Guide
 
-AutoScout's analysis of the BMW iX on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW iX on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-ix
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-ix
 - **Ideal trim**: xDrive40
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £28,200
+- **Target price**: £43,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW iX is a fantastic choice if you're looking for a premium, comfortable, a
 
 ## What you should pay
 
-The used EV market has seen significant adjustments, and premium models like the iX have experienced substantial depreciation from new. While the average used EV price is around £28,200 for a 3-4 year old model, the iX, being a premium offering, still represents excellent value at this price point compared to its original cost. The market is still softening, so prices are competitive. This 2022 model, with its 71kWh usable liquid-cooled battery, offers a good balance of range and charging capability (up to 150kW DC). Expected battery degradation is around 1.8% per year, so a 2022 model should still have excellent battery health, typically around 91% State of Health by 2027.
+The used EV market has seen significant adjustments, and premium models like the iX have experienced substantial depreciation from new. While the average used EV price is around £43,000 for a 3-4 year old model, the iX, being a premium offering, still represents excellent value at this price point compared to its original cost. The market is still softening, so prices are competitive. This 2022 model, with its 71kWh usable liquid-cooled battery, offers a good balance of range and charging capability (up to 150kW DC). Expected battery degradation is around 1.8% per year, so a 2022 model should still have excellent battery health, typically around 91% State of Health by 2027.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ Running an iX can be very cost-effective, especially if you charge at home. Usin
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| xDrive40 Sport | £70,000 | £28,200 | 71kWh usable battery; 322 hp; 20-inch alloy wheels |
-| xDrive50 Sport | £90,000 | £32,000 | 105kWh usable battery; 523 hp; 21-inch alloy wheels |
-| M60 | £120,000 | £38,000 | 105kWh usable battery; 619 hp; 22-inch alloy wheels |
+| xDrive40 Sport | £70,000 | £43,000 | 71kWh usable battery; 322 hp; 20-inch alloy wheels |
+| xDrive50 Sport | £90,000 | £48,800 | 105kWh usable battery; 523 hp; 21-inch alloy wheels |
+| M60 | £120,000 | £57,950 | 105kWh usable battery; 619 hp; 22-inch alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,200 | 100% |
-| 2027 | £24,816 | 88% |
-| 2028 | £21,838 | 78% |
-| 2029 | £19,217 | 68% |
-| 2030 | £16,911 | 60% |
+| 2026 | £43,000 | 100% |
+| 2027 | £37,850 | 88% |
+| 2028 | £33,300 | 78% |
+| 2029 | £29,300 | 68% |
+| 2030 | £25,800 | 60% |
 
 Buying a 2022 BMW iX means you're acquiring the car after its initial steep depreciation phase, which is typical for new premium EVs. The biggest drop in value has already occurred, offering you a much better entry point. While it will continue to depreciate, the rate should be more gradual compared to buying new, making it a smart financial move for long-term ownership.
 

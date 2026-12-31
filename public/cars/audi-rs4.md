@@ -1,6 +1,6 @@
 # Audi RS4 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi RS4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi RS4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-rs4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-rs4
 - **Ideal trim**: RS4 Avant Carbon Black
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 3
-- **Target price**: £48,000
+- **Target price**: £40,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi RS4 Avant is a fantastic choice if you're looking for a car that blends
 
 ## What you should pay
 
-Based on the current UK market (February 2026), a 2021 Audi RS4 Avant with around 30,000-50,000 miles typically sells for around £48,000. This is a strong price point as the initial steep depreciation has already occurred. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras like the Carbon Black or Vorsprung packages. Be prepared to negotiate, but don't expect huge discounts on well-maintained examples.
+As a rough estimate, a 2021 Audi RS4 Avant with around 30,000-50,000 miles typically sells for around £40,500. This is a strong price point as the initial steep depreciation has already occurred. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras like the Carbon Black or Vorsprung packages. Be prepared to negotiate, but don't expect huge discounts on well-maintained examples.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an RS4 isn't cheap, but you know that going in! Fuel costs will be signi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| RS4 Avant | £65,000 | £42,000 | 2.9L Twin-Turbo V6 engine; Quattro all-wheel drive; RS Sport suspension |
-| RS4 Avant Carbon Black | £77,000 | £48,000 | All standard RS4 Avant features; 20-inch '5-arm-peak' design alloy wheels in gloss black; Black styling pack (grille, window surrounds, roof rails) |
-| RS4 Avant Vorsprung | £88,000 | £54,000 | All Carbon Black features; 20-inch '5-twin-spoke edge' design alloy wheels; RS Sport suspension with Dynamic Ride Control (DRC) |
+| RS4 Avant | £65,000 | £35,450 | 2.9L Twin-Turbo V6 engine; Quattro all-wheel drive; RS Sport suspension |
+| RS4 Avant Carbon Black | £77,000 | £40,500 | All standard RS4 Avant features; 20-inch '5-arm-peak' design alloy wheels in gloss black; Black styling pack (grille, window surrounds, roof rails) |
+| RS4 Avant Vorsprung | £88,000 | £45,550 | All Carbon Black features; 20-inch '5-twin-spoke edge' design alloy wheels; RS Sport suspension with Dynamic Ride Control (DRC) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £48,000 | 100% |
-| 2027 | £42,000 | 87.5% |
-| 2028 | £37,000 | 77.1% |
-| 2029 | £33,000 | 68.8% |
-| 2030 | £29,500 | 61.5% |
+| 2026 | £40,500 | 100% |
+| 2027 | £35,450 | 87.5% |
+| 2028 | £31,200 | 77.1% |
+| 2029 | £27,850 | 68.8% |
+| 2030 | £24,900 | 61.5% |
 
 Buying a 2021 RS4 in 2026 means you're past the steepest part of its depreciation curve. The initial big drops in value have already happened, so while it will continue to depreciate, the rate should be more gradual. This makes it a good time to buy if you plan to keep the car for a few years, as you'll lose less money proportionally than if you bought it new or nearly new.
 
-Total value lost since new: 38.5%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

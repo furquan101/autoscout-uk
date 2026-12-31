@@ -32,9 +32,9 @@
         "idealTrim": "Cooper S Sport",
         "maxOwners": 2,
         "modelReasoning": "The Mini Convertible is a fantastic choice if you're looking for a car that's genuinely fun to drive, stylish, and offers that open-top experience without breaking the bank. It's got that iconic Mini go-kart handling, a peppy engine, and it's surprisingly practical for a convertible. Plus, it holds its value pretty well, especially the sportier versions.",
-        "priceAnalysis": "Based on current UK market data for a 3-4 year old Mini Convertible Cooper S Sport (2021 model with 30-50k miles), you should aim to pay around \u00a316,700. Prices have softened slightly from their peak, so there's good value to be had. Be prepared to negotiate, especially if the car has higher mileage or minor cosmetic imperfections.",
+        "priceAnalysis": "As a rough estimate, you should aim to pay around \u00a315,000. Prices have softened slightly from their peak, so there's good value to be had. Be prepared to negotiate, especially if the car has higher mileage or minor cosmetic imperfections.",
         "runningCosts": "For a 2021 Cooper S Convertible, expect fuel costs of around 16 pence per mile, assuming 42 MPG and petrol at \u00a31.45/litre. Road tax (VED) will be \u00a3190 per year. Insurance can vary quite a bit depending on your age and postcode, but budget for \u00a3600-\u00a31000+ annually as it's a sporty model.",
-        "targetPrice": 16698,
+        "targetPrice": 15000,
         "trimReasoning": "The Cooper S Sport trim is the sweet spot for the Mini Convertible. You get the more powerful 2.0-litre engine, which makes it much more engaging to drive than the standard Cooper, but without the higher running costs and harder ride of the full-fat John Cooper Works. The 'Sport' pack usually adds nicer wheels, a more aggressive body kit, and often sportier interior touches, making it look and feel special without a huge price premium. It's the best balance of performance, style, and value."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Cooper",
           "priceNew": 22500,
-          "priceUsed": 13500
+          "priceUsed": 12150
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Cooper S",
           "priceNew": 26000,
-          "priceUsed": 16500
+          "priceUsed": 14800
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Cooper S Sport",
           "priceNew": 28500,
-          "priceUsed": 18000
+          "priceUsed": 16150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1184,
+        "annualProjectedLoss": 1063,
         "curve": [
           {
             "percentage": 0,
-            "value": 16698,
+            "value": 15000,
             "year": "2026"
           },
           {
             "percentage": 8,
-            "value": 15362,
+            "value": 13800,
             "year": "2027"
           },
           {
             "percentage": 15.36,
-            "value": 14133,
+            "value": 12700,
             "year": "2028"
           },
           {
             "percentage": 21.9,
-            "value": 13002,
+            "value": 11700,
             "year": "2029"
           },
           {
             "percentage": 28.36,
-            "value": 11962,
+            "value": 10750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mini Convertible like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new.",
-        "totalValueLostPercent": 28.36
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 16495,
+          "price": 14800,
           "source": "AutoTrader",
           "title": "2021 MINI Convertible 2.0 Cooper S Sport 2dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45200,
-          "price": 15990,
+          "price": 14350,
           "source": "Motors.co.uk",
           "title": "2021 MINI Convertible 2.0 Cooper S Sport 2dr Petrol",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32100,
-          "price": 17250,
+          "price": 15500,
           "source": "Independent Dealer",
           "title": "2021 MINI Convertible 2.0 Cooper S Sport Auto",
           "url": "https://www.cardealer.co.uk/car-details/202101011234567"

@@ -33,9 +33,9 @@
         "idealTrim": "Prime Premium",
         "maxOwners": 2,
         "modelReasoning": "The Smart Fortwo Electric is a fantastic choice if you primarily drive in the city. Its tiny footprint makes parking a breeze, and it's incredibly nimble in urban traffic. It's a pure electric car, so you get all the benefits of zero emissions and quiet driving. Smart is now a joint venture between Mercedes-Benz and Geely (China), with modern models designed in Germany and manufactured in China. This particular generation (pre-2023) was a German-built Mercedes product, known for its solid feel despite its size. It's not built for long journeys, but for nipping around town, it's hard to beat.",
-        "priceAnalysis": "At around \u00a35,500 for a 2022 model, the Smart Fortwo Electric offers incredible value as a second-hand city EV. The used EV market has seen significant price adjustments, making cars like this very affordable. While its range is limited (around 60-70 real-world miles from its 17.6kWh usable liquid-cooled battery), if that fits your daily commute, you're getting a very cheap entry into electric motoring. Always check the battery's State of Health (SoH) if possible, though liquid cooling helps mitigate rapid degradation (expect around 89% SoH at 5 years).",
+        "priceAnalysis": "At around \u00a36,250 for a 2022 model, the Smart Fortwo Electric offers incredible value as a second-hand city EV. The used EV market has seen significant price adjustments, making cars like this very affordable. While its range is limited (around 60-70 real-world miles from its 17.6kWh usable liquid-cooled battery), if that fits your daily commute, you're getting a very cheap entry into electric motoring. Always check the battery's State of Health (SoH) if possible, though liquid cooling helps mitigate rapid degradation (expect around 89% SoH at 5 years).",
         "runningCosts": "Running costs for the Smart Fortwo Electric are incredibly low, especially if you can charge at home. With a standard home electricity rate (24.5p/kWh), you're looking at about 6.5p per mile, or roughly \u00a3653 per year for 10,000 miles. If you have a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to a mere 2.4p per mile, costing only about \u00a3240 per year for 10,000 miles \u2013 a saving of over \u00a3400! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance groups for the Fortwo Electric typically range from 2 to 12, so it should be very affordable to insure.",
-        "targetPrice": 5500,
+        "targetPrice": 6250,
         "trimReasoning": "The 'Prime Premium' trim offers the best balance of features and value for the Smart Fortwo Electric. It adds desirable extras like a panoramic glass roof, heated seats, and a better infotainment system, making the urban driving experience much more comfortable and enjoyable without a significant jump in price compared to the 'Prime' or 'Passion' trims. These creature comforts really make a difference in a small city car."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Passion",
           "priceNew": 20000,
-          "priceUsed": 5000
+          "priceUsed": 5700
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Prime",
           "priceNew": 22000,
-          "priceUsed": 5500
+          "priceUsed": 6250
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Prime Premium",
           "priceNew": 24000,
-          "priceUsed": 6000
+          "priceUsed": 6800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 525,
+        "annualProjectedLoss": 600,
         "curve": [
           {
             "percentage": 0,
-            "value": 5500,
+            "value": 6250,
             "year": "2026"
           },
           {
             "percentage": 10.9,
-            "value": 4900,
+            "value": 5550,
             "year": "2027"
           },
           {
             "percentage": 21.8,
-            "value": 4300,
+            "value": 4900,
             "year": "2028"
           },
           {
             "percentage": 30.9,
-            "value": 3800,
+            "value": 4300,
             "year": "2029"
           },
           {
             "percentage": 38.2,
-            "value": 3400,
+            "value": 3850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Smart Fortwo Electric has already taken its biggest depreciation hit, especially with the recent shifts in the used EV market. Buying a 2022 model now means you're getting it at a point where its value will likely decline much slower in absolute terms. It's a great sweet spot for affordability and minimal future value loss, making it a smart long-term buy for city dwellers.",
-        "totalValueLostPercent": 38.2
+        "totalValueLostPercent": 74
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28500,
-          "price": 5295,
+          "price": 6000,
           "source": "AutoTrader",
           "title": "2022 Smart Fortwo Electric Prime 17.6kWh Auto 2dr",
           "url": "https://www.autotrader.co.uk/car-search?make=smart&model=fortwo%20electric&year-from=2022",
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 22000,
-          "price": 5750,
+          "price": 6550,
           "source": "Motors.co.uk",
           "title": "2022 Smart Fortwo Electric Prime Premium 17.6kWh Auto",
           "url": "https://www.motors.co.uk/car-search?make=smart&model=fortwo%20electric&year-from=2022",
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 4999,
+          "price": 5700,
           "source": "Independent Dealer",
           "title": "2022 Smart Fortwo Electric Passion 17.6kWh Auto",
           "url": "https://www.autotrader.co.uk/car-search?make=smart&model=fortwo%20electric&year-from=2022",

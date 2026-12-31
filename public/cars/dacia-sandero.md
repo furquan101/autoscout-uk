@@ -1,6 +1,6 @@
 # Dacia Sandero — Used Car Buying Guide
 
-AutoScout's analysis of the Dacia Sandero on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Dacia Sandero on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/dacia-sandero
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/dacia-sandero
 - **Ideal trim**: Comfort TCe 90
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,895
+- **Target price**: £6,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Dacia Sandero is a fantastic choice if you're looking for maximum bang for y
 
 ## What you should pay
 
-Based on current UK market data (Feb 2026), a 2021 Dacia Sandero Comfort TCe 90 with around 30-50k miles typically sells for around £8,895. This represents excellent value for money, as the Sandero holds its value surprisingly well for a budget car. You might find slightly cheaper basic models or pay a bit more for lower mileage or higher trims, but £8,895 is a solid target for a well-maintained example.
+As a rough estimate, a 2021 Dacia Sandero Comfort TCe 90 with around 30-50k miles typically sells for around £6,250. This represents excellent value for money, as the Sandero holds its value surprisingly well for a budget car. You might find slightly cheaper basic models or pay a bit more for lower mileage or higher trims, but £6,250 is a solid target for a well-maintained example.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Expect running costs to be very low. Fuel will be around 16-18 pence per mile, r
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Essential TCe 90 | £10,000 | £7,500 | DAB radio; Bluetooth; Electric front windows |
-| Comfort TCe 90 | £12,000 | £8,895 | 8-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; Rear parking sensors |
-| Expression TCe 90 | £13,500 | £10,000 | Automatic climate control; Keyless entry; Electric parking brake |
+| Essential TCe 90 | £10,000 | £5,250 | DAB radio; Bluetooth; Electric front windows |
+| Comfort TCe 90 | £12,000 | £6,250 | 8-inch touchscreen with Apple CarPlay/Android Auto; Air conditioning; Rear parking sensors |
+| Expression TCe 90 | £13,500 | £7,050 | Automatic climate control; Keyless entry; Electric parking brake |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,895 | 100% |
-| 2027 | £7,800 | 87.7% |
-| 2028 | £7,000 | 78.7% |
-| 2029 | £6,300 | 70.8% |
-| 2030 | £5,700 | 64.1% |
+| 2026 | £6,250 | 100% |
+| 2027 | £5,500 | 87.7% |
+| 2028 | £4,900 | 78.7% |
+| 2029 | £4,450 | 70.8% |
+| 2030 | £4,000 | 64.1% |
 
 Buying a 3-4 year old Dacia Sandero is a smart move for depreciation. The steepest drop in value has already occurred in its first few years. From this point, the Sandero tends to hold its value quite well for a budget car, meaning you won't lose a huge percentage of your purchase price over the next few years compared to buying new or a much younger used car.
 
-Total value lost since new: 35.9%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

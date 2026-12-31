@@ -1,6 +1,6 @@
 # Alpine A110 — Used Car Buying Guide
 
-AutoScout's analysis of the Alpine A110 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Alpine A110 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/alpine-a110
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/alpine-a110
 - **Ideal trim**: Pure
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £42,500
+- **Target price**: £34,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Alpine A110 is a fantastic choice if you're looking for a lightweight, agile
 
 ## What you should pay
 
-Based on current UK market trends for February 2026, a well-maintained 2021 Alpine A110 Pure with around 30,000-50,000 miles should be available for around £42,500. Prices can vary slightly based on specific mileage, condition, and optional extras, but this is a solid benchmark. The A110 has shown strong value retention, so you're not likely to see a massive drop in value in the short to medium term.
+As a rough estimate, a well-maintained 2021 Alpine A110 Pure with around 30,000-50,000 miles should be available for around £33,950. Prices can vary slightly based on specific mileage, condition, and optional extras, but this is a solid benchmark. The A110 has shown strong value retention, so you're not likely to see a massive drop in value in the short to medium term.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an A110 involves a few considerations. Fuel costs for its 40.9 MPG will 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pure | £47,000 | £42,500 | 17-inch alloy wheels; LED headlights; Sport seats |
-| Legende | £52,000 | £45,500 | 18-inch alloy wheels; Leather comfort seats; Focal audio system |
-| S | £59,000 | £49,000 | 292hp engine; Stiffer suspension; Larger Brembo brakes |
+| Pure | £47,000 | £34,000 | 17-inch alloy wheels; LED headlights; Sport seats |
+| Legende | £52,000 | £36,350 | 18-inch alloy wheels; Leather comfort seats; Focal audio system |
+| S | £59,000 | £39,150 | 292hp engine; Stiffer suspension; Larger Brembo brakes |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £42,548 | 0% |
-| 2027 | £40,421 | 5% |
-| 2028 | £38,400 | 9.8% |
-| 2029 | £36,480 | 14.3% |
-| 2030 | £34,656 | 18.6% |
+| 2026 | £34,000 | 0% |
+| 2027 | £32,300 | 5% |
+| 2028 | £30,700 | 9.8% |
+| 2029 | £29,150 | 14.3% |
+| 2030 | £27,700 | 18.6% |
 
 The Alpine A110 has a strong reputation for holding its value well, especially for a niche sports car. Its limited production numbers and unique appeal contribute to this. The depreciation curve shows a relatively gentle decline, losing around 5% of its value annually after the initial few years. This means you're buying into a car that's likely to retain a good chunk of its value, making it a more financially sound choice than many rivals.
 
-Total value lost since new: 18.6%.
+Total value lost since new: 28%.
 
 ## Alternatives to consider
 

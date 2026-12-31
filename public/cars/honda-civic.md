@@ -1,76 +1,73 @@
 # Honda Civic — Used Car Buying Guide
 
-AutoScout's analysis of the Honda Civic on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Honda Civic on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/honda-civic
 
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: SR
-- **Target mileage**: 40,000
-–50,000 miles
-- **Max previous owners**: 3
-- **Target price**: £13,999
+- **Ideal trim**: Elegance
+- **Target mileage**: 30,000–50,000 miles
+- **Max previous owners**: 2
+- **Target price**: £13,000
 
 ## Why this model
 
-The Honda Civic is a fantastic choice if you're looking for a reliable, practical, and surprisingly fun-to-drive car. Hondas are known for their bulletproof reliability, so you can expect fewer unexpected repair bills. It's also quite spacious for a family hatchback, offers good fuel economy, and has a reputation for holding its value well. It's a solid all-rounder that won't let you down.
+The Honda Civic is a fantastic choice if you're looking for a reliable, practical, and fuel-efficient family car. Hondas are known for their bulletproof engines and tend to go on for ages with proper care. It's comfortable, handles well, and has a surprisingly spacious interior for its class. Plus, running costs are generally low, which is always a bonus!
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Honda Civic 1.0 VTEC Turbo in a mid-range trim like SR or Elegance, with around 30,000-50,000 miles, typically sells for around £13,999. You might find slightly older models (2019-2020) for a bit less, or lower mileage/higher spec 2021 models for up to £15,500. Always be ready to negotiate a few hundred pounds off the asking price, especially if you find any minor imperfections.
+As a rough estimate, expect to pay around £13,000 for a 2021 Honda Civic Elegance with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The SR trim (or Elegance, which is often very similar) hits the sweet spot for value. It comes with a good array of features like a 7-inch touchscreen infotainment system with Apple CarPlay/Android Auto, dual-zone climate control, parking sensors, and a rearview camera, without pushing the price up too much. You get a lot of comfort and tech without paying for the top-tier luxuries of the EX trim that you might not really need. It's the best balance of features and cost-effectiveness.
+The Elegance trim hits a real sweet spot. It comes with a good amount of kit like climate control, parking sensors, and a decent infotainment system, without pushing the price up too much. You get plenty of comfort and tech without paying for the top-tier luxuries you might not need. The 1.0 VTEC Turbo engine is surprisingly nippy and very economical for daily driving.
 
 ## What to check before you buy
 
-- Infotainment system glitches (often fixed with software updates)
-- Some reports of AC condenser issues (less common)
-- Minor electrical gremlins
-- Rear suspension noise (rare)
-- Brake judder (can be warped discs)
+- While generally very reliable, keep an eye out for a few things. Some owners have reported issues with the air conditioning condenser, which can be expensive to fix if it fails.
+- Also, check the infotainment system for any glitches or slow responses.
+- Listen for any unusual noises from the suspension, especially over bumps, and ensure all electricals work as they should. Always check for a full service history.
 
 ## Running costs
 
-For a 1.0 VTEC Turbo petrol model, running costs are quite reasonable. Fuel will be around £0.13 per mile, assuming 50 mpg and petrol at £1.45/litre. Road tax (VED) for a 2021 model is £180 per year. Insurance costs vary wildly depending on your personal circumstances, but expect to pay anywhere from £400-£800 annually for a Civic. Overall, it's a very economical car to own.
+Running a 1.0 VTEC Turbo Civic is pretty affordable. You can expect real-world fuel economy of around 45-55 mpg, which is great for a petrol family car. Road tax (VED) for a 2021 model with 118 g/km CO2 will be around £190 per year. Insurance groups for the 1.0 VTEC Turbo Elegance typically fall into groups 15-20, so it's usually quite reasonable, but always get a quote specific to you.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
-- **Horsepower**: 126 hp
 - **Mpg**: 45-55 mpg
+- **Horsepower**: 126 hp
+- **Safety Rating**: 5-star Euro NCAP (2017)
 - **Reliability Score**: Excellent
-- **Safety Rating**: 5 stars (Euro NCAP 2017)
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £20,500 | £11,500 | DAB radio; Bluetooth; Climate control |
-| SR | £22,500 | £13,000 | 7-inch touchscreen with Apple CarPlay/Android Auto; Dual-zone climate control; Parking sensors (front and rear) |
-| EX | £24,500 | £14,500 | Leather upholstery; Heated front seats; LED headlights |
+| SE 1.0 VTEC Turbo | £20,500 | £11,900 | DAB radio; Bluetooth; Climate control |
+| Elegance 1.0 VTEC Turbo | £22,500 | £13,000 | 7-inch Honda CONNECT touchscreen; Apple CarPlay/Android Auto; Front and rear parking sensors |
+| EX 1.0 VTEC Turbo | £25,000 | £14,650 | Leather upholstery; Heated front seats; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,999 | 0% |
-| 2027 | £12,500 | 10.7% |
-| 2028 | £11,000 | 21.3% |
-| 2029 | £9,800 | 30% |
-| 2030 | £8,500 | 39.3% |
+| 2026 | £13,000 | 0% |
+| 2027 | £12,050 | 7.14% |
+| 2028 | £11,150 | 14.28% |
+| 2029 | £10,200 | 21.42% |
+| 2030 | £9,300 | 28.57% |
 
-The 2021 model year is a great sweet spot because the initial steep depreciation from new has already been absorbed by the first owner. You're getting a relatively modern car with up-to-date tech and safety features, but at a significantly reduced price. Honda Civics tend to hold their value well compared to some rivals, so while it will continue to depreciate, the biggest hit is already out of the way.
+The Honda Civic holds its value pretty well, especially compared to some rivals. You're buying it at a point where the steepest part of its depreciation curve has already passed. Expect a steady, but not dramatic, drop in value over the next few years. This means you won't lose a huge chunk of money when it comes time to sell, making it a smart long-term buy.
 
-Total value lost since new: 39.3%.
+Total value lost since new: 28.57%.
 
 ## Alternatives to consider
 
-- [Volkswagen Golf](https://autoscout.fyi/cars/volkswagen-golf.md)
-- [Ford Focus](https://autoscout.fyi/cars/ford-focus.md)
+- [Toyota Corolla](https://autoscout.fyi/cars/toyota-corolla.md)
+- [Mazda 3](https://autoscout.fyi/cars/mazda-3.md)
 - [Skoda Octavia](https://autoscout.fyi/cars/skoda-octavia.md)
 
 ---

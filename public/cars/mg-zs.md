@@ -1,6 +1,6 @@
 # MG ZS — Used Car Buying Guide
 
-AutoScout's analysis of the MG ZS on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG ZS on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-zs
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-zs
 - **Ideal trim**: Excite
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,000
+- **Target price**: £9,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-zs
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 MG ZS 1.5 Excite with 30,000-50,000 miles typically sells for around £11,000. Prices can vary by ±15% depending on condition, exact mileage, and optional extras. This makes it a very competitive option in the compact SUV segment, offering a lot of car for your money compared to rivals.
+As a rough estimate, a 2021 MG ZS 1.5 Excite with 30,000-50,000 miles typically sells for around £9,250. Prices can vary by ±15% depending on condition, exact mileage, and optional extras. This makes it a very competitive option in the compact SUV segment, offering a lot of car for your money compared to rivals.
 
 ## Which trim to buy
 
@@ -45,23 +45,23 @@ Expect running costs for the 1.5L petrol model to be reasonable. Fuel costs will
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £16,500 | £9,500 | 16-inch alloy wheels; Bluetooth connectivity; Electric windows |
-| Excite | £17,800 | £11,000 | 8-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
-| Exclusive | £19,500 | £12,500 | 9-inch touchscreen with sat-nav; 360-degree parking camera; Heated front seats |
+| SE | £16,500 | £8,000 | 16-inch alloy wheels; Bluetooth connectivity; Electric windows |
+| Excite | £17,800 | £9,250 | 8-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Exclusive | £19,500 | £10,500 | 9-inch touchscreen with sat-nav; 360-degree parking camera; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,000 | 0% |
-| 2027 | £9,570 | 13% |
-| 2028 | £8,421 | 23.4% |
-| 2029 | £7,579 | 31.1% |
-| 2030 | £6,821 | 38% |
+| 2026 | £9,250 | 0% |
+| 2027 | £8,050 | 13% |
+| 2028 | £7,100 | 23.4% |
+| 2029 | £6,350 | 31.1% |
+| 2030 | £5,750 | 38% |
 
 The MG ZS, like many budget-friendly SUVs, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model like the 2021 version means someone else has absorbed the initial big drop. From this point, depreciation slows down, offering a more stable ownership period. It's a good car to buy and hold for a few years without losing a huge percentage of its value.
 
-Total value lost since new: 38%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

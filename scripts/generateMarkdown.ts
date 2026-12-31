@@ -73,7 +73,7 @@ const buildCarMarkdown = (carName: string, slug: string, report: CacheReport | n
   const lines: string[] = [];
   lines.push(`# ${carName} — Used Car Buying Guide`);
   lines.push('');
-  lines.push(`AutoScout's analysis of the ${carName} on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.`);
+  lines.push(`AutoScout's analysis of the ${carName} on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.`);
   lines.push('');
   lines.push(`Live interactive report: ${url}`);
   lines.push('');
@@ -275,7 +275,7 @@ const writeLlmsTxt = () => {
   const sections: string[] = [];
   sections.push('# AutoScout');
   sections.push('');
-  sections.push("> AutoScout is the UK's AI-powered used car buying guide. For every model we publish: best year to buy, ideal trim, target price, common faults, running costs, and a 5-year depreciation forecast. Backed by 33 million DVSA MOT records, current AutoTrader pricing, and CAP/Glass's Guide depreciation logic.");
+  sections.push("> AutoScout is the UK's AI-powered used car buying guide. For every model we publish: best year to buy, ideal trim, target price, common faults, running costs, and a 5-year depreciation forecast. Backed by 33 million DVSA MOT records, with rough price estimates.");
   sections.push('');
   sections.push('## Start here');
   sections.push('');

@@ -1,6 +1,6 @@
 # SEAT Ateca — Used Car Buying Guide
 
-AutoScout's analysis of the SEAT Ateca on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the SEAT Ateca on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-ateca
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-ateca
 - **Ideal trim**: FR
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,750
+- **Target price**: £14,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Seat Ateca is a fantastic choice if you're looking for a practical, stylish,
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Seat Ateca FR 1.5 TSI with around 30,000-50,000 miles should realistically cost you around £15,750. Prices have softened a bit since the pandemic peaks, so you're getting good value now. Be prepared to pay a little more for lower mileage or premium colours, and slightly less for higher mileage or less popular specifications. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk.
+As a rough estimate, a 2021 Seat Ateca FR 1.5 TSI with around 30,000-50,000 miles should realistically cost you around £14,500. Prices have softened a bit since the pandemic peaks, so you're getting good value now. Be prepared to pay a little more for lower mileage or premium colours, and slightly less for higher mileage or less popular specifications. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 1.5 TSI petrol Ateca, you're looking at decent running costs. Fuel economy
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Technology | £24,500 | £13,000 | 17-inch alloy wheels; 8-inch touchscreen infotainment; DAB radio |
-| FR | £27,500 | £15,000 | 18-inch 'Performance' alloy wheels; Sportier FR styling kit; Full LED headlights |
-| Xcellence Lux | £30,000 | £16,500 | 19-inch 'Exclusive' alloy wheels; Leather upholstery; Heated front seats |
+| SE Technology | £24,500 | £11,950 | 17-inch alloy wheels; 8-inch touchscreen infotainment; DAB radio |
+| FR | £27,500 | £13,800 | 18-inch 'Performance' alloy wheels; Sportier FR styling kit; Full LED headlights |
+| Xcellence Lux | £30,000 | £15,200 | 19-inch 'Exclusive' alloy wheels; Leather upholstery; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,750 | 100% |
-| 2027 | £14,000 | 89% |
-| 2028 | £12,500 | 80% |
-| 2029 | £11,250 | 72% |
-| 2030 | £10,000 | 64% |
+| 2026 | £14,500 | 100% |
+| 2027 | £12,900 | 89% |
+| 2028 | £11,500 | 80% |
+| 2029 | £10,350 | 72% |
+| 2030 | £9,200 | 64% |
 
 Buying a 3-4 year old Ateca like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying now, you're letting the first owner take that hit. From here on, the depreciation curve flattens out, meaning you'll lose less money each year compared to buying new. It's a great sweet spot for getting a modern car without the new car price tag.
 
-Total value lost since new: 36%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

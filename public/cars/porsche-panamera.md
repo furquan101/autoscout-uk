@@ -1,6 +1,6 @@
 # Porsche Panamera — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche Panamera on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche Panamera on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-panamera
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-panamera
 - **Ideal trim**: 4S E-Hybrid
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £54,970
+- **Target price**: £53,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche Panamera is a fantastic choice if you're looking for a luxury saloon
 
 ## What you should pay
 
-At around £54,970 for a 2021 4S E-Hybrid with 30-50k miles, you're getting a huge amount of car for your money compared to its original new price. These cars depreciate significantly in their first few years, making a 3-5 year old model a real sweet spot for value. While it's still a substantial investment, it's a fraction of the cost of a new one and offers a premium experience that few cars can match at this price point.
+At around £53,500 for a 2021 4S E-Hybrid with 30-50k miles, you're getting a huge amount of car for your money compared to its original new price. These cars depreciate significantly in their first few years, making a 3-5 year old model a real sweet spot for value. While it's still a substantial investment, it's a fraction of the cost of a new one and offers a premium experience that few cars can match at this price point.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running a Panamera, even a hybrid, isn't cheap, but the E-Hybrid does offer some
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Panamera 4 (2019-2020) | £78,000 | £44,000 | 3.0L V6 Turbo engine; PDK automatic gearbox; Leather interior |
-| Panamera 4S (2019-2020) | £93,000 | £52,000 | 2.9L V6 Twin-Turbo engine; PDK automatic gearbox; Adaptive air suspension |
-| Panamera GTS (2019-2020) | £112,000 | £65,000 | 4.0L V8 Twin-Turbo engine; PDK automatic gearbox; Sport Design package |
+| Panamera 4 (2019-2020) | £78,000 | £42,800 | 3.0L V6 Turbo engine; PDK automatic gearbox; Leather interior |
+| Panamera 4S (2019-2020) | £93,000 | £50,600 | 2.9L V6 Twin-Turbo engine; PDK automatic gearbox; Adaptive air suspension |
+| Panamera GTS (2019-2020) | £112,000 | £63,250 | 4.0L V8 Twin-Turbo engine; PDK automatic gearbox; Sport Design package |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £54,970 | 100% |
-| 2027 | £48,000 | 87% |
-| 2028 | £42,000 | 76% |
-| 2029 | £37,000 | 67% |
-| 2030 | £33,000 | 60% |
+| 2026 | £53,500 | 100% |
+| 2027 | £46,700 | 87% |
+| 2028 | £40,900 | 76% |
+| 2029 | £36,000 | 67% |
+| 2030 | £32,100 | 60% |
 
 Buying a Panamera that's 3-5 years old, like the 2021 model, is the smart move. These cars take a huge hit in value during their first few years, so you're letting the first owner absorb the steepest depreciation. From this point onwards, the depreciation curve flattens out considerably, meaning you'll lose less money each year compared to buying new or nearly new.
 

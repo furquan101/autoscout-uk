@@ -1,160 +1,130 @@
 {
   "carName": "Ford Puma",
   "slug": "ford-puma-gen1",
-  "generationContext": "First Generation (1997\u20132002)",
-  "generatedAt": "2026-03-25T07:48:24.232Z",
-  "expiresAt": "2026-08-29T21:18:17.128218Z",
+  "generationContext": "First Generation (1997–2002)",
+  "generatedAt": "2026-11-21T16:48:36.530Z",
+  "expiresAt": "2027-03-31T16:48:36.530Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Puma",
-      "year": 2000,
+      "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "90-123 hp",
-        "mpg": "35-45 mpg",
-        "reliabilityScore": "Good for its age, but age-related issues are common",
-        "safetyRating": "Not officially rated by Euro NCAP, typical for late 90s small cars"
+        "mpg": "40-46 mpg",
+        "horsepower": "125 hp",
+        "safetyRating": "5-star Euro NCAP",
+        "reliabilityScore": "Good",
+        "fuelType": "Mild Hybrid"
       },
       "recommendation": {
-        "alternatives": [
-          "Mazda MX-5 (Mk2)",
-          "Toyota Celica (Gen 7)",
-          "Vauxhall Tigra"
-        ],
-        "bestValueYear": "2000",
+        "bestValueYear": "2021",
+        "idealTrim": "ST-Line X",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 12500,
+        "modelReasoning": "The Ford Puma is a fantastic choice if you're looking for a compact crossover that's genuinely fun to drive, looks sharp, and offers good practicality. It's based on the Fiesta, so it handles really well, and the mild-hybrid engines are efficient. The 'MegaBox' under the boot floor is a clever touch for extra storage too!",
+        "trimReasoning": "The ST-Line X trim hits a sweet spot. You get all the sporty looks of the ST-Line with bigger wheels, a sportier suspension, and a great interior, but it adds loads of extra kit like a B&O sound system, privacy glass, and a digital instrument cluster, all without a huge jump in price. It feels premium without being overly expensive to buy or run.",
         "commonIssues": [
-          "Rust, especially on rear arches, sills, and subframe",
-          "Cam belt failure (critical on 1.7L VCT if not replaced on schedule)",
-          "Coil pack failures leading to misfires",
-          "ABS sensor faults",
-          "Power steering pump leaks",
-          "Seizing rear brake calipers"
+          "Keep an eye out for potential issues with the 12V mild-hybrid battery, which some owners have reported needing replacement.",
+          "Check the infotainment system for any glitches or slow responses.",
+          "Listen for any unusual noises from the suspension, especially over bumps, as some early models had minor issues.",
+          "Always check for a full service history."
         ],
-        "idealMileage": "80,000\u2013120,000 miles",
-        "idealTrim": "1.7 VCT",
-        "maxOwners": 5,
-        "modelReasoning": "The first-generation Ford Puma (1997-2002) is a fantastic little car that's becoming a modern classic. It's renowned for its brilliant handling and engaging driving experience, often described as one of the best front-wheel-drive chassis ever made. It's a fun, affordable coupe that's relatively simple to maintain, making it a great choice if you're looking for something with character that won't break the bank. Just be aware that as an older car, it will have age-related wear and tear.",
-        "priceAnalysis": "For a classic Puma, prices are quite low compared to newer cars, but good examples, especially the desirable 1.7 VCT, are starting to hold or even slightly increase in value. You're looking at a sweet spot where depreciation has largely bottomed out. While the modern Puma crossover is around \u00a312,000-\u00a315,000, the classic Puma is in a completely different price bracket. Expect to pay more for well-maintained, lower mileage examples, particularly the 1.7 VCT engine.",
-        "runningCosts": "Fuel costs for a 1.7L petrol Puma will be around 15-18p per mile, depending on current petrol prices and your driving style. Road tax (VED) for cars of this age is typically based on engine size or CO2 emissions, often falling into the \u00a3200-\u00a3300 per year bracket. Insurance will vary greatly depending on your age, driving history, and location, but it's generally in a lower group (around 15-20) for the 1.7 VCT model. Maintenance costs can be reasonable if you find a well-looked-after example, but budget for potential age-related repairs like rust treatment or suspension components.",
-        "targetPrice": 2500,
-        "trimReasoning": "The 1.7 VCT (Variable Cam Timing) engine is by far the most sought-after and offers the best driving experience. It's punchy, rev-happy, and perfectly complements the Puma's superb chassis. While the 1.4 and 1.6 are fine, the 1.7 VCT transforms the car into a truly special driver's machine. Look for models like the Thunder or Millennium editions if you want a bit more kit, but the standard 1.7 VCT is the one to go for."
+        "runningCosts": "The 1.0 EcoBoost mild-hybrid engine is pretty affordable to run, typically giving you 40-46 mpg in real-world driving. Road tax for a 2021 model is £180 per year. Insurance-wise, the ST-Line X usually sits in groups 12-18, which is reasonable for a car of this type. Servicing costs are generally competitive for a Ford.",
+        "alternatives": [
+          "Nissan Juke",
+          "Vauxhall Mokka",
+          "Peugeot 2008"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £12,500 for a 2021 Ford Puma ST-Line X with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Titanium",
+          "priceNew": 22000,
+          "priceUsed": 11050,
           "features": [
-            "1.4L 16V engine",
-            "Power steering",
-            "Electric windows",
-            "Central locking",
-            "Driver's airbag"
-          ],
-          "name": "1.4i 16V",
-          "priceNew": 12000,
-          "priceUsed": 1200
+            "17-inch alloy wheels",
+            "Manual air conditioning",
+            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Rear parking sensors"
+          ]
         },
         {
+          "name": "ST-Line",
+          "priceNew": 23000,
+          "priceUsed": 12050,
           "features": [
-            "1.6L 16V engine",
-            "Air conditioning",
-            "Alloy wheels",
-            "Front fog lights",
-            "Passenger airbag"
-          ],
-          "name": "1.6i 16V",
-          "priceNew": 13500,
-          "priceUsed": 1800
+            "17-inch ST-Line alloy wheels",
+            "Sport suspension",
+            "Flat-bottomed steering wheel",
+            "Projector headlights",
+            "Wireless charging pad"
+          ]
         },
         {
+          "name": "ST-Line X",
+          "priceNew": 24000,
+          "priceUsed": 12500,
           "features": [
-            "1.7L VCT 16V engine",
-            "Sports seats",
-            "Traction control (later models)",
-            "ABS",
-            "Unique alloy wheels"
-          ],
-          "name": "1.7i 16V VCT",
-          "priceNew": 15000,
-          "priceUsed": 2500
+            "18-inch alloy wheels",
+            "B&O premium sound system",
+            "Privacy glass",
+            "Digital instrument cluster",
+            "Automatic climate control"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 0,
         "curve": [
           {
-            "percentage": 100,
-            "value": 2500,
-            "year": "2026"
+            "year": "2026",
+            "value": 12500,
+            "percentage": 0
           },
           {
-            "percentage": 104,
-            "value": 2600,
-            "year": "2027"
+            "year": "2027",
+            "value": 11550,
+            "percentage": 7.5
           },
           {
-            "percentage": 108,
-            "value": 2700,
-            "year": "2028"
+            "year": "2028",
+            "value": 10750,
+            "percentage": 6.9
           },
           {
-            "percentage": 112,
-            "value": 2800,
-            "year": "2029"
+            "year": "2029",
+            "value": 9950,
+            "percentage": 7.5
           },
           {
-            "percentage": 116,
-            "value": 2900,
-            "year": "2030"
+            "year": "2030",
+            "value": 9250,
+            "percentage": 7.1
           }
         ],
-        "sweetSpotReasoning": "The Ford Puma (first generation) has already gone through its major depreciation curve. It's now entering the realm of modern classics, meaning well-maintained examples, especially the desirable 1.7 VCT, are likely to hold or even slightly increase in value over the next few years. Buying now means you're getting it at or near its lowest value point, making it a smart purchase for long-term enjoyment and minimal financial loss.",
-        "totalValueLostPercent": 0
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 813,
+        "sweetSpotReasoning": "Buying a Ford Puma at 3-4 years old means you've let the first owner take the biggest hit on depreciation. These cars tend to hold their value reasonably well after the initial drop, especially popular trims like the ST-Line X. You'll get a modern, well-equipped car for a significantly lower price than new, and its value should stabilise nicely over the next few years, making it a smart buy."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 98000,
-          "price": 2250,
-          "source": "AutoTrader",
-          "title": "2000 Ford Puma 1.7 VCT, FSH, New MOT",
-          "url": "https://www.autotrader.co.uk/car-details/ford-puma-2000-birmingham"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 115000,
-          "price": 1895,
-          "source": "Motors.co.uk",
-          "title": "1999 Ford Puma 1.7 VCT, Good Runner",
-          "url": "https://www.motors.co.uk/car-details/ford-puma-1999-manchester"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 85000,
-          "price": 2995,
-          "source": "Independent Dealer",
-          "title": "2001 Ford Puma 1.7 VCT Millennium Edition, Low Miles",
-          "url": "https://www.independentdealer.co.uk/car-details/ford-puma-2001-bristol"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

@@ -33,9 +33,9 @@
         "idealTrim": "Luxury",
         "maxOwners": 1,
         "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Omoda only arrived in the UK in 2024, so we have fewer MOT tests and less resale history than established brands. The Omoda E5 is a compelling new electric SUV from Chery, a major global automotive player. It comes with a reassuring 6-year/150,000-mile battery warranty, which is longer than many rivals and shows confidence in its liquid-cooled 49.9kWh battery. While UK-specific reliability data is scarce, Chery's presence in other European markets like Norway and the Netherlands suggests broadly positive owner feedback. Being part of a globally scaled brand like Chery (China's #1 EV brand) also bodes well for parts supply and service network growth in the long run. It's a stylish and practical compact EV that offers a lot of tech for the money.",
-        "priceAnalysis": "The Omoda E5 is a new entrant to the UK market, so its used pricing is subject to higher uncertainty. Based on the average used EV market in Q4 2025 and accounting for the new brand's initial depreciation, you should expect to pay around \u00a319,000-\u00a324,000 for a 2025 'Luxury' trim with 10,000-20,000 miles. This price range includes a \u00b120% uncertainty band due to the limited historical data. The initial depreciation on new brands can be quite steep, making a nearly-new 2025 model a potentially good value buy if you're comfortable with the brand's newness to the UK.",
+        "priceAnalysis": "The Omoda E5 is a new entrant to the UK market, so its used pricing is subject to higher uncertainty. Based on the average used EV market in Q4 2025 and accounting for the new brand's initial depreciation, you should expect to pay around \u00a321,400-\u00a327,000 for a 2025 'Luxury' trim with 10,000-20,000 miles. This price range includes a \u00b120% uncertainty band due to the limited historical data. The initial depreciation on new brands can be quite steep, making a nearly-new 2025 model a potentially good value buy if you're comfortable with the brand's newness to the UK.",
         "runningCosts": "Running an Omoda E5 can be very affordable, especially if you charge at home on a smart EV tariff. With a real-world efficiency of around 3 miles per kWh: on a standard home rate (24.5p/kWh), it's about 8.1p/mile, costing roughly \u00a3810 per year for 10,000 miles. However, with a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to about 3p/mile, costing only around \u00a3297 per year for 10,000 miles \u2013 a saving of \u00a3513 annually! Road tax for EVs is free until April 2025, then it will be \u00a3195 per year. Insurance costs will be moderate, but it's always worth getting several quotes as new models can sometimes have slightly higher premiums due to parts availability.",
-        "targetPrice": 20000,
+        "targetPrice": 22500,
         "trimReasoning": "The 'Luxury' trim hits a sweet spot for the Omoda E5. It offers a fantastic balance of desirable features like dual 10.25-inch screens, heated front seats, a 360-degree camera, and adaptive cruise control, which significantly enhance comfort and safety. You get a premium feel and advanced technology without jumping to the top-tier price of the 'Sport' model, making it the best value for money."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "Comfort",
           "priceNew": 28000,
-          "priceUsed": 18000
+          "priceUsed": 20250
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Luxury",
           "priceNew": 30000,
-          "priceUsed": 20000
+          "priceUsed": 22500
         },
         {
           "features": [
@@ -89,47 +89,47 @@
           ],
           "name": "Sport",
           "priceNew": 32000,
-          "priceUsed": 22000
+          "priceUsed": 24750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1725,
+        "annualProjectedLoss": 1938,
         "curve": [
           {
             "percentage": 100,
-            "value": 20000,
+            "value": 22500,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 17000,
+            "value": 19150,
             "year": "2027"
           },
           {
             "percentage": 76.5,
-            "value": 15300,
+            "value": 17200,
             "year": "2028"
           },
           {
             "percentage": 70.4,
-            "value": 14080,
+            "value": 15850,
             "year": "2029"
           },
           {
             "percentage": 65.5,
-            "value": 13100,
+            "value": 14750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 1-year-old Omoda E5 (like a 2025 model in 2026) means someone else has taken the steepest initial depreciation hit, which is common for new brands entering the market. The value loss then slows down considerably, making it a more stable hold for the next 3-4 years. Selling around 2029-2030 (when the car is 4-5 years old) would likely see it retain around 65% of its initial used value, which is a decent retention rate for an EV from a newer brand after the initial drop.",
-        "totalValueLostPercent": 34.5
+        "totalValueLostPercent": 25
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 12500,
-          "price": 19500,
+          "price": 21950,
           "source": "AutoTrader",
           "title": "2025 Omoda E5 Luxury 49.9kWh Auto 5dr Electric SUV",
           "url": "https://www.autotrader.co.uk/car-details/202501011234567"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 18000,
-          "price": 18995,
+          "price": 21350,
           "source": "Motors.co.uk",
           "title": "2025 Omoda E5 Comfort 49.9kWh Electric",
           "url": "https://www.motors.co.uk/car-details/202501011234568"
@@ -147,7 +147,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 9800,
-          "price": 21500,
+          "price": 24200,
           "source": "Independent Dealer",
           "title": "2025 Omoda E5 Luxury 49.9kWh Auto - Low Mileage",
           "url": "https://www.independentdealer.co.uk/car-details/202501011234569"

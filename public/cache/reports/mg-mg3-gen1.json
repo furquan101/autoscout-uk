@@ -33,9 +33,9 @@
         "idealTrim": "Excite",
         "maxOwners": 2,
         "modelReasoning": "The MG3 is a fantastic budget-friendly supermini, offering a lot of car for your money. It's practical, surprisingly spacious for its class, and generally cheap to run. While it's not the most refined or dynamic drive, it gets the job done reliably and comes with a decent amount of kit, especially in the mid-range trims. It's a solid choice if you need dependable transport without breaking the bank. Just be aware that its 3-star Euro NCAP safety rating from 2014 isn't as high as some newer rivals.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 MG3 1.5 VTi-TECH Excite with around 30,000-50,000 miles typically sells for around \u00a38,499. Prices can vary by \u00a3500-\u00a31,000 depending on exact mileage, condition, and optional extras. You might find slightly older 2019-2020 models for \u00a37,000-\u00a38,000, or very low mileage 2022 models pushing \u00a39,500.",
+        "priceAnalysis": "As a rough estimate, a 2021 MG3 1.5 VTi-TECH Excite with around 30,000-50,000 miles typically sells for around \u00a37,000. Prices can vary by \u00a3500-\u00a31,000 depending on exact mileage, condition, and optional extras. You might find slightly older 2019-2020 models for \u00a35,750-\u00a36,600, or very low mileage 2022 models pushing \u00a37,800.",
         "runningCosts": "Running an MG3 1.5 VTi-TECH is pretty affordable. Fuel costs work out to about 16 pence per mile based on its 42.3 MPG and current petrol prices. Road tax (VED) for a 2021 model is around \u00a3180 per year. Insurance is generally low, falling into groups 7-10, making it a good option for new drivers or those looking to keep costs down.",
-        "targetPrice": 8499,
+        "targetPrice": 7000,
         "trimReasoning": "The 'Excite' trim hits the sweet spot for value. It adds essential features like an 8-inch touchscreen infotainment system with Apple CarPlay, Bluetooth, and rear parking sensors, which significantly improve the driving experience and daily usability compared to the more basic 'Explore' trim. You get a lot more tech without a huge jump in price, making it feel much more modern and comfortable."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Explore",
           "priceNew": 12495,
-          "priceUsed": 7000
+          "priceUsed": 5750
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Excite",
           "priceNew": 13495,
-          "priceUsed": 8000
+          "priceUsed": 6600
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Exclusive",
           "priceNew": 14495,
-          "priceUsed": 8750
+          "priceUsed": 7200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 924.75,
+        "annualProjectedLoss": 763,
         "curve": [
           {
             "percentage": 0,
-            "value": 8499,
+            "value": 7000,
             "year": "2026"
           },
           {
             "percentage": 15,
-            "value": 7200,
+            "value": 5950,
             "year": "2027"
           },
           {
             "percentage": 13.9,
-            "value": 6200,
+            "value": 5100,
             "year": "2028"
           },
           {
             "percentage": 12.9,
-            "value": 5400,
+            "value": 4450,
             "year": "2029"
           },
           {
             "percentage": 11.1,
-            "value": 4800,
+            "value": 3950,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The MG3, being a budget-friendly car, experiences its steepest depreciation in its first few years. By buying a 3-5 year old model, like a 2021 car today, you've let the first owner take the biggest hit. From this point, the depreciation curve flattens out significantly, meaning you'll lose less money year-on-year compared to buying new or nearly new. It's a smart buy for long-term value retention in its segment.",
-        "totalValueLostPercent": 43.5
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 8499,
+          "price": 7000,
           "source": "AutoTrader",
           "title": "2021 MG MG3 1.5 VTi-TECH Excite 5dr Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/2021-mg-mg3-excite-birmingham"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 7995,
+          "price": 6600,
           "source": "Motors.co.uk",
           "title": "2021 MG MG3 1.5 VTi-TECH Excite 5dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/2021-mg-mg3-excite-manchester"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 28000,
-          "price": 9250,
+          "price": 7600,
           "source": "AutoTrader",
           "title": "2021 MG MG3 1.5 VTi-TECH Excite 5dr Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/2021-mg-mg3-excite-london"

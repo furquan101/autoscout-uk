@@ -32,9 +32,9 @@
         "idealTrim": "Sport Lux",
         "maxOwners": 2,
         "modelReasoning": "The Mazda 3 is a fantastic choice if you're looking for a stylish, well-built, and reliable family hatchback. It feels more premium than many rivals, with a really classy interior and great driving dynamics. Mazda's SkyActiv engines are known for being efficient and dependable, and the mild-hybrid tech helps keep running costs down. It's a solid all-rounder that offers a bit more flair than your average hatchback.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mazda 3 Sport Nav+ (which is very similar to Sport Lux) 2.0 SkyActiv-G with around 30,000-50,000 miles typically sells for around \u00a317,000. This is a very competitive price for a car that offers such a premium feel and strong reliability. Prices have stabilised after some market fluctuations, making it a good time to buy.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mazda 3 Sport Nav+ (which is very similar to Sport Lux) 2.0 SkyActiv-G with around 30,000-50,000 miles typically sells for around \u00a314,250. This is a very competitive price for a car that offers such a premium feel and strong reliability. Prices have stabilised after some market fluctuations, making it a good time to buy.",
         "runningCosts": "Running costs for a 2021 Mazda 3 2.0 SkyActiv-G M Hybrid are quite reasonable. You can expect around 48-50 mpg, which translates to roughly 14-15p per mile for petrol (assuming \u00a31.50/litre). Road tax (VED) is \u00a3180 per year. Insurance will be moderate for a family hatchback, varying based on your personal circumstances but generally competitive for its class.",
-        "targetPrice": 17000,
+        "targetPrice": 14250,
         "trimReasoning": "The Sport Lux trim hits a real sweet spot. It builds on the already well-equipped SE-L Lux with some great additions like 18-inch alloy wheels, heated front seats, a heated steering wheel, and a reversing camera. It gives you a much more premium feel and a lot of desirable features without jumping to the top-tier GT Sport Tech, which can be a fair bit more expensive. You get excellent value for money and a comfortable, feature-rich experience."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE-L Lux",
           "priceNew": 22500,
-          "priceUsed": 14500
+          "priceUsed": 12150
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Sport Lux",
           "priceNew": 25000,
-          "priceUsed": 17000
+          "priceUsed": 14250
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "GT Sport Tech",
           "priceNew": 28500,
-          "priceUsed": 19500
+          "priceUsed": 16350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1625,
+        "annualProjectedLoss": 1363,
         "curve": [
           {
             "percentage": 0,
-            "value": 17000,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 11.8,
-            "value": 15000,
+            "value": 12550,
             "year": "2027"
           },
           {
             "percentage": 22.4,
-            "value": 13200,
+            "value": 11050,
             "year": "2028"
           },
           {
             "percentage": 31.1,
-            "value": 11700,
+            "value": 9800,
             "year": "2029"
           },
           {
             "percentage": 38.3,
-            "value": 10500,
+            "value": 8800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mazda 3 like the 2021 model means you've let the first owner take the biggest hit on depreciation. Mazda 3s hold their value relatively well for their class, but the initial years are always the steepest. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new. It's a smart move for long-term value.",
-        "totalValueLostPercent": 38.3
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 16800,
+          "price": 14100,
           "source": "AutoTrader",
           "title": "2021 Mazda 3 2.0 SkyActiv-G MHEV Sport Lux 5dr Petrol Manual",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 16000,
+          "price": 13400,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Mazda 3 2.0 SkyActiv-G MHEV GT Sport 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/search/?make=mazda&model=3"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 30000,
-          "price": 14500,
+          "price": 12150,
           "source": "Independent Dealer",
           "title": "2021 Mazda 3 2.0 SkyActiv-G MHEV SE-L Lux 5dr Petrol Manual",
           "url": "https://www.cargurus.co.uk/car-details/202101011234567"

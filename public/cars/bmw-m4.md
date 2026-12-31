@@ -1,6 +1,6 @@
 # BMW M4 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW M4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW M4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-m4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-m4
 - **Ideal trim**: M4 Competition
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £46,879
+- **Target price**: £34,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW M4, especially the 2021 G82 generation, is an absolute beast of a perfor
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 BMW M4 Competition with around 30,000-50,000 miles typically sits around the £46,879 mark. This is a strong price point for the G82 generation, offering a significant saving over new while still having plenty of life left. Prices can vary by a few thousand pounds depending on specific mileage, optional extras, and condition, so be prepared to haggle slightly.
+As a rough estimate, a 2021 BMW M4 Competition with around 30,000-50,000 miles typically sits around the £34,000 mark. This is a strong price point for the G82 generation, offering a significant saving over new while still having plenty of life left. Prices can vary by a few thousand pounds depending on specific mileage, optional extras, and condition, so be prepared to haggle slightly.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ Running an M4 isn't cheap, but it's manageable for a performance car. Fuel costs
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| M4 (F82) | £62,000 | £40,000 | 3.0L Twin-Turbo Inline-6 (431hp); Adaptive M Suspension; M Sport Differential |
-| M4 Competition (F82) | £65,000 | £44,000 | 3.0L Twin-Turbo Inline-6 (450hp); Uprated Adaptive M Suspension; Lightweight M Sport Seats |
-| M4 Convertible (F83) | £67,000 | £42,000 | 3.0L Twin-Turbo Inline-6 (431hp); Retractable Hardtop Roof; Adaptive M Suspension |
+| M4 (F82) | £62,000 | £29,000 | 3.0L Twin-Turbo Inline-6 (431hp); Adaptive M Suspension; M Sport Differential |
+| M4 Competition (F82) | £65,000 | £31,900 | 3.0L Twin-Turbo Inline-6 (450hp); Uprated Adaptive M Suspension; Lightweight M Sport Seats |
+| M4 Convertible (F83) | £67,000 | £30,450 | 3.0L Twin-Turbo Inline-6 (431hp); Retractable Hardtop Roof; Adaptive M Suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £46,879 | 0% |
-| 2027 | £42,050 | 10.3% |
-| 2028 | £37,550 | 10.7% |
-| 2029 | £33,550 | 10.6% |
-| 2030 | £30,000 | 10.4% |
+| 2026 | £34,000 | 0% |
+| 2027 | £30,500 | 10.3% |
+| 2028 | £27,250 | 10.7% |
+| 2029 | £24,350 | 10.6% |
+| 2030 | £21,750 | 10.4% |
 
 The 2021 M4 (G82) is currently in a sweet spot for depreciation. The initial steep drop from new has already occurred, and while it will continue to depreciate, the rate should be more gradual. You're buying a car that's 3-4 years old, meaning it's still modern but has absorbed a significant chunk of its value loss, making it a smarter buy than a brand new one.
 

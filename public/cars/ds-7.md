@@ -1,6 +1,6 @@
 # DS 7 — Used Car Buying Guide
 
-AutoScout's analysis of the DS 7 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the DS 7 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ds-7
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ds-7
 - **Ideal trim**: Performance Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,000
+- **Target price**: £16,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The DS 7 is a really stylish and comfortable SUV that stands out from the crowd.
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 DS 7 Performance Line with 30-50k miles typically sells for around £22,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. The used market for these has softened, so you're getting more car for your money now than a year or two ago.
+As a rough estimate, a 2021 DS 7 Performance Line with 30-50k miles typically sells for around £16,250. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. The used market for these has softened, so you're getting more car for your money now than a year or two ago.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For the 1.5 BlueHDi diesel, you're looking at good fuel economy, typically 50-60
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Elegance | £30,000 | £17,000 | 8-inch touchscreen; DAB radio; Rear parking sensors |
-| Performance Line | £34,000 | £19,500 | 12-inch infotainment screen; Alcantara interior trim; 19-inch alloy wheels |
-| Prestige | £38,000 | £21,500 | Leather upholstery; Heated front seats; DS Connected Pilot (adaptive cruise control) |
+| Elegance | £30,000 | £12,550 | 8-inch touchscreen; DAB radio; Rear parking sensors |
+| Performance Line | £34,000 | £14,400 | 12-inch infotainment screen; Alcantara interior trim; 19-inch alloy wheels |
+| Prestige | £38,000 | £15,900 | Leather upholstery; Heated front seats; DS Connected Pilot (adaptive cruise control) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,000 | 0% |
-| 2027 | £19,500 | 11.36% |
-| 2028 | £17,000 | 22.73% |
-| 2029 | £14,500 | 34.09% |
-| 2030 | £12,500 | 43.18% |
+| 2026 | £16,250 | 0% |
+| 2027 | £14,400 | 11.36% |
+| 2028 | £12,550 | 22.73% |
+| 2029 | £10,700 | 34.09% |
+| 2030 | £9,250 | 43.18% |
 
 Buying a 3-5 year old DS 7 like the 2021 model means you're past the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first couple of years, but by buying a slightly older model, you're letting someone else take that initial hit. While it will continue to depreciate, the rate will be much slower, offering better value retention for your ownership period.
 
-Total value lost since new: 43.18%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

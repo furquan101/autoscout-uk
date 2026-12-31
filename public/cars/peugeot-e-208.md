@@ -1,6 +1,6 @@
 # Peugeot e-208 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot e-208 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot e-208 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-e-208
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-e-208
 - **Ideal trim**: Allure Premium
 - **Target mileage**: 20,000–35,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,000
+- **Target price**: £12,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Peugeot e-208 is a fantastic choice if you're looking for a stylish, compact
 
 ## What you should pay
 
-Used EV prices have seen some significant drops recently, making cars like the 2021 e-208 much more affordable. Based on current market trends (February 2026), a 2021 Allure Premium model with average mileage is sitting around the £12,000 mark. Prices can vary a bit depending on condition, exact mileage, and optional extras, but this gives you a solid benchmark.
+Used EV prices have seen some significant drops recently, making cars like the 2021 e-208 much more affordable. Based on current market trends (February 2026), a 2021 Allure Premium model with average mileage is sitting around the £12,600 mark. Prices can vary a bit depending on condition, exact mileage, and optional extras, but this gives you a solid benchmark.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an e-208 is where you'll really save money! If you charge at home on a s
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £29,000 | £10,500 | 7-inch touchscreen with Apple CarPlay/Android Auto; DAB radio; Manual air conditioning |
-| Allure Premium | £30,500 | £12,000 | 7-inch touchscreen with Apple CarPlay/Android Auto; DAB radio; Automatic climate control |
-| GT | £32,000 | £13,500 | 10-inch touchscreen with connected 3D navigation; Full LED headlights; Front and rear parking sensors with Visio Park 1 |
+| Active Premium | £29,000 | £11,050 | 7-inch touchscreen with Apple CarPlay/Android Auto; DAB radio; Manual air conditioning |
+| Allure Premium | £30,500 | £12,500 | 7-inch touchscreen with Apple CarPlay/Android Auto; DAB radio; Automatic climate control |
+| GT | £32,000 | £14,200 | 10-inch touchscreen with connected 3D navigation; Full LED headlights; Front and rear parking sensors with Visio Park 1 |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,000 | 100% |
-| 2027 | £10,800 | 90% |
-| 2028 | £9,936 | 82.8% |
-| 2029 | £9,240 | 77% |
-| 2030 | £8,685 | 72.4% |
+| 2026 | £12,500 | 100% |
+| 2027 | £11,350 | 90% |
+| 2028 | £10,450 | 82.8% |
+| 2029 | £9,700 | 77% |
+| 2030 | £9,150 | 72.4% |
 
 Buying a 3-4 year old e-208 like a 2021 model is a smart move. The steepest part of its depreciation curve has already passed, especially with the recent drops in used EV prices. This means you're getting a car that's still relatively new, with plenty of manufacturer warranty left on the battery (usually 8 years/100,000 miles), but at a significantly reduced price compared to new. Future depreciation will be slower, making it a more stable investment.
 
-Total value lost since new: 27.63%.
+Total value lost since new: 59%.
 
 ## Alternatives to consider
 

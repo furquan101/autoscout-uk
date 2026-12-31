@@ -1,6 +1,6 @@
 # Ford Ranger — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Ranger on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Ranger on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-ranger
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-ranger
 - **Ideal trim**: Wildtrak
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,649
+- **Target price**: £17,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Ford Ranger is a fantastic choice if you need a tough, versatile pickup that
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Ford Ranger Wildtrak with around 30-50k miles should be around £23,649. Prices can vary a bit depending on exact mileage, condition, and specific options, but this gives you a solid target. Don't be afraid to negotiate, especially if you find a few similar examples.
+As a rough estimate, a 2021 Ford Ranger Wildtrak with around 30-50k miles should be around £17,750. Prices can vary a bit depending on exact mileage, condition, and specific options, but this gives you a solid target. Don't be afraid to negotiate, especially if you find a few similar examples.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Ford Ranger, particularly a diesel, involves a few things. Fuel will b
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| XL | £24,000 | £15,000 | 16" steel wheels; Manual air conditioning; Electric windows |
-| Limited | £29,000 | £19,000 | 17" alloy wheels; Leather trim; Dual-zone climate control |
-| Wildtrak | £34,000 | £22,000 | 18" alloy wheels; Unique Wildtrak styling; Power roller shutter |
+| XL | £24,000 | £11,250 | 16" steel wheels; Manual air conditioning; Electric windows |
+| Limited | £29,000 | £14,250 | 17" alloy wheels; Leather trim; Dual-zone climate control |
+| Wildtrak | £34,000 | £16,500 | 18" alloy wheels; Unique Wildtrak styling; Power roller shutter |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,649 | 100% |
-| 2027 | £21,000 | 89% |
-| 2028 | £19,000 | 80% |
-| 2029 | £17,500 | 74% |
-| 2030 | £16,000 | 68% |
+| 2026 | £17,750 | 100% |
+| 2027 | £15,750 | 89% |
+| 2028 | £14,250 | 80% |
+| 2029 | £13,150 | 74% |
+| 2030 | £12,000 | 68% |
 
 Pickups like the Ranger tend to hold their value better than many passenger cars, especially popular models. The initial depreciation hit has already been absorbed by the first owner. While it will continue to lose value, the rate slows down significantly after 3-5 years, making it a relatively stable investment for a used vehicle. You're buying it past its steepest depreciation curve.
 
-Total value lost since new: 32.3%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

@@ -148,7 +148,7 @@ Write like a friend who knows cars: direct, honest and on the buyer's side.
 
 | Thing | Write | Not |
 | --- | --- | --- |
-| Price | £10,625 | £10625.00 |
+| Price | £10,250 | £10250.00 |
 | Price range | £9,031 to £13,281 | £9k-13k |
 | Mileage | 30,000 to 50,000 miles, or 30k–50k mi where space is tight | 30000mi |
 | Percentage | 87.4% | 87.42% |

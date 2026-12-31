@@ -1,6 +1,6 @@
 # Vauxhall Mokka — Used Car Buying Guide
 
-AutoScout's analysis of the Vauxhall Mokka on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Vauxhall Mokka on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/vauxhall-mokka
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/vauxhall-mokka
 - **Ideal trim**: SRi Nav
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,750
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Vauxhall Mokka is a stylish and practical compact SUV that's a solid choice 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2022 Vauxhall Mokka 1.2T SE with around 30-50k miles typically sells for about £11,750. You might pay a bit less for a basic SE trim or higher mileage, perhaps down to £10,500. For a sportier SRi or a top-spec Ultimate, expect to pay more, potentially up to £14,500. Always factor in condition, service history, and specific features when negotiating. Don't be afraid to haggle a few hundred quid, especially if there are minor imperfections.
+As a rough estimate, a 2022 Vauxhall Mokka 1.2T SE with around 30-50k miles typically sells for about £14,250. You might pay a bit less for a basic SE trim or higher mileage, perhaps down to £12,750. For a sportier SRi or a top-spec Ultimate, expect to pay more, potentially up to £17,600. Always factor in condition, service history, and specific features when negotiating. Don't be afraid to haggle a few hundred quid, especially if there are minor imperfections.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 2022 1.2T Petrol Mokka, here's what to expect: Fuel will be your biggest c
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £22,000 | £11,000 | 16-inch alloy wheels; 7-inch touchscreen infotainment; Apple CarPlay/Android Auto |
-| SRi Nav | £24,500 | £12,500 | 18-inch black alloy wheels; Black roof and tinted rear windows; 10-inch touchscreen with navigation |
-| Ultimate | £27,000 | £14,500 | Adaptive cruise control; Matrix LED headlights; Heated front seats and steering wheel |
+| SE | £22,000 | £13,350 | 16-inch alloy wheels; 7-inch touchscreen infotainment; Apple CarPlay/Android Auto |
+| SRi Nav | £24,500 | £15,150 | 18-inch black alloy wheels; Black roof and tinted rear windows; 10-inch touchscreen with navigation |
+| Ultimate | £27,000 | £17,600 | Adaptive cruise control; Matrix LED headlights; Heated front seats and steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,750 | 0% |
-| 2027 | £10,900 | 7% |
-| 2028 | £10,100 | 14% |
-| 2029 | £9,300 | 21% |
-| 2030 | £8,500 | 28% |
+| 2026 | £14,250 | 0% |
+| 2027 | £13,200 | 7% |
+| 2028 | £12,250 | 14% |
+| 2029 | £11,300 | 21% |
+| 2030 | £10,300 | 28% |
 
 Buying a 2022 Mokka means you're getting a car that's already taken its biggest depreciation hit. The steepest drop in value happens in the first 2-3 years. From 2026 onwards, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new or a much younger used car. This makes a 3-4 year old Mokka a smart financial move, offering a good balance of modern features and retained value.
 
-Total value lost since new: 28%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

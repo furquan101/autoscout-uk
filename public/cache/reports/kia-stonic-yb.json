@@ -33,9 +33,9 @@
         "idealTrim": "GT-Line",
         "maxOwners": 2,
         "modelReasoning": "The Kia Stonic is a fantastic choice if you're looking for a stylish, compact SUV that's easy to drive and won't break the bank to run. It's known for its excellent reliability, backed by Kia's long warranty, and offers a good balance of practicality and modern features. It's a solid, sensible option for city driving and occasional longer trips.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Kia Stonic GT-Line with around 30-50k miles typically sells for about \u00a312,500. Prices can vary a bit depending on exact mileage, condition, and specific options, but this is a strong benchmark. The used car market has seen some softening, making this a good time to buy a well-regarded petrol crossover.",
+        "priceAnalysis": "As a rough estimate, a 2021 Kia Stonic GT-Line with around 30-50k miles typically sells for about \u00a311,000. Prices can vary a bit depending on exact mileage, condition, and specific options, but this is a strong benchmark. The used car market has seen some softening, making this a good time to buy a well-regarded petrol crossover.",
         "runningCosts": "Running a Stonic is pretty affordable. You can expect around 37-42 mpg in real-world driving, which works out to about 16-17 pence per mile for fuel at current petrol prices. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance costs will vary, but typically fall in the \u00a3450-\u00a3750 range annually for a standard driver.",
-        "targetPrice": 12500,
+        "targetPrice": 11000,
         "trimReasoning": "The GT-Line trim is definitely the sweet spot for the Stonic. it gives you a much sportier look with unique bumpers, side skirts, and larger alloy wheels, plus a nicer interior with a flat-bottomed steering wheel and upgraded upholstery. Crucially, it often includes more desirable tech and safety features that were optional on lower trims, making it feel much more premium without a huge jump in price. It offers the best blend of style, features, and value on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "2",
           "priceNew": 18000,
-          "priceUsed": 8500
+          "priceUsed": 7500
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "GT-Line",
           "priceNew": 20000,
-          "priceUsed": 10000
+          "priceUsed": 8800
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 22000,
-          "priceUsed": 11000
+          "priceUsed": 9700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 937.5,
+        "annualProjectedLoss": 825,
         "curve": [
           {
             "percentage": 100,
-            "value": 12500,
+            "value": 11000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 11250,
+            "value": 9900,
             "year": "2027"
           },
           {
             "percentage": 81.8,
-            "value": 10230,
+            "value": 9000,
             "year": "2028"
           },
           {
             "percentage": 75.3,
-            "value": 9410,
+            "value": 8300,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 8750,
+            "value": 7700,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Stonic that's 3-4 years old, like a 2021 model, is a smart move. The steepest part of its depreciation curve has already passed, meaning you're getting a car that's still relatively new but at a significantly reduced price. From this point, the value loss slows down considerably, making it a good long-term hold.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 45
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 12250,
+          "price": 10800,
           "source": "AutoTrader",
           "title": "2021 Kia Stonic 1.0 T-GDi GT-Line 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 12700,
+          "price": 11200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Kia Stonic 1.0 T-GDi GT-Line S 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 11995,
+          "price": 10550,
           "source": "Independent Dealer",
           "title": "2021 Kia Stonic 1.0 T-GDi GT-Line 5dr (Manual)",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

@@ -31,9 +31,9 @@
         "idealTrim": "GTI (Standard)",
         "maxOwners": 2,
         "modelReasoning": "The Golf GTI is a fantastic all-rounder, blending genuine hot hatch performance with everyday usability and that classic VW build quality. It's quick, handles brilliantly, and still has enough space for family duties. Plus, it holds its value pretty well for a performance car, making it a smart buy on the used market.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Golf GTI Mk8 with around 30,000-50,000 miles typically sells for around \u00a326,000. Prices can vary by a few thousand depending on specific options, condition, and exact mileage. Always check the service history and condition carefully.",
+        "priceAnalysis": "As a rough estimate, a 2021 Golf GTI Mk8 with around 30,000-50,000 miles typically sells for around \u00a318,750. Prices can vary by a few thousand depending on specific options, condition, and exact mileage. Always check the service history and condition carefully.",
         "runningCosts": "Fuel will be your biggest running cost. At around 40 mpg real-world and current petrol prices (approx. \u00a31.45/litre), you're looking at about 16-17 pence per mile. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance will be on the higher side due to its performance nature, likely in the \u00a3600-\u00a31200 range annually depending on your age, location, and driving history.",
-        "targetPrice": 26000,
+        "targetPrice": 18750,
         "trimReasoning": "The standard GTI trim offers the best balance of performance, features, and value. While the Clubsport is more potent, the regular GTI is still incredibly fun to drive and significantly cheaper to buy and insure. You get all the essential hot hatch thrills without paying a premium for marginal gains on the road."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "GTI",
           "priceNew": 34000,
-          "priceUsed": 26000
+          "priceUsed": 18750
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "GTI with Winter Pack & Advanced Driver Assistance",
           "priceNew": 35500,
-          "priceUsed": 27500
+          "priceUsed": 19850
         },
         {
           "features": [
@@ -88,35 +88,35 @@
           ],
           "name": "GTI Clubsport",
           "priceNew": 37500,
-          "priceUsed": 30000
+          "priceUsed": 21650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1743,
+        "annualProjectedLoss": 1263,
         "curve": [
           {
             "percentage": 0,
-            "value": 26000,
+            "value": 18750,
             "year": "2026"
           },
           {
             "percentage": 9,
-            "value": 23660,
+            "value": 17050,
             "year": "2027"
           },
           {
             "percentage": 17,
-            "value": 21767,
+            "value": 15700,
             "year": "2028"
           },
           {
             "percentage": 22,
-            "value": 20243,
+            "value": 14600,
             "year": "2029"
           },
           {
             "percentage": 27,
-            "value": 19028,
+            "value": 13700,
             "year": "2030"
           }
         ],
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 25495,
+          "price": 18400,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Golf 2.0 TSI GTI DSG Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 26990,
+          "price": 19450,
           "source": "Motors.co.uk Dealer",
           "title": "VW Golf 2.0 TSI GTI Hatchback 5dr Petrol DSG Euro 6 (s/s)",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 24999,
+          "price": 18050,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Golf 2.0 TSI GTI DSG 5dr Hatchback",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"

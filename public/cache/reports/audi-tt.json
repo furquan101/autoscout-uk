@@ -33,9 +33,9 @@
         "idealTrim": "S Line 40 TFSI Coupe",
         "maxOwners": 2,
         "modelReasoning": "The Audi TT is a fantastic choice if you're after a stylish, sporty coupe that's still practical enough for daily use. It looks great, has a high-quality interior, and the 2.0 TFSI engine offers a good blend of performance and reasonable running costs. It's a proper driver's car without being overly harsh, and it holds its value fairly well for a coupe.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi TT S Line 40 TFSI Coupe with around 30-50k miles typically sells for around \n\n\u00a322,295. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Expect to pay slightly less for a 2019 model, perhaps in the \n\n\u00a319,000\n\n\u2013\n\n\u00a321,000 range.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi TT S Line 40 TFSI Coupe with around 30-50k miles typically sells for around \n\n\u00a317,250. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Expect to pay slightly less for a 2019 model, perhaps in the \n\n\u00a314,700\n\n\u2013\n\n\u00a316,250 range.",
         "runningCosts": "Fuel costs around 17p per mile. Road tax is around \n\n\u00a3180\n\n\u2013\n\n\u00a3200 per year. Insurance will depend on your age and location, but expect it to be in the mid-to-high range for a sporty car.",
-        "targetPrice": 22295,
+        "targetPrice": 17250,
         "trimReasoning": "The S Line trim is definitely the one to go for. It gives you those sportier looks with bigger wheels, a more aggressive body kit, and a nicer interior with sports seats, without pushing the price up too much like the TTS or RS models. The 40 TFSI engine (2.0-litre petrol) is powerful enough for most, offering a great balance of performance and efficiency."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Sport 40 TFSI",
           "priceNew": 30000,
-          "priceUsed": 18500
+          "priceUsed": 14300
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "S Line 40 TFSI",
           "priceNew": 33000,
-          "priceUsed": 20500
+          "priceUsed": 15850
         },
         {
           "features": [
@@ -83,35 +83,35 @@
           ],
           "name": "Black Edition 40 TFSI",
           "priceNew": 35000,
-          "priceUsed": 22000
+          "priceUsed": 17000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1700,
+        "annualProjectedLoss": 1325,
         "curve": [
           {
             "percentage": 0,
-            "value": 22295,
+            "value": 17250,
             "year": "2026"
           },
           {
             "percentage": 11,
-            "value": 19842,
+            "value": 15350,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 18056,
+            "value": 13950,
             "year": "2028"
           },
           {
             "percentage": 25,
-            "value": 16612,
+            "value": 12850,
             "year": "2029"
           },
           {
             "percentage": 31,
-            "value": 15449,
+            "value": 11950,
             "year": "2030"
           }
         ],
@@ -123,7 +123,7 @@
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 28500,
-          "price": 23995,
+          "price": 18550,
           "source": "AutoTrader",
           "title": "2021 Audi TT 40 TFSI S Line Coupe S Tronic",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -132,7 +132,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 22295,
+          "price": 17250,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi TT 2.0 TFSI S Line S Tronic",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -141,7 +141,7 @@
           "condition": "Good",
           "location": "London",
           "mileage": 55000,
-          "price": 21500,
+          "price": 16650,
           "source": "Independent Dealer",
           "title": "2020 Audi TT 40 TFSI S Line Black Edition",
           "url": "https://www.autotrader.co.uk/car-search?make=audi&model=tt&year-from=2021"

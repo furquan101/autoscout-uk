@@ -34,9 +34,9 @@
         "idealTrim": "5.0 GT Fastback",
         "maxOwners": 3,
         "modelReasoning": "If you're after a proper muscle car experience with a fantastic V8 soundtrack and head-turning looks, the Ford Mustang S550 is a brilliant choice. It offers incredible bang for your buck compared to European rivals. The 2021 model is a sweet spot because it benefits from the 2018 facelift, which brought more power (460hp!), a slick 10-speed automatic gearbox option, and improved tech like the digital dash and optional MagneRide adaptive suspension. It's new enough to have modern features and lower mileage, but old enough to have taken a significant chunk of its initial depreciation hit, making it a great used buy.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Ford Mustang 5.0 GT Fastback with 30,000-50,000 miles typically sells for around \u00a337,998. Prices can vary by a few thousand pounds depending on specific mileage, condition, optional extras (like MagneRide or Recaro seats), and service history. You might find slightly cheaper examples from independent dealers or private sellers, but always factor in a pre-purchase inspection. Don't be afraid to haggle a little, especially if the car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Ford Mustang 5.0 GT Fastback with 30,000-50,000 miles typically sells for around \u00a332,500. Prices can vary by a few thousand pounds depending on specific mileage, condition, optional extras (like MagneRide or Recaro seats), and service history. You might find slightly cheaper examples from independent dealers or private sellers, but always factor in a pre-purchase inspection. Don't be afraid to haggle a little, especially if the car has been on the forecourt for a while.",
         "runningCosts": "Running a V8 Mustang isn't cheap, but it's part of the experience! Fuel will be your biggest expense; expect around 23-25 mpg in mixed driving, which works out to about 27p per mile with current petrol prices. Road tax (VED) for a 2021 model, which was over \u00a340k new, will be the premium rate of \u00a3600/year until April 2027, after which it drops to the standard rate of \u00a3190/year. Insurance can be high, typically ranging from \u00a31000 to \u00a32500+ annually, depending on your age, location, and no-claims discount. Servicing costs are reasonable for a performance car, but parts can be pricier than a standard Ford.",
-        "targetPrice": 37998,
+        "targetPrice": 32500,
         "trimReasoning": "The 5.0 GT Fastback is definitely the one to go for. It's the iconic V8 Mustang, delivering that raw power and incredible sound that makes the car so special. While the 2.3 EcoBoost is cheaper to run, it lacks the soul and performance that most buyers want from a Mustang, and it doesn't hold its value as well. The Fastback is also generally preferred over the Convertible for its slightly better rigidity and often lower price, making it the best all-round package for performance and resale value."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "5.0 GT Fastback",
           "priceNew": 45000,
-          "priceUsed": 33000
+          "priceUsed": 28250
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "5.0 GT Convertible",
           "priceNew": 48000,
-          "priceUsed": 36000
+          "priceUsed": 30800
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "2.3 EcoBoost Fastback",
           "priceNew": 37000,
-          "priceUsed": 24000
+          "priceUsed": 20550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3249.5,
+        "annualProjectedLoss": 2775,
         "curve": [
           {
             "percentage": 100,
-            "value": 37998,
+            "value": 32500,
             "year": "2026"
           },
           {
             "percentage": 89.5,
-            "value": 34000,
+            "value": 29100,
             "year": "2027"
           },
           {
             "percentage": 80.3,
-            "value": 30500,
+            "value": 26100,
             "year": "2028"
           },
           {
             "percentage": 72.4,
-            "value": 27500,
+            "value": 23500,
             "year": "2029"
           },
           {
             "percentage": 65.8,
-            "value": 25000,
+            "value": 21400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 model has already absorbed a significant portion of its initial depreciation, making it a smart buy now. While it will continue to depreciate, the V8 Mustang tends to hold its value better than many other performance cars due to its iconic status and enthusiast appeal. Buying a 3-4 year old model means you're letting the first owner take the biggest hit, and you'll likely see a more gradual decline in value over your ownership period.",
-        "totalValueLostPercent": 34.2
+        "totalValueLostPercent": 28
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 37500,
+          "price": 32050,
           "source": "AutoTrader",
           "title": "2021 Ford Mustang 5.0 GT Fastback 2dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021/ford/mustang/gt/fastback/auto"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 36995,
+          "price": 31650,
           "source": "Motors.co.uk Dealer",
           "title": "Ford Mustang 5.0 GT Fastback 2021, Low Miles",
           "url": "https://www.motors.co.uk/car-details/2021/ford/mustang/gt/fastback/auto"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 38990,
+          "price": 33350,
           "source": "Independent Dealer",
           "title": "2021 Ford Mustang 5.0 GT Fastback, MagneRide, FSH",
           "url": "https://www.independentdealer.co.uk/car-details/2021/ford/mustang/gt/fastback/auto"

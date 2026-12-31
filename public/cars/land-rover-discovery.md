@@ -1,6 +1,6 @@
 # Land Rover Discovery — Used Car Buying Guide
 
-AutoScout's analysis of the Land Rover Discovery on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Land Rover Discovery on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/land-rover-discovery
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/land-rover-discovery
 - **Ideal trim**: SE D250
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £31,743
+- **Target price**: £28,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Land Rover Discovery is a fantastic choice if you need serious space, off-ro
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Land Rover Discovery SE D250 with around 30-50k miles is typically selling for around £31,743. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You might find slightly cheaper S models or pay a bit more for an HSE.
+As a rough estimate, a 2021 Land Rover Discovery SE D250 with around 30-50k miles is typically selling for around £28,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You might find slightly cheaper S models or pay a bit more for an HSE.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2021 Discovery D250 Mild Hybrid diesel, here's what to expect: Fuel will b
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S D250 | £55,000 | £29,500 | 19-inch alloy wheels; LED headlights; Fabric seats |
-| SE D250 | £60,000 | £31,743 | 20-inch alloy wheels; Premium LED headlights; Leather seats |
-| HSE D250 | £66,000 | £36,500 | 21-inch alloy wheels; Matrix LED headlights; Windsor leather seats |
+| S D250 | £55,000 | £26,500 | 19-inch alloy wheels; LED headlights; Fabric seats |
+| SE D250 | £60,000 | £28,500 | 20-inch alloy wheels; Premium LED headlights; Leather seats |
+| HSE D250 | £66,000 | £32,750 | 21-inch alloy wheels; Matrix LED headlights; Windsor leather seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £31,743 | 100% |
-| 2027 | £28,570 | 90% |
-| 2028 | £25,710 | 81% |
-| 2029 | £23,140 | 73% |
-| 2030 | £20,830 | 65% |
+| 2026 | £28,500 | 100% |
+| 2027 | £25,650 | 90% |
+| 2028 | £23,100 | 81% |
+| 2029 | £20,800 | 73% |
+| 2030 | £18,700 | 65% |
 
 Buying a 2021 Discovery in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and while it will continue to lose value, the rate slows down significantly. This makes it a 'sweet spot' for buyers who want a premium SUV without paying the new car premium, offering good value for money over the next few years of ownership.
 
-Total value lost since new: 34.4%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

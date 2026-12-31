@@ -1,159 +1,150 @@
 {
   "carName": "Peugeot 3008",
   "slug": "peugeot-3008-gen3",
-  "generationContext": "3rd Generation (2023\u2013present)",
-  "generatedAt": "2026-03-25T11:59:17.404Z",
-  "expiresAt": "2026-08-28T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "3rd Generation (2023–present)",
+  "generatedAt": "2026-11-21T16:46:17.783Z",
+  "expiresAt": "2027-03-28T16:46:17.783Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Peugeot 3008",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "130 hp",
         "mpg": "30-34 mpg",
+        "horsepower": "130 hp",
+        "safetyRating": "5-star Euro NCAP (2016)",
         "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP (2016)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "GT Line",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 16750,
+        "modelReasoning": "The Peugeot 3008, particularly the second-generation facelift model (2020-2023) like the 2021 model we're looking at, is a fantastic family SUV. It stands out with its distinctive, modern styling and a really premium-feeling interior, especially compared to some rivals. It's practical, comfortable, and generally a solid choice for families looking for something a bit different from the usual suspects.",
+        "trimReasoning": "The GT Line trim hits a sweet spot, offering a great balance of sporty looks and premium features without the top-tier price tag of the full GT. You get things like LED headlights, a panoramic roof (often optional), larger alloy wheels, and a more luxurious interior finish, making it feel special every time you get in.",
+        "commonIssues": [
+          "Timing belt degradation (on 1.2 PureTech petrol engines, ensure it's been checked/replaced if due)",
+          "Carbon build-up (on 1.2 PureTech engines, can affect performance)",
+          "AdBlue system faults (on diesel models, check warning lights)",
+          "Infotainment system glitches (check all functions work smoothly)",
+          "Electrical gremlins (test all electrics like windows, mirrors, central locking)"
+        ],
+        "runningCosts": "Running costs are pretty reasonable for an SUV of this size. The 1.2 PureTech petrol engine offers decent real-world fuel economy of around 30-34 mpg. Road tax for a 2021 model is £180 per year, and insurance groups typically fall between 17-23, so it shouldn't break the bank.",
         "alternatives": [
           "Nissan Qashqai",
           "Kia Sportage",
           "Hyundai Tucson"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "1.2 PureTech timing belt degradation (check service history for replacement)",
-          "AdBlue system faults (diesel models)",
-          "Infotainment system glitches",
-          "Minor electrical gremlins"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "GT Line",
-        "maxOwners": 2,
-        "modelReasoning": "The Peugeot 3008 (2nd generation, 2016-2023) is a fantastic choice if you're looking for a stylish, practical, and comfortable family SUV. It really stands out from the crowd with its distinctive design, both inside and out. The i-Cockpit interior, with its small steering wheel and digital dash, feels modern and premium. It's a solid all-rounder, offering a good balance of comfort, decent fuel economy, and enough space for most families. While the 3rd generation (E-3008) has been unveiled, it's brand new for 2024 and won't be hitting the used market at good value for a few years yet, so the facelifted 2nd gen models (2020 onwards) are currently the sweet spot for a used buy.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Peugeot 3008 GT 1.2 PureTech with around 30-50k miles typically sells for around \u00a313,450. For a GT Line trim, you're looking at slightly less, around \u00a312,000-\u00a313,000. This represents excellent value for a car that still looks fresh and offers a lot of tech and comfort for the money. Prices have softened a bit since the pandemic peaks, making it a good time to buy.",
-        "runningCosts": "For the 1.2 PureTech petrol engine, you can expect real-world fuel economy of around 30-34 mpg. At current petrol prices (approx. \u00a31.45/litre or \u00a36.59/gallon), this works out to roughly 19-22 pence per mile. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance costs will vary significantly based on your age, location, and driving history, but expect it to be in a mid-range bracket for a family SUV, typically \u00a3500-\u00a3900 annually.",
-        "targetPrice": 12750,
-        "trimReasoning": "The GT Line trim (or GT Premium, which replaced it later) is definitely the one to go for. It strikes the perfect balance between sporty looks and premium features without the top-tier price tag of the full GT. You get those distinctive LED headlights, larger alloy wheels, a sportier body kit, and a more luxurious interior with part-leather seats and advanced infotainment. It feels much more special than the lower trims like Allure or Active, offering a significant upgrade in aesthetics and tech for a relatively small price difference on the used market."
+        "priceAnalysis": "As a rough estimate, expect to pay around £16,750 for a 2021 Peugeot 3008 GT Line with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Active Premium",
+          "priceNew": 27000,
+          "priceUsed": 14800,
           "features": [
-            "8-inch touchscreen with Apple CarPlay/Android Auto",
+            "8-inch touchscreen",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
             "Rear parking sensors",
-            "Dual-zone climate control",
-            "17-inch alloy wheels",
-            "Safety Pack (Active Safety Brake, Lane Keeping Assist)"
-          ],
-          "name": "Allure 1.2 PureTech 130",
-          "priceNew": 28000,
-          "priceUsed": 11500
+            "Automatic headlights and wipers",
+            "17-inch alloy wheels"
+          ]
         },
         {
+          "name": "Allure Premium",
+          "priceNew": 29000,
+          "priceUsed": 16100,
+          "features": [
+            "10-inch touchscreen",
+            "Connected 3D navigation",
+            "Front parking sensors",
+            "Reversing camera",
+            "Privacy glass",
+            "18-inch alloy wheels",
+            "Keyless entry and start"
+          ]
+        },
+        {
+          "name": "GT Line",
+          "priceNew": 32000,
+          "priceUsed": 16750,
           "features": [
             "Full LED headlights",
-            "18-inch alloy wheels",
-            "Sporty styling kit",
-            "i-Cockpit Amplify (ambient lighting, fragrance diffuser)",
-            "Front parking sensors and Visio Park 1 (180-degree camera)",
-            "Part-leather effect seats"
-          ],
-          "name": "GT Line 1.2 PureTech 130",
-          "priceNew": 31000,
-          "priceUsed": 12750
+            "Sporty exterior styling",
+            "Alcantara/leather effect upholstery",
+            "Ambient interior lighting",
+            "Wireless phone charging",
+            "19-inch alloy wheels",
+            "Panoramic opening glass roof (often optional)"
+          ]
         },
         {
+          "name": "GT",
+          "priceNew": 34500,
+          "priceUsed": 19200,
           "features": [
-            "Adaptive Cruise Control",
+            "Adaptive cruise control",
             "Focal premium audio system",
-            "Full leather upholstery (optional)",
-            "19-inch 'Boston' alloy wheels",
-            "Drive Assist Pack (Advanced Driver Assistance Systems)"
-          ],
-          "name": "GT 1.2 PureTech 130",
-          "priceNew": 34000,
-          "priceUsed": 13450
+            "Nappa leather upholstery",
+            "Heated front seats",
+            "Driver Sport Pack",
+            "360-degree camera",
+            "Power tailgate"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1200,
         "curve": [
           {
-            "percentage": 100,
-            "value": 12750,
-            "year": "2026"
+            "year": "2026",
+            "value": 17350,
+            "percentage": 0
           },
           {
-            "percentage": 90.2,
-            "value": 11500,
-            "year": "2027"
+            "year": "2027",
+            "value": 15450,
+            "percentage": 10.8
           },
           {
-            "percentage": 80,
-            "value": 10200,
-            "year": "2028"
+            "year": "2028",
+            "value": 13900,
+            "percentage": 10
           },
           {
-            "percentage": 70.6,
-            "value": 9000,
-            "year": "2029"
+            "year": "2029",
+            "value": 12650,
+            "percentage": 9.3
           },
           {
-            "percentage": 61.2,
-            "value": 7800,
-            "year": "2030"
+            "year": "2030",
+            "value": 11450,
+            "percentage": 9.2
           }
         ],
-        "sweetSpotReasoning": "The 2021 Peugeot 3008 has already taken its biggest depreciation hit as a relatively new car. Buying it now means you're getting it past the steepest part of its depreciation curve. While it will continue to lose value, the annual percentage loss will be less severe than if you bought it new or nearly new. It's a good time to buy for a balance of modern features and reduced depreciation.",
-        "totalValueLostPercent": 59
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 1475,
+        "sweetSpotReasoning": "Buying a 2021 Peugeot 3008 means you're getting a car that's already taken the steepest depreciation hit from new. From this point, the value loss slows down considerably in absolute terms, making it a smart purchase for retaining value over the next few years compared to buying brand new."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 12995,
-          "source": "AutoTrader",
-          "title": "2021 Peugeot 3008 1.2 PureTech GT Line EAT8",
-          "url": "https://www.autotrader.co.uk/car-details/2021/peugeot/3008/gt-line/example"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 12450,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Peugeot 3008 1.2 PureTech GT Line Premium",
-          "url": "https://www.motors.co.uk/car-details/2021/peugeot/3008/gt-line-premium/example"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48000,
-          "price": 11999,
-          "source": "Independent Dealer",
-          "title": "2021 Peugeot 3008 1.2 PureTech Allure Premium",
-          "url": "https://www.cargurus.co.uk/car-details/2021/peugeot/3008/allure-premium/example"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

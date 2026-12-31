@@ -1,6 +1,6 @@
 # MG Cyberster — Used Car Buying Guide
 
-AutoScout's analysis of the MG Cyberster on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG Cyberster on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-cyberster
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-cyberster
 
 ## What you should pay
 
-The MG Cyberster is a very new model, so used prices in early 2026 will reflect its near-new status. Given its premium positioning and recent launch, its used price will be considerably higher than the average used EV price of around £41,700 for a 3-4 year old model. For a 2025 RWD model with low mileage in early 2026, expect to pay around £48,000-£58,000. The market for such a niche EV roadster is still forming, so prices could fluctuate. The AWD version will command a higher price, likely £55,000-£65,000. Always factor in a ±20% uncertainty band due to limited data.
+The MG Cyberster is a very new model, so used prices in early 2026 will reflect its near-new status. Given its premium positioning and recent launch, its used price will be considerably higher than the average used EV price of around £41,500 for a 3-4 year old model. For a 2025 RWD model with low mileage in early 2026, expect to pay around £48,000-£58,000. The market for such a niche EV roadster is still forming, so prices could fluctuate. The AWD version will command a higher price, likely £55,000-£65,000. Always factor in a ±20% uncertainty band due to limited data.
 
 ## Which trim to buy
 

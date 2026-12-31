@@ -1,6 +1,6 @@
 # Audi A7 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A7 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A7 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a7
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a7
 - **Ideal trim**: S Line
 - **Target mileage**: 35,000–55,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,449
+- **Target price**: £28,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A7 is a fantastic choice if you're looking for a car that combines exec
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi A7 40 TDI S Line with around 30-50k miles typically sells for about £26,449. This is a sweet spot where the initial depreciation has settled, offering excellent value for a car that was significantly more expensive new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this figure.
+As a rough estimate, a 2021 Audi A7 40 TDI S Line with around 30-50k miles typically sells for about £28,500. This is a sweet spot where the initial depreciation has settled, offering excellent value for a car that was significantly more expensive new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this figure.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2021 Audi A7 40 TDI, you're looking at roughly £0.14 per mile for diesel 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £50,000 | £24,000 | LED headlights; MMI Navigation Plus with MMI Touch Response; Audi Virtual Cockpit |
-| S Line | £54,000 | £26,449 | S Line exterior styling (sportier bumpers, side skirts); 19-inch alloy wheels; Sport suspension |
-| Black Edition | £58,000 | £29,000 | Black styling pack (grille, window surrounds, badges); 20-inch alloy wheels; Flat-bottomed steering wheel |
+| Sport | £50,000 | £25,850 | LED headlights; MMI Navigation Plus with MMI Touch Response; Audi Virtual Cockpit |
+| S Line | £54,000 | £28,500 | S Line exterior styling (sportier bumpers, side skirts); 19-inch alloy wheels; Sport suspension |
+| Black Edition | £58,000 | £31,250 | Black styling pack (grille, window surrounds, badges); 20-inch alloy wheels; Flat-bottomed steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,449 | 100% |
-| 2027 | £23,539 | 89% |
-| 2028 | £20,950 | 79% |
-| 2029 | £18,646 | 71% |
-| 2030 | £16,595 | 63% |
+| 2026 | £28,500 | 100% |
+| 2027 | £25,350 | 89% |
+| 2028 | £22,550 | 79% |
+| 2029 | £20,100 | 71% |
+| 2030 | £17,900 | 63% |
 
 Buying a 3-4 year old Audi A7 like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying now, you're letting the first owner absorb that hit. While it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money year-on-year compared to buying new. It's a great way to get a premium car at a much more accessible price point.
 
-Total value lost since new: 37.3%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

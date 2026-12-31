@@ -1,6 +1,6 @@
 # Kia Soul — Used Car Buying Guide
 
-AutoScout's analysis of the Kia Soul on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia Soul on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-soul
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-soul
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,000
+- **Target price**: £14,000
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The Kia Soul EV is a fantastic choice if you're looking for a quirky, practical,
 ## What you should pay
 
 The used EV market has seen significant price adjustments recently, making cars like the Soul EV much more affordable than they once were. The 
-£15,000 target price for a 2020 model with 30-50k miles represents excellent value. Always check the battery health (SoH - State of Health) if possible, though Kia's liquid-cooled battery system is robust and degradation is typically low (~1.8% per year). The 64kWh battery should still offer around 58kWh usable capacity at 5 years old, which is very good.
+£14,000 target price for a 2020 model with 30-50k miles represents excellent value. Always check the battery health (SoH - State of Health) if possible, though Kia's liquid-cooled battery system is robust and degradation is typically low (~1.8% per year). The 64kWh battery should still offer around 58kWh usable capacity at 5 years old, which is very good.
 
 ## Which trim to buy
 
@@ -53,23 +53,23 @@ Running a Soul EV is very cheap, especially if you can charge at home on an off-
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| EV | £34,995 | £13,500 | 17-inch alloy wheels; 7-inch touchscreen; Apple CarPlay/Android Auto |
-| EV Maxx | £37,495 | £15,000 | 17-inch alloy wheels; 10.25-inch touchscreen with sat-nav; Heated front seats |
-| EV Explore | £39,995 | £16,500 | 17-inch alloy wheels; 10.25-inch touchscreen with sat-nav; Heated front and rear seats |
+| EV | £34,995 | £12,600 | 17-inch alloy wheels; 7-inch touchscreen; Apple CarPlay/Android Auto |
+| EV Maxx | £37,495 | £14,000 | 17-inch alloy wheels; 10.25-inch touchscreen with sat-nav; Heated front seats |
+| EV Explore | £39,995 | £15,400 | 17-inch alloy wheels; 10.25-inch touchscreen with sat-nav; Heated front and rear seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,000 | 100% |
-| 2027 | £13,200 | 88% |
-| 2028 | £11,880 | 79.2% |
-| 2029 | £10,692 | 71.28% |
-| 2030 | £9,623 | 64.15% |
+| 2026 | £14,000 | 100% |
+| 2027 | £12,300 | 88% |
+| 2028 | £11,100 | 79.2% |
+| 2029 | £10,000 | 71.28% |
+| 2030 | £9,000 | 64.15% |
 
 Buying a Kia Soul EV at 3-4 years old is a smart move because the steepest part of its depreciation curve has already passed. EVs, in general, have seen significant value adjustments, and the Soul EV is no exception. This means you're getting a well-equipped, long-range EV at a much more accessible price point, and its value should stabilise more over the next few years compared to buying new.
 
-Total value lost since new: 35.85%.
+Total value lost since new: 63%.
 
 ## Alternatives to consider
 

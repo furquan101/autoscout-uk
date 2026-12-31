@@ -1,6 +1,6 @@
 # Citroen C3 Aircross — Used Car Buying Guide
 
-AutoScout's analysis of the Citroen C3 Aircross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Citroen C3 Aircross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/citroen-c3-aircross
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/citroen-c3-aircross
 - **Ideal trim**: Flair Plus
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,300
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Citroen C3 Aircross is a fantastic choice if you're after a comfortable, pra
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 Citroen C3 Aircross Flair Plus with around 30-50k miles should be around £10,300. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras. This makes it a very competitive option in the used compact SUV market, especially compared to its new price.
+As a rough estimate, a well-maintained 2021 Citroen C3 Aircross Flair Plus with around 30-50k miles should be around £11,500. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras. This makes it a very competitive option in the used compact SUV market, especially compared to its new price.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the 1.2 PureTech petrol engine are pretty reasonable. You can 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Feel | £18,000 | £8,500 | 7-inch touchscreen infotainment; DAB radio; Bluetooth |
-| Flair | £20,000 | £9,500 | 8-inch touchscreen with Apple CarPlay/Android Auto; Automatic climate control; Rear parking sensors |
-| Flair Plus | £22,000 | £10,300 | 9-inch touchscreen with satellite navigation; Reversing camera; Front parking sensors |
+| Feel | £18,000 | £9,500 | 7-inch touchscreen infotainment; DAB radio; Bluetooth |
+| Flair | £20,000 | £10,600 | 8-inch touchscreen with Apple CarPlay/Android Auto; Automatic climate control; Rear parking sensors |
+| Flair Plus | £22,000 | £11,500 | 9-inch touchscreen with satellite navigation; Reversing camera; Front parking sensors |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,300 | 100% |
-| 2027 | £9,167 | 89% |
-| 2028 | £8,158 | 79% |
-| 2029 | £7,260 | 70% |
-| 2030 | £6,461 | 63% |
+| 2026 | £11,500 | 100% |
+| 2027 | £10,250 | 89% |
+| 2028 | £9,100 | 79% |
+| 2029 | £8,100 | 70% |
+| 2030 | £7,200 | 63% |
 
 The C3 Aircross tends to depreciate fairly consistently. Buying a 3-4 year old model like the 2021 example means you've let the initial steep depreciation hit the first owner. From this point, the value loss slows down, making it a good time to buy. You'll still lose some value over the next few years, but it won't be as dramatic as buying new.
 
-Total value lost since new: 37%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

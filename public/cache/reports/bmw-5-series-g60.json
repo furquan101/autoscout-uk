@@ -33,9 +33,9 @@
         "idealTrim": "520d SE",
         "maxOwners": 2,
         "modelReasoning": "The 2020 BMW 5 Series (G30 generation) is a fantastic choice if you're looking for a premium executive saloon that blends comfort, performance, and advanced technology. It feels incredibly refined on the motorway, handles brilliantly on twisty roads, and the interior is a lovely place to be. It's a solid all-rounder that still looks modern and offers a lot of car for your money after its initial depreciation.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2020 BMW 520d SE with around 30,000-50,000 miles should cost you roughly \u00a323,233. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a strong benchmark. M Sport models will typically fetch a few thousand more.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2020 BMW 520d SE with around 30,000-50,000 miles should cost you roughly \u00a318,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a strong benchmark. M Sport models will typically fetch a few thousand more.",
         "runningCosts": "Running a 2020 BMW 520d is quite reasonable for a premium car. Fuel costs for the diesel engine will be around 17p per mile, assuming current diesel prices and real-world MPG. Road tax (VED) for cars registered after April 2017 is \u00a3180 per year. Insurance will vary based on your personal circumstances, but expect to pay between \u00a3600 and \u00a31200 annually.",
-        "targetPrice": 23233,
+        "targetPrice": 18000,
         "trimReasoning": "The 520d SE trim offers the best balance of value and features. You get all the essentials like satellite navigation, leather upholstery, heated front seats, and front/rear parking sensors without paying the premium for the sportier M Sport styling. It's still a very comfortable and well-equipped car, making it a smart buy on the used market."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "520d SE",
           "priceNew": 41000,
-          "priceUsed": 23233
+          "priceUsed": 18000
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "520d Luxury",
           "priceNew": 43500,
-          "priceUsed": 24500
+          "priceUsed": 19000
         },
         {
           "features": [
@@ -88,47 +88,47 @@
           ],
           "name": "520d M Sport",
           "priceNew": 46000,
-          "priceUsed": 26500
+          "priceUsed": 20550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2433,
+        "annualProjectedLoss": 1888,
         "curve": [
           {
             "percentage": 100,
-            "value": 23233,
+            "value": 18000,
             "year": "2026"
           },
           {
             "percentage": 86,
-            "value": 20000,
+            "value": 15500,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 17500,
+            "value": 13550,
             "year": "2028"
           },
           {
             "percentage": 67,
-            "value": 15500,
+            "value": 12000,
             "year": "2029"
           },
           {
             "percentage": 58,
-            "value": 13500,
+            "value": 10450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2020 5 Series means you're getting a car that has already taken the biggest hit in depreciation. The initial steep drop in value from new is behind you, but the car is still modern, packed with technology, and has plenty of life left. You'll enjoy a premium experience without the premium price tag of a brand new model, and the depreciation curve slows down significantly from this point.",
-        "totalValueLostPercent": 43.3
+        "totalValueLostPercent": 56
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 22995,
+          "price": 17800,
           "source": "AutoTrader",
           "title": "2020 BMW 5 Series 520d SE Auto",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 23500,
+          "price": 18200,
           "source": "Motors.co.uk",
           "title": "2020 BMW 520d SE Saloon Automatic Diesel",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 21990,
+          "price": 17050,
           "source": "Independent Dealer",
           "title": "2020 BMW 5 Series 2.0 520d SE Auto Euro 6 (s/s)",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

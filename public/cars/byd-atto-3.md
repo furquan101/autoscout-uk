@@ -1,6 +1,6 @@
 # BYD Atto 3 — Used Car Buying Guide
 
-AutoScout's analysis of the BYD Atto 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BYD Atto 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/byd-atto-3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-atto-3
 - **Ideal trim**: Comfort
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,950
+- **Target price**: £21,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-atto-3
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making cars like the Atto 3 much more accessible. For a 2023 BYD Atto 3 Comfort with around 30,000-50,000 miles, you should aim to pay around £19,950. However, due to limited UK data for this newer brand, expect a wider price range of ±20%, so anywhere from £15,960 to £23,940. This price reflects the initial depreciation hit that new EVs often take. The Atto 3 comes with a liquid-cooled 49kWh usable battery, which helps maintain battery health and longevity, with an expected degradation of around 1.8% per year. This means a 3-year-old model should still have excellent battery capacity, typically around 94.6% State of Health (SoH).
+The used EV market has seen significant price adjustments recently, making cars like the Atto 3 much more accessible. For a 2023 BYD Atto 3 Comfort with around 30,000-50,000 miles, you should aim to pay around £21,000. However, due to limited UK data for this newer brand, expect a wider price range of ±20%, so anywhere from £16,800 to £25,200. This price reflects the initial depreciation hit that new EVs often take. The Atto 3 comes with a liquid-cooled 49kWh usable battery, which helps maintain battery health and longevity, with an expected degradation of around 1.8% per year. This means a 3-year-old model should still have excellent battery capacity, typically around 94.6% State of Health (SoH).
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an Atto 3 can be very affordable, especially if you charge at home. Base
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active | £36,495 | £18,000 | 12.8-inch rotating touchscreen; Panoramic sunroof; Adaptive cruise control |
-| Comfort | £37,495 | £19,950 | All Active features plus:; Electric tailgate; Heated front seats |
-| Design | £39,495 | £22,000 | All Comfort features plus:; 15.6-inch rotating touchscreen; Multi-colour ambient lighting |
+| Active | £36,495 | £18,950 | 12.8-inch rotating touchscreen; Panoramic sunroof; Adaptive cruise control |
+| Comfort | £37,495 | £21,000 | All Active features plus:; Electric tailgate; Heated front seats |
+| Design | £39,495 | £23,150 | All Comfort features plus:; 15.6-inch rotating touchscreen; Multi-colour ambient lighting |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,950 | 0% |
-| 2027 | £17,150 | 14% |
-| 2028 | £15,250 | 11.1% |
-| 2029 | £13,900 | 8.8% |
-| 2030 | £12,800 | 7.9% |
+| 2026 | £21,000 | 0% |
+| 2027 | £18,050 | 14% |
+| 2028 | £16,050 | 11.1% |
+| 2029 | £14,650 | 8.8% |
+| 2030 | £13,450 | 7.9% |
 
 Buying a 2023 Atto 3 in 2026 means you're letting the first owner take the biggest hit of new car depreciation. The car has already lost a significant chunk of its value, and while EVs will continue to depreciate, the rate should slow down. You're getting a nearly new car with most of its warranty remaining at a much more palatable price, making it a smart buy for long-term ownership.
 
-Total value lost since new: 35.8%.
+Total value lost since new: 44%.
 
 ## Alternatives to consider
 

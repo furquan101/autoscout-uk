@@ -1,6 +1,6 @@
 # Kia Picanto — Used Car Buying Guide
 
-AutoScout's analysis of the Kia Picanto on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia Picanto on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-picanto
 
@@ -18,7 +18,7 @@ The Kia Picanto is a fantastic choice if you're looking for a small, reliable, a
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Kia Picanto 1.0 SE with around 30-50k miles typically sells for around £10,169. Prices can vary by a few hundred pounds depending on the exact trim, condition, and mileage. Sportier GT-Line models or higher-spec '3' trims might fetch a bit more, while basic '1' or '2' models will be slightly less. Always compare prices across multiple platforms.
+As a rough estimate, a 2021 Kia Picanto 1.0 SE with around 30-50k miles typically sells for around £7,500. Prices can vary by a few hundred pounds depending on the exact trim, condition, and mileage. Sportier GT-Line models or higher-spec '3' trims might fetch a bit more, while basic '1' or '2' models will be slightly less. Always compare prices across multiple platforms.
 
 ## Which trim to buy
 

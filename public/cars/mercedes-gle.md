@@ -1,6 +1,6 @@
 # Mercedes GLE — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes GLE on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes GLE on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-gle
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-gle
 - **Ideal trim**: AMG Line (GLE 350d)
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £34,995
+- **Target price**: £35,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes GLE is a fantastic choice if you're looking for a luxurious, comfor
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mercedes GLE 350d AMG Line with around 30-50k miles is typically selling for around £34,995. This represents a significant saving over new price and offers excellent value for a premium SUV that's only 3-4 years old. Prices can vary slightly based on specific options, mileage, and condition, but this is a solid benchmark.
+As a rough estimate, a 2021 Mercedes GLE 350d AMG Line with around 30-50k miles is typically selling for around £35,000. This represents a significant saving over new price and offers excellent value for a premium SUV that's only 3-4 years old. Prices can vary slightly based on specific options, mileage, and condition, but this is a solid benchmark.
 
 ## Which trim to buy
 
@@ -48,14 +48,14 @@ For a 2021 GLE 350d, expect fuel costs of around 18-20 pence per mile, assuming 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
 | GLE 300d AMG Line | £62,000 | £32,000 | 20-inch AMG alloy wheels; MBUX infotainment system with two 12.3-inch screens; Heated front seats |
-| GLE 350d AMG Line | £67,000 | £34,995 | All features of 300d AMG Line; More powerful 3.0L V6 diesel engine; Often includes additional optional extras as standard or frequently chosen by original buyers |
+| GLE 350d AMG Line | £67,000 | £35,000 | All features of 300d AMG Line; More powerful 3.0L V6 diesel engine; Often includes additional optional extras as standard or frequently chosen by original buyers |
 | GLE 350de AMG Line Premium (Plug-in Hybrid) | £72,000 | £39,000 | All features of AMG Line; Burmester surround sound system; Multibeam LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £34,995 | 0% |
+| 2026 | £35,000 | 0% |
 | 2027 | £31,500 | 10% |
 | 2028 | £28,700 | 18% |
 | 2029 | £26,400 | 25% |

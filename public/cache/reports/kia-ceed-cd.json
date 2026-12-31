@@ -32,9 +32,9 @@
         "idealTrim": "GT-Line",
         "maxOwners": 2,
         "modelReasoning": "The Kia Ceed is a fantastic choice if you're looking for a reliable, practical, and well-equipped family hatchback without breaking the bank. It's known for its solid build quality, comfortable ride, and a generous amount of tech, even on mid-range trims. Plus, Kia's long warranty (7 years from new) means many used models still have manufacturer cover, which is a huge peace of mind for a second-hand buyer. It's a sensible, no-fuss car that just gets on with the job.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Kia Ceed GT-Line 1.0 T-GDi with around 30-50k miles should realistically cost you around \u00a310,250. This price point offers excellent value, as the steepest depreciation has already occurred, and you're getting a relatively modern car with good features for your money. Always be prepared to negotiate slightly, but this is a fair target.",
+        "priceAnalysis": "As a rough estimate, a 2021 Kia Ceed GT-Line 1.0 T-GDi with around 30-50k miles should realistically cost you around \u00a312,000. This price point offers excellent value, as the steepest depreciation has already occurred, and you're getting a relatively modern car with good features for your money. Always be prepared to negotiate slightly, but this is a fair target.",
         "runningCosts": "Running costs for the 1.0 T-GDi petrol engine are pretty reasonable. You can expect fuel costs of around 9-10 pence per mile, assuming current petrol prices and real-world driving. Vehicle Excise Duty (road tax) for a 2021 model will be \u00a3190 per year. Insurance is generally moderate, typically falling in the \u00a3500-\u00a3800 range annually, depending on your age, location, and driving history.",
-        "targetPrice": 10250,
+        "targetPrice": 12000,
         "trimReasoning": "The GT-Line trim is definitely the sweet spot for the Ceed. It gives you all the sporty looks and extra features without pushing the price too high. You get things like stylish 17-inch alloy wheels, privacy glass, sportier bumpers, and often heated seats and steering wheel, which make a big difference in comfort. It feels a lot more premium than the entry-level '2' trim but is still much better value than the top-spec 'GT-Line S' when buying used."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "2",
           "priceNew": 20000,
-          "priceUsed": 7500
+          "priceUsed": 8800
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "GT-Line",
           "priceNew": 23000,
-          "priceUsed": 9750
+          "priceUsed": 11400
         },
         {
           "features": [
@@ -88,47 +88,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 26000,
-          "priceUsed": 11750
+          "priceUsed": 13750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 800,
+        "annualProjectedLoss": 938,
         "curve": [
           {
             "percentage": 0,
-            "value": 10250,
+            "value": 12000,
             "year": "2026"
           },
           {
             "percentage": 8,
-            "value": 9430,
+            "value": 11050,
             "year": "2027"
           },
           {
             "percentage": 15,
-            "value": 8676,
+            "value": 10150,
             "year": "2028"
           },
           {
             "percentage": 24,
-            "value": 7808,
+            "value": 9150,
             "year": "2029"
           },
           {
             "percentage": 32,
-            "value": 7027,
+            "value": 8250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Kia Ceed now means you're getting it after the initial steep depreciation has already happened. The car is 5 years old in 2026, and its value will continue to fall, but at a much slower rate than a brand new car. This makes it a smart purchase for long-term ownership, as you'll lose less money each year compared to buying a newer model.",
-        "totalValueLostPercent": 32
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 10495,
+          "price": 12300,
           "source": "AutoTrader",
           "title": "2021 Kia Ceed 1.0 T-GDi GT-Line 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 9999,
+          "price": 11700,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Kia Ceed 1.0 T-GDi GT-Line ISG 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 9750,
+          "price": 11400,
           "source": "Independent Dealer",
           "title": "2021 Kia Ceed 1.0 T-GDi GT-Line Hatchback 5dr",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

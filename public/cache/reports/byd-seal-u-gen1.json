@@ -32,9 +32,9 @@
         "idealTrim": "Comfort",
         "maxOwners": 2,
         "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 BYD only arrived in the UK in 2024, so we have fewer MOT tests and less resale history than established brands. However, the BYD Seal U is a really strong contender if you're looking for a practical, family-friendly electric SUV. BYD is China's #1 EV brand, selling 1.76 million EVs globally in 2023, which means good backing for parts and service as they expand in the UK. It comes with a fantastic 6-year/150,000-mile warranty, which gives great peace of mind, and other BYD models have achieved 5-star Euro NCAP safety ratings. Early feedback from European markets like Norway and the Netherlands, where BYD has been sold since 2020, has been broadly positive.",
-        "priceAnalysis": "Given the BYD Seal U is a relatively new model, a 2024 plate in early 2026 will have taken its initial depreciation hit, but won't be as cheap as the 3-4 year old EV market average. We're seeing 2024 mid-trim models typically in the \u00a324,000 to \u00a336,000 range. This car comes with a 71.8kWh usable, liquid-cooled battery, which is great for longevity and consistent performance. Expected degradation is around 1.8% per year, which is very respectable. While the UK market data is limited, this price range reflects the current softening in the used EV market combined with the car's relative newness.",
+        "priceAnalysis": "Given the BYD Seal U is a relatively new model, a 2024 plate in early 2026 will have taken its initial depreciation hit, but won't be as cheap as the 3-4 year old EV market average. We're seeing 2024 mid-trim models typically in the \u00a320,400 to \u00a336,000 range. This car comes with a 71.8kWh usable, liquid-cooled battery, which is great for longevity and consistent performance. Expected degradation is around 1.8% per year, which is very respectable. While the UK market data is limited, this price range reflects the current softening in the used EV market combined with the car's relative newness.",
         "runningCosts": "Running an electric car like the BYD Seal U can be very cost-effective, especially if you charge at home. With its real-world efficiency of around 3.4 mi/kWh, you're looking at roughly 7.2p/mile on a standard home electricity tariff (around \u00a3724/year for 10,000 miles). However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.7p/mile, costing only around \u00a3266/year for 10,000 miles \u2013 a saving of over \u00a3450 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will be comparable to other family SUVs, so it's worth getting a few quotes.",
-        "targetPrice": 30000,
+        "targetPrice": 25500,
         "trimReasoning": "The 'Comfort' trim hits a sweet spot for value. It typically includes essential features like a larger infotainment screen, heated seats, and advanced driver-assistance systems without pushing the price up too much for luxury extras you might not need. It offers a great balance of technology, comfort, and practicality for families, making it the most sensible choice for a used purchase."
       },
       "dataConfidence": {
@@ -62,7 +62,7 @@
           ],
           "name": "Boost",
           "priceNew": 36000,
-          "priceUsed": 27000
+          "priceUsed": 22950
         },
         {
           "features": [
@@ -77,7 +77,7 @@
           ],
           "name": "Comfort",
           "priceNew": 38000,
-          "priceUsed": 30000
+          "priceUsed": 25500
         },
         {
           "features": [
@@ -91,47 +91,47 @@
           ],
           "name": "Design",
           "priceNew": 40000,
-          "priceUsed": 33000
+          "priceUsed": 28050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3750,
+        "annualProjectedLoss": 3188,
         "curve": [
           {
             "percentage": 100,
-            "value": 30000,
+            "value": 25500,
             "year": "2026"
           },
           {
             "percentage": 80,
-            "value": 24000,
+            "value": 20400,
             "year": "2027"
           },
           {
             "percentage": 68,
-            "value": 20400,
+            "value": 17350,
             "year": "2028"
           },
           {
             "percentage": 57.8,
-            "value": 17340,
+            "value": 14750,
             "year": "2029"
           },
           {
             "percentage": 50,
-            "value": 15000,
+            "value": 12750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2024 BYD Seal U in 2026 means you're letting the first owner absorb the steepest part of the depreciation curve. EVs, especially from newer brands, tend to lose a significant chunk of their value in the first couple of years. By buying it at two years old, you get a nearly new car with most of its warranty remaining, but at a much more attractive price point, making it a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 50
+        "totalValueLostPercent": 33
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 12500,
-          "price": 29500,
+          "price": 25100,
           "source": "AutoTrader",
           "title": "2024 BYD Seal U Comfort 71.8kWh Auto",
           "url": "https://www.autotrader.co.uk/car-details/BYD-Seal-U-2024-Comfort-Birmingham"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 18000,
-          "price": 26995,
+          "price": 22950,
           "source": "Motors.co.uk",
           "title": "2024 BYD Seal U Boost 71.8kWh Electric SUV",
           "url": "https://www.motors.co.uk/car-details/BYD-Seal-U-2024-Boost-Manchester"
@@ -149,7 +149,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 9800,
-          "price": 32950,
+          "price": 28000,
           "source": "Independent Dealer",
           "title": "2024 BYD Seal U Design 71.8kWh Premium",
           "url": "https://www.independentdealer.co.uk/car-details/BYD-Seal-U-2024-Design-London"

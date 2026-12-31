@@ -1,6 +1,6 @@
 # Audi RS3 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi RS3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi RS3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-rs3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-rs3
 - **Ideal trim**: RS3 Saloon
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £38,000
+- **Target price**: £27,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi RS3 is a fantastic choice if you're looking for serious performance com
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Audi RS3 Saloon with around 30,000-50,000 miles typically sells for around £38,000. Prices can vary by a few thousand depending on specific options, condition, and mileage, but this is a solid benchmark. The market for these performance cars remains strong, so don't expect huge discounts.
+As a rough estimate, a 2022 Audi RS3 Saloon with around 30,000-50,000 miles typically sells for around £27,500. Prices can vary by a few thousand depending on specific options, condition, and mileage, but this is a solid benchmark. The market for these performance cars remains strong, so don't expect huge discounts.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running an RS3 isn't cheap, but you know that going in! Fuel costs will be signi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| RS3 Sportback (8V) | £45,500 | £32,500 | 19-inch alloy wheels; RS sports suspension; LED headlights with dynamic rear indicators |
-| RS3 Saloon (8V) | £47,000 | £34,000 | All Sportback features; Slightly different rear styling; Often perceived as more executive/sleek |
-| RS3 Vorsprung (8V) | £54,000 | £36,500 | All standard features; Matrix LED headlights; Panoramic glass sunroof |
+| RS3 Sportback (8V) | £45,500 | £23,500 | 19-inch alloy wheels; RS sports suspension; LED headlights with dynamic rear indicators |
+| RS3 Saloon (8V) | £47,000 | £24,600 | All Sportback features; Slightly different rear styling; Often perceived as more executive/sleek |
+| RS3 Vorsprung (8V) | £54,000 | £26,400 | All standard features; Matrix LED headlights; Panoramic glass sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £38,000 | 100% |
-| 2027 | £34,500 | 90.8% |
-| 2028 | £31,500 | 82.9% |
-| 2029 | £29,000 | 76.3% |
-| 2030 | £27,000 | 71.1% |
+| 2026 | £27,500 | 100% |
+| 2027 | £24,950 | 90.8% |
+| 2028 | £22,800 | 82.9% |
+| 2029 | £21,000 | 76.3% |
+| 2030 | £19,550 | 71.1% |
 
 The 2022 model year for the RS3 (8Y generation) is a great sweet spot. It's new enough to have the latest tech and the improved chassis, but it's already taken the biggest hit of its initial depreciation. You're getting a relatively modern, high-performance car that will still hold its value well over the next few years, much better than many other cars in its class.
 

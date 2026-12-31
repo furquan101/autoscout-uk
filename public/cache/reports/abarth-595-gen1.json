@@ -34,9 +34,9 @@
         "idealTrim": "Competizione",
         "maxOwners": 3,
         "modelReasoning": "The Abarth 595 is a fantastic choice if you're after a small car with a huge personality! It's essentially a Fiat 500 that's been to the gym and had a coffee too many. It's super fun to drive, really engaging, and has a distinctive look and sound that turns heads. It's not the most practical car, but for sheer driving enjoyment and character, it's a solid pick.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old Abarth 595 Competizione with around 30-50k miles typically sells for around \u00a314,344. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a good benchmark. You might find a base 595 for a bit less, or a very low mileage, pristine Competizione for slightly more.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Abarth 595 Competizione with around 30-50k miles typically sells for around \u00a312,000. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a good benchmark. You might find a base 595 for a bit less, or a very low mileage, pristine Competizione for slightly more.",
         "runningCosts": "Running an Abarth 595 is pretty standard for a petrol hot hatch. Fuel-wise, at current petrol prices (around \u00a31.50/litre) and getting about 42 MPG, you're looking at roughly 16-17 pence per mile. Road tax (VED) for a 2021 model will be around \u00a3190 per year. Insurance can be a bit higher than a standard supermini due to its performance nature and the typical younger demographic, so definitely get some quotes. Servicing costs are reasonable, but performance parts can be pricier.",
-        "targetPrice": 14344,
+        "targetPrice": 12000,
         "trimReasoning": "The Competizione trim is definitely the one to go for if your budget allows. It gets you the more powerful 180hp engine, upgraded Brembo brakes, Koni FSD suspension all-round, and the iconic Record Monza exhaust as standard. It truly delivers the full Abarth experience with sharper handling and a more aggressive sound, making it the best value for enthusiasts looking for that extra thrill without a massive price jump over the Turismo."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "595",
           "priceNew": 21500,
-          "priceUsed": 11800
+          "priceUsed": 9850
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "Turismo",
           "priceNew": 23500,
-          "priceUsed": 13000
+          "priceUsed": 10900
         },
         {
           "features": [
@@ -88,47 +88,47 @@
           ],
           "name": "Competizione",
           "priceNew": 25500,
-          "priceUsed": 14344
+          "priceUsed": 12000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1261.75,
+        "annualProjectedLoss": 1050,
         "curve": [
           {
             "percentage": 0,
-            "value": 14344,
+            "value": 12000,
             "year": "2026"
           },
           {
             "percentage": 13,
-            "value": 12479,
+            "value": 10450,
             "year": "2027"
           },
           {
             "percentage": 11,
-            "value": 11106,
+            "value": 9300,
             "year": "2028"
           },
           {
             "percentage": 9,
-            "value": 10106,
+            "value": 8450,
             "year": "2029"
           },
           {
             "percentage": 8,
-            "value": 9297,
+            "value": 7800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Abarth 595 in 2026 means you're picking it up after the steepest part of its depreciation curve. The initial drop from new has already occurred, and while it will continue to lose value, the rate slows down significantly. This makes it a smart buy for retaining a good chunk of its value over the next few years compared to buying new.",
-        "totalValueLostPercent": 35.18
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13995,
+          "price": 11700,
           "source": "AutoTrader",
           "title": "2021 Abarth 595 1.4 T-Jet Turismo 3dr",
           "url": "https://www.autotrader.co.uk/car-details/abarth-595-turismo-2021-birmingham"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 31000,
-          "price": 14500,
+          "price": 12150,
           "source": "Motors.co.uk",
           "title": "2021 Abarth 595 1.4 T-Jet Competizione 3dr",
           "url": "https://www.motors.co.uk/car-details/abarth-595-competizione-2021-manchester"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 11750,
+          "price": 9850,
           "source": "Independent Dealer",
           "title": "2021 Abarth 595 1.4 T-Jet 165hp 3dr",
           "url": "https://www.independentdealer.co.uk/car-details/abarth-595-2021-london"

@@ -1,6 +1,6 @@
 # Mercedes CLA — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes CLA on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes CLA on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-cla
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-cla
 - **Ideal trim**: AMG Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,137
+- **Target price**: £18,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes CLA is a fantastic choice if you're looking for a car that blends s
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Mercedes CLA220d AMG Line with 30,000-50,000 miles typically sits around the £19,137 mark. Prices have softened a bit since the pandemic peaks, so you're getting good value for a premium brand. Expect to pay a bit less for lower trims like Sport, and a bit more for higher-spec AMG Line Premium models.
+As a rough estimate, a 2021 Mercedes CLA220d AMG Line with 30,000-50,000 miles typically sits around the £18,250 mark. Prices have softened a bit since the pandemic peaks, so you're getting good value for a premium brand. Expect to pay a bit less for lower trims like Sport, and a bit more for higher-spec AMG Line Premium models.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a CLA220d, running costs are pretty reasonable for a premium car. Fuel will 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £32,000 | £17,500 | 18-inch alloy wheels; LED headlights; MBUX infotainment system with 7-inch digital instrument cluster and 7-inch touchscreen |
-| AMG Line | £35,000 | £19,137 | 18-inch AMG alloy wheels; AMG body styling; Lowered comfort suspension |
-| AMG Line Premium | £38,000 | £21,000 | Keyless-Go; Advanced Sound System; Ambient lighting (64 colours) |
+| Sport | £32,000 | £16,700 | 18-inch alloy wheels; LED headlights; MBUX infotainment system with 7-inch digital instrument cluster and 7-inch touchscreen |
+| AMG Line | £35,000 | £18,250 | 18-inch AMG alloy wheels; AMG body styling; Lowered comfort suspension |
+| AMG Line Premium | £38,000 | £20,050 | Keyless-Go; Advanced Sound System; Ambient lighting (64 colours) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,137 | 100% |
-| 2027 | £17,000 | 88.8% |
-| 2028 | £15,000 | 78.4% |
-| 2029 | £13,500 | 70.5% |
-| 2030 | £12,000 | 62.7% |
+| 2026 | £18,250 | 100% |
+| 2027 | £16,200 | 88.8% |
+| 2028 | £14,300 | 78.4% |
+| 2029 | £12,850 | 70.5% |
+| 2030 | £11,450 | 62.7% |
 
 Buying a 2021 CLA in 2026 means you're past the steepest part of its depreciation curve. The initial big drops in value have already happened, so while it will continue to depreciate, the rate will be much slower. This makes it a smart buy for retaining more of its value over the next few years compared to buying new or a much younger used model.
 
-Total value lost since new: 37.2%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

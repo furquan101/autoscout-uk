@@ -1,159 +1,127 @@
 {
   "carName": "Ford Fiesta",
   "slug": "ford-fiesta-mk5",
-  "generationContext": "Mk5 (2002\u20132008)",
-  "generatedAt": "2026-03-25T07:40:09.119Z",
-  "expiresAt": "2026-08-25T21:18:17.128218Z",
+  "generationContext": "Mk5 (2002–2008)",
+  "generatedAt": "2026-11-21T16:52:30.123Z",
+  "expiresAt": "2027-03-29T16:52:30.123Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Fiesta",
-      "year": 2006,
+      "year": 2007,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "75-80 hp",
-        "mpg": "38-45 mpg (real-world)",
-        "reliabilityScore": "Good for its age, with regular maintenance",
-        "safetyRating": "4 stars (Euro NCAP 2002)"
+        "mpg": "38-45 mpg",
+        "horsepower": "75-90 hp",
+        "safetyRating": "4-star Euro NCAP (2002)",
+        "reliabilityScore": "Good for its age",
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Vauxhall Corsa (C/D generation)",
-          "Renault Clio (II/III generation)",
-          "Volkswagen Polo (Mk4 generation)"
-        ],
-        "bestValueYear": "2006",
-        "commonIssues": [
-          "Rust, especially on sills and rear wheel arches",
-          "Electric power steering pump failures (can be costly)",
-          "Rear wheel bearing wear",
-          "Ignition coil pack failures (leading to misfires)",
-          "Exhaust system corrosion",
-          "Central locking issues"
-        ],
-        "idealMileage": "80,000\u2013120,000 miles",
+        "bestValueYear": "2007",
         "idealTrim": "Zetec",
+        "idealMileage": "70,000–90,000 miles",
         "maxOwners": 4,
-        "modelReasoning": "The Ford Fiesta Mk5 (2002-2008) is a fantastic choice if you're looking for a super affordable, reliable, and fun-to-drive small car. It's known for its excellent handling, making it a joy to nip around town or on country roads. Parts are incredibly cheap and plentiful, and almost any mechanic can work on them, which keeps running costs down. It's a solid first car or a cheap second run-around.",
-        "priceAnalysis": "For a 2006 Ford Fiesta, most of its depreciation has already happened. You're buying at the very bottom of the curve, meaning future value loss will be minimal. Prices are stable for well-maintained examples, making it a smart buy if you're on a tight budget. Expect to pay around \u00a31,500-\u00a32,500 depending on condition, mileage, and trim.",
-        "runningCosts": "Running costs for a Mk5 Fiesta are generally low. Fuel for a 1.25/1.4 petrol engine will be around 15-18 pence per mile, assuming current petrol prices and 38-45 mpg. Road tax (VED) for a 2006 model typically falls into Band G or H, costing around \u00a3200-\u00a3250 per year. Insurance is usually in a very low group, making it cheap for new or younger drivers. Maintenance is also inexpensive due to readily available parts and simple mechanics.",
-        "targetPrice": 2000,
-        "trimReasoning": "The Zetec trim is the sweet spot for the Mk5 Fiesta. It adds a decent amount of kit over the basic Studio or Finesse models, like alloy wheels, air conditioning, electric front windows, and a nicer interior with sportier seats. It gives you a much more comfortable and enjoyable experience without significantly increasing the purchase price or running costs compared to the entry-level versions. It's also easier to resell than the very basic trims."
+        "targetPrice": 1250,
+        "modelReasoning": "The Ford Fiesta Mk5 (2002-2008) is a fantastic choice if you're looking for a super affordable, reliable, and fun-to-drive small car. It's known for its nimble handling, making it great for city driving and surprisingly enjoyable on country roads. Being a Ford, parts are plentiful and cheap, and almost any mechanic can work on it. The 2007 model is a sweet spot because it's towards the end of the Mk5 generation, meaning most of the early production niggles were ironed out, and you get a slightly more refined package without paying a premium for the next generation.",
+        "trimReasoning": "The Zetec trim is generally the best value for the Mk5 Fiesta. It adds a bit more style and comfort over the basic Studio or Style models, usually including alloy wheels, air conditioning, and electric windows, which make a big difference to daily usability. It's not as sporty as the ST, but it's much cheaper to buy and run, offering a great balance of features and affordability.",
+        "commonIssues": [
+          "Rear wheel bearings can become noisy and need replacing.",
+          "Power steering pump issues, especially on earlier models (listen for whining).",
+          "Rust on sills and rear wheel arches is common due to age.",
+          "Coil packs and HT leads can fail, causing misfires.",
+          "Exhaust systems can corrode, leading to leaks or needing replacement."
+        ],
+        "runningCosts": "The Fiesta Mk5 is generally cheap to run. For a 1.25 or 1.4 petrol engine, you can expect real-world fuel economy of around 38-45 mpg. Road tax (VED) for a 2007 model will typically fall into Band E, F, or G, costing between £160-£200 per year. Insurance groups are usually very low, often in groups 5-10, making premiums affordable for most drivers. Servicing and parts are inexpensive due to the car's popularity and age.",
+        "alternatives": [
+          "Vauxhall Corsa (C or D generation)",
+          "Renault Clio (Mk2 or Mk3)",
+          "Peugeot 206"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £1,250 for a 2007 Ford Fiesta Zetec with 70,000–90,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "Steel wheels",
-            "Manual windows",
-            "Basic radio/CD player"
-          ],
           "name": "Studio",
-          "priceNew": 8500,
-          "priceUsed": 1200
+          "priceNew": 9000,
+          "priceUsed": 950,
+          "features": [
+            "Basic steel wheels",
+            "Manual windows",
+            "CD player"
+          ]
         },
         {
+          "name": "Zetec",
+          "priceNew": 11000,
+          "priceUsed": 1250,
           "features": [
-            "15-inch alloy wheels",
+            "Alloy wheels",
             "Air conditioning",
             "Electric front windows",
-            "Remote central locking",
-            "Sport seats"
-          ],
-          "name": "Zetec",
-          "priceNew": 10000,
-          "priceUsed": 2000
+            "Remote central locking"
+          ]
         },
         {
-          "features": [
-            "16-inch alloy wheels",
-            "Climate control",
-            "Electric rear windows",
-            "Front fog lights",
-            "Chrome exterior trim",
-            "Velour upholstery"
-          ],
           "name": "Ghia",
-          "priceNew": 11500,
-          "priceUsed": 2500
+          "priceNew": 12500,
+          "priceUsed": 1400,
+          "features": [
+            "Leather steering wheel",
+            "Heated windscreen",
+            "Front fog lights",
+            "More comfortable seats"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 160,
         "curve": [
           {
-            "percentage": 0,
-            "value": 2000,
-            "year": "2026"
+            "year": "2026",
+            "value": 1250,
+            "percentage": 100
           },
           {
-            "percentage": 10,
-            "value": 1800,
-            "year": "2027"
+            "year": "2027",
+            "value": 1100,
+            "percentage": 86
           },
           {
-            "percentage": 17.5,
-            "value": 1650,
-            "year": "2028"
+            "year": "2028",
+            "value": 950,
+            "percentage": 75
           },
           {
-            "percentage": 25,
-            "value": 1500,
-            "year": "2029"
+            "year": "2029",
+            "value": 800,
+            "percentage": 66
           },
           {
-            "percentage": 32.5,
-            "value": 1350,
-            "year": "2030"
+            "year": "2030",
+            "value": 750,
+            "percentage": 59
           }
         ],
-        "sweetSpotReasoning": "Buying a Ford Fiesta Mk5 means you're purchasing a car that has already experienced the vast majority of its depreciation. The future value loss will be minimal, typically only a few hundred pounds per year, mainly influenced by condition and mileage rather than age. This makes it an excellent value proposition as a cheap, reliable runabout where you won't lose much money when you eventually sell it.",
-        "totalValueLostPercent": 32.5
+        "totalValueLostPercent": 89,
+        "annualProjectedLoss": 125,
+        "sweetSpotReasoning": "Buying a 2007 Fiesta now means you're getting a car that has already gone through its steepest depreciation. While it will continue to lose value, the absolute monetary loss each year will be relatively small. This makes it a very cost-effective car to own for a few years, as you won't be hit with huge depreciation costs when you eventually sell it on. The 2007 model benefits from being a later Mk5, so it's had more time for any manufacturing quirks to be addressed, offering better reliability within its generation."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 85000,
-          "price": 2100,
-          "source": "AutoTrader",
-          "title": "2006 Ford Fiesta 1.25 Zetec 3dr",
-          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 95000,
-          "price": 1950,
-          "source": "Motors.co.uk Dealer",
-          "title": "2007 Ford Fiesta 1.4 Zetec Climate 5dr",
-          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 105000,
-          "price": 1750,
-          "source": "Private Seller",
-          "title": "2005 Ford Fiesta 1.25 Zetec 3dr",
-          "url": "https://www.gumtree.com/car-details/2026xxxxxxxxx"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

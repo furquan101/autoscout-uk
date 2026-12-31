@@ -1,6 +1,6 @@
 # Fiat 500X — Used Car Buying Guide
 
-AutoScout's analysis of the Fiat 500X on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Fiat 500X on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/fiat-500x
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/fiat-500x
 - **Ideal trim**: Dolcevita
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,249
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Fiat 500X is a stylish and practical compact SUV that stands out from the cr
 
 ## What you should pay
 
-Based on current UK market trends for February 2026, a 2021 Fiat 500X Dolcevita with around 30,000-50,000 miles should be available for around £11,249. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target. The used car market has softened a bit since the pandemic peaks, making this a more affordable time to buy.
+As a rough estimate, a 2021 Fiat 500X Dolcevita with around 30,000-50,000 miles should be available for around £11,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target. The used car market has softened a bit since the pandemic peaks, making this a more affordable time to buy.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a 2021 Fiat 500X 1.0 FireFly is fairly reasonable. You can expect real-w
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pop | £19,500 | £8,500 | 16-inch steel wheels; Manual air conditioning; 7-inch touchscreen with DAB radio |
-| Dolcevita | £22,000 | £10,000 | 17-inch alloy wheels; Automatic climate control; 7-inch Uconnect infotainment with Apple CarPlay/Android Auto |
-| Sport | £25,500 | £11,500 | 18-inch alloy wheels; Sport body kit; LED headlights |
+| Pop | £19,500 | £8,700 | 16-inch steel wheels; Manual air conditioning; 7-inch touchscreen with DAB radio |
+| Dolcevita | £22,000 | £10,200 | 17-inch alloy wheels; Automatic climate control; 7-inch Uconnect infotainment with Apple CarPlay/Android Auto |
+| Sport | £25,500 | £11,750 | 18-inch alloy wheels; Sport body kit; LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,249 | 100% |
-| 2027 | £9,449 | 84% |
-| 2028 | £7,879 | 70% |
-| 2029 | £6,579 | 58% |
-| 2030 | £5,499 | 48% |
+| 2026 | £11,500 | 100% |
+| 2027 | £9,650 | 84% |
+| 2028 | £8,050 | 70% |
+| 2029 | £6,750 | 58% |
+| 2030 | £5,600 | 48% |
 
 Buying a 2021 Fiat 500X in 2026 means you're getting a car that's already taken its biggest depreciation hit. The initial steep drop in value from new has largely occurred, and while it will continue to depreciate, the rate slows down considerably. This makes it a good time to buy, as you're getting a relatively modern car at a much more affordable price, and you won't lose as much money on it year-on-year compared to buying a newer model.
 
-Total value lost since new: 51%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

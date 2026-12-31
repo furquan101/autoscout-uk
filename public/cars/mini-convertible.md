@@ -1,6 +1,6 @@
 # Mini Convertible — Used Car Buying Guide
 
-AutoScout's analysis of the Mini Convertible on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mini Convertible on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mini-convertible
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/mini-convertible
 
 50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,698
+- **Target price**: £15,000
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The Mini Convertible is a fantastic choice if you're looking for a car that's ge
 
 ## What you should pay
 
-Based on current UK market data for a 3-4 year old Mini Convertible Cooper S Sport (2021 model with 30-50k miles), you should aim to pay around £16,700. Prices have softened slightly from their peak, so there's good value to be had. Be prepared to negotiate, especially if the car has higher mileage or minor cosmetic imperfections.
+As a rough estimate, you should aim to pay around £15,000. Prices have softened slightly from their peak, so there's good value to be had. Be prepared to negotiate, especially if the car has higher mileage or minor cosmetic imperfections.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ For a 2021 Cooper S Convertible, expect fuel costs of around 16 pence per mile, 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Cooper | £22,500 | £13,500 | 1.5L 3-cylinder turbo engine; 6-speed manual or 7-speed automatic; LED headlights |
-| Cooper S | £26,000 | £16,500 | 2.0L 4-cylinder turbo engine; Sport suspension; Sport seats |
-| Cooper S Sport | £28,500 | £18,000 | Cooper S engine and features; JCW aerodynamic kit; 18-inch JCW alloy wheels |
+| Cooper | £22,500 | £12,150 | 1.5L 3-cylinder turbo engine; 6-speed manual or 7-speed automatic; LED headlights |
+| Cooper S | £26,000 | £14,800 | 2.0L 4-cylinder turbo engine; Sport suspension; Sport seats |
+| Cooper S Sport | £28,500 | £16,150 | Cooper S engine and features; JCW aerodynamic kit; 18-inch JCW alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,698 | 0% |
-| 2027 | £15,362 | 8% |
-| 2028 | £14,133 | 15.36% |
-| 2029 | £13,002 | 21.9% |
-| 2030 | £11,962 | 28.36% |
+| 2026 | £15,000 | 0% |
+| 2027 | £13,800 | 8% |
+| 2028 | £12,700 | 15.36% |
+| 2029 | £11,700 | 21.9% |
+| 2030 | £10,750 | 28.36% |
 
 Buying a 3-4 year old Mini Convertible like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new.
 
-Total value lost since new: 28.36%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # Renault Megane — Used Car Buying Guide
 
-AutoScout's analysis of the Renault Megane on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Renault Megane on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/renault-megane
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/renault-megane
 - **Ideal trim**: Iconic TCe 115
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,999
+- **Target price**: £11,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Renault Megane is a solid choice if you're looking for a stylish and comfort
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Renault Megane Iconic TCe 115 with around 30,000-50,000 miles should be available for around £10,999. This represents excellent value, as the steepest depreciation has already occurred. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim to stay close to this figure for a good deal.
+As a rough estimate, a 2021 Renault Megane Iconic TCe 115 with around 30,000-50,000 miles should be available for around £11,500. This represents excellent value, as the steepest depreciation has already occurred. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim to stay close to this figure for a good deal.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs for the 1.3 TCe 115 petrol Megane are quite reasonable. You can ex
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Play TCe 115 | £20,000 | £9,500 | 7-inch touchscreen infotainment; DAB radio; Air conditioning |
-| Iconic TCe 115 | £22,000 | £10,999 | 8.7-inch R-Link 2 infotainment with Sat Nav; Dual-zone climate control; Rear parking sensors |
-| RS Line TCe 140 | £25,000 | £13,500 | Sportier exterior styling; 18-inch alloy wheels; Alcantara upholstery |
+| Play TCe 115 | £20,000 | £9,950 | 7-inch touchscreen infotainment; DAB radio; Air conditioning |
+| Iconic TCe 115 | £22,000 | £11,500 | 8.7-inch R-Link 2 infotainment with Sat Nav; Dual-zone climate control; Rear parking sensors |
+| RS Line TCe 140 | £25,000 | £14,100 | Sportier exterior styling; 18-inch alloy wheels; Alcantara upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,999 | 100% |
-| 2027 | £10,229 | 93% |
-| 2028 | £9,564 | 87% |
-| 2029 | £8,989 | 82% |
-| 2030 | £8,495 | 77% |
+| 2026 | £11,500 | 100% |
+| 2027 | £10,700 | 93% |
+| 2028 | £10,000 | 87% |
+| 2029 | £9,400 | 82% |
+| 2030 | £8,900 | 77% |
 
 Buying a 2021 Megane in 2026 means you're picking it up after its initial steep depreciation. The car has already lost a significant chunk of its value, making it a smart purchase. While it will continue to depreciate, the rate will be much slower than buying new. Holding it for 2-3 years will see a more gradual decline in value, making it a relatively stable asset compared to younger cars.
 
-Total value lost since new: 22.8%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

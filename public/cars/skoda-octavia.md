@@ -1,6 +1,6 @@
 # Skoda Octavia — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Octavia on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Octavia on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-octavia
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/skoda-octavia
 - **Ideal trim**: SE L
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,712
+- **Target price**: £13,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Skoda Octavia is a fantastic choice if you're looking for a practical, relia
 
 ## What you should pay
 
-Based on current UK market data (February 2026) for a 2021 1.5 TSI SE model with around 30-50k miles, you should aim to pay around £12,712. Prices can vary by a few hundred pounds depending on condition, exact mileage, and optional extras, but this is a solid target. Higher trims like the SE L or vRS will naturally command more, while a basic SE First Edition might be slightly less.
+Based on current UK market data (February 2026) for a 2021 1.5 TSI SE model with around 30-50k miles, you should aim to pay around £13,000. Prices can vary by a few hundred pounds depending on condition, exact mileage, and optional extras, but this is a solid target. Higher trims like the SE L or vRS will naturally command more, while a basic SE First Edition might be slightly less.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ For a 1.5 TSI petrol model, expect fuel costs of around 17-20 pence per mile, ba
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE First Edition 1.5 TSI | £22,000 | £11,500 | 16-inch alloy wheels; 8-inch infotainment system; DAB radio |
-| SE L 1.5 TSI | £25,000 | £13,500 | 17-inch alloy wheels; 10-inch Amundsen infotainment with sat nav; Adaptive cruise control |
-| vRS 2.0 TSI | £32,000 | £20,000 | 19-inch alloy wheels; Sports suspension; vRS specific styling |
+| SE First Edition 1.5 TSI | £22,000 | £11,750 | 16-inch alloy wheels; 8-inch infotainment system; DAB radio |
+| SE L 1.5 TSI | £25,000 | £13,800 | 17-inch alloy wheels; 10-inch Amundsen infotainment with sat nav; Adaptive cruise control |
+| vRS 2.0 TSI | £32,000 | £20,450 | 19-inch alloy wheels; Sports suspension; vRS specific styling |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,712 | 0% |
-| 2027 | £11,440 | 10% |
-| 2028 | £10,300 | 10% |
-| 2029 | £9,300 | 9.7% |
-| 2030 | £8,400 | 9.6% |
+| 2026 | £13,000 | 0% |
+| 2027 | £11,700 | 10% |
+| 2028 | £10,550 | 10% |
+| 2029 | £9,500 | 9.7% |
+| 2030 | £8,600 | 9.6% |
 
 The Octavia holds its value fairly well for a family car, especially after the initial steep depreciation. Buying a 3-4 year old model like the 2021 version means you've missed the biggest drop. Depreciation will continue, but at a slower, more predictable rate, making it a good long-term hold. You're buying it at a point where the value loss per year is more manageable.
 

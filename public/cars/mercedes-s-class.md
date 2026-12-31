@@ -1,6 +1,6 @@
 # Mercedes S-Class — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes S-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes S-Class on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-s-class
 
@@ -18,7 +18,7 @@ The Mercedes S-Class is the epitome of luxury, offering an incredibly comfortabl
 
 ## What you should pay
 
-Based on current UK market data for a 2021 S500L AMG Line with 30-50k miles, you should aim to pay around £55,000. This is a significant saving from new, as the S-Class takes a big hit in depreciation early on. Prices can vary by specification and condition, but this figure represents a strong market average for a well-maintained example.
+As a rough estimate, you should aim to pay around £55,000. This is a significant saving from new, as the S-Class takes a big hit in depreciation early on. Prices can vary by specification and condition, but this figure represents a strong market average for a well-maintained example.
 
 ## Which trim to buy
 
@@ -62,7 +62,7 @@ Running an S-Class is never going to be cheap, but the S500L's mild-hybrid syste
 
 The S-Class takes a massive hit in value during its first few years. By buying a 2021 model in 2026, you're letting the first owner absorb the steepest part of that depreciation curve. While it will continue to depreciate, the rate slows down considerably, offering a more stable ownership proposition for a luxury car.
 
-Total value lost since new: 40%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

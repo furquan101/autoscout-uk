@@ -1,6 +1,6 @@
 # BYD Seal U — Used Car Buying Guide
 
-AutoScout's analysis of the BYD Seal U on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BYD Seal U on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/byd-seal-u
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-seal-u
 - **Ideal trim**: Design
 - **Target mileage**: 10,000–20,000 miles
 - **Max previous owners**: 1
-- **Target price**: £26,000
+- **Target price**: £30,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/byd-seal-u
 
 ## What you should pay
 
-The current market value for a used BYD Seal U (likely a 2025 model in early 2026) is around £26,000. However, due to limited UK data for this relatively new brand, we apply a wider uncertainty band of ±20%, meaning prices could realistically range from £20,800 to £31,200. The 71.8kWh liquid-cooled battery is a good size, offering a decent WLTP range of 311 miles, and liquid cooling helps maintain battery health, with an expected degradation of only ~1.8% per year. This means good long-term battery performance.
+The current market value for a used BYD Seal U (likely a 2025 model in early 2026) is around £30,000. However, due to limited UK data for this relatively new brand, we apply a wider uncertainty band of ±20%, meaning prices could realistically range from £24,000 to £36,000. The 71.8kWh liquid-cooled battery is a good size, offering a decent WLTP range of 311 miles, and liquid cooling helps maintain battery health, with an expected degradation of only ~1.8% per year. This means good long-term battery performance.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an electric car like the Seal U can be very cost-effective, especially i
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Boost | £37,995 | £24,500 | 18-inch alloy wheels; LED headlights; 12.8-inch rotating touchscreen |
-| Design | £39,995 | £26,000 | 19-inch alloy wheels; Panoramic sunroof; Heated front seats |
-| Excellence | £42,995 | £28,500 | 20-inch alloy wheels; Head-up display; Ventilated front seats |
+| Boost | £37,995 | £28,250 | 18-inch alloy wheels; LED headlights; 12.8-inch rotating touchscreen |
+| Design | £39,995 | £30,000 | 19-inch alloy wheels; Panoramic sunroof; Heated front seats |
+| Excellence | £42,995 | £32,900 | 20-inch alloy wheels; Head-up display; Ventilated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,000 | 100% |
-| 2027 | £21,320 | 82% |
-| 2028 | £18,762 | 72.2% |
-| 2029 | £17,073 | 65.7% |
-| 2030 | £16,048 | 61.7% |
+| 2026 | £30,000 | 100% |
+| 2027 | £24,600 | 82% |
+| 2028 | £21,650 | 72.2% |
+| 2029 | £19,700 | 65.7% |
+| 2030 | £18,500 | 61.7% |
 
 The sweet spot for buying a BYD Seal U is likely around 2025-2026, as the initial steep depreciation from new has already occurred. By buying a car that's 1-2 years old, you let the first owner take the biggest hit. The value holds relatively well after the initial drop, making it a more stable investment for the next few years.
 
-Total value lost since new: 38.3%.
+Total value lost since new: 25%.
 
 ## Alternatives to consider
 

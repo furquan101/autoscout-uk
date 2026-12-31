@@ -1,6 +1,6 @@
 # Volkswagen Arteon — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Arteon on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Arteon on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-arteon
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-arteon
 - **Ideal trim**: R-Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,150
+- **Target price**: £20,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Arteon is a fantastic choice if you're looking for something that
 
 ## What you should pay
 
-Based on the current UK used market (February 2026), you should aim to pay around £19,150 for a well-maintained 2021 Arteon Shooting Brake with roughly 30,000-50,000 miles on the clock. Prices can vary by about 10-15% depending on the exact trim level, condition, and mileage. If you find one with lower mileage or a top-spec trim, expect to pay a bit more, but don't go too far above £22,000. Conversely, higher mileage or a less popular trim might bring the price down closer to £17,000.
+As a rough estimate, you should aim to pay around £20,000 for a well-maintained 2021 Arteon Shooting Brake with roughly 30,000-50,000 miles on the clock. Prices can vary by about 10-15% depending on the exact trim level, condition, and mileage. If you find one with lower mileage or a top-spec trim, expect to pay a bit more, but don't go too far above £23,000. Conversely, higher mileage or a less popular trim might bring the price down closer to £17,750.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For a 2.0 TSI petrol Arteon, fuel will be your biggest running cost. At current 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE Nav | £33,000 | £15,000 | 8-inch Discover Navigation infotainment; Adaptive Cruise Control; LED headlights |
-| Elegance | £36,000 | £16,000 | Leather upholstery; Heated front seats; Dynamic Chassis Control (adaptive suspension) |
-| R-Line | £38,000 | £17,500 | R-Line styling kit; Sport suspension; Digital Cockpit Pro |
+| SE Nav | £33,000 | £15,650 | 8-inch Discover Navigation infotainment; Adaptive Cruise Control; LED headlights |
+| Elegance | £36,000 | £16,700 | Leather upholstery; Heated front seats; Dynamic Chassis Control (adaptive suspension) |
+| R-Line | £38,000 | £18,300 | R-Line styling kit; Sport suspension; Digital Cockpit Pro |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,150 | 0% |
-| 2027 | £17,235 | 10% |
-| 2028 | £15,511 | 19% |
-| 2029 | £13,960 | 27% |
-| 2030 | £12,564 | 34% |
+| 2026 | £20,000 | 0% |
+| 2027 | £18,000 | 10% |
+| 2028 | £16,200 | 19% |
+| 2029 | £14,600 | 27% |
+| 2030 | £13,100 | 34% |
 
 Buying a 3-4 year old Arteon like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by picking one that's already a few years old, you're letting the first owner take the biggest hit. From this point, the depreciation curve flattens out, meaning your car will lose value at a slower rate over the next few years compared to buying new.
 
-Total value lost since new: 34.39%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

@@ -1,161 +1,132 @@
 {
   "carName": "Lexus NX",
   "slug": "lexus-nx",
-  "generatedAt": "2026-03-24T21:49:05.089Z",
-  "expiresAt": "2026-08-23T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:25:36.651Z",
+  "expiresAt": "2027-03-27T16:25:36.651Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Lexus NX",
       "year": 2022,
       "keyStats": {
-        "fuelType": "Hybrid",
-        "horsepower": "197-240 bhp",
-        "mpg": "45-50 mpg",
-        "reliabilityScore": "Excellent (9/10)",
-        "safetyRating": "5-star Euro NCAP"
+        "mpg": "40-45 mpg (combined)",
+        "horsepower": "240 hp",
+        "safetyRating": "5-star Euro NCAP",
+        "reliabilityScore": "Excellent",
+        "fuelType": "Hybrid"
       },
       "recommendation": {
+        "bestValueYear": "2022",
+        "idealTrim": "F-Sport",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 28500,
+        "modelReasoning": "The Lexus NX is a fantastic choice if you're looking for a reliable, comfortable, and efficient SUV. Lexus consistently tops reliability surveys, so you can expect trouble-free motoring. The hybrid powertrain means great fuel economy for its size, especially around town, and it's a really smooth and refined car to drive. It's also packed with premium features and has a high-quality interior that feels built to last.",
+        "trimReasoning": "The F-Sport trim hits a sweet spot. It adds a sportier look with unique styling elements and alloy wheels, plus a more dynamic driving feel thanks to its adaptive suspension. You also get a generous amount of tech and comfort features, making it feel truly premium without jumping to the top-tier Takumi price. It's a great balance of style, performance, and value.",
+        "commonIssues": [
+          "Generally, the Lexus NX is incredibly reliable with very few common faults reported. Keep an eye out for usual used car wear and tear like brake pad/disc condition (though regenerative braking helps prolong life) and tyre wear. Check the infotainment system for responsiveness and ensure all electrical features work as they should."
+        ],
+        "runningCosts": "Running costs for the NX 350h are pretty good for an SUV of this size. You can expect real-world fuel economy of 40-45 mpg. Road tax (VED) for a 2022 model registered after April 2017 is £195 per year. However, as the new price was over £40,000, there's an additional 'luxury car' tax of £390 per year for five years from the second year of registration, making it £585 annually for that period. Insurance groups typically fall into the 35-40 range, so expect moderate premiums.",
         "alternatives": [
           "Toyota RAV4 Hybrid",
           "Honda CR-V Hybrid",
-          "Volvo XC60 Recharge"
+          "Hyundai Tucson Hybrid"
         ],
-        "bestValueYear": "2022",
-        "commonIssues": [
-          "Infotainment system glitches (older models)",
-          "12V battery health",
-          "General wear and tear checks"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "F-Sport",
-        "maxOwners": 2,
-        "modelReasoning": "The Lexus NX is a fantastic choice if you're looking for a reliable, comfortable, and efficient premium SUV. It's known for its bulletproof hybrid system, quiet ride, and high-quality interior. Lexus consistently ranks at the top for reliability, meaning fewer unexpected repair bills. The hybrid powertrain offers a good balance of performance and fuel economy, especially in urban driving.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Lexus NX 2.5 Hybrid F-Sport with around 30,000-50,000 miles should be around \u00a322,745. Prices can vary slightly based on exact mileage, condition, and optional extras, but this gives you a solid benchmark. The used market for premium hybrids like the NX remains strong due to their efficiency and reliability.",
-        "runningCosts": "Expect running costs to be reasonable for a premium SUV, thanks to the hybrid's fuel efficiency. Fuel costs will be around 14-15 pence per mile. Road tax (VED) is currently \u00a3190 per year for hybrids registered before April 2025. Insurance will vary based on your personal circumstances, but expect it to be in line with other premium SUVs. Servicing at a Lexus specialist or independent garage is recommended.",
-        "targetPrice": 22745,
-        "trimReasoning": "The F-Sport trim is often the sweet spot for the NX. It adds a sportier look with unique styling, larger wheels, and often more supportive seats, without significantly compromising the comfortable ride. You get a good balance of premium features, aesthetics, and value compared to the entry-level models or the top-tier Takumi, which can be considerably more expensive without a huge jump in essential features."
+        "priceAnalysis": "As a rough estimate, expect to pay around £28,500 for a 2022 Lexus NX F-Sport with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "NX 350h Premium",
+          "priceNew": 40000,
+          "priceUsed": 25700,
           "features": [
-            "8-inch infotainment",
-            "Apple CarPlay/Android Auto",
-            "Heated front seats",
-            "Dual-zone climate control",
-            "LED headlights",
-            "Reversing camera",
-            "Lexus Safety System+"
-          ],
-          "name": "Premium Pack",
-          "priceNew": 38000,
-          "priceUsed": 20000
-        },
-        {
-          "features": [
-            "F-Sport styling (grille, bumpers)",
             "18-inch alloy wheels",
-            "F-Sport seats",
-            "Adaptive variable suspension (AVS)",
-            "Larger infotainment screen (often 10.3-inch)",
-            "Wireless phone charger"
-          ],
-          "name": "F-Sport",
-          "priceNew": 42000,
-          "priceUsed": 22745
+            "Lexus Link Connect with 9-inch display",
+            "Heated front seats",
+            "Reversing camera",
+            "Dual-zone climate control",
+            "Lexus Safety System+"
+          ]
         },
         {
+          "name": "NX 350h F-Sport",
+          "priceNew": 45000,
+          "priceUsed": 28500,
           "features": [
-            "Mark Levinson audio system",
+            "20-inch F-Sport alloy wheels",
+            "F-Sport styling (grille, bumpers)",
+            "Adaptive Variable Suspension (AVS)",
+            "F-Sport leather upholstery",
+            "Heated and ventilated front seats",
+            "14-inch Lexus Link Pro display",
+            "Wireless phone charger"
+          ]
+        },
+        {
+          "name": "NX 350h Takumi",
+          "priceNew": 50000,
+          "priceUsed": 31950,
+          "features": [
+            "20-inch alloy wheels (unique design)",
+            "Mark Levinson 17-speaker audio system",
             "Panoramic roof",
-            "360-degree camera",
             "Head-up display",
-            "Ventilated front seats",
+            "Digital rear-view mirror",
             "Heated rear seats",
-            "Power tailgate with kick sensor"
-          ],
-          "name": "Takumi",
-          "priceNew": 48000,
-          "priceUsed": 26000
+            "Advanced Park system"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1500,
         "curve": [
           {
-            "percentage": 100,
-            "value": 22745,
-            "year": "2026"
+            "year": "2026",
+            "value": 28500,
+            "percentage": 0
           },
           {
-            "percentage": 92.5,
-            "value": 21000,
-            "year": "2027"
+            "year": "2027",
+            "value": 25700,
+            "percentage": 9.9
           },
           {
-            "percentage": 85.7,
-            "value": 19500,
-            "year": "2028"
+            "year": "2028",
+            "value": 23200,
+            "percentage": 18.6
           },
           {
-            "percentage": 79.1,
-            "value": 18000,
-            "year": "2029"
+            "year": "2029",
+            "value": 21050,
+            "percentage": 26.1
           },
           {
-            "percentage": 72.5,
-            "value": 16500,
-            "year": "2030"
+            "year": "2030",
+            "value": 19150,
+            "percentage": 32.7
           }
         ],
-        "sweetSpotReasoning": "Buying a 3-4 year old Lexus NX like the 2022 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will hold its value much better over the next few years compared to buying new.",
-        "totalValueLostPercent": 27.4
+        "totalValueLostPercent": 32.7,
+        "annualProjectedLoss": 2338,
+        "sweetSpotReasoning": "Buying a Lexus NX at 3-4 years old, like a 2022 model in 2026, is a smart move. The steepest part of its depreciation curve has already passed, meaning you'll lose less money in the coming years compared to buying new. Lexus models, especially hybrids, hold their value well, so while it will continue to depreciate, it will do so at a more gradual rate, offering good long-term value."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 38500,
-          "price": 22495,
-          "source": "AutoTrader",
-          "title": "2022 Lexus NX 350h F-Sport E-CVT 4WD Euro 6 (s/s) 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 45000,
-          "price": 21990,
-          "source": "Motors.co.uk Dealer",
-          "title": "2022 Lexus NX 300h F-Sport 2.5 Hybrid Auto 5dr",
-          "url": "https://www.motors.co.uk/car-details/202202011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 32000,
-          "price": 23250,
-          "source": "Independent Dealer",
-          "title": "2022 Lexus NX 350h F-Sport Premium Pack 2.5 Hybrid",
-          "url": "https://www.cargurus.co.uk/car-details/202203011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

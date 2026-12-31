@@ -1,6 +1,6 @@
 # Volvo V60 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo V60 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo V60 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-v60
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/volvo-v60
 - **Target mileage**: 40,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,495
+- **Target price**: £20,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Volvo V60 is a fantastic choice if you're looking for a stylish, safe, and p
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Volvo V60 Momentum Pro B4 Cross Country with around 30-50k miles typically sells for around £18,495. This price reflects a sweet spot where the initial depreciation hit has been absorbed, but the car still feels modern and has plenty of life left. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific optional extras, but aiming for this figure will get you a well-maintained example.
+As a rough estimate, a 2021 Volvo V60 Momentum Pro B4 Cross Country with around 30-50k miles typically sells for around £20,000. This price reflects a sweet spot where the initial depreciation hit has been absorbed, but the car still feels modern and has plenty of life left. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific optional extras, but aiming for this figure will get you a well-maintained example.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ For a Mild Hybrid Diesel B4, running costs are quite reasonable. You can expect 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Momentum | £35,000 | £15,500 | 9-inch Sensus touchscreen; LED headlights; Rear parking sensors |
-| R-Design | £38,000 | £17,500 | Sport seats; R-Design styling kit; Larger alloy wheels |
-| Inscription | £40,000 | £19,000 | Nappa leather upholstery; Wood interior trim; Electric front seats |
+| Momentum | £35,000 | £16,750 | 9-inch Sensus touchscreen; LED headlights; Rear parking sensors |
+| R-Design | £38,000 | £18,900 | Sport seats; R-Design styling kit; Larger alloy wheels |
+| Inscription | £40,000 | £20,550 | Nappa leather upholstery; Wood interior trim; Electric front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,495 | 100% |
-| 2027 | £16,645 | 90% |
-| 2028 | £15,147 | 81% |
-| 2029 | £13,935 | 74% |
-| 2030 | £12,950 | 69% |
+| 2026 | £20,000 | 100% |
+| 2027 | £18,000 | 90% |
+| 2028 | £16,400 | 81% |
+| 2029 | £15,050 | 74% |
+| 2030 | £14,000 | 69% |
 
 Buying a 3-4 year old V60 like a 2021 model is the sweet spot. The steepest part of the depreciation curve has already passed, meaning you're getting a significantly lower price than new, but the car is still modern, reliable, and has many years of service ahead. You'll lose less money on depreciation compared to buying a brand new or nearly new car.
 

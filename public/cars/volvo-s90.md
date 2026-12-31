@@ -1,6 +1,6 @@
 # Volvo S90 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo S90 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo S90 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-s90
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volvo-s90
 - **Ideal trim**: Momentum Pro
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,469
+- **Target price**: £21,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volvo S90 is a fantastic choice if you're looking for a comfortable, safe, a
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old Volvo S90 Momentum Pro B4 (2021 model with around 30-50k miles) typically sells for around £19,469. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You're getting a lot of luxury and technology for this price point, which is excellent value compared to buying new.
+As a rough estimate, a 3-4 year old Volvo S90 Momentum Pro B4 (2021 model with around 30-50k miles) typically sells for around £21,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. You're getting a lot of luxury and technology for this price point, which is excellent value compared to buying new.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a Mild Hybrid Diesel S90, you can expect decent fuel economy, typically arou
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Momentum | £38,000 | £17,000 | Sensus Connect infotainment with 9-inch touchscreen; LED headlights; Heated front seats |
-| Momentum Pro | £41,000 | £19,000 | All Momentum features plus:; Active bending LED headlights; Heated steering wheel |
-| R-Design | £43,000 | £21,000 | All Momentum Pro features plus:; Sportier exterior styling (R-Design body kit); R-Design specific sports seats |
+| Momentum | £38,000 | £18,750 | Sensus Connect infotainment with 9-inch touchscreen; LED headlights; Heated front seats |
+| Momentum Pro | £41,000 | £21,000 | All Momentum features plus:; Active bending LED headlights; Heated steering wheel |
+| R-Design | £43,000 | £23,200 | All Momentum Pro features plus:; Sportier exterior styling (R-Design body kit); R-Design specific sports seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,469 | 0% |
-| 2027 | £17,132 | 12% |
-| 2028 | £15,419 | 10% |
-| 2029 | £13,877 | 10% |
-| 2030 | £12,489 | 10% |
+| 2026 | £21,500 | 0% |
+| 2027 | £18,900 | 12% |
+| 2028 | £17,050 | 10% |
+| 2029 | £15,300 | 10% |
+| 2030 | £13,800 | 10% |
 
 Buying a premium saloon like the S90 at 3-5 years old is a smart move because the steepest part of its depreciation curve has already passed. You're essentially letting the first owner take the biggest hit. From this point, the value loss becomes more gradual, meaning you'll likely retain a good portion of your investment over the next few years compared to buying new.
 
-Total value lost since new: 35.86%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

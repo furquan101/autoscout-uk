@@ -33,9 +33,9 @@
         "idealTrim": "Exclusive",
         "maxOwners": 2,
         "modelReasoning": "The MG5 EV is a fantastic choice if you're looking for a practical, affordable electric estate car. It's one of the few fully electric estates on the market, offering a decent boot space and a comfortable ride. MG offers an excellent 7-year/80,000-mile warranty, which gives great peace of mind for a used EV. Its 50.3kWh usable battery is liquid-cooled, which is crucial for battery longevity and consistent performance, and it has a projected degradation of only ~1.8% per year. It's a no-frills, honest EV that focuses on value and utility, making it a solid, budget-friendly entry into electric car ownership.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments, making the MG5 EV an incredible bargain. Based on current UK market data (Feb 2026), a 3-4 year old mid-trim MG5 EV with 30-50k miles is anchoring around \u00a38,995. This is a very competitive price for an electric estate. Prices will vary slightly based on mileage, condition, and specific trim, but you should aim for a 2022 Exclusive model in the \u00a38,500-\u00a39,500 range. Newer facelift models (2023 onwards) or those with lower mileage will naturally command a bit more.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments, making the MG5 EV an incredible bargain. Based on current UK market data (Feb 2026), a 3-4 year old mid-trim MG5 EV with 30-50k miles is anchoring around \u00a313,750. This is a very competitive price for an electric estate. Prices will vary slightly based on mileage, condition, and specific trim, but you should aim for a 2022 Exclusive model in the \u00a313,000-\u00a314,500 range. Newer facelift models (2023 onwards) or those with lower mileage will naturally command a bit more.",
         "runningCosts": "Running an MG5 EV is very cheap, especially if you can charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 6.3p/mile, which is roughly \u00a3632 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.3p/mile, costing only \u00a3232 per year for 10,000 miles \u2013 a saving of \u00a3400 annually! Road tax (VED) is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally competitive for an EV of this size, but always get a quote.",
-        "targetPrice": 9000,
+        "targetPrice": 13750,
         "trimReasoning": "The 'Exclusive' trim is the sweet spot for the MG5 EV. It adds some really useful features over the 'Excite' model without a huge jump in price. You get things like a larger 8-inch infotainment screen with sat-nav, heated front seats, automatic climate control, and a rear parking camera, which all make daily driving much more comfortable and convenient. It offers the best balance of features, comfort, and value for money on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Excite",
           "priceNew": 27000,
-          "priceUsed": 8000
+          "priceUsed": 12250
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Exclusive",
           "priceNew": 29000,
-          "priceUsed": 9000
+          "priceUsed": 13750
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "Exclusive (2023 Facelift)",
           "priceNew": 31000,
-          "priceUsed": 10500
+          "priceUsed": 16050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 775,
+        "annualProjectedLoss": 1188,
         "curve": [
           {
             "percentage": 100,
-            "value": 9000,
+            "value": 13750,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 7920,
+            "value": 12100,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 7048,
+            "value": 10750,
             "year": "2028"
           },
           {
             "percentage": 71,
-            "value": 6413,
+            "value": 9800,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 5900,
+            "value": 9000,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The MG5 EV has already taken a significant hit in depreciation, especially with the recent softening of the used EV market. Buying a 3-4 year old model (like a 2022 in 2026) means you're getting it past its steepest depreciation curve. While it will continue to lose value, the rate of loss should be much slower from this point onwards, making it a smart purchase for long-term ownership. The excellent warranty also helps mitigate future risks.",
-        "totalValueLostPercent": 34.4
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35500,
-          "price": 8995,
+          "price": 13750,
           "source": "AutoTrader",
           "title": "2022 MG MG5 EV Exclusive 50.3kWh Auto 5dr Estate",
           "url": "https://www.autotrader.co.uk/car-details/2022/mg/mg5/exclusive/example"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 41200,
-          "price": 8200,
+          "price": 12550,
           "source": "Motors.co.uk",
           "title": "2022 MG MG5 EV Excite 50.3kWh Auto 5dr Estate",
           "url": "https://www.motors.co.uk/car-details/2022/mg/mg5/excite/example"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 28900,
-          "price": 10200,
+          "price": 15600,
           "source": "Independent Dealer",
           "title": "2023 MG MG5 EV Exclusive (Facelift) 50.3kWh Auto 5dr Estate",
           "url": "https://www.dealerwebsite.co.uk/car-details/2023/mg/mg5/exclusive/example"

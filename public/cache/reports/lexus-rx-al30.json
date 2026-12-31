@@ -33,9 +33,9 @@
         "idealTrim": "F-Sport",
         "maxOwners": 2,
         "modelReasoning": "The Lexus RX is a fantastic choice if you're after a luxurious, comfortable, and incredibly reliable SUV. The hybrid system, especially the Plug-in Hybrid (450h+), offers excellent fuel economy and a decent electric range for daily commutes, making it surprisingly cheap to run for its size. It's built to last, handles beautifully, and the interior is a really nice place to be. Buying a 2023 model means you get the latest AL30 generation with modern tech and styling, but it's already taken the steepest part of its depreciation hit.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2023 Lexus RX 450h+ F-Sport with 30,000-50,000 miles is typically selling for around \u00a334,498. This represents a strong value proposition, as the initial depreciation from new has already occurred, yet you're getting a nearly new, highly reliable, and feature-packed premium SUV.",
+        "priceAnalysis": "As a rough estimate, a 2023 Lexus RX 450h+ F-Sport with 30,000-50,000 miles is typically selling for around \u00a345,500. This represents a strong value proposition, as the initial depreciation from new has already occurred, yet you're getting a nearly new, highly reliable, and feature-packed premium SUV.",
         "runningCosts": "For the Plug-in Hybrid RX 450h+, running costs are surprisingly good for a large SUV. You get about 35-40 miles of electric range, which can cover many daily commutes on cheap home electricity (e.g., 2.5p/mile on an Octopus Go/Intelligent Octopus tariff). Once the battery is depleted, it switches to hybrid mode, achieving a respectable 38-42 mpg. At current petrol prices (approx. \u00a36.82/gallon), that's around 17p per mile. Road tax (VED) for a 2023 model, which was new over \u00a340k, will be \u00a3570 per year (\u00a3180 standard + \u00a3390 premium car supplement) for years 2-6 (so 2024-2028), then \u00a3180 per year from 2029 onwards. Insurance will be on the higher side, typically \u00a3800-\u00a31500+ annually depending on your personal circumstances. Servicing at a Lexus main dealer can range from \u00a3300-\u00a3600 per year, but intervals are generally good.",
-        "targetPrice": 34498,
+        "targetPrice": 45500,
         "trimReasoning": "The F-Sport trim hits a sweet spot. You get all the core luxury and reliability of the RX, but with a sportier edge thanks to the adaptive suspension and more aggressive styling. It feels a bit more engaging to drive than the standard models without sacrificing comfort, and it comes packed with great features like ventilated seats and a head-up display, offering excellent value for money on the used market."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Premium",
           "priceNew": 60000,
-          "priceUsed": 32000
+          "priceUsed": 42200
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "F-Sport",
           "priceNew": 65000,
-          "priceUsed": 34498
+          "priceUsed": 45500
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Takumi",
           "priceNew": 70000,
-          "priceUsed": 38000
+          "priceUsed": 50100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3018.5,
+        "annualProjectedLoss": 3975,
         "curve": [
           {
             "percentage": 100,
-            "value": 34498,
+            "value": 45500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 31048,
+            "value": 40950,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 27598,
+            "value": 36400,
             "year": "2028"
           },
           {
             "percentage": 70,
-            "value": 24148,
+            "value": 31850,
             "year": "2029"
           },
           {
             "percentage": 65,
-            "value": 22424,
+            "value": 29600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2023 Lexus RX in 2026 means you're picking it up at a sweet spot in its depreciation curve. The steepest drop from new has already occurred, and while it will continue to depreciate, the rate slows down significantly. Lexus models, especially hybrids, tend to hold their value better than many rivals due to their strong reputation for reliability and efficiency.",
-        "totalValueLostPercent": 35
+        "totalValueLostPercent": 30
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 33995,
+          "price": 44850,
           "source": "AutoTrader",
           "title": "2023 Lexus RX 450h+ F-Sport E-CVT 4WD",
           "url": "https://www.autotrader.co.uk/car-details/search?make=Lexus&model=RX&year=2023&trim=F-Sport"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 34750,
+          "price": 45850,
           "source": "Motors.co.uk Dealer",
           "title": "2023 Lexus RX 450h+ 2.5 F-Sport Plug-in Hybrid",
           "url": "https://www.motors.co.uk/car-details/search?make=Lexus&model=RX&year=2023&trim=F-Sport"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 33500,
+          "price": 44200,
           "source": "Independent Dealer",
           "title": "Lexus RX 450h+ F-Sport 2023 PHEV",
           "url": "https://www.ebay.co.uk/sch/i.html?_nkw=Lexus+RX+450h+2023+F-Sport"

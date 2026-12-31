@@ -1,6 +1,6 @@
 # Jeep Compass — Used Car Buying Guide
 
-AutoScout's analysis of the Jeep Compass on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jeep Compass on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jeep-compass
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jeep-compass
 - **Ideal trim**: Limited
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,342
+- **Target price**: £13,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jeep Compass offers a distinctive American SUV style in a compact package, m
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Jeep Compass 1.3 T4 in a mid-range trim with around 30,000-50,000 miles typically sells for around £14,342. Prices can vary by £1,500-£2,500 depending on exact trim, condition, and mileage. This represents a significant saving over new, making it a good value proposition now that the initial depreciation has settled.
+As a rough estimate, a 2021 Jeep Compass 1.3 T4 in a mid-range trim with around 30,000-50,000 miles typically sells for around £13,250. Prices can vary by £1,500-£2,500 depending on exact trim, condition, and mileage. This represents a significant saving over new, making it a good value proposition now that the initial depreciation has settled.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Expect around 29-33 mpg in real-world driving. At current petrol prices (approx.
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Longitude 1.3 T4 | £25,000 | £12,800 | 17-inch alloy wheels; Uconnect 7-inch touchscreen; DAB radio |
-| Limited 1.3 T4 | £28,000 | £14,300 | 18-inch alloy wheels; Uconnect 8.4-inch touchscreen with navigation; Leather upholstery |
-| S 1.3 T4 | £32,000 | £16,800 | 19-inch alloy wheels; Full LED lighting; Panoramic sunroof |
+| Longitude 1.3 T4 | £25,000 | £11,850 | 17-inch alloy wheels; Uconnect 7-inch touchscreen; DAB radio |
+| Limited 1.3 T4 | £28,000 | £13,200 | 18-inch alloy wheels; Uconnect 8.4-inch touchscreen with navigation; Leather upholstery |
+| S 1.3 T4 | £32,000 | £15,500 | 19-inch alloy wheels; Full LED lighting; Panoramic sunroof |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,342 | 100% |
-| 2027 | £12,620 | 88% |
-| 2028 | £11,230 | 78% |
-| 2029 | £10,107 | 70% |
-| 2030 | £9,096 | 63% |
+| 2026 | £13,250 | 100% |
+| 2027 | £11,650 | 88% |
+| 2028 | £10,350 | 78% |
+| 2029 | £9,350 | 70% |
+| 2030 | £8,400 | 63% |
 
 Buying a 3-4 year old Jeep Compass like the 2021 model means you're past the steepest part of its depreciation curve. The original owner has absorbed the biggest drop in value, so you'll lose less money over the next few years compared to buying new or nearly new.
 

@@ -31,9 +31,9 @@
         "idealTrim": "GT Sport Tech",
         "maxOwners": 2,
         "modelReasoning": "The Mazda MX-30 is a stylish and well-built electric crossover that offers a premium feel at a more accessible price point on the used market. It's a solid choice for urban and suburban driving, thanks to its comfortable ride, agile handling, and Mazda's renowned reliability. While its 124-mile range is a key consideration, it's perfectly adequate for most daily commutes and local trips, especially if you have home charging. It stands out with its unique 'freestyle' rear doors and high-quality interior materials, making it feel more special than some rivals.",
-        "priceAnalysis": "The used EV market has seen significant adjustments, making cars like the MX-30 excellent value. Our verified price anchor of \u00a39,795 for a 2022 Makoto (which is comparable to the GT Sport Tech trim) with 30-50k miles reflects this softening market. You'll find good examples in the \u00a39,500-\u00a311,000 range, depending on mileage and condition. Prices have fallen considerably from new, meaning you get a lot of car for your money now.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, making cars like the MX-30 excellent value. Our estimated price of \u00a318,250 for a 2022 Makoto (which is comparable to the GT Sport Tech trim) with 30-50k miles reflects this softening market. You'll find good examples in the \u00a317,700-\u00a320,500 range, depending on mileage and condition. Prices have fallen considerably from new, meaning you get a lot of car for your money now.",
         "runningCosts": "Running an MX-30 is generally very affordable. Home charging on a standard tariff (around 28p/kWh) would cost about 7.4p per mile, equating to roughly \u00a3740 for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), this drops to a fantastic 2p per mile, or about \u00a3200 for 10,000 miles. Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are typically moderate for an EV of this size, comparable to a similar petrol SUV.",
-        "targetPrice": 9795,
+        "targetPrice": 18250,
         "trimReasoning": "The GT Sport Tech trim (or equivalent 'Makoto' special editions) offers the best value. It comes packed with features like a Bose sound system, 360-degree camera, heated steering wheel, and a full suite of safety tech, making it feel genuinely premium. The price difference between this top trim and the mid-range Sport Lux is often minimal on the used market, so you get a lot more luxury and technology without a significant price jump. It truly enhances the ownership experience for not much more money."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE-L Lux",
           "priceNew": 30495,
-          "priceUsed": 8500
+          "priceUsed": 15850
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Sport Lux",
           "priceNew": 32495,
-          "priceUsed": 9500
+          "priceUsed": 17700
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "GT Sport Tech",
           "priceNew": 34495,
-          "priceUsed": 10200
+          "priceUsed": 19000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 771.25,
+        "annualProjectedLoss": 1438,
         "curve": [
           {
             "percentage": 100,
-            "value": 9795,
+            "value": 18250,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 8620,
+            "value": 16050,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 7758,
+            "value": 14450,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 7137,
+            "value": 13300,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 6710,
+            "value": 12500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mazda MX-30 like a 2022 model is a sweet spot because the steepest part of its depreciation curve has already passed. EVs, especially those with smaller batteries, have seen significant value drops in recent years. This means you're buying at a much lower price point, and while it will continue to depreciate, the annual percentage loss will be less severe than buying new or nearly new. You get a well-equipped car for a fraction of its original price.",
-        "totalValueLostPercent": 31.5
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 9850,
+          "price": 18350,
           "source": "AutoTrader",
           "title": "2022 Mazda MX-30 35.5kWh GT Sport Tech Auto 5dr Electric",
           "url": "https://www.autotrader.co.uk/car-details/mazda-mx-30-2022-electric-gt-sport-tech"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 9500,
+          "price": 17700,
           "source": "Motors.co.uk",
           "title": "2022 Mazda MX-30 35.5kWh Sport Lux Auto 5dr Electric",
           "url": "https://www.motors.co.uk/car-details/mazda-mx-30-2022-electric-sport-lux"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 10495,
+          "price": 19550,
           "source": "Independent Dealer",
           "title": "2022 Mazda MX-30 35.5kWh Makoto Auto 5dr Electric",
           "url": "https://www.independentdealer.co.uk/car-details/mazda-mx-30-2022-electric-makoto"

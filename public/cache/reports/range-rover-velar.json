@@ -34,9 +34,9 @@
         "idealTrim": "S D200",
         "maxOwners": 2,
         "modelReasoning": "The Range Rover Velar is a fantastic choice if you're after a stylish, luxurious SUV that stands out from the crowd. It offers a comfortable ride, a beautifully designed interior, and that iconic Range Rover presence. While it's not the cheapest to run or the most reliable in its class, buying a 3-5 year old model like the 2021 D200 means you've let someone else take the biggest hit on depreciation, and you get a lot of car for your money. The mild-hybrid diesel engine offers a good balance of power and decent fuel economy for its size.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Velar S D200 with 30,000-50,000 miles should realistically be around \u00a325,990. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Velar S D200 with 30,000-50,000 miles should realistically be around \u00a323,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
         "runningCosts": "Running a Velar isn't cheap, but the D200 diesel helps. Expect around \u00a31,680 a year for fuel (based on 10,000 miles at 42 MPG and current diesel prices). Road tax (VED) for a 2021 model over \u00a340k new will be \u00a3570 for 2026 (its 6th year), dropping to \u00a3180 from 2027 onwards. Insurance can be steep, budgeting \u00a31,000-\u00a31,200 annually is wise. Factor in around \u00a3750 a year for servicing and maintenance, as parts and labour can be premium-priced. So, your first year could be around \u00a34,100, dropping slightly in subsequent years.",
-        "targetPrice": 25990,
+        "targetPrice": 23500,
         "trimReasoning": "The 'S D200' trim hits a sweet spot for value. It comes with plenty of luxury features like leather seats, 19-inch alloys, and the Pivi Pro infotainment system, without pushing the price up too much for features you might not really need from the higher SE or HSE trims. The D200 mild-hybrid diesel engine is a great all-rounder, offering good torque for cruising and reasonable fuel economy for a car of this size, making it a practical choice for everyday driving."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "S D200",
           "priceNew": 49500,
-          "priceUsed": 25990
+          "priceUsed": 23500
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "SE D200",
           "priceNew": 54000,
-          "priceUsed": 28500
+          "priceUsed": 25750
         },
         {
           "features": [
@@ -87,47 +87,47 @@
           ],
           "name": "HSE D200",
           "priceNew": 59500,
-          "priceUsed": 32000
+          "priceUsed": 28950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1944.75,
+        "annualProjectedLoss": 1763,
         "curve": [
           {
             "percentage": 100,
-            "value": 25990,
+            "value": 23500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 23391,
+            "value": 21150,
             "year": "2027"
           },
           {
             "percentage": 82,
-            "value": 21285,
+            "value": 19250,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 19582,
+            "value": 17700,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 18211,
+            "value": 16450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Velar at 5 years old (like a 2021 model in 2026) means you've bypassed the steepest part of its depreciation curve. Luxury SUVs like this lose a significant chunk of their value in the first few years. While it will continue to depreciate, the rate slows down considerably, making it a much more financially sensible purchase than buying new or nearly new.",
-        "totalValueLostPercent": 29.9
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 25495,
+          "price": 23050,
           "source": "AutoTrader",
           "title": "2021 Range Rover Velar 2.0 D200 MHEV S Auto 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/velar-d200-s-auto-birmingham"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 26200,
+          "price": 23700,
           "source": "Motors.co.uk",
           "title": "2021 Land Rover Range Rover Velar 2.0 D200 S Auto 4WD 5dr Diesel Hybrid",
           "url": "https://www.motors.co.uk/car-details/2021/velar-d200-s-auto-manchester"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 24990,
+          "price": 22600,
           "source": "Independent Dealer",
           "title": "2021 Range Rover Velar D200 S MHEV Automatic",
           "url": "https://www.independentdealer.co.uk/car-details/2021/velar-d200-s-auto-london"

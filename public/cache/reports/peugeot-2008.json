@@ -32,9 +32,9 @@
         "idealTrim": "Allure",
         "maxOwners": 1,
         "modelReasoning": "Look, I need to be really direct with you: I strongly recommend you AVOID the Peugeot 2008, especially models fitted with the 1.2 PureTech petrol engine from around 2017-2022. This car is known for a critical design flaw with its 'wet belt' timing system. The belt runs in oil, and if the oil isn't changed *exactly* on time with the *correct* specification, the belt degrades, sheds particles, and can block the oil pump. This leads to oil starvation, which can quickly destroy the turbocharger and, in the worst cases, cause complete engine failure. This isn't a 'might happen' issue; it's a 'when will it happen' for many owners, and the repair costs are eye-watering, often exceeding the car's value. Beyond that, owners frequently report electrical issues, including infotainment system glitches and various sensor failures. Peugeot's reliability scores are consistently below average in the UK, and this model contributes significantly to that. You'll likely face expensive, unpredictable repairs, and its poor reputation means it will depreciate faster than more reliable alternatives.",
-        "priceAnalysis": "The target price of \u00a312,049 for a 2021 Allure reflects the market reality for this model, but it's important to understand that this price doesn't account for the significant risk of future repair costs. While it might seem like a good deal on paper compared to some rivals, the potential for a \u00a33,000+ engine repair means the true cost of ownership could be much higher. This car's value is heavily impacted by its known reliability issues, leading to quicker depreciation than average.",
+        "priceAnalysis": "The target price of \u00a311,750 for a 2021 Allure reflects the market reality for this model, but it's important to understand that this price doesn't account for the significant risk of future repair costs. While it might seem like a good deal on paper compared to some rivals, the potential for a \u00a33,000+ engine repair means the true cost of ownership could be much higher. This car's value is heavily impacted by its known reliability issues, leading to quicker depreciation than average.",
         "runningCosts": "Expect higher-than-average running costs due to potential major engine repairs (wet belt, turbo), which can easily run into thousands of pounds. Even minor electrical faults can be costly to diagnose and fix. Fuel economy is decent for its class, but this is often overshadowed by maintenance expenses. Insurance and road tax are generally reasonable.",
-        "targetPrice": 12049,
+        "targetPrice": 11750,
         "trimReasoning": "If you absolutely must consider a Peugeot 2008, the Allure trim offers a decent balance of features without adding too much complexity that could lead to more electrical issues, which are common in Peugeots. It avoids some of the more intricate (and potentially problematic) tech found in the higher GT Line/GT trims, making it the 'least bad' option in terms of potential failure points, though the core engine issues remain across all 1.2 PureTech models."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Active Premium",
           "priceNew": 20500,
-          "priceUsed": 8500
+          "priceUsed": 8300
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Allure",
           "priceNew": 22500,
-          "priceUsed": 9500
+          "priceUsed": 9250
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "GT Line",
           "priceNew": 24500,
-          "priceUsed": 10500
+          "priceUsed": 10250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 971,
+        "annualProjectedLoss": 950,
         "curve": [
           {
             "percentage": 100,
-            "value": 12049,
+            "value": 11750,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 10603,
+            "value": 10350,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 9543,
+            "value": 9300,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 8780,
+            "value": 8550,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 8165,
+            "value": 7950,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Given the significant reliability concerns, there isn't truly a 'sweet spot' for buying a used Peugeot 2008 where depreciation is offset by reliability. The high risk of major repair costs means that even a low purchase price can quickly be negated. If you insist on buying, purchasing a car that has already taken its steepest depreciation hit (around 3-4 years old) might seem appealing, but the ongoing risk of engine failure makes it a gamble.",
-        "totalValueLostPercent": 32.2
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 8995,
+          "price": 8750,
           "source": "AutoTrader",
           "title": "2019 Peugeot 2008 1.2 PureTech Active Premium 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202601011234567"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 39000,
-          "price": 9750,
+          "price": 9500,
           "source": "Motors.co.uk Dealer",
           "title": "2020 Peugeot 2008 1.2 PureTech Allure 5dr",
           "url": "https://www.motors.co.uk/car-details/202601011234568"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 55000,
-          "price": 10200,
+          "price": 9950,
           "source": "Independent Dealer",
           "title": "2019 Peugeot 2008 1.2 PureTech GT Line 5dr",
           "url": "https://www.ebaymotors.co.uk/car-details/202601011234569"

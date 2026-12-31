@@ -32,9 +32,9 @@
         "idealTrim": "Elegance",
         "maxOwners": 2,
         "modelReasoning": "The Honda HR-V is a fantastic choice if you're looking for a reliable, practical, and fuel-efficient compact SUV. Honda's e:HEV hybrid system is super smooth and delivers excellent real-world economy, making it cheap to run. It's also surprisingly spacious inside for its size, with those clever 'Magic Seats' in the back that fold in multiple ways. Honda's reputation for bulletproof reliability means you can expect trouble-free motoring for years, even well past 100,000 miles.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Honda HR-V e:HEV Elegance with 30-50k miles is typically selling for around \u00a318,993. This represents a good value for a nearly new hybrid SUV that's known for its longevity and low running costs. Prices have stabilised after the post-pandemic peaks, making now a sensible time to buy.",
+        "priceAnalysis": "As a rough estimate, a 2022 Honda HR-V e:HEV Elegance with 30-50k miles is typically selling for around \u00a317,750. This represents a good value for a nearly new hybrid SUV that's known for its longevity and low running costs. Prices have stabilised after the post-pandemic peaks, making now a sensible time to buy.",
         "runningCosts": "Running costs for the HR-V e:HEV are very reasonable. You can expect around 50-55 mpg in mixed driving, which at current petrol prices (approx. \u00a31.50/litre) works out to about 13-14 pence per mile. Road tax (VED) for a 2022 hybrid is currently \u00a3180 per year. Insurance groups are generally moderate, typically falling into groups 20-25, so premiums should be manageable for most drivers.",
-        "targetPrice": 18993,
+        "targetPrice": 17750,
         "trimReasoning": "The Elegance trim hits the sweet spot for value. It comes with all the essentials you'd want, like a 9-inch infotainment screen with Apple CarPlay/Android Auto, a reversing camera, heated front seats, and adaptive cruise control. You get plenty of comfort and tech without paying the premium for the higher trims, which often add features that aren't strictly necessary for most buyers."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Elegance",
           "priceNew": 28210,
-          "priceUsed": 18993
+          "priceUsed": 17750
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Advance",
           "priceNew": 30460,
-          "priceUsed": 20500
+          "priceUsed": 19150
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Advance Style",
           "priceNew": 32710,
-          "priceUsed": 21500
+          "priceUsed": 20100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1425.75,
+        "annualProjectedLoss": 1338,
         "curve": [
           {
             "percentage": 100,
-            "value": 18993,
+            "value": 17750,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 17090,
+            "value": 15950,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 15550,
+            "value": 14550,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 14300,
+            "value": 13350,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 13290,
+            "value": 12400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Honda HR-V like the 2022 model means you've let the first owner take the biggest hit of depreciation. Honda's tend to hold their value well, especially hybrids, so while it will continue to depreciate, the rate slows down significantly after the initial years. You're getting a reliable car at a much more accessible price point, and it should retain a decent percentage of its value over the next few years.",
-        "totalValueLostPercent": 30.03
+        "totalValueLostPercent": 37
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 18750,
+          "price": 17500,
           "source": "AutoTrader",
           "title": "2022 Honda HR-V 1.5 e:HEV Elegance 5dr CVT",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45200,
-          "price": 19200,
+          "price": 17950,
           "source": "Motors.co.uk Dealer",
           "title": "Honda HR-V 1.5 e:HEV Advance 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/202202011234567"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32100,
-          "price": 19995,
+          "price": 18700,
           "source": "Independent Dealer",
           "title": "2022 Honda HR-V 1.5 e:HEV Advance Style 5dr CVT",
           "url": "https://www.cargurus.co.uk/car-details/202203011234567"

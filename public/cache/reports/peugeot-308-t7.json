@@ -33,9 +33,9 @@
         "idealTrim": "GT Line",
         "maxOwners": 2,
         "modelReasoning": "The 2021 Peugeot 308 (second generation) is a stylish and comfortable hatchback that offers a good balance of efficiency and practicality. It stands out with its distinctive interior design, including the i-Cockpit setup, and generally offers a smooth ride. The 1.2 PureTech petrol engine is punchy and economical for its size, making it a solid choice for everyday driving.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Peugeot 308 GT Line with 30-50k miles typically fetches around \u00a312,847. This represents good value for a car that's only 5 years old, having already absorbed the steepest part of its depreciation curve. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a strong benchmark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Peugeot 308 GT Line with 30-50k miles typically fetches around \u00a314,250. This represents good value for a car that's only 5 years old, having already absorbed the steepest part of its depreciation curve. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a strong benchmark.",
         "runningCosts": "For the 1.2 PureTech petrol engine, expect real-world fuel economy of 35-39 mpg. At current petrol prices (approx. \u00a31.45/litre), this works out to roughly 17-18 pence per mile. Road tax (VED) for a 2021 model is a flat rate of \u00a3190 per year. Insurance costs will vary but typically fall into groups 18-22, so budget around \u00a3500-\u00a3800 annually depending on your personal circumstances.",
-        "targetPrice": 12847,
+        "targetPrice": 14250,
         "trimReasoning": "The GT Line trim offers the best blend of sporty looks, desirable features, and value. It adds more aggressive styling, larger alloy wheels, full LED headlights, and a more premium interior feel compared to lower trims like Active Premium or Allure, without a significant jump in price. You get a lot of car for your money, making it feel more special than its rivals."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Active Premium",
           "priceNew": 22000,
-          "priceUsed": 11000
+          "priceUsed": 12200
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Allure",
           "priceNew": 24000,
-          "priceUsed": 12000
+          "priceUsed": 13300
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "GT Line",
           "priceNew": 26000,
-          "priceUsed": 12847
+          "priceUsed": 14250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 761.75,
+        "annualProjectedLoss": 850,
         "curve": [
           {
             "percentage": 100,
-            "value": 12847,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 93.3,
-            "value": 12000,
+            "value": 13300,
             "year": "2027"
           },
           {
             "percentage": 87.2,
-            "value": 11200,
+            "value": 12400,
             "year": "2028"
           },
           {
             "percentage": 81.7,
-            "value": 10500,
+            "value": 11650,
             "year": "2029"
           },
           {
             "percentage": 76.3,
-            "value": 9800,
+            "value": 10850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Peugeot 308 in 2026 means you're getting a car that's already five years old. This is generally the sweet spot for used car purchases, as the initial steep depreciation from new has already occurred. From this point, the car's value will continue to decline, but at a much slower and more predictable rate, making it a financially sound purchase for long-term ownership.",
-        "totalValueLostPercent": 23.57
+        "totalValueLostPercent": 45
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 12995,
+          "price": 14400,
           "source": "AutoTrader",
           "title": "2021 Peugeot 308 1.2 PureTech GT Line 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 12650,
+          "price": 14050,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Peugeot 308 1.2 PureTech 130 GT Line EAT8",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 12499,
+          "price": 13850,
           "source": "Independent Dealer",
           "title": "2021 Peugeot 308 GT Line 1.2 PureTech Manual",
           "url": "https://www.cargurus.co.uk/car-details/example3"

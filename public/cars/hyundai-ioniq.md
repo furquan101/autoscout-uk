@@ -1,75 +1,74 @@
 # Hyundai IONIQ — Used Car Buying Guide
 
-AutoScout's analysis of the Hyundai IONIQ on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Hyundai IONIQ on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/hyundai-ioniq
 
 ## Verdict
 
-- **Best value year**: 2019
+- **Best value year**: 2020
 - **Ideal trim**: Premium
-- **Target mileage**: 40,000–50,000 miles
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,700
+- **Target price**: £11,250
 
 ## Why this model
 
-The Hyundai IONIQ Electric (original model, 2016-2021) is a fantastic choice if you're looking for an affordable, reliable, and efficient entry into EV ownership. It might not have the longest range or fastest charging by today's standards, but its liquid-cooled battery system is a big plus for longevity and health, especially compared to some early EVs with air-cooled batteries. It's a well-built car with a comfortable ride and a decent amount of tech for its age, making it a sensible and economical daily driver.
+The Hyundai IONIQ Electric is a fantastic choice if you're looking for an affordable, reliable, and efficient entry into EV ownership. It might not have the longest range or fastest charging by today's standards, but it's a very well-built car with a liquid-cooled battery, which helps with battery longevity. It's known for its excellent reliability, making it a solid, no-nonsense daily driver that won't break the bank to run.
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making cars like the IONIQ Electric incredibly good value. At around £9,700 for a 2019 model with 40-50k miles, you're getting a lot of car for your money. This price reflects the general softening of the used EV market, partly due to newer models and price cuts on new EVs. The IONIQ's liquid-cooled battery helps maintain its health, which is crucial for resale value and long-term ownership, so you're buying into a more robust platform than some competitors.
+As a rough estimate, expect to pay around £11,250 for a 2020 Hyundai IONIQ Premium with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The 'Premium' trim hits a sweet spot for value. It comes with a good array of features like heated seats, a larger infotainment screen with navigation, Apple CarPlay/Android Auto, and rear parking sensors, without pushing the price up too much. You get a lot of comfort and tech without needing to stretch for the top-tier 'Premium SE', which often adds things like leather seats and a sunroof that might not be essential for everyone.
+The Premium trim hits the sweet spot for value. It comes with a good level of kit like heated seats, a larger touchscreen with navigation, and parking sensors, without pushing the price up too much. You get plenty of comfort and tech for your money, making it a much nicer place to be than the entry-level SE Connect, but without the higher cost of the Premium SE.
 
 ## What to check before you buy
 
-- While generally reliable, it's always wise to check the battery health report if available, though the liquid-cooled system helps mitigate rapid degradation.
-- The 50kW DC rapid charging speed is slower than newer EVs, so plan longer journeys accordingly.
-- Also, check for common wear and tear items like tyres, brakes, and suspension components, as with any used car.
-- Some owners have reported minor issues with the 12V auxiliary battery, so ensure it's holding charge well.
+- The maximum DC rapid charging speed is 50kW, which is slower than many newer EVs. This means longer journeys will require more planning for charging stops.
+- While functional, the infotainment system might feel a bit dated compared to the latest models from other brands.
+- Like many EVs, the instant torque can lead to slightly higher tyre wear than a petrol car, so keep an eye on tyre condition and pressures.
 
 ## Running costs
 
-Running an IONIQ Electric is where you'll really save money. Home charging on a standard UK tariff (around 24.5p/kWh) works out to about 5p per mile, costing roughly £504 a year if you drive 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 1.9p per mile, or just £185 a year for 10,000 miles – a huge saving of over £300! Road tax is currently free for EVs until April 2025, after which it will be £195 per year. Insurance costs will vary, but expect it to be comparable to other family hatchbacks, typically in the £400-£800 range depending on your personal circumstances.
+Running an IONIQ Electric is super cheap, especially if you can charge at home overnight. On a standard home electricity rate (around 24.5p/kWh), you're looking at about 5p per mile, which works out to roughly £504 a year if you drive 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an incredible 1.9p per mile, costing you only about £185 a year for 10,000 miles! That's a saving of over £300 a year. Road tax is free until April 2025, after which it will be £195 per year. Insurance-wise, it typically falls into group 17-20, which is pretty reasonable.
 
 ## Key stats
 
+- **Mpg**: 4.9 mi/kWh (real-world efficiency)
+- **Horsepower**: 134 hp
+- **Safety Rating**: 5 stars (Euro NCAP 2016)
+- **Reliability Score**: Excellent
 - **Fuel Type**: Electric
-- **Horsepower**: 120 PS (118 hp)
-- **Mpg**: 4.9 mi/kWh (approx. 136 real-world miles)
-- **Reliability Score**: Above Average
-- **Safety Rating**: 5 Stars (Euro NCAP 2016)
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £27,950 | £8,500 | 8-inch touchscreen infotainment; DAB radio; Apple CarPlay/Android Auto |
-| Premium | £29,950 | £9,700 | 10.25-inch touchscreen with navigation; Heated front seats; Heated steering wheel |
-| Premium SE | £31,950 | £11,000 | Leather upholstery; Ventilated front seats; Electric driver's seat adjustment |
+| SE Connect | £30,000 | £9,300 | 8-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Premium | £32,000 | £11,250 | 10.25-inch touchscreen with sat nav; Heated front seats; Heated steering wheel |
+| Premium SE | £34,000 | £13,000 | Leather upholstery; Ventilated front seats; Heated rear seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,700 | 0% |
-| 2027 | £8,000 | 17.5% |
-| 2028 | £6,800 | 15% |
-| 2029 | £5,800 | 14.7% |
-| 2030 | £5,000 | 13.8% |
+| 2026 | £11,250 | 0% |
+| 2027 | £10,450 | 7.2% |
+| 2028 | £9,650 | 7.8% |
+| 2029 | £8,800 | 8.4% |
+| 2030 | £8,000 | 9.2% |
 
-You're buying the IONIQ Electric at a great time, as it's already gone through its steepest depreciation curve. The initial owner took the biggest hit. From here, while it will continue to lose value, the rate should slow down, especially given its reputation for reliability and low running costs. This means you're getting a well-depreciated asset that should offer relatively stable ownership costs for the next few years.
+Buying a Hyundai IONIQ Electric around the 5-6 year old mark, like a 2020 model, puts you in a great position to avoid the steepest part of its depreciation curve. Most of the initial value drop has already happened, meaning your annual loss in value will be much smaller in absolute terms compared to buying a newer EV. This makes it a smart financial move for long-term ownership.
 
-Total value lost since new: 48.5%.
+Total value lost since new: 65%.
 
 ## Alternatives to consider
 
 - Nissan Leaf (40kWh)
 - Renault Zoe (52kWh)
-- MG4 EV
+- MG4
 
 ---
 

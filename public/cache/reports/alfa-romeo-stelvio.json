@@ -32,9 +32,9 @@
         "idealTrim": "Sprint",
         "maxOwners": 2,
         "modelReasoning": "The Alfa Romeo Stelvio is a fantastic choice if you're looking for an SUV that stands out from the crowd. It offers a genuinely engaging driving experience, something often missing in this segment, thanks to its sporty handling and powerful engines. Plus, it's undeniably stylish, both inside and out, with that distinctive Alfa Romeo flair. It's practical enough for family life but still feels special every time you get behind the wheel.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Alfa Romeo Stelvio Sprint 2.0 Turbo with around 30,000-50,000 miles should be around \u00a323,960. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a solid benchmark. Always be prepared to negotiate slightly, especially if you find a car that's been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Alfa Romeo Stelvio Sprint 2.0 Turbo with around 30,000-50,000 miles should be around \u00a318,750. Prices can vary by a few thousand pounds depending on exact mileage, condition, and specific options, but this is a solid benchmark. Always be prepared to negotiate slightly, especially if you find a car that's been on the forecourt for a while.",
         "runningCosts": "For a 2.0-litre petrol Stelvio, you're looking at fuel costs of roughly 19-22 pence per mile, assuming current petrol prices and 30-35 mpg. Road tax (VED) for a 2021 model that was likely over \u00a340,000 new will be approximately \u00a3580 per year for years 2-6, then \u00a3190 per year thereafter. Insurance costs can be moderate to high, depending on your personal circumstances and no-claims bonus, so always get a few quotes.",
-        "targetPrice": 23960,
+        "targetPrice": 18750,
         "trimReasoning": "The 'Sprint' trim hits a real sweet spot for value. It comes with a great balance of sporty looks and desirable features without pushing the price too high. You'll typically get things like larger alloy wheels, sportier bumpers, and an upgraded infotainment system compared to the entry-level 'Super' trim, making it feel much more premium without the significant jump in cost of the top-tier 'Veloce' models. It's the one that gives you the most bang for your buck."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Super",
           "priceNew": 36000,
-          "priceUsed": 19500
+          "priceUsed": 15250
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Sprint",
           "priceNew": 39500,
-          "priceUsed": 22000
+          "priceUsed": 17200
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Veloce",
           "priceNew": 43000,
-          "priceUsed": 25000
+          "priceUsed": 19550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2018.5,
+        "annualProjectedLoss": 1575,
         "curve": [
           {
             "percentage": 100,
-            "value": 23960,
+            "value": 18750,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 21085,
+            "value": 16500,
             "year": "2027"
           },
           {
             "percentage": 79.2,
-            "value": 18976,
+            "value": 14850,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 17268,
+            "value": 13500,
             "year": "2029"
           },
           {
             "percentage": 66.3,
-            "value": 15886,
+            "value": 12450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Stelvio like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by picking one up now, you're letting the first owner take that hit. While Alfa Romeos can depreciate a bit quicker than some German rivals initially, the curve tends to flatten out after this point, meaning your future losses should be more manageable.",
-        "totalValueLostPercent": 33.7
+        "totalValueLostPercent": 53
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 23495,
+          "price": 18400,
           "source": "AutoTrader",
           "title": "2021 Alfa Romeo Stelvio 2.0 Turbo Sprint 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 22990,
+          "price": 18000,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Alfa Romeo Stelvio 2.0 Turbo Sprint AWD 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 24995,
+          "price": 19550,
           "source": "Independent Dealer",
           "title": "2021 Alfa Romeo Stelvio 2.0 Turbo Sprint Auto",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

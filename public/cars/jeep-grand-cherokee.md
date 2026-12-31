@@ -1,6 +1,6 @@
 # Jeep Grand Cherokee — Used Car Buying Guide
 
-AutoScout's analysis of the Jeep Grand Cherokee on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jeep Grand Cherokee on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jeep-grand-cherokee
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jeep-grand-cherokee
 - **Ideal trim**: Overland
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £42,000
+- **Target price**: £40,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jeep Grand Cherokee 4xe offers a unique blend of rugged American styling, ge
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2022 Grand Cherokee Overland 4xe with around 30-50k miles is typically selling for around £42,000. This represents a significant saving from new, making it a strong value proposition for a relatively new, well-equipped premium SUV with hybrid technology.
+As a rough estimate, a 2022 Grand Cherokee Overland 4xe with around 30-50k miles is typically selling for around £40,000. This represents a significant saving from new, making it a strong value proposition for a relatively new, well-equipped premium SUV with hybrid technology.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ Running costs can vary significantly. For short daily commutes, home charging on
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Limited 4xe | £69,000 | £38,000 | Uconnect 5 with 10.1-inch touchscreen; Heated front and rear seats; Heated steering wheel |
-| Overland 4xe | £75,000 | £42,000 | Quadra-Lift Air Suspension; Panoramic sunroof; Nappa leather seats |
-| Summit Reserve 4xe | £85,000 | £48,000 | Palermo leather seats; Massaging front seats; 21-inch polished wheels |
+| Limited 4xe | £69,000 | £36,200 | Uconnect 5 with 10.1-inch touchscreen; Heated front and rear seats; Heated steering wheel |
+| Overland 4xe | £75,000 | £40,000 | Quadra-Lift Air Suspension; Panoramic sunroof; Nappa leather seats |
+| Summit Reserve 4xe | £85,000 | £45,700 | Palermo leather seats; Massaging front seats; 21-inch polished wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £42,000 | 0% |
-| 2027 | £37,800 | 10% |
-| 2028 | £33,300 | 21% |
-| 2029 | £29,300 | 30% |
-| 2030 | £25,700 | 39% |
+| 2026 | £40,000 | 0% |
+| 2027 | £36,000 | 10% |
+| 2028 | £31,700 | 21% |
+| 2029 | £27,900 | 30% |
+| 2030 | £24,500 | 39% |
 
 Buying a 2022 model in 2026 means you're picking it up after the steepest part of its depreciation curve. The original owner has absorbed the biggest drop in value, allowing you to enjoy a relatively new, high-spec vehicle at a much more palatable price. While it will continue to depreciate, the rate should be more gradual from this point.
 

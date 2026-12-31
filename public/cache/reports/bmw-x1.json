@@ -33,9 +33,9 @@
         "idealTrim": "xDrive20d xLine",
         "maxOwners": 2,
         "modelReasoning": "The BMW X1 is a fantastic compact SUV, offering that premium BMW feel in a more practical, family-friendly package. The xDrive20d diesel engine is a real sweet spot, blending strong performance with excellent fuel economy, especially for longer journeys. It's comfortable, handles well, and has a decent boot, making it a solid choice for UK roads and lifestyles.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 BMW X1 xDrive20d xLine with 30-50k miles typically sells for around \u00a317,399. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. Always compare similar models and don't be afraid to negotiate.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW X1 xDrive20d xLine with 30-50k miles typically sells for around \u00a318,250. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. Always compare similar models and don't be afraid to negotiate.",
         "runningCosts": "For the xDrive20d diesel, expect fuel costs of around 17p per mile. Road tax (VED) will be around \u00a3180-\u00a3200 per year. Insurance will vary but expect it to be in the mid-range for a premium SUV, likely \u00a3600-\u00a31000+ annually depending on your personal circumstances. Overall, running costs are reasonable for a premium SUV, especially with the efficient diesel engine.",
-        "targetPrice": 17399,
+        "targetPrice": 18250,
         "trimReasoning": "The xDrive20d xLine trim is our top pick because it hits the sweet spot between features, performance, and value. You get the powerful yet economical 190hp diesel engine with BMW's excellent xDrive all-wheel-drive system, which is great for UK weather. The xLine adds a more rugged, stylish exterior look, larger alloy wheels, and often comes with upgraded interior materials and tech like heated seats and navigation as standard, without jumping to the much pricier M Sport."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "sDrive18i SE",
           "priceNew": 30000,
-          "priceUsed": 16000
+          "priceUsed": 16800
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "xDrive20d xLine",
           "priceNew": 35000,
-          "priceUsed": 17399
+          "priceUsed": 18250
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "xDrive25e M Sport",
           "priceNew": 42000,
-          "priceUsed": 21500
+          "priceUsed": 22550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1400,
+        "annualProjectedLoss": 1463,
         "curve": [
           {
             "percentage": 0,
-            "value": 17399,
+            "value": 18250,
             "year": "2026"
           },
           {
             "percentage": 10.9,
-            "value": 15500,
+            "value": 16250,
             "year": "2027"
           },
           {
             "percentage": 9.7,
-            "value": 14000,
+            "value": 14700,
             "year": "2028"
           },
           {
             "percentage": 8.6,
-            "value": 12800,
+            "value": 13450,
             "year": "2029"
           },
           {
             "percentage": 7.8,
-            "value": 11800,
+            "value": 12400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The initial steep depreciation from new has already occurred, making a 2021 model a good value proposition. While it will continue to depreciate, the rate slows down significantly after the first few years. You're buying it past its biggest drop, meaning you'll lose less money year-on-year compared to buying a newer model.",
-        "totalValueLostPercent": 32.2
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 28000,
-          "price": 18500,
+          "price": 19400,
           "source": "AutoTrader",
           "title": "2021 BMW X1 xDrive20d xLine Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021/BMW/X1/xDrive20d-xLine-Auto"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 17000,
+          "price": 17850,
           "source": "Motors.co.uk",
           "title": "2021 BMW X1 2.0 20d xLine Auto xDrive",
           "url": "https://www.motors.co.uk/car-details/2021/BMW/X1/20d-xLine-Auto-xDrive"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 55000,
-          "price": 16200,
+          "price": 17000,
           "source": "Independent Dealer",
           "title": "2021 BMW X1 xDrive20d xLine 5dr Auto",
           "url": "https://www.independentdealer.co.uk/car-details/2021/BMW/X1/xDrive20d-xLine"

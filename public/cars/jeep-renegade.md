@@ -1,6 +1,6 @@
 # Jeep Renegade — Used Car Buying Guide
 
-AutoScout's analysis of the Jeep Renegade on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jeep Renegade on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jeep-renegade
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/jeep-renegade
 - **Target mileage**: 30,000
 –45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,770
+- **Target price**: £11,750
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Jeep Renegade is a solid choice if you're looking for something a bit differ
 
 ## What you should pay
 
-Based on current UK market data for a 2021 model with around 30-50k miles, you should aim to pay around £12,770 for a well-maintained Jeep Renegade. Prices can vary a bit depending on the specific trim and condition, but this figure represents a fair market value. It's a good time to buy as used car prices have softened recently, offering better value than a year or two ago.
+As a rough estimate, you should aim to pay around £11,750 for a well-maintained Jeep Renegade. Prices can vary a bit depending on the specific trim and condition, but this figure represents a fair market value. It's a good time to buy as used car prices have softened recently, offering better value than a year or two ago.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a petrol Jeep Renegade 1.3 T4 will cost you roughly: Fuel: Around 17p pe
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Longitude | £22,000 | £10,000 | 17-inch alloy wheels; Uconnect 5-inch touchscreen radio; DAB radio and Bluetooth |
-| Limited | £25,000 | £12,500 | 18-inch alloy wheels; Uconnect 8.4-inch touchscreen with Sat Nav; Dual-zone automatic climate control |
-| Trailhawk | £29,000 | £15,000 | Unique 17-inch off-road alloy wheels; Increased ride height and off-road suspension; Skid plates |
+| Longitude | £22,000 | £9,200 | 17-inch alloy wheels; Uconnect 5-inch touchscreen radio; DAB radio and Bluetooth |
+| Limited | £25,000 | £11,500 | 18-inch alloy wheels; Uconnect 8.4-inch touchscreen with Sat Nav; Dual-zone automatic climate control |
+| Trailhawk | £29,000 | £13,800 | Unique 17-inch off-road alloy wheels; Increased ride height and off-road suspension; Skid plates |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,770 | 100% |
-| 2027 | £11,200 | 87.7% |
-| 2028 | £10,100 | 79.1% |
-| 2029 | £9,300 | 72.8% |
-| 2030 | £8,650 | 67.7% |
+| 2026 | £11,750 | 100% |
+| 2027 | £10,300 | 87.7% |
+| 2028 | £9,300 | 79.1% |
+| 2029 | £8,550 | 72.8% |
+| 2030 | £7,950 | 67.7% |
 
 Buying a 3-4 year old Jeep Renegade like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will lose value at a much slower rate over the next few years compared to buying new. This makes it a great value proposition for long-term ownership.
 
-Total value lost since new: 32.3%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

@@ -33,9 +33,9 @@
         "idealTrim": "Life",
         "maxOwners": 2,
         "modelReasoning": "The Tiguan is a fantastic all-rounder. It's got that solid VW build quality, a comfortable and practical interior, and it drives really well. It's a great family SUV without being too big. The 2nd generation, especially after the 2020 facelift (which the 2021 model benefits from), brought in sharper styling, improved tech like the updated infotainment, and more efficient engines. It's a reliable choice that holds its value pretty well.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volkswagen Tiguan 1.5 TSI Life with around 30,000-50,000 miles should be around \u00a318,740. Prices can vary a bit \u2013 you might see slightly cheaper ones with higher mileage or a less popular colour, and higher-spec models like the Elegance or R-Line will naturally cost more, typically \u00a31,500-\u00a34,000 extra. Always haggle a little, especially if the car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volkswagen Tiguan 1.5 TSI Life with around 30,000-50,000 miles should be around \u00a315,750. Prices can vary a bit \u2013 you might see slightly cheaper ones with higher mileage or a less popular colour, and higher-spec models like the Elegance or R-Line will naturally cost more, typically \u00a31,500-\u00a34,000 extra. Always haggle a little, especially if the car has been on the forecourt for a while.",
         "runningCosts": "For a 2021 1.5 TSI petrol Tiguan, you're looking at roughly 30-35 mpg in real-world driving. With petrol prices around \u00a31.45 per litre, that works out to about 20-22 pence per mile for fuel. Road tax (VED) will be \u00a3180 per year for this model. Insurance costs can vary wildly, but expect to pay between \u00a3500-\u00a3900 annually depending on your age, location, and driving history. Overall, expect annual running costs (fuel, tax, insurance, and basic maintenance) to be in the region of \u00a32,000 - \u00a32,800.",
-        "targetPrice": 18740,
+        "targetPrice": 15750,
         "trimReasoning": "The 'Life' trim is our top pick because it hits that sweet spot between features and value. You get essentials like adaptive cruise control, front and rear parking sensors, LED headlights, and a decent infotainment system, all without paying a premium for features you might not need. It feels well-equipped without being extravagant, making it a smart buy on the used market."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Life 1.5 TSI 150PS",
           "priceNew": 29000,
-          "priceUsed": 18740
+          "priceUsed": 15750
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Elegance 1.5 TSI 150PS",
           "priceNew": 32000,
-          "priceUsed": 20500
+          "priceUsed": 17250
         },
         {
           "features": [
@@ -86,35 +86,35 @@
           ],
           "name": "R-Line 1.5 TSI 150PS",
           "priceNew": 34000,
-          "priceUsed": 22000
+          "priceUsed": 18500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1253.5,
+        "annualProjectedLoss": 1050,
         "curve": [
           {
             "percentage": 100,
-            "value": 18740,
+            "value": 15750,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 17438,
+            "value": 14650,
             "year": "2027"
           },
           {
             "percentage": 87,
-            "value": 16217,
+            "value": 13650,
             "year": "2028"
           },
           {
             "percentage": 79,
-            "value": 14920,
+            "value": 12550,
             "year": "2029"
           },
           {
             "percentage": 73,
-            "value": 13726,
+            "value": 11550,
             "year": "2030"
           }
         ],
@@ -126,7 +126,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 18495,
+          "price": 15550,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Tiguan 1.5 TSI Life 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/vw-tiguan-life-petrol-birmingham"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 20100,
+          "price": 16900,
           "source": "Motors.co.uk",
           "title": "2021 Volkswagen Tiguan 1.5 TSI Elegance 5dr DSG",
           "url": "https://www.motors.co.uk/car-details/2021/vw-tiguan-elegance-petrol-manchester"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 55000,
-          "price": 17250,
+          "price": 14500,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Tiguan 1.5 TSI Life 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/2021/vw-tiguan-life-petrol-bristol"

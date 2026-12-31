@@ -33,9 +33,9 @@
         "idealTrim": "Executive SWB 2.0 TDI",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Caravelle is a fantastic choice if you need serious space and versatility. It's essentially a more refined, passenger-focused version of the robust Transporter van, meaning it's built to last and can handle family life or business duties with ease. It drives really well for its size, feels solid on the road, and the interior is incredibly flexible, allowing you to reconfigure seats to suit whatever you're carrying. Plus, it holds its value pretty well, which is always a bonus when buying used.",
-        "priceAnalysis": "Based on current UK market trends for February 2026, a 2021 Caravelle Executive SWB 2.0 TDI with around 30-50k miles is typically selling for around \u00a336,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. It's a premium vehicle, so while it's not cheap, it offers a lot of capability for the money.",
+        "priceAnalysis": "As a rough estimate, a 2021 Caravelle Executive SWB 2.0 TDI with around 30-50k miles is typically selling for around \u00a327,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid benchmark. It's a premium vehicle, so while it's not cheap, it offers a lot of capability for the money.",
         "runningCosts": "Running a 2.0 TDI Caravelle will involve a few costs. Fuel-wise, at around 35-40 mpg and current diesel prices (approx. \u00a31.55/litre), you're looking at roughly 18.5 pence per mile. Road tax (VED) for a 2021 model will be around \u00a3200-\u00a3250 per year. Insurance can vary widely based on your personal circumstances, but expect to pay anywhere from \u00a3600 to \u00a31000+ annually. Servicing costs are typical for a VW, so budget for regular maintenance to keep it in top shape.",
-        "targetPrice": 36000,
+        "targetPrice": 27500,
         "trimReasoning": "The Executive SWB (Short Wheelbase) 2.0 TDI trim hits a real sweet spot. It comes with a good level of standard equipment, including comfortable seating, climate control, and often a decent infotainment system, without pushing the price too high like the top-tier Highline. The 2.0 TDI engine (especially the 150hp version) offers a great balance of power and fuel economy for a vehicle of this size, making it practical for both long journeys and daily use. The SWB is generally easier to manoeuvre and park than the LWB, which is a big plus for UK roads."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE 2.0 TDI",
           "priceNew": 45000,
-          "priceUsed": 28500
+          "priceUsed": 21750
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Executive SWB 2.0 TDI",
           "priceNew": 52000,
-          "priceUsed": 31500
+          "priceUsed": 24050
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Highline LWB 2.0 TDI",
           "priceNew": 60000,
-          "priceUsed": 34500
+          "priceUsed": 26350
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3000,
+        "annualProjectedLoss": 2100,
         "curve": [
           {
             "percentage": 100,
-            "value": 36000,
+            "value": 27500,
             "year": "2026"
           },
           {
             "percentage": 90.3,
-            "value": 32500,
+            "value": 24850,
             "year": "2027"
           },
           {
             "percentage": 81.9,
-            "value": 29500,
+            "value": 22550,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 27000,
+            "value": 20650,
             "year": "2029"
           },
           {
             "percentage": 69.4,
-            "value": 25000,
+            "value": 19100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 Caravelle is a great 'sweet spot' because it's past its steepest depreciation curve, but it's still modern enough to feel current, benefit from newer tech, and have plenty of life left. You're letting the first owner take the biggest hit, and the Caravelle's strong demand helps it hold value better than many other large MPVs.",
-        "totalValueLostPercent": 30.6
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 35750,
+          "price": 27300,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Caravelle 2.0 TDI Executive SWB DSG",
           "url": "https://www.autotrader.co.uk/car-details/2021-vw-caravelle-executive-swb-dsg"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 36200,
+          "price": 27650,
           "source": "Motors.co.uk Dealer",
           "title": "VW Caravelle 2.0 TDI 150PS Executive SWB 2021",
           "url": "https://www.motors.co.uk/car-details/2021-vw-caravelle-executive-swb-150ps"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 34995,
+          "price": 26750,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Caravelle 2.0 TDI Executive 7-Seater",
           "url": "https://www.cargurus.co.uk/car-details/2021-vw-caravelle-executive-7-seater"

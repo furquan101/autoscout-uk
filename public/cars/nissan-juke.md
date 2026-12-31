@@ -1,74 +1,74 @@
 # Nissan Juke — Used Car Buying Guide
 
-AutoScout's analysis of the Nissan Juke on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Nissan Juke on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/nissan-juke
 
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: Tekna
+- **Ideal trim**: N-Connecta
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,000
+- **Target price**: £11,000
 
 ## Why this model
 
-The Nissan Juke is a solid choice if you're looking for a compact SUV that stands out from the crowd. It's got a distinctive style, offers a decent driving experience for its class, and is generally reliable. For a used car, it represents good value, especially the 2021 model which benefits from the updated second-generation platform, offering improved interior quality and technology over its predecessor.
+The Nissan Juke is a stylish and compact SUV that's a solid choice for city driving and small families. It's known for its distinctive looks, which you either love or hate! The 1.0-litre turbo petrol engine is surprisingly nippy and economical enough for daily use. It's generally reliable, and parts are readily available, making it a sensible used car buy.
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Nissan Juke 1.0 DIG-T Tekna with around 30,000-50,000 miles should realistically be bought for around £12,000. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a strong target price. The used market has softened a bit recently, so there's good value to be found.
+As a rough estimate, expect to pay around £11,000 for a 2021 Nissan Juke N-Connecta with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The Tekna trim is definitely the one to go for if you can find it within budget. It offers a fantastic array of features for the money, including the Bose Personal Plus sound system, heated front seats, a 360-degree camera, and advanced safety tech like blind-spot warning. It really elevates the driving experience and makes it feel a lot more premium than the entry-level trims, without a huge jump in used price.
+The N-Connecta trim hits a sweet spot between value and features. You get a good infotainment system with sat-nav, a rear parking camera, and automatic climate control, which are all really handy for everyday driving. It feels a step up from the basic Acenta without the higher price tag of the top-spec Tekna, which often adds features you might not truly need.
 
 ## What to check before you buy
 
-- Infotainment system glitches (freezing, slow response)
-- Minor electrical gremlins
-- Suspension noise (squeaks/rattles), especially on rough roads
-- Check for excessive oil consumption in early 1.0 DIG-T engines, though less common in 2021 models
+- Check the infotainment system for any glitches or slow responses.
+- Listen for any unusual noises from the engine or gearbox during a test drive, though the 1.0 DIG-T is generally robust.
+- Inspect the alloy wheels for curb damage, especially on higher trims, as they can be prone to scrapes.
+- Ensure all electrical features, like cruise control and parking sensors, are working correctly.
 
 ## Running costs
 
-Running costs for the 1.0 DIG-T petrol Juke are quite reasonable. You can expect fuel costs of around 18-20p per mile based on current petrol prices and real-world MPG. Road tax (VED) for a 2021 model is £180 per year. Insurance will be moderate, typically ranging from £400-£700 annually depending on your personal circumstances and no-claims bonus.
+For the 1.0 DIG-T petrol engine, you can expect real-world fuel economy of around 34-38 mpg. Road tax (VED) for cars registered after April 2017 is a flat rate of £190 per year. Insurance groups for the Juke 1.0 DIG-T typically range from 10 to 15, making it relatively affordable to insure for most drivers.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
-- **Horsepower**: 114 hp
 - **Mpg**: 34-38 mpg
-- **Reliability Score**: Good
+- **Horsepower**: 114 hp
 - **Safety Rating**: 5-star Euro NCAP (2019)
+- **Reliability Score**: Good
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Acenta | £19,000 | £10,300 | 8-inch touchscreen infotainment; Apple CarPlay/Android Auto; Cruise control |
-| N-Connecta | £21,000 | £11,100 | Acenta features plus:; NissanConnect sat nav; Rear parking sensors |
-| Tekna | £23,000 | £12,000 | N-Connecta features plus:; Bose Personal Plus audio system; Heated front seats |
+| Acenta | £19,000 | £9,900 | 8-inch touchscreen with Apple CarPlay/Android Auto; Cruise control; LED headlights |
+| N-Connecta | £21,000 | £11,000 | NissanConnect Services with Sat-Nav; Rear parking camera; Intelligent Key with push-button start |
+| Tekna | £23,000 | £11,750 | Bose Personal Plus audio system; Heated front seats; Leather interior accents |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,000 | 100% |
-| 2027 | £10,560 | 88% |
-| 2028 | £9,840 | 82% |
-| 2029 | £9,240 | 77% |
-| 2030 | £8,640 | 72% |
+| 2026 | £11,000 | 0% |
+| 2027 | £10,100 | 8.3% |
+| 2028 | £9,150 | 16.7% |
+| 2029 | £8,450 | 23.3% |
+| 2030 | £7,800 | 29.2% |
 
-Buying a 3-4 year old Nissan Juke like the 2021 model is a smart move for depreciation. The steepest drop in value has already occurred in its first few years. From here, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. This makes it a great sweet spot for value retention.
+The Nissan Juke, especially the 2021 model, has already taken its biggest depreciation hit. Buying it now means you're getting it past the steepest part of its value curve. It's likely to hold its value reasonably well over the next few years, making it a good car to buy and run for a while without losing a huge amount when you eventually sell it.
 
-Total value lost since new: 28%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 
 - [Renault Captur](https://autoscout.fyi/cars/renault-captur.md)
-- [Peugeot 2008](https://autoscout.fyi/cars/peugeot-2008.md)
+- [Vauxhall Mokka](https://autoscout.fyi/cars/vauxhall-mokka.md)
 - [Ford Puma](https://autoscout.fyi/cars/ford-puma.md)
 
 ---

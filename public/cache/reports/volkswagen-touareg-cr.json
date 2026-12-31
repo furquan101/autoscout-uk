@@ -33,9 +33,9 @@
         "idealTrim": "R-Line",
         "maxOwners": 2,
         "modelReasoning": "The third-generation Volkswagen Touareg (2018-present) is a fantastic choice if you're looking for a premium SUV that offers a blend of luxury, practicality, and strong performance. It shares its platform with the Audi Q7 and Porsche Cayenne, so you're getting serious engineering under the skin. The 2021 model year is a sweet spot because it's past any early production niggles, and the steepest part of its depreciation curve has already passed, offering excellent value compared to buying new.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Touareg R-Line 3.0 TDI with 30-50k miles typically sells for around \u00a331,499. The used car market has softened since its peak, meaning you can get a lot of car for your money. Expect some variation based on exact mileage, condition, and optional extras, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 2021 Touareg R-Line 3.0 TDI with 30-50k miles typically sells for around \u00a332,500. The used car market has softened since its peak, meaning you can get a lot of car for your money. Expect some variation based on exact mileage, condition, and optional extras, but aim for this figure.",
         "runningCosts": "Running costs for a 3.0 TDI Touareg include: Fuel: At current diesel prices (~160p/litre) and around 35mpg, expect to pay roughly 19p per mile. Road Tax (VED): For a 2021 model, it will be \u00a3190 per year (after the initial 5 years of higher premium car tax). Insurance: This will vary widely based on your personal circumstances, but expect to pay between \u00a3800 and \u00a31,500 annually for comprehensive cover.",
-        "targetPrice": 31499,
+        "targetPrice": 32500,
         "trimReasoning": "The R-Line trim offers the best balance of sporty looks, desirable features, and value. It comes with a more aggressive body kit, larger alloy wheels (typically 20-inch), sports seats, and VW's digital cockpit, making it feel much more premium than the entry-level SEL without jumping to the significantly pricier R-Line Tech or Black Edition models. You get a lot of bang for your buck here."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SEL",
           "priceNew": 52000,
-          "priceUsed": 28000
+          "priceUsed": 28900
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "R-Line",
           "priceNew": 57000,
-          "priceUsed": 31499
+          "priceUsed": 32500
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "R-Line Tech",
           "priceNew": 60000,
-          "priceUsed": 34500
+          "priceUsed": 35600
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3749.75,
+        "annualProjectedLoss": 3875,
         "curve": [
           {
             "percentage": 100,
-            "value": 31499,
+            "value": 32500,
             "year": "2026"
           },
           {
             "percentage": 85.7,
-            "value": 27000,
+            "value": 27850,
             "year": "2027"
           },
           {
             "percentage": 73,
-            "value": 23000,
+            "value": 23750,
             "year": "2028"
           },
           {
             "percentage": 61.9,
-            "value": 19500,
+            "value": 20100,
             "year": "2029"
           },
           {
             "percentage": 52.4,
-            "value": 16500,
+            "value": 17000,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Touareg in 2026 means you're acquiring it after the initial steep depreciation from new has occurred. The value loss slows down considerably from this point onwards, making it a financially sensible time to buy if you plan to keep the car for several years. You'll still see some depreciation, but it won't be as dramatic as the first few years.",
-        "totalValueLostPercent": 71.1
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 31995,
+          "price": 33000,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Touareg 3.0 TDI V6 R-Line Auto 4MOTION",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -131,7 +131,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 52000,
-          "price": 33990,
+          "price": 35050,
           "source": "Motors.co.uk",
           "title": "2021 VW Touareg 3.0 TDI V6 R-Line Tech 4MOTION Tiptronic",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -140,7 +140,7 @@
           "condition": "Good",
           "location": "London",
           "mileage": 60000,
-          "price": 27500,
+          "price": 28350,
           "source": "Independent Dealer",
           "title": "2020 Volkswagen Touareg 3.0 TDI V6 SEL Auto 4MOTION",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

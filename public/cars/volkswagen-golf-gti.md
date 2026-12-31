@@ -1,6 +1,6 @@
 # Volkswagen Golf GTI — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Golf GTI on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Golf GTI on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-golf-gti
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-golf-gti
 - **Ideal trim**: GTI (Standard)
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,000
+- **Target price**: £18,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Golf GTI is a fantastic all-rounder, blending genuine hot hatch performance 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Golf GTI Mk8 with around 30,000-50,000 miles typically sells for around £26,000. Prices can vary by a few thousand depending on specific options, condition, and exact mileage. Always check the service history and condition carefully.
+As a rough estimate, a 2021 Golf GTI Mk8 with around 30,000-50,000 miles typically sells for around £18,750. Prices can vary by a few thousand depending on specific options, condition, and exact mileage. Always check the service history and condition carefully.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Fuel will be your biggest running cost. At around 40 mpg real-world and current 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| GTI | £34,000 | £26,000 | 2.0 TSI 245PS engine; 7-speed DSG gearbox; Digital Cockpit Pro |
-| GTI with Winter Pack & Advanced Driver Assistance | £35,500 | £27,500 | All GTI features; Heated front seats; Heated steering wheel |
-| GTI Clubsport | £37,500 | £30,000 | 2.0 TSI 300PS engine; Larger brakes; Revised sports suspension |
+| GTI | £34,000 | £18,750 | 2.0 TSI 245PS engine; 7-speed DSG gearbox; Digital Cockpit Pro |
+| GTI with Winter Pack & Advanced Driver Assistance | £35,500 | £19,850 | All GTI features; Heated front seats; Heated steering wheel |
+| GTI Clubsport | £37,500 | £21,650 | 2.0 TSI 300PS engine; Larger brakes; Revised sports suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,000 | 0% |
-| 2027 | £23,660 | 9% |
-| 2028 | £21,767 | 17% |
-| 2029 | £20,243 | 22% |
-| 2030 | £19,028 | 27% |
+| 2026 | £18,750 | 0% |
+| 2027 | £17,050 | 9% |
+| 2028 | £15,700 | 17% |
+| 2029 | £14,600 | 22% |
+| 2030 | £13,700 | 27% |
 
 Buying a 3-5 year old Golf GTI like the 2021 model means you've let the first owner take the biggest hit on depreciation. Hot hatches like the GTI tend to hold their value better than standard cars, so while it will still depreciate, the rate slows down significantly after the initial years, offering better long-term value for you.
 

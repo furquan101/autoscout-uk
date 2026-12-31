@@ -32,9 +32,9 @@
         "idealTrim": "R-Dynamic SE (P300)",
         "maxOwners": 3,
         "modelReasoning": "The Jaguar F-Type is a stunning two-seater sports car that offers a fantastic blend of performance, style, and a truly engaging driving experience. It's a real head-turner and delivers a proper sports car feel without the stratospheric price tag of some rivals. Buying a few years old means the initial steep depreciation has already been absorbed, making it a much more accessible dream car. It's a solid choice for someone wanting a charismatic and exciting weekend car or a stylish daily driver.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Jaguar F-Type R-Dynamic SE with around 30-50k miles should be available for around \u00a337,990. Prices have softened a bit since the peak, so there are some good deals to be found if you shop around. Be prepared to negotiate, especially on cars that have been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Jaguar F-Type R-Dynamic SE with around 30-50k miles should be available for around \u00a335,000. Prices have softened a bit since the peak, so there are some good deals to be found if you shop around. Be prepared to negotiate, especially on cars that have been on the forecourt for a while.",
         "runningCosts": "Running costs for an F-Type, even the P300, are on the higher side for a two-seater. The official MPG is 31.2, but expect real-world figures to be closer to 25-30 mpg, especially if you enjoy the performance. Road tax is \u00a3200 annually. Insurance groups are high, typically ranging from 41-50, so get a quote before you buy. Servicing can also be more expensive than a mainstream car, but independent specialists can help keep costs down.",
-        "targetPrice": 37990,
+        "targetPrice": 35000,
         "trimReasoning": "The R-Dynamic SE trim is our pick because it strikes a fantastic balance between features, performance, and value. It comes with a sportier exterior styling pack, upgraded wheels, and often includes desirable interior touches like leather sports seats and an enhanced infotainment system. The P300 2.0-litre engine, while not the V8, still offers a healthy 296 hp, making it quick and agile, and crucially, a bit more economical and cheaper to insure than the larger V6 or V8 engines, without sacrificing too much of the F-Type's character."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "P300 (Base)",
           "priceNew": 55000,
-          "priceUsed": 34000
+          "priceUsed": 31300
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "R-Dynamic SE (P300)",
           "priceNew": 62000,
-          "priceUsed": 37990
+          "priceUsed": 35000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "P450 R-Dynamic",
           "priceNew": 75000,
-          "priceUsed": 45000
+          "priceUsed": 41450
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3873,
+        "annualProjectedLoss": 3563,
         "curve": [
           {
             "percentage": 0,
-            "value": 37990,
+            "value": 35000,
             "year": "2026"
           },
           {
             "percentage": 13,
-            "value": 33000,
+            "value": 30400,
             "year": "2027"
           },
           {
             "percentage": 23.6,
-            "value": 29000,
+            "value": 26700,
             "year": "2028"
           },
           {
             "percentage": 32.8,
-            "value": 25500,
+            "value": 23500,
             "year": "2029"
           },
           {
             "percentage": 40.7,
-            "value": 22500,
+            "value": 20750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The F-Type, like many luxury sports cars, experiences its steepest depreciation in the first few years. By targeting a 2021 model, you're buying after this initial drop, meaning your car will hold its value much better going forward. It's a great time to get into an F-Type without taking the biggest hit on depreciation.",
-        "totalValueLostPercent": 40.7
+        "totalValueLostPercent": 44
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 37500,
+          "price": 34550,
           "source": "AutoTrader",
           "title": "2021 Jaguar F-Type 2.0 P300 R-Dynamic SE 2dr Auto",
           "url": "https://www.autotrader.co.uk/car-search?make=jaguar&model=f-type&year-from=2021&year-to=2021&trim=R-Dynamic%20SE",
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 33995,
+          "price": 31300,
           "source": "Independent Dealer",
           "title": "2020 Jaguar F-Type 2.0 P300 R-Dynamic 2dr Auto",
           "url": "https://www.motors.co.uk/car-search?make=jaguar&model=f-type&year-from=2020&year-to=2020&trim=R-Dynamic",
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 44990,
+          "price": 41450,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Jaguar F-Type 5.0 V8 P450 R-Dynamic 2dr Auto",
           "url": "https://www.autotrader.co.uk/car-search?make=jaguar&model=f-type&year-from=2021&year-to=2021&trim=P450%20R-Dynamic",

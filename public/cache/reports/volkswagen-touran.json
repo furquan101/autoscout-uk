@@ -31,9 +31,9 @@
         "idealTrim": "SE Family",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Touran is a fantastic choice if you need a practical, reliable, and comfortable 7-seater without going for a big SUV. It's got that solid VW build quality, a versatile interior with plenty of space for the whole family and their gear, and it's surprisingly easy to drive for its size. Perfect for family duties, school runs, and longer trips, offering a great balance of practicality and refinement.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volkswagen Touran 1.5 TSI SE with around 30-50k miles is typically selling for around \u00a318,799. This is a fair price for a well-regarded family MPV that holds its value reasonably well. Prices can vary by about \u00a31,500-\u00a32,000 depending on exact mileage, condition, and specific optional extras.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volkswagen Touran 1.5 TSI SE with around 30-50k miles is typically selling for around \u00a315,250. This is a fair price for a well-regarded family MPV that holds its value reasonably well. Prices can vary by about \u00a31,500-\u00a32,000 depending on exact mileage, condition, and specific optional extras.",
         "runningCosts": "Expect running costs to be reasonable for a family car. For the 1.5 TSI petrol engine, fuel will be around 16 pence per mile. Road tax is \u00a3180 annually for a 2021 petrol car. Insurance typically ranges from \u00a3500-\u00a3800 a year, depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 18799,
+        "targetPrice": 15250,
         "trimReasoning": "The SE Family trim is often the sweet spot for the Touran. It builds on the already well-equipped SE with useful additions like a panoramic sunroof, rear privacy glass, and sometimes a few extra tech bits, making it feel a bit more premium and family-friendly without a massive jump in price or running costs. It offers excellent value for families looking for those extra comforts."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "S",
           "priceNew": 26000,
-          "priceUsed": 16000
+          "priceUsed": 13000
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "SE Family",
           "priceNew": 29000,
-          "priceUsed": 18799
+          "priceUsed": 15250
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "SEL",
           "priceNew": 32000,
-          "priceUsed": 20500
+          "priceUsed": 16650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1449.75,
+        "annualProjectedLoss": 1175,
         "curve": [
           {
             "percentage": 100,
-            "value": 18799,
+            "value": 15250,
             "year": "2026"
           },
           {
             "percentage": 90.5,
-            "value": 17000,
+            "value": 13800,
             "year": "2027"
           },
           {
             "percentage": 82.4,
-            "value": 15500,
+            "value": 12550,
             "year": "2028"
           },
           {
             "percentage": 75.5,
-            "value": 14200,
+            "value": 11500,
             "year": "2029"
           },
           {
             "percentage": 69.2,
-            "value": 13000,
+            "value": 10550,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Touran at 3-4 years old means you've let the first owner take the biggest hit of depreciation. From this point, the value loss slows down considerably, offering a much better return on your investment compared to buying new or nearly new. You get a well-maintained car with plenty of life left at a significantly reduced price.",
-        "totalValueLostPercent": 30.85
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 42000,
-          "price": 18995,
+          "price": 15400,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Touran 1.5 TSI SE Family 5dr Petrol MPV",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 55000,
-          "price": 17950,
+          "price": 14550,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Volkswagen Touran 1.5 TSI SE 5dr MPV",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 20750,
+          "price": 16850,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Touran 1.5 TSI SEL 5dr Petrol MPV",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

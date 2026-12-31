@@ -1,6 +1,6 @@
 # Fiat 500e — Used Car Buying Guide
 
-AutoScout's analysis of the Fiat 500e on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Fiat 500e on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/fiat-500e
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/fiat-500e
 - **Ideal trim**: Icon
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,100
+- **Target price**: £12,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Fiat 500e is a fantastic choice if you're looking for a stylish, compact ele
 
 ## What you should pay
 
-The used EV market has seen some significant adjustments recently, making cars like the 500e much more affordable. Our research shows a typical 3-4 year old mid-trim model, like the Icon, should be around £13,100. This price reflects the market softening after the initial boom, offering great value for money. Always compare prices across multiple platforms and consider the battery health (SoH) if possible, though average used EV SoH is still very healthy at over 95%.
+The used EV market has seen some significant adjustments recently, making cars like the 500e much more affordable. Our research shows a typical 3-4 year old mid-trim model, like the Icon, should be around £12,500. This price reflects the market softening after the initial boom, offering great value for money. Always compare prices across multiple platforms and consider the battery health (SoH) if possible, though average used EV SoH is still very healthy at over 95%.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Fiat 500e is one of its biggest advantages. If you can charge at home,
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Action | £23,000 | £11,500 | 7-inch infotainment system; DAB radio; Manual air conditioning |
-| Icon | £26,000 | £13,100 | 10.25-inch infotainment system with navigation; Automatic climate control; 16-inch alloy wheels |
-| La Prima | £30,000 | £15,000 | Panoramic glass sunroof; Full LED headlights; Leatherette upholstery |
+| Action | £23,000 | £10,950 | 7-inch infotainment system; DAB radio; Manual air conditioning |
+| Icon | £26,000 | £12,500 | 10.25-inch infotainment system with navigation; Automatic climate control; 16-inch alloy wheels |
+| La Prima | £30,000 | £14,300 | Panoramic glass sunroof; Full LED headlights; Leatherette upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,100 | 100% |
-| 2027 | £11,790 | 90% |
-| 2028 | £10,729 | 81% |
-| 2029 | £9,871 | 75% |
-| 2030 | £9,081 | 69% |
+| 2026 | £12,500 | 100% |
+| 2027 | £11,250 | 90% |
+| 2028 | £10,250 | 81% |
+| 2029 | £9,400 | 75% |
+| 2030 | £8,650 | 69% |
 
 Buying a 2022 Fiat 500e now means you're letting the first owner absorb the steepest part of the depreciation curve. EVs, especially smaller ones, have seen significant value adjustments, so you're buying into a more stable market. The battery degradation is minimal at this age, meaning you get most of the original range and performance for a much lower price. It's a great time to pick one up.
 
-Total value lost since new: 30.7%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # Ford S-Max — Used Car Buying Guide
 
-AutoScout's analysis of the Ford S-Max on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford S-Max on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-s-max
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-s-max
 - **Ideal trim**: ST-Line
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,149
+- **Target price**: £16,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Ford S-Max is a fantastic choice if you need a practical 7-seater that doesn
 
 ## What you should pay
 
-Based on current UK market data for a 3-4 year old model with typical mileage, a Ford S-Max ST-Line from 2020 should be around £19,149. Prices have softened a bit recently, so you're getting good value. You might find slightly older or higher mileage models for less, or newer/lower mileage ones for a bit more, but this is a solid target.
+As a rough estimate, a Ford S-Max ST-Line from 2020 should be around £16,500. Prices have softened a bit recently, so you're getting good value. You might find slightly older or higher mileage models for less, or newer/lower mileage ones for a bit more, but this is a solid target.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 2.0 EcoBlue Diesel S-Max, you're looking at fuel costs of around 15p per m
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Zetec | £30,000 | £16,000 | 17-inch alloy wheels; Front and rear parking sensors; DAB radio with Bluetooth |
-| Titanium | £32,500 | £18,000 | 18-inch alloy wheels; Satellite navigation; Automatic headlights and wipers |
-| ST-Line | £35,000 | £19,149 | 18-inch or 19-inch ST-Line alloy wheels; Sport suspension; Unique ST-Line body styling kit |
+| Zetec | £30,000 | £13,800 | 17-inch alloy wheels; Front and rear parking sensors; DAB radio with Bluetooth |
+| Titanium | £32,500 | £15,500 | 18-inch alloy wheels; Satellite navigation; Automatic headlights and wipers |
+| ST-Line | £35,000 | £16,500 | 18-inch or 19-inch ST-Line alloy wheels; Sport suspension; Unique ST-Line body styling kit |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,149 | 0% |
-| 2027 | £17,030 | 11% |
-| 2028 | £15,327 | 20% |
-| 2029 | £13,947 | 27% |
-| 2030 | £12,831 | 33% |
+| 2026 | £16,500 | 0% |
+| 2027 | £14,650 | 11% |
+| 2028 | £13,200 | 20% |
+| 2029 | £12,000 | 27% |
+| 2030 | £11,050 | 33% |
 
 Buying a 5-6 year old S-Max like this means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart buy. You'll still see a steady drop, but it won't be as dramatic as buying new or nearly new.
 
-Total value lost since new: 33%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

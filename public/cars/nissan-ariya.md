@@ -1,6 +1,6 @@
 # Nissan Ariya — Used Car Buying Guide
 
-AutoScout's analysis of the Nissan Ariya on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Nissan Ariya on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/nissan-ariya
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/nissan-ariya
 - **Ideal trim**: Advance (63kWh)
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,990
+- **Target price**: £22,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Nissan Ariya is a fantastic choice if you're looking for a stylish, comforta
 
 ## What you should pay
 
-The used EV market has seen some significant adjustments recently, making cars like the Ariya much more accessible. A 2022 Nissan Ariya Advance 63kWh, which would have been around £46,695 new, is now typically found for around £20,990. This means the initial steep depreciation has already been absorbed by the first owner, offering you excellent value. The Ariya's liquid-cooled battery (63kWh usable when new) is a big plus for longevity, with an expected degradation of only about 1.8% per year. This means a 4-year-old model should still have around 93% State of Health (SoH), giving you plenty of usable range for years to come.
+The used EV market has seen some significant adjustments recently, making cars like the Ariya much more accessible. A 2022 Nissan Ariya Advance 63kWh, which would have been around £46,695 new, is now typically found for around £22,500. This means the initial steep depreciation has already been absorbed by the first owner, offering you excellent value. The Ariya's liquid-cooled battery (63kWh usable when new) is a big plus for longevity, with an expected degradation of only about 1.8% per year. This means a 4-year-old model should still have around 93% State of Health (SoH), giving you plenty of usable range for years to come.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an Ariya is generally very cost-effective. For home charging, if you're 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Engage (63kWh) | £43,195 | £18,500 | 19-inch alloy wheels; Dual 12.3-inch displays; NissanConnect services |
-| Advance (63kWh) | £46,695 | £20,990 | ProPILOT Assist with Navi-link; Heated front seats and steering wheel; Power tailgate |
-| Evolve (63kWh) | £49,195 | £23,500 | 20-inch alloy wheels; Panoramic sunroof; Bose premium audio system |
+| Engage (63kWh) | £43,195 | £19,850 | 19-inch alloy wheels; Dual 12.3-inch displays; NissanConnect services |
+| Advance (63kWh) | £46,695 | £22,500 | ProPILOT Assist with Navi-link; Heated front seats and steering wheel; Power tailgate |
+| Evolve (63kWh) | £49,195 | £25,200 | 20-inch alloy wheels; Panoramic sunroof; Bose premium audio system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,990 | 100% |
-| 2027 | £18,681 | 89% |
-| 2028 | £17,000 | 81% |
-| 2029 | £15,640 | 75% |
-| 2030 | £14,545 | 69% |
+| 2026 | £22,500 | 100% |
+| 2027 | £20,000 | 89% |
+| 2028 | £18,200 | 81% |
+| 2029 | £16,750 | 75% |
+| 2030 | £15,600 | 69% |
 
 Buying a 2022 Nissan Ariya in 2026 means you're picking it up after the steepest part of its depreciation curve. EVs, especially newer models, have seen significant value drops in their first few years. By buying a 3-4 year old model, you're letting the first owner take that initial hit, allowing you to enjoy a modern EV at a much more palatable price point, with slower depreciation going forward.
 
-Total value lost since new: 69%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

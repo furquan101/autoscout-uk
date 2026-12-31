@@ -33,9 +33,9 @@
         "idealTrim": "Sport 50 TDI",
         "maxOwners": 2,
         "modelReasoning": "The Audi A8 is a fantastic choice if you're looking for a luxurious, comfortable, and technologically advanced saloon without the new car price tag. It offers an incredibly smooth ride thanks to its standard air suspension, a beautifully crafted interior, and powerful yet refined engines. It's a lot of car for the money on the used market, making it a smart buy for long-distance cruising and executive comfort.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi A8 Sport 50 TDI with around 30-50k miles typically sells for around \u00a328,773. Luxury saloons like the A8 depreciate heavily in their first few years, which is great news for used buyers. You're getting a car that cost upwards of \u00a375,000 new for a fraction of the price, offering incredible value for money.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi A8 Sport 50 TDI with around 30-50k miles typically sells for around \u00a339,500. Luxury saloons like the A8 depreciate heavily in their first few years, which is great news for used buyers. You're getting a car that cost upwards of \u00a375,000 new for a fraction of the price, offering incredible value for money.",
         "runningCosts": "Running an A8 isn't cheap, but it's manageable for a luxury car. For a 50 TDI diesel, you can expect around 38-40 mpg, which at current diesel prices (around \u00a31.55/litre) works out to roughly 18.5 pence per mile. Road tax (VED) for a 2021 model will be \u00a3580 per year until it's six years old, then it drops to \u00a3190 per year. Insurance will be significant, likely in the range of \u00a3800-\u00a31500+ annually depending on your personal circumstances. Servicing and maintenance will also be more expensive than a regular family car due to its complex engineering and premium parts.",
-        "targetPrice": 28773,
+        "targetPrice": 39500,
         "trimReasoning": "The 'Sport 50 TDI' trim offers the best balance of luxury, performance, and value. The 50 TDI engine (3.0-litre V6 diesel) provides ample power and torque for effortless cruising, while still being reasonably economical for its size. The Sport trim comes with plenty of standard features like LED headlights, MMI Navigation Plus, Virtual Cockpit, and comfortable leather seats, giving you that premium feel without needing to stretch for the top-tier trims that often don't add much more practical value for the extra cost."
       },
       "dataConfidence": {
@@ -62,7 +62,7 @@
           ],
           "name": "Sport 50 TDI",
           "priceNew": 75000,
-          "priceUsed": 28773
+          "priceUsed": 39500
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "S Line 50 TDI",
           "priceNew": 80000,
-          "priceUsed": 31500
+          "priceUsed": 43250
         },
         {
           "features": [
@@ -89,47 +89,47 @@
           ],
           "name": "Vorsprung 50 TDI",
           "priceNew": 95000,
-          "priceUsed": 38000
+          "priceUsed": 52150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3943.25,
+        "annualProjectedLoss": 5413,
         "curve": [
           {
             "percentage": 0,
-            "value": 28773,
+            "value": 39500,
             "year": "2026"
           },
           {
             "percentage": 16.5,
-            "value": 24000,
+            "value": 32950,
             "year": "2027"
           },
           {
             "percentage": 18.75,
-            "value": 19500,
+            "value": 26750,
             "year": "2028"
           },
           {
             "percentage": 17.9,
-            "value": 16000,
+            "value": 21950,
             "year": "2029"
           },
           {
             "percentage": 18.75,
-            "value": 13000,
+            "value": 17850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Audi A8 has already taken its biggest depreciation hit in its early years, making it an excellent used buy right now. While it will continue to lose value, the rate of depreciation slows down significantly after the initial drop. Buying a 3-5 year old model means you're letting the first owner absorb the steepest part of the curve, offering you a luxurious car at a much more accessible price point. However, be aware that luxury cars, especially diesels, will continue to depreciate steadily.",
-        "totalValueLostPercent": 54.8
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 27995,
+          "price": 38450,
           "source": "AutoTrader",
           "title": "2021 Audi A8 3.0 50 TDI V6 MHEV Sport Tiptronic quattro Euro 6 (s/s) 4dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 29500,
+          "price": 40500,
           "source": "Motors.co.uk",
           "title": "2021 Audi A8 50 TDI Sport Quattro 4dr Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -147,7 +147,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 26990,
+          "price": 37050,
           "source": "Independent Dealer",
           "title": "2021 Audi A8 3.0 TDI V6 MHEV Sport Auto Quattro",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

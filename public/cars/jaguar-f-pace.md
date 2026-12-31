@@ -1,6 +1,6 @@
 # Jaguar F-Pace — Used Car Buying Guide
 
-AutoScout's analysis of the Jaguar F-Pace on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jaguar F-Pace on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jaguar-f-pace
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jaguar-f-pace
 - **Ideal trim**: R-Dynamic SE D165
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,245
+- **Target price**: £21,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jaguar F-Pace is a fantastic choice if you're looking for a stylish, sporty 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 F-Pace R-Dynamic SE D165 with around 30-50k miles should be around £22,245. Prices can vary a bit depending on specific condition, optional extras, and dealer, but this is a strong benchmark. Always be prepared to negotiate a little, especially if you find minor imperfections.
+As a rough estimate, a 2021 F-Pace R-Dynamic SE D165 with around 30-50k miles should be around £21,500. Prices can vary a bit depending on specific condition, optional extras, and dealer, but this is a strong benchmark. Always be prepared to negotiate a little, especially if you find minor imperfections.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ For a 2021 D165 Diesel F-Pace, you're looking at fuel costs of roughly 17-18 pen
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| D165 R-Dynamic S | £42,000 | £20,000 | Leather upholstery; LED headlights; 19-inch alloy wheels |
-| D165 R-Dynamic SE | £45,000 | £22,245 | Meridian sound system; Electric memory front seats; 20-inch alloy wheels |
-| D200 R-Dynamic HSE | £50,000 | £26,000 | Adaptive cruise control; Head-up display; Windsor leather upholstery |
+| D165 R-Dynamic S | £42,000 | £19,350 | Leather upholstery; LED headlights; 19-inch alloy wheels |
+| D165 R-Dynamic SE | £45,000 | £21,500 | Meridian sound system; Electric memory front seats; 20-inch alloy wheels |
+| D200 R-Dynamic HSE | £50,000 | £25,150 | Adaptive cruise control; Head-up display; Windsor leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,245 | 100% |
-| 2027 | £19,500 | 87.6% |
-| 2028 | £17,000 | 76.4% |
-| 2029 | £15,000 | 67.4% |
-| 2030 | £13,500 | 60.7% |
+| 2026 | £21,500 | 100% |
+| 2027 | £18,850 | 87.6% |
+| 2028 | £16,450 | 76.4% |
+| 2029 | £14,500 | 67.4% |
+| 2030 | £13,050 | 60.7% |
 
 Buying a Jaguar F-Pace at 3-5 years old (like a 2021 model in 2026) is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're getting a significant discount from new prices, but the car is still modern, has plenty of life left, and should be relatively free from major age-related issues. You'll lose less money on depreciation compared to buying a newer model.
 

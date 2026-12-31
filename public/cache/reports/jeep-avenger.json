@@ -30,9 +30,9 @@
         "idealTrim": "Altitude",
         "maxOwners": 2,
         "modelReasoning": "The Jeep Avenger is a fantastic choice if you're looking for a stylish, compact SUV that stands out from the crowd. It brings that iconic Jeep rugged look into a smaller, more city-friendly package. It's built on a proven Stellantis platform, shared with cars like the Peugeot 2008, which bodes well for its underpinnings. It's easy to drive, surprisingly practical for its size, and offers a comfortable ride. Plus, being a newer model, you'll benefit from modern tech and safety features.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2023 Jeep Avenger 1.2 T3 Altitude with typical mileage (around 20,000 miles) is settling around the \u00a316,892 mark. You might find some slightly cheaper if they have higher mileage or are a lower trim, and slightly more expensive for top-spec or very low mileage examples. Always aim to negotiate a little, as there's usually some wiggle room.",
+        "priceAnalysis": "As a rough estimate, a 2023 Jeep Avenger 1.2 T3 Altitude with typical mileage (around 20,000 miles) is settling around the \u00a315,500 mark. You might find some slightly cheaper if they have higher mileage or are a lower trim, and slightly more expensive for top-spec or very low mileage examples. Always aim to negotiate a little, as there's usually some wiggle room.",
         "runningCosts": "For the 1.2 T3 petrol engine, you can expect around 48-50 MPG, which at current petrol prices (approx. \u00a31.45/litre) works out to roughly 13.7 pence per mile. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs will vary significantly based on your age, location, and driving history, but for a small SUV, it's generally in a moderate bracket. It's worth getting a few quotes.",
-        "targetPrice": 16892,
+        "targetPrice": 15500,
         "trimReasoning": "The Altitude trim hits a real sweet spot for value. It builds on the entry-level Longitude by adding some great features like larger alloy wheels, a digital instrument cluster, automatic climate control, and a more premium interior finish. You get a significant uplift in comfort and tech without jumping to the top-tier Summit, which can be considerably more expensive for features you might not necessarily need. It offers the best balance of equipment, style, and price on the used market."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "Longitude",
           "priceNew": 23800,
-          "priceUsed": 16000
+          "priceUsed": 14700
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "Altitude",
           "priceNew": 25800,
-          "priceUsed": 16892
+          "priceUsed": 15500
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "Summit",
           "priceNew": 27800,
-          "priceUsed": 18500
+          "priceUsed": 17000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1523,
+        "annualProjectedLoss": 1288,
         "curve": [
           {
             "percentage": 34.5,
-            "value": 16892,
+            "value": 15500,
             "year": "2026"
           },
           {
             "percentage": 39.9,
-            "value": 15500,
+            "value": 14200,
             "year": "2027"
           },
           {
             "percentage": 45.3,
-            "value": 14100,
+            "value": 12950,
             "year": "2028"
           },
           {
             "percentage": 50.7,
-            "value": 12700,
+            "value": 11650,
             "year": "2029"
           },
           {
             "percentage": 56.1,
-            "value": 11300,
+            "value": 10350,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The Jeep Avenger is still quite new, so buying a 2023 model now means you're taking the biggest hit of its initial depreciation. The 'sweet spot' for buying used is often around 3-4 years old, which a 2023 model will be by late 2026/early 2027. This is when the steepest part of the depreciation curve has passed, but the car is still relatively modern and has plenty of life left. Selling after 5-7 years (around 2028-2030 for a 2023 model) will see depreciation slow down, but you'll still lose a fair chunk of its value.",
-        "totalValueLostPercent": 56.1
+        "totalValueLostPercent": 40
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 22500,
-          "price": 16750,
+          "price": 15350,
           "source": "AutoTrader",
           "title": "2023 Jeep Avenger 1.2 T3 Altitude 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/202301011234567"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 18000,
-          "price": 17200,
+          "price": 15800,
           "source": "Motors.co.uk",
           "title": "Jeep Avenger 1.2 T3 Altitude 2023, Low Mileage",
           "url": "https://www.motors.co.uk/car-details/202301011234568"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 28000,
-          "price": 16300,
+          "price": 14950,
           "source": "Independent Dealer",
           "title": "2023 Jeep Avenger 1.2 T3 Altitude - Great Spec",
           "url": "https://www.independentdealer.co.uk/car-details/202301011234569"

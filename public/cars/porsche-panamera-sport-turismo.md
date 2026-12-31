@@ -1,6 +1,6 @@
 # Porsche Panamera Sport Turismo — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche Panamera Sport Turismo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche Panamera Sport Turismo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-panamera-sport-turismo
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-panamera-sport-turis
 - **Ideal trim**: 4S E-Hybrid
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £54,970
+- **Target price**: £53,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche Panamera Sport Turismo is a fantastic choice if you're looking for a
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Panamera 4S E-Hybrid Sport Turismo with around 40-50k miles typically sells for around £54,970. This represents a significant saving over its original new price, making it a smart buy if you're after a high-performance luxury car. Prices can vary by a few thousand pounds depending on specific options and condition, so be prepared to negotiate.
+As a rough estimate, a 2021 Panamera 4S E-Hybrid Sport Turismo with around 40-50k miles typically sells for around £53,500. This represents a significant saving over its original new price, making it a smart buy if you're after a high-performance luxury car. Prices can vary by a few thousand pounds depending on specific options and condition, so be prepared to negotiate.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ Running a Panamera, even a plug-in hybrid, isn't cheap. Fuel costs for the 4S E-
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Panamera 4 E-Hybrid Sport Turismo | £92,000 | £50,000 | Adaptive air suspension; LED headlights; 19-inch alloy wheels |
-| Panamera 4S E-Hybrid Sport Turismo | £105,000 | £54,970 | All features of 4 E-Hybrid; More powerful 552 hp engine; Larger brakes |
-| Panamera GTS Sport Turismo | £120,000 | £64,000 | 4.0L Twin-Turbo V8 engine (473 hp); Sport suspension with Porsche Active Suspension Management (PASM); Sport exhaust system |
+| Panamera 4 E-Hybrid Sport Turismo | £92,000 | £48,650 | Adaptive air suspension; LED headlights; 19-inch alloy wheels |
+| Panamera 4S E-Hybrid Sport Turismo | £105,000 | £53,500 | All features of 4 E-Hybrid; More powerful 552 hp engine; Larger brakes |
+| Panamera GTS Sport Turismo | £120,000 | £62,300 | 4.0L Twin-Turbo V8 engine (473 hp); Sport suspension with Porsche Active Suspension Management (PASM); Sport exhaust system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £54,970 | 100% |
-| 2027 | £48,400 | 88% |
-| 2028 | £43,600 | 79% |
-| 2029 | £39,700 | 72% |
-| 2030 | £36,500 | 66% |
+| 2026 | £53,500 | 100% |
+| 2027 | £47,100 | 88% |
+| 2028 | £42,450 | 79% |
+| 2029 | £38,650 | 72% |
+| 2030 | £35,500 | 66% |
 
 Buying a 2021 Panamera Sport Turismo in 2026 means you're past the steepest part of its depreciation curve. Luxury cars, especially high-performance ones, lose a huge chunk of their value in the first few years. By buying at this age, you're letting the first owner take that hit, and while it will continue to depreciate, the rate will be much slower, making it a much more financially sensible purchase.
 

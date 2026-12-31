@@ -1,161 +1,130 @@
 {
   "carName": "Ford Kuga",
   "slug": "ford-kuga-c520",
-  "generationContext": "2nd Generation (2012\u20132019)",
-  "generatedAt": "2026-03-25T12:29:17.979Z",
-  "expiresAt": "2026-08-22T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "2nd Generation (2012–2019)",
+  "generatedAt": "2026-11-21T16:42:35.582Z",
+  "expiresAt": "2027-03-26T16:42:35.582Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Ford Kuga",
       "year": 2017,
       "keyStats": {
-        "fuelType": "Diesel",
+        "mpg": "40-45 mpg (diesel)",
         "horsepower": "150-180 hp",
-        "mpg": "45-55 mpg",
-        "reliabilityScore": "Average",
-        "safetyRating": "5-star Euro NCAP (2012)"
+        "safetyRating": "5 stars (Euro NCAP 2012)",
+        "reliabilityScore": "Good",
+        "fuelType": "Diesel"
       },
       "recommendation": {
+        "bestValueYear": "2017",
+        "idealTrim": "Titanium",
+        "idealMileage": "60,000–80,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 9000,
+        "modelReasoning": "The 2nd generation Ford Kuga (2012-2019) is a really solid choice if you're after a practical, comfortable, and family-friendly SUV. It's known for being decent to drive, feeling more car-like than some rivals, and offers a good amount of space for passengers and luggage. The 2017 model is a sweet spot because it benefits from the mid-life facelift, which brought updated styling and improved infotainment, while having already taken the biggest hit on depreciation. It's a popular car in the UK, so parts are readily available and mechanics are familiar with it.",
+        "trimReasoning": "The Titanium trim is usually the best value for money. It comes with a great balance of features without pushing the price too high. You'll typically get things like sat-nav, automatic headlights and wipers, dual-zone climate control, and better interior finishes than the entry-level Zetec. It feels a bit more premium without the higher cost of the ST-Line or Titanium X, making it a comfortable and well-equipped daily driver.",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues on diesel models, especially if mainly used for short, urban journeys. Make sure it's had regular longer runs.",
+          "Clutch and dual-mass flywheel wear on manual gearboxes, particularly on higher mileage examples. Listen for rattles or feel for a heavy clutch pedal.",
+          "Electrical gremlins, such as issues with the infotainment system or various sensors. Check all buttons and screens work as they should.",
+          "Rear suspension bushes can wear, leading to knocking noises over bumps. Listen out for this on a test drive."
+        ],
+        "runningCosts": "Running costs for a 2.0 TDCi diesel Kuga are generally reasonable for an SUV of its size. You can expect real-world fuel economy of around 40-45 mpg. Road tax (VED) for a 2017 model will be based on its CO2 emissions, typically around £135-£160 per year. Insurance groups usually fall between 18-25, so it's not the cheapest to insure but also not excessively expensive. Servicing costs are average for a Ford.",
         "alternatives": [
           "Nissan Qashqai",
-          "Kia Sportage",
-          "Hyundai Tucson"
+          "Hyundai Tucson",
+          "Kia Sportage"
         ],
-        "bestValueYear": "2017",
-        "commonIssues": [
-          "DPF issues (diesel models, especially with short journeys)",
-          "Power steering pump failure (more common on earlier 2nd gen models)",
-          "Infotainment glitches (SYNC 2/3 can be slow or freeze)",
-          "Rear suspension bushes wear",
-          "Clutch and flywheel wear on manual models"
-        ],
-        "idealMileage": "60,000\u201380,000 miles",
-        "idealTrim": "Titanium X",
-        "maxOwners": 3,
-        "modelReasoning": "The 2nd generation Ford Kuga (2012-2019) is a really solid choice if you're looking for a practical, comfortable, and reasonably engaging family SUV. It's a big step up from the first generation in terms of interior quality and refinement, offering a good balance of space for passengers and luggage. It drives well for an SUV, feeling quite car-like, and the diesel engines are generally robust and economical, especially for longer journeys. By choosing a 2017 model, you're getting a car that's had any early production kinks ironed out and benefits from the mid-cycle refresh, but has already taken its biggest depreciation hit, offering excellent value.",
-        "priceAnalysis": "For a 2017 Ford Kuga, you're looking at a sweet spot in the used market. The initial steep depreciation has already occurred, meaning you can pick up a well-equipped model for significantly less than its original price. Our target price of around \u00a38,500 for a good condition Titanium X with sensible mileage reflects the current UK market for this age and trim, offering a lot of car for your money.",
-        "runningCosts": "Running a 2017 Ford Kuga 2.0 TDCi diesel will typically cost you around 14-15 pence per mile in fuel, based on current diesel prices and real-world MPG. For 10,000 miles a year, that's about \u00a31,400-\u00a31,500. Road tax (VED) for a 2017 model registered before April 2017 will likely be around \u00a3160-\u00a3180 per year, depending on its exact CO2 emissions. Insurance costs are variable but expect to pay roughly \u00a3500-\u00a3800 annually, depending on your personal circumstances. Overall, budget around \u00a32,200-\u00a32,500 per year for fuel, tax, and insurance.",
-        "targetPrice": 8500,
-        "trimReasoning": "The Titanium X trim is definitely the one to go for on the used market. When new, it was a significant jump in price, but now, the difference between a basic Zetec and a top-spec Titanium X is much smaller. You get a fantastic array of features like full leather upholstery, heated front seats, a larger touchscreen with navigation, automatic parking, and often a panoramic sunroof. It makes the car feel much more premium and comfortable without breaking the bank on the used market."
+        "priceAnalysis": "As a rough estimate, expect to pay around £9,000 for a 2017 Ford Kuga Titanium with 60,000–80,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Zetec",
+          "priceNew": 23000,
+          "priceUsed": 8050,
           "features": [
             "17-inch alloy wheels",
-            "Air conditioning",
             "DAB radio with Ford SYNC",
+            "Manual air conditioning",
             "Quickclear heated windscreen",
             "Cruise control"
-          ],
-          "name": "Zetec",
-          "priceNew": 23500,
-          "priceUsed": 7000
+          ]
         },
         {
-          "features": [
-            "18-inch alloy wheels",
-            "Dual-zone climate control",
-            "Part-leather seats",
-            "Keyless entry and start",
-            "Automatic headlights and wipers",
-            "Rear parking sensors"
-          ],
           "name": "Titanium",
           "priceNew": 26000,
-          "priceUsed": 8000
+          "priceUsed": 9000,
+          "features": [
+            "17-inch alloy wheels (different design)",
+            "Ford SYNC 3 with 8-inch touchscreen and navigation",
+            "Dual-zone electronic automatic temperature control",
+            "Automatic headlights and wipers",
+            "Keyless entry and start"
+          ]
         },
         {
+          "name": "ST-Line",
+          "priceNew": 28500,
+          "priceUsed": 10400,
           "features": [
-            "19-inch alloy wheels",
-            "Full leather upholstery",
-            "Heated front seats",
-            "Satellite navigation",
-            "Panoramic sunroof",
-            "Active Park Assist (self-parking)"
-          ],
-          "name": "Titanium X",
-          "priceNew": 29500,
-          "priceUsed": 9000
+            "18-inch alloy wheels",
+            "Sport suspension",
+            "ST-Line body styling kit",
+            "Partial leather sports seats",
+            "Dark headliner"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 800,
         "curve": [
           {
-            "percentage": 0,
-            "value": 8500,
-            "year": "2026"
+            "year": "2026",
+            "value": 9000,
+            "percentage": 0
           },
           {
-            "percentage": 11.8,
+            "year": "2027",
+            "value": 8250,
+            "percentage": 8.4
+          },
+          {
+            "year": "2028",
             "value": 7500,
-            "year": "2027"
+            "percentage": 16.8
           },
           {
-            "percentage": 10.7,
-            "value": 6700,
-            "year": "2028"
+            "year": "2029",
+            "value": 6800,
+            "percentage": 24.2
           },
           {
-            "percentage": 10.4,
-            "value": 6000,
-            "year": "2029"
-          },
-          {
-            "percentage": 11.7,
-            "value": 5300,
-            "year": "2030"
+            "year": "2030",
+            "value": 6250,
+            "percentage": 30.5
           }
         ],
-        "sweetSpotReasoning": "Buying a 2017 Ford Kuga means you're getting it after the steepest part of its depreciation curve. The car has already lost a significant chunk of its value, so your annual projected loss will be much lower in percentage terms compared to buying a newer car. This makes it a smart buy if you plan to keep it for a few years, as it will hold its remaining value relatively well.",
-        "totalValueLostPercent": 38
+        "totalValueLostPercent": 65,
+        "annualProjectedLoss": 688,
+        "sweetSpotReasoning": "Buying a 2017 Kuga now means you're getting a car that has already gone through its steepest depreciation curve. The initial big drops in value have already happened, so while it will continue to lose value, the rate of loss in absolute pounds will be much slower compared to buying a newer model. This makes it a smart buy for retaining more of your investment over the next few years."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 72500,
-          "price": 8295,
-          "source": "AutoTrader",
-          "title": "2017 Ford Kuga 2.0 TDCi Titanium 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202602012345678"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 88000,
-          "price": 7750,
-          "source": "Motors.co.uk",
-          "title": "2016 Ford Kuga 2.0 TDCi ST-Line 5dr",
-          "url": "https://www.motors.co.uk/car-details/202602012345679"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 66000,
-          "price": 8990,
-          "source": "Independent Dealer",
-          "title": "2017 Ford Kuga 2.0 TDCi Titanium X 5dr",
-          "url": "https://www.cardealer.co.uk/car-details/202602012345680"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

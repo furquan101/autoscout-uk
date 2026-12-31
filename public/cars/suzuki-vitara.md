@@ -1,6 +1,6 @@
 # Suzuki Vitara — Used Car Buying Guide
 
-AutoScout's analysis of the Suzuki Vitara on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Suzuki Vitara on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/suzuki-vitara
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/suzuki-vitara
 - **Ideal trim**: SZ-T
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,495
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Suzuki Vitara is a fantastic choice if you're looking for a no-nonsense, rel
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a well-maintained 2021 Suzuki Vitara SZ-T with around 30,000-50,000 miles should be available for around £12,495. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Be wary of anything significantly higher unless it's a top-spec SZ5 with very low mileage, or significantly lower as it might indicate underlying issues.
+As a rough estimate, a well-maintained 2021 Suzuki Vitara SZ-T with around 30,000-50,000 miles should be available for around £12,000. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark. Be wary of anything significantly higher unless it's a top-spec SZ5 with very low mileage, or significantly lower as it might indicate underlying issues.
 
 ## Which trim to buy
 
@@ -45,23 +45,23 @@ Running costs for a 2021 Suzuki Vitara 1.4 Mild Hybrid are quite reasonable. You
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SZ-T | £21,000 | £12,495 | 17-inch alloy wheels; 7-inch touchscreen infotainment; Apple CarPlay/Android Auto |
-| SZ-L | £22,500 | £13,500 | All SZ-T features plus:; Suede seat upholstery; Keyless entry and start |
-| SZ5 | £24,000 | £14,500 | All SZ-L features plus:; Panoramic sunroof; LED headlights |
+| SZ-T | £21,000 | £12,000 | 17-inch alloy wheels; 7-inch touchscreen infotainment; Apple CarPlay/Android Auto |
+| SZ-L | £22,500 | £12,950 | All SZ-T features plus:; Suede seat upholstery; Keyless entry and start |
+| SZ5 | £24,000 | £13,950 | All SZ-L features plus:; Panoramic sunroof; LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,495 | 0% |
-| 2027 | £11,120 | 11% |
-| 2028 | £9,746 | 22% |
-| 2029 | £8,497 | 32% |
-| 2030 | £7,247 | 42% |
+| 2026 | £12,000 | 0% |
+| 2027 | £10,700 | 11% |
+| 2028 | £9,350 | 22% |
+| 2029 | £8,150 | 32% |
+| 2030 | £6,950 | 42% |
 
 The Vitara tends to hold its value fairly well for a compact SUV, especially compared to some rivals. The sweet spot for buying is now, as the initial steep depreciation from new has already occurred. You can expect a steady, but not dramatic, decline in value over the next few years. Selling around 2028-2029 would mean you've absorbed a good chunk of the depreciation but still have a car with decent resale appeal.
 
-Total value lost since new: 42%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

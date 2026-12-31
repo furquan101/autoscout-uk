@@ -53,8 +53,9 @@ export const hasPoorOwnerReviewSignal = (car: any): boolean => {
   return rating !== null && rating < MIN_TOP_RECOMMENDATION_PARKERS_RATING;
 };
 
-export const hasVerifiedMarketPrice = (car: any): boolean => {
+export const hasUsablePrice = (car: any): boolean => {
   const fb = car?.financialBreakdown || {};
+  if (fb.priceSource === 'autoscout-estimate') return numericOrNull(fb.currentPrice) !== null;
   return fb.priceSource === 'scraped-price-history' &&
     fb.usedFallbackDepreciation === false &&
     numericOrNull(fb.scrapedPriceHistory?.median) !== null;
@@ -65,7 +66,7 @@ export const passesTopRecommendationIssueGate = (car: any): boolean => (
   !hasPoorOwnerReviewSignal(car) &&
   !hasDisqualifyingEvTraits(car) &&
   car?.recallVerdict !== 'avoid' &&
-  hasVerifiedMarketPrice(car)
+  hasUsablePrice(car)
 );
 
 export const filterTopRecommendationsForKnownIssues = <T extends Record<string, any>>(cars: T[]): T[] => (

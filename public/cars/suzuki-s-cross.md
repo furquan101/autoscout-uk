@@ -1,6 +1,6 @@
 # Suzuki S-Cross — Used Car Buying Guide
 
-AutoScout's analysis of the Suzuki S-Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Suzuki S-Cross on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/suzuki-s-cross
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/suzuki-s-cross
 - **Ideal trim**: SZ5 BoosterJet
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,292
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Suzuki S-Cross is a really sensible choice if you're looking for a practical
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Suzuki S-Cross SZ5 BoosterJet with around 30,000-50,000 miles should realistically be priced around £14,292. You might see asking prices a little higher, but with a bit of negotiation, this is a fair target. Prices for the S-Cross have softened slightly in line with the broader used car market, making it a good time to buy.
+As a rough estimate, a 2021 Suzuki S-Cross SZ5 BoosterJet with around 30,000-50,000 miles should realistically be priced around £12,000. You might see asking prices a little higher, but with a bit of negotiation, this is a fair target. Prices for the S-Cross have softened slightly in line with the broader used car market, making it a good time to buy.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for the S-Cross 1.4 Mild Hybrid are pretty good. You can expect ar
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SZ4 (2019-2020) | £19,500 | £10,250 | 17-inch alloy wheels; Air conditioning; DAB radio with Bluetooth |
-| SZ-T (2019-2020) | £21,000 | £11,750 | Satellite navigation; Front and rear parking sensors; LED headlights |
-| SZ5 (2019-2020) | £23,000 | £13,250 | Leather upholstery; Panoramic sunroof; Heated front seats |
+| SZ4 (2019-2020) | £19,500 | £8,600 | 17-inch alloy wheels; Air conditioning; DAB radio with Bluetooth |
+| SZ-T (2019-2020) | £21,000 | £9,850 | Satellite navigation; Front and rear parking sensors; LED headlights |
+| SZ5 (2019-2020) | £23,000 | £11,150 | Leather upholstery; Panoramic sunroof; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,292 | 100% |
-| 2027 | £12,860 | 90% |
-| 2028 | £11,570 | 80% |
-| 2029 | £10,410 | 70% |
-| 2030 | £9,370 | 65.6% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,800 | 90% |
+| 2028 | £9,700 | 80% |
+| 2029 | £8,750 | 70% |
+| 2030 | £7,850 | 65.6% |
 
 Buying a 2021 model in 2026 means you're getting a car that's already taken the steepest hit of its initial depreciation. From here, the value loss slows down considerably, making it a smart purchase if you plan to keep it for a few years. You'll lose less money each year compared to buying new or a much younger used car.
 

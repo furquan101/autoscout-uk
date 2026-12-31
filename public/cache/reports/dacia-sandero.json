@@ -32,9 +32,9 @@
         "idealTrim": "Comfort TCe 90",
         "maxOwners": 2,
         "modelReasoning": "The Dacia Sandero is a fantastic choice if you're looking for maximum bang for your buck. It's incredibly practical, surprisingly spacious for a supermini, and very cheap to run. It might not have the fanciest interior or the most exciting drive, but it's honest, reliable, and gets the job done without fuss. It's a no-nonsense car that focuses on affordability and utility, making it perfect for daily commutes or as a second family car.",
-        "priceAnalysis": "Based on current UK market data (Feb 2026), a 2021 Dacia Sandero Comfort TCe 90 with around 30-50k miles typically sells for around \u00a38,895. This represents excellent value for money, as the Sandero holds its value surprisingly well for a budget car. You might find slightly cheaper basic models or pay a bit more for lower mileage or higher trims, but \u00a38,895 is a solid target for a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 2021 Dacia Sandero Comfort TCe 90 with around 30-50k miles typically sells for around \u00a36,250. This represents excellent value for money, as the Sandero holds its value surprisingly well for a budget car. You might find slightly cheaper basic models or pay a bit more for lower mileage or higher trims, but \u00a36,250 is a solid target for a well-maintained example.",
         "runningCosts": "Expect running costs to be very low. Fuel will be around 16-18 pence per mile, road tax is \u00a3190 per year, and insurance is usually very affordable, often in the lowest groups, making it one of the cheapest cars to keep on the road.",
-        "targetPrice": 8895,
+        "targetPrice": 6250,
         "trimReasoning": "The Comfort TCe 90 trim hits the sweet spot for value. it comes with essential features like air conditioning, an 8-inch touchscreen with Apple CarPlay/Android Auto, and rear parking sensors, which significantly improve daily usability without pushing the price up too much. The TCe 90 engine is a peppy 1.0-litre turbo-petrol that offers a good balance of performance and fuel economy for a car of this size, making it much more enjoyable than the entry-level SCe 65."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Essential TCe 90",
           "priceNew": 10000,
-          "priceUsed": 7500
+          "priceUsed": 5250
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Comfort TCe 90",
           "priceNew": 12000,
-          "priceUsed": 8895
+          "priceUsed": 6250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Expression TCe 90",
           "priceNew": 13500,
-          "priceUsed": 10000
+          "priceUsed": 7050
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 798.75,
+        "annualProjectedLoss": 563,
         "curve": [
           {
             "percentage": 100,
-            "value": 8895,
+            "value": 6250,
             "year": "2026"
           },
           {
             "percentage": 87.7,
-            "value": 7800,
+            "value": 5500,
             "year": "2027"
           },
           {
             "percentage": 78.7,
-            "value": 7000,
+            "value": 4900,
             "year": "2028"
           },
           {
             "percentage": 70.8,
-            "value": 6300,
+            "value": 4450,
             "year": "2029"
           },
           {
             "percentage": 64.1,
-            "value": 5700,
+            "value": 4000,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Dacia Sandero is a smart move for depreciation. The steepest drop in value has already occurred in its first few years. From this point, the Sandero tends to hold its value quite well for a budget car, meaning you won't lose a huge percentage of your purchase price over the next few years compared to buying new or a much younger used car.",
-        "totalValueLostPercent": 35.9
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 8750,
+          "price": 6150,
           "source": "AutoTrader",
           "title": "2021 Dacia Sandero 1.0 TCe Comfort 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 8495,
+          "price": 5950,
           "source": "Motors.co.uk Dealer",
           "title": "Dacia Sandero 1.0 TCe 90 Comfort 2021",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 30000,
-          "price": 9995,
+          "price": 7000,
           "source": "Independent Dealer",
           "title": "2021 Dacia Sandero 1.0 TCe Expression 5dr",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

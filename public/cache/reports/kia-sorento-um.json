@@ -1,162 +1,133 @@
 {
   "carName": "Kia Sorento",
   "slug": "kia-sorento-um",
-  "generationContext": "Gen 3 (2015\u20132020)",
-  "generatedAt": "2026-03-25T14:23:42.192Z",
-  "expiresAt": "2026-08-26T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "Gen 3 (2015–2020)",
+  "generatedAt": "2026-11-21T16:32:02.477Z",
+  "expiresAt": "2027-03-24T16:32:02.477Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Kia Sorento",
       "year": 2018,
       "keyStats": {
-        "fuelType": "Diesel",
-        "horsepower": "197 bhp",
-        "mpg": "42-45 mpg (combined)",
-        "reliabilityScore": "Excellent",
-        "safetyRating": "5 Stars (Euro NCAP 2014)"
+        "mpg": "35-45 mpg",
+        "horsepower": "197 hp",
+        "safetyRating": "5-star Euro NCAP (2014)",
+        "reliabilityScore": "Very Good",
+        "fuelType": "Diesel"
       },
       "recommendation": {
-        "alternatives": [
-          "Hyundai Santa Fe",
-          "Skoda Kodiaq",
-          "Nissan X-Trail"
-        ],
         "bestValueYear": "2018",
-        "commonIssues": [
-          "Diesel Particulate Filter (DPF) issues if mainly used for short journeys",
-          "EGR valve carbon build-up",
-          "Wear on suspension components (bushes, linkages) due to vehicle weight",
-          "Minor electrical glitches (less common)"
-        ],
-        "idealMileage": "50,000\u201370,000 miles",
-        "idealTrim": "GT-Line",
+        "idealTrim": "KX-3 or GT-Line",
+        "idealMileage": "40,000–60,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Kia Sorento Gen 3 (2015-2020) is a fantastic choice if you need a practical, reliable, and comfortable 7-seater SUV. It's known for its robust 2.2 CRDi diesel engine, which offers a good balance of power and economy for a car of its size. Kia's 7-year warranty (though it will have expired on a 2018 model) speaks volumes about their confidence in the build quality, and owners generally report very few major issues. It's a solid family car that handles long journeys with ease and offers plenty of space for everyone and their gear.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2018 Kia Sorento GT-Line with around 50,000-70,000 miles should be available for around \u00a318,500. While the 2021 HEV model (Gen 4) is priced higher, this Gen 3 diesel offers excellent value after its initial depreciation. You might find KX-2 or KX-3 models for a bit less, but the GT-Line offers the best blend of features and desirability for the money.",
-        "runningCosts": "For a 2018 2.2 CRDi diesel Sorento, expect fuel costs of around \u00a30.17 per mile (based on \u00a31.55/litre diesel and 42 mpg). For 10,000 miles a year, that's roughly \u00a31,700. Road tax (VED) will be around \u00a3240 per year, and insurance typically ranges from \u00a3600-\u00a3900 depending on your circumstances. Servicing costs are reasonable for a large SUV, budgeting \u00a3300-\u00a3500 annually.",
-        "targetPrice": 18500,
-        "trimReasoning": "The GT-Line trim is definitely the one to go for if your budget allows. It really elevates the Sorento's appeal with its sportier styling, including unique alloys, red brake calipers, and a more aggressive body kit. Inside, you get luxurious leather upholstery, heated and ventilated front seats, heated rear seats, and a premium sound system. The 360-degree camera is also a huge help for parking this large vehicle. It offers a much more premium feel than the KX-2 or KX-3 without a massive jump in price on the used market, making it the best value for money."
+        "targetPrice": 13000,
+        "modelReasoning": "The 2018 Kia Sorento from the third generation (2015-2020) is a fantastic choice if you need a practical, reliable, and comfortable 7-seater SUV without breaking the bank. It's known for its robust 2.2 CRDi diesel engine, which offers a good balance of power and decent real-world economy for its size. This generation is well-built, handles UK roads well, and has already taken its biggest depreciation hit, making it a smart used buy.",
+        "trimReasoning": "We'd recommend aiming for a KX-3 or GT-Line trim. The KX-3 gives you a great balance of features like leather seats, a panoramic sunroof, and a powered tailgate without going overboard on price. If you fancy a sportier look and even more tech, the GT-Line adds things like unique styling, larger wheels, and a more advanced infotainment system. Both offer excellent value for money on the used market.",
+        "commonIssues": [
+          "DPF (Diesel Particulate Filter) issues can occur if the car isn't regularly driven on longer journeys, leading to blockages.",
+          "Check for wear on suspension components like bushes and shock absorbers, especially if the car has been used for towing or on rougher roads.",
+          "Some owners report minor electrical glitches with the infotainment system or sensors, so test all functions.",
+          "Brake pads and discs can wear quicker due to the vehicle's weight, so check their condition."
+        ],
+        "runningCosts": "Running costs for a 2018 2.2 CRDi Sorento are reasonable for a large 7-seater. You can expect around 35-45 mpg in real-world driving. Road tax (VED) for a 2018 model will be the flat rate of £190-£195 per year. Insurance groups typically fall between 25-30, so it's not the cheapest to insure but competitive for its class. Servicing costs are generally moderate, and parts are readily available.",
+        "alternatives": [
+          "Hyundai Santa Fe (2018-2020)",
+          "Skoda Kodiaq (2018-2020)",
+          "Nissan X-Trail (2018-2020)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £13,000 for a 2018 Kia Sorento KX-3 or GT-Line with 40,000–60,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "KX-2 2.2 CRDi",
+          "priceNew": 30500,
+          "priceUsed": 11550,
           "features": [
-            "17\" alloy wheels",
-            "7\" touchscreen infotainment",
+            "7-inch touchscreen with sat-nav",
             "Reversing camera",
-            "Rear parking sensors",
+            "DAB radio",
             "Dual-zone climate control",
-            "Cruise control"
-          ],
-          "name": "KX-2",
-          "priceNew": 29000,
-          "priceUsed": 15000
+            "Cruise control",
+            "17-inch alloy wheels"
+          ]
         },
         {
-          "features": [
-            "18\" alloy wheels",
-            "8\" touchscreen with satellite navigation",
-            "Panoramic sunroof",
-            "Heated front seats",
-            "Power tailgate",
-            "Front parking sensors"
-          ],
-          "name": "KX-3",
+          "name": "KX-3 2.2 CRDi",
           "priceNew": 34000,
-          "priceUsed": 17000
+          "priceUsed": 13000,
+          "features": [
+            "8-inch touchscreen with sat-nav",
+            "Leather upholstery",
+            "Heated front and outer rear seats",
+            "Panoramic sunroof",
+            "Powered tailgate",
+            "18-inch alloy wheels"
+          ]
         },
         {
+          "name": "GT-Line 2.2 CRDi",
+          "priceNew": 38500,
+          "priceUsed": 14450,
           "features": [
-            "19\" alloy wheels",
-            "Unique GT-Line styling",
-            "Leather upholstery",
-            "Heated and ventilated front seats",
-            "Heated outer rear seats",
-            "360-degree camera",
-            "Premium sound system"
-          ],
-          "name": "GT-Line",
-          "priceNew": 38000,
-          "priceUsed": 18500
+            "Sporty exterior styling kit",
+            "Red brake calipers",
+            "GT-Line specific leather seats",
+            "360-degree camera system",
+            "Ventilated front seats",
+            "19-inch alloy wheels"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2125,
         "curve": [
           {
-            "percentage": 0,
-            "value": 18500,
-            "year": "2026"
+            "year": "2026",
+            "value": 13000,
+            "percentage": 0
           },
           {
-            "percentage": 13.5,
-            "value": 16000,
-            "year": "2027"
+            "year": "2027",
+            "value": 11700,
+            "percentage": 10
           },
           {
-            "percentage": 25.4,
-            "value": 13800,
-            "year": "2028"
+            "year": "2028",
+            "value": 10800,
+            "percentage": 17
           },
           {
-            "percentage": 36.2,
-            "value": 11800,
-            "year": "2029"
+            "year": "2029",
+            "value": 10100,
+            "percentage": 22
           },
           {
-            "percentage": 46,
-            "value": 10000,
-            "year": "2030"
+            "year": "2030",
+            "value": 9400,
+            "percentage": 27
           }
         ],
-        "sweetSpotReasoning": "Buying a 2018 model means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop in value has already occurred, so your future losses will be slower in percentage terms. This makes it a smart buy for long-term ownership, as it will hold its value relatively well compared to a newer car.",
-        "totalValueLostPercent": 46
+        "totalValueLostPercent": 27,
+        "annualProjectedLoss": 900,
+        "sweetSpotReasoning": "Buying a 2018 Sorento means you're getting a car that has already gone through its steepest depreciation curve. From here, the value loss will be much slower in absolute terms, making it a financially sound purchase. You'll lose less money each year compared to buying a newer model, giving you good long-term value."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 62000,
-          "price": 17995,
-          "source": "AutoTrader",
-          "title": "2018 Kia Sorento 2.2 CRDi GT-Line 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/2026XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 58000,
-          "price": 18450,
-          "source": "Motors.co.uk Dealer",
-          "title": "Kia Sorento 2.2 CRDi GT-Line S 5dr Auto",
-          "url": "https://www.motors.co.uk/car-details/2026XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 71000,
-          "price": 16990,
-          "source": "Independent Dealer",
-          "title": "2018 Kia Sorento 2.2 CRDi KX-3 5dr Auto",
-          "url": "https://www.cargurus.co.uk/car-details/2026XXXXXXXXXXX"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

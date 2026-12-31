@@ -1,6 +1,6 @@
 # Dacia Duster — Used Car Buying Guide
 
-AutoScout's analysis of the Dacia Duster on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Dacia Duster on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/dacia-duster
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/dacia-duster
 - **Ideal trim**: Comfort TCe 130 4x2
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,500
+- **Target price**: £7,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Dacia Duster is a fantastic choice if you're looking for a no-nonsense, prac
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Dacia Duster Comfort TCe 130 4x2 with around 30-50k miles typically sells for about £10,500. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, but this is a strong target. The used car market has softened a bit since the pandemic peaks, making this a good time to buy.
+As a rough estimate, a 2021 Dacia Duster Comfort TCe 130 4x2 with around 30-50k miles typically sells for about £7,500. Prices can vary by about ±15% depending on exact mileage, condition, and optional extras, but this is a strong target. The used car market has softened a bit since the pandemic peaks, making this a good time to buy.
 
 ## Which trim to buy
 
@@ -47,21 +47,21 @@ Running costs for a petrol Duster are generally low. Fuel will be around 20p per
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Essential | £12,500 | £8,000 | 16-inch steel wheels; LED daytime running lights; Manual air conditioning |
-| Comfort (Expression) | £14,500 | £9,500 | 16-inch alloy wheels; 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors |
-| Prestige (Journey) | £16,500 | £11,000 | 17-inch alloy wheels; Automatic climate control; Keyless entry and start |
+| Essential | £12,500 | £5,700 | 16-inch steel wheels; LED daytime running lights; Manual air conditioning |
+| Comfort (Expression) | £14,500 | £6,800 | 16-inch alloy wheels; 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors |
+| Prestige (Journey) | £16,500 | £7,850 | 17-inch alloy wheels; Automatic climate control; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,500 | 0% |
-| 2027 | £9,450 | 10% |
-| 2028 | £8,700 | 17.1% |
-| 2029 | £8,000 | 23.8% |
-| 2030 | £7,360 | 29.9% |
+| 2026 | £7,500 | 0% |
+| 2027 | £6,750 | 10% |
+| 2028 | £6,200 | 17.1% |
+| 2029 | £5,700 | 23.8% |
+| 2030 | £5,250 | 29.9% |
 
-Buying a Duster at 3-4 years old means you've let the initial steep depreciation hit the first owner. Dacia models tend to hold their value relatively well after this point due to their low purchase price and strong demand for affordable, practical SUVs. This 2021 model at £10,500 represents a good balance of age, mileage, and remaining value.
+Buying a Duster at 3-4 years old means you've let the initial steep depreciation hit the first owner. Dacia models tend to hold their value relatively well after this point due to their low purchase price and strong demand for affordable, practical SUVs. This 2021 model at £7,500 represents a good balance of age, mileage, and remaining value.
 
 Total value lost since new: 29.9%.
 

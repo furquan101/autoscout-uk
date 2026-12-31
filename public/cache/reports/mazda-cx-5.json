@@ -32,9 +32,9 @@
         "idealTrim": "Sport Lux",
         "maxOwners": 2,
         "modelReasoning": "The Mazda CX-5 is a really solid choice if you're looking for a reliable, good-looking, and enjoyable family SUV. It drives really well, feeling more engaging than many rivals, and the interior quality is a step above many mainstream brands. Mazda's SkyActiv engines are known for their efficiency and durability, making it a dependable long-term companion. It's a car that balances practicality with a bit of driving fun, and it holds its value pretty well too.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old Mazda CX-5 Sport Lux with around 30-50k miles typically sells for around \u00a316,570. This price reflects a good balance of depreciation already absorbed by the first owner, while still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Mazda CX-5 Sport Lux with around 30-50k miles typically sells for around \u00a317,250. This price reflects a good balance of depreciation already absorbed by the first owner, while still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this figure.",
         "runningCosts": "For a 2.0-litre petrol CX-5, you're looking at decent running costs. Fuel will be around 15.7p per mile, so if you do 10,000 miles a year, that's about \u00a31,570. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance will vary a lot based on your personal circumstances, but budget roughly \u00a3500-\u00a3800 annually. Servicing costs are reasonable, typically \u00a3250-\u00a3400 a year at an independent garage, or slightly more at a main dealer.",
-        "targetPrice": 16570,
+        "targetPrice": 17250,
         "trimReasoning": "The Sport Lux trim is definitely the sweet spot for the CX-5. It builds on the already well-equipped SE-L by adding some really desirable features like larger 19-inch alloy wheels, heated front seats and steering wheel (a godsend in winter!), a power tailgate, and a reversing camera. You get a much more premium feel and better convenience without jumping to the top-spec GT Sport, which can be a bit pricier without adding essential features for most buyers. It offers the best blend of comfort, tech, and value for money."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE-L",
           "priceNew": 27000,
-          "priceUsed": 15000
+          "priceUsed": 15600
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Sport Lux",
           "priceNew": 30000,
-          "priceUsed": 16570
+          "priceUsed": 17250
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "GT Sport",
           "priceNew": 33000,
-          "priceUsed": 18500
+          "priceUsed": 19250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1137,
+        "annualProjectedLoss": 1188,
         "curve": [
           {
             "percentage": 100,
-            "value": 16570,
+            "value": 17250,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 14913,
+            "value": 15500,
             "year": "2027"
           },
           {
             "percentage": 82.8,
-            "value": 13720,
+            "value": 14300,
             "year": "2028"
           },
           {
             "percentage": 77.2,
-            "value": 12790,
+            "value": 13300,
             "year": "2029"
           },
           {
             "percentage": 72.5,
-            "value": 12022,
+            "value": 12500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mazda CX-5 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying used, you're letting the first owner take that hit. From here, the depreciation curve flattens out significantly, meaning you'll lose less money each year compared to buying new. This makes it a great value proposition for long-term ownership.",
-        "totalValueLostPercent": 27.45
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 16495,
+          "price": 17150,
           "source": "AutoTrader",
           "title": "2021 Mazda CX-5 2.0 Sport Lux 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 16200,
+          "price": 16850,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mazda CX-5 2.0 Sport Lux 5dr SUV",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 16990,
+          "price": 17700,
           "source": "Independent Dealer",
           "title": "2021 Mazda CX-5 2.0 Sport Lux (Nav) Petrol",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

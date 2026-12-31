@@ -1,6 +1,6 @@
 # Porsche 718 Boxster — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche 718 Boxster on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche 718 Boxster on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-718-boxster
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-718-boxster
 - **Ideal trim**: Boxster S (2.5L)
 - **Target mileage**: 25,000–45,000 miles
 - **Max previous owners**: 3
-- **Target price**: £49,500
+- **Target price**: £37,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche 718 Boxster is a fantastic driver's car, offering incredible handlin
 
 ## What you should pay
 
-Based on current UK market data for a 2019 Boxster S with around 30-40k miles, you should aim to pay around £48,000-£52,000. The verified price anchor of £49,493 for a 2020 S with 30-50k miles is a good benchmark. Prices can vary based on options and condition, so be prepared to negotiate.
+As a rough estimate, you should aim to pay around £36,350-£39,400. Our estimated price of £37,500 for a 2020 S with 30-50k miles is a good benchmark. Prices can vary based on options and condition, so be prepared to negotiate.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs are typical for a premium sports car. Fuel will be around 20-22 pe
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Boxster (2.0L) | £47,000 | £42,000 | 18-inch alloy wheels; Bi-Xenon headlights; Porsche Communication Management (PCM) |
-| Boxster S (2.5L) | £56,000 | £49,500 | 19-inch alloy wheels; Larger brakes; Sport Chrono Package (often optional but common) |
-| Boxster GTS (4.0L) | £68,000 | £65,000 | 20-inch satin black alloy wheels; Sport Chrono Package as standard; Sport exhaust system |
+| Boxster (2.0L) | £47,000 | £31,800 | 18-inch alloy wheels; Bi-Xenon headlights; Porsche Communication Management (PCM) |
+| Boxster S (2.5L) | £56,000 | £37,500 | 19-inch alloy wheels; Larger brakes; Sport Chrono Package (often optional but common) |
+| Boxster GTS (4.0L) | £68,000 | £49,250 | 20-inch satin black alloy wheels; Sport Chrono Package as standard; Sport exhaust system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £49,500 | 100% |
-| 2027 | £46,000 | 93% |
-| 2028 | £42,500 | 85.8% |
-| 2029 | £39,500 | 79.8% |
-| 2030 | £36,500 | 73.7% |
+| 2026 | £37,500 | 100% |
+| 2027 | £34,850 | 93% |
+| 2028 | £32,200 | 85.8% |
+| 2029 | £29,950 | 79.8% |
+| 2030 | £27,650 | 73.7% |
 
 The 718 Boxster, especially the S and GTS models, holds its value exceptionally well. Buying a 3-5 year old model means the steepest part of the depreciation curve has already passed. While it will continue to depreciate, the rate is much slower than many other sports cars, making it a relatively safe investment in terms of residual value.
 
-Total value lost since new: 26.26%.
+Total value lost since new: 33%.
 
 ## Alternatives to consider
 

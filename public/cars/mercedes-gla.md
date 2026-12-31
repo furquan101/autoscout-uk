@@ -1,6 +1,6 @@
 # Mercedes GLA — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes GLA on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes GLA on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-gla
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-gla
 - **Ideal trim**: AMG Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,489
+- **Target price**: £18,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes GLA is a fantastic choice if you're looking for a premium compact S
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Mercedes GLA 220d AMG Line with around 30,000-50,000 miles typically sells for around £19,500. This is a sweet spot where the initial steep depreciation has already occurred, but you're still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on specific options and condition, but aim for this ballpark.
+As a rough estimate, a 2021 Mercedes GLA 220d AMG Line with around 30,000-50,000 miles typically sells for around £18,250. This is a sweet spot where the initial steep depreciation has already occurred, but you're still getting a relatively modern car with plenty of life left. Prices can vary by a few hundred pounds depending on specific options and condition, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a GLA 220d, fuel costs will be around 15-17p per mile, assuming diesel at £
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £32,000 | £15,000 | 18-inch alloy wheels; LED headlights; Artico leather upholstery |
-| AMG Line | £35,000 | £17,000 | 19-inch AMG alloy wheels; AMG body styling; Sports seats |
-| AMG Line Premium Plus | £39,000 | £19,000 | 20-inch AMG alloy wheels; Panoramic sunroof; Burmester surround sound system |
+| Sport | £32,000 | £14,050 | 18-inch alloy wheels; LED headlights; Artico leather upholstery |
+| AMG Line | £35,000 | £15,900 | 19-inch AMG alloy wheels; AMG body styling; Sports seats |
+| AMG Line Premium Plus | £39,000 | £17,800 | 20-inch AMG alloy wheels; Panoramic sunroof; Burmester surround sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,489 | 100% |
-| 2027 | £17,000 | 87% |
-| 2028 | £14,800 | 76% |
-| 2029 | £12,800 | 66% |
-| 2030 | £11,100 | 57% |
+| 2026 | £18,250 | 100% |
+| 2027 | £15,900 | 87% |
+| 2028 | £13,850 | 76% |
+| 2029 | £12,000 | 66% |
+| 2030 | £10,400 | 57% |
 
 You're buying the GLA at a great point in its depreciation curve. The initial steep drop in value from new has already happened, so you're getting a premium car for a much more sensible price. While it will continue to depreciate, the rate slows down significantly after the first few years, meaning you'll lose less money each year compared to buying a brand new one.
 
-Total value lost since new: 43%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

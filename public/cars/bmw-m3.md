@@ -1,6 +1,6 @@
 # BMW M3 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW M3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW M3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-m3
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-m3
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £56,800
+- **Target price**: £41,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The BMW M3 is an iconic performance saloon, offering an exhilarating driving exp
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 BMW M3 Competition with around 30,000-50,000 miles typically sells for around £56,800. Prices can vary by a few thousand pounds depending on specific options, condition, and seller. This price reflects a significant drop from new, making it a sweet spot for value without being too old.
+As a rough estimate, a 2021 BMW M3 Competition with around 30,000-50,000 miles typically sells for around £41,000. Prices can vary by a few thousand pounds depending on specific options, condition, and seller. This price reflects a significant drop from new, making it a sweet spot for value without being too old.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an M3 isn't cheap, but it's part of the performance car ownership experi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| M3 (Standard) | £75,000 | £52,000 | 480 hp Twin-Turbo Inline-6; Rear-Wheel Drive; Manual Gearbox (optional) |
-| M3 Competition | £78,000 | £56,800 | 510 hp Twin-Turbo Inline-6; Rear-Wheel Drive; 8-Speed M Steptronic Automatic |
-| M3 Competition xDrive | £80,500 | £60,000 | 510 hp Twin-Turbo Inline-6; M xDrive All-Wheel Drive; 8-Speed M Steptronic Automatic |
+| M3 (Standard) | £75,000 | £37,550 | 480 hp Twin-Turbo Inline-6; Rear-Wheel Drive; Manual Gearbox (optional) |
+| M3 Competition | £78,000 | £41,000 | 510 hp Twin-Turbo Inline-6; Rear-Wheel Drive; 8-Speed M Steptronic Automatic |
+| M3 Competition xDrive | £80,500 | £43,300 | 510 hp Twin-Turbo Inline-6; M xDrive All-Wheel Drive; 8-Speed M Steptronic Automatic |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £56,800 | 100% |
-| 2027 | £50,552 | 89% |
-| 2028 | £45,992 | 81% |
-| 2029 | £42,312 | 74% |
-| 2030 | £39,350 | 69% |
+| 2026 | £41,000 | 100% |
+| 2027 | £36,500 | 89% |
+| 2028 | £33,200 | 81% |
+| 2029 | £30,550 | 74% |
+| 2030 | £28,400 | 69% |
 
 Buying a 2021 M3 in 2026 means you're getting a car that's already taken its biggest depreciation hit. The initial steep drop from new has passed, and while it will continue to depreciate, the rate will be slower. This allows you to enjoy a relatively modern M car without paying the premium for a brand new or nearly new model, offering a good balance of value and remaining lifespan.
 
-Total value lost since new: 30.7%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

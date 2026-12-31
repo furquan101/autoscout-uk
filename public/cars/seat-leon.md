@@ -1,6 +1,6 @@
 # SEAT Leon — Used Car Buying Guide
 
-AutoScout's analysis of the SEAT Leon on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the SEAT Leon on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-leon
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-leon
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,720
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Seat Leon is a fantastic choice if you're looking for something that's a bit
 
 ## What you should pay
 
-Based on current UK market data for a 3-4 year old model with average mileage, you should aim to pay around £12,720 for a 2021 Seat Leon FR. Prices can vary a bit depending on condition, exact mileage, and specific options, but this is a solid target. You might find SE models a bit cheaper and Xcellence trims slightly more expensive.
+As a rough estimate, you should aim to pay around £12,000 for a 2021 Seat Leon FR. Prices can vary a bit depending on condition, exact mileage, and specific options, but this is a solid target. You might find SE models a bit cheaper and Xcellence trims slightly more expensive.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 1.5 TSI petrol model, you're looking at roughly 18p per mile for fuel, bas
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £20,000 | £11,500 | 16-inch alloy wheels; LED headlights; 8.25-inch touchscreen infotainment |
-| FR | £23,000 | £12,720 | 17-inch alloy wheels; Sportier styling (bumpers, grille); Sports suspension |
-| Xcellence | £24,000 | £13,800 | 17-inch alloy wheels; Chrome exterior accents; Keyless entry and start |
+| SE | £20,000 | £10,850 | 16-inch alloy wheels; LED headlights; 8.25-inch touchscreen infotainment |
+| FR | £23,000 | £12,000 | 17-inch alloy wheels; Sportier styling (bumpers, grille); Sports suspension |
+| Xcellence | £24,000 | £13,000 | 17-inch alloy wheels; Chrome exterior accents; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,720 | 100% |
-| 2027 | £11,500 | 90.4% |
-| 2028 | £10,400 | 81.8% |
-| 2029 | £9,500 | 74.7% |
-| 2030 | £8,700 | 68.4% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,850 | 90.4% |
+| 2028 | £9,800 | 81.8% |
+| 2029 | £8,950 | 74.7% |
+| 2030 | £8,200 | 68.4% |
 
 Buying a 3-5 year old Seat Leon like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a much more financially sensible purchase. You'll still see some depreciation, but it won't be as steep as buying new.
 
-Total value lost since new: 31.6%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

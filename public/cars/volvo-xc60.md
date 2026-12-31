@@ -1,6 +1,6 @@
 # Volvo XC60 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo XC60 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo XC60 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-xc60
 
@@ -18,7 +18,7 @@ The Volvo XC60 is a fantastic choice if you're looking for a premium, safe, and 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Volvo XC60 Momentum Pro B4 with around 30-50k miles typically sells for around £23,000. The used car market has softened a bit since its peak, so you might find some good deals. Aim for a price close to this anchor, adjusting for specific mileage, condition, and optional extras.
+As a rough estimate, a 2021 Volvo XC60 Momentum Pro B4 with around 30-50k miles typically sells for around £22,950. The used car market has softened a bit since its peak, so you might find some good deals. Aim for a price close to this our estimated price, adjusting for specific mileage, condition, and optional extras.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2021 Mild Hybrid (petrol) XC60, expect fuel costs of around 22p per mile b
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Momentum | £40,000 | £21,000 | LED headlights; 9-inch Sensus touchscreen; DAB radio |
-| Momentum Pro | £44,000 | £23,500 | All Momentum features plus:; Powered tailgate; Heated front seats |
-| R-Design | £46,000 | £26,000 | All Momentum Pro features plus:; Sportier exterior styling; R-Design specific grille and bumpers |
+| Momentum | £40,000 | £20,950 | LED headlights; 9-inch Sensus touchscreen; DAB radio |
+| Momentum Pro | £44,000 | £23,450 | All Momentum features plus:; Powered tailgate; Heated front seats |
+| R-Design | £46,000 | £25,950 | All Momentum Pro features plus:; Sportier exterior styling; R-Design specific grille and bumpers |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
 | 2026 | £23,000 | 100% |
-| 2027 | £20,700 | 90% |
-| 2028 | £18,500 | 80% |
-| 2029 | £16,500 | 72% |
-| 2030 | £14,800 | 64% |
+| 2027 | £20,650 | 90% |
+| 2028 | £18,450 | 80% |
+| 2029 | £16,450 | 72% |
+| 2030 | £14,750 | 64% |
 
 Buying a 3-5 year old Volvo XC60 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably, making it a smart purchase for long-term ownership. You'll still get a relatively modern car with good tech, but at a much more affordable price.
 
-Total value lost since new: 35.65%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

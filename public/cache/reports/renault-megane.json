@@ -32,9 +32,9 @@
         "idealTrim": "Iconic TCe 115",
         "maxOwners": 2,
         "modelReasoning": "The Renault Megane is a solid choice if you're looking for a stylish and comfortable family hatchback that offers great value on the used market. It's often overlooked compared to rivals like the Focus or Golf, which means you can snag a well-equipped model for less. The 1.3 TCe petrol engine is a good all-rounder, offering a decent balance of performance and fuel economy for everyday driving. It's a comfortable cruiser on longer journeys and handles well enough for most.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Renault Megane Iconic TCe 115 with around 30,000-50,000 miles should be available for around \u00a310,999. This represents excellent value, as the steepest depreciation has already occurred. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim to stay close to this figure for a good deal.",
+        "priceAnalysis": "As a rough estimate, a 2021 Renault Megane Iconic TCe 115 with around 30,000-50,000 miles should be available for around \u00a311,500. This represents excellent value, as the steepest depreciation has already occurred. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim to stay close to this figure for a good deal.",
         "runningCosts": "Running costs for the 1.3 TCe 115 petrol Megane are quite reasonable. You can expect fuel costs of around 13.7p per mile, based on 48 mpg and current petrol prices. Vehicle Excise Duty (road tax) for a 2021 model will be around \u00a3180 per year. Insurance costs will typically range from \u00a3500-\u00a3800 annually, depending on your personal circumstances and no-claims bonus. Servicing costs are generally competitive for a mainstream family car.",
-        "targetPrice": 10999,
+        "targetPrice": 11500,
         "trimReasoning": "The 'Iconic' trim is definitely the sweet spot for the Megane. It comes packed with features that significantly enhance the driving experience and comfort without pushing the price too high. You get the excellent 8.7-inch R-Link 2 infotainment system with built-in sat-nav, dual-zone climate control, and rear parking sensors, which are all really useful. It feels a step up from the basic 'Play' trim but avoids the premium price tag of the 'RS Line' while still looking smart with its 17-inch alloy wheels."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Play TCe 115",
           "priceNew": 20000,
-          "priceUsed": 9500
+          "priceUsed": 9950
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Iconic TCe 115",
           "priceNew": 22000,
-          "priceUsed": 10999
+          "priceUsed": 11500
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "RS Line TCe 140",
           "priceNew": 25000,
-          "priceUsed": 13500
+          "priceUsed": 14100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 626,
+        "annualProjectedLoss": 650,
         "curve": [
           {
             "percentage": 100,
-            "value": 10999,
+            "value": 11500,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 10229,
+            "value": 10700,
             "year": "2027"
           },
           {
             "percentage": 87,
-            "value": 9564,
+            "value": 10000,
             "year": "2028"
           },
           {
             "percentage": 82,
-            "value": 8989,
+            "value": 9400,
             "year": "2029"
           },
           {
             "percentage": 77,
-            "value": 8495,
+            "value": 8900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Megane in 2026 means you're picking it up after its initial steep depreciation. The car has already lost a significant chunk of its value, making it a smart purchase. While it will continue to depreciate, the rate will be much slower than buying new. Holding it for 2-3 years will see a more gradual decline in value, making it a relatively stable asset compared to younger cars.",
-        "totalValueLostPercent": 22.8
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 10750,
+          "price": 11250,
           "source": "AutoTrader",
           "title": "2021 Renault Megane 1.3 TCe Iconic 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 10495,
+          "price": 10950,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Renault Megane 1.3 TCe Iconic Hatchback",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 50000,
-          "price": 9999,
+          "price": 10450,
           "source": "Independent Dealer",
           "title": "2020 Renault Megane 1.3 TCe Iconic Nav 5dr",
           "url": "https://www.car-site.co.uk/car-details/example3"

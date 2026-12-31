@@ -32,9 +32,9 @@
         "idealTrim": "Momentum Pro",
         "maxOwners": 2,
         "modelReasoning": "The Volvo XC90 is a fantastic choice if you're looking for a safe, comfortable, and stylish family SUV. It's known for its incredibly spacious and luxurious interior, especially in the seven-seat configuration, making it perfect for larger families. Volvo's reputation for safety is second to none, and the XC90 is packed with advanced features. It feels premium without being overly flashy, and the mild-hybrid engines offer a good balance of power and efficiency for a car of its size.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Volvo XC90 Momentum Pro B5 with around 30,000-50,000 miles should be available for around \u00a333,400. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras, but this is a solid benchmark. Be wary of anything significantly cheaper without a clear reason.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Volvo XC90 Momentum Pro B5 with around 30,000-50,000 miles should be available for around \u00a329,500. Prices can vary by a few thousand depending on specific mileage, condition, and optional extras, but this is a solid benchmark. Be wary of anything significantly cheaper without a clear reason.",
         "runningCosts": "For a B5 Mild Hybrid Diesel, you can expect around 35-45 mpg, which at current UK diesel prices (approx. \u00a31.50/litre or \u00a36.80/gallon) works out to roughly 15-19 pence per mile. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance will vary greatly based on your personal circumstances, but expect it to be in the \u00a3700-\u00a31200 range annually for a premium SUV like this. Servicing costs are moderate for a premium brand.",
-        "targetPrice": 33400,
+        "targetPrice": 29500,
         "trimReasoning": "The Momentum Pro trim offers the best balance of features, comfort, and value. It comes with a lot of desirable extras over the standard Momentum, like larger alloy wheels, a powered tailgate, heated front seats, and a more advanced infotainment system, without jumping to the higher price point of the R-Design Pro or Inscription Pro. It feels genuinely luxurious and has all the tech you'd want for daily driving."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Momentum",
           "priceNew": 53000,
-          "priceUsed": 30500
+          "priceUsed": 26950
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Momentum Pro",
           "priceNew": 56000,
-          "priceUsed": 33400
+          "priceUsed": 29500
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "R-Design Pro",
           "priceNew": 60000,
-          "priceUsed": 36000
+          "priceUsed": 31800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3500,
+        "annualProjectedLoss": 2850,
         "curve": [
           {
             "percentage": 100,
-            "value": 33400,
+            "value": 29500,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 29500,
+            "value": 26050,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 26000,
+            "value": 22950,
             "year": "2028"
           },
           {
             "percentage": 69,
-            "value": 23000,
+            "value": 20300,
             "year": "2029"
           },
           {
             "percentage": 61,
-            "value": 20500,
+            "value": 18100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old XC90 like a 2021 model is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, offering better value retention for your ownership period compared to buying new or nearly new.",
-        "totalValueLostPercent": 38.6
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 32995,
+          "price": 29150,
           "source": "AutoTrader",
           "title": "2021 Volvo XC90 2.0 B5D Momentum Pro Geartronic AWD (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 31950,
+          "price": 28200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Volvo XC90 2.0 B5P Momentum Pro Auto AWD 7 Seater",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 34500,
+          "price": 30450,
           "source": "Independent Dealer",
           "title": "2021 Volvo XC90 B5D Momentum Pro 7 Seat SUV",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"

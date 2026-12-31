@@ -1,6 +1,6 @@
 # Kia Sportage — Used Car Buying Guide
 
-AutoScout's analysis of the Kia Sportage on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Kia Sportage on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/kia-sportage
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/kia-sportage
 - **Ideal trim**: GT-Line 1.6 T-GDi
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 1
-- **Target price**: £15,450
+- **Target price**: £13,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Look, I've got to be straight with you: the Kia Sportage from this generation (2
 
 ## What you should pay
 
-The target price of £15,450 for a 2021 GT-Line might seem appealing for a car of this size and spec, but it's a false economy. The potential repair costs for engine or gearbox issues can easily add another £3,000-£6,000 to your ownership, quickly negating any initial saving. Factor in the faster depreciation, and you're looking at a significant financial risk.
+The target price of £13,750 for a 2021 GT-Line might seem appealing for a car of this size and spec, but it's a false economy. The potential repair costs for engine or gearbox issues can easily add another £3,000-£6,000 to your ownership, quickly negating any initial saving. Factor in the faster depreciation, and you're looking at a significant financial risk.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Expect higher-than-average running costs. Fuel economy for the petrol models is 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 2 | £23,000 | £13,000 | 17-inch alloy wheels; 7-inch touchscreen infotainment; Reversing camera |
-| 3 | £26,000 | £14,200 | 19-inch alloy wheels; 8-inch touchscreen with satellite navigation; Heated front seats |
-| GT-Line | £29,000 | £15,450 | Sporty exterior styling; D-cut flat-bottom steering wheel; LED headlights and rear lights |
+| 2 | £23,000 | £11,550 | 17-inch alloy wheels; 7-inch touchscreen infotainment; Reversing camera |
+| 3 | £26,000 | £12,650 | 19-inch alloy wheels; 8-inch touchscreen with satellite navigation; Heated front seats |
+| GT-Line | £29,000 | £13,750 | Sporty exterior styling; D-cut flat-bottom steering wheel; LED headlights and rear lights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,450 | 0% |
-| 2027 | £13,132 | 15% |
-| 2028 | £11,162 | 28% |
-| 2029 | £9,488 | 39% |
-| 2030 | £8,065 | 48% |
+| 2026 | £13,750 | 0% |
+| 2027 | £11,700 | 15% |
+| 2028 | £9,950 | 28% |
+| 2029 | £8,450 | 39% |
+| 2030 | £7,200 | 48% |
 
 Honestly, there isn't a true 'sweet spot' for buying this generation of Sportage due to the inherent reliability risks. If you absolutely must, buying it at a very low price (well below market average) might give you some buffer for inevitable repairs, but you're still taking a significant gamble. Selling it before major issues arise (e.g., around 60,000-70,000 miles) would be ideal, but that's hard to predict.
 

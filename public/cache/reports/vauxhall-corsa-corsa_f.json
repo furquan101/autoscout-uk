@@ -1,160 +1,135 @@
 {
   "carName": "Vauxhall Corsa",
   "slug": "vauxhall-corsa-corsa_f",
-  "generationContext": "Corsa F (2019\u2013present)",
-  "generatedAt": "2026-03-25T07:42:39.908Z",
-  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "generationContext": "Corsa F (2019–present)",
+  "generatedAt": "2026-11-21T16:35:12.690Z",
+  "expiresAt": "2027-03-27T16:35:12.690Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Vauxhall Corsa",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "100ps",
-        "mpg": "38-42 mpg",
-        "reliabilityScore": "Average",
-        "safetyRating": "4 stars (Euro NCAP 2019)"
+        "mpg": "38-43 mpg",
+        "horsepower": "100 hp",
+        "safetyRating": "4-star Euro NCAP (2019)",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "SE Premium",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 9750,
+        "modelReasoning": "The Vauxhall Corsa is a fantastic choice if you're looking for a reliable, economical, and easy-to-drive supermini. The 2021 model, part of the Corsa F generation, is built on a modern platform shared with Peugeot, offering a much-improved driving experience over older Corsas. It's a solid all-rounder, perfect for city driving and comfortable enough for longer journeys, making it a popular sight on UK roads. It's also generally cheap to insure and maintain, which is a big plus for used car buyers.",
+        "trimReasoning": "The SE Premium trim hits a sweet spot for value. It comes with a good level of standard equipment without pushing the price too high. You'll typically find features like a 7-inch touchscreen infotainment system with Apple CarPlay and Android Auto, cruise control, rear parking sensors, and alloy wheels. It offers a comfortable and connected experience without the added cost of features you might not need from the higher-end SRi trims.",
+        "commonIssues": [
+          "Infotainment glitches: Some owners report occasional freezing or slow response from the touchscreen system. A software update usually fixes this.",
+          "Minor electrical gremlins: Keep an eye out for warning lights or features not working intermittently, though these are generally rare.",
+          "Check service history: Ensure the 1.2 PureTech engine (if applicable) has a full service history, especially regarding timing belt checks, although issues are less common in this generation."
+        ],
+        "runningCosts": "The 1.2-litre petrol engine is generally cheap to run, offering a real-world fuel economy of around 38-43 mpg. Vehicle Excise Duty (road tax) for a 2021 model is typically £180 per year. Insurance groups are usually low, often falling into groups 10-15, making premiums affordable for most drivers. Overall, it's a very economical car for daily use.",
         "alternatives": [
           "Ford Fiesta",
-          "Peugeot 208",
-          "Renault Clio"
+          "Volkswagen Polo",
+          "Peugeot 208"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Infotainment system glitches (software updates often resolve)",
-          "Minor electrical gremlins (e.g., sensor faults)",
-          "Occasional reports of turbocharger issues on early 1.2T models (less common on 2021+)",
-          "Check for uneven tyre wear, especially on sportier trims"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "SE Premium",
-        "maxOwners": 2,
-        "modelReasoning": "The Vauxhall Corsa is a fantastic choice if you're looking for a reliable, practical, and affordable supermini. It's one of the UK's best-selling cars for a reason! The 2021 model, part of the Corsa F generation, is modern, easy to drive, and has a comfortable ride. It's also pretty cheap to run, making it a solid all-rounder for daily commutes or smaller families.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Vauxhall Corsa 1.2T 100ps SE Premium with around 30,000-50,000 miles should cost you roughly \u00a39,048. This price reflects the recent softening in the used car market, meaning you're getting good value for a relatively new car that has already taken its biggest depreciation hit. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras.",
-        "runningCosts": "Running a 2021 Corsa 1.2T petrol is quite economical. Fuel costs will be around 16.5p per mile, assuming 40 mpg and petrol at \u00a31.45/litre. For 10,000 miles a year, that's about \u00a31,650. Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance for a Corsa typically falls into groups 10-15, so expect to pay roughly \u00a3500-\u00a3800 annually, depending on your age, location, and driving history. All in, you're looking at an estimated annual running cost of around \u00a32,340-\u00a32,640, excluding servicing.",
-        "targetPrice": 9048,
-        "trimReasoning": "The SE Premium trim hits a real sweet spot for value. It builds on the basic SE with some really useful additions like rear parking sensors, electric rear windows, and front fog lights, making day-to-day driving much more convenient. You get a modern infotainment system with Apple CarPlay/Android Auto, LED headlights, and cruise control as standard, without paying the premium for the sportier or top-spec trims that often don't add much essential functionality for the extra cash."
+        "priceAnalysis": "As a rough estimate, expect to pay around £9,750 for a 2021 Vauxhall Corsa SE Premium with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "7-inch touchscreen infotainment",
-            "Apple CarPlay/Android Auto",
-            "LED headlights",
-            "Cruise control",
-            "Air conditioning",
-            "16-inch alloy wheels"
-          ],
           "name": "SE",
-          "priceNew": 16500,
-          "priceUsed": 8500
+          "priceNew": 17000,
+          "priceUsed": 9150,
+          "features": [
+            "7-inch touchscreen",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Cruise control",
+            "LED headlights"
+          ]
         },
         {
-          "features": [
-            "All SE features plus:",
-            "Rear parking sensors",
-            "Electric rear windows",
-            "Front fog lights",
-            "Driver's seat lumbar adjustment"
-          ],
           "name": "SE Premium",
-          "priceNew": 17500,
-          "priceUsed": 9000
+          "priceNew": 18500,
+          "priceUsed": 9750,
+          "features": [
+            "7-inch touchscreen",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Rear parking sensors",
+            "16-inch alloy wheels",
+            "Automatic wipers"
+          ]
         },
         {
+          "name": "SRi Premium",
+          "priceNew": 21000,
+          "priceUsed": 11300,
           "features": [
-            "All SE Premium features plus:",
-            "Sport seats",
-            "Black roof and exterior accents",
-            "Larger 17-inch alloy wheels",
-            "Vauxhall Navi infotainment with satellite navigation",
-            "Sport mode"
-          ],
-          "name": "SRi Nav",
-          "priceNew": 19000,
-          "priceUsed": 10500
+            "7-inch touchscreen",
+            "DAB radio",
+            "Apple CarPlay/Android Auto",
+            "Cruise control",
+            "Rear parking sensors",
+            "17-inch alloy wheels",
+            "Sports seats",
+            "Black roof and mirrors",
+            "LED front fog lights"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 987,
         "curve": [
           {
-            "percentage": 100,
-            "value": 9048,
-            "year": "2026"
+            "year": "2026",
+            "value": 9750,
+            "percentage": 0
           },
           {
-            "percentage": 86.21,
-            "value": 7800,
-            "year": "2027"
+            "year": "2027",
+            "value": 8850,
+            "percentage": 9.4
           },
           {
-            "percentage": 75.16,
-            "value": 6800,
-            "year": "2028"
+            "year": "2028",
+            "value": 7950,
+            "percentage": 18.2
           },
           {
-            "percentage": 65.21,
-            "value": 5900,
-            "year": "2029"
+            "year": "2029",
+            "value": 7200,
+            "percentage": 25.9
           },
           {
-            "percentage": 56.37,
-            "value": 5100,
-            "year": "2030"
+            "year": "2030",
+            "value": 6550,
+            "percentage": 32.6
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Corsa in 2026 means you're getting a car that's already absorbed the steepest part of its depreciation curve. The initial drop in value from new has largely happened, so your future losses will be more gradual. This makes it a smart purchase for retaining value over the next few years compared to buying a brand new car.",
-        "totalValueLostPercent": 43.64
+        "totalValueLostPercent": 47,
+        "annualProjectedLoss": 800,
+        "sweetSpotReasoning": "Buying a 2021 Vauxhall Corsa means you're getting a car that has already taken its biggest depreciation hit. The initial steep drop in value from new has largely passed, so you'll lose less money each year compared to buying a brand-new one. It's a sweet spot where you get modern features and reliability at a significantly reduced price, and it should hold its value reasonably well for a supermini over the next few years."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 35400,
-          "price": 9100,
-          "source": "AutoTrader",
-          "title": "2021 Vauxhall Corsa 1.2 SE Premium 5dr Petrol Hatchback",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 42100,
-          "price": 10200,
-          "source": "Motors.co.uk",
-          "title": "2021 Vauxhall Corsa 1.2 SRi Nav 5dr Hatchback",
-          "url": "https://www.motors.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 48750,
-          "price": 8600,
-          "source": "Independent Dealer",
-          "title": "2021 Vauxhall Corsa 1.2 SE 75ps 5dr Hatchback",
-          "url": "https://www.independentdealer.co.uk/car-details/202101011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

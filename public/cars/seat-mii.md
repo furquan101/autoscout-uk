@@ -1,6 +1,6 @@
 # Seat Mii — Used Car Buying Guide
 
-AutoScout's analysis of the Seat Mii on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Seat Mii on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/seat-mii
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/seat-mii
 - **Ideal trim**: SE Technology
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,900
+- **Target price**: £9,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Seat Mii, especially a late-model petrol like a 2021, is a fantastic little 
 
 ## What you should pay
 
-Based on current UK market data (February 2026) for a 2021 Seat Mii 1.0 TSI SE with around 30-45k miles, you should expect to pay around £11,900. Prices can vary slightly based on exact mileage, condition, and specific optional extras, but this is a solid benchmark for a well-maintained example.
+Based on current UK market data (February 2026) for a 2021 Seat Mii 1.0 TSI SE with around 30-45k miles, you should expect to pay around £9,500. Prices can vary slightly based on exact mileage, condition, and specific optional extras, but this is a solid benchmark for a well-maintained example.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs for a petrol Mii are very low. You're looking at around 10-12 penc
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S | £9,500 | £10,900 | 14-inch steel wheels; Radio with CD/MP3 player; Aux-in port |
-| SE | £10,500 | £11,700 | 14-inch alloy wheels; Air conditioning; Electric front windows |
-| SE Technology | £11,500 | £12,300 | 15-inch alloy wheels; Colour infotainment system with smartphone integration (Bluetooth, USB, SD card); DAB radio |
+| S | £9,500 | £8,700 | 14-inch steel wheels; Radio with CD/MP3 player; Aux-in port |
+| SE | £10,500 | £9,350 | 14-inch alloy wheels; Air conditioning; Electric front windows |
+| SE Technology | £11,500 | £9,800 | 15-inch alloy wheels; Colour infotainment system with smartphone integration (Bluetooth, USB, SD card); DAB radio |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,900 | 0% |
-| 2027 | £11,200 | 5.9% |
-| 2028 | £10,500 | 11.8% |
-| 2029 | £9,800 | 17.6% |
-| 2030 | £9,100 | 23.5% |
+| 2026 | £9,500 | 0% |
+| 2027 | £8,950 | 5.9% |
+| 2028 | £8,400 | 11.8% |
+| 2029 | £7,800 | 17.6% |
+| 2030 | £7,250 | 23.5% |
 
 The Seat Mii has already taken its biggest depreciation hit, especially for a late-model petrol. Its strong demand as a reliable and economical city car means it holds its value relatively well compared to larger, more expensive vehicles. Buying a 2021 model now means you're getting a car that will likely see slower depreciation going forward.
 
-Total value lost since new: 23.5%.
+Total value lost since new: 17%.
 
 ## Alternatives to consider
 

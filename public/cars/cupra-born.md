@@ -1,6 +1,6 @@
 # Cupra Born — Used Car Buying Guide
 
-AutoScout's analysis of the Cupra Born on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Cupra Born on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/cupra-born
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/cupra-born
 - **Ideal trim**: V2 58kWh
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,700
+- **Target price**: £22,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Cupra Born is a fantastic choice if you're looking for a stylish, sporty, an
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2022 Cupra Born V2 58kWh with 30,000-50,000 miles is typically selling for around £17,700. The used EV market has softened significantly, making these cars much more affordable than they were a year or two ago. This price reflects the initial depreciation hit already taken by the first owner. Always check the battery health (SoH - State of Health) if possible, though with liquid cooling, a 2022 model should still be around 92-93% SoH, giving you plenty of usable range.
+As a rough estimate, a 2022 Cupra Born V2 58kWh with 30,000-50,000 miles is typically selling for around £22,000. The used EV market has softened significantly, making these cars much more affordable than they were a year or two ago. This price reflects the initial depreciation hit already taken by the first owner. Always check the battery health (SoH - State of Health) if possible, though with liquid cooling, a 2022 model should still be around 92-93% SoH, giving you plenty of usable range.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an electric car like the Born can be incredibly cheap, especially if you
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| V1 58kWh | £35,500 | £16,000 | 18-inch alloy wheels; LED headlights; 12-inch infotainment touchscreen |
-| V2 58kWh | £37,500 | £17,700 | 19-inch alloy wheels; Adaptive Cruise Control; Rear-view camera |
-| V3 58kWh | £39,500 | £19,500 | 20-inch alloy wheels; Heated front seats; Electric driver's seat with massage function |
+| V1 58kWh | £35,500 | £19,900 | 18-inch alloy wheels; LED headlights; 12-inch infotainment touchscreen |
+| V2 58kWh | £37,500 | £22,000 | 19-inch alloy wheels; Adaptive Cruise Control; Rear-view camera |
+| V3 58kWh | £39,500 | £24,250 | 20-inch alloy wheels; Heated front seats; Electric driver's seat with massage function |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,700 | 0% |
-| 2027 | £15,000 | 15.25% |
-| 2028 | £13,000 | 13.33% |
-| 2029 | £11,500 | 11.54% |
-| 2030 | £10,000 | 13.04% |
+| 2026 | £22,000 | 0% |
+| 2027 | £18,650 | 15.25% |
+| 2028 | £16,150 | 13.33% |
+| 2029 | £14,300 | 11.54% |
+| 2030 | £12,450 | 13.04% |
 
 Buying a 3-4 year old Cupra Born like a 2022 model is a smart move. The biggest chunk of depreciation has already been absorbed by the first owner, meaning you're getting a much better deal. EVs tend to depreciate faster in their early years, so buying at this age means you're past the steepest part of the curve. While it will continue to lose value, the rate should slow down, making it a more stable investment for the next few years compared to buying new.
 
-Total value lost since new: 43.5%.
+Total value lost since new: 41%.
 
 ## Alternatives to consider
 

@@ -1,6 +1,6 @@
 # MG HS — Used Car Buying Guide
 
-AutoScout's analysis of the MG HS on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the MG HS on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mg-hs
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-hs
 - **Ideal trim**: Exclusive
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,000
+- **Target price**: £12,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/mg-hs
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 MG HS 1.5T Exclusive with around 30,000-50,000 miles typically sits around £16,000. Prices can vary by ±15-20% depending on condition, exact mileage, and optional extras. You might find an Excite for a bit less, or a top-spec Trophy for a bit more. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk.
+As a rough estimate, a 2021 MG HS 1.5T Exclusive with around 30,000-50,000 miles typically sits around £12,750. Prices can vary by ±15-20% depending on condition, exact mileage, and optional extras. You might find an Excite for a bit less, or a top-spec Trophy for a bit more. Always compare prices across multiple platforms like AutoTrader and Motors.co.uk.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For the 1.5T petrol engine, you can expect around 37-40 mpg. With petrol prices 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Excite | £22,000 | £14,800 | 10.1-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
-| Exclusive | £24,500 | £16,000 | Panoramic sunroof; Leather-style upholstery; Heated front seats |
-| Trophy | £26,000 | £17,500 | Sportier exterior styling; Red brake calipers; Unique alloy wheel design |
+| Excite | £22,000 | £11,800 | 10.1-inch touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Exclusive | £24,500 | £12,750 | Panoramic sunroof; Leather-style upholstery; Heated front seats |
+| Trophy | £26,000 | £13,950 | Sportier exterior styling; Red brake calipers; Unique alloy wheel design |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,000 | 0% |
-| 2027 | £13,500 | 15.6% |
-| 2028 | £11,500 | 14.8% |
-| 2029 | £9,800 | 14.7% |
-| 2030 | £8,300 | 15.3% |
+| 2026 | £12,750 | 0% |
+| 2027 | £10,750 | 15.6% |
+| 2028 | £9,150 | 14.8% |
+| 2029 | £7,800 | 14.7% |
+| 2030 | £6,600 | 15.3% |
 
 Buying a 2021 MG HS in 2026 means you're getting a 5-year-old car that has already taken its biggest depreciation hit. The initial steep drop from new is behind it, and the remaining 2 years of the 7-year warranty offer great protection. While it will continue to depreciate, the rate should be more gradual, making it a good value purchase for several years.
 
-Total value lost since new: 48.1%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

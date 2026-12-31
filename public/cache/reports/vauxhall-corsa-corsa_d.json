@@ -1,156 +1,131 @@
 {
   "carName": "Vauxhall Corsa",
   "slug": "vauxhall-corsa-corsa_d",
-  "generationContext": "Corsa D (2006\u20132014)",
-  "generatedAt": "2026-03-25T07:41:51.839Z",
-  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "generationContext": "Corsa D (2006–2014)",
+  "generatedAt": "2026-11-21T16:34:32.399Z",
+  "expiresAt": "2027-03-26T16:34:32.399Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Vauxhall Corsa",
-      "year": 2012,
+      "year": 2011,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "80-90 hp",
-        "mpg": "37-42 mpg",
-        "reliabilityScore": "7/10 (Average)",
-        "safetyRating": "5 Stars (Euro NCAP 2006)"
+        "mpg": "38-42 mpg",
+        "horsepower": "80 hp",
+        "safetyRating": "5-star Euro NCAP (2006)",
+        "reliabilityScore": "Good for its class",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2011",
+        "idealTrim": "SE",
+        "idealMileage": "60,000–90,000 miles",
+        "maxOwners": 4,
+        "targetPrice": 2250,
+        "modelReasoning": "The Corsa D is a popular and affordable supermini, great for city driving and first-time buyers. It's known for its decent build quality for the price and low running costs, especially with the smaller petrol engines. The 2011 model benefits from mid-cycle refinements, ironing out some earlier kinks while still being very budget-friendly.",
+        "trimReasoning": "The SE trim offers a good balance of features like air conditioning, alloy wheels, and a decent stereo without pushing the price too high. It makes daily driving more comfortable and enjoyable compared to the basic trims.",
+        "commonIssues": [
+          "Steering rack issues (listen for knocking or stiffness)",
+          "Timing chain wear (especially on 1.0/1.2 engines, listen for rattling on startup)",
+          "Water pump leaks",
+          "Coil pack failures (can cause misfires)",
+          "ABS pump issues (check warning lights)",
+          "Heater resistor failure (fan only works on one speed)"
+        ],
+        "runningCosts": "Generally cheap to run. Expect real-world fuel economy of around 38-42 mpg for the 1.2L petrol engine. Road tax (VED) for a 2011 1.2L Corsa is typically around £160 per year. Insurance groups are low, usually falling into group 3-8, making it affordable for new drivers. Parts are readily available and maintenance is straightforward.",
         "alternatives": [
           "Ford Fiesta",
-          "Volkswagen Polo",
-          "Renault Clio"
+          "Renault Clio",
+          "Peugeot 207"
         ],
-        "bestValueYear": "2012",
-        "commonIssues": [
-          "Electric Power Steering (EPS) failure (listen for unusual noises or heavy steering)",
-          "Timing chain wear on 1.0L/1.2L/1.4L petrol engines (listen for rattles, especially on cold start)",
-          "Water pump leaks",
-          "Heater resistor failure (fan only working on one speed)",
-          "Coil pack failure (can cause misfires)"
-        ],
-        "idealMileage": "60,000\u201380,000 miles",
-        "idealTrim": "SE",
-        "maxOwners": 3,
-        "modelReasoning": "The Vauxhall Corsa D (2006-2014) is a super popular choice in the UK, and for good reason! It's known for being easy to drive, especially around town, and generally pretty cheap to run. The 2012 model is a sweet spot because it benefits from the 2010 facelift, which brought some nice improvements to the engines and interior. It's a solid first car or a reliable little runabout for daily commutes.",
-        "priceAnalysis": "For a 2012 Vauxhall Corsa D, you're looking at a much lower price point than newer models. While a 2021 Corsa might be around \u00a39,048, a well-maintained 2012 model with 60,000-80,000 miles will typically fall into the \u00a32,500-\u00a34,000 range. This means you're buying a car that has already taken its biggest depreciation hit, offering great value for money.",
-        "runningCosts": "Running a 2012 petrol Corsa is generally affordable. Fuel costs will be around 16.5p per mile based on current petrol prices and realistic MPG. Road tax (VED) for a 2012 1.2L petrol Corsa is typically around \u00a3150 per year. Insurance is usually low, especially for experienced drivers, making it a budget-friendly option.",
-        "targetPrice": 3200,
-        "trimReasoning": "The 'SE' trim is our top pick for the Corsa D. It offers a fantastic balance of comfort and features without pushing the price too high. You'll often find it includes air conditioning, cruise control, automatic lights and wipers, and a nicer interior finish than the more basic 'Expression' or 'Club' models. It feels a bit more grown-up and comfortable for daily driving without being overly complex or expensive to maintain like some of the sportier 'SRi' versions."
+        "priceAnalysis": "As a rough estimate, expect to pay around £2,250 for a 2011 Vauxhall Corsa SE with 60,000–90,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "S",
+          "priceNew": 10500,
+          "priceUsed": 1800,
           "features": [
-            "CD player with MP3 compatibility",
+            "CD/MP3 player",
             "Electric front windows",
-            "Remote central locking"
-          ],
-          "name": "Expression",
-          "priceNew": 9995,
-          "priceUsed": 2500
+            "Remote central locking",
+            "Steering wheel mounted audio controls"
+          ]
         },
         {
-          "features": [
-            "16-inch alloy wheels",
-            "Sports seats",
-            "Front fog lights",
-            "Air conditioning (optional on some models)"
-          ],
-          "name": "SXi",
-          "priceNew": 12495,
-          "priceUsed": 3000
-        },
-        {
+          "name": "SE",
+          "priceNew": 12000,
+          "priceUsed": 2250,
           "features": [
             "Air conditioning",
-            "Cruise control",
-            "Automatic lights and wipers",
             "16-inch alloy wheels",
-            "Leather-trimmed steering wheel"
-          ],
-          "name": "SE",
-          "priceNew": 13995,
-          "priceUsed": 3500
+            "Cruise control",
+            "Heated seats/steering wheel (optional)",
+            "Trip computer"
+          ]
+        },
+        {
+          "name": "SRi",
+          "priceNew": 13500,
+          "priceUsed": 2700,
+          "features": [
+            "Sports suspension",
+            "Body kit",
+            "Front fog lights",
+            "Sports seats",
+            "17-inch alloy wheels"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 375,
         "curve": [
           {
-            "percentage": 100,
-            "value": 3200,
-            "year": "2026"
+            "year": "2026",
+            "value": 2250,
+            "percentage": 0
           },
           {
-            "percentage": 87.5,
-            "value": 2800,
-            "year": "2027"
-          },
-          {
-            "percentage": 75,
-            "value": 2400,
-            "year": "2028"
-          },
-          {
-            "percentage": 62.5,
+            "year": "2027",
             "value": 2000,
-            "year": "2029"
+            "percentage": 11.4
           },
           {
-            "percentage": 53.1,
-            "value": 1700,
-            "year": "2030"
+            "year": "2028",
+            "value": 1750,
+            "percentage": 11.3
+          },
+          {
+            "year": "2029",
+            "value": 1600,
+            "percentage": 10.9
+          },
+          {
+            "year": "2030",
+            "value": 1400,
+            "percentage": 10.2
           }
         ],
-        "sweetSpotReasoning": "Buying a 2012 Corsa D now means you're getting a car that has already gone through its steepest depreciation. While it will continue to lose value, the percentage loss year-on-year will be much smaller compared to a newer car. This makes it a smart buy if you're looking to minimise future financial hits from depreciation.",
-        "totalValueLostPercent": 46.9
+        "totalValueLostPercent": 81,
+        "annualProjectedLoss": 213,
+        "sweetSpotReasoning": "Older budget cars like the Corsa D have already taken their biggest depreciation hit. While they will continue to lose value, the annual monetary loss is relatively small, making them a good option for buyers on a tight budget who plan to keep the car for a few years."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 72000,
-          "price": 3150,
-          "source": "AutoTrader",
-          "title": "2012 Vauxhall Corsa 1.2 SE 5dr Petrol",
-          "url": "https://www.autotrader.co.uk/car-details/example1"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 65000,
-          "price": 3600,
-          "source": "Motors.co.uk Dealer",
-          "title": "2012 Vauxhall Corsa 1.4 SE 3dr Hatchback",
-          "url": "https://www.motors.co.uk/car-details/example2"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 81000,
-          "price": 2895,
-          "source": "Independent Dealer",
-          "title": "2012 Vauxhall Corsa 1.2 SXi 5dr Manual",
-          "url": "https://www.cargurus.co.uk/car-details/example3"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

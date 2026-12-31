@@ -71,8 +71,7 @@ const WEIGHTS = {
   tco: 0.25,           // S_m — running costs. Fuel dominates the internal
                        //       blend (72%) so MPG is the single biggest
                        //       lever inside this pillar.
-  depreciation: 0.25   // S_d — live AutoTrader prices for 559 models is
-                       //       our most confident financial signal;
+  depreciation: 0.25   // S_d — estimated price against the price when new;
                        //       rewards cars that actually hold value.
 };
 // Effective weight of fuel cost in the final VSS:
@@ -471,12 +470,14 @@ export const filterCarsWithInsufficientData = (cars) => {
     const effectiveEnd = gen?.endYear ?? currentYear;
     const recencyOk = currentYear - effectiveEnd <= MAX_YEARS_SINCE_GEN_END;
     const fb = car.financialBreakdown || {};
-    const hasScrapedMarketPrice =
-      fb.priceSource === 'scraped-price-history' &&
-      fb.usedFallbackDepreciation === false &&
-      fb.scrapedPriceHistory?.median > 0;
+    // Saved lists carry AutoScout's own estimates; fresh runs use collected prices.
+    const hasUsablePrice =
+      (fb.priceSource === 'autoscout-estimate' && fb.currentPrice > 0) ||
+      (fb.priceSource === 'scraped-price-history' &&
+        fb.usedFallbackDepreciation === false &&
+        fb.scrapedPriceHistory?.median > 0);
 
-    if (hasFleet && hasRealParkers && hasCatalogued && recencyOk && hasScrapedMarketPrice) {
+    if (hasFleet && hasRealParkers && hasCatalogued && recencyOk && hasUsablePrice) {
       kept.push(car);
     } else {
       const name = car.name || car.car;
@@ -485,7 +486,7 @@ export const filterCarsWithInsufficientData = (cars) => {
       if (!hasRealParkers) reasons.push(`Parkers source=${parkersSource || 'none'}`);
       if (!hasCatalogued) reasons.push(`evidence=${evidence.toFixed(2)} (>${MIN_COMBINED_EVIDENCE}) and no catalogued faults`);
       if (!recencyOk) reasons.push(`gen ended ${effectiveEnd}`);
-      if (!hasScrapedMarketPrice) reasons.push(`priceSource=${fb.priceSource || 'none'}${fb.usedFallbackDepreciation ? ' fallback' : ''}`);
+      if (!hasUsablePrice) reasons.push(`priceSource=${fb.priceSource || 'none'}${fb.usedFallbackDepreciation ? ' fallback' : ''}`);
       console.warn(`❌ REMOVED (data gap): ${name} — ${reasons.join('; ')}`);
       removed.push({ name, reasons });
     }

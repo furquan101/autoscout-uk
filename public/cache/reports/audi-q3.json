@@ -32,9 +32,9 @@
         "idealTrim": "S Line",
         "maxOwners": 2,
         "modelReasoning": "The Audi Q3 is a fantastic choice if you're looking for a premium compact SUV that blends style, practicality, and a great driving experience. It feels really solid and well-built, with a high-quality interior that's a step above many rivals. It's comfortable for longer journeys, handles well around town, and has enough space for a small family. Plus, it holds its value pretty well, which is always a bonus when buying used.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi Q3 S Line 35 TFSI with around 30,000-50,000 miles typically sells for around \u00a319,783. This price reflects the car being 3-4 years old, past its steepest depreciation, but still modern enough to feel current and have plenty of life left. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi Q3 S Line 35 TFSI with around 30,000-50,000 miles typically sells for around \u00a317,500. This price reflects the car being 3-4 years old, past its steepest depreciation, but still modern enough to feel current and have plenty of life left. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark.",
         "runningCosts": "For a petrol 35 TFSI model, you can expect fuel costs of around 20-22 pence per mile, assuming current petrol prices and real-world MPG. Road tax (VED) for a 2021 model with 163 g/km CO2 will be \u00a3190 per year. Insurance costs will be moderate to high, as it's a premium brand SUV, so definitely get a few quotes based on your postcode and driving history.",
-        "targetPrice": 19783,
+        "targetPrice": 17500,
         "trimReasoning": "The S Line trim is definitely the sweet spot for the Q3. It gives you that sportier, more aggressive look with bigger wheels and body styling, which really enhances the car's appeal. Inside, you usually get upgraded sports seats, better infotainment, and more tech features than the entry-level Sport trim, without jumping to the significantly pricier Black Edition. It strikes a great balance between aesthetics, features, and value for money on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Sport",
           "priceNew": 30500,
-          "priceUsed": 16500
+          "priceUsed": 14600
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "S Line",
           "priceNew": 33500,
-          "priceUsed": 18500
+          "priceUsed": 16350
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Black Edition",
           "priceNew": 36500,
-          "priceUsed": 20500
+          "priceUsed": 18150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1484,
+        "annualProjectedLoss": 1100,
         "curve": [
           {
             "percentage": 100,
-            "value": 19783,
+            "value": 17500,
             "year": "2026"
           },
           {
             "percentage": 92.5,
-            "value": 18299,
+            "value": 16200,
             "year": "2027"
           },
           {
             "percentage": 85.6,
-            "value": 16926,
+            "value": 14950,
             "year": "2028"
           },
           {
             "percentage": 79.9,
-            "value": 15826,
+            "value": 14000,
             "year": "2029"
           },
           {
             "percentage": 74.8,
-            "value": 14798,
+            "value": 13100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Q3 in 2026 means you're getting a car that's already taken the biggest hit in depreciation. The initial steep drop from new has passed, and while it will continue to lose value, the annual percentage loss will be much slower. This makes it a smart buy for retaining more of your investment over the next few years compared to buying a newer model.",
-        "totalValueLostPercent": 25.1
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 19495,
+          "price": 17250,
           "source": "AutoTrader",
           "title": "2021 Audi Q3 35 TFSI S Line 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 18990,
+          "price": 16800,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Audi Q3 1.5 TFSI S Line SUV 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 20250,
+          "price": 17900,
           "source": "Independent Dealer",
           "title": "2021 Audi Q3 35 TFSI S Line S Tronic",
           "url": "https://www.cargurus.co.uk/car-details/example3"

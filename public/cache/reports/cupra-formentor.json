@@ -31,9 +31,9 @@
         "idealTrim": "V2 1.5 TSI",
         "maxOwners": 2,
         "modelReasoning": "The Cupra Formentor is a fantastic choice if you're looking for something that stands out from the crowd. It's got a really distinctive, sporty design, drives really well with a good balance of comfort and agility, and offers a decent amount of practicality for a crossover. It feels a bit more special than its VW Group cousins like the Ateca or Karoq, without breaking the bank.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Cupra Formentor 1.5 TSI V2 with around 30,000-50,000 miles should be around \u00a318,245. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Cupra Formentor 1.5 TSI V2 with around 30,000-50,000 miles should be around \u00a316,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
         "runningCosts": "Running costs for the 1.5 TSI petrol Formentor are pretty reasonable for a sporty crossover. Fuel will be around 15-16 pence per mile, assuming you get about 42 mpg and petrol costs \u00a31.45/litre. Road tax (VED) is \u00a3180 a year. Insurance can vary a lot, but budget for \u00a3500-\u00a31000+ annually depending on your age, location, and driving history.",
-        "targetPrice": 18245,
+        "targetPrice": 16500,
         "trimReasoning": "The V2 1.5 TSI trim is often the sweet spot for value. It usually adds some great features over the base V1, like larger alloy wheels, upgraded infotainment, heated front seats, and keyless entry, without jumping to the much higher price point of the more performance-focused VZ models. You get a lot of the visual appeal and tech without paying a premium for performance you might not need every day."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "V1 1.5 TSI",
           "priceNew": 29000,
-          "priceUsed": 16500
+          "priceUsed": 14900
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "V2 1.5 TSI",
           "priceNew": 31500,
-          "priceUsed": 18245
+          "priceUsed": 16500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "VZ1 1.5 TSI",
           "priceNew": 33000,
-          "priceUsed": 19500
+          "priceUsed": 17650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1076.5,
+        "annualProjectedLoss": 975,
         "curve": [
           {
             "percentage": 100,
-            "value": 18245,
+            "value": 16500,
             "year": "2026"
           },
           {
             "percentage": 92,
-            "value": 16785,
+            "value": 15200,
             "year": "2027"
           },
           {
             "percentage": 85.5,
-            "value": 15610,
+            "value": 14100,
             "year": "2028"
           },
           {
             "percentage": 80.4,
-            "value": 14673,
+            "value": 13250,
             "year": "2029"
           },
           {
             "percentage": 76.4,
-            "value": 13939,
+            "value": 12600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Formentor at 3-4 years old is a smart move for depreciation. The steepest drop in value has already happened, so you'll lose less money each year compared to buying new. This model holds its value reasonably well for a performance-oriented crossover, especially with its distinctive styling.",
-        "totalValueLostPercent": 23.6
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Excellent",
           "location": "London",
           "mileage": 35000,
-          "price": 18000,
+          "price": 16300,
           "source": "AutoTrader",
           "title": "2021 Cupra Formentor 1.5 TSI V2 - Low Mileage",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -133,7 +133,7 @@
           "condition": "Very Good",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 19200,
+          "price": 17350,
           "source": "Motors.co.uk",
           "title": "2021 Cupra Formentor 1.5 TSI VZ1 - High Spec",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -142,7 +142,7 @@
           "condition": "Good",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 17500,
+          "price": 15850,
           "source": "Independent Dealer",
           "title": "2021 Cupra Formentor 1.5 TSI V1 - Great Value",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

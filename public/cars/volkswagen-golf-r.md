@@ -1,6 +1,6 @@
 # Volkswagen Golf R — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Golf R on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Golf R on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-golf-r
 
@@ -12,7 +12,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-golf-r
 
 45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £32,000
+- **Target price**: £20,000
 
 ## Why this model
 
@@ -20,7 +20,7 @@ The Volkswagen Golf R is a fantastic choice if you're after a seriously quick an
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Golf R with around 30,000-45,000 miles should be around the £32,000 mark. Prices have softened a bit since the peak, so you might find some good deals. Always be ready to negotiate a little, especially if the car has slightly higher mileage or isn't in perfect condition.
+As a rough estimate, a 2021 Golf R with around 30,000-45,000 miles should be around the £20,000 mark. Prices have softened a bit since the peak, so you might find some good deals. Always be ready to negotiate a little, especially if the car has slightly higher mileage or isn't in perfect condition.
 
 ## Which trim to buy
 
@@ -52,19 +52,19 @@ Running a Golf R isn't super cheap, but it's manageable for a performance car. F
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Golf R (Mk7.5) | £35,000 | £25,000 | Discover Navigation Pro; Adaptive Cruise Control; DCC (Dynamic Chassis Control) |
-| Golf R with Performance Pack (Mk7.5) | £38,000 | £27,500 | Akrapovič Exhaust System; Larger Rear Spoiler; Increased Top Speed Limit |
-| Golf R Estate (Mk7.5) | £37,000 | £26,500 | Increased Boot Space; Discover Navigation Pro; Adaptive Cruise Control |
+| Golf R (Mk7.5) | £35,000 | £15,650 | Discover Navigation Pro; Adaptive Cruise Control; DCC (Dynamic Chassis Control) |
+| Golf R with Performance Pack (Mk7.5) | £38,000 | £17,200 | Akrapovič Exhaust System; Larger Rear Spoiler; Increased Top Speed Limit |
+| Golf R Estate (Mk7.5) | £37,000 | £16,550 | Increased Boot Space; Discover Navigation Pro; Adaptive Cruise Control |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £32,000 | 0% |
-| 2027 | £28,500 | 10.94% |
-| 2028 | £25,500 | 10.53% |
-| 2029 | £22,800 | 10.59% |
-| 2030 | £20,300 | 10.96% |
+| 2026 | £20,000 | 0% |
+| 2027 | £17,800 | 10.94% |
+| 2028 | £15,950 | 10.53% |
+| 2029 | £14,250 | 10.59% |
+| 2030 | £12,700 | 10.96% |
 
 Buying a 3-4 year old Golf R, like a 2021 model, is a smart move for depreciation. The steepest drop in value happens in the first few years, so by picking one up now, you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money each year compared to buying new.
 

@@ -31,9 +31,9 @@
         "idealTrim": "FR",
         "maxOwners": 2,
         "modelReasoning": "The Seat Ibiza is a fantastic choice if you're looking for a stylish, fun-to-drive supermini that's also practical and won't break the bank to run. It shares its platform with the VW Polo and Skoda Fabia, meaning you get solid engineering and reliability. It's a great all-rounder for city driving and comfortable enough for longer trips, making it a popular and sensible used car buy.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Seat Ibiza FR 1.0 TSI with around 30,000-50,000 miles should realistically be priced around \u00a310,994. This reflects the recent softening in used car prices, offering good value for a well-equipped and relatively modern car. You might find slight variations based on specific condition, exact mileage, and optional extras, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Seat Ibiza FR 1.0 TSI with around 30,000-50,000 miles should realistically be priced around \u00a39,500. This reflects the recent softening in used car prices, offering good value for a well-equipped and relatively modern car. You might find slight variations based on specific condition, exact mileage, and optional extras, but aim for this ballpark.",
         "runningCosts": "Running an Ibiza 1.0 TSI is pretty economical. You can expect to get around 37-42 mpg in real-world driving, which at current petrol prices (around \u00a31.45/litre) works out to roughly \u00a30.165 per mile. Road tax (VED) for a 2021 model is a flat rate of \u00a3180 per year. Insurance costs will vary a lot depending on your age and location, but budget roughly \u00a3400-\u00a3800 per year.",
-        "targetPrice": 10994,
+        "targetPrice": 9500,
         "trimReasoning": "The FR trim is definitely the sweet spot for the Ibiza. It gives you a sportier look with unique bumpers and alloys, plus a slightly firmer suspension that makes it more engaging to drive without being uncomfortable. You also get some nice interior upgrades like sport seats and LED headlights, making it feel a bit more special than the entry-level models, all without a huge jump in price."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "SE Technology",
           "priceNew": 16000,
-          "priceUsed": 8750
+          "priceUsed": 7550
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "FR",
           "priceNew": 18000,
-          "priceUsed": 10250
+          "priceUsed": 8850
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Xcellence",
           "priceNew": 19000,
-          "priceUsed": 10750
+          "priceUsed": 9300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 945,
+        "annualProjectedLoss": 813,
         "curve": [
           {
             "percentage": 0,
-            "value": 10994,
+            "value": 9500,
             "year": "2026"
           },
           {
             "percentage": 9.99,
-            "value": 9895,
+            "value": 8550,
             "year": "2027"
           },
           {
             "percentage": 9.99,
-            "value": 8906,
+            "value": 7700,
             "year": "2028"
           },
           {
             "percentage": 9.99,
-            "value": 8015,
+            "value": 6950,
             "year": "2029"
           },
           {
             "percentage": 9.99,
-            "value": 7214,
+            "value": 6250,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "You're buying this Ibiza at a great point in its depreciation curve. The steepest drop in value has already happened in its first few years. From 2026 onwards, the value loss will be more gradual, meaning you'll lose less money each year compared to buying new or a much younger used model.",
-        "totalValueLostPercent": 34.38
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 10795,
+          "price": 9350,
           "source": "AutoTrader",
           "title": "2021 SEAT Ibiza 1.0 TSI FR 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 11250,
+          "price": 9700,
           "source": "Motors.co.uk Dealer",
           "title": "2021 SEAT Ibiza 1.0 TSI FR Sport 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 45000,
-          "price": 10499,
+          "price": 9050,
           "source": "Independent Dealer",
           "title": "2021 SEAT Ibiza 1.0 TSI FR 95PS 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234567"

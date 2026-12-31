@@ -1,6 +1,6 @@
 # Cupra Formentor — Used Car Buying Guide
 
-AutoScout's analysis of the Cupra Formentor on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Cupra Formentor on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/cupra-formentor
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/cupra-formentor
 - **Ideal trim**: V2 1.5 TSI
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,245
+- **Target price**: £16,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Cupra Formentor is a fantastic choice if you're looking for something that s
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Cupra Formentor 1.5 TSI V2 with around 30,000-50,000 miles should be around £18,245. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
+As a rough estimate, a 2021 Cupra Formentor 1.5 TSI V2 with around 30,000-50,000 miles should be around £16,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the 1.5 TSI petrol Formentor are pretty reasonable for a sport
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| V1 1.5 TSI | £29,000 | £16,500 | 18-inch alloy wheels; LED headlights; 10-inch infotainment system |
-| V2 1.5 TSI | £31,500 | £18,245 | 19-inch alloy wheels; Dynamic indicators; Wireless phone charging |
-| VZ1 1.5 TSI | £33,000 | £19,500 | 19-inch 'Exclusive' alloy wheels; Sport bucket seats; VZ styling pack |
+| V1 1.5 TSI | £29,000 | £14,900 | 18-inch alloy wheels; LED headlights; 10-inch infotainment system |
+| V2 1.5 TSI | £31,500 | £16,500 | 19-inch alloy wheels; Dynamic indicators; Wireless phone charging |
+| VZ1 1.5 TSI | £33,000 | £17,650 | 19-inch 'Exclusive' alloy wheels; Sport bucket seats; VZ styling pack |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,245 | 100% |
-| 2027 | £16,785 | 92% |
-| 2028 | £15,610 | 85.5% |
-| 2029 | £14,673 | 80.4% |
-| 2030 | £13,939 | 76.4% |
+| 2026 | £16,500 | 100% |
+| 2027 | £15,200 | 92% |
+| 2028 | £14,100 | 85.5% |
+| 2029 | £13,250 | 80.4% |
+| 2030 | £12,600 | 76.4% |
 
 Buying a Formentor at 3-4 years old is a smart move for depreciation. The steepest drop in value has already happened, so you'll lose less money each year compared to buying new. This model holds its value reasonably well for a performance-oriented crossover, especially with its distinctive styling.
 
-Total value lost since new: 23.6%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

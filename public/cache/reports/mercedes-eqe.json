@@ -31,9 +31,9 @@
         "idealTrim": "EQE 350 AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes EQE is a fantastic choice if you're looking for a luxurious, comfortable, and tech-filled electric saloon. It offers a smooth, quiet ride, impressive range, and a premium interior that really makes every journey feel special. It's a relatively new model, so you're getting cutting-edge EV tech and a car that still feels very modern. Plus, it's a Mercedes, so you get that badge appeal and a generally high-quality build.",
-        "priceAnalysis": "The used EV market has seen some significant price adjustments recently, and the EQE is no exception. A 3-4 year old mid-trim EQE, like a 2022 model, is currently sitting around \u00a338,500. This represents a substantial drop from its new price, making it a much more accessible luxury EV. You're getting a lot of car for your money, especially considering the tech and comfort on offer. While still a premium price, the depreciation hit has largely been absorbed by the first owner.",
+        "priceAnalysis": "The used EV market has seen some significant price adjustments recently, and the EQE is no exception. A 3-4 year old mid-trim EQE, like a 2022 model, is currently sitting around \u00a336,000. This represents a substantial drop from its new price, making it a much more accessible luxury EV. You're getting a lot of car for your money, especially considering the tech and comfort on offer. While still a premium price, the depreciation hit has largely been absorbed by the first owner.",
         "runningCosts": "Running an EQE can be surprisingly affordable, especially if you charge at home. With a smart EV tariff like Octopus Go or Intelligent Octopus, you could be paying around 2.7p/mile, which works out to about \u00a3265 a year for 10,000 miles. On a standard home rate (24.5p/kWh), it's closer to 7.2p/mile, or \u00a3722 a year. Public rapid chargers are much more expensive (20.6\u201325p/mile), so try to rely on home charging. Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance will be on the higher side due to it being a luxury EV, so definitely get some quotes.",
-        "targetPrice": 38500,
+        "targetPrice": 36000,
         "trimReasoning": "The EQE 350 AMG Line hits a real sweet spot. It gives you a great balance of performance and range, with the 292hp motor offering plenty of poke for UK roads. The AMG Line trim adds a sportier look with more aggressive styling and usually larger, more attractive wheels, without going overboard on price like the top-tier models. You also get a fantastic array of standard features, making it feel truly luxurious without needing to hunt for every optional extra."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "EQE 300 Sport",
           "priceNew": 70000,
-          "priceUsed": 35000
+          "priceUsed": 32750
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "EQE 350 AMG Line",
           "priceNew": 75000,
-          "priceUsed": 38500
+          "priceUsed": 36000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "EQE 500 4MATIC AMG Line Premium Plus",
           "priceNew": 90000,
-          "priceUsed": 45000
+          "priceUsed": 42100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3243,
+        "annualProjectedLoss": 3038,
         "curve": [
           {
             "percentage": 100,
-            "value": 38500,
+            "value": 36000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 33880,
+            "value": 31700,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 30492,
+            "value": 28500,
             "year": "2028"
           },
           {
             "percentage": 72,
-            "value": 27748,
+            "value": 25950,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 25528,
+            "value": 23850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mercedes EQE means you're letting the first owner take the biggest hit on depreciation. Luxury EVs, especially new models, tend to lose a significant chunk of their value in the first few years. By buying now, you're entering the market at a point where the depreciation curve starts to flatten out, meaning your future losses should be less severe year-on-year.",
-        "totalValueLostPercent": 33.7
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32000,
-          "price": 37995,
+          "price": 35550,
           "source": "AutoTrader",
           "title": "2022 Mercedes-Benz EQE 350 AMG Line 89kWh Auto 4dr",
           "url": "https://www.autotrader.co.uk/car-details/mercedes-eqe-350-amg-line-birmingham"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 36500,
+          "price": 34150,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Mercedes-Benz EQE 300 Sport 89kWh Auto 4dr",
           "url": "https://www.motors.co.uk/car-details/mercedes-eqe-300-sport-manchester"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 28000,
-          "price": 41500,
+          "price": 38800,
           "source": "Independent Dealer",
           "title": "2023 Mercedes-Benz EQE 350 AMG Line Premium 89kWh Auto 4dr",
           "url": "https://www.autotrader.co.uk/car-details/mercedes-eqe-350-amg-line-premium-london"

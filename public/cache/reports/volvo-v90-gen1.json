@@ -34,9 +34,9 @@
         "idealTrim": "Momentum Pro B4",
         "maxOwners": 2,
         "modelReasoning": "The Volvo V90 is a fantastic choice if you're looking for a premium, comfortable, and incredibly safe estate car. It offers a huge amount of space for families and luggage, making it perfect for long journeys or daily duties. Volvos are renowned for their build quality and safety features, giving you real peace of mind. Plus, its stylish and understated design means it still looks fresh and modern on the road.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volvo V90 Momentum Pro B4 with around 30,000-50,000 miles typically sells for around \u00a320,900. This represents excellent value for a premium estate car that has already taken its biggest depreciation hit, offering a lot of car for your money.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volvo V90 Momentum Pro B4 with around 30,000-50,000 miles typically sells for around \u00a322,500. This represents excellent value for a premium estate car that has already taken its biggest depreciation hit, offering a lot of car for your money.",
         "runningCosts": "Fuel costs for a B4 diesel will be around 15-16p per mile, while a B5 petrol will be closer to 18-20p per mile, depending on driving style and current fuel prices. Road tax for a 2021 model is typically \u00a3180-\u00a3200 per year. Insurance will be moderate to high, depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 20900,
+        "targetPrice": 22500,
         "trimReasoning": "The Momentum Pro trim strikes a fantastic balance, offering a lot of premium features like a larger infotainment screen, heated seats, power tailgate, and advanced driver aids, without the significantly higher price tag of the Inscription or R-Design. The B4 engine (whether diesel or petrol mild-hybrid) provides a good blend of power and efficiency for everyday driving and longer journeys, making it the sweet spot for value and usability."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "Momentum",
           "priceNew": 38000,
-          "priceUsed": 18500
+          "priceUsed": 19900
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Momentum Pro",
           "priceNew": 41000,
-          "priceUsed": 21000
+          "priceUsed": 22600
         },
         {
           "features": [
@@ -88,35 +88,35 @@
           ],
           "name": "Inscription",
           "priceNew": 44000,
-          "priceUsed": 23500
+          "priceUsed": 25300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1797,
+        "annualProjectedLoss": 1938,
         "curve": [
           {
             "percentage": 100,
-            "value": 20900,
+            "value": 22500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 18810,
+            "value": 20250,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 16929,
+            "value": 18250,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 15236,
+            "value": 16400,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 13712,
+            "value": 14750,
             "year": "2030"
           }
         ],
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 45000,
-          "price": 20500,
+          "price": 22050,
           "source": "AutoTrader",
           "title": "2021 Volvo V90 B4 Mild Hybrid Diesel Momentum Pro Auto",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXX"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 62000,
-          "price": 18995,
+          "price": 20450,
           "source": "Motors.co.uk",
           "title": "2020 Volvo V90 D4 Diesel Momentum Geartronic Estate",
           "url": "https://www.motors.co.uk/car-details/2020XXXXXXX"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 38000,
-          "price": 23990,
+          "price": 25850,
           "source": "Independent Dealer",
           "title": "2021 Volvo V90 B5 Mild Hybrid Petrol Inscription Auto",
           "url": "https://www.cardealer.co.uk/car-details/2021XXXXXXX"

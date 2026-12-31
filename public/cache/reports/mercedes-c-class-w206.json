@@ -33,9 +33,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The W206 generation Mercedes C-Class, launched in 2021, is a fantastic choice if you're looking for a premium executive saloon that blends luxury, cutting-edge technology, and impressive efficiency. It feels like a mini S-Class inside, with its stunning MBUX infotainment system and high-quality materials. The mild-hybrid engines offer a smooth driving experience and decent fuel economy, especially the C220d diesel, which is great for longer journeys. It's a comfortable cruiser and still feels very modern, even a few years on.",
-        "priceAnalysis": "Buying a 2021 C-Class now means you're letting the first owner take the biggest hit of depreciation. Our research shows a well-maintained 2021 C220d AMG Line with 30-50k miles typically sells for around \u00a325,000. This is a strong price for a car that was significantly more new, offering excellent value for money in the current used market.",
+        "priceAnalysis": "Buying a 2021 C-Class now means you're letting the first owner take the biggest hit of depreciation. Our research shows a well-maintained 2021 C220d AMG Line with 30-50k miles typically sells for around \u00a319,000. This is a strong price for a car that was significantly more new, offering excellent value for money in the current used market.",
         "runningCosts": "For a C220d Mild Hybrid Diesel, you can expect around 50-58 mpg, which at current diesel prices (approx. \u00a31.55/litre or \u00a37.05/gallon) works out to roughly 12-14 pence per mile. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance will vary greatly based on your personal circumstances, but expect it to be moderate to high for a premium brand like Mercedes. Servicing costs are also on the higher side compared to mainstream brands, but Mercedes offers service plans to help manage this.",
-        "targetPrice": 25000,
+        "targetPrice": 19000,
         "trimReasoning": "The AMG Line trim is definitely the sweet spot for the C-Class. It gives you all the sporty looks with the aggressive bumpers, larger alloy wheels, and a more dynamic interior, without the higher running costs or harsher ride of a full AMG model. It also comes with a great level of standard equipment, including the larger infotainment screen, heated seats, and advanced driver assistance features, making it highly desirable on the used market and easier to sell on later."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "C200 Sport",
           "priceNew": 39000,
-          "priceUsed": 22500
+          "priceUsed": 17100
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "C220d AMG Line",
           "priceNew": 43000,
-          "priceUsed": 25000
+          "priceUsed": 19000
         },
         {
           "features": [
@@ -86,35 +86,35 @@
           ],
           "name": "C300e AMG Line Premium Plus",
           "priceNew": 52000,
-          "priceUsed": 29500
+          "priceUsed": 22400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2825,
+        "annualProjectedLoss": 2150,
         "curve": [
           {
             "percentage": 0,
-            "value": 25000,
+            "value": 19000,
             "year": "2026"
           },
           {
             "percentage": 14,
-            "value": 21500,
+            "value": 16350,
             "year": "2027"
           },
           {
             "percentage": 26,
-            "value": 18500,
+            "value": 14050,
             "year": "2028"
           },
           {
             "percentage": 36,
-            "value": 15900,
+            "value": 12100,
             "year": "2029"
           },
           {
             "percentage": 45,
-            "value": 13700,
+            "value": 10400,
             "year": "2030"
           }
         ],
@@ -126,7 +126,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 24750,
+          "price": 18800,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz C220d AMG Line Premium 4dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 23995,
+          "price": 18250,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes-Benz C220d AMG Line Saloon Automatic",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 25990,
+          "price": 19750,
           "source": "Independent Dealer",
           "title": "2021 Mercedes C-Class C220d MHEV AMG Line Auto",
           "url": "https://www.cargurus.co.uk/car-details/202101011234567"

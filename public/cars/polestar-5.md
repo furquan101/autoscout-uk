@@ -1,6 +1,6 @@
 # Polestar 5 — Used Car Buying Guide
 
-AutoScout's analysis of the Polestar 5 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Polestar 5 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/polestar-5
 
@@ -10,15 +10,15 @@ Live interactive report: https://autoscout.fyi/cars/polestar-5
 - **Ideal trim**: Long Range Dual Motor
 - **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £80,000
+- **Target price**: £52,500
 
 ## Why this model
 
-⚠️ Limited UK data — Polestar only arrived in the UK in 2020, so we have fewer MOT tests and less resale history than established brands. It's important to note that the Polestar 5 is a future model, expected to launch around 2025. This analysis is based on a hypothetical scenario where a 2023 model is available on the used market in early 2026, using the provided price anchor. Polestar, a Swedish-Chinese EV brand co-owned by Volvo and Geely, is known for its performance-oriented electric vehicles. The Polestar 5 is set to be a flagship electric GT saloon, showcasing cutting-edge design and high performance. It's designed in Sweden and manufactured in China, benefiting from Volvo's engineering expertise and Geely's global scale. Choosing a Polestar 5 would mean getting a very exclusive, high-tech, and powerful EV with a focus on driving dynamics and premium features.
+⚠️ Limited UK data — Polestar only arrived in the UK in 2020, so we have fewer MOT tests and less resale history than established brands. It's important to note that the Polestar 5 is a future model, expected to launch around 2025. This analysis is based on a hypothetical scenario where a 2023 model is available on the used market in early 2026, using our estimated price. Polestar, a Swedish-Chinese EV brand co-owned by Volvo and Geely, is known for its performance-oriented electric vehicles. The Polestar 5 is set to be a flagship electric GT saloon, showcasing cutting-edge design and high performance. It's designed in Sweden and manufactured in China, benefiting from Volvo's engineering expertise and Geely's global scale. Choosing a Polestar 5 would mean getting a very exclusive, high-tech, and powerful EV with a focus on driving dynamics and premium features.
 
 ## What you should pay
 
-Based on the provided market anchor, a hypothetical 2023 Polestar 5 with around 30,000-40,000 miles would be expected to sell for approximately £80,000. However, as this model is not yet officially released, this price comes with a significant uncertainty band of ±20%, meaning you might see prices ranging from £64,000 to £96,000. This car is a high-performance electric GT, so it commands a premium. It features a substantial 100kWh usable liquid-cooled battery, which is excellent for longevity and rapid charging. Expected degradation is around 1.8% per year, so a 3-year-old model would still have excellent battery health, likely around 94-95% State of Health.
+As a rough estimate, a hypothetical 2023 Polestar 5 with around 30,000-40,000 miles would be expected to sell for approximately £52,500. However, as this model is not yet officially released, this price comes with a significant uncertainty band of ±20%, meaning you might see prices ranging from £42,000 to £63,000. This car is a high-performance electric GT, so it commands a premium. It features a substantial 100kWh usable liquid-cooled battery, which is excellent for longevity and rapid charging. Expected degradation is around 1.8% per year, so a 3-year-old model would still have excellent battery health, likely around 94-95% State of Health.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running an electric car like the Polestar 5 can be very cost-effective, especial
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Long Range Dual Motor | £95,000 | £80,000 | 100kWh battery; Dual motor AWD; 884 hp |
-| Performance Pack | £105,000 | £88,000 | All 'Long Range Dual Motor' features; Performance brakes; Sport-tuned suspension |
-| Standard | £85,000 | £72,000 | Slightly smaller battery (hypothetical); Single motor RWD (hypothetical); Reduced horsepower (hypothetical) |
+| Long Range Dual Motor | £95,000 | £52,500 | 100kWh battery; Dual motor AWD; 884 hp |
+| Performance Pack | £105,000 | £57,750 | All 'Long Range Dual Motor' features; Performance brakes; Sport-tuned suspension |
+| Standard | £85,000 | £47,250 | Slightly smaller battery (hypothetical); Single motor RWD (hypothetical); Reduced horsepower (hypothetical) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £80,000 | 0% |
-| 2027 | £70,000 | 12.5% |
-| 2028 | £60,000 | 25% |
-| 2029 | £52,000 | 35% |
-| 2030 | £45,000 | 43.75% |
+| 2026 | £52,500 | 0% |
+| 2027 | £45,950 | 12.5% |
+| 2028 | £39,400 | 25% |
+| 2029 | £34,150 | 35% |
+| 2030 | £29,550 | 43.75% |
 
 Luxury and high-performance EVs like the Polestar 5 tend to experience significant depreciation in their initial years, especially as new technology emerges. The sweet spot for buying might be around 3-4 years old, where the steepest part of the depreciation curve has passed, but the car still benefits from modern tech and good battery health. However, as this is a new model, its long-term depreciation is still speculative.
 
-Total value lost since new: 43.75%.
+Total value lost since new: 45%.
 
 ## Alternatives to consider
 

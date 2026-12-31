@@ -32,9 +32,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes GLC is a fantastic choice if you're looking for a premium SUV that blends comfort, style, and practicality. It feels really well-built, has a plush interior, and the ride is smooth, especially on longer journeys. The 300d diesel engine is a great all-rounder, offering strong performance and decent fuel economy for its size. It's a proper status symbol without being overly flashy, and it's big enough for families without feeling cumbersome to drive in town.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mercedes GLC 300d AMG Line with around 40,000-50,000 miles should be around \u00a326,694. Prices can vary a bit depending on specific options, condition, and exact mileage, but this is a solid benchmark. Be prepared to negotiate slightly, but don't expect huge discounts on well-maintained examples.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mercedes GLC 300d AMG Line with around 40,000-50,000 miles should be around \u00a324,000. Prices can vary a bit depending on specific options, condition, and exact mileage, but this is a solid benchmark. Be prepared to negotiate slightly, but don't expect huge discounts on well-maintained examples.",
         "runningCosts": "For a 2021 GLC 300d, fuel costs will be around 16-18p per mile (based on ~\u00a31.50/litre diesel and 42mpg). Road tax (VED) for cars registered after April 2017 is \u00a3190 per year, plus a \u00a3390 'premium car' supplement for five years from the second year of registration if the original list price was over \u00a340,000 (which most GLCs were). So, expect \u00a3580 for years 2-6, then \u00a3190 thereafter. Insurance will vary greatly, but expect it to be in the \u00a3700-\u00a31200 range annually for a typical driver, given it's a premium SUV. Servicing costs can be higher at Mercedes main dealers, so consider independent specialists for better value.",
-        "targetPrice": 26694,
+        "targetPrice": 24000,
         "trimReasoning": "The AMG Line trim is definitely the sweet spot for the GLC. It gives you that sporty, aggressive look with the AMG body styling, larger alloy wheels, and a more dynamic interior, without going overboard on price or compromising too much on ride comfort. You get a great balance of premium features, aesthetics, and resale value. The 'Premium' or 'Premium Plus' packages add nice-to-haves like a panoramic roof or upgraded sound system, but the standard AMG Line offers the best bang for your buck."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "GLC 220d 4MATIC SE",
           "priceNew": 40000,
-          "priceUsed": 23000
+          "priceUsed": 20700
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "GLC 300d 4MATIC AMG Line",
           "priceNew": 46000,
-          "priceUsed": 26694
+          "priceUsed": 24000
         },
         {
           "features": [
@@ -87,35 +87,35 @@
           ],
           "name": "GLC 300d 4MATIC AMG Line Premium Plus",
           "priceNew": 52000,
-          "priceUsed": 30500
+          "priceUsed": 27400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2148,
+        "annualProjectedLoss": 1925,
         "curve": [
           {
             "percentage": 100,
-            "value": 26694,
+            "value": 24000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 24025,
+            "value": 21600,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 21622,
+            "value": 19450,
             "year": "2028"
           },
           {
             "percentage": 73.7,
-            "value": 19676,
+            "value": 17700,
             "year": "2029"
           },
           {
             "percentage": 67.8,
-            "value": 18102,
+            "value": 16300,
             "year": "2030"
           }
         ],
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 27500,
+          "price": 24700,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz GLC 300d 4Matic AMG Line Premium 5dr 9G-Tronic",
           "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 26200,
+          "price": 23550,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes-Benz GLC 300d 4Matic AMG Line 5dr Diesel Auto",
           "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 55000,
-          "price": 25995,
+          "price": 23350,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz GLC 300d AMG Line 4MATIC",
           "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"

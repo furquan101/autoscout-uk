@@ -1,161 +1,132 @@
 {
   "carName": "Nissan Leaf",
   "slug": "nissan-leaf-ze0",
-  "generationContext": "Gen 1 (2010\u20132017)",
-  "generatedAt": "2026-03-25T13:16:19.062Z",
-  "expiresAt": "2026-08-31T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "Gen 1 (2010–2017)",
+  "generatedAt": "2026-11-24T13:46:34.350Z",
+  "expiresAt": "2027-03-25T13:46:34.350Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Nissan Leaf",
       "year": 2016,
       "keyStats": {
-        "fuelType": "Electric",
+        "mpg": "Electric (3.6 mi/kWh)",
         "horsepower": "107 hp",
-        "mpg": "N/A (Electric)",
-        "reliabilityScore": "Good (excluding battery degradation)",
-        "safetyRating": "5 stars (Euro NCAP 2011)"
+        "safetyRating": "5 Stars (Euro NCAP 2011)",
+        "reliabilityScore": "Good (apart from battery degradation)",
+        "fuelType": "Electric"
       },
       "recommendation": {
-        "alternatives": [
-          "Renault Zoe",
-          "Vauxhall Corsa-e",
-          "MG4"
-        ],
         "bestValueYear": "2016",
-        "commonIssues": [
-          "Battery Degradation: The Gen 1 Leaf (pre-2018) uses an air-cooled battery, which is prone to significant degradation over time. Always insist on a battery State of Health (SoH) check from a specialist (like a Nissan dealer or EV garage). Reject any car with less than 75% SoH. Factor in potential battery replacement costs (\u00a33,000-\u00a38,000) if buying one with lower SoH.",
-          "Rapidgate: Repeated rapid charging, especially on hot days, can cause the battery to overheat and significantly slow down subsequent rapid charging speeds.",
-          "12V Battery Failure: Like any car, the 12V auxiliary battery can fail, preventing the car from starting even if the main traction battery is charged.",
-          "Suspension Wear: Check for worn suspension components, especially on older models, which can lead to knocking noises or a less comfortable ride."
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
         "idealTrim": "Acenta",
-        "maxOwners": 3,
-        "modelReasoning": "The Nissan Leaf Gen 1 (2010-2017) is a pioneering electric car that offers a practical, comfortable, and quiet driving experience, especially for city and suburban use. It's a solid choice if you're looking for an affordable entry into EV ownership. The 2016 model is a good sweet spot within the Gen 1 range, having benefited from some earlier refinements but still being significantly cheaper than the newer 40kWh models. However, the crucial thing to remember is its air-cooled battery, which means battery health is paramount. If you find one with good SoH, it can be incredibly cheap to run and very reliable for its electric components.",
-        "priceAnalysis": "For a 2016 Nissan Leaf 24kWh Acenta with decent battery health (75%+ SoH) and around 30,000-50,000 miles, you should aim to pay around \u00a36,800. Prices can vary significantly based on battery condition, so a lower price might indicate a more degraded battery. Be prepared to walk away if the seller can't provide an SoH report or if the health is poor.",
-        "runningCosts": "Running a Nissan Leaf can be incredibly cheap, especially if you charge at home. Real-world efficiency is around 3.6 miles per kWh. At a standard home electricity rate (24.5p/kWh), it costs about 6.8p/mile, or roughly \u00a3684 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops to about 2.5p/mile, costing only \u00a3251 per year for 10,000 miles \u2013 a saving of \u00a3433 annually! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally moderate for a Leaf, but will depend on your personal circumstances. Avoid relying on public rapid chargers for daily use, as they can cost 19.4-23.6p/mile.",
-        "targetPrice": 6800,
-        "trimReasoning": "The Acenta trim offers the best balance of features and value for the Gen 1 Leaf. It typically includes essentials like a touchscreen infotainment system, satellite navigation, a reversing camera, and alloy wheels, which significantly enhance the driving experience compared to the basic Visia. Stepping up to the Tekna adds features like leather seats and LED headlights, but the price jump often isn't worth it for the additional cost on a used model, especially when battery health is the primary concern."
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 4500,
+        "modelReasoning": "The Nissan Leaf Gen 1 (2010-2017) is a fantastic entry point into EV ownership, especially if you're looking for a budget-friendly city car. The 2016 model is a sweet spot, being one of the later Gen 1 cars, meaning it might have slightly better battery chemistry than earlier models, though it still uses the air-cooled battery. It's quiet, smooth to drive, and incredibly cheap to run if you can charge at home. Just be aware of the limited range and the crucial need to check battery health.",
+        "trimReasoning": "The Acenta trim offers a great balance of features for the price. You get essentials like a reversing camera, cruise control, and a decent infotainment system without paying the premium for the top-spec Tekna. It's comfortable and perfectly adequate for daily commutes and shorter trips.",
+        "commonIssues": [
+          "Battery Degradation (Rapidgate): This is the biggest one. Gen 1 Leafs have an air-cooled battery, which degrades faster, especially with frequent rapid charging. Always, always get a State of Health (SoH) test from a Nissan dealer or EV specialist. Reject anything below 75% SoH. Factor in potential battery replacement costs (£3,000-£8,000) if buying a very cheap example.",
+          "Limited Range: The 24kWh battery offers around 80-90 real-world miles when new, but with degradation, this will be significantly less. It's best suited for city driving or short commutes.",
+          "Slow DC Charging: Max 50kW DC charging is slow by modern standards. Plan longer journeys carefully.",
+          "Tyre Wear: EVs can be heavy on tyres due to instant torque, so check tyre condition and alignment."
+        ],
+        "runningCosts": "Running a Gen 1 Nissan Leaf is incredibly cheap, especially if you charge at home on a smart tariff. On a standard home rate (24.5p/kWh), it's about 6.8p/mile, costing around £684 per year for 10,000 miles. If you can get an Octopus Go or Intelligent Octopus smart EV tariff (around 9p/kWh overnight), this drops to a super-low 2.5p/mile, costing only about £251 per year for 10,000 miles – a saving of over £400! Public rapid chargers are much more expensive (19.4-23.6p/mile), so try to avoid relying on them. Road tax (VED) is currently free for EVs until April 2025. After that, it will be £195 per year. Insurance group for a 2016 Acenta is typically low, around group 21-23, making it relatively affordable to insure.",
+        "alternatives": [
+          "Renault Zoe (52kWh)",
+          "VW e-Up!",
+          "Hyundai Ioniq Electric (28kWh)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £4,500 for a 2016 Nissan Leaf Acenta with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 45,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing",
-          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
-          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing",
+          "✅ EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "⚠️ Air-cooled battery — high degradation risk, battery health check essential"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "16-inch steel wheels",
-            "Manual air conditioning",
-            "CD player with Bluetooth",
-            "Front and rear electric windows"
-          ],
           "name": "Visia",
           "priceNew": 21000,
-          "priceUsed": 5800
+          "priceUsed": 3800,
+          "features": [
+            "Air conditioning",
+            "Basic infotainment system",
+            "Electric windows"
+          ]
         },
         {
-          "features": [
-            "16-inch alloy wheels",
-            "NissanConnect EV infotainment with navigation",
-            "Reversing camera",
-            "Automatic climate control",
-            "Cruise control"
-          ],
           "name": "Acenta",
           "priceNew": 23000,
-          "priceUsed": 6800
+          "priceUsed": 4500,
+          "features": [
+            "Reversing camera",
+            "Cruise control",
+            "NissanConnect EV telematics",
+            "16-inch alloy wheels",
+            "Automatic headlights and wipers"
+          ]
         },
         {
-          "features": [
-            "17-inch alloy wheels",
-            "Leather seats",
-            "LED headlights",
-            "Bose audio system",
-            "360-degree Around View Monitor"
-          ],
           "name": "Tekna",
-          "priceNew": 25000,
-          "priceUsed": 7800
+          "priceNew": 26000,
+          "priceUsed": 5200,
+          "features": [
+            "Leather seats",
+            "Bose sound system",
+            "360-degree Around View Monitor camera",
+            "LED headlights",
+            "Heated seats and steering wheel"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 900,
         "curve": [
           {
-            "percentage": 100,
-            "value": 6800,
-            "year": "2026"
-          },
-          {
-            "percentage": 80.9,
-            "value": 5500,
-            "year": "2027"
-          },
-          {
-            "percentage": 66.2,
+            "year": "2026",
             "value": 4500,
-            "year": "2028"
+            "percentage": 0
           },
           {
-            "percentage": 55.9,
-            "value": 3800,
-            "year": "2029"
+            "year": "2027",
+            "value": 4000,
+            "percentage": 10.77
           },
           {
-            "percentage": 47.1,
-            "value": 3200,
-            "year": "2030"
+            "year": "2028",
+            "value": 3600,
+            "percentage": 20
+          },
+          {
+            "year": "2029",
+            "value": 3250,
+            "percentage": 27.69
+          },
+          {
+            "year": "2030",
+            "value": 3000,
+            "percentage": 33.85
           }
         ],
-        "sweetSpotReasoning": "The Nissan Leaf Gen 1 has already experienced its steepest depreciation curve. By 2026, a 2016 model will be 10 years old, and its value will be largely dictated by its battery health rather than age alone. The 'sweet spot' for buying is now, as you're getting it after the major value drops. However, future depreciation will continue, albeit at a slower rate, as battery technology advances and newer EVs become more affordable. The main risk to future value is significant battery degradation.",
-        "totalValueLostPercent": 52.9
+        "totalValueLostPercent": 80,
+        "annualProjectedLoss": 375,
+        "sweetSpotReasoning": "Buying a Gen 1 Nissan Leaf around the 2016 model year means you're getting a car that has already taken the biggest hit in depreciation. While newer EVs continue to drop in value, the older Leaf's value is stabilising, making it a relatively low-risk purchase in terms of future depreciation, assuming you buy one with good battery health. You're essentially buying at the bottom of the curve for a usable EV."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 6995,
-          "source": "AutoTrader",
-          "title": "2016 Nissan Leaf 24kWh Acenta 5dr Auto",
-          "url": "https://www.autotrader.co.uk/car-details/2026xxxxxxxxx"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 7250,
-          "source": "Motors.co.uk Dealer",
-          "title": "Nissan Leaf 24kWh Acenta (SOH 80%)",
-          "url": "https://www.motors.co.uk/car-details/2026xxxxxxxxx"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 51000,
-          "price": 6490,
-          "source": "Independent Dealer",
-          "title": "2016 Nissan Leaf 24kWh Acenta - Low Miles",
-          "url": "https://www.cargurus.co.uk/car-details/2026xxxxxxxxx"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 45,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing",
-          "\u2705 EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
-          "\u26a0\ufe0f Air-cooled battery \u2014 high degradation risk, battery health check essential"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing",
+          "✅ EV battery data: 24kWh, air-cooled, 4.2%/yr degradation",
+          "⚠️ Air-cooled battery — high degradation risk, battery health check essential"
         ]
       }
     }

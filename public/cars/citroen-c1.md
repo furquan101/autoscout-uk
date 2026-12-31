@@ -1,6 +1,6 @@
 # Citroen C1 — Used Car Buying Guide
 
-AutoScout's analysis of the Citroen C1 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Citroen C1 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/citroen-c1
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/citroen-c1
 - **Ideal trim**: Flair
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £8,424
+- **Target price**: £5,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Citroen C1 is a fantastic little city car, especially if you're looking for 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2020 Citroen C1 Flair with around 30-50k miles should be around £8,424. This is a really competitive price for a reliable, modern city car. Prices have softened a bit since the pandemic peaks, so now's a good time to buy one of these.
+As a rough estimate, a 2020 Citroen C1 Flair with around 30-50k miles should be around £5,750. This is a really competitive price for a reliable, modern city car. Prices have softened a bit since the pandemic peaks, so now's a good time to buy one of these.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running costs for a C1 are super low. You're looking at about 11p per mile for f
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Feel | £10,500 | £7,500 | DAB radio; Bluetooth; Electric front windows |
-| Flair | £12,000 | £8,424 | 7-inch touchscreen with Apple CarPlay/Android Auto; Reversing camera; 15-inch alloy wheels |
-| Origins | £13,000 | £8,900 | Unique 'Origins' styling pack; Specific interior trim; Automatic air conditioning |
+| Feel | £10,500 | £5,100 | DAB radio; Bluetooth; Electric front windows |
+| Flair | £12,000 | £5,750 | 7-inch touchscreen with Apple CarPlay/Android Auto; Reversing camera; 15-inch alloy wheels |
+| Origins | £13,000 | £6,050 | Unique 'Origins' styling pack; Specific interior trim; Automatic air conditioning |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £8,424 | 100% |
-| 2027 | £7,581 | 90% |
-| 2028 | £6,900 | 82% |
-| 2029 | £6,350 | 75% |
-| 2030 | £5,900 | 70% |
+| 2026 | £5,750 | 100% |
+| 2027 | £5,150 | 90% |
+| 2028 | £4,700 | 82% |
+| 2029 | £4,350 | 75% |
+| 2030 | £4,050 | 70% |
 
 Buying a 3-4 year old C1 like this 2020 model means you've let the first owner take the biggest hit on depreciation. City cars like the C1 tend to hold their value quite well after the initial drop, especially given their low running costs and high demand. You're getting a car that's still relatively modern but at a much more affordable price point, and it won't lose value as quickly as a brand new one.
 
-Total value lost since new: 30%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

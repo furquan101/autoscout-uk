@@ -1,6 +1,6 @@
 # Ford Galaxy — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Galaxy on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Galaxy on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-galaxy
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-galaxy
 - **Target mileage**: 30,000
 –50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,980
+- **Target price**: £15,500
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Ford Galaxy is a fantastic choice if you need serious space and practicality
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a well-maintained 2020 Ford Galaxy Titanium with around 30,000-50,000 miles should realistically sell for around £18,980. You might find slightly cheaper Zetec models or pay a bit more for a higher-spec Vignale or lower mileage example, but this is a good target price for a balanced deal.
+As a rough estimate, a well-maintained 2020 Ford Galaxy Titanium with around 30,000-50,000 miles should realistically sell for around £15,500. You might find slightly cheaper Zetec models or pay a bit more for a higher-spec Vignale or lower mileage example, but this is a good target price for a balanced deal.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 2.0 TDCi diesel, expect fuel costs of around 14-16 pence per mile, dependi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Zetec | £30,000 | £16,500 | 17-inch alloy wheels; Ford SYNC 3 infotainment with 8-inch touchscreen; DAB radio |
-| Titanium | £33,000 | £18,980 | All Zetec features plus:; 17-inch alloy wheels (different design); Satellite navigation |
-| Vignale | £38,000 | £21,500 | All Titanium features plus:; 18-inch alloy wheels; Leather upholstery |
+| Zetec | £30,000 | £13,450 | 17-inch alloy wheels; Ford SYNC 3 infotainment with 8-inch touchscreen; DAB radio |
+| Titanium | £33,000 | £15,500 | All Zetec features plus:; 17-inch alloy wheels (different design); Satellite navigation |
+| Vignale | £38,000 | £17,550 | All Titanium features plus:; 18-inch alloy wheels; Leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,980 | 0% |
-| 2027 | £16,900 | 11% |
-| 2028 | £15,400 | 9% |
-| 2029 | £14,200 | 8% |
-| 2030 | £13,100 | 8% |
+| 2026 | £15,500 | 0% |
+| 2027 | £13,800 | 11% |
+| 2028 | £12,600 | 9% |
+| 2029 | £11,600 | 8% |
+| 2030 | £10,700 | 8% |
 
 Buying a 3-4 year old Ford Galaxy like a 2020 model means you're past the steepest part of its depreciation curve. The initial big drop in value has already happened, so while it will continue to depreciate, the rate will be much slower, making it a smarter financial move than buying new.
 
-Total value lost since new: 31%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

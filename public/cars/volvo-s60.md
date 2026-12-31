@@ -1,6 +1,6 @@
 # Volvo S60 — Used Car Buying Guide
 
-AutoScout's analysis of the Volvo S60 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volvo S60 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volvo-s60
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volvo-s60
 - **Ideal trim**: Momentum Pro
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £19,884
+- **Target price**: £21,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volvo S60 is a fantastic choice if you're looking for a stylish, safe, and c
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Volvo S60 Momentum Pro B4 with 30,000-50,000 miles typically sells for around £19,884. This is a very competitive price for a car of this calibre, especially considering its original new price. You're getting a lot of car for your money, having absorbed the steepest part of its depreciation curve.
+As a rough estimate, a 2021 Volvo S60 Momentum Pro B4 with 30,000-50,000 miles typically sells for around £21,500. This is a very competitive price for a car of this calibre, especially considering its original new price. You're getting a lot of car for your money, having absorbed the steepest part of its depreciation curve.
 
 ## Which trim to buy
 
@@ -47,19 +47,19 @@ For a 2021 Volvo S60 B4 Mild Hybrid Petrol, you're looking at decent running cos
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Momentum | £37,500 | £19,000 | 17-inch alloy wheels; LED headlights; Sensus Connect infotainment with 9-inch touchscreen |
-| R-Design | £40,500 | £22,500 | 18-inch alloy wheels; Sportier exterior styling (bumpers, grille); Sports seats with Nappa leather/textile upholstery |
-| Inscription | £42,500 | £24,000 | 19-inch alloy wheels; Chrome exterior trim; Nappa leather upholstery |
+| Momentum | £37,500 | £20,550 | 17-inch alloy wheels; LED headlights; Sensus Connect infotainment with 9-inch touchscreen |
+| R-Design | £40,500 | £24,350 | 18-inch alloy wheels; Sportier exterior styling (bumpers, grille); Sports seats with Nappa leather/textile upholstery |
+| Inscription | £42,500 | £25,950 | 19-inch alloy wheels; Chrome exterior trim; Nappa leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £19,884 | 100% |
-| 2027 | £17,700 | 89% |
-| 2028 | £16,100 | 81% |
-| 2029 | £14,800 | 74% |
-| 2030 | £13,700 | 69% |
+| 2026 | £21,500 | 100% |
+| 2027 | £19,150 | 89% |
+| 2028 | £17,400 | 81% |
+| 2029 | £16,000 | 74% |
+| 2030 | £14,800 | 69% |
 
 Buying a 3-4 year old Volvo S60 like the 2021 model means you've bypassed the steepest part of its depreciation. New cars lose a huge chunk of their value in the first few years. By buying used, you're getting a premium car at a significantly reduced price, and its future depreciation will be much slower, making it a smarter long-term investment.
 

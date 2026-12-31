@@ -34,9 +34,9 @@
         "idealTrim": "S or SE D200",
         "maxOwners": 2,
         "modelReasoning": "The Range Rover Velar, specifically the L560 generation from 2017 onwards, is a fantastic choice if you're looking for a stylish, luxurious, and comfortable SUV that stands out from the crowd. It offers a sleek design, a high-quality interior, and a refined driving experience that feels very premium. Opting for a 2021 model is a smart move because it's past the initial depreciation hit and any early build niggles would likely have been addressed. It also benefits from the updated Pivi Pro infotainment system, which, while sometimes a bit buggy, is a significant improvement over earlier versions. It's a great blend of modern features and value.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Range Rover Velar S D200 with around 30,000-50,000 miles typically sells for around \u00a325,990. This price reflects the significant depreciation from new, making it a much more accessible luxury SUV. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Higher trims like SE or HSE will naturally command a bit more.",
+        "priceAnalysis": "As a rough estimate, a 2021 Range Rover Velar S D200 with around 30,000-50,000 miles typically sells for around \u00a323,500. This price reflects the significant depreciation from new, making it a much more accessible luxury SUV. Prices can vary by a few thousand pounds depending on specific mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Higher trims like SE or HSE will naturally command a bit more.",
         "runningCosts": "Running a 2021 Velar D200 involves a few key costs. Fuel will be around 23-25 pence per mile, assuming current diesel prices and its combined 41-44 mpg. Road tax (VED) for a 2021 diesel registered after April 2017 is \u00a3180 per year, plus the \u00a3390 premium car supplement for 5 years from its second year of registration (if new price was over \u00a340k). So, expect to pay \u00a3570 annually for the first few years, then \u00a3180. Insurance can be on the higher side due to it being a premium SUV, so always get quotes. Servicing costs are also typical for a luxury brand.",
-        "targetPrice": 25990,
+        "targetPrice": 23500,
         "trimReasoning": "The 'S' or 'SE' D200 trims offer the best value for money. The 'S' trim provides a great level of standard equipment, including leather seats, the Pivi Pro infotainment system, and LED headlights, giving you that luxury feel without breaking the bank. The 'SE' steps it up with features like Matrix LED headlights, a larger Pivi Pro screen, and an upgraded Meridian sound system, which are nice-to-haves but don't drastically increase the price compared to the top-tier 'HSE'. The D200 diesel engine is a good balance of power and fuel efficiency for everyday driving and longer journeys, making it a practical choice for many buyers."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "S D200",
           "priceNew": 48000,
-          "priceUsed": 25990
+          "priceUsed": 23500
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "SE D200",
           "priceNew": 52000,
-          "priceUsed": 28500
+          "priceUsed": 25750
         },
         {
           "features": [
@@ -84,35 +84,35 @@
           ],
           "name": "HSE D200",
           "priceNew": 58000,
-          "priceUsed": 32000
+          "priceUsed": 28950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2122.5,
+        "annualProjectedLoss": 1925,
         "curve": [
           {
             "percentage": 100,
-            "value": 25990,
+            "value": 23500,
             "year": "2026"
           },
           {
             "percentage": 90.4,
-            "value": 23500,
+            "value": 21250,
             "year": "2027"
           },
           {
             "percentage": 80.8,
-            "value": 21000,
+            "value": 19000,
             "year": "2028"
           },
           {
             "percentage": 73.1,
-            "value": 19000,
+            "value": 17200,
             "year": "2029"
           },
           {
             "percentage": 67.3,
-            "value": 17500,
+            "value": 15800,
             "year": "2030"
           }
         ],
@@ -124,7 +124,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 25495,
+          "price": 23050,
           "source": "AutoTrader",
           "title": "2021 Land Rover Range Rover Velar 2.0 D200 S Auto 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 28990,
+          "price": 26200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Land Rover Range Rover Velar 2.0 D200 SE Auto 4WD Euro 6 (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234567"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 24990,
+          "price": 22600,
           "source": "Independent Dealer",
           "title": "2021 Land Rover Range Rover Velar 2.0 D200 S Auto 5dr Diesel SUV",
           "url": "https://www.cargurus.co.uk/car-details/202101011234567"

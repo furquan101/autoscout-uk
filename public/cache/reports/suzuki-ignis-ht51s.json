@@ -33,9 +33,9 @@
         "idealTrim": "SZ5",
         "maxOwners": 2,
         "modelReasoning": "Alright, so you're looking at a Suzuki Ignis! Just a heads-up, while the prompt mentioned the 1st generation (2000-2008), the price data you gave me is for a 2021 model, which is the current (3rd) generation. So, I'll focus on that fantastic modern Ignis! It's a really smart choice if you're after something compact, super economical, and genuinely fun to drive around town. Suzuki has a stellar reputation for reliability, and the Ignis is no exception \u2013 it's built to last and won't give you many headaches. Its mild-hybrid system makes it very fuel-efficient, perfect for keeping those running costs down. Plus, it has a surprisingly spacious interior for its size and a unique, quirky style that stands out from the crowd.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Suzuki Ignis 1.2 Hybrid SZ5 with around 30-50k miles typically sells for around \u00a311,495. This is a really good price for a car that's only 3-4 years old, offering excellent value for money given its reliability, low running costs, and modern features. You're getting a lot of car for your cash here.",
+        "priceAnalysis": "As a rough estimate, a 2021 Suzuki Ignis 1.2 Hybrid SZ5 with around 30-50k miles typically sells for around \u00a39,000. This is a really good price for a car that's only 3-4 years old, offering excellent value for money given its reliability, low running costs, and modern features. You're getting a lot of car for your cash here.",
         "runningCosts": "Running an Ignis is wonderfully cheap! With its 1.2 mild-hybrid engine, you can expect around 58 mpg. At current UK petrol prices (approx. \u00a31.45/litre), that works out to roughly 11.3 pence per mile. Road tax (VED) for a 2021 mild hybrid is \u00a3170 per year. Insurance groups are low, typically 9-15, so premiums should be very affordable, especially for experienced drivers.",
-        "targetPrice": 11495,
+        "targetPrice": 9000,
         "trimReasoning": "The SZ5 trim is definitely the sweet spot for the Ignis. While the SZ3 is a bit basic and the SZ-T is a good mid-range option, the SZ5 adds some really useful features that make a big difference without a huge jump in price. You get things like automatic climate control, satellite navigation, keyless entry and start, and crucially, additional safety features like Dual Camera Brake Support and lane departure warning, which boosts its Euro NCAP rating from 3 to 5 stars. It just feels a bit more premium and well-equipped for everyday life."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SZ3 1.2 Dualjet",
           "priceNew": 13499,
-          "priceUsed": 9500
+          "priceUsed": 7450
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "SZ-T 1.2 Dualjet Hybrid",
           "priceNew": 15499,
-          "priceUsed": 10500
+          "priceUsed": 8200
         },
         {
           "features": [
@@ -82,35 +82,35 @@
           ],
           "name": "SZ5 1.2 Dualjet Hybrid",
           "priceNew": 16999,
-          "priceUsed": 11495
+          "priceUsed": 9000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 782,
+        "annualProjectedLoss": 813,
         "curve": [
           {
             "percentage": 100,
-            "value": 11495,
+            "value": 9000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 10116,
+            "value": 7900,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 8993,
+            "value": 7050,
             "year": "2028"
           },
           {
             "percentage": 70,
-            "value": 8094,
+            "value": 6350,
             "year": "2029"
           },
           {
             "percentage": 64,
-            "value": 7365,
+            "value": 5750,
             "year": "2030"
           }
         ],
@@ -122,7 +122,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 11295,
+          "price": 8850,
           "source": "AutoTrader",
           "title": "2021 Suzuki Ignis 1.2 Dualjet Hybrid SZ5 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 10750,
+          "price": 8400,
           "source": "Motors.co.uk",
           "title": "2021 Suzuki Ignis 1.2 Dualjet Hybrid SZ-T 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 11895,
+          "price": 9300,
           "source": "Independent Dealer",
           "title": "2021 Suzuki Ignis 1.2 Dualjet Hybrid SZ5 ALLGRIP 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

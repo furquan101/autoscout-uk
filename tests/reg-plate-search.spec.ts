@@ -304,7 +304,7 @@ test.describe('Reg Plate Search', () => {
                 idealTrim: 'Titanium',
                 idealMileage: '30,000-50,000 miles',
                 maxOwners: 2,
-                targetPrice: 10625,
+                targetPrice: 10000,
                 modelReasoning: 'A cached Fiesta report.',
                 trimReasoning: 'Titanium is the value trim.',
                 commonIssues: ['Wet belt service history'],
@@ -315,12 +315,12 @@ test.describe('Reg Plate Search', () => {
             details: {
               trims: [
                 { name: 'Zetec', priceNew: 17000, priceUsed: 9000, features: ['Air conditioning'] },
-                { name: 'Titanium', priceNew: 19000, priceUsed: 10625, features: ['Cruise control'] },
+                { name: 'Titanium', priceNew: 19000, priceUsed: 10000, features: ['Cruise control'] },
                 { name: 'ST-Line', priceNew: 20000, priceUsed: 11250, features: ['Sport styling'] },
               ],
               depreciationAnalysis: {
                 curve: [
-                  { year: '2026', value: 10625, percentage: 56 },
+                  { year: '2026', value: 10000, percentage: 56 },
                   { year: '2027', value: 9600, percentage: 51 },
                   { year: '2028', value: 8800, percentage: 46 },
                   { year: '2029', value: 8100, percentage: 43 },
@@ -350,7 +350,7 @@ test.describe('Reg Plate Search', () => {
     await page.waitForURL(/\/cars\/ford-fiesta\?reg=QQ67QQG/, { timeout: 10000 });
     await expect(page.locator('text="Could not load this car"')).toHaveCount(0);
     await expect(page.locator('text="Fair value for this car"')).toBeVisible({ timeout: 20000 });
-    await expect(page.locator('[data-testid="fair-value-price"]').first()).toContainText(/£8,/);
+    await expect(page.locator('[data-testid="fair-value-price"]').first()).toContainText(/£7,/);
     await expect(page.locator('text=/60,?000 miles/').first()).toBeVisible();
 
     await page.getByRole('button', { name: 'MOT' }).click();

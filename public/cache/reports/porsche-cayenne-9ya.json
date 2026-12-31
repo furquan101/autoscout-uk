@@ -34,9 +34,9 @@
         "idealTrim": "Platinum Edition",
         "maxOwners": 2,
         "modelReasoning": "The Porsche Cayenne Gen 3 (2017-present) is a fantastic choice if you're looking for a luxury SUV that truly drives like a sports car. It offers a brilliant blend of performance, comfort, and practicality, making it great for families but also a joy on a twisty road. The 2021 model year is a sweet spot because it's had a few years to iron out any early production kinks, benefits from modern tech, and has taken a significant chunk of its initial depreciation hit, offering great value compared to new.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Porsche Cayenne E-Hybrid Platinum Edition with around 30-50k miles typically sells for around \u00a347,685. This price reflects a good balance of age, mileage, and features, offering excellent value for a premium SUV that was significantly more expensive new. Prices can vary by a few thousand pounds depending on specific options, condition, and seller type.",
+        "priceAnalysis": "As a rough estimate, a 2021 Porsche Cayenne E-Hybrid Platinum Edition with around 30-50k miles typically sells for around \u00a341,500. This price reflects a good balance of age, mileage, and features, offering excellent value for a premium SUV that was significantly more expensive new. Prices can vary by a few thousand pounds depending on specific options, condition, and seller type.",
         "runningCosts": "Running a Cayenne, even a hybrid, isn't cheap, but the E-Hybrid helps. For fuel, if you charge regularly at home on a cheap tariff like Octopus Go (around 7.5p/kWh), you could get 20-25 miles of electric range for about \u00a31.30-\u00a31.50 per charge, making short trips very economical (around 5-7p/mile). On longer journeys, when the battery is depleted, expect around 25-30 mpg from the petrol engine, which at \u00a31.50/litre (approx \u00a36.80/gallon) works out to roughly 24-28p per mile. Road tax for a 2021 Cayenne E-Hybrid (new price over \u00a340k) will be \u00a3195 per year from April 2025. Insurance is high, typically ranging from \u00a31,200 to \u00a32,500+ annually depending on your personal circumstances. Servicing is also premium, with specialist Porsche garages charging \u00a3600-\u00a31000+ for minor services and \u00a31200-\u00a32000+ for major ones.",
-        "targetPrice": 47685,
+        "targetPrice": 41500,
         "trimReasoning": "The Platinum Edition for the 2021 E-Hybrid is our top pick for value. It comes loaded with desirable features that were often optional extras on other trims, like 21-inch RS Spyder Design wheels, a panoramic roof, Bose Surround Sound, and upgraded sports seats. You get a fantastic blend of luxury, performance, and the efficiency benefits of the plug-in hybrid system, all for a price that's significantly less than a higher-performance 'S' or 'GTS' model, but with a much better spec than the base Cayenne."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "Cayenne (Base)",
           "priceNew": 65000,
-          "priceUsed": 42000
+          "priceUsed": 36550
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Cayenne E-Hybrid Platinum Edition",
           "priceNew": 75000,
-          "priceUsed": 47685
+          "priceUsed": 41500
         },
         {
           "features": [
@@ -87,35 +87,35 @@
           ],
           "name": "Cayenne S",
           "priceNew": 80000,
-          "priceUsed": 52000
+          "priceUsed": 45250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4273.5,
+        "annualProjectedLoss": 3725,
         "curve": [
           {
             "percentage": 100,
-            "value": 47685,
+            "value": 41500,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 41963,
+            "value": 36500,
             "year": "2027"
           },
           {
             "percentage": 80,
-            "value": 37767,
+            "value": 32850,
             "year": "2028"
           },
           {
             "percentage": 71,
-            "value": 33990,
+            "value": 29600,
             "year": "2029"
           },
           {
             "percentage": 64,
-            "value": 30591,
+            "value": 26600,
             "year": "2030"
           }
         ],
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48500,
-          "price": 46995,
+          "price": 40900,
           "source": "AutoTrader",
           "title": "2021 Porsche Cayenne E-Hybrid Platinum Edition Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 48250,
+          "price": 42000,
           "source": "Motors.co.uk",
           "title": "2021 Porsche Cayenne E-Hybrid Platinum Edition Tiptronic S",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 51000,
-          "price": 45999,
+          "price": 40050,
           "source": "Independent Dealer",
           "title": "2021 Porsche Cayenne E-Hybrid 3.0 V6 Platinum Edition Auto",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

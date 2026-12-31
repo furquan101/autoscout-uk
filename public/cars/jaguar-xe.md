@@ -1,6 +1,6 @@
 # Jaguar XE — Used Car Buying Guide
 
-AutoScout's analysis of the Jaguar XE on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jaguar XE on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jaguar-xe
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jaguar-xe
 - **Ideal trim**: R-Dynamic SE
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,500
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jaguar XE is a fantastic choice if you're looking for something a bit differ
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 3-4 year old Jaguar XE R-Dynamic SE D180 with around 30-50k miles typically sells for around £18,993. My target price of £18,500 reflects a good deal for a well-maintained 2020 model with average mileage, allowing a little room for negotiation.
+As a rough estimate, a 3-4 year old Jaguar XE R-Dynamic SE D180 with around 30-50k miles typically sells for around £14,750. My target price of £14,350 reflects a good deal for a well-maintained 2020 model with average mileage, allowing a little room for negotiation.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ For a 2.0D diesel model, fuel costs will be around 14p per mile, assuming diesel
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S | £30,000 | £16,500 | 8-inch Touch Pro infotainment; Leather upholstery; Cruise control |
-| R-Dynamic SE | £35,000 | £18,500 | R-Dynamic body styling; 18-inch alloy wheels; Heated leather sports seats |
-| R-Dynamic HSE | £40,000 | £21,000 | 20-inch alloy wheels; Windsor leather upholstery; Meridian sound system |
+| S | £30,000 | £12,800 | 8-inch Touch Pro infotainment; Leather upholstery; Cruise control |
+| R-Dynamic SE | £35,000 | £14,250 | R-Dynamic body styling; 18-inch alloy wheels; Heated leather sports seats |
+| R-Dynamic HSE | £40,000 | £16,300 | 20-inch alloy wheels; Windsor leather upholstery; Meridian sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,500 | 0% |
-| 2027 | £15,000 | 18.9% |
-| 2028 | £12,500 | 32.4% |
-| 2029 | £10,500 | 43.2% |
-| 2030 | £9,000 | 51.4% |
+| 2026 | £14,250 | 0% |
+| 2027 | £11,650 | 18.9% |
+| 2028 | £9,700 | 32.4% |
+| 2029 | £8,150 | 43.2% |
+| 2030 | £7,000 | 51.4% |
 
 The Jaguar XE tends to depreciate quite a bit in its first few years, which is great news for used buyers! By picking up a 3-4 year old model, you're letting the first owner take the biggest hit. While it will continue to lose value, the rate slows down significantly, meaning you'll get more stable ownership costs in terms of depreciation.
 
-Total value lost since new: 51.4%.
+Total value lost since new: 59%.
 
 ## Alternatives to consider
 

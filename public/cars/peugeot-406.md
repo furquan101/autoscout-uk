@@ -1,6 +1,6 @@
 # Peugeot 406 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 406 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 406 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-406
 

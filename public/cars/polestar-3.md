@@ -1,6 +1,6 @@
 # Polestar 3 — Used Car Buying Guide
 
-AutoScout's analysis of the Polestar 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Polestar 3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/polestar-3
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/polestar-3
 
 ## What you should pay
 
-The Polestar 3 is a very new model, with deliveries only starting in late 2024. This means in February 2026, the oldest models available will be 2024 cars, making them only 1-2 years old. As such, the general 'typical 3-4yr old EV' price anchor of £45,000 doesn't apply here. New, a Polestar 3 Long Range Dual Motor starts around £75,900. After 1-2 years, premium EVs typically lose 20-30% of their value. We're estimating a 2024 model to be around £58,000-£60,000, reflecting this initial depreciation. Prices will be higher than average used EVs due to its premium positioning and recent market entry.
+The Polestar 3 is a very new model, with deliveries only starting in late 2024. This means in February 2026, the oldest models available will be 2024 cars, making them only 1-2 years old. As such, the general 'typical 3-4yr old EV' our estimated price of £49,000 doesn't apply here. New, a Polestar 3 Long Range Dual Motor starts around £75,900. After 1-2 years, premium EVs typically lose 20-30% of their value. We're estimating a 2024 model to be around £58,000-£60,000, reflecting this initial depreciation. Prices will be higher than average used EVs due to its premium positioning and recent market entry.
 
 ## Which trim to buy
 

@@ -1,6 +1,6 @@
 # BMW 2 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 2 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 2 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-2-series
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-2-series
 - **Ideal trim**: 218i M Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,845
+- **Target price**: £16,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW 2 Series, especially the Coupe or Gran Coupe, offers that classic BMW dr
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 BMW 218i Sport Coupe with 30,000-50,000 miles typically sells for around £15,845. This reflects a significant drop from new prices, making it a great time to buy. Expect to pay a bit more for M Sport trims (around £17,000-£18,000) and slightly less for SE models.
+As a rough estimate, a 2021 BMW 218i Sport Coupe with 30,000-50,000 miles typically sells for around £16,500. This reflects a significant drop from new prices, making it a great time to buy. Expect to pay a bit more for M Sport trims (around £17,700-£18,750) and slightly less for SE models.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a 218i Petrol will cost you around 13-14 pence per mile in fuel, assumin
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 218i SE | £27,000 | £14,000 | 16-inch alloy wheels; LED headlights; iDrive infotainment system |
-| 218i Sport | £29,000 | £15,845 | 17-inch alloy wheels; Sport seats; Sport leather steering wheel |
-| 218i M Sport | £31,500 | £17,500 | 18-inch M alloy wheels; M Sport suspension; M aerodynamic body styling |
+| 218i SE | £27,000 | £14,600 | 16-inch alloy wheels; LED headlights; iDrive infotainment system |
+| 218i Sport | £29,000 | £16,500 | 17-inch alloy wheels; Sport seats; Sport leather steering wheel |
+| 218i M Sport | £31,500 | £18,200 | 18-inch M alloy wheels; M Sport suspension; M aerodynamic body styling |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,845 | 100% |
-| 2027 | £13,468 | 85% |
-| 2028 | £11,448 | 72% |
-| 2029 | £9,731 | 61% |
-| 2030 | £8,271 | 52% |
+| 2026 | £16,500 | 100% |
+| 2027 | £14,000 | 85% |
+| 2028 | £11,900 | 72% |
+| 2029 | £10,150 | 61% |
+| 2030 | £8,600 | 52% |
 
 Buying a 2 Series at 3-5 years old means you've let the first owner take the biggest hit on depreciation. While it will continue to lose value, the curve flattens out significantly, offering better value retention for your ownership period compared to buying new or nearly new.
 
-Total value lost since new: 47.79%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

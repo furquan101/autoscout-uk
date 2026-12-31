@@ -1,6 +1,6 @@
 # Toyota bZ4X — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota bZ4X on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota bZ4X on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-bz4x
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-bz4x
 - **Ideal trim**: Motion
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £20,689
+- **Target price**: £23,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota bZ4X is a solid choice if you're looking for a reliable, practical el
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making cars like the bZ4X much more accessible. Our target price of around £20,689 for a 2022 Motion trim reflects the current market softening. While new prices were much higher, depreciation has made these nearly new models a great second-hand buy. This price point is competitive with other established EV rivals, especially considering Toyota's strong brand appeal and reliability.
+The used EV market has seen significant price adjustments recently, making cars like the bZ4X much more accessible. Our target price of around £23,500 for a 2022 Motion trim reflects the current market softening. While new prices were much higher, depreciation has made these nearly new models a great second-hand buy. This price point is competitive with other established EV rivals, especially considering Toyota's strong brand appeal and reliability.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an electric car like the bZ4X can be very cheap, especially if you charg
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Pure | £42,000 | £19,000 | 18-inch alloy wheels; 8-inch multimedia display; Reversing camera |
-| Motion | £45,000 | £20,689 | 20-inch alloy wheels; 12.3-inch multimedia display; Heated front seats |
-| Vision | £48,000 | £22,500 | 20-inch alloy wheels; 12.3-inch multimedia display; Heated and ventilated front seats |
+| Pure | £42,000 | £21,600 | 18-inch alloy wheels; 8-inch multimedia display; Reversing camera |
+| Motion | £45,000 | £23,500 | 20-inch alloy wheels; 12.3-inch multimedia display; Heated front seats |
+| Vision | £48,000 | £25,550 | 20-inch alloy wheels; 12.3-inch multimedia display; Heated and ventilated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £20,689 | 100% |
-| 2027 | £18,620 | 90% |
-| 2028 | £16,944 | 82% |
-| 2029 | £15,588 | 75% |
-| 2030 | £14,497 | 70% |
+| 2026 | £23,500 | 100% |
+| 2027 | £21,150 | 90% |
+| 2028 | £19,250 | 82% |
+| 2029 | £17,700 | 75% |
+| 2030 | £16,450 | 70% |
 
 The bZ4X has already taken a significant hit in depreciation from its new price, making a 2022 model a smart buy now. The steepest part of the depreciation curve is behind it. While EVs will continue to depreciate, buying a 3-4 year old model means you're getting it at a much more stable point, reducing your future losses compared to buying new or nearly new.
 
-Total value lost since new: 30%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

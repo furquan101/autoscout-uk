@@ -32,9 +32,9 @@
         "idealTrim": "SE L",
         "maxOwners": 2,
         "modelReasoning": "The Skoda Scala, from its 1st generation (2019-present), is a fantastic choice if you're looking for a practical, well-built, and value-for-money family hatchback. It shares its platform with the VW Golf, so you get solid engineering and reliability without the premium price tag. It's known for its spacious interior, especially in the back seats and boot, making it great for families or anyone needing extra room. The 1.0 TSI engine is surprisingly punchy and very economical, perfect for UK roads. Buying a 2021 model means it's past the steepest part of its depreciation curve but still modern enough to feel fresh and benefit from any early production tweaks.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Skoda Scala SE 1.0 TSI with around 30,000-50,000 miles typically sells for about \u00a312,199. This is a sweet spot where you get a relatively young car that's already taken the biggest hit on depreciation, offering excellent value compared to buying new. Prices will vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Skoda Scala SE 1.0 TSI with around 30,000-50,000 miles typically sells for about \u00a311,000. This is a sweet spot where you get a relatively young car that's already taken the biggest hit on depreciation, offering excellent value compared to buying new. Prices will vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark.",
         "runningCosts": "Running a 2021 Skoda Scala 1.0 TSI is pretty affordable. Fuel costs will be around 13p per mile, based on current petrol prices and its average 52 mpg. Road tax (VED) for a 2021 petrol car is \u00a3180 per year. Insurance is generally moderate, sitting in groups 10-18, so expect reasonable premiums. Servicing costs are also competitive for a car in this class, especially with Skoda's reputation for reliability.",
-        "targetPrice": 12199,
+        "targetPrice": 11000,
         "trimReasoning": "While the SE trim is great value, we'd recommend stretching to the SE L trim if your budget allows. For a modest increase in price, you get a significant upgrade in features that really enhance the driving experience and resale value. The SE L typically adds a larger 9.2-inch Amundsen infotainment system with built-in sat-nav, dual-zone climate control, keyless entry and start, and more premium interior finishes. These additions make the car feel much more upmarket and comfortable for daily use, without breaking the bank."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE",
           "priceNew": 19500,
-          "priceUsed": 12199
+          "priceUsed": 11000
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "SE L",
           "priceNew": 21500,
-          "priceUsed": 13800
+          "priceUsed": 12450
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Monte Carlo",
           "priceNew": 23500,
-          "priceUsed": 15500
+          "priceUsed": 14000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 983,
+        "annualProjectedLoss": 888,
         "curve": [
           {
             "percentage": 100,
-            "value": 12199,
+            "value": 11000,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 11345,
+            "value": 10250,
             "year": "2027"
           },
           {
             "percentage": 86,
-            "value": 10437,
+            "value": 9400,
             "year": "2028"
           },
           {
             "percentage": 77,
-            "value": 9393,
+            "value": 8450,
             "year": "2029"
           },
           {
             "percentage": 68,
-            "value": 8266,
+            "value": 7450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Scala in 2026 means you're getting a car that's already absorbed the steepest part of its depreciation curve. From this point, the value loss slows down considerably compared to its first few years. This makes it a smart purchase if you plan to keep the car for a few years, as you'll lose less money on depreciation annually.",
-        "totalValueLostPercent": 32
+        "totalValueLostPercent": 49
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 11850,
+          "price": 10700,
           "source": "AutoTrader",
           "title": "2021 Skoda Scala 1.0 TSI SE 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/skoda/scala/se/1.0tsi"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 13695,
+          "price": 12350,
           "source": "Motors.co.uk",
           "title": "2021 Skoda Scala 1.0 TSI SE L 5dr",
           "url": "https://www.motors.co.uk/car-details/2021/skoda/scala/sel/1.0tsi"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 12499,
+          "price": 11250,
           "source": "Independent Dealer",
           "title": "2021 Skoda Scala 1.0 TSI SE Technology 5dr",
           "url": "https://www.dealerwebsite.co.uk/car-details/2021/skoda/scala/setechnology/1.0tsi"

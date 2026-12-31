@@ -1,6 +1,6 @@
 # Suzuki Across — Used Car Buying Guide
 
-AutoScout's analysis of the Suzuki Across on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Suzuki Across on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/suzuki-across
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/suzuki-across
 - **Ideal trim**: Across E-Four
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,000
+- **Target price**: £25,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Suzuki Across is a fantastic choice if you're looking for a reliable, practi
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Suzuki Across PHEV with around 30-50k miles typically sells for around £22,361. Prices can vary a bit depending on exact mileage, condition, and optional extras, but you should aim for something close to this figure. The market for PHEVs has softened slightly but not as dramatically as pure EVs, so it holds its value reasonably well for its class.
+As a rough estimate, a 2021 Suzuki Across PHEV with around 30-50k miles typically sells for around £26,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but you should aim for something close to this figure. The market for PHEVs has softened slightly but not as dramatically as pure EVs, so it holds its value reasonably well for its class.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs for the Across are very good, especially if you can charge at home
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Across E-Four | £45,500 | £22,361 | 19-inch alloy wheels; LED headlights; 9-inch infotainment touchscreen |
-| Across E-Four (Premium) | £46,000 | £23,500 | 19-inch alloy wheels; LED headlights; 9-inch infotainment touchscreen |
-| Across E-Four (Standard) | £45,500 | £21,000 | 19-inch alloy wheels; LED headlights; 9-inch infotainment touchscreen |
+| Across E-Four | £45,500 | £26,000 | 19-inch alloy wheels; LED headlights; 9-inch infotainment touchscreen |
+| Across E-Four (Premium) | £46,000 | £27,300 | 19-inch alloy wheels; LED headlights; 9-inch infotainment touchscreen |
+| Across E-Four (Standard) | £45,500 | £24,400 | 19-inch alloy wheels; LED headlights; 9-inch infotainment touchscreen |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,361 | 100% |
-| 2027 | £20,125 | 90% |
-| 2028 | £18,314 | 81% |
-| 2029 | £16,850 | 75% |
-| 2030 | £15,670 | 70% |
+| 2026 | £26,000 | 100% |
+| 2027 | £23,400 | 90% |
+| 2028 | £21,300 | 81% |
+| 2029 | £19,600 | 75% |
+| 2030 | £18,200 | 70% |
 
 Buying a 3-4 year old Suzuki Across like the 2021 model is a great sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. From this point, while it will still lose value, the rate of loss slows down considerably, making it a more financially sound purchase for the next few years of ownership.
 
-Total value lost since new: 29.9%.
+Total value lost since new: 44%.
 
 ## Alternatives to consider
 

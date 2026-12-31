@@ -1,6 +1,6 @@
 # Audi A3 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a3
 - **Ideal trim**: S Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,641
+- **Target price**: £14,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A3 is a fantastic choice if you're looking for a premium hatchback with
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Audi A3 S Line 35 TFSI with around 30-50k miles should realistically be around £15,641. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate, especially if a car has been sitting on a forecourt for a while.
+As a rough estimate, a 2021 Audi A3 S Line 35 TFSI with around 30-50k miles should realistically be around £14,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Don't be afraid to negotiate, especially if a car has been sitting on a forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a petrol 35 TFSI, you can expect around 19-20p per mile in fuel costs based 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Technik | £24,000 | £13,500 | 16-inch alloy wheels; LED headlights; MMI Navigation Plus with 10.1-inch touchscreen |
-| Sport | £26,000 | £14,500 | 17-inch alloy wheels; Sport suspension; Sport seats |
-| S Line | £28,000 | £15,500 | 18-inch '5-arm dynamic' design alloy wheels; S Line body styling; LED headlights with dynamic rear indicators |
+| Technik | £24,000 | £12,750 | 16-inch alloy wheels; LED headlights; MMI Navigation Plus with 10.1-inch touchscreen |
+| Sport | £26,000 | £13,650 | 17-inch alloy wheels; Sport suspension; Sport seats |
+| S Line | £28,000 | £14,600 | 18-inch '5-arm dynamic' design alloy wheels; S Line body styling; LED headlights with dynamic rear indicators |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,641 | 100% |
-| 2027 | £14,546 | 93% |
-| 2028 | £13,528 | 86.5% |
-| 2029 | £12,446 | 79.6% |
-| 2030 | £11,450 | 73.2% |
+| 2026 | £14,750 | 100% |
+| 2027 | £13,700 | 93% |
+| 2028 | £12,750 | 86.5% |
+| 2029 | £11,750 | 79.6% |
+| 2030 | £10,800 | 73.2% |
 
 The Audi A3 generally holds its value well for a premium car, but the steepest depreciation happens in the first few years. Buying a 3-5 year old model like a 2021 car means you've let someone else take the biggest hit. From 2026 onwards, the depreciation curve flattens out, meaning you'll lose less money year-on-year compared to buying new or nearly new. This makes it a smart buy for long-term ownership.
 
-Total value lost since new: 27%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

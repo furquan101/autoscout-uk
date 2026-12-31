@@ -29,9 +29,9 @@
         "idealTrim": "F Sport",
         "maxOwners": 2,
         "modelReasoning": "The Lexus UX is a fantastic choice if you're looking for a premium, reliable, and fuel-efficient compact SUV. It offers a comfortable ride, a high-quality interior, and that legendary Lexus reliability means fewer headaches down the line. Being a hybrid, it's great for city driving with excellent fuel economy, and it still feels refined on longer journeys. It's a solid all-rounder that holds its value well.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Lexus UX 250h F-Sport with around 30,000-50,000 miles should be priced around \u00a316,390. This represents excellent value for a premium hybrid SUV that's already taken its biggest depreciation hit. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure or slightly below for a good deal.",
+        "priceAnalysis": "As a rough estimate, a 2021 Lexus UX 250h F-Sport with around 30,000-50,000 miles should be priced around \u00a319,750. This represents excellent value for a premium hybrid SUV that's already taken its biggest depreciation hit. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure or slightly below for a good deal.",
         "runningCosts": "Running a Lexus UX 250h is pretty economical. You can expect real-world fuel economy of around 48-55 mpg in mixed driving. With petrol currently around \u00a31.50 per litre, that works out to roughly 13-14 pence per mile, costing about \u00a31,300-\u00a31,400 for 10,000 miles a year. Road tax (VED) for a 2021 model is \u00a3165 annually. Insurance costs will vary, but expect to pay somewhere between \u00a3500-\u00a3800 a year depending on your personal circumstances. Servicing at a Lexus dealer can be a bit more expensive than mainstream brands, but its reliability often means fewer unexpected repair bills.",
-        "targetPrice": 16390,
+        "targetPrice": 19750,
         "trimReasoning": "The F-Sport trim hits a real sweet spot. You get all the core Lexus quality and hybrid efficiency, but with a sportier look thanks to unique styling elements, larger alloys, and a slightly firmer (but still comfortable) suspension setup. It also usually comes with a few extra tech goodies like a larger infotainment screen and heated seats, making it feel a bit more special without jumping to the top-tier Takumi price."
       },
       "dataConfidence": {
@@ -54,7 +54,7 @@
           ],
           "name": "UX",
           "priceNew": 29900,
-          "priceUsed": 14500
+          "priceUsed": 17450
         },
         {
           "features": [
@@ -66,7 +66,7 @@
           ],
           "name": "F Sport",
           "priceNew": 34500,
-          "priceUsed": 16390
+          "priceUsed": 19750
         },
         {
           "features": [
@@ -78,47 +78,47 @@
           ],
           "name": "Takumi",
           "priceNew": 39500,
-          "priceUsed": 18500
+          "priceUsed": 22300
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1372.5,
+        "annualProjectedLoss": 1650,
         "curve": [
           {
             "percentage": 0,
-            "value": 16390,
+            "value": 19750,
             "year": "2026"
           },
           {
             "percentage": 9.9,
-            "value": 14750,
+            "value": 17750,
             "year": "2027"
           },
           {
             "percentage": 9.9,
-            "value": 13300,
+            "value": 16050,
             "year": "2028"
           },
           {
             "percentage": 9.8,
-            "value": 12000,
+            "value": 14450,
             "year": "2029"
           },
           {
             "percentage": 9.1,
-            "value": 10900,
+            "value": 13150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Lexus UX means you're getting a car that's 3-4 years old, which is often the sweet spot for depreciation. The steepest drop in value has already occurred in its first few years, so you're buying it at a much more stable point on its depreciation curve. This means you'll lose less money when you eventually come to sell it compared to buying a newer model.",
-        "totalValueLostPercent": 33.5
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35500,
-          "price": 16500,
+          "price": 19900,
           "source": "AutoTrader",
           "title": "2021 Lexus UX 250h 2.0 F Sport E-CVT Euro 6 (s/s) 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021xxxxxxxxxxxxx"
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 40200,
-          "price": 15800,
+          "price": 19050,
           "source": "Motors.co.uk",
           "title": "2021 Lexus UX 250h 2.0 Premium E-CVT Euro 6 (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/2021xxxxxxxxxxxxx"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 45100,
-          "price": 18000,
+          "price": 21700,
           "source": "Independent Dealer",
           "title": "2021 Lexus UX 250h 2.0 Takumi E-CVT Euro 6 (s/s) 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/2021xxxxxxxxxxxxx"

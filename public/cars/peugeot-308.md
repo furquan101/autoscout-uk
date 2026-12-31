@@ -1,6 +1,6 @@
 # Peugeot 308 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 308 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 308 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-308
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-308
 - **Ideal trim**: GT Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,847
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Peugeot 308 is a stylish and comfortable hatchback that offers a good balanc
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Peugeot 308 GT Line 1.2 PureTech with around 30,000-50,000 miles typically sells for around £12,847. Prices can vary by £1,000-£1,500 depending on exact mileage, condition, and optional extras, but aim for this figure.
+As a rough estimate, a 2021 Peugeot 308 GT Line 1.2 PureTech with around 30,000-50,000 miles typically sells for around £14,250. Prices can vary by £1,000-£1,500 depending on exact mileage, condition, and optional extras, but aim for this figure.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 1.2 PureTech petrol, expect fuel costs of around £0.18 per mile (based on
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £22,000 | £8,500 | DAB radio; Bluetooth; Air conditioning |
-| Allure Premium | £24,500 | £10,000 | Connected 3D navigation; Front parking sensors; Reversing camera |
-| GT Line | £27,000 | £11,500 | Full LED headlights; Dynamic indicators; Sport front bumper |
+| Active Premium | £22,000 | £9,450 | DAB radio; Bluetooth; Air conditioning |
+| Allure Premium | £24,500 | £11,100 | Connected 3D navigation; Front parking sensors; Reversing camera |
+| GT Line | £27,000 | £12,750 | Full LED headlights; Dynamic indicators; Sport front bumper |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,847 | 0% |
-| 2027 | £11,300 | 12% |
-| 2028 | £10,100 | 21% |
-| 2029 | £9,100 | 29% |
-| 2030 | £8,300 | 35% |
+| 2026 | £14,250 | 0% |
+| 2027 | £12,550 | 12% |
+| 2028 | £11,200 | 21% |
+| 2029 | £10,100 | 29% |
+| 2030 | £9,200 | 35% |
 
 Buying a 3-5 year old Peugeot 308 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From this point, the depreciation curve flattens out significantly, meaning your car will hold onto its value much better over the next few years compared to buying new.
 
-Total value lost since new: 35.39%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

@@ -1,75 +1,75 @@
 # Peugeot 208 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 208 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 208 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-208
 
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: Allure Premium
-- **Target mileage**: 20,000–40,000 miles
+- **Ideal trim**: Allure
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,895
+- **Target price**: £10,500
 
 ## Why this model
 
-The Peugeot e-208 is a fantastic choice if you're looking for a stylish, compact electric car that's fun to drive. It stands out with its distinctive looks and modern interior, featuring Peugeot's i-Cockpit. It's well-suited for city driving and daily commutes, offering a decent real-world range for most needs. The liquid-cooled battery helps maintain its health and charging performance over time, which is a big plus for a used EV.
+The Peugeot 208 is a stylish and efficient supermini, perfect for city driving and comfortable enough for longer trips. It stands out with its distinctive looks and modern interior, making it feel a bit more premium than some rivals. It's a solid choice if you're looking for a car that's fun to drive and won't break the bank to run.
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Peugeot e-208 Allure Premium with around 30,000-50,000 miles typically sells for around £11,895. The used EV market has seen significant price adjustments recently, meaning you're buying after much of the initial depreciation has occurred, offering excellent value.
+As a rough estimate, expect to pay around £10,500 for a 2021 Peugeot 208 Allure with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The Allure Premium trim hits a sweet spot for value. It comes with a great set of features like the 3D i-Cockpit display, 17-inch alloy wheels, and automatic climate control, giving you a premium feel without jumping to the top-tier GT price. It's a noticeable step up from the entry-level Active Premium in terms of comfort and tech, making it the best bang for your buck.
+The Allure trim hits a sweet spot for value. It comes with a good amount of kit like a larger touchscreen, rear parking sensors, and automatic climate control, without pushing the price too high. You get a comfortable and well-equipped car without paying for the top-spec extras you might not need.
 
 ## What to check before you buy
 
-- Infotainment system can be prone to occasional glitches or freezing
-- Some owners report 12V battery drain issues, which can affect starting or charging initiation
-- Reduced range in very cold weather, typical for EVs but worth noting
-- Minor interior rattles or squeaks reported by a small number of owners
+- Timing belt degradation (wet belt) on 1.2 PureTech engines – ensure it's been inspected or replaced if due, as it runs in oil and can degrade.
+- Potential for carbon build-up in the engine, which can affect performance over time.
+- Some owners report occasional glitches with the infotainment system.
+- Check for any unusual noises from the suspension, especially over bumps.
 
 ## Running costs
 
-Running an e-208 can be incredibly cheap, especially if you charge at home. Using a standard home electricity rate (around 24.5p/kWh), you're looking at about 6.4p per mile, which works out to roughly £640 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs could drop to just 2.4p per mile, or about £235 a year for 10,000 miles – a saving of over £400! Road tax for EVs is free until April 2025, after which it will be £195 per year. Insurance costs are competitive for a supermini, but always get a personalised quote.
+This 1.2 PureTech petrol engine is generally affordable to run, offering a real-world 37-42 mpg. Road tax (VED) for a 2021 model is around £190 per year. Insurance groups typically range from 15-20, making it relatively affordable for most drivers. Overall, it's a budget-friendly car for daily use.
 
 ## Key stats
 
-- **Fuel Type**: Electric
-- **Horsepower**: 136 hp
-- **Mpg**: 3.8 mi/kWh (real-world)
-- **Reliability Score**: Good
-- **Safety Rating**: 4 Stars (5 with optional Safety Pack, Euro NCAP 2019)
+- **Mpg**: 37-42 mpg
+- **Horsepower**: 100 hp
+- **Safety Rating**: 4 stars (Euro NCAP)
+- **Reliability Score**: Average
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £29,000 | £10,500 | 7-inch touchscreen with DAB radio; Apple CarPlay/Android Auto; Rear parking sensors |
-| Allure Premium | £30,500 | £11,895 | Allure Premium features plus:; 17-inch 'Salamanca' alloy wheels; Peugeot i-Cockpit with 3D digital instrument display |
-| GT | £33,000 | £13,500 | Allure Premium features plus:; Full LED headlights with Smartbeam Assist; Adaptive Cruise Control (automatic models) |
+| Active Premium 1.2 PureTech 100 | £18,000 | £9,400 | 7-inch touchscreen; DAB radio; Apple CarPlay/Android Auto |
+| Allure 1.2 PureTech 100 | £20,000 | £10,500 | 7-inch touchscreen (upgraded interface); Rear parking sensors; Automatic climate control |
+| GT Line 1.2 PureTech 100 | £22,000 | £12,000 | 10-inch touchscreen; 3D i-Cockpit digital display; Full LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,895 | 100% |
-| 2027 | £10,500 | 88.2% |
-| 2028 | £9,200 | 77.3% |
-| 2029 | £8,000 | 67.3% |
-| 2030 | £7,000 | 58.9% |
+| 2026 | £10,500 | 0% |
+| 2027 | £9,600 | 8.7% |
+| 2028 | £8,750 | 16.9% |
+| 2029 | £7,950 | 24.2% |
+| 2030 | £7,300 | 30.6% |
 
-The Peugeot e-208 has already experienced significant depreciation from its new price, especially with the recent softening of the used EV market. Buying a 2021 model now means you're past the steepest part of its depreciation curve. While EVs will continue to lose value, the rate should be more gradual from this point, making it a relatively stable purchase in terms of future resale compared to buying new.
+The Peugeot 208, like many popular superminis, tends to hold its value relatively well after the initial steep drop. Buying a 3-4 year old model means you've bypassed the worst of the depreciation, and it should continue to offer decent resale value for the next few years, making it a smart buy.
 
-Total value lost since new: 41.15%.
+Total value lost since new: 30.6%.
 
 ## Alternatives to consider
 
-- Vauxhall Corsa-e
-- MG4
-- [Renault Zoe](https://autoscout.fyi/cars/renault-zoe.md)
+- [Ford Fiesta](https://autoscout.fyi/cars/ford-fiesta.md)
+- [Vauxhall Corsa](https://autoscout.fyi/cars/vauxhall-corsa.md)
+- [Renault Clio](https://autoscout.fyi/cars/renault-clio.md)
 
 ---
 

@@ -1,159 +1,129 @@
 {
   "carName": "Vauxhall Corsa",
   "slug": "vauxhall-corsa",
-  "generatedAt": "2026-03-24T15:43:59.335Z",
-  "expiresAt": "2026-09-03T21:18:17.128218Z",
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:35:30.702Z",
+  "expiresAt": "2027-04-02T16:35:30.702Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Vauxhall Corsa",
-      "year": 2020,
+      "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "75-130 hp (depending on engine)",
-        "mpg": "37-42 mpg",
-        "reliabilityScore": "Poor",
-        "safetyRating": "4-star Euro NCAP"
+        "mpg": "38-45 mpg",
+        "horsepower": "100 hp",
+        "safetyRating": "4-star Euro NCAP",
+        "reliabilityScore": "Good",
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Ford Fiesta (2018-2022)",
-          "Toyota Yaris Hybrid (2020-present)",
-          "Hyundai i20 (2020-present)"
-        ],
-        "bestValueYear": "2020",
-        "commonIssues": [
-          "Electrical gremlins (infotainment freezing, sensor failures, warning lights)",
-          "Timing chain wear (especially on older 1.0/1.4 engines, but check service history for all models)",
-          "Suspension component wear (bushes, springs, shock absorbers leading to knocking noises)",
-          "Steering rack issues (can be an expensive fix, listen for clunking or heavy steering)",
-          "Water pump leaks (leading to overheating if not caught early)",
-          "Manual gearbox crunchiness or premature failure (listen for grinding, especially in lower gears)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "SRi Nav",
+        "bestValueYear": "2021",
+        "idealTrim": "SE Premium",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "Honestly, mate, I'd strongly advise you to steer clear of the Vauxhall Corsa, especially if you're looking for a reliable and cost-effective used car in the UK. While they might seem cheap to buy, they're notorious for a range of persistent reliability issues that can quickly turn your bargain into a money pit. Owners frequently report electrical problems, from infotainment systems freezing to various sensor failures, which are frustrating and often costly to diagnose and fix. Mechanical issues like premature timing chain wear, suspension component failures, and even steering rack problems are also common. These aren't just minor annoyances; they can lead to significant repair bills. On top of that, Corsas tend to depreciate faster than many of their rivals, meaning you'll lose more money when you eventually come to sell it. There are simply much better, more dependable alternatives out there that will save you headaches and cash in the long run.",
-        "priceAnalysis": "The target price of around \u00a39,048 for a 3-4 year old Corsa might seem appealing, but it's crucial to factor in the high likelihood of expensive repairs. This isn't a car that holds its value well, and its poor reliability means you're buying into potential financial risk. Any savings on the initial purchase price can easily be wiped out by unexpected garage visits. It's a false economy, as the total cost of ownership, including depreciation and repairs, will likely be higher than a slightly more expensive but more reliable alternative.",
-        "runningCosts": "Beyond fuel (expect 37-42 mpg in real-world driving) and insurance, you absolutely need to budget a significant amount for potential repairs. Based on common faults, expect to put aside at least \u00a3500-\u00a31000 annually for unexpected maintenance or fixes. This is on top of standard servicing, tyres, and MOTs. Insurance can also be higher than some rivals due to its popularity with younger drivers.",
-        "targetPrice": 9048,
-        "trimReasoning": "If you absolutely *must* go for a Corsa, the 2020 model year (which is the F-generation) is generally a better bet than older E-generation models, as it benefits from a newer platform and engines (shared with Peugeot). The SRi Nav trim offers a decent balance of features like a touchscreen infotainment system, alloy wheels, and sportier styling without adding too much complexity that could lead to more electrical gremlins. It's not a 'problem-free' choice, but it's arguably the 'least bad' option within the Corsa range, offering a slightly more modern and refined experience than the basic SE, while still being prone to the general reliability issues of the model."
+        "targetPrice": 9000,
+        "modelReasoning": "The Vauxhall Corsa is a really popular choice in the UK, and for good reason! It's a fantastic little car for city driving and handles motorways well enough for longer trips. It's known for being pretty reliable, cheap to run, and easy to park. This generation (from 2019 onwards) also looks much sharper and comes with some decent tech, making it feel more modern than older Corsas.",
+        "trimReasoning": "The SE Premium trim hits a sweet spot for value. It comes with all the essentials like alloy wheels, a 7-inch touchscreen with Apple CarPlay and Android Auto, cruise control, and rear parking sensors. You get a good level of comfort and tech without paying extra for features you might not need, making it a smart buy on the used market.",
+        "commonIssues": [
+          "Some owners report minor infotainment glitches or software bugs, which can often be fixed with updates.",
+          "Keep an ear out for any unusual noises from the suspension, especially over bumps, though this isn't widespread.",
+          "Check all electricals, including windows and central locking, as occasional minor electrical gremlins have been noted."
+        ],
+        "runningCosts": "The 1.2T petrol engine is quite economical, typically giving you 38-45 mpg in real-world driving. Road tax (VED) for a 2021 model is around £190 per year. Insurance groups for the 1.2T SE Premium usually fall between 10-15, making it relatively affordable to insure for most drivers.",
+        "alternatives": [
+          "Ford Fiesta",
+          "Volkswagen Polo",
+          "Renault Clio"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £9,000 for a 2021 Vauxhall Corsa SE Premium with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "SE Premium",
+          "priceNew": 17000,
+          "priceUsed": 9000,
           "features": [
-            "7-inch touchscreen infotainment",
-            "DAB radio",
-            "Apple CarPlay/Android Auto",
+            "16-inch alloy wheels",
+            "7-inch touchscreen with Apple CarPlay/Android Auto",
             "Cruise control",
-            "LED headlights"
-          ],
-          "name": "SE",
-          "priceNew": 16440,
-          "priceUsed": 8500
-        },
-        {
-          "features": [
-            "17-inch alloy wheels",
-            "Sports seats",
-            "Black roof and mirrors",
             "Rear parking sensors",
-            "8-inch touchscreen with navigation"
-          ],
-          "name": "SRi Nav",
-          "priceNew": 18580,
-          "priceUsed": 9500
+            "LED headlights"
+          ]
         },
         {
+          "name": "SRi Premium",
+          "priceNew": 18500,
+          "priceUsed": 10150,
           "features": [
-            "17-inch bi-colour alloy wheels",
+            "17-inch black alloy wheels",
+            "Sportier exterior styling",
+            "Sports seats",
+            "LED front fog lights",
+            "Automatic climate control"
+          ]
+        },
+        {
+          "name": "Ultimate Nav",
+          "priceNew": 21000,
+          "priceUsed": 12450,
+          "features": [
+            "10-inch touchscreen with satellite navigation",
             "Heated front seats and steering wheel",
+            "Matrix LED headlights",
             "Keyless entry and start",
-            "Panoramic rear-view camera",
-            "Advanced safety features"
-          ],
-          "name": "Elite Nav",
-          "priceNew": 20110,
-          "priceUsed": 10500
+            "Advanced driver assistance systems"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1252.25,
         "curve": [
           {
-            "percentage": 0,
-            "value": 9048,
-            "year": "2026"
+            "year": "2026",
+            "value": 9000,
+            "percentage": 0
           },
           {
-            "percentage": 17,
-            "value": 7510,
-            "year": "2027"
+            "year": "2027",
+            "value": 8150,
+            "percentage": 9.37
           },
           {
-            "percentage": 31.1,
-            "value": 6233,
-            "year": "2028"
+            "year": "2028",
+            "value": 7350,
+            "percentage": 18.19
           },
           {
-            "percentage": 44.2,
-            "value": 5049,
-            "year": "2029"
+            "year": "2029",
+            "value": 6650,
+            "percentage": 25.96
           },
           {
-            "percentage": 55.4,
-            "value": 4039,
-            "year": "2030"
+            "year": "2030",
+            "value": 5950,
+            "percentage": 33.74
           }
         ],
-        "sweetSpotReasoning": "There isn't really a 'sweet spot' for buying a used Vauxhall Corsa in terms of depreciation. While the initial steep drop happens in the first few years, its poor reliability and high running costs mean that even a cheaper, older model carries significant financial risk. The ongoing repair costs will likely outweigh any savings from buying at a lower price point. It's a car that continues to lose value faster than many rivals, making it a poor long-term investment.",
-        "totalValueLostPercent": 55.4
+        "totalValueLostPercent": 47,
+        "annualProjectedLoss": 763,
+        "sweetSpotReasoning": "Buying a 3-4 year old Vauxhall Corsa like the 2021 model means you've already missed the steepest part of its depreciation curve. While it will continue to lose value, the annual loss in absolute pounds will be more manageable compared to buying new. It's a good sweet spot for getting a modern car at a significantly reduced price, with a slower rate of value loss going forward."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 45500,
-          "price": 8700,
-          "source": "AutoTrader",
-          "title": "2020 Vauxhall Corsa 1.2 SE 5dr Petrol",
-          "url": "https://www.autotrader.co.uk/car-details/search?make=Vauxhall&model=Corsa&year=2020&trim=SE"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38200,
-          "price": 9800,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Vauxhall Corsa 1.2 SRi Nav 5dr Petrol",
-          "url": "https://www.motors.co.uk/car-details/search?make=Vauxhall&model=Corsa&year=2021&trim=SRi%20Nav"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 52100,
-          "price": 9900,
-          "source": "Independent Dealer",
-          "title": "2020 Vauxhall Corsa 1.2 Elite Nav 5dr Petrol",
-          "url": "https://www.autotrader.co.uk/car-details/search?make=Vauxhall&model=Corsa&year=2020&trim=Elite%20Nav"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

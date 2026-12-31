@@ -1,6 +1,6 @@
 # BMW X1 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW X1 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW X1 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-x1
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-x1
 - **Ideal trim**: xDrive20d xLine
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £17,399
+- **Target price**: £18,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW X1 is a fantastic compact SUV, offering that premium BMW feel in a more 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 BMW X1 xDrive20d xLine with 30-50k miles typically sells for around £17,399. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. Always compare similar models and don't be afraid to negotiate.
+As a rough estimate, a 2021 BMW X1 xDrive20d xLine with 30-50k miles typically sells for around £18,250. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but this is a strong benchmark. Always compare similar models and don't be afraid to negotiate.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For the xDrive20d diesel, expect fuel costs of around 17p per mile. Road tax (VE
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| sDrive18i SE | £30,000 | £16,000 | Sat Nav; Rear Parking Sensors; DAB Radio |
-| xDrive20d xLine | £35,000 | £17,399 | xDrive All-Wheel Drive; Leather Seats; LED Headlights |
-| xDrive25e M Sport | £42,000 | £21,500 | Plug-in Hybrid Powertrain; M Sport Styling Package; Sport Seats |
+| sDrive18i SE | £30,000 | £16,800 | Sat Nav; Rear Parking Sensors; DAB Radio |
+| xDrive20d xLine | £35,000 | £18,250 | xDrive All-Wheel Drive; Leather Seats; LED Headlights |
+| xDrive25e M Sport | £42,000 | £22,550 | Plug-in Hybrid Powertrain; M Sport Styling Package; Sport Seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £17,399 | 0% |
-| 2027 | £15,500 | 10.9% |
-| 2028 | £14,000 | 9.7% |
-| 2029 | £12,800 | 8.6% |
-| 2030 | £11,800 | 7.8% |
+| 2026 | £18,250 | 0% |
+| 2027 | £16,250 | 10.9% |
+| 2028 | £14,700 | 9.7% |
+| 2029 | £13,450 | 8.6% |
+| 2030 | £12,400 | 7.8% |
 
 The initial steep depreciation from new has already occurred, making a 2021 model a good value proposition. While it will continue to depreciate, the rate slows down significantly after the first few years. You're buying it past its biggest drop, meaning you'll lose less money year-on-year compared to buying a newer model.
 
-Total value lost since new: 32.2%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

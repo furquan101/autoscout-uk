@@ -1,6 +1,6 @@
 # Skoda Superb — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Superb on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Superb on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-superb
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/skoda-superb
 - **Ideal trim**: SE Business
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,795
+- **Target price**: £14,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Skoda Superb is a fantastic choice if you're looking for a seriously spaciou
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Skoda Superb 2.0 TDI SE Business with around 30,000-50,000 miles typically sells for around £13,795. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a strong benchmark. You might find slightly cheaper examples from private sellers or slightly more expensive ones from main dealers with extended warranties.
+As a rough estimate, a 2021 Skoda Superb 2.0 TDI SE Business with around 30,000-50,000 miles typically sells for around £14,250. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a strong benchmark. You might find slightly cheaper examples from private sellers or slightly more expensive ones from main dealers with extended warranties.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 2.0 TDI diesel, you can expect decent fuel economy, typically around 40-45
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £25,000 | £12,000 | 8-inch touchscreen infotainment; DAB radio; Bluetooth |
-| SE Business | £27,000 | £13,795 | All SE features plus:; Amundsen satellite navigation; Front and rear parking sensors |
-| SportLine Plus | £35,000 | £17,500 | All SE Business features plus:; Sporty styling (black exterior details); Alcantara/leather upholstery |
+| SE | £25,000 | £12,400 | 8-inch touchscreen infotainment; DAB radio; Bluetooth |
+| SE Business | £27,000 | £14,250 | All SE features plus:; Amundsen satellite navigation; Front and rear parking sensors |
+| SportLine Plus | £35,000 | £18,100 | All SE Business features plus:; Sporty styling (black exterior details); Alcantara/leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,795 | 100% |
-| 2027 | £12,415 | 90% |
-| 2028 | £11,298 | 81.9% |
-| 2029 | £10,394 | 75.3% |
-| 2030 | £9,666 | 70.1% |
+| 2026 | £14,250 | 100% |
+| 2027 | £12,800 | 90% |
+| 2028 | £11,650 | 81.9% |
+| 2029 | £10,750 | 75.3% |
+| 2030 | £10,000 | 70.1% |
 
 The sweet spot for buying a used Skoda Superb is typically when it's 3-4 years old, as the initial steep depreciation has already occurred. A 2021 model fits this perfectly, offering a significant saving over new while still having plenty of life left and often benefiting from a good service history. Selling it after another 3-4 years means you'll still retain a reasonable percentage of its value, as the depreciation curve flattens out.
 
-Total value lost since new: 29.9%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

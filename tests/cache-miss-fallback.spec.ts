@@ -20,7 +20,7 @@ const staticReport = {
         idealTrim: 'S Line',
         idealMileage: '40,000-50,000 miles',
         maxOwners: 2,
-        targetPrice: 15641,
+        targetPrice: 14750,
         modelReasoning: 'A cached Audi A3 model report.',
         trimReasoning: 'S Line has the strongest used-market balance.',
         commonIssues: ['MMI glitches', 'Water pump failures'],
@@ -31,12 +31,12 @@ const staticReport = {
     details: {
       trims: [
         { name: 'Sport', priceNew: 28500, priceUsed: 14500, features: ['Virtual Cockpit'] },
-        { name: 'S Line', priceNew: 31000, priceUsed: 15641, features: ['Sport seats'] },
+        { name: 'S Line', priceNew: 31000, priceUsed: 14750, features: ['Sport seats'] },
         { name: 'Black Edition', priceNew: 33500, priceUsed: 17250, features: ['Black styling pack'] },
       ],
       depreciationAnalysis: {
         curve: [
-          { year: '2026', value: 15641, percentage: 50 },
+          { year: '2026', value: 14750, percentage: 50 },
           { year: '2027', value: 14400, percentage: 46 },
           { year: '2028', value: 13200, percentage: 43 },
           { year: '2029', value: 12100, percentage: 39 },

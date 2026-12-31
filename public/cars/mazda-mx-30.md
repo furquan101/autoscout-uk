@@ -1,6 +1,6 @@
 # Mazda MX-30 — Used Car Buying Guide
 
-AutoScout's analysis of the Mazda MX-30 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mazda MX-30 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mazda-mx-30
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mazda-mx-30
 - **Ideal trim**: GT Sport Tech
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,795
+- **Target price**: £18,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mazda MX-30 is a stylish and well-built electric crossover that offers a pre
 
 ## What you should pay
 
-The used EV market has seen significant adjustments, making cars like the MX-30 excellent value. Our verified price anchor of £9,795 for a 2022 Makoto (which is comparable to the GT Sport Tech trim) with 30-50k miles reflects this softening market. You'll find good examples in the £9,500-£11,000 range, depending on mileage and condition. Prices have fallen considerably from new, meaning you get a lot of car for your money now.
+The used EV market has seen significant adjustments, making cars like the MX-30 excellent value. Our estimated price of £18,250 for a 2022 Makoto (which is comparable to the GT Sport Tech trim) with 30-50k miles reflects this softening market. You'll find good examples in the £17,700-£20,500 range, depending on mileage and condition. Prices have fallen considerably from new, meaning you get a lot of car for your money now.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an MX-30 is generally very affordable. Home charging on a standard tarif
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE-L Lux | £30,495 | £8,500 | 8.8-inch infotainment system; Apple CarPlay/Android Auto; Rear parking sensors |
-| Sport Lux | £32,495 | £9,500 | Heated front seats; Power-adjustable driver's seat; Keyless entry |
-| GT Sport Tech | £34,495 | £10,200 | Bose 12-speaker sound system; 360-degree camera; Heated steering wheel |
+| SE-L Lux | £30,495 | £15,850 | 8.8-inch infotainment system; Apple CarPlay/Android Auto; Rear parking sensors |
+| Sport Lux | £32,495 | £17,700 | Heated front seats; Power-adjustable driver's seat; Keyless entry |
+| GT Sport Tech | £34,495 | £19,000 | Bose 12-speaker sound system; 360-degree camera; Heated steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,795 | 100% |
-| 2027 | £8,620 | 88% |
-| 2028 | £7,758 | 79% |
-| 2029 | £7,137 | 73% |
-| 2030 | £6,710 | 68% |
+| 2026 | £18,250 | 100% |
+| 2027 | £16,050 | 88% |
+| 2028 | £14,450 | 79% |
+| 2029 | £13,300 | 73% |
+| 2030 | £12,500 | 68% |
 
 Buying a 3-4 year old Mazda MX-30 like a 2022 model is a sweet spot because the steepest part of its depreciation curve has already passed. EVs, especially those with smaller batteries, have seen significant value drops in recent years. This means you're buying at a much lower price point, and while it will continue to depreciate, the annual percentage loss will be less severe than buying new or nearly new. You get a well-equipped car for a fraction of its original price.
 
-Total value lost since new: 31.5%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

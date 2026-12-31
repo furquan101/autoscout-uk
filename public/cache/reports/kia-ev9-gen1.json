@@ -32,9 +32,9 @@
         "idealTrim": "GT-Line",
         "maxOwners": 2,
         "modelReasoning": "The Kia EV9 is a fantastic choice if you're looking for a large, family-friendly electric SUV. It offers genuinely spacious seven-seat practicality, a long real-world range thanks to its large 99.8kWh liquid-cooled battery, and rapid DC charging capabilities up to 235kW. Kia's 7-year warranty provides excellent peace of mind, and the car is packed with cutting-edge technology and a premium feel. It's a bold statement on the road and a very comfortable cruiser for long journeys.",
-        "priceAnalysis": "Based on current UK market data for a 3-year-old mid-trim EV9 (2023 model in 2026), you should aim to pay around \u00a351,998. This price reflects the significant initial depreciation common with new EVs, making it a much more accessible option than buying new. The EV9's large 99.8kWh battery with active liquid cooling is a big plus, ensuring good battery health (expected ~91% SoH at 5 years) and consistent performance, which helps retain value compared to air-cooled alternatives.",
+        "priceAnalysis": "As a rough estimate, you should aim to pay around \u00a347,000. This price reflects the significant initial depreciation common with new EVs, making it a much more accessible option than buying new. The EV9's large 99.8kWh battery with active liquid cooling is a big plus, ensuring good battery health (expected ~91% SoH at 5 years) and consistent performance, which helps retain value compared to air-cooled alternatives.",
         "runningCosts": "Running an EV9 can be very cost-effective, especially if you can charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 9p/mile, which works out to around \u00a3902 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 3.3p/mile, or just \u00a3331 per year for 10,000 miles \u2013 a saving of over \u00a3570! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs can be higher for premium EVs, so always get a few quotes.",
-        "targetPrice": 51998,
+        "targetPrice": 47000,
         "trimReasoning": "The GT-Line trim hits the sweet spot for value. It comes with a powerful 378 hp all-wheel-drive setup, giving you excellent performance and traction. You'll get a lot of the premium features and styling cues of the top-spec GT-Line S, such as larger alloy wheels, advanced driver-assistance systems, and upgraded interior finishes, without paying the extra premium for features you might not necessarily need. It offers the best balance of luxury, performance, and practicality for the price."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Air",
           "priceNew": 65000,
-          "priceUsed": 48000
+          "priceUsed": 43400
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "GT-Line",
           "priceNew": 73000,
-          "priceUsed": 52000
+          "priceUsed": 47000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 76000,
-          "priceUsed": 55000
+          "priceUsed": 49700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4382,
+        "annualProjectedLoss": 3963,
         "curve": [
           {
             "percentage": 0,
-            "value": 51998,
+            "value": 47000,
             "year": "2026"
           },
           {
             "percentage": 12,
-            "value": 45750,
+            "value": 41350,
             "year": "2027"
           },
           {
             "percentage": 21,
-            "value": 41175,
+            "value": 37200,
             "year": "2028"
           },
           {
             "percentage": 28,
-            "value": 37470,
+            "value": 33850,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 34470,
+            "value": 31150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Kia EV9 around 3 years old (like a 2023 model in 2026) is the sweet spot. The steepest part of its depreciation curve has already occurred, meaning you're getting a nearly new car with most of its warranty remaining at a significantly reduced price. While it will continue to depreciate, the rate slows down, making it a more stable investment for the next few years.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 36
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 50995,
+          "price": 46100,
           "source": "AutoTrader",
           "title": "2023 Kia EV9 GT-Line 99.8kWh AWD",
           "url": "https://www.autotrader.co.uk/car-details/2023/kia-ev9-gt-line-awd"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42100,
-          "price": 47990,
+          "price": 43400,
           "source": "Motors.co.uk Dealer",
           "title": "2023 Kia EV9 Air 99.8kWh RWD",
           "url": "https://www.motors.co.uk/car-details/2023/kia-ev9-air-rwd"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 35000,
-          "price": 54999,
+          "price": 49700,
           "source": "Independent Dealer",
           "title": "2023 Kia EV9 GT-Line S 99.8kWh AWD",
           "url": "https://www.independentdealer.co.uk/car-details/2023/kia-ev9-gt-line-s-awd"

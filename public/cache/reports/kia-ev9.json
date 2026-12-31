@@ -29,9 +29,9 @@
         "idealTrim": "GT-Line",
         "maxOwners": 2,
         "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 Kia EV9 only arrived in the UK in late 2023/early 2024, so we have fewer MOT tests and less resale history than established brands. However, the EV9 is a fantastic choice for families needing space and range. It's got a striking design, a huge, practical interior with up to seven seats, and a very impressive real-world range. Kia's 7-year warranty gives great peace of mind, and its fast charging capabilities make longer trips much easier.",
-        "priceAnalysis": "The Kia EV9 is a very new model, so used examples are just starting to appear. Based on current market trends for large premium EVs and the provided anchor, a well-maintained 2024 GT-Line with around 10,000-20,000 miles should be around \u00a351,998. Due to its newness and the evolving EV market, expect a wider price range of \u00b120%, meaning prices could realistically be between \u00a341,598 and \u00a362,398 depending on condition, mileage, and specific options. This reflects the initial depreciation from new, but also its strong appeal and advanced tech. The 99.8kWh liquid-cooled battery is robust, with expected degradation of only ~1.8% per year, meaning a 2-year-old model should still have over 96% of its original capacity.",
+        "priceAnalysis": "The Kia EV9 is a very new model, so used examples are just starting to appear. Based on current market trends for large premium EVs and our estimated price, a well-maintained 2024 GT-Line with around 10,000-20,000 miles should be around \u00a347,000. Due to its newness and the evolving EV market, expect a wider price range of \u00b120%, meaning prices could realistically be between \u00a337,600 and \u00a356,400 depending on condition, mileage, and specific options. This reflects the initial depreciation from new, but also its strong appeal and advanced tech. The 99.8kWh liquid-cooled battery is robust, with expected degradation of only ~1.8% per year, meaning a 2-year-old model should still have over 96% of its original capacity.",
         "runningCosts": "Running an EV9 can be very cost-effective, especially if you can charge at home on a smart tariff. At a standard home rate (Ofgem cap 24.5p/kWh), you're looking at about 9p/mile, which is roughly \u00a3902 per year for 10,000 miles. However, with a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 3.3p/mile, costing only around \u00a3331 per year for 10,000 miles. That's a saving of over \u00a3570 a year! Road tax for EVs is currently free until April 2025, after which it will be \u00a3195 per year. Insurance will be on the higher side due to the car's value and performance, likely in the \u00a3800-\u00a31,500 range depending on your personal circumstances.",
-        "targetPrice": 51998,
+        "targetPrice": 47000,
         "trimReasoning": "The GT-Line trim offers a fantastic balance of luxury, technology, and value. It comes packed with features like advanced driver assistance, premium sound, and larger screens, without the top-tier price tag of the GT-Line S. You get most of the desirable upgrades that make the EV9 feel truly premium, making it the sweet spot for a used purchase."
       },
       "dataConfidence": {
@@ -55,7 +55,7 @@
           ],
           "name": "Air",
           "priceNew": 65000,
-          "priceUsed": 45000
+          "priceUsed": 40650
         },
         {
           "features": [
@@ -67,7 +67,7 @@
           ],
           "name": "GT-Line",
           "priceNew": 73000,
-          "priceUsed": 51998
+          "priceUsed": 47000
         },
         {
           "features": [
@@ -79,47 +79,47 @@
           ],
           "name": "GT-Line S",
           "priceNew": 76000,
-          "priceUsed": 55000
+          "priceUsed": 49700
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 4491,
+        "annualProjectedLoss": 4063,
         "curve": [
           {
             "percentage": 100,
-            "value": 51998,
+            "value": 47000,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 44198,
+            "value": 39950,
             "year": "2027"
           },
           {
             "percentage": 76.5,
-            "value": 39778,
+            "value": 35950,
             "year": "2028"
           },
           {
             "percentage": 70.4,
-            "value": 36596,
+            "value": 33100,
             "year": "2029"
           },
           {
             "percentage": 65.4,
-            "value": 34034,
+            "value": 30750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The EV9 is so new that the 'sweet spot' for buying used is just starting to emerge. Buying a 1-2 year old model (like a 2024 in 2026) means you let the first owner take the biggest hit of depreciation. While it will continue to depreciate, the initial steep drop has already occurred, offering better value for money compared to buying new.",
-        "totalValueLostPercent": 34.55
+        "totalValueLostPercent": 36
       },
       "listings": [
         {
           "condition": "Used",
           "location": "London",
           "mileage": 12000,
-          "price": 52500,
+          "price": 47450,
           "source": "AutoTrader",
           "title": "2024 Kia EV9 GT-Line 99.8kWh Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2024/kia-ev9-gt-line-london"
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 15000,
-          "price": 46000,
+          "price": 41600,
           "source": "Motors.co.uk Dealer",
           "title": "2024 Kia EV9 Air 99.8kWh Auto 5dr",
           "url": "https://www.motors.co.uk/car-details/2024/kia-ev9-air-manchester"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 9000,
-          "price": 54995,
+          "price": 49700,
           "source": "Independent Dealer",
           "title": "2024 Kia EV9 GT-Line S 99.8kWh Auto 5dr",
           "url": "https://www.independentdealer.co.uk/car-details/2024/kia-ev9-gt-line-s-birmingham"

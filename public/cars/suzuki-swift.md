@@ -1,6 +1,6 @@
 # Suzuki Swift — Used Car Buying Guide
 
-AutoScout's analysis of the Suzuki Swift on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Suzuki Swift on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/suzuki-swift
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/suzuki-swift
 - **Ideal trim**: SZ-T
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,711
+- **Target price**: £9,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Suzuki Swift is a fantastic choice if you're looking for a supermini that's 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old Suzuki Swift 1.2 Mild Hybrid SZ-T with around 30-50k miles typically sells for about £10,711. Prices have softened slightly from the pandemic peaks, making it a good time to buy. Expect to pay a bit more for lower mileage or premium colours, and a bit less for higher mileage or basic trims.
+As a rough estimate, a 3-4 year old Suzuki Swift 1.2 Mild Hybrid SZ-T with around 30-50k miles typically sells for about £9,000. Prices have softened slightly from the pandemic peaks, making it a good time to buy. Expect to pay a bit more for lower mileage or premium colours, and a bit less for higher mileage or basic trims.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Swift is one of its strong suits. Fuel costs for the 1.2 Mild Hybrid a
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SZ3/SZ-L | £14,000 | £8,500 | DAB radio; Bluetooth; LED daytime running lights |
-| SZ-T | £15,500 | £10,000 | 7-inch touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking camera |
-| SZ5 | £17,000 | £11,500 | Satellite navigation; Automatic climate control; Keyless entry and start |
+| SZ3/SZ-L | £14,000 | £7,150 | DAB radio; Bluetooth; LED daytime running lights |
+| SZ-T | £15,500 | £8,400 | 7-inch touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking camera |
+| SZ5 | £17,000 | £9,650 | Satellite navigation; Automatic climate control; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,711 | 100% |
-| 2027 | £9,425 | 88% |
-| 2028 | £8,569 | 80% |
-| 2029 | £7,819 | 73% |
-| 2030 | £6,962 | 65% |
+| 2026 | £9,000 | 100% |
+| 2027 | £7,900 | 88% |
+| 2028 | £7,200 | 80% |
+| 2029 | £6,550 | 73% |
+| 2030 | £5,850 | 65% |
 
 Buying a Suzuki Swift at 3-4 years old means the steepest part of its depreciation curve has already passed. From this point, while it will continue to lose value, the annual percentage loss will be much slower compared to buying new. This makes it a smart purchase for long-term ownership, as you'll retain a good portion of its value when you eventually sell.
 
-Total value lost since new: 35%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

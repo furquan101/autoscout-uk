@@ -1,161 +1,131 @@
 {
   "carName": "BMW 3 Series",
   "slug": "bmw-3-series-f30",
-  "generationContext": "F30/F31/F34/F35 (2012\u20132019)",
-  "generatedAt": "2026-03-25T07:39:17.158Z",
-  "expiresAt": "2026-08-27T21:18:17.128218Z",
+  "generationContext": "F30/F31/F34/F35 (2012–2019)",
+  "generatedAt": "2026-11-21T16:41:02.972Z",
+  "expiresAt": "2027-03-28T16:41:02.972Z",
   "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "BMW 3 Series",
-      "year": 2021,
+      "year": 2017,
       "keyStats": {
-        "fuelType": "Diesel",
-        "horsepower": "190hp",
-        "mpg": "40-46 mpg",
-        "reliabilityScore": "Good",
-        "safetyRating": "5-star Euro NCAP (2019)"
+        "mpg": "40-46 mpg (diesel)",
+        "horsepower": "184 hp",
+        "safetyRating": "5 stars (Euro NCAP 2012)",
+        "reliabilityScore": "Good, but watch for common issues",
+        "fuelType": "Diesel"
       },
       "recommendation": {
-        "alternatives": [
-          "Audi A4",
-          "Mercedes-Benz C-Class",
-          "Skoda Octavia"
-        ],
-        "bestValueYear": "2021",
+        "bestValueYear": "2017",
+        "idealTrim": "320d M Sport",
+        "idealMileage": "60,000–80,000 miles",
+        "maxOwners": 3,
+        "targetPrice": 11750,
+        "modelReasoning": "The 2017 BMW 3 Series (F30 generation) is a fantastic used buy because it offers that classic BMW driving experience, premium feel, and great practicality without the hefty price tag of a newer G20 model. By 2017, BMW had ironed out most of the early F30 niggles, and you get the more efficient B47 diesel engine which is generally more reliable than the older N47. It's already taken its biggest depreciation hit, so you're getting a lot of car for your money.",
+        "trimReasoning": "The 320d M Sport is the sweet spot. You get the punchy yet economical 2.0-litre diesel engine, plus all the sporty M Sport styling cues like bigger wheels, a more aggressive body kit, and a firmer suspension setup. Inside, you'll find sports seats and M Sport trim, making it feel much more special than the SE or Sport models, and it holds its value better too.",
         "commonIssues": [
-          "iDrive software glitches (often fixed with updates)",
-          "Minor electrical gremlins (e.g., sensor issues)",
-          "Brake squeal (some owners report, can be pad/disc related)",
-          "Run-flat tyres can be expensive to replace and give a firmer ride"
+          "EGR cooler issues (can lead to leaks or blockages)",
+          "Timing chain (less common on B47 engines from 2015 onwards, but still worth checking service history)",
+          "Suspension bushes (can wear, leading to knocking noises)",
+          "Minor oil leaks (often from rocker cover gasket or oil filter housing)",
+          "Electrical gremlins (check iDrive system and all electronics)"
         ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Sport",
-        "maxOwners": 2,
-        "modelReasoning": "The BMW 3 Series, especially the G20 generation (2019-present), is a fantastic all-rounder. While the F30 generation (2012-2019) is also a strong contender for value, our analysis focuses on the more recent 2021 G20 model year, which offers a great balance of modern tech, refined driving dynamics, and value. It's known for its engaging driving experience, premium interior, and efficient engines. The 320d diesel, in particular, offers a great blend of performance and impressive fuel economy, making it a solid choice for both daily commutes and longer journeys. It holds its value reasonably well for a premium saloon, and you get a lot of car for your money at this age.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old BMW 320d Sport from 2021 with around 30-50k miles typically sells for around \u00a319,791. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and whether it's a saloon or touring model. Always compare prices from multiple reputable dealers.",
-        "runningCosts": "For a 2021 BMW 320d: Fuel costs will be around 7p per mile (based on current diesel prices and 43 mpg real-world). Road tax (VED) will be \u00a3580 per year until 2027 (due to the premium car supplement for cars over \u00a340k new), then it drops to \u00a3190 per year. Insurance costs vary widely but expect to pay typically \u00a3600-\u00a31,200 per year depending on your age, location, and driving history.",
-        "targetPrice": 19791,
-        "trimReasoning": "The Sport trim for the 2021 3 Series hits a sweet spot. It adds a more dynamic look with larger alloy wheels, sport seats, and a sportier steering wheel compared to the entry-level SE, without the significant price jump of the M Sport. You get a great balance of comfort, style, and features that feel genuinely premium, making it excellent value for money on the used market."
+        "runningCosts": "Running costs for a 320d M Sport are moderate. You can expect real-world fuel economy of 40-46 mpg, which is decent for a car of this size and performance. Road tax (VED) for a 2017 model will likely be around £135 per year. Insurance groups typically fall between 28-32, so it's not the cheapest to insure, but competitive for a premium brand.",
+        "alternatives": [
+          "Audi A4 (B9 generation)",
+          "Mercedes-Benz C-Class (W205 generation)",
+          "Jaguar XE"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £11,750 for a 2017 BMW 3 Series 320d M Sport with 60,000–80,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "320d SE",
+          "priceNew": 30000,
+          "priceUsed": 10300,
           "features": [
-            "LED headlights",
-            "17-inch alloy wheels",
-            "8.8-inch iDrive infotainment with navigation",
-            "Front and rear parking sensors",
-            "Cruise control",
-            "Automatic climate control"
-          ],
-          "name": "SE",
-          "priceNew": 36000,
-          "priceUsed": 18000
+            "DAB radio",
+            "Bluetooth",
+            "Rear parking sensors",
+            "Automatic headlights and wipers",
+            "Dual-zone climate control"
+          ]
         },
         {
+          "name": "320d Sport",
+          "priceNew": 32000,
+          "priceUsed": 11250,
           "features": [
-            "18-inch alloy wheels",
             "Sport seats",
             "Sport leather steering wheel",
             "Gloss black exterior trim",
-            "Ambient interior lighting",
-            "Sport suspension (slightly firmer)"
-          ],
-          "name": "Sport",
-          "priceNew": 38000,
-          "priceUsed": 19791
+            "Larger alloy wheels",
+            "LED headlights"
+          ]
         },
         {
+          "name": "320d M Sport",
+          "priceNew": 34000,
+          "priceUsed": 11750,
           "features": [
-            "M Sport body kit",
-            "18-inch or 19-inch M Sport alloy wheels",
+            "M Sport aerodynamic body styling",
             "M Sport suspension",
-            "Alcantara/leather upholstery",
-            "10.25-inch iDrive infotainment",
-            "M Sport steering wheel"
-          ],
-          "name": "M Sport",
-          "priceNew": 41000,
-          "priceUsed": 22000
+            "M Sport leather steering wheel",
+            "Heated front sports seats",
+            "18-inch M Sport alloy wheels"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1882,
         "curve": [
           {
-            "percentage": 100,
-            "value": 19791,
-            "year": "2026"
+            "year": "2026",
+            "value": 11750,
+            "percentage": 0
           },
           {
-            "percentage": 85,
-            "value": 16822,
-            "year": "2027"
+            "year": "2027",
+            "value": 10750,
+            "percentage": 8.3
           },
           {
-            "percentage": 76,
-            "value": 15140,
-            "year": "2028"
+            "year": "2028",
+            "value": 9800,
+            "percentage": 16.7
           },
           {
-            "percentage": 69,
-            "value": 13626,
-            "year": "2029"
+            "year": "2029",
+            "value": 8800,
+            "percentage": 25
           },
           {
-            "percentage": 62,
-            "value": 12263,
-            "year": "2030"
+            "year": "2030",
+            "value": 7850,
+            "percentage": 33.3
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 BMW 3 Series in 2026 means you're getting it after its steepest depreciation curve has already passed. The car has lost a significant chunk of its initial value, but it's still modern, reliable, and has plenty of life left. While it will continue to depreciate, the rate slows down, offering a good balance between purchase price and future resale value.",
-        "totalValueLostPercent": 38.04
+        "totalValueLostPercent": 65,
+        "annualProjectedLoss": 975,
+        "sweetSpotReasoning": "The F30 generation BMW 3 Series has already gone through its steepest depreciation curve. Buying a 2017 model means you're picking it up at a point where its value loss slows down considerably. You'll still see some depreciation, but it will be much less in absolute terms compared to buying a newer car, making it a smart long-term purchase."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 35000,
-          "price": 19995,
-          "source": "AutoTrader",
-          "title": "2021 BMW 320d Sport Saloon Automatic",
-          "url": "https://www.autotrader.co.uk/car-details/2021-bmw-320d-sport-saloon"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 19450,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 BMW 3 Series 320d Sport Touring Auto",
-          "url": "https://www.motors.co.uk/car-details/2021-bmw-320d-sport-touring"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 21500,
-          "source": "Independent Dealer",
-          "title": "2021 BMW 320d M Sport Saloon Automatic",
-          "url": "https://www.cargurus.co.uk/car-details/2021-bmw-320d-msport-saloon"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

@@ -33,9 +33,9 @@
         "idealTrim": "Move Up",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Up is a fantastic choice if you're looking for a small, economical, and surprisingly practical city car. It's part of the first generation that's been around since 2011, and by 2020, it had matured into a really solid package. It's known for being fun to drive, easy to park, and has a surprisingly spacious interior for its size. Running costs are low, making it ideal for first-time buyers or as a second family car. It feels more 'grown-up' than some rivals, with a quality interior and a solid driving experience.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Volkswagen Up Move Up with around 30,000-50,000 miles typically sells for around \u00a311,595. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a good target to aim for. You might find slightly older models (2019) or higher mileage examples for a bit less, or pristine, low-mileage cars for a bit more.",
+        "priceAnalysis": "As a rough estimate, a 2020 Volkswagen Up Move Up with around 30,000-50,000 miles typically sells for around \u00a36,500. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but this is a good target to aim for. You might find slightly older models (2019) or higher mileage examples for a bit less, or pristine, low-mileage cars for a bit more.",
         "runningCosts": "Running an Up is super affordable. Fuel costs will be around 11-12p per mile, assuming current petrol prices and its excellent 55-65 mpg. Road tax (VED) for a 2020 petrol model is \u00a3180 per year. Insurance is typically very low, as the Up falls into the lowest insurance groups (1-5), making it one of the cheapest cars to insure.",
-        "targetPrice": 11595,
+        "targetPrice": 6500,
         "trimReasoning": "The 'Move Up' trim is definitely the sweet spot for value. It comes with essential features like air conditioning, electric front windows, and a decent 5-inch colour infotainment system with smartphone integration, which makes a huge difference for daily usability. It's a significant step up from the very basic 'Take Up!' but avoids the higher price tag of the 'High Up!' which often adds more cosmetic upgrades rather than essential features."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Take Up! 1.0 60PS",
           "priceNew": 10500,
-          "priceUsed": 9500
+          "priceUsed": 5350
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Move Up! 1.0 60PS",
           "priceNew": 12000,
-          "priceUsed": 11595
+          "priceUsed": 6500
         },
         {
           "features": [
@@ -81,35 +81,35 @@
           ],
           "name": "High Up! 1.0 75PS",
           "priceNew": 13500,
-          "priceUsed": 12500
+          "priceUsed": 7000
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1200,
+        "annualProjectedLoss": 675,
         "curve": [
           {
             "percentage": 100,
-            "value": 11595,
+            "value": 6500,
             "year": "2026"
           },
           {
             "percentage": 86,
-            "value": 10000,
+            "value": 5600,
             "year": "2027"
           },
           {
             "percentage": 76,
-            "value": 8800,
+            "value": 4950,
             "year": "2028"
           },
           {
             "percentage": 67,
-            "value": 7800,
+            "value": 4350,
             "year": "2029"
           },
           {
             "percentage": 59,
-            "value": 6800,
+            "value": 3800,
             "year": "2030"
           }
         ],
@@ -121,7 +121,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 11495,
+          "price": 6450,
           "source": "AutoTrader",
           "title": "2020 Volkswagen Up 1.0 Move Up 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-search?make=volkswagen&model=up&year-from=2020"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48000,
-          "price": 10995,
+          "price": 6150,
           "source": "Motors.co.uk Dealer",
           "title": "2019 Volkswagen Up 1.0 High Up 3dr Petrol Hatchback",
           "url": "https://www.motors.co.uk/car-details/201901011234567"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 28000,
-          "price": 9995,
+          "price": 5600,
           "source": "Independent Dealer",
           "title": "2020 Volkswagen Up 1.0 Take Up 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-search?make=volkswagen&model=up&year-from=2020"

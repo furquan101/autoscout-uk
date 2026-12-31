@@ -16,18 +16,7 @@ const BestValueCarsPage: React.FC = () => {
   }, []);
 
   const cars = depreciationData.cars;
-  const snapshotDate = depreciationData.scrapeDate
-    ? new Date(depreciationData.scrapeDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
-    : 'Recent';
   const eligibility = depreciationData.eligibility;
-  const yearLabel =
-    eligibility?.yearFrom && eligibility?.yearTo
-      ? `${eligibility.yearFrom}-${eligibility.yearTo}`
-      : 'recent';
-  const mileageLabel =
-    eligibility?.mileageFrom && eligibility?.mileageTo
-      ? `${eligibility.mileageFrom.toLocaleString()}-${eligibility.mileageTo.toLocaleString()} miles`
-      : 'typical mileage';
   const maxMsrpLabel = eligibility?.maxMsrp
     ? `£${Math.round(eligibility.maxMsrp / 1000)}k`
     : '£50k';
@@ -36,7 +25,7 @@ const BestValueCarsPage: React.FC = () => {
     <div className="min-h-screen bg-white">
       <SEOMeta
         title="Used Cars That Keep Their Value | AutoScout UK"
-        description={`Prices for popular ${yearLabel} UK petrol and diesel cars under ${maxMsrpLabel} new, now with ${mileageLabel}.`}
+        description={`Popular petrol and hybrid cars under ${maxMsrpLabel} new, with our rough estimate of their value after three years.`}
         canonical="https://autoscout.fyi/best-value-cars"
       />
 
@@ -60,7 +49,7 @@ const BestValueCarsPage: React.FC = () => {
           <h1 className="text-3xl font-bold text-gray-900">Used cars that keep their value</h1>
         </div>
         <p className="text-gray-500 text-sm max-w-xl mx-auto">
-          Prices for popular {yearLabel} UK petrol and diesel cars under {maxMsrpLabel} new, now with {mileageLabel}.
+          Popular petrol and hybrid cars under {maxMsrpLabel} new, with our rough estimate of their value after three years.
         </p>
       </div>
 
@@ -98,7 +87,7 @@ const BestValueCarsPage: React.FC = () => {
                     <div>
                       <p className="text-[11px] text-gray-500 font-medium mb-0.5">Estimated retained value</p>
                       <p className="text-2xl font-bold text-[#1c3c95]">{car.retainedPct}%</p>
-                      <p className="text-[10px] text-gray-400">vs audited new-price baseline</p>
+                      <p className="text-[10px] text-gray-400">of the new price</p>
                     </div>
                     <div className="text-right">
                       <p className="text-[10px] text-gray-400">Dropped</p>
@@ -108,18 +97,8 @@ const BestValueCarsPage: React.FC = () => {
                 </a>
                 <div className="bg-gray-50 rounded-md px-3 py-2">
                   <p className="text-[11px] text-gray-500">
-                    £{car.msrp.toLocaleString()} new → £{car.atMedian.toLocaleString()} asking median
+                    £{car.msrp.toLocaleString()} new → £{car.estimatedUsedPrice.toLocaleString()} after three years
                   </p>
-                </div>
-                <div className="flex items-center justify-between text-[11px] text-gray-500">
-                  <span>
-                    {car.filteredPriceCount || car.priceSampleSize || car.listingCount || '—'} prices sampled
-                  </span>
-                  <span className={`font-medium ${
-                    car.confidence === 'HIGH' ? 'text-green-700' : 'text-amber-700'
-                  }`}>
-                    {String(car.confidence || 'MEDIUM').toLowerCase()} confidence
-                  </span>
                 </div>
                 {car.externalValueSourceLabel && (
                   <a
@@ -143,20 +122,12 @@ const BestValueCarsPage: React.FC = () => {
           <div className="flex items-start gap-3">
             <Info className="text-gray-400 shrink-0 mt-0.5" size={18} />
             <div>
-              <h2 className="text-sm font-bold text-gray-900 mb-2">How we rank these cars</h2>
+              <h2 className="text-sm font-bold text-gray-900 mb-2">How we work these out</h2>
               <p className="text-xs text-gray-600 leading-relaxed">
-                Estimated retained value is calculated as{' '}
-                <span className="font-mono bg-white px-1 rounded">
-                  (AutoTrader dealer asking-price median / audited new-price baseline) × 100
-                </span>
-                . We use AutoTrader dealer asking prices, not sold prices, for popular {yearLabel} UK non-EV cars
-                under {maxMsrpLabel} new and filtered to {mileageLabel}. We sample multiple result pages and use
-                an IQR-filtered median to reduce outliers. New-price baselines use the higher of our configured
-                benchmark and an externally audited public price source, so these are model-level medians rather
-                than exact trim valuations. Public recommendations also require an external value-retention citation
-                from another car website.
-                Data snapshot: {snapshotDate}. Extracted sample sizes on this page range from {Math.min(...cars.map(c => c.filteredPriceCount || c.priceSampleSize || 0))} to{' '}
-                {Math.max(...cars.map(c => c.filteredPriceCount || c.priceSampleSize || 0))} prices per car.
+                These are our own rough estimates, not market prices. We take the new price and assume a car
+                loses 20% in its first year and 10% a year after that, with a little less for brands known for
+                holding their value. That's why many cars here show the same percentage. We picked these cars
+                because another car website also says they hold their value. Check real adverts before you buy or sell.
               </p>
             </div>
           </div>

@@ -1,6 +1,6 @@
 # Ford Mustang — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Mustang on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Mustang on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-mustang
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-mustang
 - **Ideal trim**: 5.0 GT Fastback
 - **Target mileage**: 35,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £37,998
+- **Target price**: £32,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Ford Mustang is a fantastic choice if you're looking for an iconic American 
 
 ## What you should pay
 
-Based on February 2026 UK market data, a 3-4 year old 2021 Ford Mustang 5.0 GT Fastback with around 30-50k miles typically sells for around £37,998. Prices can vary by ±15% depending on specific mileage, condition, and optional extras. Always aim to negotiate for the best deal, especially if the car has higher mileage or minor cosmetic imperfections.
+As a rough estimate, a 3-4 year old 2021 Ford Mustang 5.0 GT Fastback with around 30-50k miles typically sells for around £32,500. Prices can vary by ±15% depending on specific mileage, condition, and optional extras. Always aim to negotiate for the best deal, especially if the car has higher mileage or minor cosmetic imperfections.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running a 5.0L V8 Mustang isn't cheap, but it's part of the experience! Fuel cos
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 5.0 GT Fastback | £45,000 | £34,000 | 5.0L V8 engine; 6-speed manual or 10-speed auto; Brembo brakes |
-| 5.0 GT Convertible | £48,000 | £36,500 | 5.0L V8 engine; 6-speed manual or 10-speed auto; Brembo brakes |
-| 2.3 EcoBoost Fastback | £38,000 | £25,500 | 2.3L turbocharged 4-cylinder engine (290hp); 6-speed manual or 10-speed auto; Smaller brakes |
+| 5.0 GT Fastback | £45,000 | £29,100 | 5.0L V8 engine; 6-speed manual or 10-speed auto; Brembo brakes |
+| 5.0 GT Convertible | £48,000 | £31,200 | 5.0L V8 engine; 6-speed manual or 10-speed auto; Brembo brakes |
+| 2.3 EcoBoost Fastback | £38,000 | £21,800 | 2.3L turbocharged 4-cylinder engine (290hp); 6-speed manual or 10-speed auto; Smaller brakes |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £37,998 | 100% |
-| 2027 | £35,718 | 94% |
-| 2028 | £33,575 | 88% |
-| 2029 | £31,560 | 83% |
-| 2030 | £29,666 | 78% |
+| 2026 | £32,500 | 100% |
+| 2027 | £30,550 | 94% |
+| 2028 | £28,700 | 88% |
+| 2029 | £27,000 | 83% |
+| 2030 | £25,350 | 78% |
 
 The Mustang V8 tends to hold its value relatively well for a performance car, especially compared to some European rivals. The steepest depreciation has already occurred in its first few years. Buying a 3-5 year old model means you're past the initial big drop. Its value tends to flatten out after around 5-7 years, making it a good long-term hold if you plan to keep it for a while.
 
-Total value lost since new: 21.8%.
+Total value lost since new: 28%.
 
 ## Alternatives to consider
 

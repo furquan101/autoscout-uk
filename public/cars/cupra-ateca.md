@@ -1,6 +1,6 @@
 # Cupra Ateca — Used Car Buying Guide
 
-AutoScout's analysis of the Cupra Ateca on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Cupra Ateca on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/cupra-ateca
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/cupra-ateca
 - **Ideal trim**: Standard Cupra Ateca
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,849
+- **Target price**: £22,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Cupra Ateca is a fantastic choice if you're looking for a practical SUV that
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Cupra Ateca with 30,000-50,000 miles typically sits around the £23,849 mark. This represents excellent value for a performance SUV of this calibre, having already taken its biggest depreciation hit. Prices can vary slightly based on condition, exact mileage, and optional extras, but aim for this figure.
+As a rough estimate, a 2021 Cupra Ateca with 30,000-50,000 miles typically sits around the £22,000 mark. This represents excellent value for a performance SUV of this calibre, having already taken its biggest depreciation hit. Prices can vary slightly based on condition, exact mileage, and optional extras, but aim for this figure.
 
 ## Which trim to buy
 
@@ -45,19 +45,19 @@ Fuel will be your biggest running cost; expect around 32-34 mpg, which works out
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Cupra Ateca (Standard) | £39,000 | £23,849 | 19-inch alloy wheels; LED headlights and taillights; Digital Cockpit |
-| Cupra Ateca VZ2 | £42,000 | £25,500 | 20-inch alloy wheels; Electric tailgate; Heated front seats |
-| Cupra Ateca VZ3 | £45,000 | £27,000 | Specific 20-inch alloy wheels; Panoramic sunroof; Top-view camera |
+| Cupra Ateca (Standard) | £39,000 | £22,000 | 19-inch alloy wheels; LED headlights and taillights; Digital Cockpit |
+| Cupra Ateca VZ2 | £42,000 | £23,500 | 20-inch alloy wheels; Electric tailgate; Heated front seats |
+| Cupra Ateca VZ3 | £45,000 | £24,900 | Specific 20-inch alloy wheels; Panoramic sunroof; Top-view camera |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,849 | 0% |
-| 2027 | £21,464 | 10% |
-| 2028 | £19,318 | 19% |
-| 2029 | £17,579 | 26% |
-| 2030 | £16,094 | 33% |
+| 2026 | £22,000 | 0% |
+| 2027 | £19,800 | 10% |
+| 2028 | £17,800 | 19% |
+| 2029 | £16,200 | 26% |
+| 2030 | £14,850 | 33% |
 
 You're buying this car at a great point in its depreciation curve. The steepest drops have already happened in its first few years. While it will continue to lose value, the rate will be much slower. Holding it for 2-3 years means you'll still get a decent return when you sell, as performance SUVs tend to hold their value better than standard models once they hit a certain price point.
 

@@ -1,6 +1,6 @@
 # Porsche Cayman — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche Cayman on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche Cayman on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-cayman
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-cayman
 - **Ideal trim**: Cayman S
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 3
-- **Target price**: £49,000
+- **Target price**: £37,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche Cayman is a fantastic choice if you're looking for a pure driver's c
 
 ## What you should pay
 
-The verified price anchor for a 2020 Cayman S with 30-50k miles is around £49,000. While the used car market has seen some softening, performance Porsches like the Cayman tend to hold their value better than many other brands. This price represents a significant saving over new, having absorbed the steepest part of the depreciation curve. Expect some variation based on spec, mileage, and condition, but aim for this ballpark.
+Our estimated price for a 2020 Cayman S with 30-50k miles is around £37,000. While the used car market has seen some softening, performance Porsches like the Cayman tend to hold their value better than many other brands. This price represents a significant saving over new, having absorbed the steepest part of the depreciation curve. Expect some variation based on spec, mileage, and condition, but aim for this ballpark.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a Cayman isn't cheap, but it's manageable for a performance car. Fuel co
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Cayman (Base) | £45,000 | £40,000 | 2.0L turbocharged flat-four engine (300hp); 18-inch alloy wheels; Partial leather interior |
-| Cayman S | £55,000 | £49,000 | 2.5L turbocharged flat-four engine (350hp); 19-inch alloy wheels; Larger brake system |
-| Cayman GTS 4.0 | £68,000 | £60,000 | 4.0L naturally aspirated flat-six engine (400hp); Sport Chrono Package; PASM Sport Suspension (lowered 20mm) |
+| Cayman (Base) | £45,000 | £30,200 | 2.0L turbocharged flat-four engine (300hp); 18-inch alloy wheels; Partial leather interior |
+| Cayman S | £55,000 | £37,000 | 2.5L turbocharged flat-four engine (350hp); 19-inch alloy wheels; Larger brake system |
+| Cayman GTS 4.0 | £68,000 | £45,300 | 4.0L naturally aspirated flat-six engine (400hp); Sport Chrono Package; PASM Sport Suspension (lowered 20mm) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £49,000 | 100% |
-| 2027 | £45,570 | 93% |
-| 2028 | £42,370 | 86% |
-| 2029 | £39,400 | 80% |
-| 2030 | £36,640 | 75% |
+| 2026 | £37,000 | 100% |
+| 2027 | £34,400 | 93% |
+| 2028 | £32,000 | 86% |
+| 2029 | £29,750 | 80% |
+| 2030 | £27,650 | 75% |
 
 Buying a 3-4 year old Cayman means you've let the first owner take the biggest hit on depreciation. Porsches tend to hold their value better than many other sports cars, so while you'll still see some value loss, it's much more manageable than buying new. The curve shows a steady, rather than dramatic, decline from this point.
 
-Total value lost since new: 25.2%.
+Total value lost since new: 33%.
 
 ## Alternatives to consider
 

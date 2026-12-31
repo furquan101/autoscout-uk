@@ -1,6 +1,6 @@
 # Porsche Macan — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche Macan on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche Macan on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-macan
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-macan
 - **Ideal trim**: Macan S
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £44,973
+- **Target price**: £31,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche Macan is a fantastic choice if you're looking for a premium compact 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Macan S with 30-50k miles typically sells for around £44,973. This represents a significant saving over new, as the steepest part of the depreciation curve has already passed. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage, but this is a solid benchmark for a well-maintained example.
+As a rough estimate, a 2021 Macan S with 30-50k miles typically sells for around £31,500. This represents a significant saving over new, as the steepest part of the depreciation curve has already passed. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage, but this is a solid benchmark for a well-maintained example.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a Macan S isn't cheap, but it's manageable for a performance SUV. Fuel c
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Macan (Base) | £48,000 | £39,500 | 2.0L Turbo Petrol Engine (261 hp); PDK Automatic Gearbox; LED Headlights |
-| Macan S | £55,000 | £44,973 | 3.0L Twin-Turbo V6 Petrol Engine (348 hp); PDK Automatic Gearbox; Sport Chrono Package (often optional, but desirable) |
-| Macan GTS | £65,000 | £57,500 | 2.9L Twin-Turbo V6 Petrol Engine (434 hp); PDK Automatic Gearbox; Adaptive Air Suspension |
+| Macan (Base) | £48,000 | £27,650 | 2.0L Turbo Petrol Engine (261 hp); PDK Automatic Gearbox; LED Headlights |
+| Macan S | £55,000 | £31,500 | 3.0L Twin-Turbo V6 Petrol Engine (348 hp); PDK Automatic Gearbox; Sport Chrono Package (often optional, but desirable) |
+| Macan GTS | £65,000 | £40,250 | 2.9L Twin-Turbo V6 Petrol Engine (434 hp); PDK Automatic Gearbox; Adaptive Air Suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £44,973 | 100% |
-| 2027 | £42,000 | 93.4% |
-| 2028 | £39,000 | 86.7% |
-| 2029 | £36,500 | 81.2% |
-| 2030 | £34,000 | 75.6% |
+| 2026 | £31,500 | 100% |
+| 2027 | £29,400 | 93.4% |
+| 2028 | £27,300 | 86.7% |
+| 2029 | £25,550 | 81.2% |
+| 2030 | £23,800 | 75.6% |
 
 Buying a 3-5 year old Macan like the 2021 model is the sweet spot for depreciation. The initial steep drop in value from new has already occurred, meaning you're letting the first owner take the biggest hit. While it will continue to depreciate, the rate slows down significantly, making it a more financially sensible purchase than buying new or nearly new. You'll lose less money over your ownership period compared to buying a younger model.
 
-Total value lost since new: 24.4%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

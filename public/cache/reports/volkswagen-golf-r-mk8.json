@@ -33,9 +33,9 @@
         "idealTrim": "Standard Golf R with Winter Pack",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Golf R Mk8 is a fantastic all-rounder if you're looking for serious performance without sacrificing daily usability. It's got a powerful 2.0 TSI engine, grippy 4MOTION all-wheel drive, and a refined interior. It's quick, handles brilliantly, and still looks understated enough to blend in, unlike some more shouty hot hatches. It's a solid choice for someone who wants a practical car that can also thrill on a B-road. The 2021 model hits a sweet spot, having ironed out some very early production kinks while still being modern and having plenty of life left.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a well-maintained 2021 Volkswagen Golf R with 30,000-50,000 miles should be around \u00a332,000. Prices can vary by \u00a32,000-\u00a34,000 depending on condition, mileage, and optional extras like the Akrapovic exhaust or Performance Pack. Always compare prices from reputable dealers and consider the car's history.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Volkswagen Golf R with 30,000-50,000 miles should be around \u00a320,000. Prices can vary by \u00a32,000-\u00a34,000 depending on condition, mileage, and optional extras like the Akrapovic exhaust or Performance Pack. Always compare prices from reputable dealers and consider the car's history.",
         "runningCosts": "Fuel: Expect 16-19p per mile based on current petrol prices and real-world MPG. Road tax (VED) is \u00a3190 per year (after the initial 5-year premium rate of \u00a3580/year if the car was over \u00a340k new, which is likely for a Golf R). Insurance: Expect higher insurance costs due to its performance nature, typically in insurance group 30-35. Servicing: Regular servicing is crucial, especially for the Haldex AWD system and DSG gearbox. Budget around \u00a3300-\u00a3600 annually for routine maintenance.",
-        "targetPrice": 32000,
+        "targetPrice": 20000,
         "trimReasoning": "The standard Golf R trim is already packed with features like adaptive cruise control, digital cockpit, and sports suspension. The 'Performance Pack' (which often includes larger spoiler, speed limiter increase, and sometimes the Akrapovic exhaust) is a desirable extra but not essential for most. Look for cars with the 'Winter Pack' (heated seats, heated steering wheel) for added comfort, especially in the UK, as it adds great value without a huge price jump."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "Golf R (Standard)",
           "priceNew": 40500,
-          "priceUsed": 32000
+          "priceUsed": 20000
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Golf R with Performance Pack",
           "priceNew": 42500,
-          "priceUsed": 34000
+          "priceUsed": 21250
         },
         {
           "features": [
@@ -82,35 +82,35 @@
           ],
           "name": "Golf R with Akrapovic Exhaust",
           "priceNew": 45000,
-          "priceUsed": 35500
+          "priceUsed": 22200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2750,
+        "annualProjectedLoss": 1725,
         "curve": [
           {
             "percentage": 0,
-            "value": 32000,
+            "value": 20000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 28800,
+            "value": 18000,
             "year": "2027"
           },
           {
             "percentage": 10,
-            "value": 25920,
+            "value": 16200,
             "year": "2028"
           },
           {
             "percentage": 10,
-            "value": 23328,
+            "value": 14600,
             "year": "2029"
           },
           {
             "percentage": 10,
-            "value": 20995,
+            "value": 13100,
             "year": "2030"
           }
         ],
@@ -122,7 +122,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 31500,
+          "price": 19700,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Golf 2.0 TSI R 4MOTION DSG 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 33250,
+          "price": 20800,
           "source": "Motors.co.uk Dealer",
           "title": "2021 VW Golf R 2.0 TSI 320PS DSG Performance Pack",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 30995,
+          "price": 19350,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Golf R 2.0 TSI 320 4Motion DSG",
           "url": "https://www.carwow.co.uk/car-details/example3"

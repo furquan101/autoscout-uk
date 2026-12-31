@@ -1,6 +1,6 @@
 # Tesla Model X — Used Car Buying Guide
 
-AutoScout's analysis of the Tesla Model X on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Tesla Model X on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/tesla-model-x
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/tesla-model-x
 - **Ideal trim**: Long Range
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £28,855
+- **Target price**: £40,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Tesla Model X is a fantastic choice if you're looking for a large, practical
 
 ## What you should pay
 
-The used EV market has seen substantial price drops, and the Model X is no exception. While older 2019-2020 models (as detailed in the trims section) still command prices in the £34,000-£48,000 range, our research indicates that a 3-4 year old, mid-trim Model X (like a 2022 Long Range) could be found for around £28,855. This is an exceptionally aggressive price point for a Model X and would represent a truly outstanding deal, reflecting the very bottom of the current market for a premium EV of this age and mileage. Most listings for a 2022 Model X will likely be higher, but this target price shows what's possible if you're patient and negotiate well. Battery health for a 2022 model should still be excellent, typically around 91-95% State of Health (SoH) given the liquid cooling and expected degradation of ~1.8% per year.
+The used EV market has seen substantial price drops, and the Model X is no exception. While older 2019-2020 models (as detailed in the trims section) still command prices in the £47,700-£67,350 range, our research indicates that a 3-4 year old, mid-trim Model X (like a 2022 Long Range) could be found for around £40,500. This is an exceptionally aggressive price point for a Model X and would represent a truly outstanding deal, reflecting the very bottom of the current market for a premium EV of this age and mileage. Most listings for a 2022 Model X will likely be higher, but this target price shows what's possible if you're patient and negotiate well. Battery health for a 2022 model should still be excellent, typically around 91-95% State of Health (SoH) given the liquid cooling and expected degradation of ~1.8% per year.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running a Tesla Model X is generally cheaper than a comparable petrol or diesel 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 100D (2019) | £80,000 | £34,000 | 95kWh battery; Dual motor AWD; Approx. 300 miles WLTP range (new) |
-| Long Range (2019) | £85,000 | £40,000 | 95kWh battery; Dual motor AWD; Approx. 315 miles WLTP range (new) |
-| Performance (2019) | £95,000 | £48,000 | 95kWh battery; Dual motor AWD; Ludicrous Mode |
+| 100D (2019) | £80,000 | £47,700 | 95kWh battery; Dual motor AWD; Approx. 300 miles WLTP range (new) |
+| Long Range (2019) | £85,000 | £56,150 | 95kWh battery; Dual motor AWD; Approx. 315 miles WLTP range (new) |
+| Performance (2019) | £95,000 | £67,350 | 95kWh battery; Dual motor AWD; Ludicrous Mode |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £28,855 | 100% |
-| 2027 | £25,000 | 86.6% |
-| 2028 | £21,500 | 74.5% |
-| 2029 | £18,500 | 64.1% |
-| 2030 | £16,000 | 55.4% |
+| 2026 | £40,500 | 100% |
+| 2027 | £35,100 | 86.6% |
+| 2028 | £30,200 | 74.5% |
+| 2029 | £25,950 | 64.1% |
+| 2030 | £22,450 | 55.4% |
 
 Buying a 2022 Model X now means you're letting the first owner take the brunt of the initial depreciation, which has been particularly steep for premium EVs. The car has already lost a significant portion of its value, and while it will continue to depreciate, the rate should slow down. You're getting a relatively new car with good battery health and modern tech at a much more accessible price point.
 

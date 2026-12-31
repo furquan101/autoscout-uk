@@ -1,6 +1,6 @@
 # Audi A1 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A1 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A1 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a1
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a1
 - **Ideal trim**: Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,199
+- **Target price**: £11,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A1 is a fantastic choice if you're looking for a premium small car that
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Audi A1 Sport 1.0 TFSI with around 30-50k miles typically sells for about £14,199. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Be prepared to negotiate a little, especially if the car has been on the forecourt for a while.
+As a rough estimate, a 2021 Audi A1 Sport 1.0 TFSI with around 30-50k miles typically sells for about £11,250. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a good target to aim for. Be prepared to negotiate a little, especially if the car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an Audi A1 1.0 TFSI is pretty reasonable. Fuel costs will be around 13-1
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Technik | £19,500 | £11,000 | 15-inch alloy wheels; MMI Radio Plus with 8.8-inch touch display; DAB radio |
-| Sport | £21,500 | £12,500 | 16-inch alloy wheels; Sport seats; Cruise control |
-| S Line | £23,500 | £14,000 | 17-inch alloy wheels; S Line body styling; Sport suspension |
+| Technik | £19,500 | £8,700 | 15-inch alloy wheels; MMI Radio Plus with 8.8-inch touch display; DAB radio |
+| Sport | £21,500 | £9,900 | 16-inch alloy wheels; Sport seats; Cruise control |
+| S Line | £23,500 | £11,100 | 17-inch alloy wheels; S Line body styling; Sport suspension |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,199 | 100% |
-| 2027 | £12,779 | 90% |
-| 2028 | £11,629 | 82% |
-| 2029 | £10,698 | 75% |
-| 2030 | £9,949 | 70% |
+| 2026 | £11,250 | 100% |
+| 2027 | £10,100 | 90% |
+| 2028 | £9,200 | 82% |
+| 2029 | £8,500 | 75% |
+| 2030 | £7,900 | 70% |
 
 Buying a 3-5 year old Audi A1 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so you're letting the first owner take that hit. From here, the depreciation curve flattens out significantly, meaning your car will hold its value much better over the next few years compared to buying new.
 
-Total value lost since new: 30%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

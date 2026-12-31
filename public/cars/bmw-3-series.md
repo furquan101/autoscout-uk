@@ -1,77 +1,78 @@
 # BMW 3 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 3 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 3 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-3-series
 
 ## Verdict
 
-- **Best value year**: 2019
-- **Ideal trim**: Sport
-- **Target mileage**: 50,000–65,000 miles
+- **Best value year**: 2021
+- **Ideal trim**: 320d Sport
+- **Target mileage**: 40,000
+–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,500
+- **Target price**: £19,000
 
 ## Why this model
 
-Look, I need to be straight with you: buying a used BMW 3 Series, especially certain generations, can be a real headache and a money pit. While they drive great and look good, their reliability record in the UK is, frankly, poor. You're looking at a car that often suffers from expensive, common faults that can quickly wipe out any savings you made on the purchase price. We're talking about things like timing chain failures, which can destroy the engine, and chronic oil leaks. The electrical systems can be temperamental, leading to frustrating and costly diagnostic bills. Diesel Particulate Filter (DPF) issues are also common, especially if the car isn't regularly driven on long journeys, and fixing those isn't cheap. Essentially, you're buying into a high risk of significant, unforeseen repair bills that can easily run into thousands of pounds, making it a financially risky choice. On top of this, BMWs tend to depreciate faster than more reliable brands once they hit a certain age and mileage, meaning you'll lose more money when you come to sell it.
+The BMW 3 Series is a fantastic choice if you're looking for a premium saloon that's genuinely enjoyable to drive. It blends comfort, performance, and a touch of luxury really well. The G20 generation (2019 onwards) is particularly refined, offering a great balance for daily commutes and longer journeys. It holds its value reasonably well for a premium car, and parts are readily available.
 
 ## What you should pay
 
-The target price reflects the significant risks associated with this model's reliability and depreciation. While asking prices might be higher, a savvy buyer should aim lower to account for the almost inevitable future repair costs and rapid value loss. Don't be swayed by the badge; focus on the long-term financial implications.
+As a rough estimate, expect to pay around £19,000 for a 2021 BMW 3 Series 320d Sport with 40,000
+–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-If you absolutely must go for a 3 Series, the Sport trim offers a good balance. It's well-equipped without adding the extra complexity and potentially more expensive components found in the M Sport, such as adaptive suspension, which can be costly to repair if it goes wrong. The ride is also slightly more comfortable than the firmer M Sport setup, which can be a blessing on UK roads.
+The 320d Sport trim hits a sweet spot. You get the excellent 2.0-litre diesel engine, which is punchy and very economical for its class, especially on longer runs. The Sport trim adds a slightly more aggressive look and some nice interior touches without pushing the price too high like the M Sport. It's a great balance of features, comfort, and running costs.
 
 ## What to check before you buy
 
-- Timing chain failure (rattling/ticking from engine, especially on startup, £2,000-£4,000 repair)
-- Oil leaks (around rocker cover, oil filter housing, sump, hundreds of pounds)
-- Diesel Particulate Filter (DPF) issues (warning lights, reduced power, £1,000+ for replacement)
-- Suspension component wear (knocking/creaking over bumps, worn bushes/ball joints, hundreds of pounds)
-- Electrical gremlins (iDrive, windows, sensors, difficult to diagnose, hundreds to thousands of pounds)
-- Turbocharger failure (whining/whistling under acceleration, £1,500-£2,500 repair)
+- Keep an eye out for potential issues with the iDrive infotainment system (software glitches).
+- Minor electrical gremlins can sometimes occur.
+- Check for premature wear on suspension components like bushes, especially if it's been driven hard.
+- Listen for any unusual noises from the engine, though the 2.0d is generally robust.
+- Ensure all electronics work and check for any warning lights on the dash.
 
 ## Running costs
 
-Beyond the purchase price, you need to budget significantly for potential repairs. A timing chain replacement could set you back £2,000-£4,000. DPF issues can be £1,000+. Even smaller oil leaks or electrical faults can quickly add up to hundreds of pounds. Servicing is also more expensive than average, and parts are premium-priced. On top of that, BMWs, especially older ones with a reputation for issues, suffer from faster depreciation once they hit a certain age and mileage. You'll likely lose a substantial amount of its value over just a few years, making it a double whammy of high running costs and poor resale value.
+The 320d is surprisingly economical for a premium car, typically achieving 40-48 mpg in real-world driving. Road tax (VED) for a 2021 model will be £190 per year (after the first year, based on current rates for cars registered after April 2017). Insurance will be in the mid-20s (e.g., Group 26-29) which is moderate for a premium saloon, so get a few quotes. Servicing costs can be higher than a Ford or Vauxhall, but independent BMW specialists can offer better value.
 
 ## Key stats
 
-- **Fuel Type**: Diesel
+- **Mpg**: 40-48 mpg
 - **Horsepower**: 190 hp
-- **Mpg**: 40-46 mpg
-- **Reliability Score**: Poor
-- **Safety Rating**: 5 Stars (Euro NCAP)
+- **Safety Rating**: 5 stars (Euro NCAP 2019)
+- **Reliability Score**: Good, but regular servicing is key.
+- **Fuel Type**: Diesel
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 320d SE (2019) | £33,000 | £15,500 | LED headlights; iDrive infotainment system; Automatic climate control |
-| 320d Sport (2019) | £35,000 | £17,000 | Sport seats; Sport leather steering wheel; Larger alloy wheels |
-| 320d M Sport (2019) | £37,000 | £18,500 | M Sport suspension; M Sport aerodynamic styling; M Sport brakes |
+| 318i SE | £32,000 | £17,250 | 17-inch alloy wheels; LED headlights; BMW Live Cockpit Plus with 8.8-inch display |
+| 320d Sport | £36,000 | £19,000 | 18-inch alloy wheels; Sport seats; Black high-gloss exterior trim |
+| 330i M Sport | £42,000 | £23,700 | 19-inch M light alloy wheels; M Sport suspension; M Aerodynamic body styling |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,500 | 0% |
-| 2027 | £15,170 | 18% |
-| 2028 | £13,046 | 14% |
-| 2029 | £11,610 | 11% |
-| 2030 | £10,565 | 9% |
+| 2026 | £19,000 | 0% |
+| 2027 | £16,800 | 11.7% |
+| 2028 | £14,800 | 22.08% |
+| 2029 | £13,300 | 29.9% |
+| 2030 | £11,850 | 37.66% |
 
-While the steepest initial depreciation has already occurred for a 2021 model, the ongoing risk of expensive mechanical and electrical failures means that the 'sweet spot' for value is heavily offset by the high potential for running costs. You might save on the purchase price, but you're likely to pay more in repairs and continued depreciation than with a more reliable alternative.
+Buying a 3-5 year old BMW 3 Series like this 2021 model means you've let the first owner take the biggest hit on depreciation. Premium cars lose a lot of value in their first few years. From this point, the depreciation curve flattens out, so you'll lose less money each year compared to buying new, making it a much smarter financial move.
 
-Total value lost since new: 42.9%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 
-- [Toyota Corolla](https://autoscout.fyi/cars/toyota-corolla.md)
-- [Honda Civic](https://autoscout.fyi/cars/honda-civic.md)
-- [Mazda 3](https://autoscout.fyi/cars/mazda-3.md)
+- [Mercedes-Benz C-Class](https://autoscout.fyi/cars/mercedes-c-class.md)
+- [Audi A4](https://autoscout.fyi/cars/audi-a4.md)
+- [Jaguar XE](https://autoscout.fyi/cars/jaguar-xe.md)
 
 ---
 

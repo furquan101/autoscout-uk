@@ -32,9 +32,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Polo is a fantastic choice if you're looking for a reliable, economical, and practical supermini. It feels more grown-up than some rivals, offering a comfortable ride, a high-quality interior, and a solid, safe feel on the road. It's a popular car for a reason, holding its value well and being relatively cheap to run, making it a smart buy on the used market.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old Polo 1.0 TSI SE with around 30-50k miles typically sells for around \u00a311,900. Used car prices have softened a bit since the pandemic peaks, so you're getting good value for a car that's still relatively new. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, so don't be afraid to negotiate.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Polo 1.0 TSI SE with around 30-50k miles typically sells for around \u00a39,500. Used car prices have softened a bit since the pandemic peaks, so you're getting good value for a car that's still relatively new. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, so don't be afraid to negotiate.",
         "runningCosts": "For a 1.0 TSI petrol Polo, you can expect fuel costs of around \u00a30.16-\u00a30.18 per mile, assuming a real-world average of 40 mpg and current petrol prices. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance costs will vary greatly depending on your age, location, and driving history, but typically range from \u00a3400-\u00a3800 annually for a Polo.",
-        "targetPrice": 11900,
+        "targetPrice": 9500,
         "trimReasoning": "The SE trim hits a real sweet spot for value. It comes with all the essentials you'd want, like air conditioning, an 8-inch touchscreen with Apple CarPlay/Android Auto, and alloy wheels, without pushing the price up too much. You get a comfortable and well-equipped car without paying the premium for the sportier R-Line or higher-spec trims, making it excellent value for money."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "SE",
           "priceNew": 18000,
-          "priceUsed": 11900
+          "priceUsed": 9500
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "R-Line",
           "priceNew": 21000,
-          "priceUsed": 13500
+          "priceUsed": 10800
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Match",
           "priceNew": 19500,
-          "priceUsed": 12700
+          "priceUsed": 10150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 825,
+        "annualProjectedLoss": 663,
         "curve": [
           {
             "percentage": 0,
-            "value": 11900,
+            "value": 9500,
             "year": "2026"
           },
           {
             "percentage": 9.2,
-            "value": 10800,
+            "value": 8600,
             "year": "2027"
           },
           {
             "percentage": 16.9,
-            "value": 9900,
+            "value": 7900,
             "year": "2028"
           },
           {
             "percentage": 22.7,
-            "value": 9200,
+            "value": 7350,
             "year": "2029"
           },
           {
             "percentage": 27.7,
-            "value": 8600,
+            "value": 6850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a Polo that's 3-4 years old means you've let the first owner take the biggest hit on depreciation. The steepest part of the value curve has already passed, so your car will lose value at a slower rate compared to buying new. This makes a 2021 model a smart financial move for long-term ownership.",
-        "totalValueLostPercent": 27.7
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 11750,
+          "price": 9400,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Polo 1.0 TSI SE 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/vw-polo-se-manchester"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38000,
-          "price": 12100,
+          "price": 9650,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Volkswagen Polo 1.0 TSI Match 5dr",
           "url": "https://www.motors.co.uk/car-details/2021/vw-polo-match-birmingham"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 49000,
-          "price": 11495,
+          "price": 9200,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Polo 1.0 TSI SE 95PS",
           "url": "https://www.autotrader.co.uk/car-details/2021/vw-polo-se-london"

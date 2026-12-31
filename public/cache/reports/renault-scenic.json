@@ -32,9 +32,9 @@
         "idealTrim": "Iconic",
         "maxOwners": 2,
         "modelReasoning": "The Renault Scenic E-Tech is a fantastic choice if you're looking for a practical, stylish, and efficient electric family car. It offers a comfortable ride, a spacious interior, and a decent real-world range of around 200-220 miles, making it suitable for most daily commutes and even longer trips with rapid charging capabilities. It's a modern EV with good tech, and buying a 2-3 year old model means you've bypassed the steepest part of its depreciation curve.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2022 Renault Scenic E-Tech Iconic with 30,000-50,000 miles should realistically sell for around \u00a321,000. The EV market has seen significant adjustments, making these models much more affordable than they were a year or two ago. The Scenic's liquid-cooled battery helps maintain its health and value better than air-cooled alternatives, which is a big plus for long-term ownership.",
+        "priceAnalysis": "As a rough estimate, a 2022 Renault Scenic E-Tech Iconic with 30,000-50,000 miles should realistically sell for around \u00a314,500. The EV market has seen significant adjustments, making these models much more affordable than they were a year or two ago. The Scenic's liquid-cooled battery helps maintain its health and value better than air-cooled alternatives, which is a big plus for long-term ownership.",
         "runningCosts": "Running an electric car like the Scenic E-Tech can be very cost-effective. At home, if you're on a standard electricity tariff (around 24.5p/kWh), you're looking at about 6.7p per mile, which is roughly \u00a3671 a year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.5p per mile, or just \u00a3247 a year for 10,000 miles \u2013 a saving of over \u00a3400! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary but are generally comparable to similar-sized petrol SUVs.",
-        "targetPrice": 21000,
+        "targetPrice": 14500,
         "trimReasoning": "The Iconic trim hits the sweet spot for value and features. It typically includes a larger infotainment screen, upgraded interior materials, more advanced driver assistance systems, and often a better sound system compared to the entry-level models. You get a significant uplift in comfort and tech without paying the premium for the top-tier Esprit Alpine, which often adds mostly cosmetic enhancements."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Evolution",
           "priceNew": 37000,
-          "priceUsed": 18000
+          "priceUsed": 12450
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Iconic",
           "priceNew": 40000,
-          "priceUsed": 21000
+          "priceUsed": 14500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Esprit Alpine",
           "priceNew": 43000,
-          "priceUsed": 24000
+          "priceUsed": 16550
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1875,
+        "annualProjectedLoss": 1300,
         "curve": [
           {
             "percentage": 52.5,
-            "value": 21000,
+            "value": 14500,
             "year": "2026"
           },
           {
             "percentage": 46.25,
-            "value": 18500,
+            "value": 12750,
             "year": "2027"
           },
           {
             "percentage": 41.25,
-            "value": 16500,
+            "value": 11400,
             "year": "2028"
           },
           {
             "percentage": 37,
-            "value": 14800,
+            "value": 10200,
             "year": "2029"
           },
           {
             "percentage": 33.75,
-            "value": 13500,
+            "value": 9300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Renault Scenic E-Tech means you've let the first owner take the biggest hit on depreciation. The car has already lost a significant chunk of its new value, and while EVs continue to depreciate, the curve tends to flatten out after the initial drop. This makes it a smart purchase for retaining value over the next few years compared to buying new.",
-        "totalValueLostPercent": 66.25
+        "totalValueLostPercent": 64
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 20895,
+          "price": 14450,
           "source": "AutoTrader",
           "title": "2022 Renault Scenic E-Tech Iconic 57kWh Auto 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45200,
-          "price": 19999,
+          "price": 13800,
           "source": "Motors.co.uk Dealer",
           "title": "2022 Renault Scenic E-Tech Evolution 57kWh Electric",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32100,
-          "price": 22450,
+          "price": 15500,
           "source": "Independent Dealer",
           "title": "2022 Renault Scenic E-Tech Esprit Alpine 57kWh Auto",
           "url": "https://www.independentdealer.co.uk/car-details/202201011234569"

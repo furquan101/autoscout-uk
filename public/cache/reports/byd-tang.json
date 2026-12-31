@@ -31,9 +31,9 @@
         "idealTrim": "Flagship",
         "maxOwners": 2,
         "modelReasoning": "\u26a0\ufe0f Limited UK data \n\u2014 BYD only arrived in the UK in 2023, so we have fewer MOT tests and less resale history than established brands. The BYD Tang is a fantastic choice if you're looking for a large, powerful, and well-equipped electric SUV. It offers impressive performance thanks to its dual-motor all-wheel-drive system and a substantial 83.5kWh battery for a good real-world range. BYD is China's #1 EV brand, selling 1.76 million EVs in 2023, which means strong global backing for parts and service. Plus, it comes with a reassuring 6-year/150,000-mile warranty, which is better than many rivals, and it achieved a 5-star Euro NCAP safety rating.",
-        "priceAnalysis": "Based on current market trends for a 2023 BYD Tang, you should aim to pay around \u00a332,000. However, due to limited UK data for this relatively new model, expect a wider price range of \u00a325,600 to \u00a338,400. The 83.5kWh liquid-cooled battery is a big plus, as it helps maintain battery health and performance over time, with an expected degradation of only about 1.8% per year. This means good long-term value for the battery.",
+        "priceAnalysis": "As a rough estimate, you should aim to pay around \u00a336,000. However, due to limited UK data for this relatively new model, expect a wider price range of \u00a328,800 to \u00a343,200. The 83.5kWh liquid-cooled battery is a big plus, as it helps maintain battery health and performance over time, with an expected degradation of only about 1.8% per year. This means good long-term value for the battery.",
         "runningCosts": "Running an electric car like the Tang is generally much cheaper than petrol or diesel. For home charging, if you're on a standard rate (around 24.5p/kWh), you're looking at about 8.4p/mile, which is roughly \u00a3842 per year for 10,000 miles. But if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to an amazing 3.1p/mile, or about \u00a3309 per year for 10,000 miles \n\u2014 a saving of over \u00a3500! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary, but expect it to be in line with other large premium EVs.",
-        "targetPrice": 32000,
+        "targetPrice": 36000,
         "trimReasoning": "The 'Flagship' trim is the one to go for because, in many markets, it's the standard or only trim available, meaning you get all the bells and whistles without having to hunt for specific options. It's packed with features like advanced driver-assistance systems, a large infotainment screen, premium interior materials, and comfortable seating, offering excellent value for money as a complete package."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Flagship",
           "priceNew": 65000,
-          "priceUsed": 34000
+          "priceUsed": 38250
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Executive",
           "priceNew": 62000,
-          "priceUsed": 32000
+          "priceUsed": 36000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Premium",
           "priceNew": 59000,
-          "priceUsed": 30000
+          "priceUsed": 33750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3824,
+        "annualProjectedLoss": 4300,
         "curve": [
           {
             "percentage": 0,
-            "value": 32000,
+            "value": 36000,
             "year": "2026"
           },
           {
             "percentage": 15,
-            "value": 27200,
+            "value": 30600,
             "year": "2027"
           },
           {
             "percentage": 29,
-            "value": 23120,
+            "value": 26000,
             "year": "2028"
           },
           {
             "percentage": 42,
-            "value": 19652,
+            "value": 22100,
             "year": "2029"
           },
           {
             "percentage": 48,
-            "value": 16704,
+            "value": 18800,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The BYD Tang has already experienced significant initial depreciation from its new price, making a 2023 model in 2026 a good 'sweet spot' for buying. While it will continue to depreciate, the steepest drop has likely occurred. Holding onto it for 3-4 years should see a more gradual loss in value compared to buying new. Selling around 2029-2030 would mean you've maximised your ownership period while still retaining a reasonable portion of its value.",
-        "totalValueLostPercent": 74.3
+        "totalValueLostPercent": 45
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 12500,
-          "price": 33500,
+          "price": 37700,
           "source": "AutoTrader",
           "title": "2023 BYD Tang Flagship AWD 83.5kWh",
           "url": "https://www.autotrader.co.uk/car-details/BYD-Tang-EV"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 18000,
-          "price": 30995,
+          "price": 34850,
           "source": "Motors.co.uk",
           "title": "2023 BYD Tang Executive 83.5kWh Electric SUV",
           "url": "https://www.motors.co.uk/car-details/BYD-Tang-EV"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 9800,
-          "price": 36000,
+          "price": 40500,
           "source": "Independent Dealer",
           "title": "2023 BYD Tang Flagship 509HP AWD Low Mileage",
           "url": "https://www.cardealerwebsite.co.uk/BYD-Tang-EV"

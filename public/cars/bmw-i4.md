@@ -1,75 +1,75 @@
 # BMW i4 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW i4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW i4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-i4
 
 ## Verdict
 
 - **Best value year**: 2022
-- **Ideal trim**: eDrive40
-- **Target mileage**: 35,000–50,000 miles
+- **Ideal trim**: eDrive40 M Sport
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,000
+- **Target price**: £26,000
 
 ## Why this model
 
-The BMW i4 is a fantastic choice if you're looking for a premium electric car that blends performance, comfort, and a decent range. It drives like a proper BMW, feels solid, and the eDrive40 model offers a great balance of power and efficiency. The liquid-cooled battery system is a big plus for longevity and consistent performance, with expected degradation around 1.8% per year, meaning a 2022 model should still have excellent battery health (around 91% SoH at 5 years).
+The BMW i4 is a fantastic choice if you're looking for a premium electric car that blends performance, luxury, and a decent range. It drives like a proper BMW, with great handling and a comfortable ride. The eDrive40 model offers a good balance of power and range for most people, and its liquid-cooled battery system helps maintain battery health over time, with an expected degradation of only around 1.8% per year. It's a solid, well-built car that feels special.
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments, making premium models like the i4 much more accessible. A 2022 i4 eDrive40 is currently around £23,000, which is excellent value considering its original price. This reflects the broader softening of the used EV market, driven partly by new car price cuts and increased supply. You're getting a lot of car for your money now.
+As a rough estimate, expect to pay around £26,000 for a 2022 BMW i4 eDrive40 M Sport with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The eDrive40 is the sweet spot in the i4 range. It offers a powerful 335hp motor, a real-world range of around 230-250 miles, and comes well-equipped as standard. While the M50 is faster, the eDrive40 provides more than enough performance for daily driving and longer trips without the higher price tag or potential for faster tyre wear. The eDrive35 is a newer, slightly less powerful option, but the 2022 eDrive40 offers better value right now.
+The eDrive40 M Sport trim is usually the sweet spot. It adds sportier styling, upgraded wheels, and often comes with better interior finishes and technology features than the standard Sport model, without the significant price jump of the high-performance M50. You get a much more premium feel and look for not much extra money on the used market.
 
 ## What to check before you buy
 
-- Software glitches (iDrive 8) - ensure all updates are applied.
-- Tyre wear - due to the car's weight and power, check tyre condition carefully.
-- Charging port issues - rare, but ensure it charges reliably on AC and DC.
-- General EV checks: verify battery health (SoH) if possible, though liquid-cooled BMW batteries are robust.
+- BMW i4s are generally reliable, but like many modern EVs, they can sometimes have minor software glitches that might require a dealer visit for an update.
+- Keep an eye out for any unusual noises from the suspension or brakes, especially on higher mileage cars, as these can be common wear items.
+- Also, check that all the advanced driver-assistance systems (ADAS) are working correctly during a test drive.
+- The liquid-cooled battery system is robust, so major battery health issues are rare, but always check the service history for battery checks.
 
 ## Running costs
 
-Using a standard home electricity rate (Ofgem cap 24.5p/kWh), you're looking at about 7p/mile, or around £703 per year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), this drops significantly to about 2.6p/mile, costing only £258 per year for 10,000 miles – a saving of £445 annually! Road tax is free until April 2025, after which it will be £195 per year. Insurance costs will vary but expect it to be on the higher side for a premium BMW, likely £800-£1500+ depending on your personal circumstances.
+Running an i4 can be quite affordable, especially if you can charge at home. With a standard home electricity rate (around 24.5p/kWh), you're looking at about 7p per mile, which works out to roughly £703 per year if you drive 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus, you could pay as little as 9p/kWh overnight, bringing your cost down to about 2.6p per mile, or around £258 per year for 10,000 miles – that's a saving of over £400 a year! Road tax for EVs is currently free until April 2025, after which it will be £195 per year. Insurance will be on the higher side, given it's a premium performance EV, so get some quotes.
 
 ## Key stats
 
+- **Mpg**: N/A (Electric)
+- **Horsepower**: 335 hp
+- **Safety Rating**: 4 Stars (Euro NCAP 2022)
+- **Reliability Score**: Good (liquid-cooled battery, strong build quality)
 - **Fuel Type**: Electric
-- **Horsepower**: 335 hp (eDrive40)
-- **Mpg**: 3.5 mi/kWh equivalent
-- **Reliability Score**: Good, generally reliable for an EV with solid BMW build quality.
-- **Safety Rating**: 5-star Euro NCAP (2022)
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| BMW i4 eDrive35 Sport (2023) | £50,000 | £22,000 | BMW Curved Display (12.3" digital instrument cluster, 14.9" central touchscreen); iDrive 8 infotainment system; Sport seats |
-| BMW i4 eDrive40 M Sport (2022) | £58,000 | £23,000 | M Sport styling (bumpers, side skirts); Larger 18-inch M alloy wheels; M Sport suspension |
-| BMW i4 M50 (2022) | £65,000 | £31,000 | Dual motors (536hp); xDrive all-wheel drive; Adaptive M suspension |
+| eDrive40 Sport | £52,000 | £24,850 | 17-inch alloy wheels; LED headlights; Live Cockpit Plus |
+| eDrive40 M Sport | £55,000 | £26,000 | 18-inch M alloy wheels; M Sport exterior styling; M Sport suspension |
+| M50 | £67,000 | £33,900 | 19-inch M alloy wheels; Adaptive M suspension; M Sport differential |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,000 | 0% |
-| 2027 | £19,550 | 15% |
-| 2028 | £17,204 | 12% |
-| 2029 | £15,140 | 12% |
-| 2030 | £13,323 | 12% |
+| 2026 | £26,000 | 100% |
+| 2027 | £22,600 | 87% |
+| 2028 | £19,800 | 76% |
+| 2029 | £17,500 | 67% |
+| 2030 | £15,850 | 61% |
 
-The i4, like many premium EVs, experiences its steepest depreciation in the first few years from new. Buying a 3-4 year old model, like a 2022 eDrive40 in 2026, means you've already let the first owner take the biggest hit. While it will continue to depreciate, the rate should slow down. The sweet spot for buying is now, as the market has adjusted. For selling, holding onto it for 3-4 years will see further depreciation, but it should still retain a reasonable percentage of its current value.
+The i4, like many premium EVs, has seen significant depreciation from new. Buying a 3-4 year old model like a 2022 eDrive40 M Sport means you're letting the first owner take the biggest hit. The depreciation curve tends to flatten out after the initial few years, so you'll likely lose less money in percentage terms over the next few years compared to buying new. It's a good time to get into a premium EV at a more accessible price point.
 
-Total value lost since new: 42.1%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 
+- Polestar 2 Long Range
 - Tesla Model 3 Long Range
-- Polestar 2 Long Range Single Motor
-- Hyundai IONIQ 5 RWD
+- Kia EV6 GT-Line
 
 ---
 

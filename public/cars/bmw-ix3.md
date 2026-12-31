@@ -1,6 +1,6 @@
 # BMW iX3 — Used Car Buying Guide
 
-AutoScout's analysis of the BMW iX3 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW iX3 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-ix3
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-ix3
 - **Ideal trim**: Premier Edition Pro
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £23,990
+- **Target price**: £25,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW iX3 is a fantastic choice if you're looking for a premium electric SUV t
 
 ## What you should pay
 
-The used EV market has seen some significant adjustments recently, making cars like the iX3 much more accessible. A 2021 BMW iX3 Premier Edition Pro with around 30-45k miles is currently sitting around the £23,990 mark. This represents excellent value compared to its new price, especially considering its premium badge and features. The market has softened, so you're buying at a good time to get more for your money.
+The used EV market has seen some significant adjustments recently, making cars like the iX3 much more accessible. A 2021 BMW iX3 Premier Edition Pro with around 30-45k miles is currently sitting around the £25,500 mark. This represents excellent value compared to its new price, especially considering its premium badge and features. The market has softened, so you're buying at a good time to get more for your money.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running an iX3 can be very cost-effective, especially if you can charge at home.
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Premier Edition | £59,000 | £22,500 | 19-inch alloy wheels; LED headlights; Heated front seats |
-| Premier Edition Pro | £62,000 | £23,990 | 20-inch alloy wheels; Panoramic glass sunroof; Adaptive suspension |
-| M Sport Pro | £64,000 | £25,500 | M Sport styling package; M Sport brakes; Vernasca leather upholstery |
+| Premier Edition | £59,000 | £23,900 | 19-inch alloy wheels; LED headlights; Heated front seats |
+| Premier Edition Pro | £62,000 | £25,500 | 20-inch alloy wheels; Panoramic glass sunroof; Adaptive suspension |
+| M Sport Pro | £64,000 | £27,100 | M Sport styling package; M Sport brakes; Vernasca leather upholstery |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £23,990 | 100% |
-| 2027 | £21,111 | 88% |
-| 2028 | £18,999 | 79% |
-| 2029 | £17,479 | 73% |
-| 2030 | £16,430 | 68% |
+| 2026 | £25,500 | 100% |
+| 2027 | £22,450 | 88% |
+| 2028 | £20,200 | 79% |
+| 2029 | £18,600 | 73% |
+| 2030 | £17,450 | 68% |
 
 Buying a 2021 iX3 now means you're past the steepest part of its depreciation curve. The initial drop from new has already happened, largely influenced by the broader EV market adjustments. While it will continue to depreciate, the rate should slow down, making it a more stable investment for the next few years compared to buying new.
 
-Total value lost since new: 31.5%.
+Total value lost since new: 59%.
 
 ## Alternatives to consider
 

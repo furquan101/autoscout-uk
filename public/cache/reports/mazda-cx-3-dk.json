@@ -33,9 +33,9 @@
         "idealTrim": "Sport Lux",
         "maxOwners": 2,
         "modelReasoning": "The Mazda CX-3 is a fantastic choice if you're looking for a stylish, reliable, and fun-to-drive small SUV. It's known for its sharp handling, premium-feeling interior, and Mazda's excellent SkyActiv engines which offer a good balance of performance and fuel economy. It might not be the biggest inside, but it makes up for it with its engaging driving experience and strong build quality, making it a solid long-term buy.",
-        "priceAnalysis": "Based on current UK market data from February 2026, a 2021 Mazda CX-3 Sport Lux with around 30,000-50,000 miles typically sells for around \u00a313,799. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a strong benchmark. The market for these petrol crossovers has stabilised after recent fluctuations, offering good value for money.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mazda CX-3 Sport Lux with around 30,000-50,000 miles typically sells for around \u00a314,000. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a strong benchmark. The market for these petrol crossovers has stabilised after recent fluctuations, offering good value for money.",
         "runningCosts": "Running costs for a 2021 Mazda CX-3 2.0 SkyActiv-G are quite reasonable. Fuel will be your biggest expense, averaging around 14.6 pence per mile based on 45 MPG and current petrol prices of \u00a31.45/litre. Road tax (VED) for a 2021 model is typically around \u00a3180 per year. Insurance costs will vary widely based on your personal circumstances, but expect to pay in the region of \u00a3400-\u00a3700 annually for a comprehensive policy.",
-        "targetPrice": 13799,
+        "targetPrice": 14000,
         "trimReasoning": "The Sport Lux trim hits a real sweet spot for value. It builds on the already well-equipped SE-L Nav by adding desirable features like heated front seats, keyless entry, a premium Bose sound system, and often larger alloy wheels, giving it a more upscale feel without a huge jump in price. It offers a great balance of comfort, tech, and style for the money, making it our top recommendation."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "SE-L Nav",
           "priceNew": 22500,
-          "priceUsed": 12500
+          "priceUsed": 12700
         },
         {
           "features": [
@@ -73,7 +73,7 @@
           ],
           "name": "Sport Lux",
           "priceNew": 24500,
-          "priceUsed": 13799
+          "priceUsed": 14000
         },
         {
           "features": [
@@ -86,47 +86,47 @@
           ],
           "name": "GT Sport Nav",
           "priceNew": 26500,
-          "priceUsed": 15000
+          "priceUsed": 15200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1024.75,
+        "annualProjectedLoss": 1038,
         "curve": [
           {
             "percentage": 100,
-            "value": 13799,
+            "value": 14000,
             "year": "2026"
           },
           {
             "percentage": 90.6,
-            "value": 12500,
+            "value": 12700,
             "year": "2027"
           },
           {
             "percentage": 82.6,
-            "value": 11400,
+            "value": 11550,
             "year": "2028"
           },
           {
             "percentage": 76.1,
-            "value": 10500,
+            "value": 10650,
             "year": "2029"
           },
           {
             "percentage": 70.3,
-            "value": 9700,
+            "value": 9850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mazda CX-3 like the 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying now, you're letting the first owner take the biggest hit. From 2026 onwards, the depreciation curve flattens out significantly, meaning your car will hold onto its value much better over the next few years compared to buying new.",
-        "totalValueLostPercent": 29.7
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13495,
+          "price": 13700,
           "source": "AutoTrader",
           "title": "2021 Mazda CX-3 2.0 Sport Lux Nav 5dr Petrol",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -135,7 +135,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 13999,
+          "price": 14200,
           "source": "Motors.co.uk Dealer",
           "title": "Mazda CX-3 2.0 SkyActiv-G Sport Lux (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -144,7 +144,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 31000,
-          "price": 14250,
+          "price": 14450,
           "source": "Independent Dealer",
           "title": "2021 Mazda CX-3 2.0 Sport Lux Petrol Manual",
           "url": "https://www.autotrader.co.uk/car-details/example3"

@@ -1,6 +1,6 @@
 # Peugeot 408 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 408 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 408 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-408
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-408
 - **Ideal trim**: GT
 - **Target mileage**: 10,000–25,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,000
+- **Target price**: £22,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Peugeot 408 is a really stylish and distinctive choice if you're looking for
 
 ## What you should pay
 
-Based on current UK market data for a 2023 GT Hybrid 1.2 PureTech with around 15,000-20,000 miles, you should aim to pay around £18,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target. Don't be afraid to haggle a little, especially if the car has been on the forecourt for a while.
+Based on current UK market data for a 2023 GT Hybrid 1.2 PureTech with around 15,000-20,000 miles, you should aim to pay around £22,450. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a good target. Don't be afraid to haggle a little, especially if the car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ For the 1.2 PureTech Mild Hybrid, you're looking at decent fuel economy, typical
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Allure | £31,000 | £16,500 | 10-inch infotainment touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
-| Allure Premium | £32,500 | £17,500 | Allure features plus:; Adaptive cruise control; Keyless entry and start |
-| GT | £34,500 | £18,800 | Allure Premium features plus:; 3D i-Cockpit digital instrument cluster; Heated steering wheel |
+| Allure | £31,000 | £20,600 | 10-inch infotainment touchscreen; Apple CarPlay/Android Auto; Rear parking sensors |
+| Allure Premium | £32,500 | £21,850 | Allure features plus:; Adaptive cruise control; Keyless entry and start |
+| GT | £34,500 | £23,450 | Allure Premium features plus:; 3D i-Cockpit digital instrument cluster; Heated steering wheel |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,038 | 0% |
-| 2027 | £15,873 | 12% |
-| 2028 | £14,286 | 10% |
-| 2029 | £13,143 | 8% |
-| 2030 | £12,223 | 7% |
+| 2026 | £22,500 | 0% |
+| 2027 | £19,800 | 12% |
+| 2028 | £17,800 | 10% |
+| 2029 | £16,400 | 8% |
+| 2030 | £15,250 | 7% |
 
 Buying a 2023 model in 2026 means you're picking it up after the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first couple of years, so by buying a three-year-old car, you're letting someone else take that initial hit. From here on, the value loss will be much more gradual, making it a smart financial move.
 
-Total value lost since new: 32.3%.
+Total value lost since new: 35%.
 
 ## Alternatives to consider
 

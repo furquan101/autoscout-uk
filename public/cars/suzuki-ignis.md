@@ -1,6 +1,6 @@
 # Suzuki Ignis — Used Car Buying Guide
 
-AutoScout's analysis of the Suzuki Ignis on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Suzuki Ignis on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/suzuki-ignis
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/suzuki-ignis
 - **Ideal trim**: SZ5
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,495
+- **Target price**: £9,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Suzuki Ignis is a fantastic choice if you're looking for a compact, quirky, 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Suzuki Ignis SZ5 with around 30-50k miles typically sells for around £11,495. This is a great price for a car that offers such good fuel economy, reliability, and a decent spec. It holds its value well compared to some rivals, making it a smart buy.
+As a rough estimate, a 2021 Suzuki Ignis SZ5 with around 30-50k miles typically sells for around £9,000. This is a great price for a car that offers such good fuel economy, reliability, and a decent spec. It holds its value well compared to some rivals, making it a smart buy.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for the Ignis are impressively low. Fuel economy for the 1.2 Mild 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SZ3 1.2 Dualjet Mild Hybrid | £13,999 | £9,000 | DAB radio; Bluetooth; Electric front windows |
-| SZ-T 1.2 Dualjet Mild Hybrid | £15,499 | £10,500 | 7-inch touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking camera |
-| SZ5 1.2 Dualjet Mild Hybrid | £16,999 | £11,495 | Automatic climate control; Satellite navigation; Keyless entry and start |
+| SZ3 1.2 Dualjet Mild Hybrid | £13,999 | £7,050 | DAB radio; Bluetooth; Electric front windows |
+| SZ-T 1.2 Dualjet Mild Hybrid | £15,499 | £8,200 | 7-inch touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking camera |
+| SZ5 1.2 Dualjet Mild Hybrid | £16,999 | £9,000 | Automatic climate control; Satellite navigation; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,495 | 0% |
-| 2027 | £10,000 | 12.9% |
-| 2028 | £8,900 | 22.6% |
-| 2029 | £8,000 | 30.3% |
-| 2030 | £7,300 | 36.5% |
+| 2026 | £9,000 | 0% |
+| 2027 | £7,850 | 12.9% |
+| 2028 | £6,950 | 22.6% |
+| 2029 | £6,250 | 30.3% |
+| 2030 | £5,700 | 36.5% |
 
 The Ignis holds its value quite well for a small car, especially the mild-hybrid versions. You'll see the steepest drop in the first few years, but after that, the depreciation curve flattens out nicely. Buying a 3-4 year old model like a 2021 Ignis means you've let the first owner take the biggest hit. If you plan to keep it for 3-4 years, you can expect to lose around 10-13% of its value per year, which is pretty reasonable. It's a good car to buy and hold onto.
 

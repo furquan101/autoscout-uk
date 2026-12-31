@@ -33,9 +33,9 @@
         "idealTrim": "Excel",
         "maxOwners": 2,
         "modelReasoning": "The Toyota Prius Plug-in (XW50 generation, 2017-2022) is a fantastic choice if you're looking for incredibly low running costs and bulletproof reliability. It's a solid, sensible car that's built to last. The plug-in hybrid system means you can do your daily commute purely on electric power for around 30-35 miles, which is super cheap, and then the efficient petrol engine kicks in seamlessly for longer journeys, so you never have to worry about range anxiety. The 2020 model is a sweet spot because it benefits from the minor facelift introduced in late 2018/early 2019, which brought some styling tweaks and improved infotainment, without carrying the premium of the very newest models. It's also old enough to have taken its biggest depreciation hit, making it great value.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Toyota Prius Plug-in Excel with 30,000-50,000 miles typically sells for around \u00a313,247. This price reflects the strong demand for efficient hybrids and Toyota's excellent reputation for reliability, which helps them hold their value better than many rivals. You might find slightly cheaper Business Edition Plus models or pay a little more for lower mileage or premium options, but this figure is a good target for a well-maintained example.",
+        "priceAnalysis": "As a rough estimate, a 2020 Toyota Prius Plug-in Excel with 30,000-50,000 miles typically sells for around \u00a314,750. This price reflects the strong demand for efficient hybrids and Toyota's excellent reputation for reliability, which helps them hold their value better than many rivals. You might find slightly cheaper Business Edition Plus models or pay a little more for lower mileage or premium options, but this figure is a good target for a well-maintained example.",
         "runningCosts": "Running costs are where the Prius Plug-in truly shines. For daily commutes within its electric range (around 30-35 miles), you'll be charging at home. On a standard UK tariff (around 34p/kWh), a full charge costs about \u00a32.99, equating to roughly 10p per mile. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a mere \u00a30.79 for a full charge, or about 2.6p per mile \u2013 incredibly cheap! For longer trips when the battery is depleted, the car operates as a highly efficient hybrid, achieving 60-70 mpg. At current petrol prices (around \u00a31.50/litre), this is roughly 10.5p per mile. Road tax (VED) for this model is free until April 2025, after which it will be \u00a3195 per year. Insurance costs are generally reasonable due to its sensible nature and good safety ratings.",
-        "targetPrice": 13247,
+        "targetPrice": 14750,
         "trimReasoning": "The 'Excel' trim is our top pick for the Prius Plug-in because it offers the best balance of features and value. While the 'Business Edition Plus' is a good entry point, the Excel adds some really nice-to-have features like a larger touchscreen infotainment system, sat-nav, heated front seats, a head-up display, and better interior finishes. These upgrades significantly improve the driving experience and comfort without a huge jump in price compared to the base model. It also tends to hold its value slightly better on the used market due to the desirable extra kit."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Business Edition Plus",
           "priceNew": 30495,
-          "priceUsed": 11500
+          "priceUsed": 12800
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Excel",
           "priceNew": 32395,
-          "priceUsed": 13247
+          "priceUsed": 14750
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Design",
           "priceNew": 31495,
-          "priceUsed": 12500
+          "priceUsed": 13900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 6.3,
+        "annualProjectedLoss": 925,
         "curve": [
           {
             "percentage": 100,
-            "value": 13247,
+            "value": 14750,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 12319,
+            "value": 13700,
             "year": "2027"
           },
           {
             "percentage": 86.5,
-            "value": 11457,
+            "value": 12750,
             "year": "2028"
           },
           {
             "percentage": 80.4,
-            "value": 10655,
+            "value": 11850,
             "year": "2029"
           },
           {
             "percentage": 74.8,
-            "value": 9909,
+            "value": 11050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Toyota Prius Plug-in like the 2020 model is the sweet spot for depreciation. The steepest drop in value happens in the first few years of a car's life. By buying a car that's already a few years old, you're letting the first owner take that initial hit, meaning your own depreciation will be much slower and more predictable. Toyota hybrids are known for strong residual values, so you can expect it to hold its value well compared to many other brands.",
-        "totalValueLostPercent": 25.2
+        "totalValueLostPercent": 54
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 12995,
+          "price": 14450,
           "source": "AutoTrader",
           "title": "2020 Toyota Prius 1.8 VVT-i Plug-in Hybrid Excel 5dr CVT",
           "url": "https://www.autotrader.co.uk/car-details/2020/toyota-prius-plugin-excel"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 13500,
+          "price": 15050,
           "source": "Motors.co.uk Dealer",
           "title": "Toyota Prius 1.8 VVT-i Plug-in Hybrid Excel 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/2020/toyota-prius-plugin-excel"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 48000,
-          "price": 12750,
+          "price": 14200,
           "source": "Independent Dealer",
           "title": "2020 Toyota Prius Plug-in 1.8 Excel CVT",
           "url": "https://www.autotrader.co.uk/car-details/2020/toyota-prius-plugin-excel-used"

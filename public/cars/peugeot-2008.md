@@ -1,6 +1,6 @@
 # Peugeot 2008 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 2008 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 2008 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-2008
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/peugeot-2008
 - **Ideal trim**: Allure
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 1
-- **Target price**: £12,049
+- **Target price**: £11,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Look, I need to be really direct with you: I strongly recommend you AVOID the Pe
 
 ## What you should pay
 
-The target price of £12,049 for a 2021 Allure reflects the market reality for this model, but it's important to understand that this price doesn't account for the significant risk of future repair costs. While it might seem like a good deal on paper compared to some rivals, the potential for a £3,000+ engine repair means the true cost of ownership could be much higher. This car's value is heavily impacted by its known reliability issues, leading to quicker depreciation than average.
+The target price of £11,750 for a 2021 Allure reflects the market reality for this model, but it's important to understand that this price doesn't account for the significant risk of future repair costs. While it might seem like a good deal on paper compared to some rivals, the potential for a £3,000+ engine repair means the true cost of ownership could be much higher. This car's value is heavily impacted by its known reliability issues, leading to quicker depreciation than average.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Expect higher-than-average running costs due to potential major engine repairs (
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £20,500 | £8,500 | 16-inch alloy wheels; Manual air conditioning; 7-inch touchscreen with Apple CarPlay/Android Auto |
-| Allure | £22,500 | £9,500 | 17-inch alloy wheels; Automatic climate control; 3D i-Cockpit digital display |
-| GT Line | £24,500 | £10,500 | 18-inch alloy wheels; Full LED headlights; Black roof and exterior accents |
+| Active Premium | £20,500 | £8,300 | 16-inch alloy wheels; Manual air conditioning; 7-inch touchscreen with Apple CarPlay/Android Auto |
+| Allure | £22,500 | £9,250 | 17-inch alloy wheels; Automatic climate control; 3D i-Cockpit digital display |
+| GT Line | £24,500 | £10,250 | 18-inch alloy wheels; Full LED headlights; Black roof and exterior accents |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,049 | 100% |
-| 2027 | £10,603 | 88% |
-| 2028 | £9,543 | 80% |
-| 2029 | £8,780 | 73% |
-| 2030 | £8,165 | 68% |
+| 2026 | £11,750 | 100% |
+| 2027 | £10,350 | 88% |
+| 2028 | £9,300 | 80% |
+| 2029 | £8,550 | 73% |
+| 2030 | £7,950 | 68% |
 
 Given the significant reliability concerns, there isn't truly a 'sweet spot' for buying a used Peugeot 2008 where depreciation is offset by reliability. The high risk of major repair costs means that even a low purchase price can quickly be negated. If you insist on buying, purchasing a car that has already taken its steepest depreciation hit (around 3-4 years old) might seem appealing, but the ongoing risk of engine failure makes it a gamble.
 
-Total value lost since new: 32.2%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

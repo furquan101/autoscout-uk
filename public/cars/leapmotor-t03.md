@@ -1,6 +1,6 @@
 # Leapmotor T03 — Used Car Buying Guide
 
-AutoScout's analysis of the Leapmotor T03 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Leapmotor T03 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/leapmotor-t03
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/leapmotor-t03
 - **Ideal trim**: Comfort
 - **Target mileage**: 10,000–20,000 miles
 - **Max previous owners**: 2
-- **Target price**: £10,000
+- **Target price**: £13,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/leapmotor-t03
 
 ## What you should pay
 
-The used EV market is still softening, and new Chinese brands often see steeper initial depreciation. While the general anchor for a 3-4 year old EV is around £10,000, a 2023 Leapmotor T03, being a newer model from a new brand, might hover around this mark due to market dynamics and the 'newness' factor. Expect prices to be in the £9,000-£12,000 range, with our target price reflecting a good deal. The liquid-cooled battery should help with longevity, but the 45kW DC charging speed is a significant practical limitation that impacts its resale value.
+The used EV market is still softening, and new Chinese brands often see steeper initial depreciation. While our estimated price for a 3-4 year old EV is around £13,000, a 2023 Leapmotor T03, being a newer model from a new brand, might hover around this mark due to market dynamics and the 'newness' factor. Expect prices to be in the £11,700-£15,600 range, with our target price reflecting a good deal. The liquid-cooled battery should help with longevity, but the 45kW DC charging speed is a significant practical limitation that impacts its resale value.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an EV like the T03 can be very cheap, especially if you charge at home. 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Standard | £22,000 | £9,500 | 10.1-inch infotainment screen; Rear parking sensors; Cruise control |
-| Comfort | £23,500 | £10,500 | Standard features plus:; Panoramic sunroof; Heated front seats |
-| Luxury | £25,000 | £11,500 | Comfort features plus:; Leatherette upholstery; Advanced driver-assistance systems (ADAS) |
+| Standard | £22,000 | £12,350 | 10.1-inch infotainment screen; Rear parking sensors; Cruise control |
+| Comfort | £23,500 | £13,650 | Standard features plus:; Panoramic sunroof; Heated front seats |
+| Luxury | £25,000 | £14,950 | Comfort features plus:; Leatherette upholstery; Advanced driver-assistance systems (ADAS) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £10,000 | 100% |
-| 2027 | £8,200 | 82% |
-| 2028 | £7,000 | 70% |
-| 2029 | £6,000 | 60% |
-| 2030 | £5,300 | 53% |
+| 2026 | £13,000 | 100% |
+| 2027 | £10,650 | 82% |
+| 2028 | £9,100 | 70% |
+| 2029 | £7,800 | 60% |
+| 2030 | £6,900 | 53% |
 
 Buying a 2023 Leapmotor T03 now means you're getting it after the steepest initial depreciation hit, which is common for new EVs and especially for new brands entering the market. While it will continue to depreciate, the biggest drop from new price has already occurred, making it a more financially sensible purchase for a used buyer.
 
-Total value lost since new: 47%.
+Total value lost since new: 45%.
 
 ## Alternatives to consider
 

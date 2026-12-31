@@ -32,9 +32,9 @@
         "idealTrim": "Comfort TCe 90",
         "maxOwners": 2,
         "modelReasoning": "The Dacia Sandero is a fantastic choice if you're looking for a no-frills, incredibly affordable, and practical car. While the prompt mentioned the Gen1, this report focuses on the 2021 model year, which is the third generation. This newer model offers much better refinement, technology, and safety than its predecessors, while still retaining Dacia's core value proposition. It's cheap to buy, cheap to run, and surprisingly spacious for a supermini. It's not the most exciting car, but it's honest, reliable, and gets the job done without fuss. Just be aware of its 2-star Euro NCAP safety rating, which is lower than many rivals.",
-        "priceAnalysis": "Based on current UK market data (Feb 2026), a 3-4 year old Dacia Sandero Comfort TCe 90 with 30-50k miles typically sells for around \u00a38,895. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras. You might find an Essential trim for a bit less, or a Prestige/Extreme for slightly more.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Dacia Sandero Comfort TCe 90 with 30-50k miles typically sells for around \u00a36,250. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras. You might find an Essential trim for a bit less, or a Prestige/Extreme for slightly more.",
         "runningCosts": "Running costs are a major strong point for the Sandero. Fuel economy is good, expect around 16-18 pence per mile with current petrol prices. Road tax (VED) for a 2021 petrol model is \u00a3190 per year. Insurance is generally very low, typically falling into groups 2-10, making it one of the cheapest cars to insure. Servicing costs are also very reasonable.",
-        "targetPrice": 8895,
+        "targetPrice": 6250,
         "trimReasoning": "The Comfort TCe 90 trim from 2021 hits the sweet spot for value. It comes with a more capable 90bhp turbocharged engine, which is much better for motorway driving than the basic SCe 65. Crucially, it adds essential modern features like an 8-inch touchscreen with smartphone mirroring (Apple CarPlay/Android Auto), rear parking sensors, and cruise control, which significantly improve the daily driving experience without pushing the price too high. The entry-level Essential is a bit too basic, and the top-tier Prestige/Extreme trims, while nice, don't offer enough extra value to justify the price jump for a budget-focused car."
       },
       "dataConfidence": {
@@ -57,7 +57,7 @@
           ],
           "name": "Essential TCe 90",
           "priceNew": 11500,
-          "priceUsed": 7500
+          "priceUsed": 5250
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Comfort TCe 90",
           "priceNew": 12500,
-          "priceUsed": 8895
+          "priceUsed": 6250
         },
         {
           "features": [
@@ -81,47 +81,47 @@
           ],
           "name": "Prestige TCe 90",
           "priceNew": 13500,
-          "priceUsed": 9800
+          "priceUsed": 6900
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 933.75,
+        "annualProjectedLoss": 650,
         "curve": [
           {
             "percentage": 100,
-            "value": 8895,
+            "value": 6250,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 7560,
+            "value": 5300,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 6670,
+            "value": 4700,
             "year": "2028"
           },
           {
             "percentage": 65,
-            "value": 5780,
+            "value": 4050,
             "year": "2029"
           },
           {
             "percentage": 58,
-            "value": 5160,
+            "value": 3650,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Dacia Sandero now means you're getting a car that has already taken its initial depreciation hit, offering excellent value. Dacia models tend to hold their value quite well in the used market, especially compared to some rivals, due to their low purchase price and running costs. The depreciation curve shows a steady, manageable decline, meaning you won't lose a huge chunk of money if you decide to sell it in a few years.",
-        "totalValueLostPercent": 41.99
+        "totalValueLostPercent": 50
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 8695,
+          "price": 6100,
           "source": "AutoTrader",
           "title": "2021 Dacia Sandero 1.0 TCe Comfort 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021xxxxxxxxx"
@@ -130,7 +130,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 9150,
+          "price": 6450,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Dacia Sandero 1.0 TCe 90 Comfort 5dr Hatchback",
           "url": "https://www.motors.co.uk/car-details/2021xxxxxxxxx"
@@ -139,7 +139,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 8495,
+          "price": 5950,
           "source": "Independent Dealer",
           "title": "Dacia Sandero 1.0 TCe 90 Comfort 2021",
           "url": "https://www.cargurus.co.uk/car-details/2021xxxxxxxxx"

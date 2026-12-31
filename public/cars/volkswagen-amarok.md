@@ -1,6 +1,6 @@
 # Volkswagen Amarok — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Amarok on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Amarok on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-amarok
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-amarok
 - **Ideal trim**: Aventura
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £39,588
+- **Target price**: £29,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Amarok is a fantastic choice if you need a capable, comfortable, 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Amarok Aventura with 30,000-50,000 miles typically sells for around £39,588. Prices can vary a bit depending on exact mileage, condition, and specific optional extras, but this is a solid benchmark. The market for pickups remains strong, and the Amarok's premium feel helps it retain value.
+As a rough estimate, a 2021 Amarok Aventura with 30,000-50,000 miles typically sells for around £29,000. Prices can vary a bit depending on exact mileage, condition, and specific optional extras, but this is a solid benchmark. The market for pickups remains strong, and the Amarok's premium feel helps it retain value.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an Amarok involves a few key costs. Fuel will be your biggest expense; w
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Trendline | £30,000 | £26,500 | 17-inch alloy wheels; Manual air conditioning; Composition Media infotainment system |
-| Highline | £35,000 | £30,500 | 18-inch alloy wheels; Leather upholstery; Automatic climate control |
-| Aventura | £40,000 | £34,500 | 20-inch alloy wheels; Nappa leather upholstery; Discover Media navigation system |
+| Trendline | £30,000 | £19,400 | 17-inch alloy wheels; Manual air conditioning; Composition Media infotainment system |
+| Highline | £35,000 | £22,350 | 18-inch alloy wheels; Leather upholstery; Automatic climate control |
+| Aventura | £40,000 | £25,250 | 20-inch alloy wheels; Nappa leather upholstery; Discover Media navigation system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £39,588 | 100% |
-| 2027 | £35,629 | 90% |
-| 2028 | £32,422 | 81% |
-| 2029 | £29,828 | 75% |
-| 2030 | £27,740 | 70% |
+| 2026 | £29,000 | 100% |
+| 2027 | £26,100 | 90% |
+| 2028 | £23,750 | 81% |
+| 2029 | £21,850 | 75% |
+| 2030 | £20,300 | 70% |
 
 Buying a 2021 Amarok now means you're past the steepest part of its depreciation curve. Pickups, especially popular V6 models like this, tend to hold their value better than many passenger cars. While it will continue to depreciate, the rate should be more gradual, meaning you'll lose less money over the next few years compared to buying new.
 
-Total value lost since new: 30.05%.
+Total value lost since new: 28%.
 
 ## Alternatives to consider
 

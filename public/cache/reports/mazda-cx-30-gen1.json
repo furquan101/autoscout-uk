@@ -31,9 +31,9 @@
         "idealTrim": "Sport Lux",
         "maxOwners": 2,
         "modelReasoning": "The Mazda CX-30 is a fantastic choice if you're looking for a compact SUV that feels a bit more premium than its price tag suggests. It's part of the 1st Generation (2020-present), and the 2021 model is a real sweet spot. By this point, any early production quirks would have been ironed out, and you're getting a car that's still modern but has already taken the biggest hit on depreciation. Mazda is known for its reliability and engaging driving experience, and the CX-30 really delivers on both fronts with its stylish design and well-crafted interior.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Mazda CX-30 Sport Lux with around 30,000-50,000 miles should realistically sell for around \u00a313,799. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target to aim for. Don't be afraid to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mazda CX-30 Sport Lux with around 30,000-50,000 miles should realistically sell for around \u00a315,000. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target to aim for. Don't be afraid to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.",
         "runningCosts": "Running a Mazda CX-30 2.0 Mild Hybrid is pretty reasonable. You can expect around 47-50 mpg, which at current petrol prices (estimated \u00a31.50/litre) works out to about 14-15 pence per mile. Road tax (VED) for a 2021 model will be around \u00a3180 per year. Insurance costs are generally moderate, but this will always depend on your personal circumstances and driving history.",
-        "targetPrice": 13799,
+        "targetPrice": 15000,
         "trimReasoning": "The Sport Lux trim is definitely the one to go for. It hits that perfect balance between value and features. You get all the essentials like an 8.8-inch infotainment system with Apple CarPlay and Android Auto, LED headlights, and rear parking sensors, but it adds some really nice-to-haves. Think heated front seats for those chilly UK mornings, a reversing camera, front parking sensors, and smart keyless entry. It makes daily driving much more comfortable and convenient without pushing the price up too much like the top-tier GT Sport Tech."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "SE-L Lux",
           "priceNew": 22995,
-          "priceUsed": 12500
+          "priceUsed": 13600
         },
         {
           "features": [
@@ -69,7 +69,7 @@
           ],
           "name": "Sport Lux",
           "priceNew": 24795,
-          "priceUsed": 13799
+          "priceUsed": 15000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "GT Sport Tech",
           "priceNew": 27995,
-          "priceUsed": 16000
+          "priceUsed": 17400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 869,
+        "annualProjectedLoss": 950,
         "curve": [
           {
             "percentage": 0,
-            "value": 13799,
+            "value": 15000,
             "year": "2026"
           },
           {
             "percentage": 7,
-            "value": 12833,
+            "value": 13950,
             "year": "2027"
           },
           {
             "percentage": 14,
-            "value": 11935,
+            "value": 12950,
             "year": "2028"
           },
           {
             "percentage": 20,
-            "value": 11100,
+            "value": 12050,
             "year": "2029"
           },
           {
             "percentage": 25,
-            "value": 10323,
+            "value": 11200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 model in 2026 means you're getting a car that's 3-4 years old. This is generally the sweet spot for depreciation, as the steepest drop in value from new has already occurred. You're buying it at a much lower price point, and the future depreciation will be slower and more predictable, making it a smarter long-term investment.",
-        "totalValueLostPercent": 25
+        "totalValueLostPercent": 40
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 13495,
+          "price": 14650,
           "source": "AutoTrader",
           "title": "2021 Mazda CX-30 2.0 Sport Lux MHEV 5dr",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 35000,
-          "price": 13999,
+          "price": 15200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mazda CX-30 2.0 Sport Lux MHEV",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 12990,
+          "price": 14100,
           "source": "Independent Dealer",
           "title": "2021 Mazda CX-30 2.0 Sport Lux Petrol 5dr",
           "url": "https://www.cargurus.co.uk/car-details/example3"

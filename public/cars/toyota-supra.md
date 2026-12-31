@@ -1,6 +1,6 @@
 # Toyota Supra — Used Car Buying Guide
 
-AutoScout's analysis of the Toyota Supra on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Toyota Supra on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/toyota-supra
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/toyota-supra
 - **Ideal trim**: 3.0 Pro
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 3
-- **Target price**: £38,705
+- **Target price**: £38,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Toyota Supra (A90 generation) is a fantastic sports car that blends iconic s
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a well-maintained 2021 Supra 3.0 Pro with around 30,000-50,000 miles typically sells for around £38,705. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and dealer. You might find slightly cheaper examples if they have higher mileage or minor cosmetic imperfections, but be wary of anything significantly below this price without a clear reason.
+As a rough estimate, a well-maintained 2021 Supra 3.0 Pro with around 30,000-50,000 miles typically sells for around £38,500. Prices can vary by a few thousand pounds depending on exact mileage, condition, optional extras, and dealer. You might find slightly cheaper examples if they have higher mileage or minor cosmetic imperfections, but be wary of anything significantly below this price without a clear reason.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running a Supra isn't cheap, but it's manageable for a performance car. Fuel cos
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 2.0 | £45,000 | £32,000 | 18-inch alloy wheels; 8.8-inch infotainment system; Alcantara sports seats |
-| 3.0 (Standard) | £50,000 | £36,000 | 19-inch alloy wheels; Active differential; Adaptive suspension |
-| 3.0 Pro | £53,000 | £38,705 | All 3.0 Standard features plus:; 10-speaker JBL sound system; Full leather seats |
+| 2.0 | £45,000 | £31,850 | 18-inch alloy wheels; 8.8-inch infotainment system; Alcantara sports seats |
+| 3.0 (Standard) | £50,000 | £35,800 | 19-inch alloy wheels; Active differential; Adaptive suspension |
+| 3.0 Pro | £53,000 | £38,500 | All 3.0 Standard features plus:; 10-speaker JBL sound system; Full leather seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £38,705 | 100% |
-| 2027 | £34,834 | 90% |
-| 2028 | £31,000 | 80.1% |
-| 2029 | £28,000 | 72.3% |
-| 2030 | £25,500 | 65.9% |
+| 2026 | £38,500 | 100% |
+| 2027 | £34,650 | 90% |
+| 2028 | £30,850 | 80.1% |
+| 2029 | £27,850 | 72.3% |
+| 2030 | £25,350 | 65.9% |
 
 Buying a 3-4 year old Supra means you've let the first owner take the biggest hit of depreciation. From this point, the car should hold its value relatively well, especially for a desirable sports car. While it will continue to depreciate, the annual loss will be less steep than in its first few years, making it a smarter buy for long-term ownership.
 
-Total value lost since new: 34.1%.
+Total value lost since new: 27%.
 
 ## Alternatives to consider
 

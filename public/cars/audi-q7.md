@@ -1,6 +1,6 @@
 # Audi Q7 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi Q7 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi Q7 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-q7
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-q7
 - **Ideal trim**: S Line 50 TDI
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £35,493
+- **Target price**: £31,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi Q7 is a fantastic choice if you're looking for a large, luxurious, and 
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 3-4 year old Audi Q7 S Line 50 TDI with around 30,000-50,000 miles typically sells for around £35,493. Prices can vary by ±15% depending on specific mileage, condition, optional extras, and dealer. Expect to pay a bit less for a 'Sport' trim and more for a 'Black Edition' or a model with highly desirable optional extras like a panoramic roof or advanced driver assistance packs.
+As a rough estimate, a 3-4 year old Audi Q7 S Line 50 TDI with around 30,000-50,000 miles typically sells for around £31,500. Prices can vary by ±15% depending on specific mileage, condition, optional extras, and dealer. Expect to pay a bit less for a 'Sport' trim and more for a 'Black Edition' or a model with highly desirable optional extras like a panoramic roof or advanced driver assistance packs.
 
 ## Which trim to buy
 
@@ -49,19 +49,19 @@ For a 2021 Audi Q7 50 TDI, running costs include: Fuel: At current diesel prices
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £55,000 | £32,000 | Leather upholstery; MMI Navigation Plus with MMI Touch; LED headlights |
-| S Line | £60,000 | £35,493 | S Line exterior styling (sportier bumpers, side skirts); 20-inch alloy wheels; S Line sport seats in Valcona leather |
-| Black Edition | £65,000 | £39,000 | Black styling package (grille, window surrounds, roof rails); 21-inch alloy wheels; Upgraded sound system (e.g., Bose or Bang & Olufsen) |
+| Sport | £55,000 | £28,400 | Leather upholstery; MMI Navigation Plus with MMI Touch; LED headlights |
+| S Line | £60,000 | £31,500 | S Line exterior styling (sportier bumpers, side skirts); 20-inch alloy wheels; S Line sport seats in Valcona leather |
+| Black Edition | £65,000 | £34,600 | Black styling package (grille, window surrounds, roof rails); 21-inch alloy wheels; Upgraded sound system (e.g., Bose or Bang & Olufsen) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £35,493 | 0% |
-| 2027 | £31,944 | 10% |
-| 2028 | £28,750 | 19% |
-| 2029 | £25,875 | 27% |
-| 2030 | £23,288 | 34% |
+| 2026 | £31,500 | 0% |
+| 2027 | £28,350 | 10% |
+| 2028 | £25,500 | 19% |
+| 2029 | £22,950 | 27% |
+| 2030 | £20,650 | 34% |
 
 Buying a 2021 Audi Q7 in 2026 means you're past the steepest part of its depreciation curve. The initial significant drop in value has already occurred, making it a much more financially sensible purchase than buying new. While it will continue to depreciate, the rate is more manageable, allowing you to enjoy a luxury SUV without taking the biggest hit.
 

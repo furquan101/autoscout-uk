@@ -1,6 +1,6 @@
 # Mercedes SL — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes SL on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes SL on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-sl
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-sl
 - **Ideal trim**: SL 55 AMG
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £69,880
+- **Target price**: £85,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes SL, especially the latest R232 generation, is a fantastic blend of 
 
 ## What you should pay
 
-Based on current UK market data for a 2022 Mercedes SL 55 AMG with around 30,000-50,000 miles, a fair price is around £69,880. Prices can vary a bit depending on specific options, condition, and mileage, but this is a strong benchmark. Always compare similar cars and don't be afraid to negotiate a little, especially if a car has been on the market for a while.
+As a rough estimate, 000-50,000 miles, a fair price is around £85,500. Prices can vary a bit depending on specific options, condition, and mileage, but this is a strong benchmark. Always compare similar cars and don't be afraid to negotiate a little, especially if a car has been on the market for a while.
 
 ## Which trim to buy
 
@@ -49,23 +49,23 @@ Running an SL 55 AMG is a premium experience with premium costs. Fuel will be a 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SL 43 | £108,000 | £60,000 | 2.0L Turbo 4-cylinder engine (381hp); AMG Speedshift MCT 9G transmission; AMG Ride Control suspension |
-| SL 55 AMG | £147,000 | £69,880 | 4.0L Twin-Turbo V8 engine (476hp); AMG Performance 4MATIC+ all-wheel drive; AMG Active Ride Control suspension |
-| SL 63 AMG | £179,000 | £85,000 | 4.0L Twin-Turbo V8 engine (585hp); AMG Performance 4MATIC+ all-wheel drive; AMG Active Ride Control suspension with active roll stabilisation |
+| SL 43 | £108,000 | £73,400 | 2.0L Turbo 4-cylinder engine (381hp); AMG Speedshift MCT 9G transmission; AMG Ride Control suspension |
+| SL 55 AMG | £147,000 | £85,500 | 4.0L Twin-Turbo V8 engine (476hp); AMG Performance 4MATIC+ all-wheel drive; AMG Active Ride Control suspension |
+| SL 63 AMG | £179,000 | £104,000 | 4.0L Twin-Turbo V8 engine (585hp); AMG Performance 4MATIC+ all-wheel drive; AMG Active Ride Control suspension with active roll stabilisation |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £69,880 | 100% |
-| 2027 | £62,193 | 89% |
-| 2028 | £56,600 | 81% |
-| 2029 | £52,072 | 74% |
-| 2030 | £48,427 | 69% |
+| 2026 | £85,500 | 100% |
+| 2027 | £76,100 | 89% |
+| 2028 | £69,250 | 81% |
+| 2029 | £63,700 | 74% |
+| 2030 | £59,250 | 69% |
 
 The 2022 model year for the R232 generation is a great sweet spot. It's already taken the initial steep depreciation hit from new, but it's still a very modern car with the latest tech and styling. Buying it now means you're getting a significant discount compared to new, and while it will continue to depreciate, the steepest part of the curve is behind it. You'll likely find a well-maintained example with a good chunk of its manufacturer warranty remaining.
 
-Total value lost since new: 30.7%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

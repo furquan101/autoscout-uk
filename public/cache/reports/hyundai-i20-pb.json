@@ -32,9 +32,9 @@
         "idealTrim": "Premium",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai i20 is a fantastic choice if you're looking for a reliable, practical, and economical supermini. It offers a comfortable ride, a surprisingly spacious interior for its class, and a good amount of tech, especially in the mid-to-higher trims. It's known for its solid build quality and Hyundai's excellent warranty, which often transfers to subsequent owners, giving you extra peace of mind. It's a sensible and enjoyable car for city driving and longer trips alike.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Hyundai i20 1.0 T-GDi Premium with around 30,000-50,000 miles is typically priced around \n\n\u00a310,995. This represents excellent value for a car that's only 3-4 years old, offering modern features and good reliability at a significant saving over new. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a solid target.",
+        "priceAnalysis": "As a rough estimate, a 2021 Hyundai i20 1.0 T-GDi Premium with around 30,000-50,000 miles is typically priced around \n\n\u00a310,500. This represents excellent value for a car that's only 3-4 years old, offering modern features and good reliability at a significant saving over new. Prices can vary slightly based on exact mileage, condition, and optional extras, but this is a solid target.",
         "runningCosts": "Running costs for the Hyundai i20 1.0 T-GDi are very reasonable. Fuel will be your biggest expense, averaging around \n\n\u00a30.17-\u00a30.19 per mile based on real-world driving and current petrol prices. Road tax (VED) for a 2021 model is \n\n\u00a3190 per year. Insurance is generally moderate for a supermini, but this will depend on your individual driver profile, age, and location.",
-        "targetPrice": 10995,
+        "targetPrice": 10500,
         "trimReasoning": "The Premium trim hits the sweet spot for value. It adds some really nice-to-have features like the larger 10.25-inch digital instrument cluster, bright LED headlights, heated front seats and steering wheel, climate control, front parking sensors, and a reversing camera. These features make a big difference to daily driving comfort and convenience without pushing the price up too much. You get a lot of car for your money compared to the entry-level SE Connect, and the extra features are genuinely useful and desirable."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE Connect",
           "priceNew": 18500,
-          "priceUsed": 9800
+          "priceUsed": 9350
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Premium",
           "priceNew": 20000,
-          "priceUsed": 10995
+          "priceUsed": 10500
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 22000,
-          "priceUsed": 11800
+          "priceUsed": 11250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 692.5,
+        "annualProjectedLoss": 663,
         "curve": [
           {
             "percentage": 100,
-            "value": 10995,
+            "value": 10500,
             "year": "2026"
           },
           {
             "percentage": 93,
-            "value": 10225,
+            "value": 9750,
             "year": "2027"
           },
           {
             "percentage": 86,
-            "value": 9510,
+            "value": 9100,
             "year": "2028"
           },
           {
             "percentage": 80,
-            "value": 8845,
+            "value": 8450,
             "year": "2029"
           },
           {
             "percentage": 75,
-            "value": 8225,
+            "value": 7850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Hyundai i20 like the 2021 model is a smart move for depreciation. The steepest drop in value has already occurred during its first few years. From this point, the depreciation curve flattens out significantly, meaning you'll lose a smaller percentage of its value each year compared to buying new. This makes it a much more financially sound purchase, as you're getting a modern car without taking the biggest hit on its initial value.",
-        "totalValueLostPercent": 25.19
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35400,
-          "price": 10995,
+          "price": 10500,
           "source": "AutoTrader",
           "title": "2021 Hyundai i20 1.0 T-GDi Premium 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 40100,
-          "price": 9950,
+          "price": 9500,
           "source": "Motors.co.uk",
           "title": "2021 Hyundai i20 1.0 T-GDi SE Connect 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 30200,
-          "price": 11750,
+          "price": 11200,
           "source": "Independent Dealer",
           "title": "2021 Hyundai i20 1.0 T-GDi Ultimate 5dr",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

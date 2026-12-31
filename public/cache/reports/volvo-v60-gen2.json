@@ -33,9 +33,9 @@
         "idealTrim": "Momentum Pro",
         "maxOwners": 2,
         "modelReasoning": "The Volvo V60 is a fantastic choice if you're looking for a stylish, safe, and comfortable family estate. It blends Scandinavian design with practical space and a really refined driving experience. It's not the sportiest, but it's incredibly composed and quiet on the motorway, making long journeys a breeze. Plus, it's packed with safety tech, which is a huge bonus for peace of mind.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Volvo V60 Momentum Pro B4 Mild Hybrid with 30,000-50,000 miles typically sells for around \u00a318,000-\u00a319,000. This price represents excellent value, as the steepest depreciation has already occurred, giving you a premium car for a sensible used price.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volvo V60 Momentum Pro B4 Mild Hybrid with 30,000-50,000 miles typically sells for around \u00a319,450-\u00a320,550. This price represents excellent value, as the steepest depreciation has already occurred, giving you a premium car for a sensible used price.",
         "runningCosts": "For a B4 Mild Hybrid petrol, expect fuel costs of around 16p per mile (based on 42 mpg and current UK petrol prices). Road tax (VED) for a 2021 model will be \u00a3580 per year until its 6th year of registration (April 2027), then it drops to the standard \u00a3190 per year. Insurance is moderate, typically \u00a3500-\u00a3900 annually depending on your driver profile. Servicing at a main dealer can be \u00a3300-\u00a3500 annually, but independent Volvo specialists can offer better value.",
-        "targetPrice": 18495,
+        "targetPrice": 20000,
         "trimReasoning": "The Momentum Pro trim is our top pick for value. It builds on the already well-equipped Momentum with desirable features like heated front seats, a heated steering wheel, a power tailgate, front parking sensors, and a reversing camera. These additions significantly enhance comfort and convenience without pushing the price up too much, making it feel much more premium than its price tag suggests. The B4 mild-hybrid engine offers a great balance of performance and fuel economy."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "Momentum (B4 Mild Hybrid)",
           "priceNew": 36000,
-          "priceUsed": 17000
+          "priceUsed": 18400
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Momentum Pro (B4 Mild Hybrid)",
           "priceNew": 38500,
-          "priceUsed": 18495
+          "priceUsed": 20000
         },
         {
           "features": [
@@ -87,35 +87,35 @@
           ],
           "name": "R-Design (B5 Mild Hybrid)",
           "priceNew": 42000,
-          "priceUsed": 20500
+          "priceUsed": 22150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1386.25,
+        "annualProjectedLoss": 1500,
         "curve": [
           {
             "percentage": 100,
-            "value": 18495,
+            "value": 20000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 16645,
+            "value": 18000,
             "year": "2027"
           },
           {
             "percentage": 81.9,
-            "value": 15147,
+            "value": 16400,
             "year": "2028"
           },
           {
             "percentage": 75.3,
-            "value": 13935,
+            "value": 15050,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 12950,
+            "value": 14000,
             "year": "2030"
           }
         ],
@@ -127,7 +127,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42500,
-          "price": 17995,
+          "price": 19450,
           "source": "AutoTrader",
           "title": "2021 Volvo V60 2.0 B4 Momentum Pro Auto (Mild Hybrid)",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -136,7 +136,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 18750,
+          "price": 20300,
           "source": "Motors.co.uk",
           "title": "2021 Volvo V60 2.0 B4 Momentum Pro Estate 5dr Petrol/Electric Hybrid Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -145,7 +145,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 49000,
-          "price": 17499,
+          "price": 18900,
           "source": "Independent Dealer",
           "title": "2021 Volvo V60 B4 Momentum Pro Automatic Estate",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

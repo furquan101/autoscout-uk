@@ -1,69 +1,69 @@
 # Peugeot 3008 — Used Car Buying Guide
 
-AutoScout's analysis of the Peugeot 3008 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Peugeot 3008 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/peugeot-3008
 
 ## Verdict
 
 - **Best value year**: 2021
-- **Ideal trim**: GT
-- **Target mileage**: 40,000–50,000 miles
+- **Ideal trim**: GT 1.2 PureTech 130
+- **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,450
+- **Target price**: £16,750
 
 ## Why this model
 
-The Peugeot 3008 is a fantastic choice if you're looking for an SUV that stands out from the crowd. It's got a really stylish interior with the 'i-Cockpit' design, which feels much more premium than many rivals. It's comfortable for long journeys, practical enough for a family, and generally offers a good balance of ride comfort and handling. Plus, it's pretty efficient, especially the 1.2 PureTech petrol engine, making it a solid all-rounder.
+The Peugeot 3008 is a fantastic choice if you're looking for a stylish, practical, and comfortable family SUV. It stands out with its distinctive 'i-Cockpit' interior, which feels really modern and premium. It's also known for a smooth ride and decent fuel economy, especially with the 1.2 PureTech petrol engine. It's a solid all-rounder that offers a good blend of French flair and everyday usability.
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Peugeot 3008 GT 1.2 PureTech with around 30-50k miles is typically selling for around £13,450. This is a really competitive price for a car that feels this upmarket and offers so much style and practicality. Prices have softened a bit recently, so it's a good time to buy.
+As a rough estimate, expect to pay around £16,750 for a 2021 Peugeot 3008 GT 1.2 PureTech 130 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The GT trim is definitely the sweet spot for the 3008. It comes packed with features like a larger touchscreen, advanced safety tech, LED headlights, and those sporty styling cues that really make the 3008 pop. While the Allure Premium is also good, the GT just offers that extra touch of luxury and tech without pushing the price too high, making it excellent value on the used market.
+The GT trim is a great sweet spot. It comes packed with features like a larger touchscreen, sat-nav, LED headlights, and a more premium interior finish, making it feel much more special than the lower trims. The 1.2 PureTech 130 engine is surprisingly capable for its size, offering a good balance of performance and efficiency for most drivers, without the added complexity or cost of a diesel or hybrid.
 
 ## What to check before you buy
 
-- 1.2 PureTech timing belt degradation (check service history for replacements)
-- AdBlue system faults (on diesel models)
-- Infotainment system glitches
-- Minor electrical issues
+- Keep an eye out for potential issues with the 1.2 PureTech engine's timing belt – it's a 'wet belt' design that needs specific maintenance.
+- Check the AdBlue system if you're looking at a diesel, as these can sometimes cause issues.
+- Infotainment glitches aren't unheard of, so make sure everything works smoothly.
+- Listen for any unusual noises from the engine or suspension during a test drive.
 
 ## Running costs
 
-For the 1.2 PureTech petrol model, you're looking at around 20-21 pence per mile for fuel, assuming current petrol prices and real-world MPG. Road tax (VED) for a 2021 model is £180 per year. Insurance costs will vary, but expect to pay roughly £500-£800 annually for an average driver. Overall, running costs are quite reasonable for an SUV of this size.
+The 1.2 PureTech petrol engine should give you around 32-38 mpg in real-world driving. Road tax (VED) for a 2021 model will be £190 per year (based on its CO2 emissions). Insurance groups typically range from 15-22, so it's generally reasonable but can vary. Overall, running costs are pretty average for a family SUV, with parts and servicing being moderately priced.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
-- **Horsepower**: 129 bhp
-- **Mpg**: 30-34 mpg (real-world)
-- **Reliability Score**: Average
+- **Mpg**: 32-38 mpg
+- **Horsepower**: 130 hp
 - **Safety Rating**: 5-star Euro NCAP (2016)
+- **Reliability Score**: Average
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Active Premium | £26,500 | £11,200 | 8-inch touchscreen; DAB radio; Apple CarPlay/Android Auto |
-| Allure Premium | £28,500 | £12,800 | 10-inch touchscreen; Satellite navigation; Front parking sensors |
-| GT | £30,500 | £14,200 | Full LED headlights; Adaptive cruise control; Sporty exterior styling |
+| Active Premium 1.2 PureTech 130 | £27,000 | £14,300 | 8-inch touchscreen; DAB radio; Apple CarPlay/Android Auto |
+| Allure 1.2 PureTech 130 | £29,000 | £15,900 | 10-inch touchscreen with navigation; Front parking sensors; Reversing camera |
+| GT 1.2 PureTech 130 | £32,000 | £16,750 | Full LED headlights; Adaptive cruise control; Keyless entry and start |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,450 | 0% |
-| 2027 | £12,000 | 10.8% |
-| 2028 | £10,700 | 20.4% |
-| 2029 | £9,500 | 29.4% |
-| 2030 | £8,500 | 36.8% |
+| 2026 | £16,750 | 100% |
+| 2027 | £15,200 | 90.7% |
+| 2028 | £13,800 | 82.5% |
+| 2029 | £12,600 | 75.1% |
+| 2030 | £11,450 | 68.4% |
 
-Buying a 3-4 year old Peugeot 3008 like the 2021 model means you've let the first owner take the biggest hit on depreciation. From here, the value loss slows down considerably, making it a smart purchase. You'll still get a relatively modern car with good features, but at a much more affordable price point, and it won't lose value as rapidly as a brand new one.
+The Peugeot 3008 tends to hold its value reasonably well for a mainstream SUV, especially in popular trims like the GT. The sweet spot for buying is often around 3-5 years old, as the initial steep depreciation has already occurred. After this, the value loss slows down, making it a good long-term hold. Selling around the 6-8 year mark before major maintenance costs kick in could be ideal.
 
-Total value lost since new: 36.8%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

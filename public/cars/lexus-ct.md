@@ -1,6 +1,6 @@
 # Lexus CT — Used Car Buying Guide
 
-AutoScout's analysis of the Lexus CT on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Lexus CT on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/lexus-ct
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/lexus-ct
 - **Ideal trim**: F-Sport
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,973
+- **Target price**: £15,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Lexus CT is a fantastic choice if you're after a reliable, fuel-efficient, a
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2020 Lexus CT 200h F-Sport with around 30-50k miles typically sells for around £15,973. This price reflects its strong reliability and hybrid efficiency, which helps it hold value better than many petrol-only rivals. Expect to pay a bit less for lower trims like the SE or Advance, and slightly more for very low mileage or top-spec models.
+As a rough estimate, a 2020 Lexus CT 200h F-Sport with around 30-50k miles typically sells for around £15,750. This price reflects its strong reliability and hybrid efficiency, which helps it hold value better than many petrol-only rivals. Expect to pay a bit less for lower trims like the SE or Advance, and slightly more for very low mileage or top-spec models.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running costs are a real strong point for the CT. Fuel economy is excellent, ave
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £25,000 | £13,500 | 16-inch alloy wheels; Dual-zone climate control; 7-inch display screen |
-| Advance | £27,000 | £14,500 | 17-inch alloy wheels; Satellite navigation; Heated front seats |
-| F-Sport | £30,000 | £15,973 | F-Sport styling package; Sport suspension; 17-inch F-Sport alloy wheels |
+| SE | £25,000 | £13,300 | 16-inch alloy wheels; Dual-zone climate control; 7-inch display screen |
+| Advance | £27,000 | £14,300 | 17-inch alloy wheels; Satellite navigation; Heated front seats |
+| F-Sport | £30,000 | £15,750 | F-Sport styling package; Sport suspension; 17-inch F-Sport alloy wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,973 | 0% |
-| 2027 | £14,695 | 8% |
-| 2028 | £13,520 | 16% |
-| 2029 | £12,438 | 22% |
-| 2030 | £11,443 | 28% |
+| 2026 | £15,750 | 0% |
+| 2027 | £14,500 | 8% |
+| 2028 | £13,350 | 16% |
+| 2029 | £12,250 | 22% |
+| 2030 | £11,300 | 28% |
 
 Buying a Lexus CT around 5-6 years old, like a 2020 model in 2026, is a real sweet spot. The initial steep depreciation from new has already happened, but you're still getting a relatively modern car with plenty of life left. Lexus models are known for their longevity, so you can expect many more years of reliable service without significant value drops, as shown in the curve.
 
-Total value lost since new: 28.35%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

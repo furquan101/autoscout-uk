@@ -34,9 +34,9 @@
         "idealTrim": "SE",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Sharan is a fantastic choice if you need serious space and practicality for a family. It's essentially the same car as the SEAT Alhambra, but with a slightly more premium feel and VW's solid build quality. It offers seven proper seats, easy access with its sliding rear doors, and a comfortable, refined driving experience. It's a workhorse that's built to last, making it a sensible used buy.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Volkswagen Sharan SE 2.0 TDI DSG with around 30,000-50,000 miles typically sells for around \u00a317,990. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, but this is a strong benchmark. You might find slightly older models (2019-2020) for \u00a315,000-\u00a317,000, or top-spec SEL models for up to \u00a320,000.",
+        "priceAnalysis": "As a rough estimate, a 2021 Volkswagen Sharan SE 2.0 TDI DSG with around 30,000-50,000 miles typically sells for around \u00a317,250. Prices can vary by a few thousand depending on exact mileage, condition, and optional extras, but this is a strong benchmark. You might find slightly older models (2019-2020) for \u00a314,400-\u00a316,300, or top-spec SEL models for up to \u00a319,200.",
         "runningCosts": "For a 2.0 TDI diesel Sharan, you can expect fuel costs of around 16.5 pence per mile, assuming current diesel prices and 45 mpg. For 10,000 miles a year, that's about \u00a31,650. Road tax (VED) for a 2021 diesel will be around \u00a3180 per year. Insurance costs are highly variable but budget for \u00a3600-\u00a3800 annually for a typical family policy. Overall, expect annual running costs (fuel, tax, insurance) to be in the region of \u00a32,400-\u00a32,600, not including servicing and unexpected repairs.",
-        "targetPrice": 17990,
+        "targetPrice": 17250,
         "trimReasoning": "The SE trim hits the sweet spot for the Sharan. It comes with all the essentials you'll want for family life, like front and rear parking sensors, cruise control, automatic tri-zone climate control, and a decent touchscreen infotainment system, without pushing the price up too much. You get a good balance of features, comfort, and value compared to the more basic S or the pricier SEL, which often adds luxuries you might not strictly need."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "S",
           "priceNew": 30000,
-          "priceUsed": 14500
+          "priceUsed": 13900
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "SE",
           "priceNew": 33000,
-          "priceUsed": 16500
+          "priceUsed": 15800
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "SEL",
           "priceNew": 37000,
-          "priceUsed": 19000
+          "priceUsed": 18200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1063.25,
+        "annualProjectedLoss": 1025,
         "curve": [
           {
             "percentage": 100,
-            "value": 17990,
+            "value": 17250,
             "year": "2026"
           },
           {
             "percentage": 92,
-            "value": 16550,
+            "value": 15850,
             "year": "2027"
           },
           {
             "percentage": 85.5,
-            "value": 15390,
+            "value": 14750,
             "year": "2028"
           },
           {
             "percentage": 80.4,
-            "value": 14460,
+            "value": 13850,
             "year": "2029"
           },
           {
             "percentage": 76.4,
-            "value": 13737,
+            "value": 13150,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Sharan like a 2021 model means you've let the first owner take the biggest hit of depreciation. From this point, the value loss slows down considerably. The depreciation curve shows a more gradual decline, making it a smart purchase if you plan to keep the car for a few years, as you'll retain a good portion of its value.",
-        "totalValueLostPercent": 23.6
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 17495,
+          "price": 16800,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Sharan 2.0 TDI SE DSG 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021-vw-sharan-birmingham"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 18250,
+          "price": 17500,
           "source": "Motors.co.uk",
           "title": "2021 VW Sharan 2.0 TDI 150 SE Nav DSG 7 Seater",
           "url": "https://www.motors.co.uk/car-details/2021-vw-sharan-manchester"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 16990,
+          "price": 16300,
           "source": "Independent Dealer",
           "title": "2020 Volkswagen Sharan 2.0 TDI SE 150PS Auto",
           "url": "https://www.independentdealer.co.uk/car-details/2020-vw-sharan-bristol"

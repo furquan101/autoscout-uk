@@ -1,6 +1,6 @@
 # Xpeng G6 — Used Car Buying Guide
 
-AutoScout's analysis of the Xpeng G6 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Xpeng G6 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/xpeng-g6
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/xpeng-g6
 - **Ideal trim**: Long Range RWD
 - **Target mileage**: 5,000–15,000 miles
 - **Max previous owners**: 1
-- **Target price**: £25,000
+- **Target price**: £34,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/xpeng-g6
 
 ## What you should pay
 
-The Xpeng G6 is very new to the UK market, with initial deliveries starting late 2024/early 2025. This means any 2026 models on the used market will be nearly-new. Based on the broader used EV market trends and the rapid depreciation seen in new brands, we estimate a 2026 mid-trim G6 with low mileage to be around £25,000. However, due to limited data, expect a wider price range of £20,000-£30,000. This price reflects a significant initial drop from new, making it an interesting proposition for early adopters. The 66kWh liquid-cooled battery with active thermal management is a good sign for longevity, with expected degradation around 1.8% per year.
+The Xpeng G6 is very new to the UK market, with initial deliveries starting late 2024/early 2025. This means any 2026 models on the used market will be nearly-new. Based on the broader used EV market trends and the rapid depreciation seen in new brands, we estimate a 2026 mid-trim G6 with low mileage to be around £34,000. However, due to limited data, expect a wider price range of £27,200-£40,800. This price reflects a significant initial drop from new, making it an interesting proposition for early adopters. The 66kWh liquid-cooled battery with active thermal management is a good sign for longevity, with expected degradation around 1.8% per year.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Electric cars are cheap to run, especially if you charge at home. Using a standa
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Standard Range RWD | £40,000 | £22,000 | 66kWh battery; 286 hp RWD; 304 miles WLTP range |
-| Long Range RWD | £45,000 | £25,000 | 66kWh battery; 286 hp RWD; 304 miles WLTP range |
-| Long Range AWD | £50,000 | £28,000 | 66kWh battery; 470 hp AWD; 280 miles WLTP range |
+| Standard Range RWD | £40,000 | £29,900 | 66kWh battery; 286 hp RWD; 304 miles WLTP range |
+| Long Range RWD | £45,000 | £34,000 | 66kWh battery; 286 hp RWD; 304 miles WLTP range |
+| Long Range AWD | £50,000 | £38,100 | 66kWh battery; 470 hp AWD; 280 miles WLTP range |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £25,000 | 100% |
-| 2027 | £21,000 | 84% |
-| 2028 | £18,000 | 72% |
-| 2029 | £15,500 | 62% |
-| 2030 | £13,500 | 54% |
+| 2026 | £34,000 | 100% |
+| 2027 | £28,550 | 84% |
+| 2028 | £24,500 | 72% |
+| 2029 | £21,100 | 62% |
+| 2030 | £18,350 | 54% |
 
 Buying a 2026 model means you're getting a nearly-new car that has already taken a significant initial depreciation hit from its original new price. While it will continue to depreciate, the steepest drop has likely occurred, offering good value for an early adopter of this new technology and brand.
 
-Total value lost since new: 46%.
+Total value lost since new: 24%.
 
 ## Alternatives to consider
 

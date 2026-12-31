@@ -1,6 +1,6 @@
 # Mitsubishi ASX — Used Car Buying Guide
 
-AutoScout's analysis of the Mitsubishi ASX on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mitsubishi ASX on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mitsubishi-asx
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mitsubishi-asx
 - **Ideal trim**: Exceed
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £12,490
+- **Target price**: £10,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mitsubishi ASX is a solid choice if you're looking for a reliable, no-nonsen
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2020 Mitsubishi ASX Exceed 2.0 with around 30-50k miles typically sells for about £12,490. This represents excellent value, as the initial steep depreciation has already occurred, making it a smart used buy compared to its original new price.
+As a rough estimate, a 2020 Mitsubishi ASX Exceed 2.0 with around 30-50k miles typically sells for about £10,500. This represents excellent value, as the initial steep depreciation has already occurred, making it a smart used buy compared to its original new price.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for a 2020 Mitsubishi ASX 2.0 petrol are quite reasonable. Fuel wi
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Design 2.0 Manual | £20,000 | £10,500 | 16-inch alloy wheels; Air conditioning; DAB radio |
-| Dynamic 2.0 CVT | £22,000 | £11,500 | 18-inch alloy wheels; Climate control; Smartphone integration (Apple CarPlay/Android Auto) |
-| Exceed 2.0 CVT | £24,000 | £12,490 | Leather upholstery; Panoramic glass roof; Satellite navigation |
+| Design 2.0 Manual | £20,000 | £8,850 | 16-inch alloy wheels; Air conditioning; DAB radio |
+| Dynamic 2.0 CVT | £22,000 | £9,650 | 18-inch alloy wheels; Climate control; Smartphone integration (Apple CarPlay/Android Auto) |
+| Exceed 2.0 CVT | £24,000 | £10,500 | Leather upholstery; Panoramic glass roof; Satellite navigation |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £12,490 | 100% |
-| 2027 | £11,116 | 89% |
-| 2028 | £10,004 | 80% |
-| 2029 | £9,104 | 73% |
-| 2030 | £8,376 | 67% |
+| 2026 | £10,500 | 100% |
+| 2027 | £9,350 | 89% |
+| 2028 | £8,400 | 80% |
+| 2029 | £7,650 | 73% |
+| 2030 | £7,050 | 67% |
 
 Buying a 2020 ASX means you're getting a car that's already taken the biggest hit in depreciation. From here, the value loss slows down considerably, making it a smart long-term purchase. You'll lose less money each year compared to buying a newer model.
 

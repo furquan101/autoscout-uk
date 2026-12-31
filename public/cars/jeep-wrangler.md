@@ -1,6 +1,6 @@
 # Jeep Wrangler — Used Car Buying Guide
 
-AutoScout's analysis of the Jeep Wrangler on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Jeep Wrangler on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/jeep-wrangler
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/jeep-wrangler
 - **Ideal trim**: Sahara
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £34,989
+- **Target price**: £21,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Jeep Wrangler is an absolute icon, and if you're after serious off-road capa
 
 ## What you should pay
 
-Based on current UK market data for a 3-4 year old 2.0 Turbo Sahara with typical mileage, a fair price is around £35,000. Prices can vary quite a bit depending on condition, specific options, and whether it's a 2-door or 4-door model, but this figure gives you a solid benchmark. Be prepared to haggle, but don't expect massive discounts as Wranglers tend to hold their value reasonably well due to their niche appeal.
+Based on current UK market data for a 3-4 year old 2.0 Turbo Sahara with typical mileage, a fair price is around £21,500. Prices can vary quite a bit depending on condition, specific options, and whether it's a 2-door or 4-door model, but this figure gives you a solid benchmark. Be prepared to haggle, but don't expect massive discounts as Wranglers tend to hold their value reasonably well due to their niche appeal.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Wrangler isn't the cheapest. Fuel economy for the 2.0 Turbo petrol is 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Sport | £40,000 | £31,000 | Cloth seats; Basic infotainment system; Manual air conditioning |
-| Sahara | £45,000 | £34,989 | Body-coloured fender flares; 8.4-inch Uconnect infotainment with navigation; Apple CarPlay/Android Auto |
-| Rubicon | £48,000 | £38,000 | Heavy-duty Tru-Lok front and rear axles; Electronic sway bar disconnect; Rock-Trac 4x4 system |
+| Sport | £40,000 | £19,050 | Cloth seats; Basic infotainment system; Manual air conditioning |
+| Sahara | £45,000 | £21,500 | Body-coloured fender flares; 8.4-inch Uconnect infotainment with navigation; Apple CarPlay/Android Auto |
+| Rubicon | £48,000 | £23,350 | Heavy-duty Tru-Lok front and rear axles; Electronic sway bar disconnect; Rock-Trac 4x4 system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £34,989 | 100% |
-| 2027 | £31,490 | 90% |
-| 2028 | £28,656 | 81% |
-| 2029 | £26,364 | 75% |
-| 2030 | £24,518 | 70% |
+| 2026 | £21,500 | 100% |
+| 2027 | £19,350 | 90% |
+| 2028 | £17,600 | 81% |
+| 2029 | £16,200 | 75% |
+| 2030 | £15,050 | 70% |
 
 The 2021 model year is a great sweet spot because it's already taken the biggest hit in depreciation from new, but it's still modern enough to benefit from the latest JL generation updates. You're getting a relatively young car with plenty of life left, without paying the premium for a brand-new or nearly-new model. Wranglers tend to hold their value better than many other cars, especially the more desirable trims.
 
-Total value lost since new: 30%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

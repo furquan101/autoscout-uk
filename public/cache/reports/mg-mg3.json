@@ -32,9 +32,9 @@
         "idealTrim": "Excite",
         "maxOwners": 2,
         "modelReasoning": "The MG3 is a fantastic choice if you're looking for a new-ish car on a tight budget. It offers a lot of space for a supermini, comes with a generous 7-year/80,000-mile warranty (which means a 2021 model still has plenty of manufacturer cover left!), and is generally cheap to insure and run. It's not the most refined or exciting car to drive, but it's honest, practical, and gets the job done reliably.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 3-4 year old MG3 1.5 Excite with around 30,000-50,000 miles typically sells for around \u00a38,499. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a solid target. It represents excellent value compared to rivals, especially considering the remaining warranty.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old MG3 1.5 Excite with around 30,000-50,000 miles typically sells for around \u00a37,000. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a solid target. It represents excellent value compared to rivals, especially considering the remaining warranty.",
         "runningCosts": "Running costs for the MG3 are generally low. You can expect around 42.3 mpg, which at current petrol prices (approx. \u00a31.45/litre) works out to about 15.5 pence per mile. Road tax (VED) for cars registered after April 2017 is a flat \u00a3190 per year. Insurance is typically affordable, placing it in lower groups. Servicing costs are also competitive.",
-        "targetPrice": 8499,
+        "targetPrice": 7000,
         "trimReasoning": "The 'Excite' trim hits the sweet spot for the MG3. It adds essential features like an 8-inch touchscreen with Apple CarPlay, Bluetooth, rear parking sensors, and alloy wheels, making it feel much more modern and comfortable than the basic 'Explore' model. The top-spec 'Exclusive Nav' adds built-in sat-nav and a reverse camera, but the 'Excite' with CarPlay means you can use your phone's navigation, making the 'Exclusive' less essential and saving you a bit of cash."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Explore",
           "priceNew": 12495,
-          "priceUsed": 7500
+          "priceUsed": 6200
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Excite",
           "priceNew": 13495,
-          "priceUsed": 8499
+          "priceUsed": 7000
         },
         {
           "features": [
@@ -83,47 +83,47 @@
           ],
           "name": "Exclusive Nav",
           "priceNew": 14495,
-          "priceUsed": 9500
+          "priceUsed": 7800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 731,
+        "annualProjectedLoss": 600,
         "curve": [
           {
             "percentage": 100,
-            "value": 8499,
+            "value": 7000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 7650,
+            "value": 6300,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 6885,
+            "value": 5650,
             "year": "2028"
           },
           {
             "percentage": 73,
-            "value": 6195,
+            "value": 5100,
             "year": "2029"
           },
           {
             "percentage": 66,
-            "value": 5575,
+            "value": 4600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The MG3 has already taken its biggest depreciation hit in its first few years. Buying a 3-5 year old model like the 2021 'Excite' means you're getting it at a great price point where its value loss will slow down considerably. It's a good car to hold onto for a few years, as its low purchase price means the percentage loss on resale will be less impactful than on more expensive vehicles.",
-        "totalValueLostPercent": 34
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 8250,
+          "price": 6800,
           "source": "AutoTrader",
           "title": "2021 MG MG3 1.5 VTi-TECH Excite 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 7995,
+          "price": 6600,
           "source": "Motors.co.uk",
           "title": "MG3 1.5 VTi-TECH Excite (s/s) 5dr",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 8700,
+          "price": 7150,
           "source": "Independent Dealer",
           "title": "2021 MG MG3 1.5 Excite Hatchback Petrol Manual",
           "url": "https://www.cardealer.co.uk/car-details/example3"

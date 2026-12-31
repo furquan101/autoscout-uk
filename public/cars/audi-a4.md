@@ -1,6 +1,6 @@
 # Audi A4 — Used Car Buying Guide
 
-AutoScout's analysis of the Audi A4 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Audi A4 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/audi-a4
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/audi-a4
 - **Ideal trim**: S Line
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,375
+- **Target price**: £16,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Audi A4 is a fantastic choice if you're looking for a premium saloon that of
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2020 Audi A4 S Line 35 TFSI with around 40,000-50,000 miles should be priced around £18,375. Prices can vary slightly based on specific options, condition, and exact mileage, but this is a strong benchmark. You might find some slightly cheaper if they have higher mileage or fewer desirable options, or a bit more for lower mileage or a more powerful engine.
+As a rough estimate, a 2020 Audi A4 S Line 35 TFSI with around 40,000-50,000 miles should be priced around £16,500. Prices can vary slightly based on specific options, condition, and exact mileage, but this is a strong benchmark. You might find some slightly cheaper if they have higher mileage or fewer desirable options, or a bit more for lower mileage or a more powerful engine.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a 35 TFSI petrol model, expect real-world fuel economy of 30-34 mpg. At curr
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £30,000 | £16,000 | 17-inch alloy wheels; LED headlights; MMI Radio Plus with 7-inch colour display |
-| Sport | £32,500 | £17,500 | 18-inch alloy wheels; Sport suspension; Sport seats |
-| S Line | £35,000 | £18,375 | 19-inch alloy wheels; S Line exterior styling (sport bumpers, side skirts); LED headlights with dynamic rear indicators |
+| SE | £30,000 | £14,350 | 17-inch alloy wheels; LED headlights; MMI Radio Plus with 7-inch colour display |
+| Sport | £32,500 | £15,700 | 18-inch alloy wheels; Sport suspension; Sport seats |
+| S Line | £35,000 | £16,500 | 19-inch alloy wheels; S Line exterior styling (sport bumpers, side skirts); LED headlights with dynamic rear indicators |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,375 | 0% |
-| 2027 | £16,170 | 12% |
-| 2028 | £14,332 | 22% |
-| 2029 | £12,495 | 32% |
-| 2030 | £10,657 | 42% |
+| 2026 | £16,500 | 0% |
+| 2027 | £14,500 | 12% |
+| 2028 | £12,850 | 22% |
+| 2029 | £11,200 | 32% |
+| 2030 | £9,550 | 42% |
 
 Buying an Audi A4 at 3-4 years old, like a 2020 model, is often the sweet spot. The steepest part of its depreciation curve has already passed, meaning you're letting the first owner take the biggest hit. While it will continue to lose value, the rate of loss slows down significantly. This means you get a premium car at a much more accessible price point, and when you come to sell it in a few years, you won't see as dramatic a percentage drop as if you'd bought it new.
 
-Total value lost since new: 42%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

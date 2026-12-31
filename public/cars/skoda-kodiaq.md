@@ -1,6 +1,6 @@
 # Skoda Kodiaq — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Kodiaq on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Kodiaq on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-kodiaq
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/skoda-kodiaq
 - **Ideal trim**: SE L
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £26,047
+- **Target price**: £17,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Skoda Kodiaq is a fantastic choice for families looking for a practical, spa
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Skoda Kodiaq SE L 2.0 TDI with around 30-50k miles typically sells for about £26,047. Prices can vary a bit depending on exact mileage, condition, and specific optional extras, but this is a strong benchmark for a well-maintained example.
+As a rough estimate, a 2021 Skoda Kodiaq SE L 2.0 TDI with around 30-50k miles typically sells for about £17,250. Prices can vary a bit depending on exact mileage, condition, and specific optional extras, but this is a strong benchmark for a well-maintained example.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Running a 2.0 TDI Kodiaq will cost you roughly £0.16 per mile in fuel (based on
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| SE | £30,000 | £23,500 | 8" Bolero touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking sensors |
-| SE L | £33,000 | £26,000 | 9.2" Amundsen sat nav with gesture control; Heated front seats; Adaptive cruise control |
-| SportLine | £36,500 | £29,000 | Sportier front and rear bumpers; Black exterior styling elements; Full LED Matrix headlights |
+| SE | £30,000 | £15,550 | 8" Bolero touchscreen infotainment; Apple CarPlay/Android Auto; Rear parking sensors |
+| SE L | £33,000 | £17,200 | 9.2" Amundsen sat nav with gesture control; Heated front seats; Adaptive cruise control |
+| SportLine | £36,500 | £19,200 | Sportier front and rear bumpers; Black exterior styling elements; Full LED Matrix headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £26,047 | 0% |
-| 2027 | £23,963 | 8% |
-| 2028 | £22,286 | 7% |
-| 2029 | £20,949 | 6% |
-| 2030 | £19,901 | 5% |
+| 2026 | £17,250 | 0% |
+| 2027 | £15,850 | 8% |
+| 2028 | £14,750 | 7% |
+| 2029 | £13,850 | 6% |
+| 2030 | £13,200 | 5% |
 
 Buying a 3-4 year old Skoda Kodiaq like the 2021 model means you're past the steepest part of its depreciation curve. The car has already lost a significant chunk of its initial value, so you'll experience slower depreciation over the next few years, offering better value retention if you decide to sell it on.
 
-Total value lost since new: 23.6%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

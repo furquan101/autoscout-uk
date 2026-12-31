@@ -1,6 +1,6 @@
 # Mercedes EQB — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes EQB on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes EQB on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-eqb
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-eqb
 - **Ideal trim**: EQB 250 AMG Line Premium
 - **Target mileage**: 30,000–40,000 miles
 - **Max previous owners**: 2
-- **Target price**: £22,000
+- **Target price**: £26,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes EQB is a fantastic choice if you're looking for a premium, family-f
 
 ## What you should pay
 
-The used EV market has seen significant adjustments, making premium models like the EQB more accessible. A 3-4 year old, mid-trim EQB typically sells for around £22,000 in early 2026. While new EV prices have dropped, the EQB holds its value reasonably well for a premium brand. We're seeing a softening in the overall used EV market, which means good deals are out there if you're patient. This price point offers a great balance of luxury, practicality, and electric motoring without the hefty new car premium.
+The used EV market has seen significant adjustments, making premium models like the EQB more accessible. A 3-4 year old, mid-trim EQB typically sells for around £26,000 in early 2026. While new EV prices have dropped, the EQB holds its value reasonably well for a premium brand. We're seeing a softening in the overall used EV market, which means good deals are out there if you're patient. This price point offers a great balance of luxury, practicality, and electric motoring without the hefty new car premium.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an EQB can be very cost-effective, especially if you charge at home. Wit
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| EQB 250 AMG Line | £52,000 | £20,500 | MBUX infotainment system; LED high-performance headlights; Reversing camera |
-| EQB 250 AMG Line Premium | £54,000 | £22,000 | All AMG Line features plus:; Keyless-Go comfort package; Panoramic sliding sunroof |
-| EQB 300 4MATIC AMG Line Premium | £57,000 | £24,500 | All AMG Line Premium features plus:; Dual electric motors (all-wheel drive); Increased horsepower (225 hp) |
+| EQB 250 AMG Line | £52,000 | £24,250 | MBUX infotainment system; LED high-performance headlights; Reversing camera |
+| EQB 250 AMG Line Premium | £54,000 | £26,000 | All AMG Line features plus:; Keyless-Go comfort package; Panoramic sliding sunroof |
+| EQB 300 4MATIC AMG Line Premium | £57,000 | £28,950 | All AMG Line Premium features plus:; Dual electric motors (all-wheel drive); Increased horsepower (225 hp) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £22,000 | 0% |
-| 2027 | £19,600 | 10.91% |
-| 2028 | £17,600 | 10.2% |
-| 2029 | £16,000 | 9.09% |
-| 2030 | £14,700 | 8.13% |
+| 2026 | £26,000 | 0% |
+| 2027 | £23,150 | 10.91% |
+| 2028 | £20,800 | 10.2% |
+| 2029 | £18,900 | 9.09% |
+| 2030 | £17,400 | 8.13% |
 
 Buying a used EQB around 2-3 years old means you've let the first owner take the biggest hit of depreciation. EVs, especially premium ones, depreciate significantly in their first few years. By picking up a 2022 model in 2026, you're getting a car that's already seen its steepest value drop, offering much better value for money. The depreciation curve shows a more gradual decline from this point onwards, making it a smarter long-term purchase.
 
-Total value lost since new: 33.18%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

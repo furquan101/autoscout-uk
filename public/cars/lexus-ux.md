@@ -1,6 +1,6 @@
 # Lexus UX — Used Car Buying Guide
 
-AutoScout's analysis of the Lexus UX on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Lexus UX on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/lexus-ux
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/lexus-ux
 - **Ideal trim**: F Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £16,390
+- **Target price**: £19,750
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Lexus UX is a fantastic choice if you're looking for a premium, reliable, an
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 Lexus UX 250h F-Sport with around 30,000-50,000 miles should be priced around £16,390. This represents excellent value for a premium hybrid SUV that's already taken its biggest depreciation hit. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure or slightly below for a good deal.
+As a rough estimate, a 2021 Lexus UX 250h F-Sport with around 30,000-50,000 miles should be priced around £19,750. This represents excellent value for a premium hybrid SUV that's already taken its biggest depreciation hit. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure or slightly below for a good deal.
 
 ## Which trim to buy
 
@@ -44,23 +44,23 @@ Running a Lexus UX 250h is pretty economical. You can expect real-world fuel eco
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| UX | £29,900 | £14,500 | 7-inch infotainment display; Lexus Safety System+; LED headlights |
-| F Sport | £34,500 | £16,390 | F Sport styling (grille, bumpers); 18-inch F Sport alloy wheels; F Sport suspension |
-| Takumi | £39,500 | £18,500 | Leather upholstery; Mark Levinson premium sound system; Head-up display |
+| UX | £29,900 | £17,450 | 7-inch infotainment display; Lexus Safety System+; LED headlights |
+| F Sport | £34,500 | £19,750 | F Sport styling (grille, bumpers); 18-inch F Sport alloy wheels; F Sport suspension |
+| Takumi | £39,500 | £22,300 | Leather upholstery; Mark Levinson premium sound system; Head-up display |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £16,390 | 0% |
-| 2027 | £14,750 | 9.9% |
-| 2028 | £13,300 | 9.9% |
-| 2029 | £12,000 | 9.8% |
-| 2030 | £10,900 | 9.1% |
+| 2026 | £19,750 | 0% |
+| 2027 | £17,750 | 9.9% |
+| 2028 | £16,050 | 9.9% |
+| 2029 | £14,450 | 9.8% |
+| 2030 | £13,150 | 9.1% |
 
 Buying a 2021 Lexus UX means you're getting a car that's 3-4 years old, which is often the sweet spot for depreciation. The steepest drop in value has already occurred in its first few years, so you're buying it at a much more stable point on its depreciation curve. This means you'll lose less money when you eventually come to sell it compared to buying a newer model.
 
-Total value lost since new: 33.5%.
+Total value lost since new: 43%.
 
 ## Alternatives to consider
 

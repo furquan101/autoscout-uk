@@ -1,6 +1,6 @@
 # Mercedes EQS — Used Car Buying Guide
 
-AutoScout's analysis of the Mercedes EQS on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mercedes EQS on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mercedes-eqs
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mercedes-eqs
 - **Ideal trim**: EQS 450+ AMG Line Premium
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £44,490
+- **Target price**: £55,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mercedes EQS is a fantastic choice if you're looking for a truly luxurious e
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 3-4 year old Mercedes EQS 450+ AMG Line Premium with around 30,000-50,000 miles is typically selling for around £44,490. This reflects the broader softening of the used EV market and the steep initial depreciation of luxury cars. The 100kWh battery, with an expected degradation of ~1.8% per year, means a 2022 model should still have around 91kWh usable capacity at 5 years old, offering excellent range retention. You're getting a lot of car for your money compared to its new price.
+As a rough estimate, a 3-4 year old Mercedes EQS 450+ AMG Line Premium with around 30,000-50,000 miles is typically selling for around £55,000. This reflects the broader softening of the used EV market and the steep initial depreciation of luxury cars. The 100kWh battery, with an expected degradation of ~1.8% per year, means a 2022 model should still have around 91kWh usable capacity at 5 years old, offering excellent range retention. You're getting a lot of car for your money compared to its new price.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an EQS can be surprisingly affordable for such a luxury car, especially 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| EQS 450+ AMG Line | £105,000 | £41,500 | MBUX infotainment system with 12.8-inch OLED central display; 12.3-inch digital driver display; 20-inch alloy wheels |
-| EQS 450+ AMG Line Premium | £115,000 | £44,490 | All AMG Line features plus:; Burmester surround sound system; Panoramic sliding sunroof |
-| EQS 580 4MATIC AMG Line Premium Plus | £140,000 | £58,000 | All AMG Line Premium features plus:; MBUX Hyperscreen (three integrated displays across the dashboard); Head-up display |
+| EQS 450+ AMG Line | £105,000 | £51,300 | MBUX infotainment system with 12.8-inch OLED central display; 12.3-inch digital driver display; 20-inch alloy wheels |
+| EQS 450+ AMG Line Premium | £115,000 | £55,000 | All AMG Line features plus:; Burmester surround sound system; Panoramic sliding sunroof |
+| EQS 580 4MATIC AMG Line Premium Plus | £140,000 | £71,700 | All AMG Line Premium features plus:; MBUX Hyperscreen (three integrated displays across the dashboard); Head-up display |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £44,490 | 0% |
-| 2027 | £39,151 | 12% |
-| 2028 | £35,236 | 10% |
-| 2029 | £32,417 | 8% |
-| 2030 | £30,147 | 7% |
+| 2026 | £55,000 | 0% |
+| 2027 | £48,400 | 12% |
+| 2028 | £43,550 | 10% |
+| 2029 | £40,050 | 8% |
+| 2030 | £37,250 | 7% |
 
 The EQS has already experienced its steepest depreciation curve in its first few years. Buying a 2022 model in 2026 means you're getting it after this initial drop, making it a 'sweet spot' for value. While it will continue to depreciate, the rate should be more gradual compared to buying new. You'll benefit from a significantly lower purchase price while still enjoying a relatively new, high-tech luxury EV.
 
-Total value lost since new: 32.23%.
+Total value lost since new: 52%.
 
 ## Alternatives to consider
 

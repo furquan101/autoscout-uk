@@ -1,6 +1,6 @@
 # Nissan Note — Used Car Buying Guide
 
-AutoScout's analysis of the Nissan Note on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Nissan Note on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/nissan-note
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/nissan-note
 - **Ideal trim**: Acenta
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £15,500
+- **Target price**: £12,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Nissan Note e-Power is a fantastic choice if you're looking for a super econ
 
 ## What you should pay
 
-Based on current UK market trends for February 2026, a 2022 Nissan Note Acenta e-Power with around 30,000-50,000 miles typically sells for around £15,500. Prices can vary a bit depending on exact mileage, condition, and specific features, but this is a solid target price to aim for.
+As a rough estimate, a 2022 Nissan Note Acenta e-Power with around 30,000-50,000 miles typically sells for around £12,000. Prices can vary a bit depending on exact mileage, condition, and specific features, but this is a solid target price to aim for.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for the e-Power are a real strong point. You can expect to achieve
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Visia e-Power | £18,500 | £14,000 | Manual air conditioning; DAB radio; Electric front windows |
-| Acenta e-Power | £20,500 | £15,500 | Automatic climate control; 15-inch alloy wheels; Cruise control |
-| Tekna e-Power | £23,000 | £17,000 | 16-inch alloy wheels; NissanConnect navigation; Intelligent Around View Monitor (360 camera) |
+| Visia e-Power | £18,500 | £10,850 | Manual air conditioning; DAB radio; Electric front windows |
+| Acenta e-Power | £20,500 | £12,000 | Automatic climate control; 15-inch alloy wheels; Cruise control |
+| Tekna e-Power | £23,000 | £13,150 | 16-inch alloy wheels; NissanConnect navigation; Intelligent Around View Monitor (360 camera) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £15,500 | 100% |
-| 2027 | £13,640 | 88% |
-| 2028 | £12,276 | 79% |
-| 2029 | £11,293 | 73% |
-| 2030 | £10,502 | 68% |
+| 2026 | £12,000 | 100% |
+| 2027 | £10,550 | 88% |
+| 2028 | £9,500 | 79% |
+| 2029 | £8,750 | 73% |
+| 2030 | £8,150 | 68% |
 
 Buying a 2022 Nissan Note e-Power in 2026 means you're letting the initial steep depreciation hit the first owner. While it will continue to lose value, the rate slows down significantly after the first few years. This sweet spot allows you to get a relatively modern, efficient car at a much more affordable price, with a more predictable depreciation curve going forward.
 

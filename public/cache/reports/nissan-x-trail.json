@@ -31,9 +31,9 @@
         "idealTrim": "Tekna",
         "maxOwners": 2,
         "modelReasoning": "The Nissan X-Trail, especially the 2022 hybrid model, is a fantastic choice if you're looking for a practical, family-friendly SUV with good fuel economy. It offers a comfortable ride, a spacious interior (with optional 7-seats), and a robust hybrid powertrain that blends petrol and electric power seamlessly. It's a solid, reliable option that won't break the bank to run, making it a smart buy for UK families.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 Nissan X-Trail Tekna 1.5 VC-T HEV with around 30,000-50,000 miles typically sells for around \u00a322,990. This price reflects the current softening in the used car market, offering good value for a relatively new, well-equipped SUV. You might find slight variations based on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2022 Nissan X-Trail Tekna 1.5 VC-T HEV with around 30,000-50,000 miles typically sells for around \u00a322,500. This price reflects the current softening in the used car market, offering good value for a relatively new, well-equipped SUV. You might find slight variations based on exact mileage, condition, and optional extras, but aim for this ballpark.",
         "runningCosts": "Running costs for the hybrid X-Trail are quite reasonable. Fuel economy is around 44-48 MPG, which at current petrol prices (approx. \u00a31.50/litre), works out to about 15 pence per mile. Road tax (VED) for a hybrid registered after April 2017 is typically \u00a3190 per year. Insurance costs will vary, but expect to pay roughly \u00a3600-\u00a3900 annually depending on your personal circumstances and no-claims bonus.",
-        "targetPrice": 22990,
+        "targetPrice": 22500,
         "trimReasoning": "The Tekna trim is our top recommendation for the X-Trail because it offers a fantastic balance of luxury, technology, and value. While it was the top-spec when new, its depreciation means you can now get premium features like 20-inch alloys, ProPILOT Assist (Nissan's semi-autonomous driving tech), a panoramic sunroof, and a Bose sound system for a very competitive used price. It really elevates the driving experience without a huge jump in cost over the N-Connecta."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "Acenta Premium",
           "priceNew": 32000,
-          "priceUsed": 19500
+          "priceUsed": 19100
         },
         {
           "features": [
@@ -67,7 +67,7 @@
           ],
           "name": "N-Connecta",
           "priceNew": 35000,
-          "priceUsed": 21500
+          "priceUsed": 21050
         },
         {
           "features": [
@@ -79,47 +79,47 @@
           ],
           "name": "Tekna",
           "priceNew": 39000,
-          "priceUsed": 22990
+          "priceUsed": 22500
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1725,
+        "annualProjectedLoss": 1688,
         "curve": [
           {
             "percentage": 100,
-            "value": 22990,
+            "value": 22500,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 20691,
+            "value": 20250,
             "year": "2027"
           },
           {
             "percentage": 82,
-            "value": 18820,
+            "value": 18400,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 17314,
+            "value": 16950,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 16091,
+            "value": 15750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2022 X-Trail now means you're getting a car that's already taken its biggest depreciation hit from new. The initial steep drop is over, and you're entering the sweet spot where the car still feels modern and has plenty of life left, but at a significantly reduced price. The depreciation curve shows a more gradual decline from here, meaning you'll lose less money each year compared to buying a brand new one.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 22495,
+          "price": 22000,
           "source": "AutoTrader",
           "title": "2022 Nissan X-Trail 1.5 VC-T HEV Tekna 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/2022XXXXXXXXXXXXX"
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42100,
-          "price": 21990,
+          "price": 21500,
           "source": "Motors.co.uk",
           "title": "2022 Nissan X-Trail 1.5 VC-T HEV N-Connecta 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/2022XXXXXXXXXXXXX"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 23500,
+          "price": 23000,
           "source": "Independent Dealer",
           "title": "2022 Nissan X-Trail 1.5 VC-T HEV Tekna 5dr Auto (7-seater)",
           "url": "https://www.cardealer.co.uk/car-details/2022XXXXXXXXXXXXX"

@@ -32,9 +32,9 @@
         "idealTrim": "Plus",
         "maxOwners": 2,
         "modelReasoning": "The Volvo C40 is a fantastic choice if you're looking for a stylish, safe, and comfortable electric SUV. It shares a platform with the Polestar 2, so you get that premium feel and solid build quality. Volvo's reputation for safety is well-deserved, and the C40 scored a full 5 stars in Euro NCAP. The 69kWh battery is liquid-cooled, which is great for battery health and longevity, and with an expected degradation of only about 1.8% per year, you can expect good range retention. It's a practical car for families or individuals who want a bit more ride height and a distinctive coupe-SUV look.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the C40 much more accessible. Our target price of around \u00a319,945 for a 2022 mid-trim model reflects the current softening of the market. This is a great time to buy as much of the initial depreciation has already occurred. The C40 offers a lot of tech and comfort for this price point, especially compared to its new price.",
+        "priceAnalysis": "The used EV market has seen significant price adjustments recently, making cars like the C40 much more accessible. Our target price of around \u00a324,000 for a 2022 mid-trim model reflects the current softening of the market. This is a great time to buy as much of the initial depreciation has already occurred. The C40 offers a lot of tech and comfort for this price point, especially compared to its new price.",
         "runningCosts": "Running an electric car like the C40 can be very cost-effective, especially if you can charge at home. With a standard home electricity rate (around 24.5p/kWh), you're looking at about 8.3p/mile, which works out to roughly \u00a3829 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 3p/mile, or just \u00a3304 per year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax for EVs is free until April 2025, but from then on, it's \u00a3195 per year. Insurance can vary widely based on your personal circumstances, but generally, EVs can be a bit more expensive to insure than equivalent petrol cars.",
-        "targetPrice": 19945,
+        "targetPrice": 24000,
         "trimReasoning": "We recommend the 'Plus' trim for the best balance of features and value. While the 'Core' is well-equipped, the 'Plus' adds some really nice-to-have features like a heated steering wheel, heated rear seats, a premium Harman Kardon sound system, and a 360-degree camera, which makes parking a breeze. You get a significant upgrade in comfort and convenience without paying the full premium for the 'Ultimate' trim, which often includes features like a panoramic roof that might not be essential for everyone."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Core",
           "priceNew": 47000,
-          "priceUsed": 18000
+          "priceUsed": 21650
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Plus",
           "priceNew": 50000,
-          "priceUsed": 19945
+          "priceUsed": 24000
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Ultimate",
           "priceNew": 54000,
-          "priceUsed": 22000
+          "priceUsed": 26450
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1898.05,
+        "annualProjectedLoss": 2288,
         "curve": [
           {
             "percentage": 100,
-            "value": 19945,
+            "value": 24000,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 16953,
+            "value": 20400,
             "year": "2027"
           },
           {
             "percentage": 75,
-            "value": 14919,
+            "value": 17950,
             "year": "2028"
           },
           {
             "percentage": 67,
-            "value": 13427,
+            "value": 16150,
             "year": "2029"
           },
           {
             "percentage": 62,
-            "value": 12353,
+            "value": 14850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old EV like the 2022 C40 is often the sweet spot. The initial steep depreciation from new has already been absorbed by the first owner, meaning you get a much better value for your money. While EVs are still experiencing some market adjustments, buying at this age means you're past the biggest drops and can enjoy a more stable ownership period.",
-        "totalValueLostPercent": 38.07
+        "totalValueLostPercent": 52
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 32500,
-          "price": 19750,
+          "price": 23750,
           "source": "AutoTrader",
           "title": "2022 Volvo C40 Recharge Plus Single Motor 69kWh",
           "url": "https://www.autotrader.co.uk/car-details/2022/volvo/c40/plus"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 19200,
+          "price": 23100,
           "source": "Motors.co.uk",
           "title": "2022 Volvo C40 Recharge Plus 231hp Electric",
           "url": "https://www.motors.co.uk/car-details/2022/volvo/c40/plus"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 29000,
-          "price": 20500,
+          "price": 24650,
           "source": "Independent Dealer",
           "title": "2022 Volvo C40 Recharge Plus Single Motor, Low Mileage",
           "url": "https://www.autotrader.co.uk/car-details/2022/volvo/c40/plus-low-mileage"

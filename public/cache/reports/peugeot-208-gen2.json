@@ -1,161 +1,130 @@
 {
   "carName": "Peugeot 208",
   "slug": "peugeot-208-gen2",
-  "generationContext": "2nd Generation (2019\u2013present)",
-  "generatedAt": "2026-03-25T12:35:59.752Z",
-  "expiresAt": "2026-09-02T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "2nd Generation (2019–present)",
+  "generatedAt": "2026-11-21T16:50:06.835Z",
+  "expiresAt": "2027-03-24T16:50:06.835Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
-      "makeModel": "Peugeot e-208",
+      "makeModel": "Peugeot 208",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Electric",
-        "horsepower": "136 hp",
-        "mpg": "3.5\u20134.0 mi/kWh",
+        "mpg": "37-42 mpg",
+        "horsepower": "100 hp",
+        "safetyRating": "4 Stars (Euro NCAP 2019)",
         "reliabilityScore": "Good",
-        "safetyRating": "4 stars (Euro NCAP 2019)"
+        "fuelType": "Petrol"
       },
       "recommendation": {
-        "alternatives": [
-          "Vauxhall Corsa-e",
-          "Renault Zoe",
-          "MG4 EV"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Software glitches (infotainment, driver aids)",
-          "Minor suspension noises (check for creaks/rattles)",
-          "Charging port issues (rare, but check for proper connection)",
-          "Tyre wear (EVs can be heavy on tyres due to instant torque)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "Allure Premium",
+        "idealTrim": "Allure 1.2 PureTech 100",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Peugeot e-208 is a fantastic choice if you're looking for a stylish, compact electric car for city driving and shorter commutes. It stands out with its distinctive looks, comfortable interior, and a decent real-world range for its class. Being electric, it's also super cheap to run, especially if you can charge at home overnight. The 2021 model is a sweet spot because it's already taken the steepest depreciation hit, but it's still new enough to benefit from modern tech and good battery health.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a typical 3-4 year old Peugeot e-208 in a mid-trim level with around 30,000-50,000 miles should be around \u00a311,895. The EV market has seen some price adjustments, making these cars much more affordable than they were a year or two ago. The e-208's liquid-cooled battery helps maintain its health, with an expected degradation of about 1.8% per year, meaning a 2021 model should still have around 91% of its original 46kWh usable capacity.",
-        "runningCosts": "Running an e-208 is one of its biggest advantages. At home, on a standard electricity tariff (around 24.5p/kWh), you're looking at about 6.4p per mile, which is roughly \u00a3640 a year for 10,000 miles. If you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super-low 2.4p per mile, costing only about \u00a3235 a year for 10,000 miles \u2013 a huge saving of over \u00a3400! Road tax for EVs is free until April 2025, after which it's \u00a3195 per year. Insurance costs will vary, but expect it to be comparable to a petrol supermini, perhaps slightly higher due to the battery tech.",
-        "targetPrice": 11895,
-        "trimReasoning": "The Allure Premium trim hits a sweet spot for value. It adds some really nice features over the entry-level models, like a larger infotainment screen, rear parking sensors, and automatic wipers, without jumping up to the pricier GT trim. You get a good balance of comfort, tech, and style for your money."
+        "targetPrice": 10750,
+        "modelReasoning": "The Peugeot 208 is a fantastic choice if you're looking for a stylish, modern supermini that's also economical to run. The 2nd generation, launched in 2019, really stepped up its game with a much sharper design and a more premium-feeling interior than its predecessor. It's great for city driving thanks to its compact size, but it's also comfortable enough for longer journeys. The 1.2 PureTech petrol engine is a lively performer and very fuel-efficient, making it a solid all-rounder. Buying a 2021 model means you're getting a car that's past its steepest depreciation curve, offering good value for money while still feeling fresh and modern.",
+        "trimReasoning": "The Allure trim hits a sweet spot for the 208. It adds some really nice features over the entry-level models, like a larger infotainment screen, rear parking sensors, and alloy wheels, without pushing the price too high. You get a good balance of comfort, tech, and style without paying for the sportier (and often pricier) GT Line extras that you might not need. It's the trim most buyers look for, so it holds its value well too.",
+        "commonIssues": [
+          "Check for any dashboard warning lights, especially engine management. The 1.2 PureTech engine has had some reported issues with timing belts degrading in earlier models, so ensure service history is complete and the belt has been inspected or replaced if due. Listen for any unusual noises from the engine. Also, check the infotainment system for glitches, as some users have reported minor software bugs."
+        ],
+        "runningCosts": "The 1.2 PureTech 100 engine is pretty economical. You can expect real-world fuel economy of around 37-42 mpg, which is decent for a petrol supermini. Road tax (VED) for a 2021 model will typically be £180 per year, as its CO2 emissions usually place it in a higher band than the lowest. Insurance groups for the 1.2 PureTech 100 Allure generally fall into groups 18-22, which is reasonable for a car of this size and performance, but always get a quote specific to you.",
+        "alternatives": [
+          "Vauxhall Corsa (2021)",
+          "Renault Clio (2021)",
+          "Ford Fiesta (2021)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £10,750 for a 2021 Peugeot 208 Allure 1.2 PureTech 100 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "Active Premium 1.2 PureTech 75",
+          "priceNew": 18000,
+          "priceUsed": 9350,
           "features": [
-            "7-inch touchscreen",
+            "7-inch touchscreen infotainment",
             "DAB radio",
             "Apple CarPlay/Android Auto",
             "Manual air conditioning",
-            "LED daytime running lights",
-            "Rear parking sensors"
-          ],
-          "name": "Active Premium",
-          "priceNew": 28000,
-          "priceUsed": 10500
+            "LED daytime running lights"
+          ]
         },
         {
+          "name": "Allure 1.2 PureTech 100",
+          "priceNew": 20500,
+          "priceUsed": 10750,
           "features": [
-            "10-inch touchscreen",
-            "3D i-Cockpit display",
+            "16-inch alloy wheels",
+            "Rear parking sensors",
             "Automatic climate control",
-            "Electric folding mirrors",
-            "Automatic wipers",
-            "Front and rear parking sensors"
-          ],
-          "name": "Allure Premium",
-          "priceNew": 29500,
-          "priceUsed": 11800
+            "Electric folding door mirrors",
+            "Leather steering wheel",
+            "Connected 3D Navigation (optional on some)"
+          ]
         },
         {
+          "name": "GT Line 1.2 PureTech 130",
+          "priceNew": 23500,
+          "priceUsed": 13250,
           "features": [
+            "17-inch alloy wheels",
             "Full LED headlights",
-            "Adaptive cruise control",
-            "Blind-spot monitoring",
-            "Heated front seats",
-            "Sportier styling",
+            "Reversing camera",
+            "Front parking sensors",
+            "Sport seats",
+            "Ambient lighting",
             "Keyless entry and start"
-          ],
-          "name": "GT",
-          "priceNew": 32000,
-          "priceUsed": 13500
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1338.25,
         "curve": [
           {
-            "percentage": 100,
-            "value": 11895,
-            "year": "2026"
+            "year": "2026",
+            "value": 10750,
+            "percentage": 0
           },
           {
-            "percentage": 85,
-            "value": 10110,
-            "year": "2027"
+            "year": "2027",
+            "value": 9800,
+            "percentage": 8.67
           },
           {
-            "percentage": 75,
-            "value": 8921,
-            "year": "2028"
+            "year": "2028",
+            "value": 8950,
+            "percentage": 16.9
           },
           {
-            "percentage": 65,
-            "value": 7735,
-            "year": "2029"
+            "year": "2029",
+            "value": 8150,
+            "percentage": 24.19
           },
           {
-            "percentage": 55,
-            "value": 6542,
-            "year": "2030"
+            "year": "2030",
+            "value": 7450,
+            "percentage": 30.59
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 model now means you're getting a car that's already taken the steepest part of its depreciation hit. The initial drop from new is significant for EVs, but the curve flattens out after 3-4 years. This makes a 2021 e-208 a smart buy, as you'll lose less money over the next few years compared to buying a brand new one.",
-        "totalValueLostPercent": 45
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 825,
+        "sweetSpotReasoning": "Buying a 2021 Peugeot 208 means you're getting a car that has already taken its biggest depreciation hit. The initial steep drop in value from new has passed, and you can expect a more gradual decline in value over the next few years. This makes it a smart purchase for retaining value, as you're buying into the flatter part of its depreciation curve."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 35000,
-          "price": 11995,
-          "source": "AutoTrader",
-          "title": "2021 Peugeot e-208 Allure Premium 50kWh Auto 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 42000,
-          "price": 12800,
-          "source": "Motors.co.uk Dealer",
-          "title": "2020 Peugeot e-208 GT 50kWh Auto 5dr",
-          "url": "https://www.motors.co.uk/search/?make=peugeot&model=208"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 28000,
-          "price": 10750,
-          "source": "Independent Dealer",
-          "title": "2021 Peugeot e-208 Active Premium 50kWh Auto 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234568"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

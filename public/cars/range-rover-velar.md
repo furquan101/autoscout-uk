@@ -1,6 +1,6 @@
 # Range Rover Velar — Used Car Buying Guide
 
-AutoScout's analysis of the Range Rover Velar on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Range Rover Velar on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/range-rover-velar
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/range-rover-velar
 - **Ideal trim**: S D200
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £25,990
+- **Target price**: £23,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Range Rover Velar is a fantastic choice if you're after a stylish, luxurious
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Velar S D200 with 30,000-50,000 miles should realistically be around £25,990. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
+As a rough estimate, a 2021 Velar S D200 with 30,000-50,000 miles should realistically be around £23,500. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running a Velar isn't cheap, but the D200 diesel helps. Expect around £1,680 a 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S D200 | £49,500 | £25,990 | Leather seats; 19-inch alloy wheels; LED headlights |
-| SE D200 | £54,000 | £28,500 | Matrix LED headlights with signature DRL; 20-inch alloy wheels; Meridian Sound System (380W) |
-| HSE D200 | £59,500 | £32,000 | Windsor leather seats; 21-inch alloy wheels; Adaptive Cruise Control |
+| S D200 | £49,500 | £23,500 | Leather seats; 19-inch alloy wheels; LED headlights |
+| SE D200 | £54,000 | £25,750 | Matrix LED headlights with signature DRL; 20-inch alloy wheels; Meridian Sound System (380W) |
+| HSE D200 | £59,500 | £28,950 | Windsor leather seats; 21-inch alloy wheels; Adaptive Cruise Control |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £25,990 | 100% |
-| 2027 | £23,391 | 90% |
-| 2028 | £21,285 | 82% |
-| 2029 | £19,582 | 75% |
-| 2030 | £18,211 | 70% |
+| 2026 | £23,500 | 100% |
+| 2027 | £21,150 | 90% |
+| 2028 | £19,250 | 82% |
+| 2029 | £17,700 | 75% |
+| 2030 | £16,450 | 70% |
 
 Buying a Velar at 5 years old (like a 2021 model in 2026) means you've bypassed the steepest part of its depreciation curve. Luxury SUVs like this lose a significant chunk of their value in the first few years. While it will continue to depreciate, the rate slows down considerably, making it a much more financially sensible purchase than buying new or nearly new.
 
-Total value lost since new: 29.9%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 

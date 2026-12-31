@@ -35,9 +35,9 @@
         "idealTrim": "Executive",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Caravelle, especially the T6.1 generation (2019-present), is a fantastic choice if you need serious space and versatility without sacrificing too much on comfort or driving dynamics. It's essentially a more luxurious, passenger-focused version of the Transporter van, offering excellent build quality, a comfortable ride, and a surprisingly car-like feel for its size. It's brilliant for large families, executive transport, or anyone who regularly carries a lot of gear or people. The 2.0 TDI engines are strong and reasonably efficient for such a large vehicle, and VW's reputation for solid engineering generally holds true here.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a well-maintained 2021 Caravelle Executive SWB 2.0 TDI with 30,000-50,000 miles typically fetches around \u00a336,000. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition. Expect to pay a bit more for the more powerful 204hp engine or the longer wheelbase (LWB) versions, and slightly less for the SE trim. The market for these remains strong due to their desirability and practicality.",
+        "priceAnalysis": "As a rough estimate, a well-maintained 2021 Caravelle Executive SWB 2.0 TDI with 30,000-50,000 miles typically fetches around \u00a327,500. Prices can vary by a few thousand pounds depending on specific options, mileage, and condition. Expect to pay a bit more for the more powerful 204hp engine or the longer wheelbase (LWB) versions, and slightly less for the SE trim. The market for these remains strong due to their desirability and practicality.",
         "runningCosts": "Running a diesel Caravelle involves a few key costs. Fuel-wise, with current diesel prices around \u00a31.55 per litre and a realistic 35-40 MPG, you're looking at roughly 17-18 pence per mile. Road tax (VED) for a 2021 model will be \u00a3190 per year. Insurance can be a bit higher than a regular car due to its size and value, so expect to pay anywhere from \u00a3600-\u00a31200+ annually depending on your personal circumstances. Servicing costs are typical for a VW, with major services every two years or 20,000 miles, which can be a few hundred pounds.",
-        "targetPrice": 36000,
+        "targetPrice": 27500,
         "trimReasoning": "The Executive trim is definitely the sweet spot for the Caravelle. It comes packed with features that make it feel much more premium than the base SE, such as leather upholstery, heated front seats, three-zone climate control, adaptive cruise control, and a more advanced infotainment system. These additions significantly enhance comfort and convenience, especially on longer journeys, and they also help with resale value. While the Generation Six trim offers even more luxury, the Executive provides the best balance of features, comfort, and value for money on the used market."
       },
       "dataConfidence": {
@@ -61,7 +61,7 @@
           ],
           "name": "SE",
           "priceNew": 48000,
-          "priceUsed": 27000
+          "priceUsed": 20650
         },
         {
           "features": [
@@ -75,7 +75,7 @@
           ],
           "name": "Executive",
           "priceNew": 55000,
-          "priceUsed": 30000
+          "priceUsed": 22900
         },
         {
           "features": [
@@ -88,47 +88,47 @@
           ],
           "name": "Generation Six",
           "priceNew": 62000,
-          "priceUsed": 32500
+          "priceUsed": 24850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3750,
+        "annualProjectedLoss": 2863,
         "curve": [
           {
             "percentage": 100,
-            "value": 36000,
+            "value": 27500,
             "year": "2026"
           },
           {
             "percentage": 87.5,
-            "value": 31500,
+            "value": 24050,
             "year": "2027"
           },
           {
             "percentage": 76.4,
-            "value": 27500,
+            "value": 21000,
             "year": "2028"
           },
           {
             "percentage": 66.7,
-            "value": 24000,
+            "value": 18350,
             "year": "2029"
           },
           {
             "percentage": 58.3,
-            "value": 21000,
+            "value": 16050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Caravelle (like a 2021 model in 2026) is the sweet spot because the steepest part of its depreciation curve has already passed. You're getting a relatively modern vehicle with most of its initial value loss absorbed by the first owner, but it's still new enough to benefit from modern features and have plenty of life left. Caravelles hold their value quite well compared to many other vehicles, so while it will continue to depreciate, the rate should be more manageable.",
-        "totalValueLostPercent": 41.7
+        "totalValueLostPercent": 50
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 35500,
+          "price": 27100,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Caravelle 2.0 TDI Executive SWB DSG",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 36995,
+          "price": 28250,
           "source": "Motors.co.uk",
           "title": "2021 VW Caravelle 2.0 TDI 150 Executive Auto",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -146,7 +146,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 51000,
-          "price": 34500,
+          "price": 26350,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Caravelle 2.0 TDI 150 SE LWB",
           "url": "https://www.independentdealer.co.uk/car-details/example3"

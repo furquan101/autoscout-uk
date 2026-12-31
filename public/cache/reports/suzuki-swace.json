@@ -32,9 +32,9 @@
         "idealTrim": "SZ5",
         "maxOwners": 2,
         "modelReasoning": "The Suzuki Swace is a fantastic choice if you're looking for a super reliable, practical, and economical estate car. It's essentially a rebadged Toyota Corolla Touring Sports, which means you get Toyota's legendary hybrid system and build quality, but often at a slightly lower price point due to the Suzuki badge. It's really cheap to run, comfortable for families, and has a decent boot, making it a solid all-rounder for everyday life.",
-        "priceAnalysis": "Based on current UK market trends (February 2026), a 2021 Suzuki Swace SZ5 Hybrid with around 30-50k miles typically sells for about \u00a316,898. This represents excellent value for money for a car that's only 3-4 years old, given its reliability and low running costs. Prices have softened a bit across the used market, making this a smart buy right now.",
+        "priceAnalysis": "As a rough estimate, a 2021 Suzuki Swace SZ5 Hybrid with around 30-50k miles typically sells for about \u00a316,750. This represents excellent value for money for a car that's only 3-4 years old, given its reliability and low running costs. Prices have softened a bit across the used market, making this a smart buy right now.",
         "runningCosts": "Running a Swace is pretty wallet-friendly. Fuel costs work out to about 10.98p per mile, assuming petrol at \u00a31.45/litre and 60mpg. Road tax for a 2021 hybrid is \u00a3155 per year. Insurance is generally reasonable for a family estate, often falling into lower groups than some premium rivals. Overall, it's one of the cheaper cars to keep on the road in its class.",
-        "targetPrice": 16898,
+        "targetPrice": 16750,
         "trimReasoning": "The SZ5 trim is definitely the one to go for if you can find it. While the SZ-T is well-equipped, the SZ5 adds some nice-to-have features like a larger touchscreen with navigation, heated front seats, front and rear parking sensors, and a blind-spot monitor. When buying used, the price difference between SZ-T and SZ5 often isn't huge, so you get a lot more car for your money with the top trim without a significant jump in cost."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SZ-T",
           "priceNew": 27499,
-          "priceUsed": 15500
+          "priceUsed": 15350
         },
         {
           "features": [
@@ -71,47 +71,47 @@
           ],
           "name": "SZ5",
           "priceNew": 29299,
-          "priceUsed": 16898
+          "priceUsed": 16750
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1261,
+        "annualProjectedLoss": 1250,
         "curve": [
           {
             "percentage": 100,
-            "value": 16898,
+            "value": 16750,
             "year": "2026"
           },
           {
             "percentage": 91,
-            "value": 15387,
+            "value": 15250,
             "year": "2027"
           },
           {
             "percentage": 83,
-            "value": 14002,
+            "value": 13900,
             "year": "2028"
           },
           {
             "percentage": 76,
-            "value": 12882,
+            "value": 12750,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 11851,
+            "value": 11750,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Suzuki Swace means you've let the first owner take the biggest hit on depreciation. Hybrids like the Swace tend to hold their value better than pure petrol cars due to their efficiency and reliability. You're getting a car that's still relatively new but has already shed a significant chunk of its initial value, making it a smart long-term purchase.",
-        "totalValueLostPercent": 30
+        "totalValueLostPercent": 43
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 16495,
+          "price": 16350,
           "source": "AutoTrader",
           "title": "2021 Suzuki Swace 1.8 Hybrid SZ5 CVT 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -120,7 +120,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38500,
-          "price": 15999,
+          "price": 15850,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Suzuki Swace 1.8 Hybrid SZ-T CVT 5dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 16990,
+          "price": 16850,
           "source": "Independent Dealer",
           "title": "2021 Suzuki Swace 1.8 Hybrid SZ5 CVT 5dr (Nav)",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

@@ -12,15 +12,15 @@ test.describe('Pricing consistency', () => {
 
     const priceCard = priceHeading.locator('xpath=ancestor::div[contains(@class, "bg-white")][1]');
     await expect(priceCard.getByText('TODAY')).toBeVisible();
-    await expect(priceCard.getByText('£12,847').first()).toBeVisible();
+    await expect(priceCard.getByText('£14,250').first()).toBeVisible();
     await expect(priceCard.getByText(/GT Line 2021/)).toBeVisible();
     await expect(priceCard.getByText(/GT Line 2025/)).toHaveCount(0);
-    await expect(priceCard.getByText(/£10,920\s+–\s+£16,059/)).toBeVisible();
+    await expect(priceCard.getByText(/£12,11[23]\s+–\s+£17,81[23]/)).toBeVisible();
 
     const trimsHeading = page.getByRole('heading', { name: 'Different trims' });
     const trimsCard = trimsHeading.locator('xpath=ancestor::div[contains(@class, "bg-white")][1]');
-    await expect(trimsCard.getByText('£12,847')).toBeVisible();
-    await expect(trimsCard.getByText('£11,500')).toHaveCount(0);
+    await expect(trimsCard.getByText('£14,250')).toBeVisible();
+    await expect(trimsCard.getByText('£12,750')).toHaveCount(0);
   });
 
   test('keeps BMW 2 Series recommended M Sport price aligned with the price card', async ({ page }, testInfo) => {
@@ -34,14 +34,14 @@ test.describe('Pricing consistency', () => {
 
     const priceCard = priceHeading.locator('xpath=ancestor::div[contains(@class, "bg-white")][1]');
     await expect(priceCard.getByText('TODAY')).toBeVisible();
-    await expect(priceCard.getByText('£15,845').first()).toBeVisible();
+    await expect(priceCard.getByText('£16,500').first()).toBeVisible();
 
     const trimsHeading = page.getByRole('heading', { name: 'Different trims' });
     const trimsCard = trimsHeading.locator('xpath=ancestor::div[contains(@class, "bg-white")][1]');
-    const recommendedRow = trimsCard.locator('div').filter({ hasText: '218i M Sport' }).filter({ hasText: '£15,845' }).first();
+    const recommendedRow = trimsCard.locator('div').filter({ hasText: '218i M Sport' }).filter({ hasText: '£16,500' }).first();
 
     await expect(recommendedRow).toBeVisible();
-    await expect(trimsCard.getByText('£17,500')).toHaveCount(0);
+    await expect(trimsCard.getByText('£18,200')).toHaveCount(0);
   });
 
   test('canonicalizes selected trim price even when stale cache mismatch is under ten percent', async ({ page }, testInfo) => {

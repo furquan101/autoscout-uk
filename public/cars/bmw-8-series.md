@@ -1,6 +1,6 @@
 # BMW 8 Series — Used Car Buying Guide
 
-AutoScout's analysis of the BMW 8 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the BMW 8 Series on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/bmw-8-series
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/bmw-8-series
 - **Ideal trim**: 840d M Sport Gran Coupe
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £31,990
+- **Target price**: £42,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The BMW 8 Series Gran Coupe is a fantastic choice if you're looking for a blend 
 
 ## What you should pay
 
-Based on current UK market data for February 2026, a 2021 BMW 840d M Sport Gran Coupe with around 30,000-50,000 miles is typically trading around the £31,990 mark. Prices can vary a bit depending on specific options, condition, and exact mileage, but this is a solid target. You might find slightly older 2019-2020 models for a few thousand less, or very low mileage examples for a bit more, but stick close to this anchor for the best value.
+As a rough estimate, a 2021 BMW 840d M Sport Gran Coupe with around 30,000-50,000 miles is typically trading around the £42,500 mark. Prices can vary a bit depending on specific options, condition, and exact mileage, but this is a solid target. You might find slightly older 2019-2020 models for a few thousand less, or very low mileage examples for a bit more, but stick close to this our estimated price for the best value.
 
 ## Which trim to buy
 
@@ -48,23 +48,23 @@ Running an 840d will involve a few key costs. Fuel-wise, at around 40-43 mpg and
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| 840i M Sport Gran Coupe | £78,000 | £31,000 | 3.0L TwinPower Turbo inline-six petrol engine (340hp); M Sport styling package; Adaptive M Suspension |
-| 840d M Sport Gran Coupe | £81,000 | £32,500 | 3.0L TwinPower Turbo inline-six diesel engine (320hp); xDrive all-wheel drive system; M Sport styling package |
-| M850i xDrive Gran Coupe | £103,000 | £43,000 | 4.4L TwinPower Turbo V8 petrol engine (530hp); xDrive all-wheel drive system; M Sport differential |
+| 840i M Sport Gran Coupe | £78,000 | £41,200 | 3.0L TwinPower Turbo inline-six petrol engine (340hp); M Sport styling package; Adaptive M Suspension |
+| 840d M Sport Gran Coupe | £81,000 | £43,200 | 3.0L TwinPower Turbo inline-six diesel engine (320hp); xDrive all-wheel drive system; M Sport styling package |
+| M850i xDrive Gran Coupe | £103,000 | £57,150 | 4.4L TwinPower Turbo V8 petrol engine (530hp); xDrive all-wheel drive system; M Sport differential |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £31,990 | 0% |
-| 2027 | £28,500 | 10.91% |
-| 2028 | £25,000 | 21.85% |
-| 2029 | £22,000 | 31.1% |
-| 2030 | £19,500 | 39.04% |
+| 2026 | £42,500 | 0% |
+| 2027 | £37,850 | 10.91% |
+| 2028 | £33,200 | 21.85% |
+| 2029 | £29,250 | 31.1% |
+| 2030 | £25,900 | 39.04% |
 
 Buying a luxury car like the 8 Series at 3-5 years old (like this 2021 model in 2026) is often the 'sweet spot' for depreciation. The steepest drop in value has already occurred during its first few years. While it will continue to depreciate, the rate of loss will be much slower than buying new. This means you get to enjoy a premium car at a significantly reduced price, and your future depreciation hit will be less severe.
 
-Total value lost since new: 39.04%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

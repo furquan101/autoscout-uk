@@ -32,9 +32,9 @@
         "idealTrim": "Performance Line+",
         "maxOwners": 2,
         "modelReasoning": "The DS 9 is a really interesting choice if you're looking for something a bit different from the usual German executive saloons. It offers a truly distinctive, luxurious interior with high-quality materials and a focus on comfort. As a Plug-in Hybrid (PHEV), the E-TENSE 225 model gives you the best of both worlds: around 30-40 miles of electric-only range for daily commutes, combined with a petrol engine for longer journeys. It's a comfortable cruiser, perfect for eating up motorway miles in style, and it stands out from the crowd.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2022 DS 9 E-TENSE 225 Performance Line+ with around 30-50k miles is typically trading for around \u00a328,000. This price reflects its niche appeal and the general softening of the used car market. While it was significantly more expensive new, it now represents excellent value for a car with such a premium feel and advanced powertrain.",
+        "priceAnalysis": "As a rough estimate, a 2022 DS 9 E-TENSE 225 Performance Line+ with around 30-50k miles is typically trading for around \u00a326,000. This price reflects its niche appeal and the general softening of the used car market. While it was significantly more expensive new, it now represents excellent value for a car with such a premium feel and advanced powertrain.",
         "runningCosts": "Running costs for the DS 9 E-TENSE 225 can be very reasonable if you make the most of its electric range. Home charging on a standard tariff (around 34p/kWh) would cost about \u00a34.05 for a full charge, giving you roughly 30-40 miles, which is about 10-13p per mile. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), a full charge drops to about \u00a31.07, making electric driving incredibly cheap at 2.7-3.5p per mile. For a typical 10,000 miles a year, with half on electric and half on petrol (at a real-world 45mpg and \u00a31.50/litre), you could be looking at total 'fuel' costs of around \u00a31,000-\u00a31,200 annually. Road tax (VED) for PHEVs registered before April 2025 is free, but from April 2025, it will be \u00a3195 per year. Insurance will vary, but expect it to be in the moderate to high bracket for a premium saloon.",
-        "targetPrice": 28000,
+        "targetPrice": 26000,
         "trimReasoning": "The 'Performance Line+' trim is often the sweet spot for the DS 9. It gives you all the essential premium features and the distinctive DS styling without jumping to the top-tier 'Opera+' which can be significantly more expensive on the used market. You get things like Alcantara interior trim, larger alloy wheels, and a comprehensive infotainment system, making it feel very special inside without breaking the bank. It offers the best balance of luxury, features, and value."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Performance Line+ E-TENSE 225",
           "priceNew": 45000,
-          "priceUsed": 28000
+          "priceUsed": 26000
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Rivoli+ E-TENSE 225",
           "priceNew": 48500,
-          "priceUsed": 30500
+          "priceUsed": 28300
         },
         {
           "features": [
@@ -83,35 +83,35 @@
           ],
           "name": "Opera+ E-TENSE 225",
           "priceNew": 52000,
-          "priceUsed": 33500
+          "priceUsed": 31100
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2358.5,
+        "annualProjectedLoss": 2188,
         "curve": [
           {
             "percentage": 100,
-            "value": 28000,
+            "value": 26000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 24640,
+            "value": 22900,
             "year": "2027"
           },
           {
             "percentage": 79.2,
-            "value": 22176,
+            "value": 20600,
             "year": "2028"
           },
           {
             "percentage": 72.1,
-            "value": 20180,
+            "value": 18750,
             "year": "2029"
           },
           {
             "percentage": 66.3,
-            "value": 18566,
+            "value": 17250,
             "year": "2030"
           }
         ],
@@ -123,7 +123,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 27495,
+          "price": 25550,
           "source": "AutoTrader",
           "title": "2022 DS 9 1.6 E-TENSE 225 Performance Line+ 4dr Auto PHEV",
           "url": "https://www.autotrader.co.uk/car-details/DS9-PHEV-2022-Birmingham"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 26999,
+          "price": 25050,
           "source": "Motors.co.uk Dealer",
           "title": "DS 9 1.6 E-TENSE 225 Performance Line+ 4dr Auto",
           "url": "https://www.motors.co.uk/car-details/DS9-PHEV-2022-Manchester"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 28990,
+          "price": 26900,
           "source": "Independent Dealer",
           "title": "2022 DS 9 E-TENSE 225 Performance Line+ Automatic",
           "url": "https://www.cargurus.co.uk/car-details/DS9-PHEV-2022-Bristol"

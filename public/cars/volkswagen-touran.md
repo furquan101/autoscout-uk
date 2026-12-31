@@ -1,6 +1,6 @@
 # Volkswagen Touran — Used Car Buying Guide
 
-AutoScout's analysis of the Volkswagen Touran on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Volkswagen Touran on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/volkswagen-touran
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/volkswagen-touran
 - **Ideal trim**: SE Family
 - **Target mileage**: 40,000–60,000 miles
 - **Max previous owners**: 2
-- **Target price**: £18,799
+- **Target price**: £15,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Volkswagen Touran is a fantastic choice if you need a practical, reliable, a
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Volkswagen Touran 1.5 TSI SE with around 30-50k miles is typically selling for around £18,799. This is a fair price for a well-regarded family MPV that holds its value reasonably well. Prices can vary by about £1,500-£2,000 depending on exact mileage, condition, and specific optional extras.
+As a rough estimate, a 2021 Volkswagen Touran 1.5 TSI SE with around 30-50k miles is typically selling for around £15,250. This is a fair price for a well-regarded family MPV that holds its value reasonably well. Prices can vary by about £1,500-£2,000 depending on exact mileage, condition, and specific optional extras.
 
 ## Which trim to buy
 
@@ -46,23 +46,23 @@ Expect running costs to be reasonable for a family car. For the 1.5 TSI petrol e
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S | £26,000 | £16,000 | DAB radio; Bluetooth connectivity; Manual air conditioning |
-| SE Family | £29,000 | £18,799 | Adaptive Cruise Control; Front and rear parking sensors; Automatic lights and wipers |
-| SEL | £32,000 | £20,500 | Larger 17-inch alloy wheels; Discover Navigation system; Heated front seats |
+| S | £26,000 | £13,000 | DAB radio; Bluetooth connectivity; Manual air conditioning |
+| SE Family | £29,000 | £15,250 | Adaptive Cruise Control; Front and rear parking sensors; Automatic lights and wipers |
+| SEL | £32,000 | £16,650 | Larger 17-inch alloy wheels; Discover Navigation system; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £18,799 | 100% |
-| 2027 | £17,000 | 90.5% |
-| 2028 | £15,500 | 82.4% |
-| 2029 | £14,200 | 75.5% |
-| 2030 | £13,000 | 69.2% |
+| 2026 | £15,250 | 100% |
+| 2027 | £13,800 | 90.5% |
+| 2028 | £12,550 | 82.4% |
+| 2029 | £11,500 | 75.5% |
+| 2030 | £10,550 | 69.2% |
 
 Buying a Touran at 3-4 years old means you've let the first owner take the biggest hit of depreciation. From this point, the value loss slows down considerably, offering a much better return on your investment compared to buying new or nearly new. You get a well-maintained car with plenty of life left at a significantly reduced price.
 
-Total value lost since new: 30.85%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

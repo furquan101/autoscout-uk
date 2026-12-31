@@ -30,9 +30,9 @@
         "idealTrim": "Premium",
         "maxOwners": 2,
         "modelReasoning": "The Hyundai i10 is a fantastic choice for a used city car in the UK. The third generation (2020 onwards) is a big step up in terms of styling, interior quality, and tech compared to older models. It's super easy to drive and park, making it perfect for urban life, but it's also surprisingly comfortable on longer trips. It's known for being very reliable and cheap to run, which is exactly what you want in a used car. The 2021 model is a sweet spot as it's past the initial depreciation but still feels modern and has plenty of life left.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Hyundai i10 Premium with around 30,000-50,000 miles typically sells for around \u00a310,999. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. The used car market has softened a bit since its peak, so you're getting good value for money on a relatively new car.",
+        "priceAnalysis": "As a rough estimate, a 2021 Hyundai i10 Premium with around 30,000-50,000 miles typically sells for around \u00a37,750. Prices can vary a bit depending on exact mileage, condition, and optional extras, but this is a solid target. The used car market has softened a bit since its peak, so you're getting good value for money on a relatively new car.",
         "runningCosts": "Running an i10 is very affordable. For fuel, at current petrol prices (around \u00a31.45/litre), and with an average of 43 mpg, you're looking at about 15-16 pence per mile. Road tax (VED) for models registered after April 2017 is \u00a3190 per year. Insurance is generally very low for the i10, often in the lowest groups, making it cheap to cover. Overall, it's one of the cheapest cars to keep on the road.",
-        "targetPrice": 10999,
+        "targetPrice": 7750,
         "trimReasoning": "The 'Premium' trim hits the sweet spot for value. It adds some really nice features over the entry-level 'SE Connect' like 16-inch alloy wheels, an 8-inch touchscreen with Apple CarPlay/Android Auto, cruise control, and rear parking sensors, making it feel much more modern and comfortable without a huge jump in price. The 'N Line' is sportier but often costs a fair bit more for features you might not need."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE Connect",
           "priceNew": 13000,
-          "priceUsed": 9800
+          "priceUsed": 6900
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Premium",
           "priceNew": 14500,
-          "priceUsed": 10999
+          "priceUsed": 7750
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "N Line",
           "priceNew": 16000,
-          "priceUsed": 12500
+          "priceUsed": 8800
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 950,
+        "annualProjectedLoss": 663,
         "curve": [
           {
             "percentage": 0,
-            "value": 10999,
+            "value": 7750,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 9899,
+            "value": 6950,
             "year": "2027"
           },
           {
             "percentage": 19,
-            "value": 8909,
+            "value": 6300,
             "year": "2028"
           },
           {
             "percentage": 27,
-            "value": 8018,
+            "value": 5650,
             "year": "2029"
           },
           {
             "percentage": 34,
-            "value": 7216,
+            "value": 5100,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old i10 like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first couple of years, so you're letting the first owner take that hit. From this point, the i10, being a popular and reliable city car, tends to hold its value relatively well compared to larger, more luxurious vehicles. It's a sensible purchase if you plan to keep it for a few years.",
-        "totalValueLostPercent": 34.4
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 28500,
-          "price": 11495,
+          "price": 8100,
           "source": "AutoTrader",
           "title": "2021 Hyundai i10 1.0 Premium 5dr",
           "url": "https://www.autotrader.co.uk/car-details/2021/hyundai-i10-premium-1.0"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 10999,
+          "price": 7750,
           "source": "Motors.co.uk",
           "title": "2021 Hyundai i10 1.0 Premium 5dr",
           "url": "https://www.motors.co.uk/car-details/2021/hyundai-i10-premium-1.0"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 9750,
+          "price": 6850,
           "source": "Independent Dealer",
           "title": "2020 Hyundai i10 1.0 SE Connect 5dr",
           "url": "https://www.cargurus.co.uk/car-details/2020/hyundai-i10-se-connect-1.0"

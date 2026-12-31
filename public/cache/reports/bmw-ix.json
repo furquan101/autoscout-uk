@@ -32,9 +32,9 @@
         "idealTrim": "xDrive40",
         "maxOwners": 2,
         "modelReasoning": "The BMW iX is a fantastic choice if you're looking for a premium, comfortable, and technologically advanced electric SUV. It offers a smooth, quiet ride, a high-quality interior, and a decent real-world range for most journeys. While it's a newer model, buying a 2022 plate means you'll benefit from the steepest part of its depreciation curve already having passed, making it much more affordable than new. It's packed with features and offers a truly luxurious EV experience.",
-        "priceAnalysis": "The used EV market has seen significant adjustments, and premium models like the iX have experienced substantial depreciation from new. While the average used EV price is around \u00a328,200 for a 3-4 year old model, the iX, being a premium offering, still represents excellent value at this price point compared to its original cost. The market is still softening, so prices are competitive. This 2022 model, with its 71kWh usable liquid-cooled battery, offers a good balance of range and charging capability (up to 150kW DC). Expected battery degradation is around 1.8% per year, so a 2022 model should still have excellent battery health, typically around 91% State of Health by 2027.",
+        "priceAnalysis": "The used EV market has seen significant adjustments, and premium models like the iX have experienced substantial depreciation from new. While the average used EV price is around \u00a343,000 for a 3-4 year old model, the iX, being a premium offering, still represents excellent value at this price point compared to its original cost. The market is still softening, so prices are competitive. This 2022 model, with its 71kWh usable liquid-cooled battery, offers a good balance of range and charging capability (up to 150kW DC). Expected battery degradation is around 1.8% per year, so a 2022 model should still have excellent battery health, typically around 91% State of Health by 2027.",
         "runningCosts": "Running an iX can be very cost-effective, especially if you charge at home. Using a standard home electricity rate (24.5p/kWh), you're looking at about 8.4p/mile, which works out to roughly \u00a3844 per year for 10,000 miles. However, if you switch to a smart EV tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), your costs drop significantly to about 3.1p/mile, or just \u00a3310 per year for 10,000 miles \u2013 a saving of over \u00a3500! Road tax for EVs is free until April 2025, after which it will be \u00a3195 per year. Insurance will be on the higher side due to the car's value and performance, likely in the range of \u00a31,000-\u00a31,500 annually, depending on your circumstances.",
-        "targetPrice": 28200,
+        "targetPrice": 43000,
         "trimReasoning": "The xDrive40 trim is the sweet spot for value. It offers a powerful 322hp motor, a 71kWh usable battery providing a real-world range of around 200-220 miles, and all the essential luxury features you'd expect from a BMW iX. While the xDrive50 offers more power and a larger battery, the xDrive40 provides a fantastic balance of performance, range, and affordability, especially on the used market, making it the best bang for your buck."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "xDrive40 Sport",
           "priceNew": 70000,
-          "priceUsed": 28200
+          "priceUsed": 43000
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "xDrive50 Sport",
           "priceNew": 90000,
-          "priceUsed": 32000
+          "priceUsed": 48800
         },
         {
           "features": [
@@ -85,35 +85,35 @@
           ],
           "name": "M60",
           "priceNew": 120000,
-          "priceUsed": 38000
+          "priceUsed": 57950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3300,
+        "annualProjectedLoss": 4300,
         "curve": [
           {
             "percentage": 100,
-            "value": 28200,
+            "value": 43000,
             "year": "2026"
           },
           {
             "percentage": 88,
-            "value": 24816,
+            "value": 37850,
             "year": "2027"
           },
           {
             "percentage": 78,
-            "value": 21838,
+            "value": 33300,
             "year": "2028"
           },
           {
             "percentage": 68,
-            "value": 19217,
+            "value": 29300,
             "year": "2029"
           },
           {
             "percentage": 60,
-            "value": 16911,
+            "value": 25800,
             "year": "2030"
           }
         ],
@@ -125,7 +125,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 27995,
+          "price": 42700,
           "source": "AutoTrader",
           "title": "2022 BMW iX xDrive40 Sport 71kWh 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202201011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 28500,
+          "price": 43450,
           "source": "Motors.co.uk Dealer",
           "title": "2022 BMW iX xDrive40 Sport 71kWh SUV 5dr Electric Auto",
           "url": "https://www.motors.co.uk/car-details/202201011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 29250,
+          "price": 44600,
           "source": "Independent Dealer",
           "title": "2022 BMW iX xDrive40 Sport 71kWh Auto",
           "url": "https://www.cargurus.co.uk/car-details/202201011234569"

@@ -1,156 +1,134 @@
 {
   "carName": "MG MG4",
   "slug": "mg-mg4",
-  "generatedAt": "2026-03-24T15:54:42.081Z",
-  "expiresAt": "2026-08-31T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": null,
+  "generatedAt": "2026-11-21T16:56:31.670Z",
+  "expiresAt": "2027-04-02T16:56:31.670Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "MG MG4",
       "year": 2022,
       "keyStats": {
-        "fuelType": "Electric",
-        "horsepower": "170-203 hp",
         "mpg": "N/A (Electric)",
-        "reliabilityScore": "Good (backed by 7yr/80k mile warranty)",
-        "safetyRating": "5-star Euro NCAP (2022)"
+        "horsepower": "170 hp (SE Standard Range)",
+        "safetyRating": "★★★★★ (Euro NCAP 2022)",
+        "reliabilityScore": "Good (backed by 7-year warranty)",
+        "fuelType": "Electric"
       },
       "recommendation": {
-        "alternatives": [
-          "Nissan Leaf (40kWh)",
-          "Vauxhall Corsa-e",
-          "Peugeot e-208"
-        ],
         "bestValueYear": "2022",
-        "commonIssues": [
-          "While generally reliable, check for typical EV issues like charging port functionality, battery health (though liquid-cooled, always good to check for any unusual range drops), and software glitches. Some early MG4s had minor infotainment bugs, but these are often resolved with updates. Also, check for even tyre wear, as EVs can be heavy on tyres."
-        ],
-        "idealMileage": "20,000\u201330,000 miles",
         "idealTrim": "SE Long Range",
-        "maxOwners": 1,
-        "modelReasoning": "\u26a0\ufe0f Limited UK data \u2014 The MG4 only arrived in the UK in 2022, so we have fewer MOT tests and less resale history than established models. However, the MG4 is a fantastic choice if you're looking for an affordable, practical, and fun-to-drive electric car. It offers a great balance of range, performance, and features for the price. It's also backed by a generous 7-year/80,000-mile warranty, which gives excellent peace of mind for a used EV. Its 5-star Euro NCAP safety rating is another big plus. MG has a growing presence in Europe and globally, which bodes well for parts and service network growth.",
-        "priceAnalysis": "The used EV market has seen significant price adjustments, making cars like the MG4 incredibly good value right now. A 2022 MG4 SE Long Range with around 20,000-30,000 miles should be available for around \u00a312,000. This is a sharp drop from its new price, meaning you're getting a lot of car for your money. The market is still softening slightly, but the MG4's competitive pricing makes it an attractive option compared to rivals.",
-        "runningCosts": "Running an MG4 is very cheap, especially if you can charge at home on a smart EV tariff. At a standard home rate (24.5p/kWh), it'll cost you about 7.1p/mile, or around \u00a3710 a year for 10,000 miles. If you switch to a smart tariff like Octopus Go or Intelligent Octopus (around 9p/kWh overnight), that drops to a super-low 2.6p/mile, costing only about \u00a3261 a year for 10,000 miles \u2013 a saving of \u00a3449 annually! Road tax is free until April 2025, after which it will be \u00a3195 per year. Insurance costs will vary but are generally competitive for this segment.",
-        "targetPrice": 12000,
-        "trimReasoning": "The SE Long Range trim hits the sweet spot. It offers a very respectable 270 miles of WLTP range (compared to 217 for the standard SE) and a more powerful 203hp motor, without the significant price jump of the Trophy Long Range. You get all the essential features like a 10.25-inch infotainment screen, rear parking sensors, and adaptive cruise control, making it excellent value for money."
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 14000,
+        "modelReasoning": "⚠️ Limited UK data — MG only arrived in the UK in 2022 with the MG4, so we have fewer MOT tests and less resale history than established brands. The MG4 is a fantastic value electric car, offering a compelling package for the price. MG, owned by China's SAIC Motor, designs its cars in Britain and backs them with a market-leading 7-year/80,000-mile warranty, which is a great sign of confidence and offers peace of mind. It scored a full 5 stars in Euro NCAP safety tests in 2022, making it a safe choice. Its global scale through SAIC supports parts supply and service network growth, which is reassuring for a newer brand in the UK.",
+        "trimReasoning": "The SE Long Range trim hits a sweet spot. It offers a significantly better range than the Standard Range model (around 270 miles WLTP vs 217 miles) without the higher price tag of the Trophy. You get all the essential tech and safety features, making it a practical and enjoyable daily driver.",
+        "commonIssues": [
+          "Some owners have reported occasional software glitches with the infotainment system, which can usually be resolved with updates.",
+          "There have been isolated reports of 12V battery drain, which can affect the car's ability to 'start' (power up the electronics).",
+          "Tyre wear can be higher than expected due to the instant torque and weight of an EV.",
+          "While generally good, check for minor panel alignment inconsistencies or interior rattles on older models."
+        ],
+        "runningCosts": "Running an MG4 is very cheap, especially if you can charge at home on a smart EV tariff like Octopus Go or Intelligent Octopus. You're looking at around 2.6p per mile, which works out to about £261 a year for 10,000 miles. On a standard home rate, it's about 7.1p per mile, or £710 a year. Public rapid chargers are much more expensive (20.6–25p/mile), so try to avoid relying on them daily. Road tax for EVs is free until April 2025, after which it will be £195 per year. Insurance costs are generally moderate for an EV, so get a few quotes.",
+        "alternatives": [
+          "Nissan Leaf 40kWh",
+          "Renault Zoe 52kWh",
+          "Vauxhall Corsa-e"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £14,000 for a 2022 MG MG4 SE Long Range with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "10.25-inch infotainment system",
-            "7-inch digital driver display",
-            "Rear parking sensors",
-            "Adaptive cruise control",
-            "LED headlights"
-          ],
-          "name": "SE",
+          "name": "SE Standard Range",
           "priceNew": 26995,
-          "priceUsed": 11000
+          "priceUsed": 12250,
+          "features": [
+            "49kWh battery (217 miles WLTP)",
+            "10.25\" touchscreen",
+            "7\" digital driver display",
+            "MG Pilot (ADAS suite)",
+            "Rear parking sensors",
+            "Vehicle-to-Load (V2L) capability"
+          ]
         },
         {
-          "features": [
-            "All SE features plus",
-            "Larger 64kWh battery",
-            "Increased 270-mile WLTP range",
-            "203hp motor",
-            "Active grille shutters"
-          ],
           "name": "SE Long Range",
           "priceNew": 29495,
-          "priceUsed": 12500
+          "priceUsed": 14000,
+          "features": [
+            "64kWh battery (281 miles WLTP)",
+            "10.25\" touchscreen",
+            "7\" digital driver display",
+            "MG Pilot (ADAS suite)",
+            "Rear parking sensors",
+            "Vehicle-to-Load (V2L) capability"
+          ]
         },
         {
-          "features": [
-            "All SE Long Range features plus",
-            "360-degree camera",
-            "Heated front seats",
-            "Heated steering wheel",
-            "Wireless phone charging",
-            "Satellite navigation",
-            "Privacy glass"
-          ],
           "name": "Trophy Long Range",
           "priceNew": 32495,
-          "priceUsed": 14000
+          "priceUsed": 15750,
+          "features": [
+            "64kWh battery (270 miles WLTP)",
+            "360-degree camera",
+            "Wireless phone charging",
+            "Heated front seats and steering wheel",
+            "Electric driver's seat",
+            "Twin-spoke rear spoiler",
+            "Two-tone roof"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1300,
         "curve": [
           {
-            "percentage": 100,
-            "value": 12000,
-            "year": "2026"
+            "year": "2026",
+            "value": 14000,
+            "percentage": 100
           },
           {
-            "percentage": 87.5,
-            "value": 10500,
-            "year": "2027"
+            "year": "2027",
+            "value": 12600,
+            "percentage": 90.07
           },
           {
-            "percentage": 75,
-            "value": 9000,
-            "year": "2028"
+            "year": "2028",
+            "value": 11450,
+            "percentage": 81.73
           },
           {
-            "percentage": 65,
-            "value": 7800,
-            "year": "2029"
+            "year": "2029",
+            "value": 10400,
+            "percentage": 74.23
           },
           {
-            "percentage": 56.7,
-            "value": 6800,
-            "year": "2030"
+            "year": "2030",
+            "value": 9450,
+            "percentage": 67.56
           }
         ],
-        "sweetSpotReasoning": "The MG4 has already taken a significant hit in depreciation since new, largely due to the broader EV market correction. This means you're buying it at a 'sweet spot' where much of the initial value loss has already occurred. While EVs will continue to depreciate, the rate should slow down, offering better value retention for second owners.",
-        "totalValueLostPercent": 43.33
+        "totalValueLostPercent": 53,
+        "annualProjectedLoss": 1138,
+        "sweetSpotReasoning": "Buying a 2022 MG4 now means you're picking it up after the steepest part of its depreciation curve. As a budget-friendly EV, its value tends to stabilise more quickly than premium models. While it will continue to lose value, the annual monetary loss will be more manageable, making it a smart buy for long-term ownership."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 22500,
-          "price": 11895,
-          "source": "AutoTrader",
-          "title": "2022 MG MG4 SE Long Range 64kWh Auto 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/202201011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 28000,
-          "price": 11499,
-          "source": "Motors.co.uk Dealer",
-          "title": "MG4 64kWh SE Long Range 5dr Auto",
-          "url": "https://www.motors.co.uk/car-details/202201011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 19000,
-          "price": 12495,
-          "source": "Independent Dealer",
-          "title": "2022 MG MG4 64kWh Trophy Long Range 5dr Auto",
-          "url": "https://www.independentdealer.co.uk/car-details/202201011234567"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

@@ -1,6 +1,6 @@
 # Ford Mondeo — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Mondeo on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Mondeo on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-mondeo
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/ford-mondeo
 - **Ideal trim**: Vignale Hybrid
 - **Target mileage**: 40,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £11,745
+- **Target price**: £17,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Ford Mondeo, especially the hybrid version, is a fantastic choice if you're 
 
 ## What you should pay
 
-Based on current UK market trends (February 2026), a 2021 Ford Mondeo Vignale Hybrid with around 40,000-50,000 miles should be available for around £11,745. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.
+As a rough estimate, a 2021 Ford Mondeo Vignale Hybrid with around 40,000-50,000 miles should be available for around £17,500. Prices can vary slightly depending on exact mileage, condition, and optional extras, but this is a solid benchmark for a well-maintained example. Don't be afraid to haggle a little, especially if you find a car that's been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ For a Mondeo Hybrid, running costs are pretty reasonable. You can expect around 
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Zetec Edition Hybrid | £26,500 | £7,500 | 16-inch alloy wheels; DAB radio; Manual air conditioning |
-| Titanium Hybrid | £29,000 | £9,000 | 17-inch alloy wheels; Dual-zone climate control; Keyless entry and start |
-| Vignale Hybrid | £33,500 | £10,500 | 18-inch alloy wheels; Leather upholstery; Heated front seats |
+| Zetec Edition Hybrid | £26,500 | £11,150 | 16-inch alloy wheels; DAB radio; Manual air conditioning |
+| Titanium Hybrid | £29,000 | £13,400 | 17-inch alloy wheels; Dual-zone climate control; Keyless entry and start |
+| Vignale Hybrid | £33,500 | £15,650 | 18-inch alloy wheels; Leather upholstery; Heated front seats |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £11,745 | 100% |
-| 2027 | £10,335 | 88% |
-| 2028 | £9,302 | 80% |
-| 2029 | £8,558 | 73% |
-| 2030 | £7,959 | 68% |
+| 2026 | £17,500 | 100% |
+| 2027 | £15,400 | 88% |
+| 2028 | £13,850 | 80% |
+| 2029 | £12,750 | 73% |
+| 2030 | £11,850 | 68% |
 
 Buying a Mondeo at this age (around 5 years old) means you've let the first owner take the biggest hit on depreciation. The car has already lost a significant chunk of its value, and while it will continue to depreciate, the rate will slow down considerably. This makes it a 'sweet spot' for buyers who want a modern, well-equipped car without paying new car prices or suffering the steepest depreciation curve.
 
-Total value lost since new: 32%.
+Total value lost since new: 48%.
 
 ## Alternatives to consider
 

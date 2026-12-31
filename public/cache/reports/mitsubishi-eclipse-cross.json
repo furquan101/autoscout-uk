@@ -32,9 +32,9 @@
         "idealTrim": "Design",
         "maxOwners": 2,
         "modelReasoning": "The Mitsubishi Eclipse Cross PHEV is a solid choice if you're looking for a reliable, practical family SUV with the added benefit of plug-in hybrid efficiency. It's got a decent electric-only range for daily commutes, which can save you a lot on fuel if you charge regularly. Mitsubishi has a strong reputation for building tough, dependable cars, and the Eclipse Cross generally lives up to that. It's also quite spacious and comfortable, making it a good all-rounder for families.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 Mitsubishi Eclipse Cross Design PHEV with around 30,000-50,000 miles typically sells for around \u00a312,397. This represents excellent value, as the initial depreciation hit has already been absorbed. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark figure. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mitsubishi Eclipse Cross Design PHEV with around 30,000-50,000 miles typically sells for around \u00a315,000. This represents excellent value, as the initial depreciation hit has already been absorbed. Prices can vary by a few hundred pounds depending on exact mileage, condition, and optional extras, but aim for this ballpark figure. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.",
         "runningCosts": "Running costs for the Eclipse Cross PHEV can be very low if you utilise its electric range. Home charging on a standard tariff (around 25p/kWh) would cost roughly 7-8p per mile for electric driving. If you're on a smart tariff like Octopus Go or Intelligent Octopus (around 7.5p/kWh overnight), that drops to about 2-3p per mile. With a 28-mile electric range, many daily commutes could be electric-only. For longer trips, the 1.5T petrol engine is reasonably efficient. Road tax (VED) for PHEVs registered before April 2025 is currently free, but from April 2025, it will be \u00a3195 per year. Insurance costs are generally mid-range for a family SUV, typically \u00a3450-\u00a3750 per year depending on your personal circumstances.",
-        "targetPrice": 12397,
+        "targetPrice": 15000,
         "trimReasoning": "The 'Design' trim hits the sweet spot for value. It comes with a good array of features like a touchscreen infotainment system with Apple CarPlay/Android Auto, rear parking sensors, a reversing camera, and dual-zone climate control, without pushing the price up too much. You get all the essentials for comfort and convenience without paying extra for the more luxurious 'Exceed' trim features that many people don't necessarily need, like leather seats or a panoramic roof. It's the best balance of equipment and affordability."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Verve",
           "priceNew": 26000,
-          "priceUsed": 10500
+          "priceUsed": 12700
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Design",
           "priceNew": 28500,
-          "priceUsed": 11800
+          "priceUsed": 14300
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Exceed",
           "priceNew": 31000,
-          "priceUsed": 13200
+          "priceUsed": 15950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1000,
+        "annualProjectedLoss": 1238,
         "curve": [
           {
             "percentage": 0,
-            "value": 12397,
+            "value": 15000,
             "year": "2026"
           },
           {
             "percentage": 9,
-            "value": 11281,
+            "value": 13650,
             "year": "2027"
           },
           {
             "percentage": 18,
-            "value": 10175,
+            "value": 12300,
             "year": "2028"
           },
           {
             "percentage": 26,
-            "value": 9174,
+            "value": 11100,
             "year": "2029"
           },
           {
             "percentage": 33,
-            "value": 8300,
+            "value": 10050,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "The 2021 model year is a great sweet spot because it's already taken the steepest depreciation hit from new. You're buying it at a point where its value will decline more gradually, meaning you'll lose less money over your ownership period compared to buying a newer model. It's also recent enough to have modern features and lower mileage.",
-        "totalValueLostPercent": 33
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 12195,
+          "price": 14750,
           "source": "AutoTrader",
           "title": "2021 Mitsubishi Eclipse Cross 1.5T PHEV Design 5dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 12499,
+          "price": 15100,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mitsubishi Eclipse Cross 1.5T PHEV Design 5dr Auto",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 48000,
-          "price": 11990,
+          "price": 14500,
           "source": "Independent Dealer",
           "title": "2021 Mitsubishi Eclipse Cross 1.5T PHEV Design 5dr Auto",
           "url": "https://www.cargurus.co.uk/car-details/202101011234569"

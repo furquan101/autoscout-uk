@@ -1,6 +1,6 @@
 # Skoda Fabia — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Fabia on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Fabia on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-fabia
 
@@ -11,7 +11,7 @@ Live interactive report: https://autoscout.fyi/cars/skoda-fabia
 - **Target mileage**: 30,000
 –45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £9,947
+- **Target price**: £9,250
 
 ## Why this model
 
@@ -19,7 +19,7 @@ The Skoda Fabia is a fantastic choice for a used car in the UK. It's known for b
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2022 Skoda Fabia Monte Carlo 1.0 TSI with around 30-45k miles should be targeted at around £9,947. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
+As a rough estimate, a 2022 Skoda Fabia Monte Carlo 1.0 TSI with around 30-45k miles should be targeted at around £9,250. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure. Don't be afraid to negotiate, especially if a car has been on the forecourt for a while.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Fuel costs around 16-17p per mile, so for 10,000 miles a year, expect about £1,
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| S | £13,000 | £6,500 | DAB radio; Bluetooth; Front electric windows |
-| SE L | £16,000 | £8,000 | Air conditioning; Rear parking sensors; Cruise control |
-| Monte Carlo | £17,500 | £9,000 | Sport seats; LED daytime running lights; Black styling pack (roof, mirrors, grille) |
+| S | £13,000 | £6,050 | DAB radio; Bluetooth; Front electric windows |
+| SE L | £16,000 | £7,450 | Air conditioning; Rear parking sensors; Cruise control |
+| Monte Carlo | £17,500 | £8,350 | Sport seats; LED daytime running lights; Black styling pack (roof, mirrors, grille) |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £9,947 | 100% |
-| 2027 | £8,455 | 85% |
-| 2028 | £7,609 | 76% |
-| 2029 | £7,000 | 70% |
-| 2030 | £6,510 | 65% |
+| 2026 | £9,250 | 100% |
+| 2027 | £7,850 | 85% |
+| 2028 | £7,100 | 76% |
+| 2029 | £6,500 | 70% |
+| 2030 | £6,050 | 65% |
 
 The Fabia, like many reliable superminis, tends to hold its value fairly well after the initial steep drop. Buying a 3-4 year old model like a 2022 Fabia means you've missed the steepest part of the depreciation curve. You can expect a steady, but not drastic, loss in value over the next few years, making it a sensible long-term purchase.
 

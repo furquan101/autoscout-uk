@@ -1,6 +1,6 @@
 # Genesis GV60 — Used Car Buying Guide
 
-AutoScout's analysis of the Genesis GV60 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Genesis GV60 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/genesis-gv60
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/genesis-gv60
 
 ## What you should pay
 
-The used EV market has seen significant adjustments, making premium models like the GV60 more accessible. For a 3-year-old (2023) Genesis GV60 Sport AWD with around 30-45k miles, you should be looking to pay in the region of £23,500. This is based on the general market anchor of £22,490 for a typical 3-4 year old mid-trim EV, with a slight premium for the GV60's luxury positioning and the Sport trim. Prices can vary by ±20% due to limited UK data and market fluctuations, so be prepared for a range of £18,800 to £28,200 depending on condition, mileage, and specification.
+The used EV market has seen significant adjustments, making premium models like the GV60 more accessible. For a 3-year-old (2023) Genesis GV60 Sport AWD with around 30-45k miles, you should be looking to pay in the region of £23,500. This is based on our estimated price of £29,500 for a typical 3-4 year old mid-trim EV, with a slight premium for the GV60's luxury positioning and the Sport trim. Prices can vary by ±20% due to limited UK data and market fluctuations, so be prepared for a range of £18,800 to £28,200 depending on condition, mileage, and specification.
 
 ## Which trim to buy
 

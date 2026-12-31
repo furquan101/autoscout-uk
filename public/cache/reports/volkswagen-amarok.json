@@ -33,9 +33,9 @@
         "idealTrim": "Aventura",
         "maxOwners": 2,
         "modelReasoning": "The Volkswagen Amarok is a fantastic choice if you need a capable, comfortable, and surprisingly refined pickup truck. It stands out from many rivals with its powerful V6 diesel engine, which offers great towing capacity and smooth acceleration. It's also known for its car-like interior quality and ride comfort, making it a good daily driver as well as a workhorse. It holds its value pretty well for a pickup, especially the V6 models.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Amarok Aventura with 30,000-50,000 miles typically sells for around \u00a339,588. Prices can vary a bit depending on exact mileage, condition, and specific optional extras, but this is a solid benchmark. The market for pickups remains strong, and the Amarok's premium feel helps it retain value.",
+        "priceAnalysis": "As a rough estimate, a 2021 Amarok Aventura with 30,000-50,000 miles typically sells for around \u00a329,000. Prices can vary a bit depending on exact mileage, condition, and specific optional extras, but this is a solid benchmark. The market for pickups remains strong, and the Amarok's premium feel helps it retain value.",
         "runningCosts": "Running an Amarok involves a few key costs. Fuel will be your biggest expense; with diesel currently around \u00a31.50 per litre and an average of 30-35 mpg, you're looking at roughly 23 pence per mile. For 10,000 miles a year, that's about \u00a32,300 in fuel. Road tax (VED) for a light goods vehicle like the Amarok is currently \u00a3320 per year. Insurance can vary widely but expect to pay between \u00a3600 and \u00a31,000 annually, depending on your personal circumstances and no-claims bonus. Servicing costs are in line with other large VWs.",
-        "targetPrice": 39588,
+        "targetPrice": 29000,
         "trimReasoning": "The Aventura trim is the top-of-the-range model and offers the best blend of luxury, features, and performance. It typically comes with the most powerful V6 diesel engine, premium leather interior, larger alloy wheels, and advanced infotainment. While it's pricier, it holds its value exceptionally well and provides a much more comfortable and enjoyable experience than the lower trims, making it the best value in the long run for those who want a premium pickup."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Trendline",
           "priceNew": 30000,
-          "priceUsed": 26500
+          "priceUsed": 19400
         },
         {
           "features": [
@@ -72,7 +72,7 @@
           ],
           "name": "Highline",
           "priceNew": 35000,
-          "priceUsed": 30500
+          "priceUsed": 22350
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "Aventura",
           "priceNew": 40000,
-          "priceUsed": 34500
+          "priceUsed": 25250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2962,
+        "annualProjectedLoss": 2175,
         "curve": [
           {
             "percentage": 100,
-            "value": 39588,
+            "value": 29000,
             "year": "2026"
           },
           {
             "percentage": 90,
-            "value": 35629,
+            "value": 26100,
             "year": "2027"
           },
           {
             "percentage": 81,
-            "value": 32422,
+            "value": 23750,
             "year": "2028"
           },
           {
             "percentage": 75,
-            "value": 29828,
+            "value": 21850,
             "year": "2029"
           },
           {
             "percentage": 70,
-            "value": 27740,
+            "value": 20300,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Amarok now means you're past the steepest part of its depreciation curve. Pickups, especially popular V6 models like this, tend to hold their value better than many passenger cars. While it will continue to depreciate, the rate should be more gradual, meaning you'll lose less money over the next few years compared to buying new.",
-        "totalValueLostPercent": 30.05
+        "totalValueLostPercent": 28
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 38995,
+          "price": 28550,
           "source": "AutoTrader",
           "title": "2021 Volkswagen Amarok 3.0 V6 TDI Aventura Auto 4MOTION",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 48500,
-          "price": 37950,
+          "price": 27800,
           "source": "Motors.co.uk Dealer",
           "title": "2021 VW Amarok 3.0 TDI Highline Auto Double Cab",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 35000,
-          "price": 39999,
+          "price": 29300,
           "source": "Independent Dealer",
           "title": "2021 Volkswagen Amarok Aventura V6 TDI 258PS",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

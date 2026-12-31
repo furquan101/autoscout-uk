@@ -1,6 +1,6 @@
 # Porsche Boxster — Used Car Buying Guide
 
-AutoScout's analysis of the Porsche Boxster on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Porsche Boxster on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/porsche-boxster
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/porsche-boxster
 - **Ideal trim**: Boxster S 2.5L
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 3
-- **Target price**: £49,493
+- **Target price**: £37,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Porsche Boxster is a fantastic choice if you're after a pure driving experie
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2020 Porsche Boxster S 2.5L with around 30,000-45,000 miles typically sells for around £49,493. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage. While it's a significant investment, the Boxster's strong residuals mean you won't lose as much as with some other premium cars.
+As a rough estimate, a 2020 Porsche Boxster S 2.5L with around 30,000-45,000 miles typically sells for around £37,500. Prices can vary by a few thousand pounds depending on specific options, condition, and mileage. While it's a significant investment, the Boxster's strong residuals mean you won't lose as much as with some other premium cars.
 
 ## Which trim to buy
 
@@ -48,19 +48,19 @@ Running a Boxster isn't cheap, but it's manageable for a performance car. Fuel c
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Boxster (Base) | £46,000 | £42,000 | 2.0L Turbocharged Flat-Four Engine; 18-inch Alloy Wheels; Partial Leather Interior |
-| Boxster S | £56,000 | £49,493 | 2.5L Turbocharged Flat-Four Engine; 345 hp; 19-inch Boxster S Alloy Wheels |
-| Boxster GTS | £68,000 | £58,000 | 2.5L Turbocharged Flat-Four Engine (or 4.0L naturally aspirated); 360 hp (2.5L) / 395 hp (4.0L); 20-inch Carrera S Alloy Wheels |
+| Boxster (Base) | £46,000 | £31,800 | 2.0L Turbocharged Flat-Four Engine; 18-inch Alloy Wheels; Partial Leather Interior |
+| Boxster S | £56,000 | £37,500 | 2.5L Turbocharged Flat-Four Engine; 345 hp; 19-inch Boxster S Alloy Wheels |
+| Boxster GTS | £68,000 | £43,950 | 2.5L Turbocharged Flat-Four Engine (or 4.0L naturally aspirated); 360 hp (2.5L) / 395 hp (4.0L); 20-inch Carrera S Alloy Wheels |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £49,493 | 0% |
-| 2027 | £45,533 | 8% |
-| 2028 | £41,890 | 15.3% |
-| 2029 | £38,539 | 22.2% |
-| 2030 | £35,456 | 28.4% |
+| 2026 | £37,500 | 0% |
+| 2027 | £34,500 | 8% |
+| 2028 | £31,750 | 15.3% |
+| 2029 | £29,200 | 22.2% |
+| 2030 | £26,850 | 28.4% |
 
 Buying a 3-6 year old Porsche Boxster like a 2020 model is often the sweet spot for depreciation. The steepest drop in value happens in the first few years from new. By buying a car that's already a few years old, you let the first owner take the biggest hit. From this point, the depreciation curve flattens out, meaning your annual value loss will be less significant, making it a smarter financial move.
 

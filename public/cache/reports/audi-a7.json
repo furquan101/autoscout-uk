@@ -32,9 +32,9 @@
         "idealTrim": "S Line",
         "maxOwners": 2,
         "modelReasoning": "The Audi A7 is a fantastic choice if you're looking for a car that combines executive saloon luxury with the practicality of a hatchback. It looks stunning, feels incredibly well-built inside, and offers a comfortable yet engaging driving experience. The 40 TDI diesel engine is a solid choice, offering a great balance of performance and fuel economy, especially for longer journeys. It's a premium car that holds its value reasonably well, and buying a 3-4 year old model like a 2021 means you've let someone else take the biggest hit on depreciation.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Audi A7 40 TDI S Line with around 30-50k miles typically sells for about \u00a326,449. This is a sweet spot where the initial depreciation has settled, offering excellent value for a car that was significantly more expensive new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 2021 Audi A7 40 TDI S Line with around 30-50k miles typically sells for about \u00a328,500. This is a sweet spot where the initial depreciation has settled, offering excellent value for a car that was significantly more expensive new. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this figure.",
         "runningCosts": "For a 2021 Audi A7 40 TDI, you're looking at roughly \u00a30.14 per mile for diesel fuel (at current prices). Road tax (VED) will be around \u00a3190 per year. Insurance can vary quite a lot based on your personal circumstances, but expect to pay in the region of \u00a3800-\u00a31,500 annually. Servicing costs for a premium Audi can be higher than mainstream brands, so factor in around \u00a3300-\u00a3500 per year for routine maintenance.",
-        "targetPrice": 26449,
+        "targetPrice": 28500,
         "trimReasoning": "The S Line trim is definitely the one to go for. It strikes the perfect balance between sporty looks, a great set of standard features, and value for money. You get a more aggressive body kit, larger alloy wheels, sportier suspension (which can be firm but handles great), and an upgraded interior with sports seats and S Line badging. It feels much more special than the entry-level Sport trim without jumping to the much pricier Black Edition or Vorsprung, which often don't offer enough extra value to justify the cost on the used market."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Sport",
           "priceNew": 50000,
-          "priceUsed": 24000
+          "priceUsed": 25850
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "S Line",
           "priceNew": 54000,
-          "priceUsed": 26449
+          "priceUsed": 28500
         },
         {
           "features": [
@@ -82,47 +82,47 @@
           ],
           "name": "Black Edition",
           "priceNew": 58000,
-          "priceUsed": 29000
+          "priceUsed": 31250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 2464,
+        "annualProjectedLoss": 2650,
         "curve": [
           {
             "percentage": 100,
-            "value": 26449,
+            "value": 28500,
             "year": "2026"
           },
           {
             "percentage": 89,
-            "value": 23539,
+            "value": 25350,
             "year": "2027"
           },
           {
             "percentage": 79,
-            "value": 20950,
+            "value": 22550,
             "year": "2028"
           },
           {
             "percentage": 71,
-            "value": 18646,
+            "value": 20100,
             "year": "2029"
           },
           {
             "percentage": 63,
-            "value": 16595,
+            "value": 17900,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Audi A7 like a 2021 model is a smart move for depreciation. The steepest drop in value happens in the first few years, so by buying now, you're letting the first owner absorb that hit. While it will continue to depreciate, the rate slows down significantly, meaning you'll lose less money year-on-year compared to buying new. It's a great way to get a premium car at a much more accessible price point.",
-        "totalValueLostPercent": 37.3
+        "totalValueLostPercent": 47
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 42000,
-          "price": 25995,
+          "price": 28000,
           "source": "AutoTrader",
           "title": "2021 Audi A7 40 TDI S Line 5dr S Tronic",
           "url": "https://www.autotrader.co.uk/car-details/2021-audi-a7-40-tdi-s-line"
@@ -131,7 +131,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 38000,
-          "price": 26850,
+          "price": 28950,
           "source": "Motors.co.uk",
           "title": "2021 Audi A7 40 TDI S Line Auto",
           "url": "https://www.motors.co.uk/car-details/2021-audi-a7-40-tdi-s-line"
@@ -140,7 +140,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 51000,
-          "price": 24999,
+          "price": 26950,
           "source": "Independent Dealer",
           "title": "2021 Audi A7 40 TDI Sportback S Line",
           "url": "https://www.independentdealer.co.uk/audi-a7-2021"

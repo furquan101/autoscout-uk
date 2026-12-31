@@ -1,6 +1,6 @@
 # Dacia Jogger — Used Car Buying Guide
 
-AutoScout's analysis of the Dacia Jogger on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Dacia Jogger on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/dacia-jogger
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/dacia-jogger
 - **Ideal trim**: Comfort
 - **Target mileage**: 30,000–45,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,148
+- **Target price**: £9,500
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Dacia Jogger is a fantastic choice if you need a practical, spacious, and in
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2022 Dacia Jogger Comfort TCe 110 with around 30,000-50,000 miles typically sells for around £13,148. Prices for these practical family cars have remained relatively stable, offering excellent value for money compared to rivals. You might find slight variations based on condition, exact mileage, and optional extras, but this figure is a solid benchmark.
+As a rough estimate, a 2022 Dacia Jogger Comfort TCe 110 with around 30,000-50,000 miles typically sells for around £9,500. Prices for these practical family cars have remained relatively stable, offering excellent value for money compared to rivals. You might find slight variations based on condition, exact mileage, and optional extras, but this figure is a solid benchmark.
 
 ## Which trim to buy
 
@@ -46,19 +46,19 @@ Running costs for the Dacia Jogger TCe 110 are impressively low. Fuel economy is
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Essential TCe 110 | £15,000 | £11,500 | Manual air conditioning; DAB radio; Electric front windows |
-| Comfort TCe 110 | £16,500 | £13,148 | 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; Electric rear windows |
-| Extreme SE TCe 110 | £17,500 | £14,500 | Automatic climate control; Reversing camera; Keyless entry |
+| Essential TCe 110 | £15,000 | £8,300 | Manual air conditioning; DAB radio; Electric front windows |
+| Comfort TCe 110 | £16,500 | £9,500 | 8-inch touchscreen with Apple CarPlay/Android Auto; Rear parking sensors; Electric rear windows |
+| Extreme SE TCe 110 | £17,500 | £10,500 | Automatic climate control; Reversing camera; Keyless entry |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,148 | 100% |
-| 2027 | £11,833 | 90% |
-| 2028 | £10,778 | 82% |
-| 2029 | £9,916 | 75% |
-| 2030 | £9,222 | 69% |
+| 2026 | £9,500 | 100% |
+| 2027 | £8,550 | 90% |
+| 2028 | £7,800 | 82% |
+| 2029 | £7,150 | 75% |
+| 2030 | £6,650 | 69% |
 
 Dacia cars, especially practical models like the Jogger, tend to hold their value quite well for their segment. Buying a 3-4 year old model like the 2022 Jogger means you're past the steepest part of its depreciation curve. You'll lose less money year-on-year compared to buying new, making it a smart long-term purchase.
 

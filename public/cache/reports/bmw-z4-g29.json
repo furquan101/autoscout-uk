@@ -33,9 +33,9 @@
         "idealTrim": "sDrive20i M Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW Z4 (G29 generation) is a fantastic choice if you're looking for a stylish, engaging, and modern two-seater roadster. It offers a great balance of comfort for cruising and sporty handling when you want to have some fun. The 2021 model is a sweet spot because it's past the initial depreciation hit, has all the modern tech, and is still new enough to feel fresh and reliable. It's a proper driver's car with that classic BMW feel, but also practical enough for weekend trips.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 BMW Z4 sDrive20i M Sport with around 30,000-50,000 miles typically sells for around \u00a326,249. This price reflects a significant drop from new, making it excellent value. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but aim for this figure as a good benchmark.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW Z4 sDrive20i M Sport with around 30,000-50,000 miles typically sells for around \u00a321,000. This price reflects a significant drop from new, making it excellent value. Prices can vary by a few thousand pounds depending on exact mileage, condition, and optional extras, but aim for this figure as a good benchmark.",
         "runningCosts": "Running costs for the sDrive20i are reasonable for a premium sports car. Fuel will be around 16.5p per mile based on current petrol prices and 40 mpg. Road tax (VED) for a 2021 model is \u00a3180 per year. Insurance is highly variable but expect to pay between \u00a3600-\u00a31200+ annually, depending on your age, location, and driving history. Servicing at a BMW specialist will likely be \u00a3300-\u00a3600 per year, with main dealer prices being higher.",
-        "targetPrice": 26249,
+        "targetPrice": 21000,
         "trimReasoning": "The sDrive20i M Sport trim is the best value because it hits the sweet spot between performance, features, and cost. The 197hp 2.0-litre engine is punchy enough for UK roads without being overly expensive to insure or run, unlike the more powerful M40i. The M Sport trim adds sportier styling, upgraded suspension, larger alloy wheels, and a more premium interior feel with better seats and trim, making it much more desirable than the entry-level Sport trim without a huge price jump."
       },
       "dataConfidence": {
@@ -60,7 +60,7 @@
           ],
           "name": "sDrive20i Sport",
           "priceNew": 38000,
-          "priceUsed": 24900
+          "priceUsed": 19900
         },
         {
           "features": [
@@ -74,7 +74,7 @@
           ],
           "name": "sDrive20i M Sport",
           "priceNew": 40000,
-          "priceUsed": 26249
+          "priceUsed": 21000
         },
         {
           "features": [
@@ -85,47 +85,47 @@
           ],
           "name": "sDrive30i M Sport",
           "priceNew": 44000,
-          "priceUsed": 30500
+          "priceUsed": 24400
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1812.25,
+        "annualProjectedLoss": 1450,
         "curve": [
           {
             "percentage": 100,
-            "value": 26249,
+            "value": 21000,
             "year": "2026"
           },
           {
             "percentage": 91.5,
-            "value": 24000,
+            "value": 19200,
             "year": "2027"
           },
           {
             "percentage": 83.8,
-            "value": 22000,
+            "value": 17600,
             "year": "2028"
           },
           {
             "percentage": 78.1,
-            "value": 20500,
+            "value": 16400,
             "year": "2029"
           },
           {
             "percentage": 72.4,
-            "value": 19000,
+            "value": 15200,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2021 Z4 means you've let the first owner take the biggest hit on depreciation. From 2026 onwards, the car's value will continue to drop, but at a much slower rate. You're getting a modern car that's already settled into its depreciation curve, so you won't lose a huge percentage of its value each year you own it, making it a smart buy for retention.",
-        "totalValueLostPercent": 27.6
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 25995,
+          "price": 20800,
           "source": "AutoTrader",
           "title": "2021 BMW Z4 sDrive20i M Sport 2dr Auto",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -134,7 +134,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 24990,
+          "price": 20000,
           "source": "Motors.co.uk",
           "title": "2021 BMW Z4 2.0 sDrive20i M Sport Auto Euro 6 (s/s) 2dr",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -143,7 +143,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 32000,
-          "price": 27500,
+          "price": 22000,
           "source": "Independent Dealer",
           "title": "2021 BMW Z4 sDrive20i M Sport Convertible",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

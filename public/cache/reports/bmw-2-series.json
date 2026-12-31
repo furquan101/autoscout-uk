@@ -33,9 +33,9 @@
         "idealTrim": "218i M Sport",
         "maxOwners": 2,
         "modelReasoning": "The BMW 2 Series, especially the Coupe or Gran Coupe, offers that classic BMW driving feel in a more compact and often more affordable package than a 3 Series. It's known for its engaging handling, premium interior, and efficient engines. It's a great choice if you want a sporty, stylish car that still feels premium without being overly large. The 218i engine is surprisingly capable for daily driving while being economical.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2021 BMW 218i Sport Coupe with 30,000-50,000 miles typically sells for around \u00a315,845. This reflects a significant drop from new prices, making it a great time to buy. Expect to pay a bit more for M Sport trims (around \u00a317,000-\u00a318,000) and slightly less for SE models.",
+        "priceAnalysis": "As a rough estimate, a 2021 BMW 218i Sport Coupe with 30,000-50,000 miles typically sells for around \u00a316,500. This reflects a significant drop from new prices, making it a great time to buy. Expect to pay a bit more for M Sport trims (around \u00a317,700-\u00a318,750) and slightly less for SE models.",
         "runningCosts": "Running a 218i Petrol will cost you around 13-14 pence per mile in fuel, assuming current petrol prices and 48 MPG. Road tax (VED) is \u00a3190 per year for cars registered after April 2017. Insurance will vary greatly depending on your age, location, and driving history, but expect it to be in the mid-range for a premium brand. Servicing costs can be higher than a mainstream brand, so factor that into your budget.",
-        "targetPrice": 15845,
+        "targetPrice": 16500,
         "trimReasoning": "The 218i M Sport hits a sweet spot. The 218i engine is surprisingly punchy and economical for daily driving, and the M Sport trim adds a more aggressive styling package, sportier suspension, and usually better seats and interior finishes. It makes the car feel much more special and enhances the driving experience without a huge jump in running costs compared to the Sport or SE."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "218i SE",
           "priceNew": 27000,
-          "priceUsed": 14000
+          "priceUsed": 14600
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "218i Sport",
           "priceNew": 29000,
-          "priceUsed": 15845
+          "priceUsed": 16500
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "218i M Sport",
           "priceNew": 31500,
-          "priceUsed": 17500
+          "priceUsed": 18200
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1886.25,
+        "annualProjectedLoss": 1975,
         "curve": [
           {
             "percentage": 100,
-            "value": 15845,
+            "value": 16500,
             "year": "2026"
           },
           {
             "percentage": 85,
-            "value": 13468,
+            "value": 14000,
             "year": "2027"
           },
           {
             "percentage": 72,
-            "value": 11448,
+            "value": 11900,
             "year": "2028"
           },
           {
             "percentage": 61,
-            "value": 9731,
+            "value": 10150,
             "year": "2029"
           },
           {
             "percentage": 52,
-            "value": 8271,
+            "value": 8600,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2 Series at 3-5 years old means you've let the first owner take the biggest hit on depreciation. While it will continue to lose value, the curve flattens out significantly, offering better value retention for your ownership period compared to buying new or nearly new.",
-        "totalValueLostPercent": 47.79
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 16295,
+          "price": 16950,
           "source": "AutoTrader",
           "title": "2021 BMW 2 Series 218i Sport Coupe",
           "url": "https://www.autotrader.co.uk/car-details/2021/bmw/2-series/sport-coupe"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 17850,
+          "price": 18600,
           "source": "Motors.co.uk",
           "title": "2021 BMW 2 Series 218i M Sport Gran Coupe",
           "url": "https://www.motors.co.uk/car-details/2021/bmw/2-series/m-sport-gran-coupe"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 49000,
-          "price": 14500,
+          "price": 15100,
           "source": "Independent Dealer",
           "title": "2021 BMW 2 Series 218i SE Coupe",
           "url": "https://www.autotrader.co.uk/car-details/2021/bmw/2-series/se-coupe"

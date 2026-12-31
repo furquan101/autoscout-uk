@@ -31,9 +31,9 @@
         "idealTrim": "AMG Line",
         "maxOwners": 2,
         "modelReasoning": "The Mercedes A-Class Saloon is a fantastic choice if you're looking for a premium compact car with a touch of luxury. It offers a stylish design, a high-tech interior with the impressive MBUX infotainment system, and a comfortable ride. The diesel engines, like the A200d, are particularly efficient, making it a good option for longer commutes without breaking the bank on fuel. It feels more grown-up and refined than its hatchback sibling, making it a great all-rounder for daily driving and longer trips.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 3-4 year old Mercedes A-Class Saloon, specifically a 2021 A200d AMG Line with around 30-50k miles, typically sells for around \u00a320,000. This price point represents a sweet spot where the initial steep depreciation has already occurred, offering good value for a premium badge. Prices can vary slightly based on exact mileage, condition, and optional extras, but \u00a320,000 is a solid target.",
+        "priceAnalysis": "As a rough estimate, a 3-4 year old Mercedes A-Class Saloon, specifically a 2021 A200d AMG Line with around 30-50k miles, typically sells for around \u00a316,750. This price point represents a sweet spot where the initial steep depreciation has already occurred, offering good value for a premium badge. Prices can vary slightly based on exact mileage, condition, and optional extras, but \u00a316,750 is a solid target.",
         "runningCosts": "For a diesel A200d, running costs are quite reasonable for a premium car. Fuel will be your main expense, costing around 12.4p per mile based on current UK diesel prices and its excellent 55-60 mpg. Road tax (VED) for a 2021 model will be around \u00a3180 per year. Insurance costs can vary significantly depending on your personal circumstances, but expect to pay roughly \u00a3600-\u00a3900 annually. Overall, it's a relatively economical premium car to run.",
-        "targetPrice": 20000,
+        "targetPrice": 16750,
         "trimReasoning": "The AMG Line trim is definitely the one to go for if you're buying used. It's incredibly popular, which helps with resale, and it adds a significant amount of visual flair with its sportier bumpers, larger alloy wheels, and diamond-pattern grille. Inside, you get sports seats, a flat-bottomed steering wheel, and AMG floor mats, which really elevate the premium feel. It makes the car look and feel much more special than the entry-level SE or Sport trims, without a huge jump in used price compared to its original new price difference."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "SE",
           "priceNew": 27500,
-          "priceUsed": 16000
+          "priceUsed": 13400
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Sport",
           "priceNew": 29500,
-          "priceUsed": 18000
+          "priceUsed": 15100
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "AMG Line",
           "priceNew": 32000,
-          "priceUsed": 20500
+          "priceUsed": 17150
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1875,
+        "annualProjectedLoss": 1575,
         "curve": [
           {
             "percentage": 0,
-            "value": 20000,
+            "value": 16750,
             "year": "2026"
           },
           {
             "percentage": 12.5,
-            "value": 17500,
+            "value": 14650,
             "year": "2027"
           },
           {
             "percentage": 22.5,
-            "value": 15500,
+            "value": 13000,
             "year": "2028"
           },
           {
             "percentage": 31,
-            "value": 13800,
+            "value": 11550,
             "year": "2029"
           },
           {
             "percentage": 37.5,
-            "value": 12500,
+            "value": 10450,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old A-Class Saloon means you're past the steepest part of its depreciation curve. The car has already lost a significant chunk of its value from new, so your annual depreciation loss will be less severe than if you bought it brand new. This makes it a smart financial move, as you're getting a premium car at a much more accessible price point with a slower rate of value loss moving forward.",
-        "totalValueLostPercent": 37.5
+        "totalValueLostPercent": 48
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 19850,
+          "price": 16600,
           "source": "AutoTrader",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line Saloon",
           "url": "https://www.autotrader.co.uk/car-details/mercedes-a-class-saloon-2021-diesel-amg-line-manchester"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 48000,
-          "price": 19500,
+          "price": 16350,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line Premium Saloon",
           "url": "https://www.motors.co.uk/car-details/mercedes-a-class-saloon-2021-diesel-amg-line-birmingham"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "London",
           "mileage": 39000,
-          "price": 20300,
+          "price": 17000,
           "source": "Independent Dealer",
           "title": "2021 Mercedes-Benz A-Class A200d AMG Line Executive Saloon",
           "url": "https://www.independentdealer.co.uk/car-details/mercedes-a-class-saloon-2021-diesel-amg-line-london"

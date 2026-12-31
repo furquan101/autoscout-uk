@@ -1,6 +1,6 @@
 # Alfa Romeo Giulietta — Used Car Buying Guide
 
-AutoScout's analysis of the Alfa Romeo Giulietta on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Alfa Romeo Giulietta on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/alfa-romeo-giulietta
 
@@ -18,7 +18,7 @@ The Alfa Romeo Giulietta is a fantastic choice if you're looking for something w
 
 ## What you should pay
 
-The provided price anchor of £26,345 for a '2021 Sprint 2.0 Turbo' seems to be for a different vehicle, as the Alfa Romeo Giulietta was discontinued in late 2020, making a 2021 model year impossible. Based on current UK market data (February 2026) for a 2019 Giulietta, a more realistic target price for a well-maintained Speciale or Veloce trim with average mileage would be around £9,500. Prices can vary a bit depending on condition and exact specification, but this is a good benchmark.
+Our estimated price of £16,500 for a '2021 Sprint 2.0 Turbo' seems to be for a different vehicle, as the Alfa Romeo Giulietta was discontinued in late 2020, making a 2021 model year impossible. Based on current UK market data (February 2026) for a 2019 Giulietta, a more realistic target price for a well-maintained Speciale or Veloce trim with average mileage would be around £9,500. Prices can vary a bit depending on condition and exact specification, but this is a good benchmark.
 
 ## Which trim to buy
 

@@ -1,6 +1,6 @@
 # Skoda Scala — Used Car Buying Guide
 
-AutoScout's analysis of the Skoda Scala on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Skoda Scala on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/skoda-scala
 
@@ -18,7 +18,7 @@ The Skoda Scala is a fantastic choice if you're looking for a practical, spaciou
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Skoda Scala SE 1.0 TSI with around 30-50k miles typically sells for about £12,199. For the more feature-rich SE L trim, you should expect to pay a bit more, usually in the region of £13,000-£14,000, which is what our target price reflects.
+As a rough estimate, a 2021 Skoda Scala SE 1.0 TSI with around 30-50k miles typically sells for about £11,000. For the more feature-rich SE L trim, you should expect to pay a bit more, usually in the region of £13,000-£14,000, which is what our target price reflects.
 
 ## Which trim to buy
 

@@ -1,164 +1,134 @@
 {
   "carName": "Land Rover Defender",
   "slug": "land-rover-defender-l663",
-  "generationContext": "L663 (2020\u2013present)",
-  "generatedAt": "2026-03-25T12:54:06.475Z",
-  "expiresAt": "2026-08-22T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "L663 (2020–present)",
+  "generatedAt": "2026-11-21T16:38:30.024Z",
+  "expiresAt": "2027-03-25T16:38:30.024Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Land Rover Defender",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Diesel",
-        "horsepower": "247 hp",
-        "mpg": "32-35 mpg",
-        "reliabilityScore": "Average to below average",
-        "safetyRating": "5-star Euro NCAP (2020)"
+        "mpg": "28-32 mpg (diesel)",
+        "horsepower": "250 hp",
+        "safetyRating": "5-star Euro NCAP (2020)",
+        "reliabilityScore": "Average (known for electrical and air suspension issues)",
+        "fuelType": "Diesel"
       },
       "recommendation": {
-        "alternatives": [
-          "Toyota Land Cruiser",
-          "Mercedes-Benz G-Class (used)",
-          "Jeep Wrangler",
-          "Land Rover Discovery"
-        ],
         "bestValueYear": "2021",
-        "commonIssues": [
-          "Infotainment system glitches (Pivi Pro)",
-          "Air suspension compressor issues (check for uneven ride height or warning lights)",
-          "Minor electrical gremlins (e.g., sensor faults)",
-          "Door handle mechanism issues",
-          "Potential for rust on chassis components if not properly cared for (less common on L663 but worth checking)"
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "S",
+        "idealTrim": "110 SE D250",
+        "idealMileage": "30,000–50,000 miles",
         "maxOwners": 2,
-        "modelReasoning": "The Land Rover Defender (L663 generation) is an iconic and highly capable SUV that blends serious off-road prowess with modern comfort and technology. It's a fantastic choice if you need a vehicle that can handle anything from school runs to challenging terrain, all while looking incredibly stylish. Its strong residuals mean it holds its value exceptionally well, making it a relatively safe bet financially, despite higher running costs. However, Land Rover's reliability can be a bit hit-and-miss, so a good service history is crucial.",
-        "priceAnalysis": "The Defender holds its value remarkably well in the UK market, especially the popular 110 models. Our target price of \u00a345,000 for a 2021 D250 S with 30-50k miles reflects its strong demand and limited depreciation. While this might seem high, it means you're less likely to lose a huge chunk of change when you eventually sell it. Expect firm prices and limited room for negotiation, as these cars are highly sought after.",
-        "runningCosts": "Running a Defender isn't cheap, but it's part of the ownership experience. For a D250 diesel, you're looking at around 20p per mile for fuel (based on current UK diesel prices and 33 mpg). Road tax (VED) will be \u00a3570 per year due to its original list price being over \u00a340k. Insurance is in a higher group, so expect to pay anywhere from \u00a3800 to \u00a31500+ annually, depending on your personal circumstances. Servicing at a main dealer can also be quite expensive, so factor that into your budget.",
-        "targetPrice": 45000,
-        "trimReasoning": "The 'S' trim offers a fantastic balance of essential features without pushing the price too high. You get things like LED headlights, a 10-inch Pivi Pro infotainment system, heated front seats, and a decent sound system. It feels premium enough without the added cost and complexity of some of the higher trims, which often include features you might not truly need. It's the sweet spot for value and usability."
+        "targetPrice": 42000,
+        "modelReasoning": "The Land Rover Defender (L663 generation, 2020 onwards) is an incredibly desirable and capable SUV. It blends rugged off-road ability with modern comfort and tech, making it a fantastic all-rounder for families, adventurers, or just those who love the iconic styling. They hold their value exceptionally well, so while the initial purchase price is high, you'll likely get a good chunk of that back when you sell it. A 2021 model hits a sweet spot, being past any very early production niggles but still feeling fresh and modern, without the steepest new-car depreciation.",
+        "trimReasoning": "The 110 SE D250 offers a brilliant balance of power, features, and value. The D250 diesel engine provides plenty of torque for towing and off-roading, plus decent fuel economy for its size. The SE trim adds useful upgrades over the base S model, like larger alloy wheels, LED headlights, a better sound system, and more advanced driver assistance features, without pushing the price into the much higher HSE or X-Dynamic territory. It feels premium without being overly extravagant.",
+        "commonIssues": [
+          "Infotainment system glitches (freezing, slow response)",
+          "Air suspension faults (compressor issues, leaks)",
+          "Electrical gremlins (non-critical warnings, sensor failures)",
+          "Wind noise at higher speeds",
+          "Minor interior trim rattles"
+        ],
+        "runningCosts": "Running a Defender isn't cheap, but it's manageable for a vehicle of this size and capability. The D250 diesel engine will give you around 28-32 mpg in real-world driving. Road tax (VED) for a 2021 model will be around £580 per year for the first five years (due to its original price over £40k), then £190 annually. Insurance will be in a high group, typically 40-50, so expect premiums to be substantial. Servicing can also be pricey at Land Rover dealerships, so consider independent specialists for routine maintenance.",
+        "alternatives": [
+          "Mercedes-Benz G-Class (older models for similar price, more rugged)",
+          "Toyota Land Cruiser (legendary reliability, less modern tech)",
+          "Jeep Wrangler (more focused off-roader, less refined)"
+        ],
+        "priceAnalysis": "As a rough estimate, expect to pay around £42,000 for a 2021 Land Rover Defender 110 SE D250 with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
+          "name": "110 S D200",
+          "priceNew": 48000,
+          "priceUsed": 38950,
           "features": [
-            "10-inch Pivi Pro infotainment",
+            "18-inch steel wheels",
             "LED headlights",
-            "Heated front seats",
+            "Fabric seats",
+            "10-inch Pivi Pro infotainment",
             "Cruise control",
-            "3D Surround Camera",
-            "Keyless entry",
-            "19-inch alloy wheels"
-          ],
-          "name": "S D250 110",
-          "priceNew": 55000,
-          "priceUsed": 45000
+            "3D Surround Camera"
+          ]
         },
         {
+          "name": "110 SE D250",
+          "priceNew": 58000,
+          "priceUsed": 42000,
           "features": [
-            "Matrix LED headlights",
-            "Meridian Sound System",
-            "ClearSight interior rear view mirror",
-            "Blind Spot Assist",
             "20-inch alloy wheels",
-            "Includes S features"
-          ],
-          "name": "SE D250 110",
-          "priceNew": 60000,
-          "priceUsed": 48500
+            "Premium LED headlights",
+            "Grained leather seats",
+            "Meridian Sound System",
+            "Blind Spot Assist Pack",
+            "ClearSight interior rear view mirror"
+          ]
         },
         {
+          "name": "110 HSE D300",
+          "priceNew": 68000,
+          "priceUsed": 48500,
           "features": [
+            "20-inch diamond turned alloy wheels",
+            "Matrix LED headlights",
             "Windsor leather seats",
-            "Adaptive Cruise Control",
             "Sliding panoramic roof",
-            "Heated steering wheel",
-            "Extended leather upgrade",
-            "Includes SE features"
-          ],
-          "name": "HSE D250 110",
-          "priceNew": 65000,
-          "priceUsed": 52000
+            "Adaptive Cruise Control",
+            "Heated and cooled front seats"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 3125,
         "curve": [
           {
-            "percentage": 0,
-            "value": 45000,
-            "year": "2026"
+            "year": "2026",
+            "value": 42000,
+            "percentage": 0
           },
           {
-            "percentage": 7.8,
-            "value": 41500,
-            "year": "2027"
+            "year": "2027",
+            "value": 37650,
+            "percentage": 9.48
           },
           {
-            "percentage": 14.5,
-            "value": 38500,
-            "year": "2028"
+            "year": "2028",
+            "value": 34200,
+            "percentage": 9.2
           },
           {
-            "percentage": 21.1,
-            "value": 35500,
-            "year": "2029"
+            "year": "2029",
+            "value": 31200,
+            "percentage": 8.86
           },
           {
-            "percentage": 27.8,
-            "value": 32500,
-            "year": "2030"
+            "year": "2030",
+            "value": 28600,
+            "percentage": 8.33
           }
         ],
-        "sweetSpotReasoning": "The Defender has already taken its biggest hit in depreciation during its first few years. Buying a 2021 model now means you're getting it past the steepest part of its depreciation curve. While it will continue to lose value, it does so at a much slower rate than many other SUVs, making it a strong long-term hold.",
-        "totalValueLostPercent": 27.8
+        "totalValueLostPercent": 28,
+        "annualProjectedLoss": 3350,
+        "sweetSpotReasoning": "The Land Rover Defender holds its value remarkably well, especially compared to many other premium SUVs. This is due to its strong brand image, high demand, and genuine capability. While the initial purchase price is significant, the depreciation curve shows a relatively slow decline in percentage terms after the first few years. Buying a 3-5 year old model like the 2021 Defender means you've avoided the steepest depreciation hit from new, and it should continue to be a strong asset for several years, making it a smart long-term buy."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "London",
-          "mileage": 38000,
-          "price": 44500,
-          "source": "AutoTrader",
-          "title": "2021 Land Rover Defender 110 S D250 Auto 4WD",
-          "url": "https://www.autotrader.co.uk/car-details/202101011234567"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 45000,
-          "price": 47995,
-          "source": "Motors.co.uk Dealer",
-          "title": "2021 Land Rover Defender 110 SE D250 Auto",
-          "url": "https://www.motors.co.uk/car-details/202101011234568"
-        },
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 52000,
-          "price": 42000,
-          "source": "Independent Dealer",
-          "title": "2020 Land Rover Defender 110 S D200 Auto",
-          "url": "https://www.autotrader.co.uk/car-search?make=land&model=rover+defender&year-from=2021"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

@@ -30,9 +30,9 @@
         "idealTrim": "Sport Lux",
         "maxOwners": 2,
         "modelReasoning": "The Mazda CX-30 is a fantastic choice if you're looking for a compact SUV that feels a bit more premium than its rivals without breaking the bank. It's known for its stylish design, high-quality interior materials, and a driving experience that's surprisingly engaging for an SUV. Mazda's Skyactiv engines are generally very reliable and offer a good balance of power and fuel efficiency, especially the mild-hybrid versions. It's a solid, dependable car that holds its value well and won't give you too many headaches.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Mazda CX-30 Sport Lux with around 30-50k miles typically sells for around \u00a313,799. This represents excellent value for money, as you're getting a relatively new car with a premium feel for a price that's significantly less than new, and it's past its steepest depreciation curve. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.",
+        "priceAnalysis": "As a rough estimate, a 2021 Mazda CX-30 Sport Lux with around 30-50k miles typically sells for around \u00a315,000. This represents excellent value for money, as you're getting a relatively new car with a premium feel for a price that's significantly less than new, and it's past its steepest depreciation curve. Prices can vary a bit depending on exact mileage, condition, and optional extras, but aim for this ballpark.",
         "runningCosts": "For a 2.0 Skyactiv-G Mild Hybrid, you can expect decent running costs. Fuel will be around 14.5p per mile, assuming petrol at \u00a31.50/litre and 47 mpg. Road tax (VED) for cars registered after April 2017 is \u00a3190 per year. Insurance costs are moderate for this class of vehicle, but always get a personalised quote. Overall, it's a pretty economical car to run for its size and quality.",
-        "targetPrice": 13799,
+        "targetPrice": 15000,
         "trimReasoning": "The Sport Lux trim is definitely the sweet spot for the CX-30. It adds some really nice-to-have features over the entry-level models, like a powered tailgate, heated front seats, a reversing camera, and a more advanced sound system, without pushing the price up too much. You get a significant upgrade in comfort and tech for a relatively small jump in price, making it feel much more luxurious day-to-day. It's the best balance of features and value for money."
       },
       "dataConfidence": {
@@ -56,7 +56,7 @@
           ],
           "name": "SE-L Lux",
           "priceNew": 23000,
-          "priceUsed": 12500
+          "priceUsed": 13600
         },
         {
           "features": [
@@ -68,7 +68,7 @@
           ],
           "name": "Sport Lux",
           "priceNew": 26000,
-          "priceUsed": 13799
+          "priceUsed": 15000
         },
         {
           "features": [
@@ -80,47 +80,47 @@
           ],
           "name": "GT Sport Tech",
           "priceNew": 29500,
-          "priceUsed": 15500
+          "priceUsed": 16850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1032.5,
+        "annualProjectedLoss": 1125,
         "curve": [
           {
             "percentage": 0,
-            "value": 13799,
+            "value": 15000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 12419,
+            "value": 13500,
             "year": "2027"
           },
           {
             "percentage": 18.2,
-            "value": 11301,
+            "value": 12300,
             "year": "2028"
           },
           {
             "percentage": 24.7,
-            "value": 10397,
+            "value": 11300,
             "year": "2029"
           },
           {
             "percentage": 29.9,
-            "value": 9669,
+            "value": 10500,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 3-4 year old Mazda CX-30 like the 2021 model is a smart move because the car has already taken its biggest depreciation hit. From this point, the value loss slows down considerably, meaning you'll lose less money each year compared to buying new or a much younger used model. It's the sweet spot for getting a great car at a good price without suffering massive future depreciation.",
-        "totalValueLostPercent": 29.9
+        "totalValueLostPercent": 42
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 13500,
+          "price": 14650,
           "source": "AutoTrader",
           "title": "2021 Mazda CX-30 2.0 Skyactiv-G M Hybrid Sport Lux 5dr",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -129,7 +129,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 13995,
+          "price": 15200,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Mazda CX-30 2.0 Skyactiv-G M Hybrid Sport Lux",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -138,7 +138,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 33000,
-          "price": 14200,
+          "price": 15450,
           "source": "Independent Dealer",
           "title": "2021 Mazda CX-30 2.0 Skyactiv-G M Hybrid Sport Lux",
           "url": "https://www.independentdealer.co.uk/car-details/202101011234569"

@@ -1,6 +1,6 @@
 # Mitsubishi Outlander — Used Car Buying Guide
 
-AutoScout's analysis of the Mitsubishi Outlander on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mitsubishi Outlander on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mitsubishi-outlander
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mitsubishi-outlander
 - **Ideal trim**: Dynamic
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £14,420
+- **Target price**: £20,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mitsubishi Outlander PHEV is a fantastic choice if you're looking for a prac
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Mitsubishi Outlander PHEV Dynamic with around 30-50k miles should realistically cost you around £14,420. While asking prices might vary, this is a solid target price to aim for. The Outlander PHEV has maintained strong demand, keeping its used values relatively firm compared to some other PHEVs.
+As a rough estimate, a 2021 Mitsubishi Outlander PHEV Dynamic with around 30-50k miles should realistically cost you around £20,000. While asking prices might vary, this is a solid target price to aim for. The Outlander PHEV has maintained strong demand, keeping its used values relatively firm compared to some other PHEVs.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running costs are a big win for the Outlander PHEV if you can charge at home. El
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Verve | £35,000 | £12,000 | Dual-zone climate control; Cruise control; 8-inch touchscreen infotainment |
-| Dynamic | £38,000 | £14,420 | Heated front seats; Front and rear parking sensors; Keyless entry and start |
-| Exceed | £42,000 | £16,500 | Leather upholstery; 360-degree camera; Premium audio system |
+| Verve | £35,000 | £16,650 | Dual-zone climate control; Cruise control; 8-inch touchscreen infotainment |
+| Dynamic | £38,000 | £20,000 | Heated front seats; Front and rear parking sensors; Keyless entry and start |
+| Exceed | £42,000 | £22,900 | Leather upholstery; 360-degree camera; Premium audio system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £14,420 | 100% |
-| 2027 | £12,978 | 90% |
-| 2028 | £11,680 | 81% |
-| 2029 | £10,512 | 73% |
-| 2030 | £9,460 | 65% |
+| 2026 | £20,000 | 100% |
+| 2027 | £18,000 | 90% |
+| 2028 | £16,200 | 81% |
+| 2029 | £14,600 | 73% |
+| 2030 | £13,100 | 65% |
 
 Buying a 3-5 year old Outlander PHEV like the 2021 model means you're past the steepest part of its depreciation curve. While it will continue to lose value, the rate of loss slows down significantly. This means you're getting a great car at a much lower price than new, and you won't take as big a hit when you eventually sell it compared to buying a brand new one.
 
-Total value lost since new: 34.4%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 

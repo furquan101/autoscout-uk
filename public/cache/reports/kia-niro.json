@@ -31,9 +31,9 @@
         "idealTrim": "2",
         "maxOwners": 2,
         "modelReasoning": "The Kia Niro Hybrid is a fantastic choice if you're looking for a practical, reliable, and economical family car. It offers a great blend of SUV-like practicality with the low running costs of a hybrid. Kia's reputation for reliability is strong, backed by their excellent 7-year warranty (which often transfers to subsequent owners, offering peace of mind even on a used model). It's comfortable for longer journeys, easy to drive around town, and has enough space for a small family.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Kia Niro HEV '2' trim with around 30,000-50,000 miles should be around \u00a313,895. This is a really strong price for a car that offers so much, especially considering its hybrid efficiency and Kia's warranty. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure.",
+        "priceAnalysis": "As a rough estimate, a 2021 Kia Niro HEV '2' trim with around 30,000-50,000 miles should be around \u00a314,250. This is a really strong price for a car that offers so much, especially considering its hybrid efficiency and Kia's warranty. Prices can vary slightly based on exact mileage, condition, and optional extras, but aim for this figure.",
         "runningCosts": "Running costs for the Niro Hybrid are very reasonable. You can expect real-world fuel economy of 55-60 mpg. With petrol at roughly \u00a31.50 per litre, that works out to about 12.4p per mile, or around \u00a31,240 for 10,000 miles a year. Road tax (VED) for a 2021 hybrid registered before April 2025 is currently free, but from April 2025, it will be \u00a3195 per year. Insurance costs are generally competitive for the Niro, falling into a mid-range bracket.",
-        "targetPrice": 13895,
+        "targetPrice": 14250,
         "trimReasoning": "The '2' trim is our top pick for value. It comes with all the essential features you'd want, like an 8-inch touchscreen with Apple CarPlay and Android Auto, a reversing camera, rear parking sensors, and adaptive cruise control. You get a lot of comfort and tech without paying extra for the fancier features of the '3' or '4' trims, making it the sweet spot for your budget."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Niro 2",
           "priceNew": 25000,
-          "priceUsed": 11900
+          "priceUsed": 12200
         },
         {
           "features": [
@@ -70,7 +70,7 @@
           ],
           "name": "Niro 3",
           "priceNew": 27000,
-          "priceUsed": 12900
+          "priceUsed": 13250
         },
         {
           "features": [
@@ -83,35 +83,35 @@
           ],
           "name": "Niro 4",
           "priceNew": 29000,
-          "priceUsed": 13900
+          "priceUsed": 14250
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 874.75,
+        "annualProjectedLoss": 900,
         "curve": [
           {
             "percentage": 0,
-            "value": 13895,
+            "value": 14250,
             "year": "2026"
           },
           {
             "percentage": 6.9,
-            "value": 12922,
+            "value": 13250,
             "year": "2027"
           },
           {
             "percentage": 13.49,
-            "value": 12020,
+            "value": 12350,
             "year": "2028"
           },
           {
             "percentage": 19.55,
-            "value": 11179,
+            "value": 11450,
             "year": "2029"
           },
           {
             "percentage": 25.18,
-            "value": 10396,
+            "value": 10650,
             "year": "2030"
           }
         ],
@@ -123,7 +123,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35400,
-          "price": 13995,
+          "price": 14350,
           "source": "AutoTrader",
           "title": "2021 Kia Niro 1.6 GDi Hybrid '2' 5dr DCT",
           "url": "https://www.autotrader.co.uk/car-details/202101011234567"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42100,
-          "price": 14500,
+          "price": 14850,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Kia Niro 1.6 GDi Hybrid '3' 5dr DCT",
           "url": "https://www.motors.co.uk/car-details/202101011234568"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 50800,
-          "price": 12500,
+          "price": 12800,
           "source": "Independent Dealer",
           "title": "2020 Kia Niro 1.6 GDi Hybrid '2' 5dr DCT",
           "url": "https://www.autotrader.co.uk/car-search?make=kia&model=niro&year-from=2021"

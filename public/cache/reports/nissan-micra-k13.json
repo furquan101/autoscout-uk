@@ -32,9 +32,9 @@
         "idealTrim": "Acenta",
         "maxOwners": 2,
         "modelReasoning": "The Nissan Micra (K14 generation, 2017 onwards) is a fantastic choice if you're after a stylish, economical, and practical supermini. It's a big step up from the older models in terms of design, interior quality, and technology. The 1.0 IG-T engine is peppy enough for city driving and motorway stints, offering good fuel efficiency. It's a reliable little car that won't break the bank to run.",
-        "priceAnalysis": "Based on current UK market data (February 2026), a 2020 Nissan Micra Acenta with 30-50k miles typically sells for around \u00a310,118. This represents excellent value for money, as you're getting a relatively modern car with good features for a price that's significantly less than new, and past its steepest depreciation curve.",
+        "priceAnalysis": "As a rough estimate, a 2020 Nissan Micra Acenta with 30-50k miles typically sells for around \u00a37,000. This represents excellent value for money, as you're getting a relatively modern car with good features for a price that's significantly less than new, and past its steepest depreciation curve.",
         "runningCosts": "Expect around 37-42 mpg in real-world mixed driving. At current petrol prices (approx. \u00a31.45/litre), this works out to roughly 16-18 pence per mile. Road tax (VED) for a 2020 1.0 IG-T model is \u00a3180 per year. Insurance groups are generally low (around 5-10), making it relatively affordable to insure for most drivers. Overall, running costs are low, making it a budget-friendly option.",
-        "targetPrice": 10118,
+        "targetPrice": 7000,
         "trimReasoning": "The Acenta trim hits the sweet spot for value. It comes with essential features like a 7-inch touchscreen infotainment system with Apple CarPlay/Android Auto, cruise control, air conditioning, and alloy wheels. You get a much more modern and comfortable experience than the base Visia, without paying the premium for the top-spec Tekna's extra gadgets that you might not necessarily need."
       },
       "dataConfidence": {
@@ -58,7 +58,7 @@
           ],
           "name": "Visia",
           "priceNew": 14000,
-          "priceUsed": 8500
+          "priceUsed": 5900
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Acenta",
           "priceNew": 16000,
-          "priceUsed": 10118
+          "priceUsed": 7000
         },
         {
           "features": [
@@ -84,47 +84,47 @@
           ],
           "name": "Tekna",
           "priceNew": 18000,
-          "priceUsed": 11500
+          "priceUsed": 7950
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 780,
+        "annualProjectedLoss": 538,
         "curve": [
           {
             "percentage": 0,
-            "value": 10118,
+            "value": 7000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 9100,
+            "value": 6300,
             "year": "2027"
           },
           {
             "percentage": 18,
-            "value": 8300,
+            "value": 5750,
             "year": "2028"
           },
           {
             "percentage": 25,
-            "value": 7600,
+            "value": 5250,
             "year": "2029"
           },
           {
             "percentage": 31,
-            "value": 7000,
+            "value": 4850,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "Buying a 2020 Micra now means you're getting a car that has already taken its biggest depreciation hit. From here, the value loss will be much slower, making it a smart purchase if you plan to keep it for a few years. You'll lose less money per year compared to buying a brand new or nearly new model.",
-        "totalValueLostPercent": 31
+        "totalValueLostPercent": 56
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 35000,
-          "price": 10250,
+          "price": 7100,
           "source": "AutoTrader",
           "title": "2020 Nissan Micra 1.0 IG-T Acenta 5dr Petrol Hatchback",
           "url": "https://www.autotrader.co.uk/car-details/example1"
@@ -133,7 +133,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 42000,
-          "price": 9995,
+          "price": 6900,
           "source": "Motors.co.uk Dealer",
           "title": "Nissan Micra 1.0 IG-T Acenta Hatchback 5dr Petrol Manual",
           "url": "https://www.motors.co.uk/car-details/example2"
@@ -142,7 +142,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 28000,
-          "price": 10500,
+          "price": 7250,
           "source": "Independent Dealer",
           "title": "2020 Nissan Micra 1.0 Acenta IG-T 92 Hatchback",
           "url": "https://www.cargurus.co.uk/car-details/example3"

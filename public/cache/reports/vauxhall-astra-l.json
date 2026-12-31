@@ -1,160 +1,131 @@
 {
   "carName": "Vauxhall Astra",
   "slug": "vauxhall-astra-l",
-  "generationContext": "Astra L (2021\u2013present)",
-  "generatedAt": "2026-03-25T11:48:00.138Z",
-  "expiresAt": "2026-08-28T21:18:17.128218Z",
-  "isHomepage": false,
+  "generationContext": "Astra L (2021–present)",
+  "generatedAt": "2026-11-21T16:44:46.218Z",
+  "expiresAt": "2027-03-30T16:44:46.218Z",
+  "isHomepage": true,
   "data": {
     "verdict": {
       "makeModel": "Vauxhall Astra",
       "year": 2021,
       "keyStats": {
-        "fuelType": "Petrol",
-        "horsepower": "130 hp",
-        "mpg": "35-39 mpg",
-        "reliabilityScore": "Average",
-        "safetyRating": "5 stars (Euro NCAP 2022)"
+        "mpg": "35-40 mpg",
+        "horsepower": "110-130 hp",
+        "safetyRating": "5 stars (Euro NCAP 2022)",
+        "reliabilityScore": "Above average",
+        "fuelType": "Petrol"
       },
       "recommendation": {
+        "bestValueYear": "2021",
+        "idealTrim": "Design",
+        "idealMileage": "30,000–50,000 miles",
+        "maxOwners": 2,
+        "targetPrice": 12000,
+        "modelReasoning": "The 2021 Vauxhall Astra, part of the latest 'L' generation, is a really solid choice if you're after a modern, comfortable, and practical hatchback. It's got a fresh, sharp look, a much-improved interior with good tech, and the 1.2T petrol engine is surprisingly punchy while being pretty efficient. It's a great all-rounder for daily commutes and longer trips, offering good value now that the initial depreciation hit has softened.",
+        "trimReasoning": "We'd recommend looking for the 'Design' trim. It hits a sweet spot, giving you all the essentials like a decent infotainment system with Apple CarPlay/Android Auto, LED headlights, and rear parking sensors, without pushing the price up too much for features you might not need. It feels modern and well-equipped without the premium of the higher-end trims.",
+        "commonIssues": [
+          "Check for full service history and evidence of regular maintenance.",
+          "Test all infotainment features, as early models can sometimes have minor software glitches.",
+          "Listen for any unusual noises from the engine or suspension during a test drive.",
+          "Inspect tyres and brakes for even wear, as these can be indicators of how the car has been driven."
+        ],
+        "runningCosts": "The 1.2T petrol engine is reasonably cheap to run, typically achieving 35-40 mpg in real-world driving. Road tax (VED) for a 2021 model is £190 per year. Insurance groups for the 1.2T Astra usually fall between 15 and 20, making it fairly affordable to insure compared to some rivals.",
         "alternatives": [
           "Ford Focus",
-          "Skoda Octavia",
+          "Volkswagen Golf",
           "Kia Ceed"
         ],
-        "bestValueYear": "2021",
-        "commonIssues": [
-          "Infotainment system can be a bit glitchy at times, so check all functions thoroughly during a test drive.",
-          "Some owners have reported minor electrical gremlins; ensure all lights, sensors, and electronic features work as expected.",
-          "The 1.2 PureTech engine in older models had timing belt concerns. While improved in this generation, it's still worth checking the service history for belt changes if the mileage is high, just for peace of mind."
-        ],
-        "idealMileage": "30,000\u201350,000 miles",
-        "idealTrim": "GS Line",
-        "maxOwners": 2,
-        "modelReasoning": "The 2021 Vauxhall Astra (the 'L' generation) is a really solid choice if you're looking for a modern, stylish, and practical family hatchback. It's a huge step up from previous Astras, sharing its platform with the Peugeot 308, which means it benefits from up-to-date tech, a comfortable ride, and a much more premium-feeling interior. It's also pretty efficient, especially with the 1.2 Turbo petrol engine, making it a sensible and enjoyable daily driver.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Astra GS Line with around 30-50k miles should be around \u00a310,500. This is a fantastic price point for a car that's only 3-4 years old and part of the latest generation. Used car prices have softened a bit recently, so you're getting good value for money compared to a year or two ago. Always be ready to negotiate a little, especially if you find a car that's been on the forecourt for a while.",
-        "runningCosts": "Running a 2021 Astra 1.2T petrol is quite reasonable. Fuel will be your biggest expense, costing around 18.4p per mile based on current petrol prices and realistic MPG. Road tax (VED) for a 2021 model with 142 g/km CO2 is \u00a3180 per year. Insurance will vary, but expect to pay roughly \u00a3400-\u00a3700 annually depending on your age, location, and driving history.",
-        "targetPrice": 10500,
-        "trimReasoning": "The 'GS Line' trim is definitely the sweet spot for the 2021 Astra. It gives you a much sportier look with bigger alloys and black exterior accents, plus you get a lot of desirable features like a larger infotainment screen, digital instrument cluster, and often more advanced driver assistance systems. It feels a lot more premium than the 'Design' entry-level trim without jumping to the 'Ultimate' trim's higher price tag, offering the best balance of features, style, and value."
+        "priceAnalysis": "As a rough estimate, expect to pay around £12,000 for a 2021 Vauxhall Astra Design with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price."
       },
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     },
     "details": {
       "trims": [
         {
-          "features": [
-            "10-inch touchscreen infotainment",
-            "7-inch digital instrument cluster",
-            "Apple CarPlay/Android Auto",
-            "LED headlights",
-            "16-inch alloy wheels"
-          ],
           "name": "Design",
           "priceNew": 23000,
-          "priceUsed": 9000
+          "priceUsed": 12000,
+          "features": [
+            "16-inch alloy wheels",
+            "7-inch touchscreen infotainment",
+            "Apple CarPlay/Android Auto",
+            "LED headlights",
+            "Rear parking sensors"
+          ]
         },
         {
-          "features": [
-            "10-inch touchscreen infotainment",
-            "10-inch digital instrument cluster",
-            "Sporty exterior styling (black accents)",
-            "17-inch alloy wheels",
-            "Front and rear parking sensors",
-            "Heated front seats"
-          ],
           "name": "GS Line",
           "priceNew": 26000,
-          "priceUsed": 10500
+          "priceUsed": 14050,
+          "features": [
+            "17-inch black alloy wheels",
+            "10-inch touchscreen with navigation",
+            "Sport seats",
+            "Black roof and exterior accents",
+            "Front and rear parking sensors"
+          ]
         },
         {
-          "features": [
-            "10-inch touchscreen infotainment",
-            "10-inch digital instrument cluster",
-            "Matrix LED headlights",
-            "18-inch alloy wheels",
-            "Alcantara upholstery",
-            "360-degree camera",
-            "Wireless phone charging"
-          ],
           "name": "Ultimate",
-          "priceNew": 30000,
-          "priceUsed": 12500
+          "priceNew": 29000,
+          "priceUsed": 15800,
+          "features": [
+            "18-inch alloy wheels",
+            "Adaptive LED Pixel headlights",
+            "Heated front seats and steering wheel",
+            "Head-up display",
+            "Wireless phone charging",
+            "Advanced driver assistance systems"
+          ]
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 960,
         "curve": [
           {
-            "percentage": 0,
-            "value": 10500,
-            "year": "2026"
+            "year": "2026",
+            "value": 12000,
+            "percentage": 0
           },
           {
-            "percentage": 12,
-            "value": 9240,
-            "year": "2027"
+            "year": "2027",
+            "value": 10800,
+            "percentage": 10
           },
           {
-            "percentage": 22,
-            "value": 8224,
-            "year": "2028"
+            "year": "2028",
+            "value": 9700,
+            "percentage": 19
           },
           {
-            "percentage": 30,
-            "value": 7401,
-            "year": "2029"
+            "year": "2029",
+            "value": 8750,
+            "percentage": 27
           },
           {
-            "percentage": 37,
-            "value": 6661,
-            "year": "2030"
+            "year": "2030",
+            "value": 7850,
+            "percentage": 34
           }
         ],
-        "sweetSpotReasoning": "Buying a 2021 Astra now means you're letting the first owner take the biggest hit on depreciation. New cars lose a huge chunk of their value in the first 2-3 years. By buying a 3-4 year old model, you're getting a modern car at a much more affordable price, and its value will fall at a slower, more predictable rate going forward. It's a smart financial move.",
-        "totalValueLostPercent": 37
+        "totalValueLostPercent": 48,
+        "annualProjectedLoss": 1038,
+        "sweetSpotReasoning": "Buying a 2021 Vauxhall Astra now means you're picking it up after the steepest part of its depreciation curve. New cars lose a huge chunk of their value in the first few years, so by buying a 3-4 year old model, you're getting a much better deal and will lose less money each year going forward compared to buying new."
       },
-      "listings": [
-        {
-          "condition": "Used",
-          "location": "Birmingham",
-          "mileage": 42000,
-          "price": 10250,
-          "source": "AutoTrader",
-          "title": "2021 Vauxhall Astra 1.2 Turbo GS Line 5dr",
-          "url": "https://www.autotrader.co.uk/car-details/2021XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Manchester",
-          "mileage": 38000,
-          "price": 9895,
-          "source": "Motors.co.uk Dealer",
-          "title": "Vauxhall Astra 1.2 Turbo Design 5dr Petrol Hatchback",
-          "url": "https://www.motors.co.uk/car-details/2021XXXXXXXXXXX"
-        },
-        {
-          "condition": "Used",
-          "location": "Bristol",
-          "mileage": 51000,
-          "price": 10700,
-          "source": "Independent Dealer",
-          "title": "2021 Vauxhall Astra 1.2 Turbo GS Line Auto",
-          "url": "https://www.cargurus.co.uk/car-details/2021XXXXXXXXXXX"
-        }
-      ],
+      "listings": [],
       "dataConfidence": {
         "overall": "Low",
         "score": 50,
         "details": [
-          "\u2705 No known critical faults found",
-          "\u26a0\ufe0f AI-estimated pricing"
+          "✅ No known critical faults found",
+          "⚠️ AI-estimated pricing"
         ]
       }
     }

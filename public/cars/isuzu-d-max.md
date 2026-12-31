@@ -1,6 +1,6 @@
 # Isuzu D-Max — Used Car Buying Guide
 
-AutoScout's analysis of the Isuzu D-Max on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Isuzu D-Max on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/isuzu-d-max
 

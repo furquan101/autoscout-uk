@@ -33,9 +33,9 @@
         "idealTrim": "Comfort TCe 130 4x2",
         "maxOwners": 2,
         "modelReasoning": "The Dacia Duster is a fantastic choice if you're looking for a no-nonsense, practical, and affordable SUV. It's known for being robust, surprisingly spacious, and incredibly good value for money. It might not have the fanciest interior or the latest tech, but it gets the job done reliably and without breaking the bank. It's a solid workhorse that's popular for a reason.",
-        "priceAnalysis": "Based on current UK market data for February 2026, a 2021 Dacia Duster Comfort TCe 130 4x2 with around 30-50k miles typically sells for about \u00a310,500. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a strong target. The used car market has softened a bit since the pandemic peaks, making this a good time to buy.",
+        "priceAnalysis": "As a rough estimate, a 2021 Dacia Duster Comfort TCe 130 4x2 with around 30-50k miles typically sells for about \u00a37,500. Prices can vary by about \u00b115% depending on exact mileage, condition, and optional extras, but this is a strong target. The used car market has softened a bit since the pandemic peaks, making this a good time to buy.",
         "runningCosts": "Running costs for a petrol Duster are generally low. Fuel will be around 20p per mile (based on 33 mpg and current petrol prices of ~\u00a31.45/litre). Road tax (VED) for a 2021 model is \u00a3190 per year. Insurance is typically on the cheaper side for a Duster, often ranging from \u00a3400-\u00a3700 annually depending on your personal circumstances. All in, expect to pay roughly \u00a32,500-\u00a33,000 a year if you drive 10,000 miles.",
-        "targetPrice": 10500,
+        "targetPrice": 7500,
         "trimReasoning": "The Comfort trim (often rebranded as Expression in newer models) hits the sweet spot for value. It adds essential features like alloy wheels, an 8-inch touchscreen infotainment system with smartphone mirroring, and rear parking sensors, which significantly improve the driving experience and resale appeal without pushing the price too high. The TCe 130 petrol engine offers a good balance of power and economy for most drivers, and the 4x2 (two-wheel drive) version is more than capable for typical UK roads and cheaper to run than the 4x4."
       },
       "dataConfidence": {
@@ -59,7 +59,7 @@
           ],
           "name": "Essential",
           "priceNew": 12500,
-          "priceUsed": 8000
+          "priceUsed": 5700
         },
         {
           "features": [
@@ -71,7 +71,7 @@
           ],
           "name": "Comfort (Expression)",
           "priceNew": 14500,
-          "priceUsed": 9500
+          "priceUsed": 6800
         },
         {
           "features": [
@@ -83,39 +83,39 @@
           ],
           "name": "Prestige (Journey)",
           "priceNew": 16500,
-          "priceUsed": 11000
+          "priceUsed": 7850
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 785,
+        "annualProjectedLoss": 563,
         "curve": [
           {
             "percentage": 0,
-            "value": 10500,
+            "value": 7500,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 9450,
+            "value": 6750,
             "year": "2027"
           },
           {
             "percentage": 17.1,
-            "value": 8700,
+            "value": 6200,
             "year": "2028"
           },
           {
             "percentage": 23.8,
-            "value": 8000,
+            "value": 5700,
             "year": "2029"
           },
           {
             "percentage": 29.9,
-            "value": 7360,
+            "value": 5250,
             "year": "2030"
           }
         ],
-        "sweetSpotReasoning": "Buying a Duster at 3-4 years old means you've let the initial steep depreciation hit the first owner. Dacia models tend to hold their value relatively well after this point due to their low purchase price and strong demand for affordable, practical SUVs. This 2021 model at \u00a310,500 represents a good balance of age, mileage, and remaining value.",
+        "sweetSpotReasoning": "Buying a Duster at 3-4 years old means you've let the initial steep depreciation hit the first owner. Dacia models tend to hold their value relatively well after this point due to their low purchase price and strong demand for affordable, practical SUVs. This 2021 model at \u00a37,500 represents a good balance of age, mileage, and remaining value.",
         "totalValueLostPercent": 29.9
       },
       "listings": [
@@ -123,7 +123,7 @@
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 38500,
-          "price": 10250,
+          "price": 7300,
           "source": "AutoTrader",
           "title": "2021 Dacia Duster 1.3 TCe Comfort 4x2 SUV Petrol Manual",
           "url": "https://www.autotrader.co.uk/car-details/202101231234567"
@@ -132,7 +132,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 45000,
-          "price": 9995,
+          "price": 7150,
           "source": "Motors.co.uk Dealer",
           "title": "2021 Dacia Duster 1.3 TCe 130 Expression 5dr SUV",
           "url": "https://www.motors.co.uk/car-details/202102011234567"
@@ -141,7 +141,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 32000,
-          "price": 10800,
+          "price": 7700,
           "source": "Independent Dealer",
           "title": "2021 Dacia Duster 1.3 TCe 130 Comfort 4x2 Low Mileage",
           "url": "https://www.cardealer.co.uk/dacia-duster-2021-petrol-manual"

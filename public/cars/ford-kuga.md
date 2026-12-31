@@ -1,6 +1,6 @@
 # Ford Kuga — Used Car Buying Guide
 
-AutoScout's analysis of the Ford Kuga on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Ford Kuga on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/ford-kuga
 
@@ -10,66 +10,65 @@ Live interactive report: https://autoscout.fyi/cars/ford-kuga
 - **Ideal trim**: ST-Line
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,898
+- **Target price**: £15,250
 
 ## Why this model
 
-The Ford Kuga is a solid choice if you're looking for a family-friendly SUV that's comfortable, practical, and offers a good driving experience. It's not the most exciting car out there, but it's a dependable workhorse with a decent amount of tech and space for passengers and luggage. The 1.5 EcoBoost petrol engine is a popular choice, offering a good balance of performance and reasonable running costs for its class.
+The Ford Kuga is a fantastic family SUV, offering a comfortable ride, decent practicality, and surprisingly engaging handling for its size. It's a solid choice if you need space and want something that's enjoyable to drive without breaking the bank. The 2021 models hit a sweet spot for value, having already taken the biggest depreciation hit.
 
 ## What you should pay
 
-Based on current UK market data (February 2026), a 2021 Ford Kuga ST-Line with around 30,000-50,000 miles should realistically be priced around £13,898. Prices have softened a bit from their peak, so you're getting good value for a relatively modern SUV. Always compare prices from multiple sellers and don't be afraid to negotiate, especially if a car has slightly higher mileage or minor cosmetic imperfections.
+As a rough estimate, expect to pay around £15,250 for a 2021 Ford Kuga ST-Line with 30,000–50,000 miles. Check real adverts before you buy, because condition, mileage and service history all change the price.
 
 ## Which trim to buy
 
-The ST-Line trim is definitely the sweet spot for the Kuga. It gives you a sportier look with unique body styling, larger alloy wheels, and a slightly firmer suspension for a more engaging drive, without sacrificing too much comfort. Crucially, it also comes with a good level of standard equipment like a larger touchscreen with sat-nav, parking sensors, and often a heated windscreen, making it feel much more premium than the entry-level Zetec, but without the higher price tag of the ST-Line X or Vignale.
+The ST-Line trim is definitely the one to go for. It adds a sportier look with bigger wheels and body kit, plus you get a much nicer interior with better seats and infotainment compared to the basic Zetec. It feels a lot more premium without a huge jump in price over the mid-range models, making it excellent value for money.
 
 ## What to check before you buy
 
-- Infotainment glitches (SYNC system)
-- Some reports of electrical gremlins
-- Suspension noise
-- Power tailgate issues
+- Keep an eye out for potential DPF issues if you're looking at a diesel and mostly do short journeys – they need a good run to clear out.
+- Some owners report minor electrical glitches or infotainment system freezes, but these are usually fixed with a software update.
+- Check for any signs of uneven tyre wear, which could point to alignment issues, and listen for any suspension noises over bumps.
 
 ## Running costs
 
-For a 1.5 EcoBoost petrol Kuga, you're looking at fuel costs of around 21p per mile based on current petrol prices and realistic MPG. Road tax (VED) for a 2021 model is £190 per year. Insurance will vary greatly depending on your personal circumstances, but expect to pay roughly £500-£900 per year.
+For a 1.5 EcoBoost petrol, you can expect real-world fuel economy of around 32-38 mpg, which is decent for an SUV of this size. Road tax (VED) for a 2021 model will be £190 per year. Insurance groups vary by engine and trim, but an ST-Line 1.5 EcoBoost typically falls into group 15-20, making it reasonably affordable to insure for a family SUV.
 
 ## Key stats
 
-- **Fuel Type**: Petrol
-- **Horsepower**: 148 bhp
-- **Mpg**: 30-34 mpg
-- **Reliability Score**: Average
+- **Mpg**: 32-38 mpg
+- **Horsepower**: 150hp
 - **Safety Rating**: 5-star Euro NCAP (2019)
+- **Reliability Score**: Good
+- **Fuel Type**: Petrol
 
 ## Trim comparison
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Zetec | £26,000 | £12,250 | 17-inch alloy wheels; LED daytime running lights; Ford SYNC 3 with 8-inch touchscreen |
-| Titanium | £29,000 | £13,400 | 18-inch alloy wheels; Keyless entry and start; Dual-zone climate control |
-| ST-Line | £31,000 | £13,898 | 18-inch ST-Line alloy wheels; ST-Line body styling kit; Sports suspension |
+| Zetec | £26,000 | £13,700 | 17-inch alloy wheels; Ford SYNC 3 with 8-inch touchscreen; DAB radio |
+| ST-Line | £29,000 | £15,250 | 18-inch alloy wheels; Sport suspension; ST-Line body styling kit |
+| Titanium | £30,500 | £16,250 | 18-inch alloy wheels; Chrome exterior detailing; Full LED headlights |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,898 | 100% |
-| 2027 | £12,786 | 92% |
-| 2028 | £11,507 | 83% |
-| 2029 | £10,126 | 73% |
-| 2030 | £8,708 | 63% |
+| 2026 | £15,250 | 0% |
+| 2027 | £14,150 | 7.2% |
+| 2028 | £13,050 | 14.3% |
+| 2029 | £12,050 | 20.8% |
+| 2030 | £11,200 | 26.6% |
 
-Buying a 2021 Kuga now means you're picking it up after its steepest depreciation curve. The initial drop from new has already happened, so you'll experience a much slower rate of value loss over the next few years compared to buying a brand-new car. This makes it a smart financial move if you plan to keep the car for a few years.
+Buying a Kuga that's already 3-4 years old means you've let the first owner take the biggest hit on depreciation. From this point, the value loss slows down considerably in absolute terms, making it a smart purchase. You'll still lose some value, but it won't be as steep as buying new or nearly new.
 
-Total value lost since new: 37.3%.
+Total value lost since new: 47%.
 
 ## Alternatives to consider
 
 - [Nissan Qashqai](https://autoscout.fyi/cars/nissan-qashqai.md)
-- [Hyundai Tucson](https://autoscout.fyi/cars/hyundai-tucson.md)
-- [Skoda Karoq](https://autoscout.fyi/cars/skoda-karoq.md)
+- [Kia Sportage](https://autoscout.fyi/cars/kia-sportage.md)
+- [Volkswagen Tiguan](https://autoscout.fyi/cars/volkswagen-tiguan.md)
 
 ---
 

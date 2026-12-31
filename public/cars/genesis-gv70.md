@@ -1,6 +1,6 @@
 # Genesis GV70 — Used Car Buying Guide
 
-AutoScout's analysis of the Genesis GV70 on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Genesis GV70 on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/genesis-gv70
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/genesis-gv70
 - **Ideal trim**: Sport
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £29,900
+- **Target price**: £38,000
 
 ## Why this model
 
@@ -18,7 +18,7 @@ Live interactive report: https://autoscout.fyi/cars/genesis-gv70
 
 ## What you should pay
 
-The verified used price for a 2022 Genesis GV70 Electrified with 30,000-50,000 miles is around £29,900. This represents a significant drop from its new price, making it excellent value for a premium EV. Given Genesis's relatively recent entry into the UK, prices can vary, so expect a range of £24,000 to £36,000 depending on condition, mileage, and specific trim. The liquid-cooled battery system helps maintain battery health, with expected degradation around 1.8% per year, meaning a 2022 model should still have excellent capacity.
+Our estimated price for a 2022 Genesis GV70 Electrified with 30,000-50,000 miles is around £38,000. This represents a significant drop from its new price, making it excellent value for a premium EV. Given Genesis's relatively recent entry into the UK, prices can vary, so expect a range of £30,500 to £45,750 depending on condition, mileage, and specific trim. The liquid-cooled battery system helps maintain battery health, with expected degradation around 1.8% per year, meaning a 2022 model should still have excellent capacity.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running an Electrified GV70 can be very cost-effective, especially if you charge
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Premium | £60,000 | £27,500 | 19-inch alloy wheels; Leather upholstery; Heated front seats |
-| Sport | £65,000 | £29,900 | 20-inch sport alloy wheels; Sport-specific exterior styling; Nappa leather seats |
-| Ultimate | £70,000 | £32,500 | 21-inch alloy wheels; Panoramic sunroof; Lexicon premium sound system |
+| Premium | £60,000 | £34,950 | 19-inch alloy wheels; Leather upholstery; Heated front seats |
+| Sport | £65,000 | £38,000 | 20-inch sport alloy wheels; Sport-specific exterior styling; Nappa leather seats |
+| Ultimate | £70,000 | £41,300 | 21-inch alloy wheels; Panoramic sunroof; Lexicon premium sound system |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £29,900 | 0% |
-| 2027 | £25,415 | 15% |
-| 2028 | £22,365 | 25.2% |
-| 2029 | £20,128 | 32.7% |
-| 2030 | £18,518 | 38% |
+| 2026 | £38,000 | 0% |
+| 2027 | £32,300 | 15% |
+| 2028 | £28,400 | 25.2% |
+| 2029 | £25,600 | 32.7% |
+| 2030 | £23,550 | 38% |
 
 Buying a 3-4 year old Genesis GV70 Electrified means you're past the steepest part of its depreciation curve. The initial significant drop in value has already occurred, offering you a premium EV at a much more accessible price. While it will continue to depreciate, the rate will be slower, making it a smarter long-term purchase than buying new.
 
-Total value lost since new: 38%.
+Total value lost since new: 42%.
 
 ## Alternatives to consider
 

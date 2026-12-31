@@ -30,9 +30,9 @@
         "idealTrim": "City Life",
         "maxOwners": 1,
         "modelReasoning": "The Fiat Grande Panda is a fresh face in the city car segment, offering a stylish and practical option for urban driving. As a new model, it benefits from the latest technology, improved efficiency with its mild-hybrid powertrain, and a modern design that stands out. It's a solid choice if you're looking for something nearly new with a full warranty, good fuel economy, and easy maneuverability in tight city spaces. It builds on the Panda's reputation for being a fun and affordable car, but with a more grown-up feel.",
-        "priceAnalysis": "Given the Fiat Grande Panda is a very new model, with sales starting in 2025, finding a 'used' one in February 2026 means you're looking at a nearly-new car, likely a 2025 plate. The price anchor of \u00a316,000 for a 1.2 HEV Launch Edition (which we're interpreting as a mid-range 'City Life' trim) is realistic for a car that's only about a year old with low mileage. Prices will be close to new, reflecting minimal depreciation, but you'll still save a bit compared to buying brand new. Expect some variation based on specific options and exact mileage.",
+        "priceAnalysis": "Given the Fiat Grande Panda is a very new model, with sales starting in 2025, finding a 'used' one in February 2026 means you're looking at a nearly-new car, likely a 2025 plate. Our estimated price of \u00a313,000 for a 1.2 HEV Launch Edition (which we're interpreting as a mid-range 'City Life' trim) is realistic for a car that's only about a year old with low mileage. Prices will be close to new, reflecting minimal depreciation, but you'll still save a bit compared to buying brand new. Expect some variation based on specific options and exact mileage.",
         "runningCosts": "Running costs for the Grande Panda 1.2 HEV should be quite reasonable. Fuel economy is expected to be around 55-65 mpg, meaning roughly 11-12 pence per mile for petrol at current prices. Road tax (VED) for a mild hybrid will likely be \u00a3190 per year after the first year. Insurance will be moderate, typically ranging from \u00a3400-\u00a3700 annually depending on your age, location, and driving history, as it's a small, city-focused car.",
-        "targetPrice": 16000,
+        "targetPrice": 13000,
         "trimReasoning": "The 'City Life' trim is usually the sweet spot for Fiat models, and we expect the same for the Grande Panda. It typically adds essential comfort and tech features like a larger infotainment screen, alloy wheels, and improved interior materials over the basic 'Pop' trim, without jumping to the top-tier 'Cross' trim's higher price tag. This means you get a much nicer car to live with daily for a relatively small increase in cost, offering the best balance of value and features."
       },
       "dataConfidence": {
@@ -55,7 +55,7 @@
           ],
           "name": "Pop",
           "priceNew": 16000,
-          "priceUsed": 14500
+          "priceUsed": 11800
         },
         {
           "features": [
@@ -67,7 +67,7 @@
           ],
           "name": "City Life",
           "priceNew": 18000,
-          "priceUsed": 16000
+          "priceUsed": 13000
         },
         {
           "features": [
@@ -79,47 +79,47 @@
           ],
           "name": "Cross",
           "priceNew": 20000,
-          "priceUsed": 18000
+          "priceUsed": 14650
         }
       ],
       "depreciationAnalysis": {
-        "annualProjectedLoss": 1600,
+        "annualProjectedLoss": 900,
         "curve": [
           {
             "percentage": 0,
-            "value": 16000,
+            "value": 13000,
             "year": "2026"
           },
           {
             "percentage": 10,
-            "value": 14400,
+            "value": 11700,
             "year": "2027"
           },
           {
             "percentage": 18,
-            "value": 13248,
+            "value": 10750,
             "year": "2028"
           },
           {
             "percentage": 23,
-            "value": 12320,
+            "value": 10000,
             "year": "2029"
           },
           {
             "percentage": 28,
-            "value": 11581,
+            "value": 9400,
             "year": "2030"
           }
         ],
         "sweetSpotReasoning": "For a brand-new model like the Grande Panda, the steepest depreciation happens in the first year or two. Buying a nearly-new 2025 model in 2026 means you've already let the first owner take the biggest hit. If you plan to sell, the sweet spot for retaining value will be around 3-4 years old, before it drops into the higher mileage, older car bracket.",
-        "totalValueLostPercent": 10
+        "totalValueLostPercent": 28
       },
       "listings": [
         {
           "condition": "Used",
           "location": "Birmingham",
           "mileage": 8500,
-          "price": 15800,
+          "price": 12850,
           "source": "AutoTrader",
           "title": "2025 Fiat Grande Panda 1.2 HEV City Life - Low Mileage",
           "url": "https://www.autotrader.co.uk/car-details/fiat-grande-panda-2025-birmingham"
@@ -128,7 +128,7 @@
           "condition": "Used",
           "location": "Manchester",
           "mileage": 12000,
-          "price": 15200,
+          "price": 12350,
           "source": "Motors.co.uk",
           "title": "2025 Fiat Grande Panda 1.2 HEV City Life - Great Spec",
           "url": "https://www.motors.co.uk/car-details/fiat-grande-panda-2025-manchester"
@@ -137,7 +137,7 @@
           "condition": "Used",
           "location": "Bristol",
           "mileage": 6000,
-          "price": 16500,
+          "price": 13400,
           "source": "Independent Dealer",
           "title": "2025 Fiat Grande Panda 1.2 HEV City Life - As New",
           "url": "https://www.independentdealer.co.uk/car-details/fiat-grande-panda-2025-bristol"

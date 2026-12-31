@@ -1,6 +1,6 @@
 # Mini Electric — Used Car Buying Guide
 
-AutoScout's analysis of the Mini Electric on the UK used-car market. Backed by 33 million DVSA MOT tests, current AutoTrader pricing, and depreciation curves derived from CAP/Glass's Guide data.
+AutoScout's analysis of the Mini Electric on the UK used-car market. Backed by 33 million DVSA MOT tests, with rough price estimates.
 
 Live interactive report: https://autoscout.fyi/cars/mini-electric
 
@@ -10,7 +10,7 @@ Live interactive report: https://autoscout.fyi/cars/mini-electric
 - **Ideal trim**: Level 2
 - **Target mileage**: 30,000–50,000 miles
 - **Max previous owners**: 2
-- **Target price**: £13,000
+- **Target price**: £13,250
 
 ## Why this model
 
@@ -18,7 +18,7 @@ The Mini Electric is a fantastic choice if you're looking for a fun, stylish, an
 
 ## What you should pay
 
-The used EV market has seen significant price adjustments recently, making cars like the Mini Electric much more affordable. For a 2022 Mini Electric Level 2 with 30,000-50,000 miles, you should be aiming for around £13,000. This price reflects the current market softening for EVs, especially those with smaller batteries and slower charging speeds compared to newer models. It's a sweet spot where the initial steep depreciation has already occurred, offering good value for money.
+The used EV market has seen significant price adjustments recently, making cars like the Mini Electric much more affordable. For a 2022 Mini Electric Level 2 with 30,000-50,000 miles, you should be aiming for around £13,250. This price reflects the current market softening for EVs, especially those with smaller batteries and slower charging speeds compared to newer models. It's a sweet spot where the initial steep depreciation has already occurred, offering good value for money.
 
 ## Which trim to buy
 
@@ -47,23 +47,23 @@ Running a Mini Electric is generally very cheap, especially if you can charge at
 
 | Trim | Price new | Price used | Key features |
 | --- | --- | --- | --- |
-| Level 1 | £26,000 | £9,500 | LED headlights; Digital instrument cluster; 6.5-inch infotainment screen |
-| Level 2 | £28,000 | £11,000 | 8.8-inch infotainment screen with navigation; Rear parking sensors; Heated front seats |
-| Level 3 | £32,000 | £12,500 | Harmon Kardon sound system; Panoramic glass sunroof; Head-up display |
+| Level 1 | £26,000 | £9,700 | LED headlights; Digital instrument cluster; 6.5-inch infotainment screen |
+| Level 2 | £28,000 | £11,200 | 8.8-inch infotainment screen with navigation; Rear parking sensors; Heated front seats |
+| Level 3 | £32,000 | £12,750 | Harmon Kardon sound system; Panoramic glass sunroof; Head-up display |
 
 ## Depreciation forecast
 
 | Year | Estimated value | Retention |
 | --- | --- | --- |
-| 2026 | £13,000 | 0% |
-| 2027 | £10,800 | 16.9% |
-| 2028 | £9,200 | 14.8% |
-| 2029 | £8,000 | 13% |
-| 2030 | £7,000 | 12.5% |
+| 2026 | £13,250 | 0% |
+| 2027 | £11,000 | 16.9% |
+| 2028 | £9,400 | 14.8% |
+| 2029 | £8,150 | 13% |
+| 2030 | £7,150 | 12.5% |
 
 The Mini Electric, like many EVs, experiences its steepest depreciation in the first few years. Buying a 3-4 year old model (like a 2022 in 2026) means you're past this initial drop and getting a car that's already lost a significant chunk of its value. The sweet spot for selling would likely be around the 6-7 year mark (2028-2029), before battery degradation becomes a more prominent concern for buyers and as newer, longer-range EVs become even more common.
 
-Total value lost since new: 46.15%.
+Total value lost since new: 53%.
 
 ## Alternatives to consider
 
